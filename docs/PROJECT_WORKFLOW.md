@@ -2,7 +2,20 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
-## Current request — the campaigns' story, forks and lines, 2026-11-27
+## Current request — the campaigns for other platforms, 2026-11-29
+
+- Owner, in one working session: «эти кампании универсальные? можно импортировать в любой проект по
+  DnD?», then «к существующему, добавь возможность импорта для других платформ»
+  (`reviews/OWNER_CAMPAIGN_EXPORT_2026-11-29.json`). Work order
+  `work-orders/CAMPAIGN_EXPORT_2026-11-29.md`, ADR 0076.
+- Status 2026-11-29: every library campaign and party size downloads as a Foundry VTT module (dnd5e),
+  a Markdown pack and its maps in the Universal VTT format, from the library's «Look inside» and
+  from `scripts/campaign-export/export.ts`; all 53 written and checked (159 archives). On
+  `claude/practical-pascal-h01xia`, with the story round's pull request; report
+  `reports/CAMPAIGN_EXPORT_2026-11-29.md`. Not run in Foundry itself; merging and deployment stay
+  the owner's.
+
+## Request — the campaigns' story, forks and lines, 2026-11-27
 
 - Owner, in one working session: «Проверь все по кампаниям проекта. Сюжет, диалоги, реплики,
   описания и все необходимое… Проработай также варианты развития и сюжетные вилки в зависимости от

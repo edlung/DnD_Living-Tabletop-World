@@ -45,3 +45,6 @@ Signing.local.xcconfig
 # root certificate is fetched for trust-here.
 deploy/local/moves/
 deploy/local/*.crt
+
+# Campaign exports for other platforms (scripts/campaign-export/export.ts)
+exports/

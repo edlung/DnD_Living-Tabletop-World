@@ -70,6 +70,18 @@ test('a login starts a library campaign from the hub as its DM', async ({ browse
     card.getByRole('button', { name: `Look inside the book «${title}»`, exact: true }),
   ).toBeFocused();
   await card.getByRole('button', { name: `Look inside the book «${title}»`, exact: true }).click();
+  // The same campaign for other platforms (docs/adr/0076-campaign-export.md §5): three downloads
+  // for the party size chosen there, served to the signed-in account as zips.
+  await look.getByText('For other platforms', { exact: true }).click();
+  await expect(look.getByRole('link')).toHaveCount(3);
+  await expectAccessible(dm, 'a library book with its downloads for other platforms');
+  const pack = await look
+    .getByRole('link', { name: 'Markdown: Obsidian, Notion, Homebrewery', exact: true })
+    .getAttribute('href');
+  expect(pack).toMatch(/\/export\/markdown\?variant=/);
+  const download = await dm.request.get(pack ?? '');
+  expect(download.status()).toBe(200);
+  expect(download.headers()['content-type']).toBe('application/zip');
   const players = look.getByLabel('Players', { exact: true });
   const first = await players.locator('option').first().getAttribute('value');
   await players.selectOption(first ?? '');

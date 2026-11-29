@@ -370,6 +370,23 @@ button.shelf-book:hover {
 .hub-library-wait {
   font-size: 0.875rem;
 }
+/* The campaign for other platforms (ADR 0076): folded under the party size. */
+.library-look-export {
+  font-size: 0.9375rem;
+}
+.library-look-export summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.library-look-export p {
+  margin: 6px 0;
+}
+.library-look-export ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 1.25rem;
+}
 
 @media (max-width: 767px) {
   .hub {
