@@ -12,6 +12,7 @@ import type { CampaignEncounterBooks } from '../campaigns/encounter-books.ts';
 import type { CampaignQuestBooks } from '../campaigns/quest-books.ts';
 import { campaignSessionSetter, registerAccountRoutes } from '../accounts/account-routes.ts';
 import { registerAccountLibraryRoutes } from '../accounts/library-routes.ts';
+import { registerLibraryExportRoutes } from '../accounts/library-export-routes.ts';
 import type { LibraryCampaignDependencies } from '../accounts/library-campaigns.ts';
 import { registerPrivacyRoutes } from '../accounts/privacy-routes.ts';
 import { registerChatRoutes, type ChatDependencies } from '../chat/chat-routes.ts';
@@ -459,6 +460,12 @@ export function buildApp(input: AppDependencies): FastifyInstance {
           library: workshop.library,
           withCampaignSession: campaignSessionSetter(withAccounts.signIn),
           ...(deps.accountLibraryWait ? { wait: deps.accountLibraryWait } : {}),
+        });
+      // The same campaigns for other platforms (ADR 0076): Foundry VTT, Markdown, maps.
+      if (workshop?.activation && workshop.library)
+        registerLibraryExportRoutes(app, {
+          signIn: withAccounts.signIn,
+          library: workshop.library,
         });
       registerPrivacyRoutes(app, {
         ...withAccounts,

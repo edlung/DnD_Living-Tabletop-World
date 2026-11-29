@@ -4,10 +4,18 @@ import { useEffect, useId, useRef } from 'react';
 
 import { Glyph } from '../visual/glyph.tsx';
 
+/** The campaign for other platforms (docs/adr/0076-campaign-export.md §5). */
+const EXPORTS = [
+  { format: 'foundry', label: 'Foundry VTT module (dnd5e)' },
+  { format: 'markdown', label: 'Markdown: Obsidian, Notion, Homebrewery' },
+  { format: 'maps', label: 'Maps and figures: Universal VTT, Roll20, Owlbear Rodeo' },
+] as const;
+
 /**
  * "Look inside" a library campaign (docs/adr/0075-book-interface.md §10): its first page, opened
  * over the shelf as a modal dialog on the book's paper — the cover picture, what it is and who it
- * is for, the whole pitch, the party size and the press that starts it with the account as its DM.
+ * is for, the whole pitch, the party size and the press that starts it with the account as its DM,
+ * and its downloads for other platforms (ADR 0076).
  * Escape or "Close" closes it as a native dialog does; the shelf then puts focus back on the
  * label's "Look inside the book", even when the pointer opened it from the book itself.
  */
@@ -76,6 +84,26 @@ export function LibraryLook({
             ))}
           </select>
         </div>
+        <details className="library-look-export">
+          <summary>{t('For other platforms')}</summary>
+          <p>
+            {t(
+              'Download this campaign for another tool, for the number of players chosen above. Each archive has a README on how to bring it in; the archives hold the campaign’s secrets, so they are for the DM.',
+            )}
+          </p>
+          <ul>
+            {EXPORTS.map((entry) => (
+              <li key={entry.format}>
+                <a
+                  href={`/api/account/library/${encodeURIComponent(campaign.id)}/export/${entry.format}?variant=${encodeURIComponent(variant)}`}
+                  download
+                >
+                  {t(entry.label)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
         {mine && (
           <p className="hub-library-wait" role="status">
             {t('This takes up to a minute or two: the world and its pictures are set up.')}

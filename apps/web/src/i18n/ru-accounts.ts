@@ -108,6 +108,14 @@ registerRussian({
   'You play {name}': 'Ваш персонаж: {name}',
   'Open {campaign}: {who}': 'Открыть: {campaign} — {who}',
   'Opening…': 'Открываем…',
+  // A library campaign for other platforms (docs/adr/0076-campaign-export.md §5)
+  'For other platforms': 'Для других платформ',
+  'Download this campaign for another tool, for the number of players chosen above. Each archive has a README on how to bring it in; the archives hold the campaign’s secrets, so they are for the DM.':
+    'Скачайте кампанию для другой программы — для выбранного выше числа игроков. В каждом архиве есть README: как её загрузить. В архивах тайны кампании: они для мастера.',
+  'Foundry VTT module (dnd5e)': 'Модуль Foundry VTT (dnd5e)',
+  'Markdown: Obsidian, Notion, Homebrewery': 'Markdown: Obsidian, Notion, Homebrewery',
+  'Maps and figures: Universal VTT, Roll20, Owlbear Rodeo':
+    'Карты и фишки: Universal VTT, Roll20, Owlbear Rodeo',
   Open: 'Открыть',
   'Your account': 'Ваша учётная запись',
   'Login: {login}': 'Логин: {login}',

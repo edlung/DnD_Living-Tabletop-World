@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "source": "The owner's messages typed into this cloud session on 2026-11-28 and 2026-11-29.",
+  "ownerInstruction": "эти кампании универсальные? можно импортировать в любой проект по DnD? … к существующему, добавь возможность импорта для других платформ.",
+  "sessionReading": "The session had answered that the campaigns are D&D 5e (SRD 5.2.1) adventures any table can run from their books, but that no other program reads the project's own package format, and named Foundry VTT as the most realistic full import and a plain document pack for any table. The request is read as: beside what exists (the app, the HTML books, the packages), give every library campaign a download for other platforms. Scope: work-orders/CAMPAIGN_EXPORT_2026-11-29.md — a Foundry VTT module for the dnd5e system, a Markdown pack for note and document tools (and for the VTTs that have no import, by hand), and the battle maps in the Universal VTT format; a download in the library's «Look inside», and a command for the repository. This reading is the session's and the owner may correct it.",
+  "askedAtTheTime": "Nothing; the work is added to the session's branch and pull request; merges and deployment stay the owner's.",
+  "unchangedBoundaries": [
+    "the campaign package contract, the book contract and every campaign's text stay as they are: an export reads them, it does not change them",
+    "an export is the DM's material (it holds the book's secrets): it is offered where the library already lets a signed-in account read and start a campaign as its DM, never to a player's seat or the table screen",
+    "no network call, no paid generation and no new dependency: the server's own image library (sharp) and Node's zlib do the work",
+    "the exports are written to be read by Foundry VTT, Universal VTT importers and Markdown tools; no foreign program runs in this container, and that is reported honestly"
+  ]
+}

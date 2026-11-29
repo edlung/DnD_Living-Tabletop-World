@@ -120,6 +120,25 @@ export interface CampaignLibrary {
   bookFor(
     revision: CampaignRevision,
   ): { readonly campaign: string; readonly book: CampaignBook } | null;
+  /**
+   * What a campaign's exports for other platforms read (docs/adr/0076-campaign-export.md): its
+   * listing, the party size's package and the book, and every picture with the keys it shows for
+   * that party size. Null when the library has no such campaign or party size.
+   */
+  exportOf(campaignId: string, variantId: string): LibraryExport | null;
+}
+
+export interface LibraryExport {
+  readonly entry: CampaignLibraryEntry;
+  readonly variant: { readonly id: string; readonly players: number; readonly label: string };
+  readonly packageJson: string;
+  readonly book: CampaignBook | null;
+  readonly pictures: readonly {
+    readonly file: string;
+    readonly purpose: (typeof ASSET_PURPOSES)[number];
+    readonly subjects: readonly string[];
+    readonly bytes: Uint8Array;
+  }[];
 }
 
 const hash = (bytes: Uint8Array | string) => createHash('sha256').update(bytes).digest('hex');
@@ -198,6 +217,32 @@ export async function loadCampaignLibrary(
     cover: (campaignId) => campaigns.get(campaignId)?.cover.slice() ?? null,
     packageJson: (campaignId, variantId) =>
       campaigns.get(campaignId)?.packages.get(variantId) ?? null,
+    exportOf: (campaignId, variantId) => {
+      const campaign = campaigns.get(campaignId);
+      const entry = entries.find((e) => e.id === campaignId);
+      const variant = campaign?.file.variants.find((v) => v.id === variantId);
+      const packageJson = campaign?.packages.get(variantId);
+      if (!campaign || !entry || !variant || packageJson === undefined) return null;
+      return {
+        entry,
+        variant: { id: variant.id, players: variant.players, label: variant.label },
+        packageJson,
+        book: campaign.book(),
+        pictures: campaign.file.pictures.flatMap((picture) => {
+          const bytes = campaign.bytes.get(picture.file);
+          return bytes
+            ? [
+                {
+                  file: picture.file,
+                  purpose: picture.purpose,
+                  subjects: picture.subjects[variantId] ?? [],
+                  bytes,
+                },
+              ]
+            : [];
+        }),
+      };
+    },
     bookFor: (revision) => {
       const found = byDigest.get(hash(campaignCanonicalJson(revision.content)));
       const book = found ? campaigns.get(found.campaign)?.book() : undefined;
