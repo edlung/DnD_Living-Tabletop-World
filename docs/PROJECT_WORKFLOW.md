@@ -8,11 +8,13 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
   поворотов, описаний, диалогов, развилок всех кампаний проекта.»
   (`reviews/OWNER_CAMPAIGN_CRITICS_2026-11-30.json`). Scope `work-orders/CAMPAIGN_CRITICS_2026-11-30.md`:
   analysis only, no campaign text changes; fixes are a separate request.
-- All 55 campaigns (the 53 library books and the two built-in adventures), two independent critics
-  each — «Сюжет» (plot, twists, branches) and «Проза» (descriptions, dialogue, language) — then a
-  critic over the whole library. Brief and reports: `reviews/campaign-critics-2026-11-30/`;
-  summary `reports/CAMPAIGN_CRITICS_2026-11-30.md`.
-- Status 2026-11-30: brief written, pilot on two campaigns running.
+- All 55 campaigns (the 53 library books and the two built-in adventures), then a critic over the
+  whole library. Brief and reports: `reviews/campaign-critics-2026-11-30/`; summary
+  `reports/CAMPAIGN_CRITICS_2026-11-30.md`.
+- The pilot (two campaigns, two critics each: «Сюжет» and «Проза») used the owner's five-hour limit
+  in about 25 minutes; the owner chose one critic a campaign («Кампания целиком») for the other 53
+  and an automatic continuation after each reset of the limit (record `afterThePilot`).
+- Status 2026-11-30: pilot done; the other 53 campaigns running, a few critics at a time.
 
 ## Request — the offline table, 2026-11-29
 

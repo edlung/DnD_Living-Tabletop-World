@@ -9,14 +9,22 @@
     "notAsked": "Rewriting a campaign, rebuilding books or packs, merging, deployment."
   },
   "decidedByTheSession": [
-    "Two critics a campaign rather than one, so that the story and the prose each get a whole reading.",
-    "A pilot on two campaigns before the rest, to test the brief.",
+    "A pilot on two campaigns (glass-republic, root-city) with two critics each before the rest, to test the brief.",
     "Reports in Russian, each finding with the address of the text it is about, so that a later rewrite can act on it."
   ],
   "output": {
     "brief": "reviews/campaign-critics-2026-11-30/BRIEF.md",
-    "reports": "reviews/campaign-critics-2026-11-30/<id>/story.md and prose.md",
+    "reports": "reviews/campaign-critics-2026-11-30/<id>/review.md (one critic); story.md and prose.md for the two pilot campaigns",
     "library": "reviews/campaign-critics-2026-11-30/LIBRARY.md",
     "summary": "reports/CAMPAIGN_CRITICS_2026-11-30.md"
+  },
+  "afterThePilot": {
+    "what": "The four pilot critics (two campaigns) used the owner's whole five-hour limit in about 25 minutes; the owner wrote: «I hit my usage limit while you were working, but it has reset now. Please continue from where you left off.» The session then asked how to run the remaining 53 campaigns.",
+    "asked": "AskUserQuestion in the session, 2026-11-30.",
+    "answers": {
+      "depth": "Один критик (Рекомендуется): one independent critic a campaign reads it whole and writes one report on all five subjects (plot, twists, branches, descriptions, dialogue), with no intermediate notes and in larger reads.",
+      "pace": "Да, автоматически (Рекомендуется): the session schedules its own continuation for each reset of the limit and goes on in waves until every campaign is done."
+    },
+    "consequence": "The two pilot campaigns keep their two reports (story.md, prose.md); the other 53 get one report each (review.md)."
   }
 }
