@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 ADDRESS = re.compile(r'`([A-Za-z0-9-]+\.json#[^`\s]*)`')
 QUOTE = re.compile(r'Цитата:\s*«(.+?)»(?:\s*[(;,.—–-]|\s*$)', re.M)
 FINDING = re.compile(r'^### ([КВМ])(\d+)\.', re.M)
-TYPE = re.compile(r'^### ([КВМ])\d+\..*?\n- Тип:\s*`?([^`\n]+?)`?\s*$', re.M)
+TYPE = re.compile(r'^### ([КВМ])\d+\..*?\n\s*- Тип:\s*`?([^`\n]+?)`?[ \t]*$', re.M)
 KINDS = {'К': 'critical', 'В': 'major', 'М': 'minor'}
 SCORES = {
     'story': ('plot', 'twists', 'branches'),
