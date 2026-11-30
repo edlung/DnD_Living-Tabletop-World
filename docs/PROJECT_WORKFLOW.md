@@ -2,7 +2,19 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
-## Current request — the offline table, 2026-11-29
+## Current request — campaign critics, 2026-11-30
+
+- Owner, in one working session: «задача - запустить критиков для анализа сюжетов, сюжетный
+  поворотов, описаний, диалогов, развилок всех кампаний проекта.»
+  (`reviews/OWNER_CAMPAIGN_CRITICS_2026-11-30.json`). Scope `work-orders/CAMPAIGN_CRITICS_2026-11-30.md`:
+  analysis only, no campaign text changes; fixes are a separate request.
+- All 55 campaigns (the 53 library books and the two built-in adventures), two independent critics
+  each — «Сюжет» (plot, twists, branches) and «Проза» (descriptions, dialogue, language) — then a
+  critic over the whole library. Brief and reports: `reviews/campaign-critics-2026-11-30/`;
+  summary `reports/CAMPAIGN_CRITICS_2026-11-30.md`.
+- Status 2026-11-30: brief written, pilot on two campaigns running.
+
+## Request — the offline table, 2026-11-29
 
 - Owner, in one working session: «Цель проекта меняется. Убираем все элементы, которые относятся
   онлайн режиму. Оставляем только оффлайн возможность игры.» — the project becomes the DM's book

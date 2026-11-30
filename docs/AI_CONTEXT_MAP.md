@@ -20,6 +20,7 @@ task needs.
 | The demo the client grew from | `docs/design/offline-table/` at `194ca2ae` (removed in Stage 1270 with the online client it read from) |
 | The book's look per campaign | ADR 0075 §1, `docs/design/ravenford-art-bible.md`; the owner's rule: all art by the OpenAI image model |
 | Campaign texts and their audit | `docs/CAMPAIGN_TEXT_STANDARD.md`, `scripts/campaign-text/` (`pnpm run campaigns:text`) |
+| What critics found in the campaigns (plot, twists, branches, descriptions, dialogue; 2026-11-30) | `reports/CAMPAIGN_CRITICS_2026-11-30.md`, then one campaign's `reviews/campaign-critics-2026-11-30/<id>/story.md` and `prose.md` (`reviews/campaign-critics-2026-11-30/AGENTS.md`) |
 
 ## Code and tooling
 

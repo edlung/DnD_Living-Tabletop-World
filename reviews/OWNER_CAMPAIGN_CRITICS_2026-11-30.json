@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-30",
+  "source": "The owner's words typed in one working session on 2026-11-30 (a cloud session). This record is written by the same session: it saw every word below typed.",
+  "words": "задача - запустить критиков для анализа сюжетов, сюжетный поворотов, описаний, диалогов, развилок всех кампаний проекта.",
+  "readAsTheSessionUnderstoodIt": {
+    "what": "Independent critics read every campaign of the project and analyse its plots, plot twists, descriptions, dialogue and branches. The result is their reports; no campaign text changes.",
+    "campaigns": "All 55: the 53 library books (fixtures/campaign-library/index.json, their sources under campaigns/) and the two built-in adventures (fixtures/ravenford-ru, fixtures/hollowmere-ru).",
+    "critics": "As in the campaign reworks of 2026-11-14 and 2026-11-16, critics are independent agents launched by the session, of the session's own model, with no model or effort pinned. Two a campaign with separate lenses: «Сюжет» (plot, twists, branches) and «Проза» (descriptions, dialogue and the Russian they are written in); then one critic over the whole library for what repeats from campaign to campaign.",
+    "notAsked": "Rewriting a campaign, rebuilding books or packs, merging, deployment."
+  },
+  "decidedByTheSession": [
+    "Two critics a campaign rather than one, so that the story and the prose each get a whole reading.",
+    "A pilot on two campaigns before the rest, to test the brief.",
+    "Reports in Russian, each finding with the address of the text it is about, so that a later rewrite can act on it."
+  ],
+  "output": {
+    "brief": "reviews/campaign-critics-2026-11-30/BRIEF.md",
+    "reports": "reviews/campaign-critics-2026-11-30/<id>/story.md and prose.md",
+    "library": "reviews/campaign-critics-2026-11-30/LIBRARY.md",
+    "summary": "reports/CAMPAIGN_CRITICS_2026-11-30.md"
+  }
+}
