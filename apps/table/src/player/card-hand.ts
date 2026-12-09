@@ -44,6 +44,8 @@ export function bindHand(host: HandHost): {
   readonly twice: () => void;
   /** The DM pressed «Понятно» on this card's call for a pause (playtest finding 4). */
   readonly seen: () => void;
+  /** The DM ended the evening (playtest finding 14). */
+  readonly over: () => void;
   readonly stop: () => void;
 } {
   const { root, campaign, hero } = host;
@@ -191,6 +193,12 @@ export function bindHand(host: HandHost): {
       const waiting = root.querySelector<HTMLElement>('.sheet-slot [data-pause-answer]');
       if (waiting) waiting.textContent = words;
       say(words, [['ok', 'Понятно']]);
+    },
+    over: () => {
+      say(
+        'Вечер окончен — спасибо за игру! Герой, его вещи и записи сохранены на этом телефоне: в следующий раз откройте ту же карточку.',
+        [['ok', 'Понятно']],
+      );
     },
     stop: () => {
       root.removeEventListener('click', onClick);

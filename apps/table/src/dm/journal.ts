@@ -8,9 +8,11 @@ import { store } from '../html.ts';
  * oldest dropped first. The DM's secret rolls and the book's text are never written here.
  *
  * An evening is at the table; reading is not (offline Stage 1530, ADR 0093). An evening begins
- * with «Начать вечер» or with something only a table does — a picture on the TV, a roll on the
- * table, a fight — and goes on until «Закончить вечер» or a pause of six hours. A scene opened or a
- * note written while no evening goes on is not logged: the DM is reading ahead.
+ * with «Начать вечер» or with something only a table does — a picture on the TV, a fight — and
+ * goes on until «Закончить вечер» or a pause of six hours. A scene opened or a note written while
+ * no evening goes on is not logged: the DM is reading ahead. A roll does not begin an evening
+ * (playtest 2026-12-09, finding 23): the first thing a player does with a new card is try its
+ * dice, and that started the journal and the clock before «Вечер первый».
  */
 export type JournalKind = 'scene' | 'tv' | 'roll' | 'fight' | 'note' | 'end';
 
@@ -22,6 +24,12 @@ export interface JournalLine {
   /** The spread a scene line opens (`leafKey`) and its chapter, for the pace. */
   readonly leaf?: string;
   readonly chapter?: number;
+  /**
+   * What of this line the table may hear again in «Итог вечера» (`told.ts`): a twenty on the die,
+   * a hero back on their feet, a clue found, how it ended. In words for the table, with no number
+   * of a roll and nothing the book says to the DM alone.
+   */
+  readonly bright?: string;
 }
 
 export const MAX = 800;
@@ -30,7 +38,7 @@ const SAME_WITHIN_MS = 2 * 60 * 1000;
 /** What only a table does begins an evening by itself; a scene or a note does not. */
 const BEGINS: Readonly<Record<JournalKind, boolean>> = {
   tv: true,
-  roll: true,
+  roll: false,
   fight: true,
   scene: false,
   note: false,
@@ -64,6 +72,7 @@ export function addLine(lines: readonly JournalLine[], line: JournalLine): Journ
 interface Where {
   readonly leaf?: string;
   readonly chapter?: number;
+  readonly bright?: string;
 }
 
 /** The story's spread open while no evening goes on: the evening's first line once it begins. */

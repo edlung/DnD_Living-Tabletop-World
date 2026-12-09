@@ -3,6 +3,7 @@ import { h, icon, type Html } from '../html.ts';
 import { evening, plural } from '../words.ts';
 import type { Leaf } from './leaves.ts';
 import { marksOf, toggleFound, togglePlayed, type PathRow } from './path.ts';
+import { outcomeAction } from './outcome.ts';
 
 /**
  * The path on the contents page (offline Stage 1420, ADR 0086): each evening of the book with its
@@ -73,5 +74,5 @@ export function pathAction(campaign: Campaign, act: string, target: HTMLElement)
     toggleFound(campaign, target.dataset['key'] ?? '');
     return true;
   }
-  return false;
+  return outcomeAction(campaign, act, target);
 }

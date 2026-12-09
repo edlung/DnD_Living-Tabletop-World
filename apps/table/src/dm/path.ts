@@ -56,7 +56,10 @@ export function toggleFound(campaign: Campaign, clue: string): boolean {
   const on = !list.includes(clue);
   store.set(foundKey(campaign), on ? [...list, clue] : list.filter((k) => k !== clue));
   const name = campaign.clues.find((c) => c.key === clue)?.name;
-  if (on && name) write(campaign, 'note', `Стол нашёл улику: ${name}`);
+  if (name)
+    write(campaign, 'note', on ? `Стол нашёл улику: ${name}` : `Отметка снята: улика «${name}»`, {
+      bright: `${on ? '' : '-'}clue:${name}`,
+    });
   return on;
 }
 

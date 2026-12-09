@@ -70,5 +70,5 @@ export function summary(state: FightState): Summary {
 /** The last cell of a line: down, or fell and stood up. */
 export function fate(line: SummaryLine, hero: boolean): string {
   if (line.down) return hero ? 'без сознания' : 'пал';
-  return line.fell ? 'падал и встал' : '';
+  return line.fell ? 'снова на ногах' : '';
 }

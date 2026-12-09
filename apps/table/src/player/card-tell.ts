@@ -91,6 +91,9 @@ export function bindTell(host: HandHost): {
       } else if (word.kind === 'paused') {
         // The DM answered a call for a pause: only the card that asked says so (finding 4).
         if (pauseSeen(host.campaign)) hand.seen();
+      } else if (word.kind === 'evening') {
+        // «Закончить вечер» in the DM's book (playtest 2026-12-09, finding 14).
+        if (word.body['over'] === true) hand.over();
       } else if (word.kind === 'twice') hand.twice();
     },
     stop: () => {

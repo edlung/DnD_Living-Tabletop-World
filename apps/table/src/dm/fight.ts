@@ -264,10 +264,16 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       save(campaign, { ...found, state: risen, ended: true }, false);
       const after = summary(risen);
       const fallen = after.fallen.length ? `, пали: ${after.fallen.join(', ')}` : '';
+      // A hero who was at 0 and is up again: a moment for «Итог вечера» (finding 13).
+      const heroes = new Set(risen.fighters.filter((f) => f.kind === 'hero').map((f) => f.id));
+      const stood = after.lines.filter((l) => heroes.has(l.id) && l.fell && !l.down);
       writeJournal(
         campaign,
         'fight',
         `Бой «${encounter.title}» окончен: раундов ${String(after.rounds)}${fallen}`,
+        stood.length
+          ? { bright: `${stood.map((l) => l.name).join(', ')} — с 0 хитов снова на ногах` }
+          : {},
       );
       show(campaign.id, { kind: 'scene', place: encounter.location });
       ui.mode = { kind: 'idle' };

@@ -66,10 +66,15 @@ describe('an evening is at the table; reading is not (offline Stage 1530)', () =
       { at: day + 9 * M, kind: 'fight', text: 'Бой «Смотрители причала» начат' },
     ]);
     expect(journalOf(other)).toEqual([]);
-    // A roll on the table and a picture on the TV begin an evening too.
-    expect(write(other, 'roll', 'Финн: Атлетика — 17', {}, day + 10 * M)).toBe(true);
+    // A roll does not begin an evening — a player trying a new card's dice is not the table
+    // playing (playtest 2026-12-09, finding 23); a picture on the TV does.
+    expect(write(other, 'roll', 'Финн: Атлетика — 17', {}, day + 10 * M)).toBe(false);
+    expect(journalOf(other)).toEqual([]);
+    expect(write(other, 'tv', 'На ТВ: Гавань', {}, day + 11 * M)).toBe(true);
+    expect(write(other, 'roll', 'Финн: Атлетика — 17', {}, day + 12 * M)).toBe(true);
     expect(journalOf(other).map((line) => line.text)).toEqual([
       'Чужая сцена',
+      'На ТВ: Гавань',
       'Финн: Атлетика — 17',
     ]);
   });
@@ -82,7 +87,7 @@ describe('an evening is at the table; reading is not (offline Stage 1530)', () =
     expect(write(book, 'scene', 'Вечер второй', scene(0), day + 2 * H + 5 * M)).toBe(false);
     // The evening just ended is «в прошлый раз» at once, and a new one is another evening.
     expect(lastEvening(journalOf(book), day + 2 * H + 6 * M)?.minutes).toBe(120);
-    write(book, 'roll', 'к20 — 4', {}, day + 3 * H);
+    write(book, 'fight', 'Бой «Смотрители причала» начат', {}, day + 3 * H);
     const all = evenings(journalOf(book));
     expect(all.map((evening) => evening.length)).toEqual([2, 2]);
     expect(all[1]?.[0]).toMatchObject({ kind: 'scene', text: 'Вечер второй' });

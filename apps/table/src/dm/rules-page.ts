@@ -1,6 +1,6 @@
 import { h, type Html } from '../html.ts';
 import type { SpreadView } from './leaves.ts';
-import { restButton } from './hand-ui.ts';
+import { restButton } from './cards.ts';
 
 /**
  * «Как вести игру» (offline Stage 1480): the reference's second spread, for a DM who runs a game

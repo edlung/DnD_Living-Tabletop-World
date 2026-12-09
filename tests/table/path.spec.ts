@@ -19,7 +19,10 @@ test('the contents page shows the path and follows the DM’s marks', async ({ p
   await page.getByRole('button', { name: 'Начать вечер' }).click();
   for (let i = 0; i < 12 && !(await page.locator('.close-evening').isVisible()); i += 1)
     await page.keyboard.press('ArrowRight');
+  // The single steps of «Закончить вечер» stay under «По отдельности» (playtest finding 14).
+  await page.locator('.close-evening .close-apart summary').click();
   await page.getByRole('button', { name: 'Заложить ленту' }).click();
+  await page.locator('.close-evening .close-apart summary').click();
   await page.locator('.played-mark').click();
   await expect(page.locator('.played-mark')).toHaveAttribute('aria-pressed', 'true');
   await page.locator('.bookmark[data-part="clues"]').click();

@@ -3,6 +3,7 @@ import { h, icon, raw, type Html } from '../html.ts';
 import { chosenLevel } from '../party.ts';
 import { ABILITY, SKILLS } from '../words.ts';
 import { dmText } from './cards.ts';
+import { rewardList } from './reward.ts';
 
 /**
  * What a pack says of an evening and the book did not show before offline Stage 1520: the
@@ -99,11 +100,13 @@ export function puzzleCard(chapter: Chapter): Html {
   </section>`;
 }
 
-/** On the evening's ending: what the table gains, and when a rest fits. */
-export function gainsAndRest(chapter: Chapter): Html {
-  const reward = chapter.reward ?? [];
-  return h`${reward.length ? h`<section class="evening-reward"><h3>Что стол получает</h3><ul class="ticks">${reward.map((line) => h`<li>${line}</li>`)}</ul></section>` : ''}
-    ${chapter.rest ? h`<section class="evening-rest"><h3>Отдых</h3>${dmText(chapter.rest)}</section>` : ''}`;
+/**
+ * On the evening's ending: what the table gains, each line with «Выдать столу», and when a rest
+ * fits — with «Объявить отдых» where the book speaks of it (playtest 2026-12-09, findings 15, 16).
+ */
+export function gainsAndRest(chapter: Chapter, far: boolean, rest: Html): Html {
+  return h`${rewardList(chapter, far)}
+    ${chapter.rest ? h`<section class="evening-rest"><h3>Отдых</h3>${dmText(chapter.rest)}<div class="cast-row">${rest}</div></section>` : ''}`;
 }
 
 /**

@@ -149,3 +149,7 @@ export function personCard(person: Person, closable: boolean): Html {
 }
 
 export const minutes = (n: number | undefined): string => (n ? `${String(n)} мин` : '');
+
+/** «Объявить отдых», for the pages that speak of rest; the press is `hand-ui.ts`'s. */
+export const restButton = (): Html =>
+  h`<button type="button" class="cast is-wide is-quiet rest-all" data-act="rest-all">${icon('moon')}<span>Объявить отдых</span></button>`;

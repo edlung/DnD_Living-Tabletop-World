@@ -1,6 +1,6 @@
 import type { Campaign, Step } from '../data.ts';
 import { h, icon, raw, store, type Html } from '../html.ts';
-import { castButton, dmText } from './cards.ts';
+import { castButton, dmText, restButton } from './cards.ts';
 import { marksOf } from './path.ts';
 
 /**
@@ -86,10 +86,18 @@ function clueStep(campaign: Campaign, step: Step): Html {
     </div>`;
 }
 
+/**
+ * «Объявить отдых» under a step that offers one (playtest 2026-12-09, finding 16: the press stood
+ * only on the evening's ending, three spreads from the scene that spoke of the rest).
+ */
+const RESTS = /(коротк\S*|продолжительн\S*|долг\S*)\s+отдых|кост\S*\s+хитов/i;
+const restOffer = (text: string): Html =>
+  RESTS.test(text) ? h`<div class="cast-row step-rest">${restButton()}</div>` : raw('');
+
 function endStep(step: Step, next: string | undefined): Html {
   return h`
     ${step.bridge ? aloud(step.bridge, 'Переход — вслух') : ''}
-    ${step.text ? dmText(step.text) : ''}
+    ${step.text ? h`${dmText(step.text)}${restOffer(step.text)}` : ''}
     ${next ? h`<button type="button" class="cast is-wide is-quiet step-next" data-act="step-next">${icon('next')}<span>Дальше: ${next}</span></button>` : ''}`;
 }
 
@@ -103,7 +111,7 @@ function body(campaign: Campaign, step: Step, next: string | undefined): Html {
     case 'end':
       return endStep(step, next);
     default:
-      return step.text ? dmText(step.text) : raw('');
+      return step.text ? h`${dmText(step.text)}${restOffer(step.text)}` : raw('');
   }
 }
 

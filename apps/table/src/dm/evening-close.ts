@@ -1,0 +1,102 @@
+import type { Campaign } from '../data.ts';
+import { h, icon, type Html } from '../html.ts';
+import { show } from '../link.ts';
+import { newId } from '../remote/hand.ts';
+import { relayAvailable, sendTell } from '../remote/relay.ts';
+import { tableRoom } from '../remote/room.ts';
+import { evening } from '../words.ts';
+import { castButton } from './cards.ts';
+import { endEvening, eveningOn, evenings, journalOf } from './journal.ts';
+import type { Leaf } from './leaves.ts';
+import { marksOf, togglePlayed } from './path.ts';
+import { playedButton } from './path-ui.ts';
+import { keepPlace, placeOf } from './place.ts';
+import { toldStory, toldTonight } from './told.ts';
+
+/**
+ * The end of an evening as one press (playtest 2026-12-09, finding 14: the last spread had seven
+ * like buttons, the summary for the TV went away with the evening, and the phones never heard it
+ * was over). «Закончить вечер» on an evening's last spread lays the ribbon there, marks the
+ * evening played, stops the journal and the clock, puts «Итог вечера» on the TV and tells the
+ * cards. The spread then says what was done and keeps the summary; the single steps stay under
+ * «По отдельности» for a DM who wants one of them alone.
+ */
+const endingOf = (leaves: readonly Leaf[], chapter: number): number =>
+  leaves.findIndex((leaf) => leaf.kind === 'ending' && leaf.chapter === chapter);
+
+/**
+ * «Закончить вечер»; true when an evening went on and is over now. `at` is the spread it was
+ * pressed on — from the journal's slip there is none, and only the journal and the phones follow.
+ */
+export function closeEvening(
+  campaign: Campaign,
+  leaves: readonly Leaf[],
+  at: { readonly leaf: Leaf; readonly index: number } | null,
+): boolean {
+  if (!eveningOn(journalOf(campaign))) return false;
+  const ending = at?.leaf.kind === 'ending' ? at.leaf.chapter : null;
+  // Marked while the evening still goes on, so the journal says it.
+  if (ending !== null && !marksOf(campaign).played.includes(ending)) togglePlayed(campaign, ending);
+  if (ending !== null && at) {
+    keepPlace(campaign, leaves, 'ribbon', at.index);
+    const told = toldTonight(campaign, evenings(journalOf(campaign)).at(-1) ?? []);
+    show(campaign.id, told.lines.length ? told : { kind: 'cover' });
+  }
+  endEvening(campaign);
+  if (relayAvailable())
+    void sendTell(tableRoom(campaign.id), {
+      v: 1,
+      campaign: campaign.id,
+      kind: 'evening',
+      to: null,
+      body: { id: newId(), over: true },
+    });
+  return true;
+}
+
+/** «Закрыть вечер» on an evening's last spread: the one press, or what it did. */
+export function closeSection(campaign: Campaign, n: number, leaves: readonly Leaf[]): Html {
+  const lines = journalOf(campaign);
+  const last = evenings(lines).at(-1) ?? [];
+  const on = eveningOn(lines);
+  // The evening that was played to this spread, going on or over: its summary stays to be shown.
+  const here = last.some((line) => line.kind === 'scene' && line.chapter === n);
+  const ended = here && !on && last.at(-1)?.kind === 'end';
+  const next = leaves.findIndex((leaf) => leaf.kind === 'chapter' && leaf.chapter === n + 1);
+  const tonight = here ? toldTonight(campaign, last) : null;
+  const story = next < 0 && lines.length ? toldStory(campaign, lines) : null;
+  const ribbonHere = placeOf(campaign, leaves, 'ribbon') === endingOf(leaves, n);
+  const played = marksOf(campaign).played.includes(n);
+  const far = relayAvailable();
+  const casts = h`${tonight?.lines.length ? castButton(tonight, 'Итог вечера на ТВ', 'is-wide') : ''}
+    ${story?.lines.length ? castButton(story, 'Конец истории на ТВ', 'is-wide') : ''}
+    ${castButton({ kind: 'cover' }, 'Заставка на ТВ', 'is-wide')}`;
+  const apart = h`<button type="button" class="cast is-wide is-quiet" data-act="ribbon">${icon('ribbon')}<span>Заложить ленту</span></button>${playedButton(campaign, n)}`;
+  const onward =
+    next >= 0
+      ? h`<button type="button" class="primary" data-act="go" data-to="${next}">${icon('book')}<span>${evening(n + 1)}</span></button>`
+      : '';
+  if (on)
+    return h`<section class="close-evening" data-state="on"><h3>Закрыть вечер</h3>
+      <p>Спросите у стола, что запомнилось, и нажмите один раз: лента ляжет на эту страницу, вечер будет отмечен сыгранным, журнал и часы остановятся, на телевизор выйдет итог${far ? ', а карточки игроков скажут «Вечер окончен»' : ''}.</p>
+      <button type="button" class="primary close-press" data-act="evening-end">${icon('check')}<span>Закончить вечер</span></button>
+      <details class="dm-note close-apart"><summary>По отдельности</summary><div class="cast-row">${casts}${apart}</div></details>
+    </section>`;
+  if (ended)
+    return h`<section class="close-evening" data-state="ended"><h3>Вечер закончен</h3>
+      <ul class="ticks close-done">
+        <li>Журнал и часы остановлены: дальше книгу можно читать заранее.</li>
+        ${ribbonHere ? h`<li>Лента заложена здесь: в следующий раз книга откроется на этой странице.</li>` : ''}
+        ${played ? h`<li>${evening(n)} отмечен сыгранным.</li>` : ''}
+        ${far ? h`<li>Карточкам игроков, что были на связи, сказано: «Вечер окончен».</li>` : ''}
+      </ul>
+      <div class="cast-row">${casts}</div>
+      ${onward}
+      <details class="dm-note close-apart"><summary>Поправить ленту или отметку</summary><div class="cast-row">${apart}</div></details>
+    </section>`;
+  return h`<section class="close-evening" data-state="idle"><h3>Закрыть вечер</h3>
+    <p class="muted">Вечер не идёт: журнал и часы стоят. Ленту и отметку «сыгран» можно поставить и так.</p>
+    <div class="cast-row">${casts}${apart}</div>
+    ${onward}
+  </section>`;
+}
