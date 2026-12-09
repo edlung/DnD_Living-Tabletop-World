@@ -1,9 +1,10 @@
 # 0112. What the playtest's second part changed in what the book, the cards and the TV say
 
-- Status: **Proposed** 2026-12-09. The owner's words were «дальше по плану»
-  (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`); the session read them as findings 12–28 of
-  `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`, each as the report proposed. The readings below
-  are the session's and the owner's to overrule.
+- Status: **Accepted** 2026-12-09 by the owner's «Да, сливай» after the report that listed these
+  readings (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). His first words were «дальше по
+  плану»; the session read them as findings 12–28 of
+  `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`, each as the report proposed. He merged without a
+  remark on the readings below; they stay his to overrule.
 - Amends: ADR 0093 (what begins an evening), ADR 0095 (a new kind of the book's word), ADR 0099
   (what the table is told of its evenings), ADR 0111.
 - Context: most of findings 12–28 are fixes inside one screen. Six change what the devices say to

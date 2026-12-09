@@ -4,7 +4,8 @@ Owner record `reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json` («дальше п
 session as section B of the playtest's report); findings in
 `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
 `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; decisions in ADR 0112 (proposed). Four pull
-requests stacked from main 097db17a: 232, 233, 234, 235. Nothing is merged or deployed.
+requests stacked from main 097db17a: 232, 233, 234, 235 — merged 2026-12-09 on the owner's «Да,
+сливай» (main MAINSHA). Nothing is deployed.
 
 ## What changed
 
