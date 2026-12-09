@@ -11,10 +11,19 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
   25), 233 `claude/playtest-b-evening` (13–17, 23), 234 `claude/playtest-b-screens` (18, 21, 24,
   26), 235 `claude/playtest-b-shelf` (20, 22, 27, 28) — all green on CI and **merged 2026-12-09**
   on the owner's «Да, сливай» (main 81e4a8c9), in order, each pointed at main before its merge.
-  **Not deployed**: the site stays on static release `f3b12c8e`. Completion report
+  The record, pull request 236, merged on «Да, сливай 236» (main 21c57d4e). Completion report
   `reports/PLAYTEST_FIXES_B_2026-12-09.md` with what was checked, what CI found before the merge,
   the session's own choices and what waits for the owner (the books' word «ведущий», the steps'
-  «на странице стола»). Deployment is the owner's.
+  «на странице стола»).
+- Deployed 2026-12-09 on the owner's «Да» to «Выкладывать main на сайт?»: the client and all 55
+  books built from main 21c57d4e (`pnpm run table:library`), static release `21c57d4e` on the site
+  (the previous one, `f3b12c8e`, kept beside it); the relay was not touched (no change in
+  `apps/relay` since that release). Checked on the site in a clean Chromium and iPad WebKit with
+  `LTW_TABLE_BASE_URL` set to the site: the four `tests/table/playtest-b-*.spec.ts` journeys, 26
+  of 26 — the fight's damage to a phone over the site's own relay among them — and the five
+  journeys of findings 1–11, 26 of 26. Hosted CI on main 21c57d4e was still running at the
+  switch; its tree is the one pull request 235 passed, plus documents. Not checked: a real tablet,
+  phone or TV. A browser that opened the site before needs a second open for the new build.
 
 ## Request — playtest fixes, 2026-12-09
 

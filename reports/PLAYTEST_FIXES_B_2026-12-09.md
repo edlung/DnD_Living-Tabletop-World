@@ -5,7 +5,8 @@ session as section B of the playtest's report); findings in
 `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
 `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; decisions in ADR 0112 (proposed). Four pull
 requests stacked from main 097db17a: 232, 233, 234, 235 — merged 2026-12-09 on the owner's «Да,
-сливай» (main 81e4a8c9). Nothing is deployed.
+сливай» (main 81e4a8c9) and deployed the same day on his «Да» as static release 21c57d4e (the
+journeys of findings 1–28 pass against the site, 52 of 52 in Chromium and iPad WebKit).
 
 ## What changed
 
