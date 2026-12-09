@@ -62,9 +62,24 @@ export function closeSection(campaign: Campaign, n: number, leaves: readonly Lea
   // The evening that was played to this spread, going on or over: its summary stays to be shown.
   const here = last.some((line) => line.kind === 'scene' && line.chapter === n);
   const ended = here && !on && last.at(-1)?.kind === 'end';
-  const next = leaves.findIndex((leaf) => leaf.kind === 'chapter' && leaf.chapter === n + 1);
+  const chapters = campaign.chapters;
+  const at = chapters.findIndex((c) => c.number === n);
+  const current = chapters[at];
+  const playedChapters = marksOf(campaign).played;
+  const later = chapters.slice(at + 1);
+  const available = (c: Campaign['chapters'][number]) => !playedChapters.includes(c.number);
+  const nextChapter =
+    (current?.freeOrder
+      ? [...later, ...chapters.slice(0, at)].find(
+          (c) => c.freeOrder === current.freeOrder && available(c),
+        )
+      : undefined) ?? later.find(available);
+  const next = leaves.findIndex(
+    (leaf) => leaf.kind === 'chapter' && leaf.chapter === nextChapter?.number,
+  );
+  const revisit = later[0] && !available(later[0]) ? later[0] : null;
   const tonight = here ? toldTonight(campaign, last) : null;
-  const story = next < 0 && lines.length ? toldStory(campaign, lines) : null;
+  const story = at === chapters.length - 1 && lines.length ? toldStory(campaign, lines) : null;
   const ribbonHere = placeOf(campaign, leaves, 'ribbon') === endingOf(leaves, n);
   const played = marksOf(campaign).played.includes(n);
   const far = relayAvailable();
@@ -72,10 +87,8 @@ export function closeSection(campaign: Campaign, n: number, leaves: readonly Lea
     ${story?.lines.length ? castButton(story, 'Конец истории на ТВ', 'is-wide') : ''}
     ${castButton({ kind: 'cover' }, 'Заставка на ТВ', 'is-wide')}`;
   const apart = h`<button type="button" class="cast is-wide is-quiet" data-act="ribbon">${icon('ribbon')}<span>Заложить ленту</span></button>${playedButton(campaign, n)}`;
-  const onward =
-    next >= 0
-      ? h`<button type="button" class="primary" data-act="go" data-to="${next}">${icon('book')}<span>${evening(n + 1)}</span></button>`
-      : '';
+  const onward = h`${nextChapter && next >= 0 ? h`<button type="button" class="primary" data-act="go" data-to="${next}">${icon('book')}<span>${evening(nextChapter.number)} · ${nextChapter.title}</span></button>` : ''}
+      ${revisit ? h`<button type="button" class="cast is-quiet" data-act="go" data-to="${leaves.findIndex((l) => l.kind === 'chapter' && l.chapter === revisit.number)}">Вернуться · ${evening(revisit.number)} · ${revisit.title}</button>` : ''}`;
   if (on)
     return h`<section class="close-evening" data-state="on"><h3>Закрыть вечер</h3>
       <p>Спросите у стола, что запомнилось, и нажмите один раз: лента ляжет на эту страницу, вечер будет отмечен сыгранным, журнал и часы остановятся, на телевизор выйдет итог${far ? ', а карточки игроков скажут «Вечер окончен»' : ''}.</p>

@@ -33,7 +33,7 @@ export function ranger(at: number, sheet: Sheet): Feature[] {
         ]),
         recharge: 'long',
       },
-      action: { label: 'Метка охотника', formula: `1${mark}` },
+      action: { combat: true, label: 'Метка охотника', formula: `1${mark}` },
     },
   ];
   if (at >= 6)
@@ -78,7 +78,7 @@ export function hunter(at: number): Feature[] {
       id: 'hunters-prey',
       name: 'Добыча охотника: убийца колоссов',
       text: `Раз в ход, попав оружием по существу, у которого не все хиты: ещё 1к8 урона.${at >= 11 ? ' А раз в ход урон «Метки охотника» достаётся и другому существу в 30 футах от цели.' : ''}`,
-      action: { label: 'Убийца колоссов', formula: '1к8' },
+      action: { combat: true, label: 'Убийца колоссов', formula: '1к8' },
     },
   ];
   if (at >= 7)

@@ -42,6 +42,7 @@ export function summary(state: FightState): Summary {
       if (line.by) add(dealt, line.by, line.amount);
       if (line.to) add(line.declared ? said : taken, line.to, line.amount);
     }
+    if (line.accepted !== undefined && line.to) add(lost, line.to, line.accepted);
     if (line.lost !== undefined && line.to) add(lost, line.to, line.lost);
     if (line.fell) fell.add(line.fell);
   }

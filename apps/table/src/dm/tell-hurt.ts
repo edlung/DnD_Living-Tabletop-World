@@ -19,7 +19,7 @@ export function tellHurt(campaign: Campaign, before: FightState | null, after: F
       kind: 'hurt',
       to: hurt.hero,
       body: {
-        id: newId(),
+        id: hurt.id ?? newId(),
         amount: Math.min(HURT_MAX, hurt.amount),
         ...(hurt.by ? { by: hurt.by.slice(0, HURT_BY_MAX) } : {}),
       },

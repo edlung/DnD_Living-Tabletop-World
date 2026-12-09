@@ -36,6 +36,7 @@ export interface Feature {
     readonly label: string;
     readonly formula: string;
     readonly heals?: boolean;
+    readonly combat?: true;
     readonly spends?: string;
   };
 }
@@ -133,7 +134,7 @@ function rogue(at: number, sheet: Sheet): Feature[] {
       id: 'sneak-attack',
       name: 'Скрытая атака',
       text: `Раз в ход: +${String(dice)}к6 урона при попадании фехтовальным или дальнобойным оружием, если у вас преимущество или рядом с целью ваш союзник, а помехи нет.`,
-      action: { label: 'Скрытая атака', formula: `${String(dice)}к6` },
+      action: { label: 'Скрытая атака', combat: true, formula: `${String(dice)}к6` },
     },
   ];
   if (at >= 2)
@@ -227,6 +228,7 @@ function cleric(at: number, sheet: Sheet): Feature[] {
       text: `Действие «Магия»: существо в 30 футах восстанавливает ${plus(`${String(spark)}к8`, wis)} хитов или получает столько урона излучением либо некротической энергией (спасбросок Телосложения, Сл ${String(dc)}: успех — половина).`,
       action: {
         label: 'Божественная искра',
+        combat: true,
         formula: plus(`${String(spark)}к8`, wis),
         spends: 'channel-divinity',
       },
@@ -239,6 +241,7 @@ function cleric(at: number, sheet: Sheet): Feature[] {
         ? {
             action: {
               label: 'Испепеление нежити',
+              combat: true as const,
               formula: `${String(sear)}к8`,
               spends: 'channel-divinity',
             },

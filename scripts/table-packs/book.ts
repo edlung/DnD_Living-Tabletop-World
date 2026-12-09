@@ -15,6 +15,8 @@ import { OWN_ARMOR, OWN_SHIELD, SPELL_ART, WEAPON_ART } from './kit-art.ts';
 import { Pictures, type Picture } from './pictures.ts';
 import { balanced, type HeroLike } from '../../apps/table/src/fight/balance.ts';
 import { withLevels } from './level-plan.ts';
+import { lighthouseChapter } from '../../apps/table/src/packs/lighthouse-choices.ts';
+import type { Chapter } from '../../apps/table/src/data.ts';
 import { firstPlace } from './places.ts';
 
 /**
@@ -393,7 +395,8 @@ export async function buildBook(
       const target = pages[sceneOfFight(pages, enc, chapter.number as number).scene];
       if (target) (target.encounters ??= []).push(key);
     }
-    return { ...chapter, pages };
+    const filled = { ...chapter, pages };
+    return id === 'lighthouse' ? lighthouseChapter(filled as Chapter) : filled;
   });
   // The level each evening is played at (offline Stage 1650): the book's own plan, or one made.
   const leveled = withLevels(

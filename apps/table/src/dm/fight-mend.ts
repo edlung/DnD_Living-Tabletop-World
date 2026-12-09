@@ -32,8 +32,17 @@ export function setInitiative(state: FightState, id: string, init: number): Figh
  */
 export function stepBack(before: FightState, now: FightState): FightState {
   const current = new Map(now.fighters.map((f) => [f.id, f]));
+  const log = before.log ?? [];
+  const acknowledged = new Map(
+    (now.log ?? []).filter((l) => l.hurtId && l.accepted !== undefined).map((l) => [l.hurtId, l]),
+  );
+  const previousIds = new Set(log.map((l) => l.hurtId));
+  const phoneLines = (now.log ?? []).filter((l) =>
+    l.hurtId ? !previousIds.has(l.hurtId) : l.lost !== undefined && !log.includes(l),
+  );
   return {
     ...before,
+    log: [...log.map((l) => (l.hurtId ? (acknowledged.get(l.hurtId) ?? l) : l)), ...phoneLines],
     fighters: before.fighters.map((f): Fighter => {
       const live = current.get(f.id);
       if (f.kind !== 'hero' || f.byDm || !live || live.byDm || live.heard === undefined) return f;

@@ -134,6 +134,8 @@ export function readPost(text: string): string | null {
     v: 1,
     campaign: v['campaign'],
     who: v['who'],
+    ...(short(v['hero'], 80) ? { hero: v['hero'] } : {}),
+    ...(v['combat'] === true ? { combat: true } : {}),
     title: v['title'],
     result,
   });
@@ -172,6 +174,15 @@ export function readStatus(text: string): string | null {
   // Which device speaks (offline Stage 1590): a short random word the card made for itself, so
   // that the book can tell two phones that opened one hero. Passed when well-formed, else left out.
   const device = v['device'];
+  const receipts = v['receipts'];
+  const validReceipts =
+    Array.isArray(receipts) &&
+    receipts.length <= 32 &&
+    receipts.every((r: unknown) => {
+      if (!r || typeof r !== 'object') return false;
+      const { id, lost } = r as Record<string, unknown>;
+      return typeof id === 'string' && /^[a-z0-9]{6,16}$/.test(id) && small(lost, 999);
+    });
   return JSON.stringify({
     v: 1,
     campaign: v['campaign'],
@@ -179,6 +190,10 @@ export function readStatus(text: string): string | null {
     hp: v['hp'],
     max: v['max'],
     saves: { ok: s['ok'], fail: s['fail'] },
+    ...(validReceipts
+      ? { receipts: receipts.map(({ id, lost }: { id: string; lost: number }) => ({ id, lost })) }
+      : {}),
+    ...(small(v['sentAt'], Number.MAX_SAFE_INTEGER) ? { sentAt: v['sentAt'] } : {}),
     ...(typeof device === 'string' && /^[a-z0-9]{6,16}$/.test(device) ? { device } : {}),
   });
 }

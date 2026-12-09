@@ -40,12 +40,12 @@ function spellCard(sheet: Sheet, entry: Hero['spells'][number] | { readonly id: 
     ${
       spell.attack || spell.save || dice
         ? h`<div class="spell-rolls">
-      ${spell.attack ? h`<button type="button" class="roll-pill" data-p="roll" data-formula="1к20${signed(power.attack).replace('−', '-')}" data-label="${spell.name}: атака" data-d20="1">Атака ${signed(power.attack)}</button>` : ''}
+      ${spell.attack ? h`<button type="button" class="roll-pill" data-combat data-p="roll" data-formula="1к20${signed(power.attack).replace('−', '-')}" data-label="${spell.name}: атака" data-d20="1">Атака ${signed(power.attack)}</button>` : ''}
       ${spell.save ? h`<span class="spell-save">Спасбросок: ${ABILITY[spell.save].name} · Сл ${power.dc}</span>` : ''}
-      ${dice && spell.dice ? h`<button type="button" class="roll-pill ${spell.dice.kind === 'damage' ? 'is-damage' : ''}" data-p="roll" data-formula="${dice.replace('−', '-')}" data-label="${spell.dice.kind === 'damage' ? `${spell.name}: урон` : spell.name}">${spell.dice.kind === 'damage' ? 'Урон' : 'Лечение'} ${dice}${each}</button>` : ''}
+      ${dice && spell.dice ? h`<button type="button" ${spell.dice.kind === 'damage' ? 'data-combat' : ''} class="roll-pill ${spell.dice.kind === 'damage' ? 'is-damage' : ''}" data-p="roll" data-formula="${dice.replace('−', '-')}" data-label="${spell.dice.kind === 'damage' ? `${spell.name}: урон` : spell.name}">${spell.dice.kind === 'damage' ? 'Урон' : 'Лечение'} ${dice}${each}</button>` : ''}
       ${upcastRolls(sheet, entry.id).map(
         ([circle, roll]) =>
-          h`<button type="button" class="roll-pill is-quiet upcast" data-p="roll" data-formula="${roll.replace('−', '-')}" data-label="${spell.name}: ячейкой ${String(circle)}-го круга">Ячейкой ${String(circle)}-го: ${roll}</button>`,
+          h`<button type="button" ${spell.dice?.kind === 'damage' ? 'data-combat' : ''} class="roll-pill is-quiet upcast" data-p="roll" data-formula="${roll.replace('−', '-')}" data-label="${spell.name}: ячейкой ${String(circle)}-го круга">Ячейкой ${String(circle)}-го: ${roll}</button>`,
       )}
     </div>`
         : ''

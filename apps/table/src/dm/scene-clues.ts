@@ -32,6 +32,8 @@ export function sceneClues(campaign: Campaign, chapter: Chapter, page: Page): Cl
   const names = (p: Page, clue: Clue) => hasStems(texts.get(p) ?? '', clue.name, 4);
   return campaign.clues.filter((clue) => {
     if (!chapter.clues.includes(clue.key)) return false;
+    const atStep = (p: Page) => p.steps?.some((s) => s.clue === clue.key);
+    if (chapter.pages.some(atStep)) return !!atStep(page);
     if (names(page, clue)) return true;
     return clue.place === page.place && !chapter.pages.some((p) => names(p, clue));
   });

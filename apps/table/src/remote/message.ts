@@ -7,6 +7,8 @@ import { MAX_DICE, MAX_MODIFIER, type DieResult, type RollResult, type Sides } f
  * or 1 are counted here again from the dice, so a forged total never reaches the TV.
  */
 export interface RemoteRoll {
+  readonly hero?: string;
+  readonly combat?: true;
   readonly v: 1;
   readonly campaign: string;
   /** «Финн Меднолист · проверка» */
@@ -82,5 +84,13 @@ export function readRemoteRoll(value: unknown, campaign: string): PublicRoll | n
   const title = text(m['title'], 120);
   const result = readRollResult(m['result']);
   if (!who || !title || !result) return null;
-  return { campaign, who, title, result };
+  const hero = text(m['hero'], 80);
+  return {
+    campaign,
+    who,
+    title,
+    result,
+    ...(hero ? { hero } : {}),
+    ...(m['combat'] === true ? { combat: true } : {}),
+  };
 }

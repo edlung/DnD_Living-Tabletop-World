@@ -160,7 +160,7 @@ function attempt(
   let natural: 'twenty' | 'one' | null;
   let face = heard?.face ?? null;
   const label = block?.name ?? 'Атака';
-  if (block) {
+  if (block && !heard) {
     const result = roller(
       spec(
         `1к20${block.bonus < 0 ? '' : '+'}${String(block.bonus)}`,
@@ -204,7 +204,7 @@ function attempt(
     outcome: verdict,
     ...(champion ? { champion } : {}),
     // A hero rolled already: the reasons are said, the mode was the player's.
-    mode: block ? reasoned.mode : null,
+    mode: block && !heard ? reasoned.mode : null,
     reasons: block
       ? [
           ...(reasoned.outOfReach
@@ -310,7 +310,8 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     case 'fight-pick':
       return pick(campaign, found, id) ? 'redraw' : false;
     case 'fight-target':
-      return pick(campaign, found, id) ? 'redraw' : false;
+    case 'fight-target-anyway':
+      return pick(campaign, found, id, act === 'fight-target-anyway') ? 'redraw' : false;
     case 'fight-by':
       // The typed damage is another hero's (finding 12).
       if (mode.kind !== 'target' || mode.damage === undefined || !fighter(state, id)) return false;
@@ -431,7 +432,8 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       if (kind === 'hero' && hero) {
         state = heroJoins(state, hero, cell, roll(initiativeRoll(hero.sheet)).total);
         // No phone spoke for the hero: the book keeps the hit points (playtest finding 10).
-        if (!lastHeard(hero.key)) state = keepHeroHp(state, hero.key, hero.sheet.hitPoints.max);
+        if (!lastHeard(campaign.id, hero.key))
+          state = keepHeroHp(state, hero.key, hero.sheet.hitPoints.max);
       } else if (kind === 'foe' && foe) {
         const init = roll(initiativeRoll(foe.statBlock.initiativeBonus)).total;
         state = join(state, { kind: 'foe', foe }, cell, init);
@@ -450,14 +452,21 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
 }
 
 /** A figure pressed on the board, in the order or in a list: its slip, or the target asked for. */
-export function pick(campaign: Campaign, found: Local, id: string): boolean {
+export function pick(campaign: Campaign, found: Local, id: string, override = false): boolean {
   const mode = ui.mode;
-  if (!fighter(found.state, id)) return false;
+  const target = fighter(found.state, id);
+  if (!target) return false;
   if (mode.kind === 'area') {
     ui.mode = toggled(mode, id);
     return true;
   }
   if (mode.kind === 'target' && id !== mode.attacker) {
+    const attacker = fighter(found.state, mode.attacker);
+    if (!attacker || isDown(attacker)) {
+      ui.mode = { kind: 'idle' };
+      ui.notice = 'Герой без сознания и не атакует.';
+      return true;
+    }
     let state: FightState;
     ui.notice = null;
     if (mode.damage !== undefined) {
@@ -467,11 +476,13 @@ export function pick(campaign: Campaign, found: Local, id: string): boolean {
       ui.picked = id;
     } else {
       const encounter = encounterOf(campaign, found.state.encounter);
-      const a = fighter(found.state, mode.attacker);
-      const t = fighter(found.state, id);
-      const block = attackOf(campaign, encounter, a, mode.attack);
+      const block = attackOf(campaign, encounter, attacker, mode.attack);
       // Out of reach: said first; the DM moves the figure or presses «всё равно».
-      if (block && a && t && mode.far !== id && distanceFt(a, t) > attackRangeFt(block)) {
+      if (
+        block &&
+        !(override && mode.far === id) &&
+        distanceFt(attacker, target) > attackRangeFt(block)
+      ) {
         ui.mode = { ...mode, far: id };
         return true;
       }

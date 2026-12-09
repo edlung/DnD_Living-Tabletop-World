@@ -1,4 +1,5 @@
 import { hits } from '../words.ts';
+import type { HurtReceipt } from '../remote/status.ts';
 import type { Campaign, Encounter, Foe, Person } from '../data.ts';
 import { CONDITIONS, type Condition, type ConditionId } from '../fight/conditions.ts';
 import { concentrationDc, deathState, type DeathSaves } from '../fight/rules.ts';
@@ -424,6 +425,9 @@ export function moveFighter(
 }
 
 export interface HeroStatus {
+  readonly receipts?: readonly HurtReceipt[];
+  readonly sentAt?: number;
+  readonly device?: string;
   readonly hero: string;
   readonly hp: number;
   readonly max: number;
@@ -432,7 +436,7 @@ export interface HeroStatus {
 }
 
 /** A hero's hit points and death saves as the phone sent them; a fall or a death is told. */
-export function heroStatus(state: FightState, status: HeroStatus): FightState {
+export function heroStatus(state: FightState, status: HeroStatus, accounted = 0): FightState {
   const f = state.fighters.find((x) => x.kind === 'hero' && (x.source ?? x.id) === status.hero);
   if (!f) return state;
   const was = f.hp;
@@ -446,11 +450,11 @@ export function heroStatus(state: FightState, status: HeroStatus): FightState {
     byDm: false,
   }));
   // What the phone took off, for the summary: the DM's number is only said (finding 12).
-  if (was !== null && !f.byDm && f.heard !== undefined && status.hp < was)
+  if (was !== null && !f.byDm && f.heard !== undefined && status.hp + accounted < was)
     next = write(next, {
-      text: `${f.name}: на телефоне −${String(was - status.hp)} (${String(status.hp)}/${String(status.max)})`,
+      text: `${f.name}: на телефоне −${String(was - status.hp - accounted)} (${String(status.hp)}/${String(status.max)})`,
       to: f.id,
-      lost: was - status.hp,
+      lost: was - status.hp - accounted,
     });
   if (was !== null && was > 0 && status.hp === 0)
     next = write(next, { text: `${f.name} падает без сознания`, public: true, fell: f.id });

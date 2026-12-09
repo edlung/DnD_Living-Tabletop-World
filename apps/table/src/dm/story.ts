@@ -22,10 +22,10 @@ import { local as localFight } from './fight-store.ts';
 import { decisionFork, defeatFork, discoveryFork, refusalFork } from './forks.ts';
 import { canHand } from './hand-ui.ts';
 import { closeSection } from './evening-close.ts';
-import { consequences } from './outcome.ts';
+import { aftermath, consequences } from './outcome.ts';
 import type { Leaf, SpreadView } from './leaves.ts';
 import { marksOf, pathNow } from './path.ts';
-import { pathList } from './path-ui.ts';
+import { foundButton, pathList } from './path-ui.ts';
 import { whoPlays } from './who-ui.ts';
 import { scenePlayed, script } from './script.ts';
 import { storyPlace } from './back.ts';
@@ -209,7 +209,7 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
       })}</ol></section>
       ${people.length ? h`<section><h3>Люди вечера</h3><div class="chips">${people.map((p) => chip(p))}</div></section>` : ''}
       ${fights.length ? h`<section><h3>Бой</h3>${fights.map((f) => h`<button type="button" class="line-button" data-act="go-fight" data-key="${f.key}">${icon('sword')}<span>${f.title}</span></button>`)}</section>` : ''}
-      ${clues.length ? h`<section><h3>Улики</h3><div class="chips">${clues.map((c) => h`<button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>`)}</div></section>` : ''}
+      ${clues.length ? h`<section><h3>Улики</h3><div class="chips">${clues.map((c) => h`<span class="clue-actions" role="group" aria-label="${c.name}"><button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>${foundButton(campaign, c.key)}</span>`)}</div></section>` : ''}
       ${handouts.length ? h`<section><h3>Раздатки</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
       ${puzzleCard(chapter)}
       <details class="dm-note"><summary>Что нужно знать мастеру</summary>${dmText(chapter.dmNote)}</details>
@@ -221,6 +221,15 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
 /** A check's presses: the call on the TV by each way, the ask to a phone, the DM's own d20. */
 function checkTools(page: Page, ways: ReturnType<typeof waysOf>): Html {
   if (!page.check) return raw('');
+  const optional =
+    page.check.roll === 'optional' ||
+    /(?:при желании|по желанию).{0,40}(?:брос|d20|к20)/i.test(page.check.line);
+  if (
+    !ways.length &&
+    !optional &&
+    (page.check.roll === 'none' || /^никаких проверок(?:[\s.!]|$)/i.test(page.check.line))
+  )
+    return raw('');
   return h`${ways.length > 1 ? checkWays(page.check) : ''}
     <div class="cast-row">
       ${ways.length === 1 ? checkWays(page.check) : ''}
@@ -287,7 +296,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
         <button type="button" class="cast is-wide is-quiet" data-act="go-fight" data-key="${f.key}">${icon('book')}<span>Перейти к бою</span></button></div>
         ${defeatFork(campaign, f.key)}</section>`;
       })}
-      ${clues.length ? h`<section><h3>Улики здесь</h3><div class="chips">${clues.map((c) => h`<button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>`)}</div></section>` : ''}
+      ${clues.length ? h`<section><h3>Улики здесь</h3><div class="chips">${clues.map((c) => h`<span class="clue-actions" role="group" aria-label="${c.name}"><button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>${foundButton(campaign, c.key)}</span>`)}</div></section>` : ''}
       ${handouts.length ? h`<section><h3>Раздатка</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
     </div>`,
   };
@@ -339,7 +348,7 @@ export function endingSpread(campaign: Campaign, n: number, leaves: readonly Lea
       ${discoveryFork(campaign, n)}
       ${decisionFork(campaign, n)}
       ${chapter.guide?.length ? h`<section><h3>Если пошло иначе</h3>${chapter.guide.map((g) => h`<div class="guide"><b>${g.title}.</b> ${g.text}</div>`)}</section>` : ''}
-      ${chapter.detour ? h`<section><h3>Мелочь на обратный путь</h3><p><b>${chapter.detour.choice}</b> ${chapter.detour.result}</p></section>` : ''}
+      ${aftermath(campaign, chapter)}
       ${closeSection(campaign, n, leaves)}
       ${saveCard()}
     </div>`,

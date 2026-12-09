@@ -8,7 +8,7 @@ import type { Mode as RollMode, Outcome } from '../fight/rules.ts';
 export interface Attempt {
   readonly attacker: string;
   readonly target: string;
-  /** The attack in the figure's list (`fight-attacks.ts`), or null for a roll the player made. */
+  /** The attack in the figure's list, or null when the roll names no known weapon. */
   readonly attack: number | null;
   readonly label: string;
   readonly total: number;

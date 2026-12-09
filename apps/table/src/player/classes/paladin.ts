@@ -67,7 +67,7 @@ export function paladin(at: number, sheet: Sheet): Feature[] {
       id: 'radiant-strikes',
       name: 'Сияющие удары',
       text: 'Каждое попадание рукопашным оружием или безоружным ударом — ещё 1к8 урона излучением.',
-      action: { label: 'Сияющие удары', formula: '1к8' },
+      action: { combat: true, label: 'Сияющие удары', formula: '1к8' },
     });
   return list;
 }

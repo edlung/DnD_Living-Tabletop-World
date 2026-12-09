@@ -9,6 +9,7 @@ import { keptHere } from './fight-state.ts';
 export interface HeroHurt {
   /** The hero's key in the book. */
   readonly hero: string;
+  readonly id?: string;
   readonly amount: number;
   /** Who dealt it, by the figure's name. */
   readonly by?: string;
@@ -16,13 +17,26 @@ export interface HeroHurt {
 
 export function hurtsOf(before: FightState | null, after: FightState): HeroHurt[] {
   const known = new Set(before?.log ?? []);
+  const ids = new Set((before?.log ?? []).map((line) => line.hurtId).filter(Boolean));
   const hurts: HeroHurt[] = [];
   for (const line of after.log ?? []) {
-    if (known.has(line) || !line.to || !line.amount) continue;
+    if (
+      known.has(line) ||
+      (line.hurtId && ids.has(line.hurtId)) ||
+      !line.to ||
+      !line.amount ||
+      line.accepted !== undefined
+    )
+      continue;
     const target = after.fighters.find((f) => f.id === line.to);
     if (!target || target.kind !== 'hero' || keptHere(target)) continue;
     const by = after.fighters.find((f) => f.id === line.by)?.name;
-    hurts.push({ hero: target.source ?? target.id, amount: line.amount, ...(by ? { by } : {}) });
+    hurts.push({
+      ...(line.hurtId ? { id: line.hurtId } : {}),
+      hero: target.source ?? target.id,
+      amount: line.amount,
+      ...(by ? { by } : {}),
+    });
   }
   return hurts;
 }

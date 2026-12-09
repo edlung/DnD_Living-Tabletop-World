@@ -5,7 +5,27 @@ import type { HeroStatus } from '../dm/fight-state.ts';
  * maximum and death saving throws. The relay is not trusted: the book takes only a hero of its own
  * book and whole numbers in range, and stamps the time it heard it.
  */
+export interface HurtReceipt {
+  readonly id: string;
+  readonly lost: number;
+}
+
+function readReceipts(value: unknown): HurtReceipt[] | undefined {
+  if (!Array.isArray(value) || value.length > 32) return undefined;
+  const receipts: HurtReceipt[] = [];
+  for (const entry of value as unknown[]) {
+    if (!entry || typeof entry !== 'object') return undefined;
+    const { id, lost } = entry as Record<string, unknown>;
+    if (typeof id !== 'string' || !/^[a-z0-9]{6,16}$/.test(id) || !whole(lost, 999))
+      return undefined;
+    receipts.push({ id, lost });
+  }
+  return receipts;
+}
+
 export interface RemoteStatus {
+  readonly receipts?: readonly HurtReceipt[];
+  readonly sentAt?: number;
   readonly v: 1;
   readonly campaign: string;
   readonly hero: string;
@@ -59,5 +79,16 @@ export function readRemoteStatus(
   if (typeof saves !== 'object' || saves === null) return null;
   const { ok, fail } = saves;
   if (!whole(ok, 3) || !whole(fail, 3)) return null;
-  return { hero, hp, max, saves: { ok, fail }, at: now };
+  const receipts = readReceipts(m['receipts']);
+  const sentAt = m['sentAt'];
+  const device = readDevice(m);
+  return {
+    hero,
+    hp,
+    max,
+    saves: { ok, fail },
+    at: now,
+    ...(receipts ? { receipts } : {}),
+    ...(device && whole(sentAt, Number.MAX_SAFE_INTEGER) ? { sentAt, device } : {}),
+  };
 }

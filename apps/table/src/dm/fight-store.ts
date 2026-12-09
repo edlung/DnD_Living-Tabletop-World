@@ -1,6 +1,7 @@
 import { write } from './journal.ts';
 import { tellCards } from './tell-cards.ts';
 import { tellTurn } from './tell-turn.ts';
+import { tagDeclarations, settleReceipts } from './fight-receipts.ts';
 import { tellHurt } from './tell-hurt.ts';
 import { stepBack, whatWas } from './fight-mend.ts';
 import type { Campaign, Encounter } from '../data.ts';
@@ -111,9 +112,10 @@ export function forTv(state: FightState): FightState {
 export function save(campaign: Campaign, next: Local, cast: boolean): void {
   const key = keyOf(campaign, next.state.encounter);
   const before = fights.get(key)?.state ?? null;
+  next = { ...next, state: tagDeclarations(before, next.state) };
   fights.set(key, next);
   store.set(`fight:${key}`, next);
-  const tv = current();
+  const tv = current(campaign.id);
   const onTv =
     tv?.campaign === campaign.id &&
     tv.view.kind === 'fight' &&
@@ -137,7 +139,10 @@ export function start(campaign: Campaign, encounter: Encounter): Local {
     return found;
   }
   let state = rollInitiative(campaign, encounter);
-  for (const status of heard.values()) state = heroStatus(state, status);
+  for (const hero of campaign.heroes) {
+    const status = lastHeard(campaign.id, hero.key);
+    if (status) state = heroStatus(state, status);
+  }
   // Heroes the DM kept by hand in an earlier fight and no phone has spoken for since.
   for (const [hero, kept] of Object.entries(byDmOf(campaign))) {
     const f = state.fighters.find((x) => x.kind === 'hero' && (x.source ?? x.id) === hero);
@@ -175,15 +180,41 @@ export function reset(campaign: Campaign, encounter: Encounter): void {
  * party that has the hero. Returns whether a fight changed.
  */
 export function takeStatus(campaign: Campaign, status: HeroStatus): boolean {
-  heard.set(status.hero, status);
+  const previous = lastHeard(campaign.id, status.hero);
+  if (
+    status.sentAt &&
+    previous?.sentAt &&
+    status.device === previous.device &&
+    status.sentAt < previous.sentAt
+  )
+    return false;
+  const receipts = status.receipts ?? [];
+  const receiptKey = `hurt-seen:${campaign.id}:${status.hero}`;
+  const known = new Set(store.get<string[]>(receiptKey, []));
+  const accounted = receipts.reduce((sum, r) => sum + (known.has(r.id) ? 0 : r.lost), 0);
+  if (receipts.some((r) => !known.has(r.id))) {
+    for (const r of receipts) known.add(r.id);
+    store.set(receiptKey, [...known].slice(-64));
+  }
+  heard.set(`${campaign.id}:${status.hero}`, status);
   let changed = false;
   for (const encounter of campaign.encounters) {
     const key = keyOf(campaign, encounter.key);
     const found =
       fights.get(key) ??
       (store.get<Local | null>(`fight:${key}`, null) ? local(campaign, encounter) : null);
-    if (!found?.started || found.ended) continue;
-    const state = heroStatus(found.state, status);
+    if (!found?.started) continue;
+    const settled = settleReceipts(found.state, status.hero, receipts, !!found.ended);
+    if (found.ended) {
+      if (settled === found.state) continue;
+      // A late acknowledgement only revises its frozen summary. Other ongoing fights keep their turns.
+      const updated = { ...found, state: settled };
+      fights.set(key, updated);
+      store.set('fight:' + key, updated);
+      changed = true;
+      continue;
+    }
+    const state = heroStatus(settled, status, accounted);
     if (state === found.state) continue;
     save(campaign, { ...found, state }, false);
     changed = true;
@@ -192,7 +223,8 @@ export function takeStatus(campaign: Campaign, status: HeroStatus): boolean {
 }
 
 /** The status a hero's phone sent last, if any. */
-export const lastHeard = (hero: string): HeroStatus | undefined => heard.get(hero);
+export const lastHeard = (campaign: string, hero: string): HeroStatus | undefined =>
+  heard.get(`${campaign}:${hero}`);
 
 /**
  * The DM's steps of each fight, newest last (offline Stage 1460): what «Отменить» goes back to.

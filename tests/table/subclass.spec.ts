@@ -92,6 +92,8 @@ test('a Champion’s 19 is a critical hit on the phone and in the DM’s fight',
   // The book heard the attack and waits for its target: a foe.
   const foe = page.locator('.faces li.side-hostile .face');
   await foe.first().click();
+  await expect(page.locator('.slip-warn')).toContainText('35 фт');
+  await page.getByRole('button', { name: 'Всё равно засчитать бросок' }).click();
   const verdict = page.locator('.verdict');
   await expect(verdict).toHaveClass(/is-critical/, { timeout: 10_000 });
   await expect(verdict).toContainText('19 на к20, Чемпион');

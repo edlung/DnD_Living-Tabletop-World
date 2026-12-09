@@ -131,8 +131,8 @@ export function figureSlip(
     ${
       f.kind === 'hero'
         ? h`<section class="slip-attacks"><h4>${attacks.length ? 'Бросок настоящими кубиками' : 'Атака героя'}</h4><p class="muted small">${attacks.length ? 'Игрок бросил сам — введите число, которое он назвал.' : 'Игрок бросает на телефоне — бросок придёт сюда сам. Без сети введите число, которое он назвал.'}</p>
-          <div class="slip-row"><button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="attack">Атака: ввести число</button>
-          <button type="button" class="paper-btn is-hurt" data-act="fight-hero-damage" data-id="${f.id}">Урон: ввести число</button></div></section>`
+          <div class="slip-row"><button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="attack" ${isDown(f) ? 'disabled' : ''}>Атака: ввести число</button>
+          <button type="button" class="paper-btn is-hurt" data-act="fight-hero-damage" data-id="${f.id}" ${isDown(f) ? 'disabled' : ''}>Урон: ввести число</button></div></section>`
         : ''
     }
     ${
@@ -182,7 +182,7 @@ export function targetSlip(
     mode.damage !== undefined
       ? `Урон ${String(mode.damage)}: по кому?`
       : mode.heard
-        ? `Атака ${String(mode.heard.total)}: по кому?`
+        ? `${attack?.name ?? 'Атака'} ${String(mode.heard.total)}: по кому?`
         : `${attack?.name ?? 'Атака'}: по кому?`;
   return h`${back}<header class="slip-head">${face(attacker)}<div><span class="eyebrow">${attacker.name}</span><h3>${what}</h3></div></header>
     ${owedAsk(state, mode)}
@@ -191,7 +191,7 @@ export function targetSlip(
       far && distanceFt(attacker, far) > reach
         ? h`<div class="slip-warn" role="alert"><b>${far.name} не в досягаемости</b>
           <span>До цели ${distanceFt(attacker, far)} фт, атака достаёт на ${reach} фт. Передвиньте фигуру ближе или выберите другую цель.</span>
-          <button type="button" class="paper-btn" data-act="fight-target" data-id="${far.id}">Всё равно бросить</button></div>`
+          <button type="button" class="paper-btn" data-act="fight-target-anyway" data-id="${far.id}">${mode.heard ? 'Всё равно засчитать бросок' : 'Всё равно бросить'}</button></div>`
         : h`<p class="muted small">Нажмите на фигуру на карте или в списке.</p>`
     }
     ${

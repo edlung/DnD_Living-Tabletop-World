@@ -137,7 +137,7 @@ export function fiend(at: number, sheet: Sheet): Feature[] {
       name: n.hurl,
       text: `Раз в ход, попав атакой: цель делает спасбросок Харизмы Сл ${String(dc)} и при провале исчезает до конца вашего следующего хода; вернувшись, получает 8к10 урона психической энергией, если она не исчадие. Повтор до долгого отдыха — ячейкой договора.`,
       uses: { max: 1, recharge: 'long' },
-      action: { label: n.hurl, formula: '8к10' },
+      action: { combat: true, label: n.hurl, formula: '8к10' },
     });
   return list;
 }

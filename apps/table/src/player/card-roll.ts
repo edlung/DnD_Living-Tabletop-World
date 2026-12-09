@@ -13,6 +13,7 @@ export function cardRoll(
   kept: Kept,
   chosen: Mode,
 ): RollSpec | string {
+  if (kept.hp === 0 && data['combat'] !== undefined) return 'Герой без сознания и не атакует.';
   const isInitiative = data['label'] === 'Инициатива';
   const roll = isInitiative
     ? initiativeRoll(sheet)

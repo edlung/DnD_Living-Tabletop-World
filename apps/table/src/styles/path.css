@@ -78,6 +78,31 @@
   color: var(--ink-soft);
   font: 600 0.8rem/1.2 var(--font-ui);
 }
+.clue-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25em;
+}
+.clue-actions .found-toggle,
+.step-head .found-toggle {
+  margin: 0;
+}
+.own-outcome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+.own-outcome label {
+  display: grid;
+  gap: 0.25rem;
+}
+.own-outcome input {
+  font: inherit;
+  max-width: 100%;
+}
 .found-toggle .icon,
 .tag.is-found .icon {
   width: 16px;

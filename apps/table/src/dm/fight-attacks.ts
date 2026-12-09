@@ -58,7 +58,7 @@ export function attacksOf(campaign: Campaign, encounter: Encounter, f: Fighter):
   return f.kind === 'hero' && !f.byDm ? [] : allAttacks(campaign, encounter, f);
 }
 
-/** The attack an attempt or a waiting target names by its index; null for a roll that was heard. */
+/** The attack a roll names, whether it came from the sheet or a player's card. */
 export function attackOf(
   campaign: Campaign,
   encounter: Encounter | null,

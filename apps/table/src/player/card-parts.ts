@@ -39,7 +39,7 @@ function actionButton(feature: Feature, all: readonly Feature[], kept: Kept): Ht
   if (!action) return raw('');
   const pays = action.spends ? all.find((f) => f.id === action.spends) : undefined;
   const none = pays?.uses ? usesLeft(kept, pays.id, pays.uses.max) === 0 : false;
-  return h`<button type="button" class="roll-pill" data-p="feature" data-id="${feature.id}" ${none ? 'disabled' : ''}>${action.label}: ${action.formula}</button>`;
+  return h`<button type="button" class="roll-pill" data-p="feature" data-id="${feature.id}" ${action.combat ? 'data-combat' : ''} ${none ? 'data-spent' : ''} ${none || (action.combat && kept.hp === 0) ? 'disabled' : ''}>${action.label}: ${action.formula}</button>`;
 }
 
 export function featuresPanel(sheet: Sheet, kept: Kept): Html {

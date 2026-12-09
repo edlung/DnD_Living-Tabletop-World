@@ -64,6 +64,22 @@ export function foundButton(campaign: Campaign, clue: string): Html {
   return h`<button type="button" class="found-toggle" data-act="found" data-key="${clue}" aria-pressed="${String(on)}">${icon('check')}<span>Стол нашёл</span></button>`;
 }
 
+/** A clue or outcome can be halfway down either page. Keep the reader and keyboard at its mark. */
+export function redrawMark(pages: HTMLElement[], target: HTMLElement, draw: () => void): void {
+  const scroll = pages.map((page) => page.scrollTop);
+  const page = target.closest('.page-body');
+  const controls = () =>
+    [...(page?.querySelectorAll<HTMLElement>('[data-act]') ?? [])].filter(
+      (el) => el.dataset['act'] === target.dataset['act'],
+    );
+  const pressed = controls().indexOf(target);
+  draw();
+  pages.forEach((el, i) => {
+    el.scrollTop = scroll[i] ?? 0;
+  });
+  controls()[pressed]?.focus({ preventScroll: true });
+}
+
 /** A press on the path's marks; true when it was one (the book redraws the spread). */
 export function pathAction(campaign: Campaign, act: string, target: HTMLElement): boolean {
   if (act === 'played') {

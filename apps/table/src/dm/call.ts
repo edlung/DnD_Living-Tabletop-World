@@ -10,7 +10,7 @@ import { callTitle } from './evening-extras.ts';
 export function callOnTv(campaign: string, data: DOMStringMap): boolean {
   const title = callTitle(data);
   if (!title) return false;
-  const now = current();
+  const now = current(campaign);
   const view: TvView = now?.campaign === campaign ? now.view : { kind: 'cover' };
   show(campaign, view, { title, detail: 'Бросают те, кого назовёт мастер' });
   return true;
@@ -24,7 +24,7 @@ export function castView(campaign: Campaign, view: TvView, say: (text: string) =
   if (view.kind !== 'handout') return view;
   const pages = handoutPages(campaign.handouts.find((x) => x.key === view.handout)?.text).length;
   if (pages < 2) return view;
-  const now = current();
+  const now = current(campaign.id);
   const shown =
     now?.campaign === campaign.id &&
     now.view.kind === 'handout' &&

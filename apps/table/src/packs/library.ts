@@ -1,4 +1,5 @@
 import type { Campaign } from '../data.ts';
+import { lighthouseChapter } from './lighthouse-choices.ts';
 import { bookOf } from '../groups.ts';
 import { forgetBook, keepBook, storedBook, storedBooks } from './device.ts';
 import { PackError, readPack, type ReadPack } from './format.ts';
@@ -78,6 +79,7 @@ export class BookAway extends Error {}
 /** Fields a pack made before they existed may lack. */
 const withDefaults = (book: Campaign): Campaign => ({
   ...book,
+  chapters: book.id === 'lighthouse' ? book.chapters.map(lighthouseChapter) : book.chapters,
   ui: (book as { readonly ui?: Campaign['ui'] }).ui ?? {},
 });
 
