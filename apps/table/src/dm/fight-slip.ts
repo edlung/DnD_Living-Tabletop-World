@@ -9,7 +9,7 @@ import { relayAvailable } from '../remote/relay.ts';
 import { attackOf, attacksOf, foeOf, heroOf } from './fight-attacks.ts';
 import { movesList } from './fight-gauge.ts';
 import { owedAsk } from './fight-owed.ts';
-import { isDown, keptHere, phoneSilent } from './fight-state.ts';
+import { isDown, isOut, keptHere, phoneSilent } from './fight-state.ts';
 import type { Attempt, Keypad, Mode } from './fight-ui.ts';
 
 /**
@@ -164,12 +164,19 @@ export function targetSlip(
   const reach = attack ? attackRangeFt(attack) : Infinity;
   const far = state.fighters.find((f) => f.id === mode.far);
   const others = state.fighters
-    .filter((f) => f.id !== attacker.id)
+    .filter((f) => f.id !== attacker.id && !isOut(f))
     .map((f) => ({ f, d: distanceFt(attacker, f) }))
-    .sort(
-      (a, b) =>
-        Number(a.f.side === attacker.side) - Number(b.f.side === attacker.side) || a.d - b.d,
-    );
+    .sort((a, b) => a.d - b.d);
+  // Opponents first; the attacker's own side under «Свои» (finding 19).
+  const row = ({ f, d }: (typeof others)[number]) =>
+    h`<li><button type="button" class="target-btn ${d > reach ? 'is-far' : ''} side-${f.side}" data-act="fight-target" data-id="${f.id}">${face(f)}<span class="target-name">${f.name}</span><small>${d} фт${d > reach ? ' · не достаёт' : ''}${f.ac !== null ? ` · КД ${String(f.ac)}` : ''}</small></button></li>`;
+  const foes = others.filter((o) => o.f.side !== attacker.side);
+  const own = others.filter((o) => o.f.side === attacker.side);
+  // A number typed for a hero may be another hero's: one press moves it (finding 12).
+  const mates =
+    mode.damage !== undefined && attacker.kind === 'hero'
+      ? state.fighters.filter((f) => f.kind === 'hero' && !isOut(f))
+      : [];
   const what =
     mode.damage !== undefined
       ? `Урон ${String(mode.damage)}: по кому?`
@@ -185,10 +192,13 @@ export function targetSlip(
           <button type="button" class="paper-btn" data-act="fight-target" data-id="${far.id}">Всё равно бросить</button></div>`
         : h`<p class="muted small">Нажмите на фигуру на карте или в списке.</p>`
     }
-    <ul class="target-list">${others.map(
-      ({ f, d }) =>
-        h`<li><button type="button" class="target-btn ${d > reach ? 'is-far' : ''} side-${f.side}" data-act="fight-target" data-id="${f.id}">${face(f)}<span>${f.name}</span><small>${d} фт${d > reach ? ' · не достаёт' : ''}${f.ac !== null ? ` · КД ${String(f.ac)}` : ''}</small></button></li>`,
-    )}</ul>`;
+    ${
+      mates.length > 1
+        ? h`<div class="by-row" role="group" aria-label="Чей урон"><span>Чей урон:</span>${mates.map((f) => h`<button type="button" class="by-chip" data-act="fight-by" data-id="${f.id}" aria-pressed="${f.id === attacker.id ? 'true' : 'false'}">${f.name.split(' ')[0] ?? f.name}</button>`)}</div>`
+        : ''
+    }
+    <ul class="target-list">${foes.map(row)}</ul>
+    ${own.length ? h`<h4 class="slip-sub target-own">Свои</h4><ul class="target-list is-own">${own.map(row)}</ul>` : ''}`;
 }
 
 const OUTCOME: Readonly<Record<Attempt['outcome'], string>> = {

@@ -1,0 +1,68 @@
+/*
+ * The target step of the DM's fight (playtest 2026-12-09, findings 12 and 19): a name kept on one
+ * line, the attacker's own side under «Свои», and whose damage a typed number is.
+ */
+.target-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.target-own {
+  margin-top: 12px;
+}
+.target-list.is-own .target-btn {
+  background: transparent;
+  font-weight: 500;
+}
+.by-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.by-chip {
+  min-height: 32px;
+  padding: 2px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.by-chip[aria-pressed='true'] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+/* Faces beyond an edge of the strip, counted at that edge (`fight-view.ts` `markEdges`). */
+.faces[data-left]::before,
+.faces[data-right]::after {
+  position: sticky;
+  z-index: 2;
+  flex: none;
+  align-self: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper-c);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.faces[data-left]::before {
+  content: attr(data-left);
+  left: 0;
+  order: -1;
+}
+.faces[data-right]::after {
+  content: attr(data-right);
+  right: 0;
+}

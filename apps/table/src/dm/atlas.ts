@@ -7,7 +7,7 @@ import { ABILITIES, ABILITY, signed } from '../words.ts';
 import { classLine } from '../player/subclass.ts';
 import { castButton, personCard, readAloud } from './cards.ts';
 import { canHand } from './hand-ui.ts';
-import { copyLine } from './hero-copies.ts';
+import { copyLine, hitPointsCell } from './hero-copies.ts';
 import { seatLine } from './phones.ts';
 import type { SpreadView } from './leaves.ts';
 import { heroAddress, nativeApp } from '../native.ts';
@@ -117,7 +117,7 @@ function heroPage(campaign: Campaign, hero: Hero | undefined): Html {
       <div class="person-casts">${castButton({ kind: 'portrait', person: hero.key }, 'Представить на ТВ')}<button type="button" class="cast is-quiet name-edit" data-act="hero-rename" data-hero="${hero.key}" aria-label="Имя героя: изменить" title="Дать герою имя, которое выбрал игрок">${icon('pen')}<span>Имя</span></button>${raw(classButton(hero.key))}${canHand() ? h`<button type="button" class="cast is-quiet hand-open" data-act="hero-hand" data-hero="${hero.key}" title="Находка, монеты, записка или раздатка — на телефон игрока">${icon('scroll')}<span>Передать</span></button>` : ''}</div></div>
     </header>
     <div class="hero-stats">
-      <span><b>${s.armorClass}</b>КД</span><span><b>${s.hitPoints.max}</b>хиты</span>
+      <span><b>${s.armorClass}</b>КД</span>${hitPointsCell(campaign, hero)}
       <span><b>${s.speedFt}</b>футов</span><span><b>${signed(initiative(s))}</b>иниц.</span>
       <span><b>${passivePerception(s)}</b>пасс. вним.</span>
     </div>

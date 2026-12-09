@@ -15,6 +15,7 @@ import './styles/party.css';
 import './styles/library.css';
 import './styles/fight-sheet.css';
 import './styles/fight-slip.css';
+import './styles/fight-target.css';
 import './styles/fight-steps.css';
 import './styles/death.css';
 import './styles/comfort.css';

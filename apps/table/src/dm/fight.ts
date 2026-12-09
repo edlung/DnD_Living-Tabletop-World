@@ -305,6 +305,12 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       return pick(campaign, found, id) ? 'redraw' : false;
     case 'fight-target':
       return pick(campaign, found, id) ? 'redraw' : false;
+    case 'fight-by':
+      // The typed damage is another hero's (finding 12).
+      if (mode.kind !== 'target' || mode.damage === undefined || !fighter(state, id)) return false;
+      ui.mode = { ...mode, attacker: id };
+      ui.picked = id;
+      return 'redraw';
     case 'fight-delay':
       commit(delay(state));
       ui.picked = null;

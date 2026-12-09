@@ -1,7 +1,8 @@
 import type { Campaign } from '../data.ts';
 import { gridOf, moveFighter } from './fight-state.ts';
 import { encounterOf, local, remember, save } from './fight-store.ts';
-import { focus } from './fight-ui.ts';
+import { farMove } from './fight-moved.ts';
+import { focus, ui } from './fight-ui.ts';
 import { pick } from './fight.ts';
 
 /** The figure a press on the board means: a click is a pick (its slip comes into view), a drag a move. */
@@ -52,6 +53,17 @@ export function bindBoardDrag(
       const p = place(e);
       // A figure dropped on the wrong square: «Отменить» puts it back.
       if (now.started) remember(campaign, now);
+      // The acting figure dropped past its speed: the slip says so (finding 19).
+      const figure = now.state.fighters.find((f) => f.id === id);
+      if (now.started && !now.ended && figure && now.state.fighters[now.state.turn]?.id === id) {
+        const far = farMove(campaign, encounter, figure, { x: p.cx, y: p.cy });
+        if (far) {
+          focus(encounter.key);
+          ui.mode = { kind: 'idle' };
+          ui.picked = id;
+          ui.notice = far;
+        }
+      }
       save(campaign, { ...now, state: moveFighter(now.state, [w, hgt], id, p.cx, p.cy) }, false);
       redraw();
     };

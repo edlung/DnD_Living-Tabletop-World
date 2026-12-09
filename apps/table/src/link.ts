@@ -46,6 +46,10 @@ export interface LogLine {
   readonly to?: string;
   readonly amount?: number;
   readonly fell?: string;
+  /** The amount was told to a hero whose phone keeps the hit points: said, not yet taken. */
+  readonly declared?: boolean;
+  /** Hit points the phone of `to` took off, as its status told (playtest 2026-12-09, finding 12). */
+  readonly lost?: number;
 }
 
 export interface FightState {

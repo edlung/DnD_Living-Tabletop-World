@@ -302,6 +302,12 @@
   font-family: var(--font-display);
   font-size: 1.35rem;
 }
+.summary-said {
+  margin-left: 0.4em;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
 .summary-note {
   margin: 8px 0 12px;
   padding: 8px 12px;
