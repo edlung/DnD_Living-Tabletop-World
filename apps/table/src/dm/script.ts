@@ -114,6 +114,9 @@ interface Frame {
   readonly endLabel: string;
   readonly done: readonly number[];
   readonly now: number;
+  /** The scene's check as buttons, drawn in its first «Бросок» step (playtest finding 9). */
+  readonly roll: Html | undefined;
+  readonly rollAt: number;
 }
 
 function item(
@@ -137,7 +140,7 @@ function item(
     <div class="step-head"><span class="step-kind">${icon(ICON[kind])}${kind === 'end' ? frame.endLabel : LABEL[kind]}</span>${name}${step?.optional ? h`<span class="step-if">по ситуации</span>` : ''}</div>
     <div class="step-body">
       ${step?.when ? h`<p class="when">${step.when}</p>` : ''}
-      ${content}${step ? body(campaign, step, frame.next) : ''}
+      ${content}${step ? body(campaign, step, frame.next) : ''}${n === frame.rollAt && frame.roll ? frame.roll : ''}
     </div>
   </li>`;
 }
@@ -166,15 +169,39 @@ export function script(
   opening: string | undefined,
   next: string | undefined,
   endLabel = LABEL.end,
+  roll?: Html,
 ): Html {
   const count = steps.length + (opening ? 1 : 0);
   const done = playedOf(campaign, page);
-  const frame: Frame = { page, next, endLabel, done, now: nowOf(done, count) };
   const first = opening ? 1 : 0;
+  const rollStep = steps.findIndex((step) => step.kind === 'roll');
+  const rollAt = rollStep < 0 ? -1 : rollStep + first;
+  const frame: Frame = { page, next, endLabel, done, now: nowOf(done, count), roll, rollAt };
   return h`<ol class="script" data-page="${page}">
     ${opening ? item(campaign, 0, 'aloud', h`<div class="aloud is-step">${dmText(opening, [])}</div>`, frame) : ''}
     ${steps.map((step, i) => item(campaign, i + first, step.kind, raw(''), frame, step))}
   </ol>`;
+}
+
+/**
+ * Whether a scene was played through (playtest finding 6, the evening's scene list): its last
+ * step is ticked, or every step but the «по ситуации» ones.
+ */
+export function scenePlayed(
+  campaign: Campaign,
+  page: string,
+  steps: readonly Step[],
+  opening: string | undefined,
+): boolean {
+  if (!steps.length) return false;
+  const done = playedOf(campaign, page);
+  const first = opening ? 1 : 0;
+  const end = steps.findIndex((step) => step.kind === 'end');
+  if (end >= 0 && done.includes(end + first)) return true;
+  return (
+    (!opening || done.includes(0)) &&
+    steps.every((step, i) => step.optional === true || done.includes(i + first))
+  );
 }
 
 /**

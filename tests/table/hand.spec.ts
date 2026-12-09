@@ -76,7 +76,7 @@ test('the DM asks a phone for a roll, and the card’s own button throws it', as
   await page.locator('.bookmarks [data-act="contents"]').click();
   await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
   await page.locator('.dm .scene-list button').nth(1).click();
-  await page.locator('.dm [data-act="ask-roll"]').click();
+  await page.locator('.dm .check-card [data-act="ask-roll"]').click();
   const slip = page.getByRole('dialog', { name: 'Попросить бросок на телефоне' });
   await slip.getByRole('button', { name: 'Интеллект (Анализ)' }).click();
   await slip.getByRole('button', { name }).click();

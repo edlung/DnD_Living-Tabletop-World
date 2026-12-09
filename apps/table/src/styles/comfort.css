@@ -433,3 +433,12 @@
 .beast-attack > span {
   font-size: 0.92rem;
 }
+
+/* A player's roll came while the log was closed (playtest 2026-12-09, finding 11). */
+.tray-log-toggle[data-news] {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.tray-log li.player b {
+  color: var(--accent);
+}

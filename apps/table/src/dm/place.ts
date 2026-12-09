@@ -10,7 +10,8 @@ import type { Leaf } from './leaves.ts';
  * add a scene. The key finds the same spread again; the number is the fallback for a place kept
  * before this stage, and for a spread the book no longer has.
  */
-export type Place = 'page' | 'ribbon';
+/** `story`: the story's last spread, for the way back to it (`back.ts`). */
+export type Place = 'page' | 'ribbon' | 'story';
 
 export function placeOf(campaign: Campaign, leaves: readonly Leaf[], place: Place): number | null {
   const key = store.get<string | null>(`${place}key:${campaign.id}`, null);

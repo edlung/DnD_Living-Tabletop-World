@@ -30,6 +30,8 @@ import { marginMarkup, openNoteEditor } from './margin.ts';
 import { showBigCode } from './big-code.ts';
 import { bindJournal } from './journal-ui.ts';
 import { keepPlace, placeOf } from './place.ts';
+import { drawBack, storyPlace, storyTarget } from './back.ts';
+import { checkAt, heardRoll } from './heard-roll.ts';
 import { bindRoom } from './room.ts';
 import { pathAction } from './path-ui.ts';
 import { copyAction, heroCopies } from './hero-copies.ts';
@@ -175,6 +177,8 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
       roll: (heard) => {
         rollOnTable(heard);
         if (fightHeard(campaign, heard)) redrawFight('slip');
+        // The roll in the DM's words, against the open scene's difficulty (playtest finding 11).
+        toast(heardRoll(dm, tray, heard, checkAt(campaign, leafAt(index))));
       },
       status: {
         heroes: campaign.heroes.map((hero) => hero.key),
@@ -244,6 +248,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     // A started fight is one sheet across the book (ADR 0078 §1).
     sheetLayer.innerHTML = view.sheet?.text ?? '';
     sheetLayer.hidden = !view.sheet;
+    drawBack(campaign, leaves, index, leftBody, sheetLayer);
     showTurn(sheetLayer);
     must<HTMLElement>(dm, '.spread').classList.toggle('is-sheet', Boolean(view.sheet));
     leftBody.scrollTop = 0;
@@ -306,7 +311,9 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     if (act.startsWith('fight-')) {
       const done = fightAction(campaign, target);
       if (done === 'redraw') redrawFight(afterPress(target));
-      if (done === 'page') go(index);
+      // A summary closed: back to the scene the fight came from (playtest finding 6).
+      if (done === 'page')
+        go(act === 'fight-close' ? (storyPlace(campaign, leaves) ?? index) : index);
       if (done) return;
     }
     switch (act) {
@@ -362,12 +369,8 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
       case 'part': {
         const part = BOOKMARKS.find((b) => b.id === target.dataset['part']);
         if (!part) break;
-        if (part.id === 'story') {
-          const chapter = chapterOfLeaf(leafAt(ribbon ?? index)) ?? 1;
-          go(leaves.findIndex((l) => l.kind === 'chapter' && l.chapter === chapter));
-        } else {
-          go(leaves.findIndex(part.test));
-        }
+        if (part.id === 'story') go(storyTarget(campaign, leaves, index, ribbon));
+        else go(leaves.findIndex(part.test));
         break;
       }
       case 'party': {

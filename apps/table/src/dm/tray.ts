@@ -57,7 +57,7 @@ export class Tray {
   #modifier = 0;
   #mode: 'advantage' | 'disadvantage' | null = null;
   #label = 'Бросок';
-  readonly #log: { result: RollResult; where: 'self' | 'table'; at: Date }[] = [];
+  readonly #log: { total: number; where: 'self' | 'table' | 'player'; words: string }[] = [];
 
   constructor(root: HTMLElement, campaign: Campaign, stage: DiceStage) {
     this.#root = root;
@@ -144,6 +144,7 @@ export class Tray {
       const box = must<HTMLElement>(this.#root, '.tray-log');
       box.hidden = !box.hidden;
       log.setAttribute('aria-expanded', String(!box.hidden));
+      log.removeAttribute('data-news');
     }
   }
 
@@ -175,18 +176,34 @@ export class Tray {
     this.throw(this.#spec(), where);
   }
 
-  /** Throws `spec` for the DM or for the table and keeps it in the tray's log; `quick` as `DiceStage.show`. */
-  throw(spec: RollSpec, where: 'self' | 'table', quick?: number): RollResult {
-    const result = roll(spec);
-    this.#log.unshift({ result, where, at: new Date() });
-    this.#log.length = Math.min(this.#log.length, 10);
+  #keep(entry: { total: number; where: 'self' | 'table' | 'player'; words: string }): void {
+    this.#log.unshift(entry);
+    this.#log.length = Math.min(this.#log.length, 12);
+    const said = { self: 'себе', table: 'стол', player: 'игрок' };
     must<HTMLElement>(this.#root, '.tray-log ol').innerHTML = this.#log
       .map(
-        (entry) =>
-          h`<li class="${entry.where}"><span>${entry.where === 'table' ? 'стол' : 'себе'}</span><b>${entry.result.total}</b><span>${entry.result.label} · ${entry.result.formula}</span></li>`
+        (line) =>
+          h`<li class="${line.where}"><span>${said[line.where]}</span><b>${line.total}</b><span>${line.words}</span></li>`
             .text,
       )
       .join('');
+  }
+
+  /**
+   * A player's roll heard from a phone (playtest 2026-12-09, finding 11): kept in the log in the
+   * DM's words, with a mark on the log's button until it is opened. Answers the words, for a toast.
+   */
+  heard(total: number, words: string): string {
+    this.#keep({ total, where: 'player', words });
+    const closed = must<HTMLElement>(this.#root, '.tray-log').hidden !== false;
+    must<HTMLElement>(this.#root, '.tray-log-toggle').toggleAttribute('data-news', closed);
+    return words;
+  }
+
+  /** Throws `spec` for the DM or for the table and keeps it in the tray's log; `quick` as `DiceStage.show`. */
+  throw(spec: RollSpec, where: 'self' | 'table', quick?: number): RollResult {
+    const result = roll(spec);
+    this.#keep({ total: result.total, where, words: `${result.label} · ${result.formula}` });
     if (where === 'table') rollOnTable({ campaign: this.#campaign.id, result });
     else void this.#stage.show(result, undefined, quick);
     return result;
