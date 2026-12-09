@@ -9,7 +9,6 @@ import { leafKey, whereOf } from './find.ts';
 import {
   chapterStart,
   dropEvening,
-  endEvening,
   eveningOn,
   evenings,
   journalOf,
@@ -21,6 +20,7 @@ import {
   type EveningSummary,
 } from './journal.ts';
 import type { Leaf } from './leaves.ts';
+import { closeEvening } from './evening-close.ts';
 import { afterEvening } from './evening-save.ts';
 import { bindDiaries, diariesMarkup } from './diaries-ui.ts';
 import { paceMarkup, paceOf } from './pace.ts';
@@ -135,7 +135,7 @@ function openJournal(
       return;
     }
     if (target.closest('[data-journal="end"]')) {
-      if (endEvening(campaign)) afterEvening(toast);
+      if (closeEvening(campaign, leaves, null)) afterEvening(toast);
       close(false);
       changed();
       openJournal(dm, campaign, leaves, opener, changed, toast);
@@ -191,7 +191,7 @@ export interface BookJournal {
    * The book's presses: «С этой минуты» (`pace-reset`: the count begins so that this scene is on
    * time), «Начать вечер» (`evening-start`), «Закончить вечер» (`evening-end`).
    */
-  readonly press: (act: string, leaf: Leaf) => void;
+  readonly press: (act: string, leaf: Leaf, index: number) => void;
   /** The «Журнал» slip. */
   readonly open: (opener: HTMLElement | null) => void;
   readonly stop: () => void;
@@ -241,15 +241,25 @@ export function bindJournal(
   const offState = onState((state) => {
     if (state.campaign !== campaign.id) return;
     if (state.view.kind === 'cover' || state.view.kind === 'black') return;
-    write(campaign, 'tv', `На ТВ: ${viewLabel(campaign, state.view)}`);
+    // «Итог вечера» and «Конец истории» close an evening: shown after its end, they begin no new
+    // one (playtest 2026-12-09, finding 14).
+    const closing = state.view.kind === 'told' && state.view.mark !== 'last';
+    write(
+      campaign,
+      'tv',
+      `На ТВ: ${viewLabel(campaign, state.view)}`,
+      closing ? { begins: false } : {},
+    );
   });
   const offRoll = onRoll((roll) => {
     const who = roll.who ? `${roll.who}: ` : '';
-    write(
-      campaign,
-      'roll',
-      `${who}${roll.title ?? roll.result.label} — ${String(roll.result.total)}`,
-    );
+    const what = roll.title ?? roll.result.label;
+    // A twenty on the die is a moment the table will want to hear of again (`told.ts`).
+    const bright =
+      roll.result.natural === 'twenty'
+        ? { bright: `${roll.who ? `${roll.who} — ` : ''}двадцатка на кости (${what})` }
+        : {};
+    write(campaign, 'roll', `${who}${what} — ${String(roll.result.total)}`, bright);
   });
   // An evening begun — by «Начать вечер» or by the table's first act — says so, with a way back
   // for a DM who was only trying the book.
@@ -285,10 +295,10 @@ export function bindJournal(
       const found = campaign.chapters.find((c) => c.number === chapter);
       return found && started !== null ? paceMarkup(paceOf(found, leaf.page, started, now)) : '';
     },
-    press: (act, leaf) => {
+    press: (act, leaf, index) => {
       if (act === 'evening-end') {
         // The table saved to the server by itself where it has a code (offline Stage 1740).
-        if (endEvening(campaign)) afterEvening(toast);
+        if (closeEvening(campaign, leaves, { leaf, index })) afterEvening(toast);
         return;
       }
       const chapter = story(leaf);

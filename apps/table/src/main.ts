@@ -33,6 +33,7 @@ import './styles/card-head.css';
 import './styles/hand.css';
 import './styles/groups.css';
 import './styles/told.css';
+import './styles/evening-close.css';
 import './styles/check.css';
 import './styles/script.css';
 import './styles/frame.css';

@@ -38,6 +38,8 @@ export function monitorMarkup(): string {
       <button type="button" data-monitor="black">${icon('moon')}<span>Погасить экран</span></button>
       <button type="button" data-monitor="uncall">${icon('close')}<span>Убрать вызов к броску</span></button>
       <hr />
+      <button type="button" data-monitor="close" data-act="rest-all">${icon('moon')}<span>Объявить отдых</span></button>
+      <hr />
       <p class="monitor-help">Звук стола: играет с этого устройства, через телевизор, если звук идёт на него.</p>
       <div class="room-sounds" role="group" aria-label="Звук стола">
         <button type="button" data-act="ambience" data-arg="" aria-pressed="true">${icon('mute')}<span>Тишина</span></button>

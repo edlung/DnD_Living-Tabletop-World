@@ -87,7 +87,7 @@ it('a hero who fell and stood up is not among the fallen', () => {
   state = heroStatus(state, status(1, 3));
   expect(summary(state).fallen).toEqual([]);
   expect(line(state, 'bran')).toMatchObject({ fell: true, down: false, taken: 4 });
-  expect(fate(line(state, 'bran'), true)).toBe('падал и встал');
+  expect(fate(line(state, 'bran'), true)).toBe('снова на ногах');
 });
 
 it('counts a hero the DM keeps and a foe by the numbers of the book', () => {

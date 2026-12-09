@@ -352,7 +352,8 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
       case 'pace-reset':
       case 'evening-start':
       case 'evening-end':
-        journal.press(act, leafAt(index));
+        journal.press(act, leafAt(index), index);
+        ribbon = placeOf(campaign, leaves, 'ribbon');
         go(index);
         break;
       case 'note':
@@ -433,8 +434,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
         if (callOnTv(campaign.id, target.dataset)) preview(4500);
         break;
       case 'ribbon':
-        ribbon = index;
-        keepPlace(campaign, leaves, 'ribbon', ribbon);
+        keepPlace(campaign, leaves, 'ribbon', (ribbon = index));
         go(index);
         toast('Лента заложена: в следующий раз книга откроется здесь.');
         break;

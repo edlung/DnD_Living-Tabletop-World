@@ -119,14 +119,15 @@ test('an evening’s ending tells the table «Итог вечера», the book�
   const close = page.locator('.close-evening');
   await expect(close).toBeVisible();
   const tv = await tvOf(page);
+  // While the evening goes on the one press is «Закончить вечер»; the rest is «По отдельности».
+  await close.locator('.close-apart summary').click();
   await close.getByRole('button', { name: 'Итог вечера на ТВ' }).click();
   // The newest layer: the one before it fades out under it.
   const told = tv.locator('.tv-told').last();
   await expect(told.locator('.tv-eyebrow')).toHaveText('Итог вечера');
   await expect(told.locator('li')).toHaveText([
-    /^За столом \d+ мин$/,
+    /^За столом \d+ мин · бросков: 1$/,
     'Сцены Последний фонарь',
-    'Бросков на столе 1',
   ]);
 
   await close.getByRole('button', { name: 'Конец истории на ТВ' }).click();
@@ -150,8 +151,9 @@ test('an evening that is not the book’s last has no «Конец истори�
   await page.goto('/#dm-lighthouse');
   const close = page.locator('.close-evening');
   await expect(close).toBeVisible();
-  // No evening goes on: nothing to tell of tonight either.
-  await expect(close.getByRole('button', { name: 'Итог вечера на ТВ' })).toHaveCount(0);
+  // The evening played to this spread is over: its summary stays to be shown (playtest finding 14).
+  await expect(close).toHaveAttribute('data-state', 'ended');
+  await expect(close.getByRole('button', { name: 'Итог вечера на ТВ' })).toBeVisible();
   await expect(close.getByRole('button', { name: 'Конец истории на ТВ' })).toHaveCount(0);
 });
 

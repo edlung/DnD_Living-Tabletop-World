@@ -148,7 +148,7 @@ export function renderView(campaign: Campaign, view: TvView): Html {
     case 'told': {
       const place = view.place ? campaign.places[view.place] : undefined;
       return h`<div class="tv-layer tv-told">${art(place?.img?.src ?? campaign.cover?.src, 'drift')}<div class="tv-shade deep"></div>
-        <div class="tv-told-block"><span class="tv-eyebrow">${TOLD_MARKS[view.mark]}</span><h1>${view.title}</h1><span class="tv-rule"></span>
+        <div class="tv-told-block ${view.lines.length > 4 ? 'is-many' : ''}"><span class="tv-eyebrow">${TOLD_MARKS[view.mark]}</span><h1>${view.title}</h1><span class="tv-rule"></span>
         <ul>${view.lines.map((line) => {
           const at = line.indexOf(': ');
           return at < 0
