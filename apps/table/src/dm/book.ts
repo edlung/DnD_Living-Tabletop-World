@@ -24,6 +24,7 @@ import { fightAction, fightSheetOf, fightSpread, startFight, useRoller } from '.
 import { type After, afterPress, redrawSheet, showTurn } from './fight-view.ts';
 import { BOOKMARKS, chapterOfLeaf, leavesOf, type Leaf, type SpreadView } from './leaves.ts';
 import { bindMonitor, monitorMarkup } from './monitor.ts';
+import { watchMore } from './more-below.ts';
 import { bindPhones } from './phones.ts';
 import { openFind } from './find-ui.ts';
 import { marginMarkup, openNoteEditor } from './margin.ts';
@@ -109,7 +110,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   const tray = new Tray(must<HTMLElement>(dm, '.tray'), campaign, privateDice);
   // The fight's rolls are the DM's own, thrown briefly and kept in the tray's log (ADR 0078 §2).
   useRoller((spec) => tray.throw(spec, 'self', 1400));
-  const cleanups: (() => void)[] = [];
+  const cleanups: (() => void)[] = [watchMore(dm)];
 
   const toast = (text: string, action?: { label: string; run: () => void }) => {
     const item = document.createElement('div');
@@ -251,8 +252,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     drawBack(campaign, leaves, index, leftBody);
     showTurn(sheetLayer);
     must<HTMLElement>(dm, '.spread').classList.toggle('is-sheet', Boolean(view.sheet));
-    leftBody.scrollTop = 0;
-    rightBody.scrollTop = 0;
+    leftBody.scrollTop = rightBody.scrollTop = 0;
     showStepNow(leftBody);
     cardLayer.hidden = true;
     for (const head of dm.querySelectorAll<HTMLElement>('.dm-running'))

@@ -39,7 +39,7 @@ test('another device opens the screen’s address and follows the book', async (
     timeout: 15_000,
   });
   await page.getByRole('button', { name: 'Телевизор: что видит стол' }).click();
-  await page.getByRole('button', { name: 'Заставка кампании' }).click();
+  await page.getByRole('button', { name: 'Заставка кампании', exact: true }).click();
   await expect(tv.locator('.tv .tv-stage > :not(.is-leaving).tv-cover')).toBeVisible({
     timeout: 15_000,
   });

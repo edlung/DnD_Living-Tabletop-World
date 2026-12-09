@@ -79,7 +79,7 @@ describe('mending a fight', () => {
     expect(back.fighters.find((f) => f.id === 'keeper')?.hp).toBe(10);
     expect(back.fighters.find((f) => f.id === 'finn')).toMatchObject({ hp: 7, heard: 50 });
     expect(back.log ?? []).toHaveLength(0);
-    expect(whatWas(before, damage(before, 'keeper', 4).state)).toBe('Смотритель: −4 хитов (6/10)');
+    expect(whatWas(before, damage(before, 'keeper', 4).state)).toBe('Смотритель: −4 хита (6/10)');
   });
 
   it('says a turn passed when that is what is undone', () => {

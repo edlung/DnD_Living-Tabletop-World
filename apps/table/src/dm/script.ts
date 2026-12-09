@@ -82,7 +82,7 @@ function clueStep(campaign: Campaign, step: Step): Html {
     ${step.text ? dmText(step.text) : ''}
     <div class="step-actions">
       ${clue ? h`<button type="button" class="tag${found ? ' is-found' : ''}" data-act="clue" data-key="${clue.key}">${found ? icon('check') : icon('search')}${clue.name}</button>` : ''}
-      ${handout ? h`<span class="line-button is-static">${icon('scroll')}<span>${handout.title}</span>${castButton({ kind: 'handout', handout: handout.key }, '', 'is-small')}</span>` : ''}
+      ${handout ? h`<span class="line-button is-static">${icon('scroll')}<span>${handout.title}</span>${castButton({ kind: 'handout', handout: handout.key }, '', 'is-small', handout.title)}</span>` : ''}
     </div>`;
 }
 

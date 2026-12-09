@@ -2,6 +2,7 @@ import { h, icon } from './html.ts';
 import { AGES, FAMILIES, familyOf, suitsAge } from './packs/families.ts';
 import { canKeepBooks, hasPendingBook, isKept, keepBookOffline } from './packs/keep-books.ts';
 import type { ShelfBook } from './packs/library.ts';
+import { fold, hasStems } from './stem.ts';
 
 /**
  * The library on the shelf (offline Stage 1330): with more than a handful of books, a search by
@@ -13,7 +14,7 @@ const MANY = 6;
 
 /** What a tile carries for the filter. */
 export function findData(book: ShelfBook): string {
-  return h`data-family="${familyOf(book.genre ?? '')}" data-audience="${book.audience ?? ''}" data-sizes="${(book.sizes ?? []).join(' ')}" data-words="${`${book.title} ${book.genre ?? ''}`.toLowerCase()}"`
+  return h`data-family="${familyOf(book.genre ?? '')}" data-audience="${book.audience ?? ''}" data-sizes="${(book.sizes ?? []).join(' ')}" data-words="${fold(`${book.title} ${book.genre ?? ''}`)}"`
     .text;
 }
 
@@ -51,6 +52,7 @@ export function findMarkup(books: readonly ShelfBook[]): string {
         : ''
     }
     <p class="find-count muted" aria-live="polite"></p>
+    <p class="find-none" hidden><span>Таких книг на полке нет.</span> <button type="button" class="cast is-small" data-find-reset>${icon('close')}<span>Сбросить</span></button></p>
   </div>`.text;
 }
 
@@ -62,9 +64,8 @@ export function mountFind(root: HTMLElement): () => void {
   let size = '';
   let age = '';
   const apply = () => {
-    const words = (find.querySelector<HTMLInputElement>('[data-find]')?.value ?? '')
-      .trim()
-      .toLowerCase();
+    // By the word's stem (playtest 2026-12-09, finding 20): «колесо» finds «…в «Сломанном колесе»».
+    const words = fold(find.querySelector<HTMLInputElement>('[data-find]')?.value ?? '');
     let shown = 0;
     const tiles = [...root.querySelectorAll<HTMLElement>('.shelf-book')];
     for (const tile of tiles) {
@@ -72,16 +73,38 @@ export function mountFind(root: HTMLElement): () => void {
         (!family || tile.dataset['family'] === family) &&
         (!size || (tile.dataset['sizes'] ?? '').split(' ').includes(size)) &&
         (!age || suitsAge(tile.dataset['audience'], Number(age))) &&
-        (!words || (tile.dataset['words'] ?? '').includes(words));
+        (!words ||
+          (tile.dataset['words'] ?? '').includes(words) ||
+          hasStems(tile.dataset['words'] ?? '', words));
       tile.hidden = !fits;
       if (fits) shown += 1;
     }
     const count = find.querySelector('.find-count');
     if (count)
       count.textContent =
-        shown === tiles.length ? '' : `Книг: ${String(shown)} из ${String(tiles.length)}`;
+        shown === tiles.length || shown === 0
+          ? ''
+          : `Книг: ${String(shown)} из ${String(tiles.length)}`;
+    // Nothing fits: said in words, with the way back.
+    const none = find.querySelector<HTMLElement>('.find-none');
+    if (none) none.hidden = shown > 0;
+  };
+  const reset = () => {
+    family = '';
+    size = '';
+    age = '';
+    const field = find.querySelector<HTMLInputElement>('[data-find]');
+    if (field) field.value = '';
+    for (const b of find.querySelectorAll<HTMLElement>('[aria-pressed]'))
+      b.setAttribute('aria-pressed', String(b.dataset['familyPick'] === ''));
+    apply();
+    field?.focus();
   };
   const onClick = (event: Event) => {
+    if ((event.target as Element).closest('[data-find-reset]')) {
+      reset();
+      return;
+    }
     const chip = (event.target as Element).closest<HTMLElement>(
       '[data-family-pick], [data-size-pick], [data-age-pick]',
     );

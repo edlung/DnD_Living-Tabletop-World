@@ -110,3 +110,11 @@
   background: color-mix(in srgb, var(--accent) 35%, transparent);
   font-weight: 700;
 }
+/* The chosen hero's class on the title page: soft ink on the tinted chip was 3.6:1 at night. */
+.dm[data-night='on'] .who-hero[aria-pressed='true'] small {
+  color: var(--ink);
+}
+/* The small lines of the fight's tiles at night: soft ink on dim glass was 3.4:1. */
+.dm[data-night='on'] :is(.cond-pick, .attack-btn, .save-btn, .target-btn) small {
+  color: var(--ink);
+}

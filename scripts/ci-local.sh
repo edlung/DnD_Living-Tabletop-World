@@ -20,7 +20,7 @@ step 'Typecheck';                  pnpm run typecheck
 step 'Context budget';             pnpm run context-budget
 step 'Unit tests';                 pnpm run test
 step 'Clean build';                pnpm run clean && pnpm run build
-step 'Book packs';                 node scripts/table-packs/build.ts --books lighthouse,marrow-crown
+step 'Book packs';                 node scripts/table-packs/build.ts --books lighthouse,marrow-crown,broken-wheel
 step 'Build the table client';     pnpm run table:build
 step 'Floor under the client';     pnpm run table:floor
 step 'Browsers for table journeys'; pnpm exec playwright install chromium webkit

@@ -1,3 +1,4 @@
+import { hits } from '../words.ts';
 import type { Campaign, Encounter, Foe, Person } from '../data.ts';
 import { CONDITIONS, type Condition, type ConditionId } from '../fight/conditions.ts';
 import { concentrationDc, deathState, type DeathSaves } from '../fight/rules.ts';
@@ -234,7 +235,7 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
     text:
       f.kind === 'hero'
         ? `${f.name} получает ${String(dealt)} урона${byName ? ` от: ${byName}` : ''}`
-        : `${f.name}: −${String(dealt)} хитов (${String(hp)}/${String(f.maxHp ?? hp)})`,
+        : `${f.name}: −${hits(dealt)} (${String(hp)}/${String(f.maxHp ?? hp)})`,
     ...(f.kind === 'hero' ? { public: true } : {}),
     ...from,
     to: id,
@@ -253,13 +254,13 @@ export function heal(state: FightState, id: string, amount: number): FightState 
   if (!f || healed === 0) return state;
   if (f.hp === null || !keptHere(f))
     return write(state, {
-      text: `${f.name} восстанавливает ${String(healed)} хитов`,
+      text: `${f.name} восстанавливает ${hits(healed)}`,
       public: true,
     });
   const hp = Math.min(f.maxHp ?? f.hp + healed, f.hp + healed);
   const next = write(
     update(state, id, (x) => ({ ...x, hp })),
-    { text: `${f.name}: +${String(healed)} хитов (${String(hp)}/${String(f.maxHp ?? hp)})` },
+    { text: `${f.name}: +${hits(healed)} (${String(hp)}/${String(f.maxHp ?? hp)})` },
   );
   return f.kind === 'hero' && f.hp === 0
     ? write(next, { text: `${f.name} снова на ногах`, public: true })

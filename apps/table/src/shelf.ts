@@ -1,3 +1,4 @@
+import { lengthLine } from './length.ts';
 import { dress } from './data.ts';
 import { h, icon, must, raw } from './html.ts';
 import { ageOf } from './packs/families.ts';
@@ -29,7 +30,7 @@ const playerOnly = () => nativeApp() === 'player';
 function bookTile(book: ShelfBook): string {
   return h`<article class="shelf-book" data-book="${book.id}" ${raw(findData(book))}>
     <div class="shelf-cover">${book.cover ? h`<img src="${book.cover.thumb ?? book.cover.src}" alt="" />` : ''}${ageOf(book.audience) === null ? '' : h`<span class="shelf-age" aria-label="Возраст ${book.audience ?? ''}">${ageOf(book.audience)}+</span>`}<span class="shelf-title">${book.title}</span></div>
-    <div class="shelf-text"><p>${book.intent}</p><p class="muted">${book.duration.split('.')[0] ?? ''}</p></div>
+    <div class="shelf-text"><p>${book.intent}</p><p class="muted shelf-length">${lengthLine(book.duration)}</p></div>
     <div class="shelf-actions">
       ${
         playerOnly()
@@ -62,6 +63,8 @@ export async function mountShelf(app: HTMLElement): Promise<() => void> {
   const paintKeep = () => {
     paintKeepIn(app);
   };
+  // Who holds what is said before the books (playtest 2026-12-09, finding 20: it lay under 54 of
+  // them).
   document.title = 'Стол без сети';
   app.innerHTML = h`<div class="start">
     <header class="start-head">
@@ -80,6 +83,12 @@ export async function mountShelf(app: HTMLElement): Promise<() => void> {
       <div class="keep-updated" hidden><p>${UPDATED_WORDS}</p><button type="button" class="primary" data-reopen>${icon('book')}<span>Открыть заново</span></button></div>
       <p class="keep-line muted"></p>
     </section>
+    <ol class="devices" aria-label="Кому какой экран">
+      <li><span class="device-icon">${icon('book')}</span><b>Книга мастера</b><span>Планшет или ноутбук: вся кампания — сценарий, описания, реплики, подсказки.</span></li>
+      <li><span class="device-icon">${icon('tv')}</span><b>Телевизор</b><span>Второй экран того же устройства: кабель, AirPlay или трансляция. Показывает только то, что выводит мастер.</span></li>
+      <li><span class="device-icon">${icon('dice')}</span><b>Кубики</b><span>Мастер бросает себе или на стол: 3D-кубики катятся по приглушённой картинке телевизора.</span></li>
+      <li><span class="device-icon">${icon('people')}</span><b>Экран игрока</b><span>Карточка героя в стиле кампании и свои 3D-кубики.</span></li>
+    </ol>
     <section class="shelf" aria-label="Книги"><p class="muted">Загружаем книги…</p></section>
     <section class="shelf-tools" aria-label="Книги и состояние на этом устройстве">
       <label class="cast is-wide file-button">${icon('book')}<span>Добавить книгу из файла</span><input type="file" accept=".ltwbook" data-add hidden /></label>
@@ -91,12 +100,6 @@ export async function mountShelf(app: HTMLElement): Promise<() => void> {
       <div class="shelf-code-host">${raw(codeMarkup())}</div>
       <div class="shelf-diary-host">${raw(diaryMarkup())}</div>
     </section>
-    <ol class="devices">
-      <li><span class="device-icon">${icon('book')}</span><b>Книга мастера</b><span>Планшет или ноутбук: вся кампания — сценарий, описания, реплики, подсказки.</span></li>
-      <li><span class="device-icon">${icon('tv')}</span><b>Телевизор</b><span>Второй экран того же устройства: кабель, AirPlay или трансляция. Показывает только то, что выводит мастер.</span></li>
-      <li><span class="device-icon">${icon('dice')}</span><b>Кубики</b><span>Мастер бросает себе или на стол: 3D-кубики катятся по приглушённой картинке телевизора.</span></li>
-      <li><span class="device-icon">${icon('people')}</span><b>Экран игрока</b><span>Карточка героя в стиле кампании и свои 3D-кубики.</span></li>
-    </ol>
   </div>`.text;
   const shelf = must<HTMLElement>(app, '.shelf');
   const note = must<HTMLElement>(app, '.shelf-note');
