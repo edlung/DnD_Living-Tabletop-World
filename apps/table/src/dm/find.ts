@@ -1,3 +1,4 @@
+import { fold, stemsOf, wordAt } from '../stem.ts';
 import type { Campaign } from '../data.ts';
 import { extrasText } from './evening-extras.ts';
 import { forkTexts } from './forks.ts';
@@ -45,8 +46,7 @@ export interface FindHit {
   readonly after: string;
 }
 
-export const fold = (text: string): string =>
-  text.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim();
+export { fold };
 
 const join = (...parts: readonly (string | undefined | null | false)[]): string =>
   parts.filter((p): p is string => typeof p === 'string' && p.length > 0).join(' · ');
@@ -241,18 +241,31 @@ function snippet(text: string, at: number, length: number): Omit<FindHit, 'entry
 
 /**
  * The entries a query finds, best first: the title starts with it, a word of the title does, the
- * title has it, the text has it; then the book's order. Under two letters nothing is searched.
+ * title has it, the text has it, then those that have its words in another form; then the book's
+ * order. Under two letters nothing is searched.
  */
 export function search(index: readonly FindEntry[], query: string, limit = 40): FindHit[] {
   const q = fold(query);
   if (q.length < 2) return [];
+  const stems = stemsOf(q);
   const scored: { hit: FindHit; rank: number; order: number }[] = [];
   index.forEach((entry, order) => {
     const title = fold(entry.title);
     const text = entry.text.replace(/\s+/g, ' ').trim();
     const inTitle = title.indexOf(q);
-    const inText = fold(text).indexOf(q);
-    if (inTitle < 0 && inText < 0) return;
+    const folded = fold(text);
+    const inText = folded.indexOf(q);
+    if (inTitle < 0 && inText < 0) {
+      // Not as written: by the words' stems, «засовы» finds «засов» (finding 20).
+      const whole = `${title} ${folded}`;
+      if (!stems.length || !stems.every((part) => wordAt(whole, part))) return;
+      const word = stems.map((part) => wordAt(folded, part)).find((found) => found !== null);
+      const shown = word
+        ? snippet(text, word.at, word.length)
+        : { before: '', match: '', after: '' };
+      scored.push({ hit: { entry, ...shown }, rank: word ? 5 : 4, order });
+      return;
+    }
     const rank =
       inTitle === 0
         ? 0

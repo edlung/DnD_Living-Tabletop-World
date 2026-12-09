@@ -115,3 +115,6 @@ export function plural(n: number, one: string, few: string, many: string): strin
   if (units >= 2 && units <= 4) return few;
   return many;
 }
+
+/** Hit points with their number: 1 хит, 2 хита, 5 хитов (the playtest of 2026-12-09 read «−1 хитов»). */
+export const hits = (n: number): string => `${String(n)} ${plural(n, 'хит', 'хита', 'хитов')}`;

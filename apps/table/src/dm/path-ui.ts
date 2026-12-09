@@ -46,7 +46,7 @@ export function pathList(
           <span class="toc-title">${chapter.title}</span>
           <span class="toc-meta">${meta(chapter.number)}</span>
           ${said ? h`<span class="path-hint">${said}</span>` : ''}
-          <span class="toc-page">${index + 1}</span></button>
+          <span class="toc-page">${index * 2 + 1}</span></button>
         <button type="button" class="played-toggle" data-act="played" data-chapter="${chapter.number}" aria-pressed="${String(row.played)}" aria-label="${evening(chapter.number)} сыгран" title="${row.played ? 'Снять отметку «сыгран»' : 'Отметить вечер сыгранным'}">${icon('check')}</button>
       </li>`;
     })}</ol>`;

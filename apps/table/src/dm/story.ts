@@ -1,3 +1,6 @@
+import { includeLine, splitLimits } from './limits.ts';
+import { sceneClues } from './scene-clues.ts';
+import { lengthFact } from '../length.ts';
 import { MAX_LEVEL } from '../levels.ts';
 import { canKeepByCode, codeWords, myCode } from '../remote/table-code.ts';
 import { serverSaved } from './evening-save.ts';
@@ -42,10 +45,13 @@ const chapterMinutes = (chapter: Chapter): number =>
 export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): SpreadView {
   const brief = campaign.brief;
   const first = leaves.findIndex((l) => l.kind === 'chapter');
+  const limits = splitLimits(brief.exclude);
   const fact = (label: string, value: unknown) =>
     value === undefined || value === null || value === ''
       ? raw('')
       : h`<div class="fact"><dt>${label}</dt><dd>${typeof value === 'string' || typeof value === 'number' ? String(value) : JSON.stringify(value)}</dd></div>`;
+  // The way into the evening stands at the top of the page (playtest 2026-12-09, finding 22: it
+  // lay under the fold).
   return {
     head: 'Начало',
     left: h`<div class="title-page">
@@ -53,6 +59,10 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
       <h1 class="book-title">${campaign.title}</h1>
       <p class="book-world">${campaign.world.worldName ?? ''}</p>
       ${groupWords(campaign) ? h`<p class="book-group">Группа игроков: <b>${groupWords(campaign)}</b></p>` : ''}
+      <div class="title-start">
+        <button type="button" class="primary" data-act="go" data-to="${first}">${icon('book')}<span>Открыть ${evening(1).toLowerCase()}</span></button>
+        <button type="button" class="cast is-wide is-quiet" data-act="go" data-to="${leaves.findIndex((l) => l.kind === 'reference' && l.rules === true)}">${icon('book')}<span>Ведёте впервые? Как вести игру</span></button>
+      </div>
       <div class="ornament-rule"></div>
       ${paragraphs(brief.intent)}
       <dl class="facts compact">
@@ -73,7 +83,7 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
           <button type="button" data-act="level" data-delta="1" aria-label="Уровень выше" ${chosenLevel(campaign) >= MAX_LEVEL ? 'disabled' : ''}>${icon('plus')}</button>
         </dd></div>
         ${fact('Возраст', campaign.audience)}
-        ${fact('Длительность', brief.duration)}
+        ${fact('Длительность', lengthFact(brief.duration))}
       </dl>
       <h3>Перед первым вечером</h3>
       <ol class="steps">
@@ -82,16 +92,15 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
         <li>Скажите, чего в этой игре не будет (список справа).</li>
         <li>Откройте вечер первый: слева то, что вы читаете, справа то, что видит стол.</li>
       </ol>
-      <div class="cast-row"><button type="button" class="cast is-wide is-quiet" data-act="go" data-to="${leaves.findIndex((l) => l.kind === 'reference' && l.rules === true)}">${icon('book')}<span>Ведёте впервые? Как вести игру</span></button></div>
     </div>`,
     right: h`<div class="stack">
       ${plate(campaign.cover, { kind: 'cover' }, 'Заставка кампании')}
       <div class="two-lists">
-        ${brief.include?.length ? h`<section><h3>В игре есть</h3><ul class="ticks">${brief.include.map((x) => h`<li>${x}</li>`)}</ul></section>` : ''}
-        ${brief.exclude?.length ? h`<section><h3>Чего не будет</h3><ul class="crosses">${brief.exclude.map((x) => h`<li>${x}</li>`)}</ul></section>` : ''}
+        ${brief.include?.length ? h`<section><h3>В игре есть</h3><ul class="ticks">${brief.include.map((x) => h`<li>${includeLine(x)}</li>`)}</ul></section>` : ''}
+        ${limits.never.length ? h`<section><h3>Чего не будет</h3><ul class="crosses">${limits.never.map((x) => h`<li>${x}</li>`)}</ul></section>` : ''}
       </div>
+      ${limits.agreed.length ? h`<section class="agreed"><h3>О чём договориться</h3><ul class="agreed-list">${limits.agreed.map((x) => h`<li>${x}</li>`)}</ul></section>` : ''}
       ${brief.tone ? h`<section><h3>Тон</h3>${paragraphs(brief.tone)}</section>` : ''}
-      <button type="button" class="primary" data-act="go" data-to="${first}">${icon('book')}<span>Открыть ${evening(1).toLowerCase()}</span></button>
       <a class="cast is-wide is-quiet print-link" href="#print-${campaign.id}">${icon('scroll')}<span>Напечатать листы героев и памятку</span></a>
     </div>`,
   };
@@ -146,7 +155,7 @@ export function contentsSpread(
     right: h`<h2 class="page-title">Части книги</h2>
       <ol class="toc parts">${parts.map(
         ([title, sub, index]) => h`<li><button type="button" data-act="go" data-to="${index}">
-          <span class="toc-title">${title}</span><span class="toc-meta">${sub}</span><span class="toc-page">${index + 1}</span></button></li>`,
+          <span class="toc-title">${title}</span><span class="toc-meta">${sub}</span><span class="toc-page">${index * 2 + 1}</span></button></li>`,
       )}</ol>
       <section class="legend"><h3>Как читать страницу</h3>
         <p><span class="aloud-swatch"></span> Рамка «Прочтите вслух» — текст для игроков, читайте как есть.</p>
@@ -201,7 +210,7 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
       ${people.length ? h`<section><h3>Люди вечера</h3><div class="chips">${people.map((p) => chip(p))}</div></section>` : ''}
       ${fights.length ? h`<section><h3>Бой</h3>${fights.map((f) => h`<button type="button" class="line-button" data-act="go-fight" data-key="${f.key}">${icon('sword')}<span>${f.title}</span></button>`)}</section>` : ''}
       ${clues.length ? h`<section><h3>Улики</h3><div class="chips">${clues.map((c) => h`<button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>`)}</div></section>` : ''}
-      ${handouts.length ? h`<section><h3>Раздатки</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small')}</div>`)}</section>` : ''}
+      ${handouts.length ? h`<section><h3>Раздатки</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
       ${puzzleCard(chapter)}
       <details class="dm-note"><summary>Что нужно знать мастеру</summary>${dmText(chapter.dmNote)}</details>
       ${refusalFork(campaign, n)}
@@ -229,9 +238,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
   const ways = waysOf(page.check);
   const option = ways.length > 1 ? undefined : page.check?.options?.[0];
   const fights = campaign.encounters.filter((e) => page.encounters?.includes(e.key));
-  const clues = campaign.clues.filter(
-    (c) => chapter.clues.includes(c.key) && c.place === page.place,
-  );
+  const clues = sceneClues(campaign, chapter, page);
   const found = marksOf(campaign).found;
   const handouts = campaign.handouts.filter((x) =>
     page.text.toLowerCase().includes(x.title.toLowerCase().slice(0, 14)),
@@ -277,11 +284,11 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
           .map((foe) => foe.name)
           .join(', ')} · КД и хиты — на странице боя</p>
         <div class="cast-row"><button type="button" class="primary" data-act="${fight.ended ? 'go-fight' : 'start-fight'}" data-key="${f.key}">${icon('sword')}<span>${label}</span></button>
-        <button type="button" class="cast is-wide is-quiet" data-act="go-fight" data-key="${f.key}">${icon('book')}<span>Страница боя</span></button></div>
+        <button type="button" class="cast is-wide is-quiet" data-act="go-fight" data-key="${f.key}">${icon('book')}<span>Перейти к бою</span></button></div>
         ${defeatFork(campaign, f.key)}</section>`;
       })}
       ${clues.length ? h`<section><h3>Улики здесь</h3><div class="chips">${clues.map((c) => h`<button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>`)}</div></section>` : ''}
-      ${handouts.length ? h`<section><h3>Раздатка</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small')}</div>`)}</section>` : ''}
+      ${handouts.length ? h`<section><h3>Раздатка</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
     </div>`,
   };
 }

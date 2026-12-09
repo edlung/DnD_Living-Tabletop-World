@@ -158,8 +158,10 @@
   border-radius: 8px;
   background: rgb(255 255 255 / 55%);
   color: var(--ink);
-  font-family: var(--font-hand);
-  font-size: 1.15rem;
+  /* Typed text in the book's upright type (playtest 2026-12-09, finding 28); the note on the page
+     keeps the hand. */
+  font-family: var(--font-body);
+  font-size: 1.05rem;
   line-height: 1.45;
   resize: vertical;
 }
@@ -172,8 +174,8 @@
   border-radius: 8px;
   background: rgb(255 255 255 / 55%);
   color: var(--ink);
-  font-family: var(--font-hand);
-  font-size: 1.3rem;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
 }
 .note-field input:focus-visible,
 .note-field textarea:focus-visible {

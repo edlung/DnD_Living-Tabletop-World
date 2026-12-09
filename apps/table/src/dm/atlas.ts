@@ -30,7 +30,7 @@ export function worldSpread(campaign: Campaign, here: string | null): SpreadView
         (place) => h`<li class="place">
           <img src="${place.img?.thumb ?? place.img?.src ?? ''}" alt="" loading="lazy" />
           <div><h4>${place.name}</h4><p>${place.description}</p></div>
-          ${castButton({ kind: 'scene', place: place.key }, '', 'is-small')}
+          ${castButton({ kind: 'scene', place: place.key }, '', 'is-small', place.name)}
         </li>`,
       )}</ul>`,
     right: map

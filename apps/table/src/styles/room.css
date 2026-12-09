@@ -110,3 +110,7 @@
   background: color-mix(in srgb, var(--accent) 35%, transparent);
   font-weight: 700;
 }
+/* The chosen hero's class on the title page: soft ink on the tinted chip was 3.6:1 at night. */
+.dm[data-night='on'] .who-hero[aria-pressed='true'] small {
+  color: var(--ink);
+}

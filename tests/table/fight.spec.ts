@@ -58,7 +58,7 @@ test('a fight on one sheet, from the start to its summary, and on the TV', async
   await page.locator('.keypad [data-key="3"]').click();
   await page.locator('.keypad [data-key="ok"]').click();
   await page.locator('[data-act="fight-apply"]').click();
-  await expect(page.locator('.slip-done')).toHaveText('Снято 3 хитов.');
+  await expect(page.locator('.slip-done')).toHaveText('Снято: 3 хита.');
   await expect(tv.locator('.tv-fight-event')).toContainText('попадает по цели');
   await expect(tv.locator('.tv')).not.toContainText(/\d+\s*\/\s*\d+/);
 

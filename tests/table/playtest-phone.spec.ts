@@ -64,7 +64,7 @@ test('damage from the DM’s fight reaches the hero’s phone and is taken there
   await expect(notice).toContainText('Потом ещё: 1');
   await notice.getByRole('button', { name: 'Принять −7' }).click();
   await expect(phone.locator('.hp-now')).toHaveText(String(before - 7));
-  await expect(notice).toContainText('−2 хитов');
+  await expect(notice).toContainText('−2 хита');
   // «Другое число»: the card's own sheet of hit points, for a resistance or a mistake.
   await notice.getByRole('button', { name: 'Другое число' }).click();
   await expect(phone.getByRole('dialog', { name: /Хиты/ })).toBeVisible();

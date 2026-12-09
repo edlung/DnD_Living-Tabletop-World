@@ -1,3 +1,4 @@
+import { hits } from '../words.ts';
 import { h, store } from '../html.ts';
 import type { Hurt } from '../remote/hand.ts';
 import type { HandHost } from './card-hand.ts';
@@ -33,7 +34,7 @@ export function bindHurt(host: HandHost): {
     }
     const more = rest.length ? ` Потом ещё: ${String(rest.length)}.` : '';
     notice.innerHTML =
-      h`<p><b>−${first.amount} хитов</b> — ${first.by ? `попадание: ${first.by}` : 'урон от мастера'}.${more}</p>
+      h`<p><b>−${hits(first.amount)}</b> — ${first.by ? `попадание: ${first.by}` : 'урон от мастера'}.${more}</p>
       <div class="hand-notice-row"><button type="button" class="is-main" data-hurt="take">Принять −${first.amount}</button><button type="button" data-hurt="other">Другое число</button></div>`.text;
   };
   const onClick = (event: MouseEvent) => {

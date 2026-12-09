@@ -40,7 +40,7 @@ export function cluesSpread(campaign: Campaign): SpreadView {
       <div class="handouts">${campaign.handouts.map(
         (
           x,
-        ) => h`<details class="handout"><summary>${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, 'На ТВ', 'is-small')}</summary>
+        ) => h`<details class="handout"><summary>${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, 'На ТВ', 'is-small', x.title)}</summary>
           <div class="handout-text">${paragraphs(x.text)}</div></details>`,
       )}</div>`,
   };

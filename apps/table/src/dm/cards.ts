@@ -3,8 +3,13 @@ import { esc, h, icon, raw, type Html } from '../html.ts';
 import type { TvView } from '../link.ts';
 
 /** Pieces every page of the DM's book uses: the cast button, the read-aloud box, links in text. */
-export function castButton(view: TvView, label = 'На ТВ', extra = ''): Html {
-  return h`<button type="button" class="cast ${extra}" data-act="cast" data-view="${JSON.stringify(view)}" title="Показать на телевизоре">${icon('cast')}<span>${label}</span></button>`;
+/**
+ * «На ТВ». `what` names the thing for a screen reader — «На ТВ: Письмо Руны» — where a page has
+ * many such buttons or the button is an icon alone (playtest 2026-12-09, finding 28).
+ */
+export function castButton(view: TvView, label = 'На ТВ', extra = '', what = ''): Html {
+  const name = what ? `${label || 'На ТВ'}: ${what}` : label ? '' : 'Показать на телевизоре';
+  return h`<button type="button" class="cast ${extra}" data-act="cast" data-view="${JSON.stringify(view)}" title="Показать на телевизоре" ${name ? raw(h`aria-label="${name}"`.text) : ''}>${icon('cast')}<span>${label}</span></button>`;
 }
 
 export function readAloud(text: string | undefined, title = 'Прочтите вслух'): Html {
@@ -22,7 +27,7 @@ export function plate(
   if (!picture) return raw('');
   return h`<figure class="plate ${big ? 'is-big' : ''}">
     <img src="${big ? picture.src : (picture.thumb ?? picture.src)}" alt="" loading="lazy" decoding="async" />
-    <figcaption><span>${caption}</span>${view ? castButton(view) : ''}</figcaption>
+    <figcaption><span>${caption}</span>${view ? castButton(view, 'На ТВ', '', caption) : ''}</figcaption>
   </figure>`;
 }
 
@@ -33,7 +38,7 @@ export function chip(person: Person | undefined): Html {
     <button type="button" class="chip-open" data-act="person" data-key="${person.key}">
       ${face ? h`<img src="${face}" alt="" loading="lazy" />` : ''}<span>${person.name}</span>
     </button>
-    ${castButton({ kind: 'portrait', person: person.key }, '', 'is-small')}
+    ${castButton({ kind: 'portrait', person: person.key }, '', 'is-small', `портрет — ${person.name}`)}
   </span>`;
 }
 
