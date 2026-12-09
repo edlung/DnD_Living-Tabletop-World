@@ -65,7 +65,10 @@ requests stacked from main 097db17a: 232, 233, 234, 235. Nothing is merged or de
   400 unit tests of `apps/table`.
 - All 314 table journeys in Chromium and iPad WebKit on the top of the stack, the four new
   `tests/table/playtest-b-*.spec.ts` among them.
-- `pnpm validate` on the top of the stack: see the pull request's checks.
+- `pnpm validate` on the top of the stack (3aa630c4): green — format, lint, typecheck, context
+  budget, 640 unit tests, the build, the old-browser floor (`table:floor`), 314 journeys. The first
+  push of pull request 234 failed that floor in CI (a lookbehind in `handout-pages.ts`); fixed in
+  4c01a9d8 with the same cuts on all 1826 paragraphs of the library's handouts.
 - Looked at, with the layout audit's measurements: the TV at 1280 × 720, 1920 × 1080 and
   1024 × 768 (every page of the longest handout, a roll over it, a fight); the card at 390 and
   320 (the question, 0 hit points); the book at 1440, 1280 and 766, day and night (the title
