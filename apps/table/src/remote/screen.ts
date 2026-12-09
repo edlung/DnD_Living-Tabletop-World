@@ -142,7 +142,10 @@ function readView(value: unknown): TvView | null {
     case 'map':
       return v['here'] === null || key(v['here']) ? { kind: 'map', here: v['here'] } : null;
     case 'handout':
-      return key(v['handout']) ? { kind: 'handout', handout: v['handout'] } : null;
+      if (!key(v['handout'])) return null;
+      return Number.isInteger(v['page']) && (v['page'] as number) > 0 && (v['page'] as number) < 99
+        ? { kind: 'handout', handout: v['handout'], page: v['page'] as number }
+        : { kind: 'handout', handout: v['handout'] };
     case 'told': {
       const { mark, title, lines, place } = v;
       if (mark !== 'last' && mark !== 'tonight' && mark !== 'story') return null;

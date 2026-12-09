@@ -315,27 +315,8 @@
   line-height: 1.05;
   text-align: center;
 }
-.tv-paper-text {
-  font-family: var(--font-hand);
-  font-size: max(6px, 3cqh);
-  line-height: 1.45;
-  white-space: pre-line;
-}
 .tv-paper-text p {
   margin: 0 0 0.6em;
-}
-.tv-paper.is-mid .tv-paper-text {
-  font-size: max(6px, 2.4cqh);
-}
-.tv-paper.is-long {
-  width: min(90cqw, 160cqh);
-  padding: 4cqh 5cqh;
-}
-.tv-paper.is-long .tv-paper-text {
-  column-count: 2;
-  column-gap: 5cqh;
-  font-size: max(5px, 1.9cqh);
-  line-height: 1.35;
 }
 
 .tv-chrome {

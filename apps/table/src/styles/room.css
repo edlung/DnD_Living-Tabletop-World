@@ -46,7 +46,13 @@
     .hero-abilities span,
     .handoff,
     .hp button,
-    .line-button
+    .line-button,
+    .cond-pick,
+    .attack-btn,
+    .save-btn,
+    .target-btn,
+    .keypad button,
+    .round-label
   ) {
   background: rgb(255 255 255 / 5%);
 }

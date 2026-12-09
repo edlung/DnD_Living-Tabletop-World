@@ -4,7 +4,10 @@
  */
 export function showBigCode(dm: HTMLElement, target: HTMLElement): void {
   // The DM turns the tablet to the player: the hero's code across the whole screen.
-  const svg = target.querySelector('svg.qr');
+  // From the code itself, or from the hero's portrait and «Код игроку» at the head of the page
+  // (playtest 2026-12-09, finding 21: the small code and «Показать крупно» were below the fold).
+  const svg =
+    target.querySelector('svg.qr') ?? target.closest('.hero-page')?.querySelector('svg.qr');
   if (!svg) return;
   const layer = document.createElement('div');
   layer.className = 'qr-overlay';
@@ -17,7 +20,7 @@ export function showBigCode(dm: HTMLElement, target: HTMLElement): void {
   name.textContent = target.dataset['name'] ?? '';
   const close = document.createElement('button');
   close.type = 'button';
-  close.className = 'plate-button';
+  close.className = 'qr-close';
   close.textContent = 'Закрыть';
   layer.append(big, name, close);
   const shut = () => {

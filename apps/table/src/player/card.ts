@@ -54,7 +54,7 @@ const SIDES: readonly Sides[] = [4, 6, 8, 10, 12, 20, 100];
 /** «Пауза» (offline Stage 1360): a call to the book without a name, only when the phone joined a room. */
 function pauseButton(campaign: Campaign): Html {
   if (!joinedRoom(campaign.id)) return raw('');
-  return h`<button type="button" class="tool icon-only ask-pause" data-p="sheet" data-sheet="pause" aria-label="Попросить паузу" title="Попросить паузу">${icon('pause')}</button>`;
+  return h`<button type="button" class="tool is-named ask-pause" data-p="sheet" data-sheet="pause" aria-label="Попросить паузу" title="Попросить паузу">${icon('pause')}<span>Пауза</span></button>`;
 }
 
 /** «На ТВ» on the card (ADR 0077): only when the phone joined a table's room. */
@@ -72,9 +72,9 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
   const skills = Object.entries(SKILLS).sort((a, b) => a[1].name.localeCompare(b[1].name, 'ru'));
   return h`<div class="player-scroll">
     <div class="player-head"><header class="player-top">
-      <a class="dm-home" href="#player-${campaign.id}" aria-label="Другой герой">${icon('left')}</a>
+      <button type="button" class="dm-home" data-p="sheet" data-sheet="leave" data-arg="#player-${campaign.id}" aria-label="Другой герой" title="Другой герой">${icon('left')}</button>
       <span class="player-campaign">${campaign.title}</span>
-      <span class="player-tools">${tvToggle(campaign)}${pauseButton(campaign)}<button type="button" class="tool icon-only" data-p="sound" aria-label="Звук кубиков" aria-pressed="${String(soundOn())}">${icon(soundOn() ? 'sound' : 'mute')}</button></span>
+      <span class="player-tools">${tvToggle(campaign)}${pauseButton(campaign)}<button type="button" class="tool is-named" data-p="sound" aria-label="Звук кубиков" aria-pressed="${String(soundOn())}">${icon(soundOn() ? 'sound' : 'mute')}<span>Звук</span></button></span>
     </header>${jumpsNav()}
     <p class="turn-line" role="status" aria-live="polite" hidden></p>
     <p class="last-roll" hidden></p></div>
@@ -109,7 +109,7 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
     ${conditionRow(kept)}
     <div class="death-slot">${kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, campaign.noDeathSaves === true) : ''}</div>
     </div><div class="sheet-main">
-    <section class="panel attacks" data-part="attacks"><h2>Атаки</h2>${(s.attacksPerAction ?? 1) > 1 ? h`<p class="muted attacks-note">Атак за одно действие «Атака»: ${s.attacksPerAction ?? 1}</p>` : ''}<div class="weapons">${hero.weapons.map(
+    <section class="panel attacks" data-part="attacks"><h2>Атаки</h2><p class="attacks-down" role="note">Хиты на нуле: герой без сознания и не атакует.</p>${(s.attacksPerAction ?? 1) > 1 ? h`<p class="muted attacks-note">Атак за одно действие «Атака»: ${s.attacksPerAction ?? 1}</p>` : ''}<div class="weapons">${hero.weapons.map(
       (w) => {
         const r = weaponRoll(s, w.id);
         const weapon = WEAPONS[w.id];
@@ -452,7 +452,7 @@ export function mountPlayer(
     } else if (what === 'sound') {
       setSound(!soundOn());
       target.setAttribute('aria-pressed', String(soundOn()));
-      target.innerHTML = icon(soundOn() ? 'sound' : 'mute').text;
+      target.innerHTML = `${icon(soundOn() ? 'sound' : 'mute').text}<span>Звук</span>`;
     }
   });
   root.classList.toggle('is-down', kept.hp === 0);

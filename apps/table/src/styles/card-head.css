@@ -151,3 +151,46 @@
 .last-roll[data-natural='one'] b {
   color: #f0907a;
 }
+
+/*
+ * The head's tools with their names under the icons (playtest 2026-12-09, finding 24: the pause
+ * and the sound were bare icons), and the attacks of a hero at 0 hit points dimmed.
+ */
+.player-tools .tool {
+  display: inline-grid;
+  justify-items: center;
+  align-content: center;
+  gap: 1px;
+  min-width: 46px;
+  min-height: 44px;
+  padding: 3px 6px;
+  font-size: 0.75rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.player-tools .tool .icon {
+  width: 18px;
+  height: 18px;
+}
+button.dm-home {
+  padding: 0;
+  cursor: pointer;
+}
+.attacks-down {
+  display: none;
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgb(0 0 0 / 28%);
+  color: var(--cream);
+  font-size: 0.86rem;
+}
+.player.is-down .attacks-down {
+  display: block;
+}
+.player.is-down .attacks .weapon {
+  opacity: 0.62;
+}
+.player-sheet a.paper-btn {
+  text-decoration: none;
+}

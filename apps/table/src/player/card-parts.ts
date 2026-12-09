@@ -69,7 +69,7 @@ export function inspirationChip(kept: Kept): Html {
 }
 
 export type SheetKind =
-  'hp' | 'short' | 'long' | 'coin' | 'found' | 'conditions' | 'pause' | 'help';
+  'hp' | 'short' | 'long' | 'coin' | 'found' | 'conditions' | 'pause' | 'help' | 'leave';
 
 const shell = (title: string, body: Html): Html =>
   h`<div class="player-sheet-back" data-p="sheet-close"></div>
@@ -185,5 +185,15 @@ export function sheetMarkup(
       return shell('Попросить паузу', pauseSheet(at.note ?? ''));
     case 'help':
       return shell('Как играть', helpSheet(gentle));
+    case 'leave':
+      // The arrow in the head left the card at one touch (playtest 2026-12-09, finding 24).
+      return shell(
+        'Сменить героя?',
+        h`<p>Откроется выбор героя этой книги. Этот герой останется на телефоне — с хитами, вещами и записями; к нему можно вернуться.</p>
+        <div class="sheet-actions">
+          <button type="button" class="paper-btn is-quiet" data-p="sheet-close">Остаться</button>
+          <a class="paper-btn is-primary" href="${at.arg}">Сменить героя</a>
+        </div>`,
+      );
   }
 }

@@ -70,7 +70,8 @@ export type TvView =
   | { readonly kind: 'portrait'; readonly person: string }
   | { readonly kind: 'item'; readonly item: string }
   | { readonly kind: 'map'; readonly here: string | null }
-  | { readonly kind: 'handout'; readonly handout: string }
+  /** `page`: which page of a long handout, from 0 (`handout-pages.ts`). */
+  | { readonly kind: 'handout'; readonly handout: string; readonly page?: number }
   /** A card of words about the table's own evenings (offline Stage 1610, `dm/told.ts`). */
   | {
       readonly kind: 'told';

@@ -1,0 +1,116 @@
+/*
+ * The TV read from the sofa (playtest 2026-12-09, finding 18): a handout in upright type of 4 % of
+ * the screen's height, page by page when it is long; who rolls and what in type of 3 %; names of a
+ * fight's figures short and large enough; a solid ground under a roll, so a slide of words does not
+ * read through the dice.
+ */
+.tv-paper {
+  width: min(88cqw, 150cqh);
+  max-height: 94cqh;
+  padding: 4cqh 6cqh 3.5cqh;
+}
+.tv-paper h2 {
+  font-size: max(10px, 4.8cqh);
+}
+.tv-paper-text {
+  font-family: var(--font-body);
+  /* 4 % of the height on a TV; on a squarer screen the row keeps its 34.5 em (`handout-pages.ts`). */
+  font-size: calc(max(9px, min(4cqh, 2.29cqw)) * var(--fit, 1));
+  font-style: normal;
+  line-height: 1.36;
+}
+.tv-paper-page {
+  margin: 1.4cqh 0 0;
+  font-family: var(--font-ui);
+  font-size: max(8px, 2.6cqh);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  color: #6b5540;
+}
+
+/* A roll on the TV. */
+.tv .throw.is-deep {
+  background:
+    radial-gradient(ellipse at center, var(--throw-near), var(--throw-far)), rgb(4 7 11 / 0.975);
+}
+.tv .throw .throw-caption .fine {
+  font-size: max(10px, 3.2cqh);
+  letter-spacing: 0.12em;
+}
+.tv .throw .throw-receipt .fine {
+  font-size: max(12px, 3cqh);
+}
+.tv .throw .arithmetic {
+  font-size: max(14px, 3cqh);
+}
+.tv .throw .throw-note {
+  font-size: max(14px, 3cqh);
+}
+
+/*
+ * The fight: whose turn, by short names; and a name on every figure of the map. The name lies over
+ * the foot of its own figure (the face is at the top), not over the neighbour in the next cell;
+ * by the board's side edge it is laid inward.
+ */
+.tv-fight-head {
+  max-width: 28cqw;
+}
+.tv-order {
+  gap: 1.8cqh;
+}
+.tv-order li {
+  width: max-content;
+  min-width: 9cqh;
+  max-width: 18cqh;
+}
+.tv-order li.is-turn {
+  margin: 0 1.2cqh;
+}
+.tv-order-name {
+  font-size: max(8px, 2.3cqh);
+  font-weight: 600;
+  text-shadow: 0 0.2cqh 0.8cqh rgb(0 0 0 / 90%);
+}
+.tv .token-label {
+  display: grid;
+  justify-items: center;
+  gap: 0.2cqh;
+  transform: translate(-50%, -72%);
+}
+.tv .token-label.at-left {
+  left: 0.3cqh !important;
+  justify-items: start;
+  transform: translate(0, -72%);
+}
+.tv .token-label.at-right {
+  right: 0.3cqh;
+  left: auto !important;
+  justify-items: end;
+  transform: translate(0, -72%);
+}
+.tv .token-name {
+  display: block;
+  padding: 0.1cqh 0.7cqh;
+  border-radius: 0.5cqh;
+  background: rgb(12 9 6 / 78%);
+  color: #fff3dc;
+  font-family: var(--font-ui);
+  font-size: max(8px, 2cqh);
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+/* The corner preview in the DM's book is a thumbnail: no names on its map, its title on one line. */
+.monitor-tv .token-name {
+  display: none;
+}
+.monitor-tv .tv-fight-head {
+  max-width: 46cqw;
+  overflow: hidden;
+}
+.monitor-tv .tv-fight-head h2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

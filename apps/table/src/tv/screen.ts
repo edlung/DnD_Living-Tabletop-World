@@ -5,7 +5,7 @@ import { DiceStage } from '../dice-stage.ts';
 import { h, icon, must, raw } from '../html.ts';
 import { current, onRoll, onState, startTvBeacon, type TvState, type TvView } from '../link.ts';
 import type { RollResult } from '../roll.ts';
-import { renderView } from './views.ts';
+import { fitPaper, renderView } from './views.ts';
 
 /**
  * The TV (docs/OFFLINE_TABLE_PLAN.md §3): full screen, no controls of its own beyond going full
@@ -81,6 +81,7 @@ export function mountTv(host: HTMLElement, campaignId: string, options: TvOption
     }
     layer.classList.add('is-entering');
     stage.append(layer);
+    fitPaper(layer);
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
         layer.classList.remove('is-entering');
