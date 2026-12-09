@@ -49,6 +49,11 @@ export function checkWays(check: Check): Html {
   if (!only) return raw('');
   if (ways.length === 1)
     return h`<button type="button" class="cast is-wide" ${callData(only.check)}>${icon('tv')}<span>Позвать к броску на ТВ</span></button>`;
+  return wayRows(ways);
+}
+
+/** A row for each way: its name, its difficulty, and a press that calls for that roll on the TV. */
+export function wayRows(ways: readonly Option[]): Html {
   return h`<ul class="check-ways" aria-label="Чем можно пройти проверку">${ways.map(
     (way) =>
       h`<li><button type="button" class="check-way" ${callData(way.check)} title="Позвать к броску на ТВ">

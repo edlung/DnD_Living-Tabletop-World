@@ -2,8 +2,8 @@ import { MAX_LEVEL } from '../levels.ts';
 import { canKeepByCode, codeWords, myCode } from '../remote/table-code.ts';
 import { serverSaved } from './evening-save.ts';
 import { baseLevel, chosenLevel, partySizes } from '../party.ts';
-import { groupWords, type Campaign, type Chapter } from '../data.ts';
-import { h, icon, paragraphs, raw, store } from '../html.ts';
+import { groupWords, type Campaign, type Chapter, type Page } from '../data.ts';
+import { h, icon, paragraphs, raw, store, type Html } from '../html.ts';
 import { unsaved } from '../keep.ts';
 import { evening, plural } from '../words.ts';
 import { castButton, chip, dmText, minutes, plate, readAloud } from './cards.ts';
@@ -18,13 +18,15 @@ import {
 import { local as localFight } from './fight-store.ts';
 import { decisionFork, defeatFork, discoveryFork, refusalFork } from './forks.ts';
 import { eveningOn, evenings, journalOf } from './journal.ts';
-import { canHand, restButton } from './hand-ui.ts';
+import { restButton } from './hand-ui.ts';
 import type { Leaf, SpreadView } from './leaves.ts';
 import { marksOf, pathNow } from './path.ts';
 import { pathList, playedButton } from './path-ui.ts';
 import { toldStory, toldTonight } from './told.ts';
 import { whoPlays } from './who-ui.ts';
-import { script } from './script.ts';
+import { scenePlayed, script } from './script.ts';
+import { storyPlace } from './back.ts';
+import { askRoll, selfRoll, stepRolls } from './step-roll.ts';
 
 /**
  * The story's spreads (docs/OFFLINE_TABLE_PLAN.md §2): the title page, the contents, and for every
@@ -166,6 +168,8 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
   const found = marksOf(campaign).found;
   const sceneIndex = (page: number) =>
     leaves.findIndex((l) => l.kind === 'scene' && l.chapter === n && l.page === page);
+  // Where the table is in the evening's scenes (playtest 2026-12-09, finding 6).
+  const here = storyPlace(campaign, leaves);
   return {
     head: `${evening(n)} · ${chapter.title}`,
     left: h`<span class="eyebrow">${evening(n)}</span>
@@ -189,10 +193,11 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
     right: h`<div class="stack">
       ${plate(place?.img, { kind: 'scene', place: chapter.place }, place?.name ?? '')}
       <div class="cast-row">${castButton({ kind: 'title', chapter: n }, 'Заголовок вечера на ТВ', 'is-wide')}${castButton({ kind: 'map', here: chapter.place }, 'Карта на ТВ', 'is-wide')}</div>
-      <section><h3>Сцены вечера</h3><ol class="scene-list">${chapter.pages.map(
-        (page, index) =>
-          h`<li><button type="button" data-act="go" data-to="${sceneIndex(index)}"><span>${page.title}</span><span class="toc-meta">${minutes(page.minutes)}</span></button></li>`,
-      )}</ol></section>
+      <section><h3>Сцены вечера</h3><ol class="scene-list">${chapter.pages.map((page, index) => {
+        const played = scenePlayed(campaign, page.key, page.steps ?? [], page.readAloud);
+        const now = !played && sceneIndex(index) === here;
+        return h`<li class="${played ? 'is-played' : now ? 'is-here' : ''}"><button type="button" data-act="go" data-to="${sceneIndex(index)}"><span>${page.title}${played ? h` <small class="scene-mark">${icon('check')}сыграна</small>` : now ? h` <small class="scene-mark">остановились здесь</small>` : ''}</span><span class="toc-meta">${minutes(page.minutes)}</span></button></li>`;
+      })}</ol></section>
       ${people.length ? h`<section><h3>Люди вечера</h3><div class="chips">${people.map((p) => chip(p))}</div></section>` : ''}
       ${fights.length ? h`<section><h3>Бой</h3>${fights.map((f) => h`<button type="button" class="line-button" data-act="go-fight" data-key="${f.key}">${icon('sword')}<span>${f.title}</span></button>`)}</section>` : ''}
       ${clues.length ? h`<section><h3>Улики</h3><div class="chips">${clues.map((c) => h`<button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>`)}</div></section>` : ''}
@@ -202,6 +207,16 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
       ${refusalFork(campaign, n)}
     </div>`,
   };
+}
+
+/** A check's presses: the call on the TV by each way, the ask to a phone, the DM's own d20. */
+function checkTools(page: Page, ways: ReturnType<typeof waysOf>): Html {
+  if (!page.check) return raw('');
+  return h`${ways.length > 1 ? checkWays(page.check) : ''}
+    <div class="cast-row">
+      ${ways.length === 1 ? checkWays(page.check) : ''}
+      ${askRoll(ways)}${selfRoll(page.title)}
+    </div>`;
 }
 
 export function sceneSpread(campaign: Campaign, n: number, index: number): SpreadView {
@@ -233,6 +248,9 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
               page.steps,
               page.readAloud,
               chapter.pages[index + 1]?.title ?? 'финал вечера',
+              undefined,
+              // The check's buttons where the DM reads «Бросок» (playtest 2026-12-09, finding 9).
+              stepRolls(page.title, page.check, page.steps),
             )
           : h`${readAloud(page.readAloud)}
       <section class="how"><h3>Как вести сцену</h3>${dmText(page.text, page.people)}</section>
@@ -246,12 +264,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
           ? h`<section class="check-card">
         <h3>${icon('dice')}Проверка${option?.dc ? h` · <b class="dc">Сл&nbsp;${option.dc}</b>` : ''}</h3>
         ${dmText(page.check.line)}
-        ${ways.length > 1 ? checkWays(page.check) : ''}
-        <div class="cast-row">
-          ${ways.length === 1 ? checkWays(page.check) : ''}
-          ${ways.length && canHand() ? h`<button type="button" class="cast is-wide is-quiet" data-act="ask-roll" data-ways="${JSON.stringify(ways.map((way) => way.check))}">${icon('people')}<span>Попросить бросок на телефоне</span></button>` : ''}
-          <button type="button" class="cast is-wide is-quiet" data-act="roll" data-formula="1к20" data-label="${page.title}">${icon('lock')}<span>Бросить себе к20</span></button>
-        </div>
+        ${checkTools(page, ways)}
         ${page.failForward ? h`<p class="fail"><b>Если провал.</b> ${page.failForward}</p>` : ''}
       </section>`
           : ''

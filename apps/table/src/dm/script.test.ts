@@ -1,7 +1,9 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
+
+import { raw } from '../html.ts';
 
 import type { Campaign, Step } from '../data.ts';
-import { script } from './script.ts';
+import { scenePlayed, script } from './script.ts';
 
 /** The scene as a script (ADR 0110): what the DM reads, in order, and the book's data behind it. */
 const campaign = {
@@ -85,5 +87,46 @@ describe('a scene as a script', () => {
     expect(html).toContain('Спросили о другом');
     expect(html).toContain('Вернуть экипаж.');
     expect(html).toContain('Адрес Северина.');
+  });
+});
+
+describe('a scene played through (playtest 2026-12-09)', () => {
+  const book = { ...campaign, id: 'played' } as Campaign;
+  const scene: Step[] = [
+    { kind: 'do', text: 'Откройте дверь.' },
+    { kind: 'roll', text: 'Бросок.', optional: true },
+    { kind: 'end', text: 'Сцена закончена.' },
+  ];
+  const tick = (page: string, marks: number[]) => {
+    localStorage.setItem('ltw-table:steps-played:played', JSON.stringify({ [page]: marks }));
+  };
+
+  it('is one whose last step is ticked, or every step but the «по ситуации» ones', () => {
+    const map = new Map<string, string>();
+    vi.stubGlobal('localStorage', {
+      getItem: (key: string) => map.get(key) ?? null,
+      setItem: (key: string, value: string) => {
+        map.set(key, value);
+      },
+    });
+    expect(scenePlayed(book, 'a', scene, 'Вслух.')).toBe(false);
+    tick('a', [0, 1]);
+    expect(scenePlayed(book, 'a', scene, 'Вслух.')).toBe(false);
+    tick('a', [3]);
+    expect(scenePlayed(book, 'a', scene, 'Вслух.')).toBe(true);
+    tick('b', [0]);
+    expect(scenePlayed(book, 'b', scene.slice(0, 2), undefined)).toBe(true);
+    expect(scenePlayed(book, 'c', [], 'Вслух.')).toBe(false);
+    vi.unstubAllGlobals();
+  });
+
+  it('asks each step for the buttons of its check, and draws what a step answers', () => {
+    const twice: Step[] = [...scene.slice(0, 2), { kind: 'roll', text: 'Ещё.' }];
+    const tools = (step: Step) =>
+      step.text === 'Ещё.' ? raw('<div class="step-roll">кнопки</div>') : '';
+    const html = script(book, 'd', twice, undefined, undefined, undefined, tools).text;
+    expect(html.split('step-roll').length - 1).toBe(1);
+    expect(html.indexOf('step-roll')).toBeGreaterThan(html.indexOf('Ещё.'));
+    expect(script(book, 'd', twice, 'Вслух.', undefined).text).not.toContain('step-roll');
   });
 });

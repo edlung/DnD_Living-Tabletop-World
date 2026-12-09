@@ -71,7 +71,7 @@ test('a fight stands on its scene with what follows a defeat; a check shows ever
   await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
 
   // Two ways to make the check, each with its difficulty; a press calls that roll on the TV.
-  const ways = dm.locator('.check-way');
+  const ways = dm.locator('.check-card .check-way');
   await expect(ways).toHaveCount(2);
   await expect(ways.nth(0)).toContainText('Мудрость (Внимательность)');
   await expect(ways.nth(1)).toContainText('Интеллект (Анализ)');
