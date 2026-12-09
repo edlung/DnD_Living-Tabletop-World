@@ -8,12 +8,19 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
   (`reviews/OWNER_TABLE_PLAYTEST_2026-12-09.json`). The playtest's 28 findings are in
   `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
   `work-orders/TABLE_PLAYTEST_FIXES_2026-12-09.md`; ADR 0111.
-- Status: findings 1–11 fixed in four pull requests stacked from main 42184f40 —
-  `claude/playtest-phone` (1, 3, 4), `claude/playtest-fight` (2, 10), `claude/playtest-scene`
-  (5, 6, 9, 11), `claude/playtest-frame` (8, 7). Completion report
-  `reports/PLAYTEST_FIXES_2026-12-09.md`. Findings 12–28 are not authorized and wait for the
-  owner's numbers. Merging and deploying stay the owner's; a deploy needs the client and the 55
-  rebuilt books, not the relay.
+- Status: findings 1–11 fixed in four pull requests — 227 `claude/playtest-phone` (1, 3, 4), 228
+  `claude/playtest-fight` (2, 10), 229 `claude/playtest-scene` (5, 6, 9, 11), 230
+  `claude/playtest-frame` (8, 7) — all green on CI and **merged 2026-12-09** on the owner's «Да,
+  сливай» (main f3b12c8e). Completion report `reports/PLAYTEST_FIXES_2026-12-09.md`.
+- Deployed 2026-12-09 on the owner's «Да, выкатывай»: the client and all 55 books built from main
+  f3b12c8e (`pnpm run table:library`), static release `f3b12c8e` on the site (the previous one,
+  `4ea5747e`, kept beside it); the relay was not touched. Checked on the site in a clean Chromium
+  and iPad WebKit: the five `tests/table/playtest-*.spec.ts` journeys with `LTW_TABLE_BASE_URL` set
+  to the site, 26 of 26, the phone's damage and pause among them over the site's own relay; the
+  DM's book of «Сломанное колесо» opened from the shelf with every picture, and a hero's card of
+  that book at 0 hit points shows «Без сознания» and rises with 1. Not checked: a real tablet,
+  phone or TV. A browser that opened the site before needs a second open for the new build.
+- Findings 12–28 are not authorized and wait for the owner's numbers.
 
 ## Request — a scene as a script, 2026-12-06
 
