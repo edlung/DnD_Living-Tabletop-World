@@ -166,12 +166,12 @@ function summarySheet(campaign: Campaign, encounter: Encounter, state: FightStat
     <header class="fsheet-head"><div class="fsheet-title"><span class="eyebrow">Бой окончен · ${campaign.places[encounter.location]?.name ?? ''}</span><h2>${encounter.title}</h2></div></header>
     <div class="summary">
       <p class="summary-lead">Раундов: <b>${s.rounds}</b>${s.fallen.length ? h` · Пали: <b>${s.fallen.join(', ')}</b>` : ' · Никто не пал'}</p>
+      ${downNote(campaign, state)}
       <table class="summary-table"><thead><tr><th>Участник</th><th>Нанёс урона</th><th>Получил</th><th></th></tr></thead>
       <tbody>${s.lines.map((l) => h`<tr class="side-${l.side}"><td>${l.name}</td><td>${l.dealt}</td><td>${l.taken}</td><td>${l.fell ? 'пал' : ''}</td></tr>`)}</tbody></table>
       <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на закладке «Герои».</p>
       <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-close">Закрыть итог</button>
       <button type="button" class="paper-btn" data-act="fight-resume">Вернуться в бой</button></div>
-      ${downNote(campaign, state)}
       ${(state.log ?? []).length ? h`<section class="summary-log"><h4 class="slip-sub">Журнал боя</h4><ol class="fight-log">${[...(state.log ?? [])].reverse().map((l) => h`<li class="${l.public ? '' : 'is-private'}"><small>р. ${l.round}</small> ${l.text}</li>`)}</ol></section>` : ''}
     </div>
   </div>`;

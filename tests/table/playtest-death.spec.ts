@@ -91,7 +91,7 @@ test('the DM’s fight and rules follow the book’s setting', async ({ page }) 
   for (const key of '99') await page.locator(`.keypad [data-key="${key}"]`).click();
   await page.locator('.keypad [data-key="ok"]').click();
   await expect(page.locator('.slip .slip-hp')).toContainText('0/');
-  await expect(page.locator('.slip .slip-death')).toHaveText(
+  await expect(page.locator('.slip .slip-down')).toHaveText(
     'Без сознания: встанет после боя с 1 хитом',
   );
 

@@ -157,6 +157,15 @@
 .slip-death[data-state='dead'] {
   color: var(--danger);
 }
+/* A book that rolls no death saves: what follows for a hero at 0, under the numbers. */
+.slip-down {
+  margin: 8px 0 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
 .slip-row {
   display: flex;
   flex-wrap: wrap;

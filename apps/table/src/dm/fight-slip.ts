@@ -56,12 +56,12 @@ function hpBlock(f: Fighter, gentle: boolean): Html {
     const saves = f.saves;
     const dying = f.hp === 0 && saves;
     return h`<div class="slip-hp is-phone"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b><small>с телефона · ${ago(f.heard)}</small>
-      ${gentle && f.hp === 0 ? h`<span class="slip-death" data-state="stable">${DOWN_WORD}</span>` : dying ? h`<span class="slip-death" data-state="${deathState(saves)}">Спасброски: ${saves.ok} успех · ${saves.fail} провал</span>` : ''}</div>`;
+      ${dying && !gentle ? h`<span class="slip-death" data-state="${deathState(saves)}">Спасброски: ${saves.ok} успех · ${saves.fail} провал</span>` : ''}</div>`;
   }
   if (f.hp === null)
     return h`<div class="slip-hp"><span>Хиты</span><b>—</b><small>не ведутся</small></div>`;
   const share = f.maxHp ? Math.max(0, Math.min(1, f.hp / f.maxHp)) : 1;
-  return h`<div class="slip-hp"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b>${f.temp ? h`<small>врем. ${f.temp}</small>` : ''}${f.byDm ? h`<small>ведёт мастер</small>` : ''}${gentle && f.kind === 'hero' && f.hp === 0 ? h`<span class="slip-death" data-state="stable">${DOWN_WORD}</span>` : ''}
+  return h`<div class="slip-hp"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b>${f.temp ? h`<small>врем. ${f.temp}</small>` : ''}${f.byDm ? h`<small>ведёт мастер</small>` : ''}
     <i class="slip-bar" style="--hp:${share.toFixed(3)}"></i></div>`;
 }
 
@@ -101,6 +101,7 @@ export function figureSlip(
       <div><span>Скорость</span><b>${speed}<small> фт</small></b></div>
       <div><span>Иниц.</span><button type="button" class="init-edit" data-act="fight-keypad" data-id="${f.id}" data-purpose="init" aria-label="Инициатива ${f.init}: изменить" title="Ввести инициативу, брошенную настоящим кубиком"><b>${f.init}</b>${icon('pen')}</button></div>
     </div>
+    ${campaign.noDeathSaves && f.kind === 'hero' && f.hp === 0 ? h`<p class="slip-down" role="status">${DOWN_WORD}</p>` : ''}
     ${
       kept
         ? h`<div class="slip-row"><button type="button" class="paper-btn is-hurt" data-act="fight-keypad" data-id="${f.id}" data-purpose="damage">Урон</button>
