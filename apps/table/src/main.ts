@@ -37,6 +37,7 @@ import './styles/evening-close.css';
 import './styles/check.css';
 import './styles/script.css';
 import './styles/frame.css';
+import './styles/tv-sofa.css';
 
 import { allowSound } from './sound.ts';
 import { mountBook } from './dm/book.ts';

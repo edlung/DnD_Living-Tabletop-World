@@ -120,6 +120,7 @@ const ICON_PATHS: Readonly<Record<string, string>> = {
   pause: '<path d="M9 5v14M15 5v14"/>',
   flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
   undo: '<path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
+  code: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2h-2zM18 18h2v2h-2zM18 14h2M14 18v2"/>',
 };
 
 export function icon(name: keyof typeof ICON_PATHS): Html {

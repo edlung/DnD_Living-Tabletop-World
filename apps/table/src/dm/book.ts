@@ -17,7 +17,7 @@ import { tableRoom } from '../remote/room.ts';
 import { mountTv, type TvHandle } from '../tv/screen.ts';
 import { heroesSpread, peopleSpread, worldSpread } from './atlas.ts';
 import { personCard } from './cards.ts';
-import { callOnTv } from './call.ts';
+import { callOnTv, castView } from './call.ts';
 import { bindBoardDrag } from './fight-drag.ts';
 import { fightHeard, fightStatus } from './fight-heard.ts';
 import { fightAction, fightSheetOf, fightSpread, startFight, useRoller } from './fight.ts';
@@ -292,7 +292,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   bindBoardDrag(campaign, dm, redrawFight);
 
   const cast = (view: TvView, button: HTMLElement | null) => {
-    show(campaign.id, view);
+    show(campaign.id, castView(campaign, view, toast));
     button?.classList.add('is-sent');
     window.setTimeout(() => button?.classList.remove('is-sent'), 1200);
     preview(4500);

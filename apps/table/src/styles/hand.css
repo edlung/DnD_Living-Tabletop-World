@@ -343,3 +343,47 @@
 .hurt-notice b {
   font-size: 1.1rem;
 }
+
+/* The hero's code from the head of the page (playtest 2026-12-09, finding 21). */
+.face-code {
+  position: relative;
+  flex: none;
+  align-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.face-code .person-face {
+  display: block;
+}
+.face-code i {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 45%);
+}
+.face-code i .icon {
+  width: 22px;
+  height: 22px;
+}
+.qr-overlay .qr-close {
+  min-width: 160px;
+  min-height: 48px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 6px;
+  background: #16120e;
+  color: #fff;
+  font: 700 1rem/1.2 var(--font-ui);
+}
+.qr-overlay .qr-close:hover {
+  background: #33291f;
+}

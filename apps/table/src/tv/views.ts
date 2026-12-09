@@ -7,6 +7,7 @@ import type { FightState, TvView } from '../link.ts';
 import { evening } from '../words.ts';
 import { classLine } from '../player/subclass.ts';
 import { TOLD_MARKS } from '../dm/told.ts';
+import { handoutPages } from '../handout-pages.ts';
 
 /**
  * What the TV draws for each kind of moment the DM sends (docs/OFFLINE_TABLE_PLAN.md §3): only
@@ -27,6 +28,17 @@ export interface BoardMarks {
   /** Figures that can be picked as the target now. */
   readonly targets?: readonly string[];
   readonly picked?: string | null;
+}
+
+/**
+ * A figure's name for a small label the sofa can read: the first word, with its number when the
+ * book has several of a kind («Бран», «Гоблин 2»). The full name was cut to «Бран Кам…» in type
+ * of 10 px, and the figures on the map had none (playtest 2026-12-09, finding 18).
+ */
+export function shortName(name: string): string {
+  const words = name.trim().split(/\s+/);
+  const last = words.length > 1 ? (words[words.length - 1] ?? '') : '';
+  return `${words[0] ?? ''}${/^\d+$/.test(last) ? ` ${last}` : ''}`;
 }
 
 const cellStyle = (c: Cell, w: number, hgt: number) =>
@@ -62,12 +74,14 @@ export function fightBoard(
       interactive && f.hp !== null && f.maxHp
         ? h`<i class="token-bar" style="--hp:${Math.max(0, Math.min(1, f.hp / f.maxHp)).toFixed(3)}"></i>`
         : '';
+    // A name by the board's side edge is laid inward, not cut by it.
+    const edge = interactive ? '' : f.x < 1 ? 'at-left' : f.x >= w - 1 ? 'at-right' : '';
     const tag = conditions[0]
       ? h`<b class="token-tag">${CONDITIONS[conditions[0].id].name}${conditions.length > 1 ? ` +${String(conditions.length - 1)}` : ''}</b>`
       : '';
     return h`<button type="button" class="token ${state}" style="left:${left.toFixed(2)}%;top:${top.toFixed(2)}%;--cells:${w}" data-token="${f.id}" ${interactive ? '' : raw('tabindex="-1"')} aria-label="${f.name}${conditions.length ? `: ${conditions.map((c) => CONDITIONS[c.id].name).join(', ')}` : ''}">
       ${f.img ? h`<img src="${f.img}" alt="" draggable="false" />` : h`<span>${f.name.slice(0, 1)}</span>`}${bar}
-    </button>${tag ? h`<span class="token-label" style="left:${left.toFixed(2)}%;top:${(((f.y + 1) / hgt) * 100).toFixed(2)}%">${tag}</span>` : ''}`;
+    </button>${tag || !interactive ? h`<span class="token-label ${edge}" style="left:${left.toFixed(2)}%;top:${(((f.y + 1) / hgt) * 100).toFixed(2)}%">${interactive ? '' : h`<b class="token-name">${shortName(f.name)}</b>`}${tag}</span>` : ''}`;
   });
   // Difficult ground and cover: drawn on a plain battlefield; on a painted map only for the DM.
   const ground =
@@ -87,7 +101,7 @@ function order(fight: FightState): Html {
     const down = f.hp !== null && f.hp <= 0;
     return h`<li class="${index === fight.turn ? 'is-turn' : ''} side-${f.side} ${down ? 'is-down' : ''}">
       ${f.img ? h`<img src="${f.img}" alt="" />` : h`<span class="tv-order-letter">${f.name.slice(0, 1)}</span>`}
-      <span class="tv-order-name">${f.name}</span></li>`;
+      <span class="tv-order-name">${shortName(f.name)}</span></li>`;
   })}</ol>`;
 }
 
@@ -140,10 +154,12 @@ export function renderView(campaign: Campaign, view: TvView): Html {
     }
     case 'handout': {
       const handout = campaign.handouts.find((x) => x.key === view.handout);
-      const length = handout?.text.length ?? 0;
-      const size = length > 1100 ? 'is-long' : length > 550 ? 'is-mid' : 'is-short';
+      // Upright type the sofa can read; a long handout goes page by page (finding 18).
+      const pages = handoutPages(handout?.text);
+      const page = Math.min(view.page ?? 0, pages.length - 1);
       return h`<div class="tv-layer tv-handout"><div class="tv-velvet"></div>
-        <article class="tv-paper ${size}"><h2>${handout?.title ?? ''}</h2><div class="tv-paper-text">${paragraphs(handout?.text)}</div></article></div>`;
+        <article class="tv-paper"><h2>${handout?.title ?? ''}</h2><div class="tv-paper-text">${paragraphs(pages[page])}</div>
+        ${pages.length > 1 ? h`<p class="tv-paper-page">${page + 1} / ${pages.length}</p>` : ''}</article></div>`;
     }
     case 'told': {
       const place = view.place ? campaign.places[view.place] : undefined;
@@ -191,4 +207,15 @@ export function viewLabel(campaign: Campaign, view: TvView): string {
     case 'fight':
       return `Бой, раунд ${String(view.fight.round)}`;
   }
+}
+
+/**
+ * A handout's page that still runs past its paper is set a little smaller: the pages are cut by an
+ * estimate of rows (`handout-pages.ts`), and a row of long words can break sooner than counted.
+ */
+export function fitPaper(layer: HTMLElement): void {
+  const paper = layer.querySelector<HTMLElement>('.tv-paper');
+  if (!paper) return;
+  for (let fit = 0.94; paper.scrollHeight > paper.clientHeight + 1 && fit > 0.7; fit -= 0.06)
+    paper.style.setProperty('--fit', fit.toFixed(2));
 }

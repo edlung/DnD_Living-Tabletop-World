@@ -112,9 +112,9 @@ function heroPage(campaign: Campaign, hero: Hero | undefined): Html {
   const classes = classLine(s);
   return h`<article class="hero-page">
     <header class="person-head">
-      ${hero.img ? h`<img class="person-face" src="${hero.img.thumb ?? hero.img.src}" alt="" />` : ''}
+      ${hero.img ? h`<button type="button" class="face-code" data-act="qr-big" data-name="${hero.name}" aria-label="Показать код героя ${hero.name} крупно" title="Код героя крупно — показать игроку"><img class="person-face" src="${hero.img.thumb ?? hero.img.src}" alt="" /><i>${icon('code')}</i></button>` : ''}
       <div><span class="eyebrow">${classes}</span><h3>${hero.name}</h3>
-      <div class="person-casts">${castButton({ kind: 'portrait', person: hero.key }, 'Представить на ТВ')}<button type="button" class="cast is-quiet name-edit" data-act="hero-rename" data-hero="${hero.key}" aria-label="Имя героя: изменить" title="Дать герою имя, которое выбрал игрок">${icon('pen')}<span>Имя</span></button>${raw(classButton(hero.key))}${canHand() ? h`<button type="button" class="cast is-quiet hand-open" data-act="hero-hand" data-hero="${hero.key}" title="Находка, монеты, записка или раздатка — на телефон игрока">${icon('scroll')}<span>Передать</span></button>` : ''}</div></div>
+      <div class="person-casts"><button type="button" class="cast code-open" data-act="qr-big" data-name="${hero.name}" title="Код героя во весь экран: игрок наводит камеру телефона">${icon('code')}<span>Код игроку</span></button>${castButton({ kind: 'portrait', person: hero.key }, 'Представить на ТВ')}<button type="button" class="cast is-quiet name-edit" data-act="hero-rename" data-hero="${hero.key}" aria-label="Имя героя: изменить" title="Дать герою имя, которое выбрал игрок">${icon('pen')}<span>Имя</span></button>${raw(classButton(hero.key))}${canHand() ? h`<button type="button" class="cast is-quiet hand-open" data-act="hero-hand" data-hero="${hero.key}" title="Находка, монеты, записка или раздатка — на телефон игрока">${icon('scroll')}<span>Передать</span></button>` : ''}</div></div>
     </header>
     <div class="hero-stats">
       <span><b>${s.armorClass}</b>КД</span>${hitPointsCell(campaign, hero)}

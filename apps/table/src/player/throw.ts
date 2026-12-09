@@ -46,6 +46,13 @@ let open: {
   closable: boolean;
 } | null = null;
 let holdTimer = 0;
+/**
+ * What lay under a closed throw stays deaf for a moment (playtest 2026-12-09, finding 26): a press
+ * aimed at «Закрыть» as the throw went by itself landed on the page's own button under it — the
+ * «Ночь» bookmark, on a narrow screen. `wake` ends the moment at once (the next throw, a test).
+ */
+const DEAF_MS = 500;
+let deaf: { readonly timer: number; readonly wake: () => void } | null = null;
 
 export function closeThrow(): void {
   generation += 1;
@@ -54,9 +61,14 @@ export function closeThrow(): void {
   const { host, stages, restore, inert } = open;
   open = null;
   for (const stage of stages) stage.dispose();
-  for (const element of inert) element.inert = false;
   host.remove();
-  if (restore instanceof HTMLElement) restore.focus({ preventScroll: true });
+  const wake = () => {
+    deaf = null;
+    for (const element of inert) element.inert = false;
+    if (restore instanceof HTMLElement) restore.focus({ preventScroll: true });
+  };
+  if (!inert.length) wake();
+  else deaf = { timer: window.setTimeout(wake, DEAF_MS), wake };
 }
 
 /** A seeded random source for the throw's shape (the value itself is already rolled). */
@@ -82,6 +94,10 @@ export async function openThrow(
 ): Promise<void> {
   const closable = options.closable ?? true;
   closeThrow();
+  if (deaf) {
+    window.clearTimeout(deaf.timer);
+    deaf.wake();
+  }
   const run = generation;
   const palette = paletteOf(request.campaign);
   const dice = physical(request.result);
