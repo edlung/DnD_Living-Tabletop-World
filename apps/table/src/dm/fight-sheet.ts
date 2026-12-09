@@ -117,7 +117,7 @@ function slipOf(campaign: Campaign, encounter: Encounter, state: FightState, ui:
   const mode = ui.mode;
   switch (mode.kind) {
     case 'target':
-      return targetSlip(campaign, encounter, state, mode);
+      return targetSlip(campaign, encounter, state, mode, ui.notice);
     case 'result':
       return resultSlip(campaign, encounter, state, mode.attempt, mode.asked);
     case 'keypad':

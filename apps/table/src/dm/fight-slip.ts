@@ -157,6 +157,7 @@ export function targetSlip(
   encounter: Encounter,
   state: FightState,
   mode: Extract<Mode, { kind: 'target' }>,
+  notice: string | null = null,
 ): Html {
   const attacker = state.fighters.find((f) => f.id === mode.attacker);
   if (!attacker) return raw('');
@@ -185,6 +186,7 @@ export function targetSlip(
         : `${attack?.name ?? 'Атака'}: по кому?`;
   return h`${back}<header class="slip-head">${face(attacker)}<div><span class="eyebrow">${attacker.name}</span><h3>${what}</h3></div></header>
     ${owedAsk(state, mode)}
+    ${notice ? h`<p class="slip-notice" role="status">${notice}</p>` : ''}
     ${
       far && distanceFt(attacker, far) > reach
         ? h`<div class="slip-warn" role="alert"><b>${far.name} не в досягаемости</b>

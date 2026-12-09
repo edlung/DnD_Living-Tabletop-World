@@ -51,7 +51,8 @@ test('a player’s device keeps «Мои герои» on its shelf', async ({ pa
   await page.goto('/#player-lighthouse-tess');
   await expect(page.locator('.player .vitals')).toBeVisible();
   await page.goto('/#player-lighthouse-finn');
-  await expect(page.locator('.player .vitals')).toBeVisible();
+  // Finn's own card, not Tess's still on the screen while the book loads.
+  await expect(page.locator('.player .hero-name-plate h1')).toContainText('Финн');
 
   await page.goto('/#start');
   const mine = page.locator('.my-heroes li');
