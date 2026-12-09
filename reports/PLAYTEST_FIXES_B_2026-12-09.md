@@ -4,7 +4,8 @@ Owner record `reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json` («дальше п
 session as section B of the playtest's report); findings in
 `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
 `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; decisions in ADR 0112 (proposed). Four pull
-requests stacked from main 097db17a: 232, 233, 234, 235. Nothing is merged or deployed.
+requests stacked from main 097db17a: 232, 233, 234, 235 — merged 2026-12-09 on the owner's «Да,
+сливай» (main 81e4a8c9). Nothing is deployed.
 
 ## What changed
 
@@ -65,6 +66,9 @@ requests stacked from main 097db17a: 232, 233, 234, 235. Nothing is merged or de
   400 unit tests of `apps/table`.
 - All 314 table journeys in Chromium and iPad WebKit on the top of the stack, the four new
   `tests/table/playtest-b-*.spec.ts` among them.
+- After the fixes that CI asked for (below): every CI step run locally on the final top
+  (`scripts/ci-local.sh` on 6f8c6139 — 640 unit tests, the floor, 316 journeys), hosted CI green on
+  all four pull requests, and main 81e4a8c9 holds exactly that tree (no difference).
 - `pnpm validate` on the top of the stack (3aa630c4): green — format, lint, typecheck, context
   budget, 640 unit tests, the build, the old-browser floor (`table:floor`), 314 journeys. The first
   push of pull request 234 failed that floor in CI (a lookbehind in `handout-pages.ts`); fixed in

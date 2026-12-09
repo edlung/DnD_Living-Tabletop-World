@@ -6,14 +6,15 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
 
 - Owner: «дальше по плану» (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). The session read it
   as section B of `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`, findings 12–28, each as the
-  report proposed; work order `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; ADR 0112
-  (proposed).
-- Status: four stacked pull requests from main 097db17a, **open, not merged, not deployed** — 232
-  `claude/playtest-b-fight` (12, 19, 25), 233 `claude/playtest-b-evening` (13–17, 23), 234
-  `claude/playtest-b-screens` (18, 21, 24, 26), 235 `claude/playtest-b-shelf` (20, 22, 27, 28).
-  Completion report `reports/PLAYTEST_FIXES_B_2026-12-09.md` with what was checked, the session's
-  own choices and what waits for the owner (the books' word «ведущий», the steps' «на странице
-  стола»). Merging and deployment are the owner's.
+  report proposed; work order `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; ADR 0112.
+- Status: four pull requests stacked from main 097db17a — 232 `claude/playtest-b-fight` (12, 19,
+  25), 233 `claude/playtest-b-evening` (13–17, 23), 234 `claude/playtest-b-screens` (18, 21, 24,
+  26), 235 `claude/playtest-b-shelf` (20, 22, 27, 28) — all green on CI and **merged 2026-12-09**
+  on the owner's «Да, сливай» (main 81e4a8c9), in order, each pointed at main before its merge.
+  **Not deployed**: the site stays on static release `f3b12c8e`. Completion report
+  `reports/PLAYTEST_FIXES_B_2026-12-09.md` with what was checked, what CI found before the merge,
+  the session's own choices and what waits for the owner (the books' word «ведущий», the steps'
+  «на странице стола»). Deployment is the owner's.
 
 ## Request — playtest fixes, 2026-12-09
 
