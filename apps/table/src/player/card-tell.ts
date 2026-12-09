@@ -1,8 +1,10 @@
 import { soundOn } from '../sound.ts';
-import { readAsk, readGift, readRest } from '../remote/hand.ts';
+import { readAsk, readGift, readHurt, readRest } from '../remote/hand.ts';
 import { readTurn, wordFor, type RemoteTurn, type TurnWord } from '../remote/turn.ts';
 import { bindHand, type HandHost } from './card-hand.ts';
 import { readDiaryAsk } from '../remote/diary-share.ts';
+import { bindHurt } from './card-hurt.ts';
+import { pauseSeen } from './card-pause.ts';
 
 /**
  * What the card does with the book's word (offline Stage 1550, ADR 0095). For now the fight's
@@ -37,6 +39,8 @@ export function bindTell(host: HandHost): {
   const { root, hero } = host;
   // What the DM hands this player and asks of this phone (offline Stage 1570).
   const hand = bindHand(host);
+  // Damage the DM's fight dealt this hero (playtest 2026-12-09, finding 3).
+  const hurts = bindHurt(host);
   const line = root.querySelector<HTMLElement>('.turn-line');
   let was: TurnWord = 'none';
   let stale = 0;
@@ -81,11 +85,18 @@ export function bindTell(host: HandHost): {
         // The DM asks for this phone's diary (offline Stage 1750).
         const ask = readDiaryAsk(word.body);
         if (ask) hand.diary(ask);
+      } else if (word.kind === 'hurt') {
+        const hurt = readHurt(word.body);
+        if (hurt) hurts.heard(hurt);
+      } else if (word.kind === 'paused') {
+        // The DM answered a call for a pause: only the card that asked says so (finding 4).
+        if (pauseSeen(host.campaign)) hand.seen();
       } else if (word.kind === 'twice') hand.twice();
     },
     stop: () => {
       window.clearTimeout(stale);
       hand.stop();
+      hurts.stop();
     },
   };
 }

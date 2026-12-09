@@ -52,10 +52,14 @@ export interface Phones {
 }
 
 /**
- * The call for a pause in the book: a quiet notice at the top of the book that stays until the DM
- * presses «Понятно», never on the TV and without a name (ADR 0080).
+ * The call for a pause in the book: a notice at the top of the book, above every slip and the
+ * fight's sheet, that stays until the DM presses «Понятно», never on the TV and without a name
+ * (ADR 0080).
  */
-function pauseNotice(root: HTMLElement): { readonly show: () => void; readonly stop: () => void } {
+function pauseNotice(
+  root: HTMLElement,
+  seen: () => void,
+): { readonly show: () => void; readonly stop: () => void } {
   let notice: HTMLElement | null = null;
   const show = () => {
     const at = new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
@@ -72,13 +76,18 @@ function pauseNotice(root: HTMLElement): { readonly show: () => void; readonly s
     ok.addEventListener('click', () => {
       notice?.remove();
       notice = null;
+      delete root.dataset['pause'];
+      seen();
     });
+    // A mark on the TV's miniature too, for a DM who looks there first.
+    root.dataset['pause'] = 'asked';
     ok.focus({ preventScroll: true });
   };
   return {
     show,
     stop: () => {
       notice?.remove();
+      delete root.dataset['pause'];
     },
   };
 }
@@ -88,7 +97,19 @@ export function bindPhones(
   campaign: Campaign,
   toast: (text: string) => void,
 ): Phones {
-  const calls = pauseNotice(root);
+  // «Понятно» is told to the cards without a name: the one that asked says «Мастер увидел»
+  // (playtest 2026-12-09, finding 4).
+  const calls = pauseNotice(root, () => {
+    if (!relayAvailable()) return;
+    const body = { id: newId() };
+    void sendTell(tableRoom(campaign.id), {
+      v: 1,
+      campaign: campaign.id,
+      kind: 'paused',
+      to: null,
+      body,
+    });
+  });
   if (!relayAvailable())
     return { link: () => undefined, heard: () => undefined, pause: calls.show, stop: calls.stop };
   const badge = must<HTMLElement>(root, '.monitor-phones');

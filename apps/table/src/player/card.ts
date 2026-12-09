@@ -17,7 +17,7 @@ import { ABILITIES, ABILITY, CLASSES, SKILLS, WEAPONS, signed } from '../words.t
 import { closeThrow, openThrow } from './throw.ts';
 import { atLevel, MAX_LEVEL } from '../levels.ts';
 import type { RemoteRoll } from '../remote/message.ts';
-import { listenCards, sendPause, sendRoll, sendStatus } from '../remote/relay.ts';
+import { listenCards, sendRoll, sendStatus } from '../remote/relay.ts';
 import { deathSave } from '../fight/rules.ts';
 import { deathMarkup, NO_SAVES } from './death.ts';
 import { joinedRoom, sendsToTv, setSendsToTv } from '../remote/room.ts';
@@ -37,6 +37,8 @@ import { bindJumps, jumpsNav } from './card-jumps.ts';
 import { bindTell } from './card-tell.ts';
 import { givenName } from '../hero-names.ts';
 import { critNote, keptD20, classLine, survivor } from './subclass.ts';
+import { caption, lastRoll, THROW_HOLD_MS } from './card-last.ts';
+import { askPause } from './card-pause.ts';
 
 /**
  * The player's screen (docs/OFFLINE_TABLE_PLAN.md §5): the hero's card in the campaign's style on
@@ -74,7 +76,8 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
       <span class="player-campaign">${campaign.title}</span>
       <span class="player-tools">${tvToggle(campaign)}${pauseButton(campaign)}<button type="button" class="tool icon-only" data-p="sound" aria-label="Звук кубиков" aria-pressed="${String(soundOn())}">${icon(soundOn() ? 'sound' : 'mute')}</button></span>
     </header>${jumpsNav()}
-    <p class="turn-line" role="status" aria-live="polite" hidden></p></div>
+    <p class="turn-line" role="status" aria-live="polite" hidden></p>
+    <p class="last-roll" hidden></p></div>
     <p class="tv-heard" role="status" aria-live="polite"></p>
     <div class="keep-note" role="status" hidden></div>
     <div class="sheet"><div class="sheet-side">
@@ -289,12 +292,17 @@ export function mountPlayer(
       answered(n, count);
     });
   };
+  const showLast = lastRoll(root);
   const throwRoll = (spec: RollSpec) => {
     const { title, kind } = caption(spec.label);
     const who = kind ? `${hero.name} · ${kind}` : hero.name;
     const result = roll(spec);
     const note = critNote(hero.sheet, spec.label, result);
-    void openThrow(root, { campaign: campaign.id, who, title, result, ...(note ? { note } : {}) });
+    // The throw goes by itself, as the TV's does; the result stays in the head (playtest finding 1).
+    const request = { campaign: campaign.id, who, title, result, ...(note ? { note } : {}) };
+    void openThrow(root, request, { hold: THROW_HOLD_MS }).then(() => {
+      showLast(kind ? `${title}: ${kind}` : title, result);
+    });
     tellTable({ v: 1, campaign: campaign.id, who, title, result });
     return result;
   };
@@ -306,15 +314,7 @@ export function mountPlayer(
     save,
     throwRoll: (label, formula) => throwRoll(parse(formula, label)),
     items: hero.items,
-    askPause: async () => {
-      const room = joinedRoom(campaign.id);
-      const count = room ? await sendPause(room, campaign.id) : null;
-      return count === null
-        ? 'Нет связи со столом: скажите мастеру сами или покажите знак.'
-        : count === 0
-          ? 'Книга мастера сейчас закрыта: скажите мастеру сами.'
-          : 'Мастер увидел просьбу.';
-    },
+    askPause: () => askPause(campaign.id),
   });
   const letSleep = keepAwake();
   // The conditions the DM's fight puts on this hero (offline Stage 1400): kept beside the player's
@@ -328,6 +328,10 @@ export function mountPlayer(
     save,
     refresh: () => {
       comfort.refresh();
+    },
+    hurt: (amount) => {
+      save(takeDamage(kept, max, amount));
+      paintHp();
     },
   });
   const stopJumps = bindJumps(root);
@@ -463,16 +467,6 @@ export function mountPlayer(
     letSleep();
     closeThrow();
   };
-}
-
-/** What the throw's caption says: «Сила» large and «проверка» small, as Astra's sheet does. */
-function caption(label: string): { title: string; kind: string } {
-  if (/^к\d+$/.test(label)) return { title: 'Бросок кубиков', kind: '' };
-  const [first, second] = label.split(': ');
-  if (!second || !first) return { title: label, kind: '' };
-  return first === 'Проверка' || first === 'Спасбросок'
-    ? { title: second, kind: first.toLowerCase() }
-    : { title: first, kind: second };
 }
 
 export function mountPicker(host: HTMLElement, campaign: Campaign): () => void {

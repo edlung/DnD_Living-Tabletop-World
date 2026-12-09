@@ -263,7 +263,9 @@
   position: fixed;
   top: max(18px, calc(env(safe-area-inset-top, 0px) + 10px));
   left: 50%;
-  z-index: 75;
+  /* Above every slip of the book (80) and the hero's code (90): a call for a pause is never under
+     the thing the DM is busy with. */
+  z-index: 95;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -316,4 +318,9 @@
   .cond-row.is-news .cond-open {
     animation: none;
   }
+}
+/* …and a ring on the TV's miniature until the DM answers it (playtest 2026-12-09, finding 4). */
+[data-pause='asked'] .monitor-screen {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
 }
