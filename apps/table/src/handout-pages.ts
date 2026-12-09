@@ -16,12 +16,19 @@ const GAP = 0.33;
 /** What a paragraph takes of a page, in rows. */
 export const rowsOf = (paragraph: string): number => Math.ceil(paragraph.length / ROW) + GAP;
 
+/**
+ * A paragraph's sentences: cut after a full stop, a question, an ellipsis or a closing quote that
+ * a space follows. Written without a lookbehind, which Safari before 16.4 does not load (ADR 0100).
+ */
+const sentences = (paragraph: string): string[] =>
+  (paragraph.match(/[\s\S]*?[.!?…»]\s+|[\s\S]+$/g) ?? []).map((s) => s.trimEnd()).filter(Boolean);
+
 /** Sentences of a paragraph too long for one page, gathered into pieces that fit. */
 function pieces(paragraph: string, rows: number): string[] {
   const room = Math.floor(rows - GAP) * ROW;
   const out: string[] = [];
   let line = '';
-  for (const part of paragraph.split(/(?<=[.!?…»])\s+/)) {
+  for (const part of sentences(paragraph)) {
     for (let rest = part; rest; rest = rest.slice(room)) {
       const piece = rest.slice(0, room);
       if (line && line.length + piece.length + 1 > room) {
