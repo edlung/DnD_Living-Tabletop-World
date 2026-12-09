@@ -92,10 +92,11 @@ jobs:
       - name: Install (frozen lockfile)
         run: pnpm install --frozen-lockfile
 
-      # The starter book and the one the journeys add from a file; every library book's pack is
-      # checked without encoding by the unit tests (scripts/table-packs/books.test.ts).
+      # The starter book and the two the journeys add from a file (a long campaign and the
+      # one-evening book); every library book's pack is checked without encoding by the unit tests
+      # (scripts/table-packs/books.test.ts).
       - name: Book packs
-        run: node scripts/table-packs/build.ts --books lighthouse,marrow-crown
+        run: node scripts/table-packs/build.ts --books lighthouse,marrow-crown,broken-wheel
 
       - name: Build the table client
         run: pnpm run table:build

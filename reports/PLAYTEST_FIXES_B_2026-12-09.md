@@ -75,6 +75,19 @@ requests stacked from main 097db17a: 232, 233, 234, 235. Nothing is merged or de
   page, the Heroes page and the large code, the fight's slips, the note); the shelf at 1440, 766
   and 390 and its empty search.
 
+## Found by CI after the pull requests were opened
+
+- **A far move closed the target list** (pull request 232). With the acting figure dragged past
+  its speed while a target was being chosen, the word about the move replaced the slip; whether
+  it happened depended on the initiative's luck, so the journey failed now and then. The word now
+  stands over the list (`dm/fight-drag.ts`, `targetSlip`); a journey covers it.
+- **«Мои герои» journey** (pull request 234) went on before the second hero's card was up; it now
+  waits for that card. A fault of the journey, not of the table.
+- **The shelf's journey** (pull request 235) adds «Ночь в «Сломанном колесе»» from a file, and CI
+  built only two books' files; the one-evening book is now in CI's list.
+- Repeating the phone journeys a dozen times in a row runs into the relay's limit of posts per
+  address (150 a minute) and loses words; one run of the whole set stays well under it.
+
 ## Not checked
 
 - A real TV, tablet, phone or a phone's camera on the hero's code.
