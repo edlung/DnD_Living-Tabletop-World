@@ -186,7 +186,11 @@ export function bindHand(host: HandHost): {
       );
     },
     seen: () => {
-      say('Мастер увидел просьбу о паузе.', [['ok', 'Понятно']]);
+      const words = 'Мастер увидел просьбу о паузе.';
+      // The sheet the call was made from may still be open: its own line says it too.
+      const waiting = root.querySelector<HTMLElement>('.sheet-slot [data-pause-answer]');
+      if (waiting) waiting.textContent = words;
+      say(words, [['ok', 'Понятно']]);
     },
     stop: () => {
       root.removeEventListener('click', onClick);
