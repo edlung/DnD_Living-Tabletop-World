@@ -37,6 +37,16 @@ const encode = (value: unknown) =>
   deflateRawSync(JSON.stringify(value), { level: 9 }).toString('base64url');
 
 describe('a hero in a QR code', () => {
+  it('carries the book’s word that it rolls no death saving throws, and nothing else in its place', async () => {
+    const plain = await decodeHeroCode(encode(heroPayload(book, hero)));
+    expect('noDeathSaves' in plain.book).toBe(false);
+    expect(heroFromCode(plain, null).campaign.noDeathSaves).toBeUndefined();
+    const gentle = await decodeHeroCode(encode(heroPayload({ ...book, noDeathSaves: true }, hero)));
+    expect(heroFromCode(gentle, null).campaign.noDeathSaves).toBe(true);
+    const forged = { ...heroPayload(book, hero), book: { ...book, noDeathSaves: 'yes' } };
+    await expect(decodeHeroCode(encode(forged))).rejects.toBeInstanceOf(HeroCodeError);
+  });
+
   it('reads back the sheet the builder wrote', async () => {
     const code = await decodeHeroCode(encode(heroPayload(book, hero)));
     expect(code.hero.name).toBe('Ася Вереск');

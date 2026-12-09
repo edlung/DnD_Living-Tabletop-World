@@ -19,7 +19,7 @@ import { atLevel, MAX_LEVEL } from '../levels.ts';
 import type { RemoteRoll } from '../remote/message.ts';
 import { listenCards, sendRoll, sendStatus } from '../remote/relay.ts';
 import { deathSave } from '../fight/rules.ts';
-import { deathMarkup, NO_SAVES } from './death.ts';
+import { downMarkup, NO_SAVES, settled } from './death.ts';
 import { joinedRoom, sendsToTv, setSendsToTv } from '../remote/room.ts';
 import { featuresPanel, hpNote, inspirationChip, restPanel } from './card-parts.ts';
 import { bindComfort } from './card-comfort.ts';
@@ -107,7 +107,7 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
       <button type="button" class="vital is-roll" data-p="roll" data-formula="1к20${signed(initiative(s)).replace('−', '-')}" data-label="Инициатива" data-d20="1" data-check="1"><b>${signed(initiative(s))}</b><span>Инициатива</span></button>
     </section>
     ${conditionRow(kept)}
-    <div class="death-slot">${kept.hp === 0 ? deathMarkup(kept.saves ?? NO_SAVES) : ''}</div>
+    <div class="death-slot">${kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, campaign.noDeathSaves === true) : ''}</div>
     </div><div class="sheet-main">
     <section class="panel attacks" data-part="attacks"><h2>Атаки</h2>${(s.attacksPerAction ?? 1) > 1 ? h`<p class="muted attacks-note">Атак за одно действие «Атака»: ${s.attacksPerAction ?? 1}</p>` : ''}<div class="weapons">${hero.weapons.map(
       (w) => {
@@ -185,6 +185,7 @@ export function mountPlayer(
     sheet: atLevel(written.sheet, at),
   };
   const max = hero.sheet.hitPoints.max;
+  const gentle = campaign.noDeathSaves === true;
   const key = `hero:${campaign.id}:${hero.key}`;
   const untouched: Kept = { hp: max, slots: [], max };
   const had = store.get<Kept | null>(key, null);
@@ -211,7 +212,7 @@ export function mountPlayer(
     kept: () => kept,
   });
   const save = (next: Kept) => {
-    kept = next;
+    kept = settled(next, gentle);
     store.set(key, kept);
     keep.changed();
   };
@@ -315,6 +316,7 @@ export function mountPlayer(
     throwRoll: (label, formula) => throwRoll(parse(formula, label)),
     items: hero.items,
     askPause: () => askPause(campaign.id),
+    gentle,
   });
   const letSleep = keepAwake();
   // The conditions the DM's fight puts on this hero (offline Stage 1400): kept beside the player's
@@ -419,6 +421,9 @@ export function mountPlayer(
           ? { ...kept, hp: 1, saves: NO_SAVES }
           : { ...kept, saves: after.saves },
       );
+      paintHp();
+    } else if (what === 'death-up') {
+      save({ ...kept, hp: 1, saves: NO_SAVES });
       paintHp();
     } else if (what === 'death-hurt') {
       save(takeDamage({ ...kept, temp: 0 }, max, 1));

@@ -3,7 +3,7 @@ import { pointsToSlot, slotToPoints } from './font-of-magic.ts';
 import { must } from '../html.ts';
 import type { RollResult } from '../roll.ts';
 import { mod, signed } from '../words.ts';
-import { deathMarkup, NO_SAVES } from './death.ts';
+import { downMarkup, NO_SAVES } from './death.ts';
 import {
   featuresPanel,
   hpNote,
@@ -51,6 +51,8 @@ export interface ComfortHost {
   readonly items: readonly Item[];
   /** Asks the table for a pause; resolves to what to tell the player. */
   readonly askPause: () => Promise<string>;
+  /** The book rolls no death saving throws (`Campaign.noDeathSaves`). */
+  readonly gentle: boolean;
 }
 
 export function bindComfort(host: ComfortHost): {
@@ -74,7 +76,7 @@ export function bindComfort(host: ComfortHost): {
     must<HTMLElement>(root, '.hp-note').innerHTML = hpNote(kept, max).text;
     root.classList.toggle('is-down', kept.hp === 0);
     must<HTMLElement>(root, '.death-slot').innerHTML =
-      kept.hp === 0 ? deathMarkup(kept.saves ?? NO_SAVES).text : '';
+      kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, host.gentle).text : '';
   };
   const swap = (selector: string, html: string) => {
     const old = root.querySelector(selector);
@@ -116,7 +118,7 @@ export function bindComfort(host: ComfortHost): {
     for (const el of behind()) el.inert = open !== null;
     root.classList.toggle('has-sheet', open !== null);
     slot.innerHTML = open
-      ? sheetMarkup(open, sheet, host.kept(), max, { value, arg, note }).text
+      ? sheetMarkup(open, sheet, host.kept(), max, { value, arg, note }, host.gentle).text
       : '';
   };
   const openSheet = (kind: SheetKind, from: HTMLElement) => {

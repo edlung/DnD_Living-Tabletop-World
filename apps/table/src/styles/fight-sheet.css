@@ -302,6 +302,14 @@
   font-family: var(--font-display);
   font-size: 1.35rem;
 }
+.summary-note {
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
 .summary-table {
   width: 100%;
   border-collapse: collapse;

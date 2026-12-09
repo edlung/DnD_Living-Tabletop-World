@@ -127,7 +127,7 @@ function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
   );
 }
 
-function longSheet(sheet: Sheet, kept: Kept, max: number): Html {
+function longSheet(sheet: Sheet, kept: Kept, max: number, gentle: boolean): Html {
   const spellcaster = sheet.spellSlots.max.some((n) => n > 0);
   return shell(
     'Долгий отдых',
@@ -137,7 +137,7 @@ function longSheet(sheet: Sheet, kept: Kept, max: number): Html {
       <li>все кости хитов</li>
       ${spellcaster ? h`<li>все ячейки заклинаний</li>` : ''}
       ${featuresAt(sheet).some((f) => f.uses) ? h`<li>все использования умений</li>` : ''}
-      ${kept.hp === 0 ? h`<li>спасброски от смерти начнутся заново</li>` : ''}
+      ${kept.hp === 0 && !gentle ? h`<li>спасброски от смерти начнутся заново</li>` : ''}
     </ul>
     <div class="sheet-actions">
       <button type="button" class="paper-btn is-quiet" data-p="sheet-close">Отмена</button>
@@ -160,6 +160,7 @@ export function sheetMarkup(
   kept: Kept,
   max: number,
   at: SheetState = { value: '', arg: '', note: null },
+  gentle = false,
 ): Html {
   switch (kind) {
     case 'hp':
@@ -167,7 +168,7 @@ export function sheetMarkup(
     case 'short':
       return shortSheet(sheet, kept, max);
     case 'long':
-      return longSheet(sheet, kept, max);
+      return longSheet(sheet, kept, max, gentle);
     case 'coin': {
       const coin = isCoin(at.arg) ? at.arg : 'gp';
       const name = COINS.find((c) => c.id === coin)?.name ?? 'Монеты';
@@ -183,6 +184,6 @@ export function sheetMarkup(
     case 'pause':
       return shell('Попросить паузу', pauseSheet(at.note ?? ''));
     case 'help':
-      return shell('Как играть', helpSheet());
+      return shell('Как играть', helpSheet(gentle));
   }
 }

@@ -34,6 +34,7 @@ import './styles/groups.css';
 import './styles/told.css';
 import './styles/check.css';
 import './styles/script.css';
+import './styles/frame.css';
 
 import { allowSound } from './sound.ts';
 import { mountBook } from './dm/book.ts';

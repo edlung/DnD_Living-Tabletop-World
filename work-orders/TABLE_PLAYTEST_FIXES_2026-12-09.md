@@ -41,3 +41,8 @@ are new kinds of `tell`, ADR 0095). Four pull requests, each stacked on the one 
 
 Unit tests beside the modules, journeys in `tests/table/` on Chromium and iPad WebKit,
 `pnpm validate`, the fixed paths replayed in a browser at the owner's sizes. No merge, no deploy.
+
+## Status
+
+Done 2026-12-09: all eleven findings, ADR 0111, completion report
+`reports/PLAYTEST_FIXES_2026-12-09.md`. Waits for the owner's review and merge.
