@@ -459,6 +459,7 @@ export function pick(campaign: Campaign, found: Local, id: string): boolean {
   }
   if (mode.kind === 'target' && id !== mode.attacker) {
     let state: FightState;
+    ui.notice = null;
     if (mode.damage !== undefined) {
       state = hurt(found.state, id, mode.damage, mode.attacker);
       ui.lastTarget.set(mode.attacker, id);
