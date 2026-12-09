@@ -79,6 +79,30 @@ test('the acting figure dropped past its speed is said on the slip', async ({ pa
   await expect(notice).toContainText('Отменено');
 });
 
+test('a far move while a target is being chosen leaves the list in hand', async ({ page }) => {
+  await page.goto('/#dm-lighthouse');
+  await startFight(page);
+  const turn = page.locator('.faces li.is-turn .face');
+  const id = (await turn.getAttribute('data-id')) ?? '';
+  await turn.click();
+  await page.locator('.slip [data-act="fight-attack"]').first().click();
+  await expect(page.locator('.target-list .target-btn').first()).toBeVisible();
+  const token = page.locator(`.fsheet .board [data-token="${id}"]`);
+  const board = await page.locator('.fsheet .board').boundingBox();
+  const from = await token.boundingBox();
+  if (!board || !from) throw new Error('no board');
+  const start = { x: from.x + from.width / 2, y: from.y + from.height / 2 };
+  const farX = start.x < board.x + board.width / 2 ? board.x + board.width - 12 : board.x + 12;
+  await page.mouse.move(start.x, start.y);
+  await page.mouse.down();
+  await page.mouse.move((start.x + farX) / 2, start.y, { steps: 4 });
+  await page.mouse.move(farX, start.y, { steps: 4 });
+  await page.mouse.up();
+  // The word is said, and the targets are still there to press.
+  await expect(page.locator('.slip .slip-notice')).toContainText('при скорости');
+  await expect(page.locator('.target-list .target-btn').first()).toBeVisible();
+});
+
 test('the summary counts what the phone took, and the hero’s page shows its hit points', async ({
   page,
   browser,

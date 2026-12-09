@@ -57,9 +57,11 @@ export function bindBoardDrag(
       const figure = now.state.fighters.find((f) => f.id === id);
       if (now.started && !now.ended && figure && now.state.fighters[now.state.turn]?.id === id) {
         const far = farMove(campaign, encounter, figure, { x: p.cx, y: p.cy });
-        if (far) {
+        // A target being chosen stays in hand: the word stands over its list. Any other slip the
+        // DM has open is not taken away.
+        if (ui.mode.kind === 'target' && ui.encounter === encounter.key) ui.notice = far;
+        else if (far && ui.mode.kind === 'idle') {
           focus(encounter.key);
-          ui.mode = { kind: 'idle' };
           ui.picked = id;
           ui.notice = far;
         }
