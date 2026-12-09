@@ -6,8 +6,7 @@ The books called the DM «ведущий»; the table's own pages say «маст
 in every tracked text of `campaigns/` and `fixtures/` — the sources, the DM books, the packages and
 table editions, and the studio's kept outputs (HTML, SVG maps, README) — word by word, the same
 way in every copy, so the copies stay equal; then it refreshes the digests that follow from a
-changed file, as spread.py does. `campaigns/distinctness/` is a record of a past rework and is
-left alone.
+changed file (copies.py).
 
 Only the masculine singular forms name the DM. The feminine and plural forms in the library are
 people of the story or participles («щель, ведущая в карман»). KEEP lists the masculine places
@@ -20,14 +19,12 @@ sources (`dm-word`).
 
 from __future__ import annotations
 
-import hashlib
-import json
 import re
-import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from copies import ROOT, carry, pending  # noqa: E402
 
 FORMS = {'ведущий': 'мастер', 'ведущего': 'мастера', 'ведущему': 'мастеру',
          'ведущим': 'мастером', 'ведущем': 'мастере'}
@@ -86,11 +83,6 @@ REWRITE: list[tuple[str, str, str]] = [
     ('strike-fund', 'Если мастер отказывается от беседы', 'Если Захар отказывается от беседы'),
 ]
 
-SUFFIXES = ('.json', '.html', '.md', '.svg')
-SKIP = ('campaigns/distinctness/',)
-RECORDS = ('library.json', 'verification.json')
-
-
 def cased(word: str) -> str:
     new = FORMS[word.lower()]
     if word.isupper():
@@ -120,55 +112,14 @@ def renamed(rel: str, text: str) -> str:
     return ''.join(out) + text[at:]
 
 
-def tracked() -> list[str]:
-    listed = subprocess.run(['git', 'ls-files', '-z', '--', 'campaigns', 'fixtures'], cwd=ROOT,
-                            check=True, capture_output=True, text=True).stdout.split('\0')
-    return [f for f in listed if f.endswith(SUFFIXES) and not f.startswith(SKIP)]
-
-
-def digests(path: Path) -> list[str]:
-    raw = path.read_bytes()
-    out = [hashlib.sha256(raw).hexdigest()]
-    if path.suffix == '.json':
-        canon = json.dumps(json.loads(raw), ensure_ascii=False, separators=(',', ':'), sort_keys=True)
-        out.append(hashlib.sha256(canon.encode()).hexdigest())
-    return out
-
-
 def main():
     check = '--check' in sys.argv[1:]
-    files = tracked()
-    changed: dict[str, str] = {}
-    for rel in files:
-        text = (ROOT / rel).read_text('utf-8')
-        fresh = renamed(rel, text)
-        if fresh != text:
-            changed[rel] = fresh
+    changed = pending(renamed)
     words = sum(len(left(rel, (ROOT / rel).read_text('utf-8'))) for rel in changed)
     if check:
         print(f'{words} places in {len(changed)} files still call the DM «ведущий»')
         sys.exit(1 if changed else 0)
-    swaps: dict[str, str] = {}
-    for rel, fresh in changed.items():
-        path = ROOT / rel
-        before = digests(path)
-        if path.suffix == '.json':
-            json.loads(fresh)
-        path.write_text(fresh, 'utf-8')
-        swaps.update(zip(before, digests(path)))
-    refreshed = 0
-    for rel in files:
-        if not rel.endswith(RECORDS):
-            continue
-        path = ROOT / rel
-        text = path.read_text('utf-8')
-        fresh = text
-        for old, new in swaps.items():
-            if old != new and old in fresh:
-                fresh = fresh.replace(old, new)
-                refreshed += 1
-        if fresh != text:
-            path.write_text(fresh, 'utf-8')
+    refreshed = carry(changed)
     print(f'{words} places in {len(changed)} files renamed, {refreshed} digests refreshed')
 
 
