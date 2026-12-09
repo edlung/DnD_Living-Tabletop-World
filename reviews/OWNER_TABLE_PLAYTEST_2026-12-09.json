@@ -5,7 +5,8 @@
   "words": [
     "Проверь игровой опыт мастера и игрока как человек. Прокликай все сценарии, руководствуясь браузером и лучшими практиками тестирования интерфейса. Для этого сыграй кампанию и выяви проблемы игрового опыта мастера и игрока, предложи решение.",
     "Чини 1–11",
-    "Да, сливай"
+    "Да, сливай",
+    "Да, выкатывай"
   ],
-  "decision": "Findings 1–11 are fixed as the report proposed, in four pull requests stacked on one another: the phone (1, 3, 4), the fight (2, 10), the scene (5, 6, 9, 11), the frame and the book's rule (8, 7). Findings 12–28 are not authorized. Merging and deploying stay the owner's. On «Да, сливай» (2026-12-09, asked after the report with CI green) pull requests 227–230 were merged into main as f3b12c8e; nothing was deployed."
+  "decision": "Findings 1–11 are fixed as the report proposed, in four pull requests stacked on one another: the phone (1, 3, 4), the fight (2, 10), the scene (5, 6, 9, 11), the frame and the book's rule (8, 7). Findings 12–28 are not authorized. Merging and deploying stay the owner's. On «Да, сливай» (2026-12-09, asked after the report with CI green) pull requests 227–230 were merged into main as f3b12c8e. On «Да, выкатывай» (2026-12-09, the answer to «Слить запись 231 и выкатывать main на сайт?») the record pull request 231 was merged and main f3b12c8e was deployed to the site as a static release with all 55 books rebuilt; the relay was not touched."
 }
