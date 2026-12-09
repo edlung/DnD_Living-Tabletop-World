@@ -110,9 +110,8 @@ test('the DM keeps the hit points of a hero with no phone, from fight to fight',
   await page.locator('.faces li.side-party .face').first().click();
   const name = await page.locator('.slip .slip-head h3').innerText();
   const hp = page.locator('.slip .slip-hp');
-  await expect(hp).toContainText('у игрока');
-  await expect(page.getByRole('button', { name: 'Урон', exact: true })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Вести хиты здесь' }).click();
+  // No phone ever spoke for the hero: the book keeps the hit points from the fight's start
+  // (playtest 2026-12-09, finding 10), with no press per hero.
   await expect(hp).toContainText('ведёт мастер');
   const [now, max] = (await hp.locator('b').innerText()).split('/').map(Number);
   expect(now).toBe(max);

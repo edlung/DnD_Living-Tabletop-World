@@ -8,7 +8,7 @@ import type { Mode as RollMode, Outcome } from '../fight/rules.ts';
 export interface Attempt {
   readonly attacker: string;
   readonly target: string;
-  /** The foe's attack in its block, or null for a hero's attack the player rolled. */
+  /** The attack in the figure's list (`fight-attacks.ts`), or null for a roll the player made. */
   readonly attack: number | null;
   readonly label: string;
   readonly total: number;
@@ -45,8 +45,15 @@ export type Mode =
       readonly damage?: number;
       /** A target out of the attack's reach, waiting for «всё равно». */
       readonly far?: string;
+      /** «Следующий ход» was pressed over damage that waits for its target (`fight-owed.ts`). */
+      readonly asked?: boolean;
     }
-  | { readonly kind: 'result'; readonly attempt: Attempt }
+  | {
+      readonly kind: 'result';
+      readonly attempt: Attempt;
+      /** «Следующий ход» was pressed over damage not applied (`fight-owed.ts`). */
+      readonly asked?: boolean;
+    }
   | {
       readonly kind: 'keypad';
       readonly target: string;
