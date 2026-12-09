@@ -113,6 +113,12 @@
   font-size: 1.4rem;
   color: var(--ink);
 }
+.hero-stats b small {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
 .handoff {
   display: grid;
   grid-template-columns: 160px 1fr;

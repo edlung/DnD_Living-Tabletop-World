@@ -3,6 +3,10 @@ import type { FightState } from '../link.ts';
 /**
  * The fight's summary (ADR 0078 §6), read from its log: how many rounds, who fell, and the damage
  * each figure dealt and took. A figure that left the fight keeps its line by its log's name.
+ *
+ * What a figure took is what came off its hit points (playtest 2026-12-09, finding 12): for a hero
+ * whose phone keeps them the DM's number is only said (`declared`), and the phone's own word
+ * (`lost`) is what counts. A hero who fell and stood up is not among the fallen.
  */
 export interface SummaryLine {
   readonly id: string;
@@ -10,7 +14,12 @@ export interface SummaryLine {
   readonly side: string;
   readonly dealt: number;
   readonly taken: number;
+  /** Said to a phone's hero and not confirmed by the phone's own count; 0 when they agree. */
+  readonly declared: number;
+  /** Fell at some moment of the fight. */
   readonly fell: boolean;
+  /** Down when the fight ended. */
+  readonly down: boolean;
 }
 
 export interface Summary {
@@ -19,29 +28,47 @@ export interface Summary {
   readonly fallen: readonly string[];
 }
 
+const add = (map: Map<string, number>, key: string, n: number) =>
+  map.set(key, (map.get(key) ?? 0) + n);
+
 export function summary(state: FightState): Summary {
-  const log = state.log ?? [];
   const dealt = new Map<string, number>();
   const taken = new Map<string, number>();
+  const said = new Map<string, number>();
+  const lost = new Map<string, number>();
   const fell = new Set<string>();
-  for (const line of log) {
+  for (const line of state.log ?? []) {
     if (line.amount !== undefined) {
-      if (line.by) dealt.set(line.by, (dealt.get(line.by) ?? 0) + line.amount);
-      if (line.to) taken.set(line.to, (taken.get(line.to) ?? 0) + line.amount);
+      if (line.by) add(dealt, line.by, line.amount);
+      if (line.to) add(line.declared ? said : taken, line.to, line.amount);
     }
+    if (line.lost !== undefined && line.to) add(lost, line.to, line.lost);
     if (line.fell) fell.add(line.fell);
   }
-  const lines = state.fighters.map((f) => ({
-    id: f.id,
-    name: f.name,
-    side: f.side,
-    dealt: dealt.get(f.id) ?? 0,
-    taken: taken.get(f.id) ?? 0,
-    fell: fell.has(f.id) || (f.kind !== 'hero' && f.hp !== null && f.hp <= 0),
-  }));
+  const lines = state.fighters.map((f) => {
+    const off = lost.get(f.id) ?? 0;
+    const told = said.get(f.id) ?? 0;
+    const down = f.hp !== null && f.hp <= 0;
+    return {
+      id: f.id,
+      name: f.name,
+      side: f.side,
+      dealt: dealt.get(f.id) ?? 0,
+      taken: (taken.get(f.id) ?? 0) + off,
+      declared: told === off ? 0 : told,
+      fell: fell.has(f.id) || (f.kind !== 'hero' && down),
+      down,
+    };
+  });
   return {
     rounds: state.round,
     lines,
-    fallen: lines.filter((l) => l.fell).map((l) => l.name),
+    fallen: lines.filter((l) => l.down).map((l) => l.name),
   };
+}
+
+/** The last cell of a line: down, or fell and stood up. */
+export function fate(line: SummaryLine, hero: boolean): string {
+  if (line.down) return hero ? 'без сознания' : 'пал';
+  return line.fell ? 'падал и встал' : '';
 }

@@ -46,13 +46,14 @@ export function heroCopies(campaign: Campaign): {
       tellTable(campaign);
       const mine = copyOf(campaign.id, heard.hero);
       const verdict = judge(mine, heard);
-      if (verdict === 'keep' && heard.state)
+      if (verdict === 'keep' && heard.state) {
         store.set(keyOf(campaign.id, heard.hero), {
           level: heard.level,
           at: heard.at,
           state: heard.state,
         } satisfies Copy);
-      else if (verdict === 'give' && mine)
+        repaint(campaign, heard.hero);
+      } else if (verdict === 'give' && mine)
         void sendRestore(tableRoom(campaign.id), {
           v: 1,
           campaign: campaign.id,
@@ -73,6 +74,28 @@ const when = (at: number): string =>
     minute: '2-digit',
   });
 
+/**
+ * The hero's hit points for the head of the page: as the phone's last copy has them, else the
+ * sheet's maximum alone (playtest 2026-12-09, finding 25: «31 хиты» above a copy that said 16 of 31).
+ */
+export function hitPointsCell(campaign: Campaign, hero: Hero): Html {
+  const state = copyOf(campaign.id, hero.key)?.state;
+  const max = state?.max ?? hero.sheet.hitPoints.max;
+  return state
+    ? h`<span class="hero-hp" data-hp-of="${hero.key}"><b>${state.hp}<small> / ${max}</small></b>хиты</span>`
+    : h`<span data-hp-of="${hero.key}"><b>${max}</b>хиты</span>`;
+}
+
+/** A copy came while the hero's page is open: its hit points and its line follow at once. */
+function repaint(campaign: Campaign, key: string): void {
+  const hero = campaign.heroes.find((x) => x.key === key);
+  if (!hero || typeof document === 'undefined') return;
+  for (const cell of document.querySelectorAll(`[data-hp-of="${CSS.escape(key)}"]`))
+    cell.outerHTML = hitPointsCell(campaign, hero).text;
+  for (const line of document.querySelectorAll(`[data-copy-of="${CSS.escape(key)}"]`))
+    line.outerHTML = copyLine(campaign, hero).text;
+}
+
 /** The line on the hero's page: what the book holds for the hero's player, and since when. */
 export function copyLine(campaign: Campaign, hero: Hero): Html {
   const copy = copyOf(campaign.id, hero.key);
@@ -85,7 +108,7 @@ export function copyLine(campaign: Campaign, hero: Hero): Html {
     ...(gold > 0 ? [`≈ ${String(gold).replace('.', ',')} зм`] : []),
     ...(state.found?.length ? [`находок: ${String(state.found.length)}`] : []),
   ];
-  return h`<div class="hero-copy"><p><b>Копия героя в этой книге</b> — ${parts.join(' · ')}. Телефон прислал её ${when(copy.at)}; если он потеряет героя, книга вернёт его таким.</p>
+  return h`<div class="hero-copy" data-copy-of="${hero.key}"><p><b>Копия героя в этой книге</b> — ${parts.join(' · ')}. Телефон прислал её ${when(copy.at)}; если он потеряет героя, книга вернёт его таким.</p>
     <button type="button" class="cast is-quiet" data-act="copy-forget" data-hero="${hero.key}">Забыть копию</button></div>`;
 }
 

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-09; this record is written by that session.",
+  "context": "Findings 1–11 of the playtest (`reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`) were fixed, merged as main f3b12c8e and deployed the same day (`reviews/OWNER_TABLE_PLAYTEST_2026-12-09.json`). The session's last message ended with «Находки 12–28 из отчёта ждут ваших номеров».",
+  "words": ["дальше по плану"],
+  "decision": "The session reads «дальше по плану» as: go on with the report's next part, section B «Заметно, но игру не останавливает», findings 12–28, each fixed as the report proposed. This reading is the session's; the owner did not name the numbers. Four pull requests stacked from main 097db17a: the fight (12, 19, 25), the evening's end (13, 14, 15, 16, 17, 23), the TV and the phone (18, 21, 24, 26), the shelf, the texts and names for a screen reader (20, 22, 27, 28). Merging and deploying stay the owner's."
+}

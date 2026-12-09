@@ -215,7 +215,8 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
   const from = by ? { by } : {};
   if (f.hp === null || !keptHere(f)) {
     const text = `${f.name} получает ${String(dealt)} урона${byName ? ` от: ${byName}` : ''}`;
-    const next = write(state, { text, public: true, ...from, to: id, amount: dealt });
+    const said = f.kind === 'hero' ? { declared: true } : {};
+    const next = write(state, { text, public: true, ...from, to: id, amount: dealt, ...said });
     return { state: next, concentration, fell: false };
   }
   const temp = f.temp ?? 0;
@@ -443,6 +444,13 @@ export function heroStatus(state: FightState, status: HeroStatus): FightState {
     heard: status.at,
     byDm: false,
   }));
+  // What the phone took off, for the summary: the DM's number is only said (finding 12).
+  if (was !== null && !f.byDm && f.heard !== undefined && status.hp < was)
+    next = write(next, {
+      text: `${f.name}: на телефоне −${String(was - status.hp)} (${String(status.hp)}/${String(status.max)})`,
+      to: f.id,
+      lost: was - status.hp,
+    });
   if (was !== null && was > 0 && status.hp === 0)
     next = write(next, { text: `${f.name} падает без сознания`, public: true, fell: f.id });
   if (was === 0 && status.hp > 0)

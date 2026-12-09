@@ -23,7 +23,7 @@ import {
   targetSlip,
 } from './fight-slip.ts';
 import { downNote } from './fight-gentle.ts';
-import { summary } from './fight-summary.ts';
+import { fate, summary } from './fight-summary.ts';
 import type { Ui } from './fight-ui.ts';
 import { canHand } from './hand-ui.ts';
 
@@ -117,7 +117,7 @@ function slipOf(campaign: Campaign, encounter: Encounter, state: FightState, ui:
   const mode = ui.mode;
   switch (mode.kind) {
     case 'target':
-      return targetSlip(campaign, encounter, state, mode);
+      return targetSlip(campaign, encounter, state, mode, ui.notice);
     case 'result':
       return resultSlip(campaign, encounter, state, mode.attempt, mode.asked);
     case 'keypad':
@@ -162,13 +162,15 @@ function faces(state: FightState, picked: string | undefined): Html {
 
 function summarySheet(campaign: Campaign, encounter: Encounter, state: FightState): Html {
   const s = summary(state);
+  const heroes = new Set(state.fighters.filter((f) => f.kind === 'hero').map((f) => f.id));
   return h`<div class="fsheet is-summary" data-encounter="${encounter.key}">
     <header class="fsheet-head"><div class="fsheet-title"><span class="eyebrow">Бой окончен · ${campaign.places[encounter.location]?.name ?? ''}</span><h2>${encounter.title}</h2></div></header>
     <div class="summary">
       <p class="summary-lead">Раундов: <b>${s.rounds}</b>${s.fallen.length ? h` · Пали: <b>${s.fallen.join(', ')}</b>` : ' · Никто не пал'}</p>
       ${downNote(campaign, state)}
       <table class="summary-table"><thead><tr><th>Участник</th><th>Нанёс урона</th><th>Получил</th><th></th></tr></thead>
-      <tbody>${s.lines.map((l) => h`<tr class="side-${l.side}"><td>${l.name}</td><td>${l.dealt}</td><td>${l.taken}</td><td>${l.fell ? 'пал' : ''}</td></tr>`)}</tbody></table>
+      <tbody>${s.lines.map((l) => h`<tr class="side-${l.side}"><td>${l.name}</td><td>${l.dealt}</td><td>${l.taken}${l.declared ? h` <small class="summary-said">объявлено ${l.declared}</small>` : ''}</td><td>${fate(l, heroes.has(l.id))}</td></tr>`)}</tbody></table>
+      ${s.lines.some((l) => l.declared) ? h`<p class="muted small">«Объявлено» — урон, который мастер назвал герою с телефоном; «получил» — то, что игрок снял у себя.</p>` : ''}
       <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на закладке «Герои».</p>
       <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-close">Закрыть итог</button>
       <button type="button" class="paper-btn" data-act="fight-resume">Вернуться в бой</button></div>

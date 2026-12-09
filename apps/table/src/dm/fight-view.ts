@@ -30,10 +30,34 @@ export function redrawSheet(layer: HTMLElement, html: string, after: After): voi
     slip.scrollIntoView({ block: 'nearest', behavior: calm() ? 'auto' : 'smooth' });
 }
 
+/**
+ * How many faces stand beyond each edge of the strip, said at that edge («‹ 2», «ещё 3 ›»): a
+ * crowded fight scrolls sideways, and a shadow alone did not say so (playtest 2026-12-09, finding 19).
+ */
+function markEdges(faces: HTMLElement): void {
+  const from = faces.scrollLeft;
+  const to = from + faces.clientWidth;
+  let left = 0;
+  let right = 0;
+  for (const item of faces.querySelectorAll<HTMLElement>(':scope > li')) {
+    const middle = item.offsetLeft + item.offsetWidth / 2;
+    if (middle < from) left += 1;
+    else if (middle > to) right += 1;
+  }
+  if (left) faces.dataset['left'] = `‹ ${String(left)}`;
+  else delete faces.dataset['left'];
+  if (right) faces.dataset['right'] = `ещё ${String(right)} ›`;
+  else delete faces.dataset['right'];
+}
+
 /** The faces scroll sideways in a crowded fight: whoever's turn it is stays in view. */
 export function showTurn(layer: HTMLElement): void {
   const faces = layer.querySelector<HTMLElement>('.faces');
   const turn = faces?.querySelector<HTMLElement>('li.is-turn');
-  if (faces && turn)
-    faces.scrollLeft = turn.offsetLeft - (faces.clientWidth - turn.offsetWidth) / 2;
+  if (!faces) return;
+  if (turn) faces.scrollLeft = turn.offsetLeft - (faces.clientWidth - turn.offsetWidth) / 2;
+  markEdges(faces);
+  faces.onscroll = () => {
+    markEdges(faces);
+  };
 }
