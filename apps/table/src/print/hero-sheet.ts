@@ -89,7 +89,7 @@ export function heroSheet(campaign: Campaign, hero: Hero): Html {
         })}</ul>
         <h3>Отдых и спасение</h3>
         <p class="ps-line">Кости хитов (к${die}): ${boxes(level(s))}</p>
-        <p class="ps-line">Спасброски от смерти: успехи ${boxes(3)} провалы ${boxes(3)}</p>
+        ${campaign.noDeathSaves ? h`<p class="ps-line">0 хитов: без сознания; после боя — 1 хит</p>` : h`<p class="ps-line">Спасброски от смерти: успехи ${boxes(3)} провалы ${boxes(3)}</p>`}
         <p class="ps-line">Героическое вдохновение ${boxes(1)}</p>
         <p class="ps-line ps-coins">Монеты: зм <u></u> см <u></u> мм <u></u></p>
       </div>

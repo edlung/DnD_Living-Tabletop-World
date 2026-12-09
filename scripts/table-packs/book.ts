@@ -433,11 +433,15 @@ export async function buildBook(
     counted(encounters, edition.party);
 
   // Each hero's sheet as the text of a QR code: JSON, raw deflate, base64url.
+  // A book that rolls no death saving throws says so in its file (`rules.deathSaves: false`,
+  // playtest 2026-12-09): the pack and every hero's code carry it to the card and the DM's book.
+  const noDeathSaves = book.rules?.deathSaves === false ? { noDeathSaves: true as const } : {};
   const meta = {
     id,
     title: book.title as string,
     accent: (theme.accent as string | undefined) ?? '#c9a45c',
     lettering: (theme.lettering as string | undefined) ?? 'serif',
+    ...noDeathSaves,
   };
   for (const hero of heroes) {
     hero.code = deflateRawSync(JSON.stringify(heroPayload(meta, hero)), { level: 9 }).toString(
@@ -456,6 +460,7 @@ export async function buildBook(
       genre: (shelfCard.genre as string | undefined) ?? '',
       // The age the campaign is written for («8+»), for the shelf and the title page (Stage 1450).
       audience: (shelfCard.audience as string | undefined) ?? '',
+      ...noDeathSaves,
       world: {
         worldName: edition.world?.worldName,
         opening: edition.world?.opening,

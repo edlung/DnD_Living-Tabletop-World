@@ -48,6 +48,7 @@ import {
 } from './fight-store.ts';
 import { focus, ui, type Attempt, type Keypad } from './fight-ui.ts';
 import { defeatFork } from './forks.ts';
+import { riseAfter } from './fight-gentle.ts';
 import { summary } from './fight-summary.ts';
 import { write as writeJournal } from './journal.ts';
 import type { SpreadView } from './leaves.ts';
@@ -259,8 +260,9 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       reset(campaign, encounter);
       return 'page';
     case 'fight-end': {
-      save(campaign, { ...found, ended: true }, false);
-      const after = summary(found.state);
+      const risen = riseAfter(campaign, found.state);
+      save(campaign, { ...found, state: risen, ended: true }, false);
+      const after = summary(risen);
       const fallen = after.fallen.length ? `, пали: ${after.fallen.join(', ')}` : '';
       writeJournal(
         campaign,

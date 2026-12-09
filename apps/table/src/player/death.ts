@@ -35,3 +35,22 @@ export function deathMarkup(saves: DeathSaves): Html {
     </div>
   </section>`;
 }
+
+/**
+ * A book that rolls no death saving throws (`Campaign.noDeathSaves`, playtest 2026-12-09): the
+ * hero lies unconscious and rises with 1 hit point when the fight ends — the card's own button.
+ */
+export function downMarkup(saves: DeathSaves, gentle: boolean): Html {
+  if (!gentle) return deathMarkup(saves);
+  return h`<section class="death" aria-label="Без сознания" data-state="resting">
+    <h2>Без сознания</h2>
+    <p class="death-word">В этой книге спасброски от смерти не бросают. Герой придёт в себя после боя с 1 хитом; лечение поднимает его сразу.</p>
+    <div class="death-actions">
+      <button type="button" class="roll-pill" data-p="death-up">Бой кончился: встать с 1 хитом</button>
+    </div>
+  </section>`;
+}
+
+/** In such a book no failure is ever marked: damage at 0 and a blow past the maximum leave none. */
+export const settled = <K extends { readonly saves?: DeathSaves }>(kept: K, gentle: boolean): K =>
+  gentle && kept.saves && kept.saves.ok + kept.saves.fail > 0 ? { ...kept, saves: NO_SAVES } : kept;

@@ -22,6 +22,7 @@ import {
   resultSlip,
   targetSlip,
 } from './fight-slip.ts';
+import { downNote } from './fight-gentle.ts';
 import { summary } from './fight-summary.ts';
 import type { Ui } from './fight-ui.ts';
 import { canHand } from './hand-ui.ts';
@@ -170,6 +171,7 @@ function summarySheet(campaign: Campaign, encounter: Encounter, state: FightStat
       <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на закладке «Герои».</p>
       <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-close">Закрыть итог</button>
       <button type="button" class="paper-btn" data-act="fight-resume">Вернуться в бой</button></div>
+      ${downNote(campaign, state)}
       ${(state.log ?? []).length ? h`<section class="summary-log"><h4 class="slip-sub">Журнал боя</h4><ol class="fight-log">${[...(state.log ?? [])].reverse().map((l) => h`<li class="${l.public ? '' : 'is-private'}"><small>р. ${l.round}</small> ${l.text}</li>`)}</ol></section>` : ''}
     </div>
   </div>`;

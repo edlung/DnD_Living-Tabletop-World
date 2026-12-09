@@ -15,6 +15,8 @@ export interface HeroCode {
     readonly title: string;
     readonly accent: string;
     readonly lettering: string;
+    /** The book rolls no death saving throws (`Campaign.noDeathSaves`); absent otherwise. */
+    readonly noDeathSaves?: true;
   };
   readonly hero: {
     readonly key: string;
@@ -39,12 +41,18 @@ interface HeroLike {
 
 /** What a hero's code carries (the builder's side): words and numbers, no pictures. */
 export function heroPayload(
-  book: { id: string; title: string; accent: string; lettering: string },
+  book: { id: string; title: string; accent: string; lettering: string; noDeathSaves?: boolean },
   hero: HeroLike,
 ): HeroCode {
   return {
     v: 1,
-    book: { id: book.id, title: book.title, accent: book.accent, lettering: book.lettering },
+    book: {
+      id: book.id,
+      title: book.title,
+      accent: book.accent,
+      lettering: book.lettering,
+      ...(book.noDeathSaves ? { noDeathSaves: true as const } : {}),
+    },
     hero: {
       key: hero.key,
       name: hero.name,
@@ -125,6 +133,7 @@ export function asHeroCode(value: unknown): HeroCode | null {
     typeof b.accent === 'string' &&
     COLOUR.test(b.accent) &&
     text(b.lettering, 32) &&
+    [undefined, true].includes((b as { noDeathSaves?: unknown }).noDeathSaves as undefined) &&
     typeof h.key === 'string' &&
     ID.test(h.key) &&
     text(h.name, 120) &&
@@ -228,6 +237,7 @@ export function heroFromCode(
       title: code.book.title,
       accent: code.book.accent,
       lettering: code.book.lettering,
+      ...(code.book.noDeathSaves ? { noDeathSaves: true } : {}),
       brief: {},
       world: {},
       materials: {},

@@ -1,5 +1,6 @@
 import type { Campaign, Encounter, Foe } from '../data.ts';
 import { CONDITION_IDS, CONDITIONS } from '../fight/conditions.ts';
+import { DOWN_WORD } from './fight-gentle.ts';
 import { attackRangeFt, damageFormula, deathState, distanceFt, isRanged } from '../fight/rules.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import type { FightState, Fighter } from '../link.ts';
@@ -48,19 +49,19 @@ function ago(at: number | undefined): string {
   return minutes < 1 ? 'только что' : `${String(minutes)} мин назад`;
 }
 
-function hpBlock(f: Fighter): Html {
+function hpBlock(f: Fighter, gentle: boolean): Html {
   if (f.kind === 'hero' && !f.byDm) {
     if (f.hp === null)
       return h`<div class="slip-hp is-phone"><span>Хиты</span><b>у игрока</b><small>Телефон игрока пришлёт их, когда будет связь</small></div>`;
     const saves = f.saves;
     const dying = f.hp === 0 && saves;
     return h`<div class="slip-hp is-phone"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b><small>с телефона · ${ago(f.heard)}</small>
-      ${dying ? h`<span class="slip-death" data-state="${deathState(saves)}">Спасброски: ${saves.ok} успех · ${saves.fail} провал</span>` : ''}</div>`;
+      ${gentle && f.hp === 0 ? h`<span class="slip-death" data-state="stable">${DOWN_WORD}</span>` : dying ? h`<span class="slip-death" data-state="${deathState(saves)}">Спасброски: ${saves.ok} успех · ${saves.fail} провал</span>` : ''}</div>`;
   }
   if (f.hp === null)
     return h`<div class="slip-hp"><span>Хиты</span><b>—</b><small>не ведутся</small></div>`;
   const share = f.maxHp ? Math.max(0, Math.min(1, f.hp / f.maxHp)) : 1;
-  return h`<div class="slip-hp"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b>${f.temp ? h`<small>врем. ${f.temp}</small>` : ''}${f.byDm ? h`<small>ведёт мастер</small>` : ''}
+  return h`<div class="slip-hp"><span>Хиты</span><b>${f.hp}<small>/${f.maxHp ?? ''}</small></b>${f.temp ? h`<small>врем. ${f.temp}</small>` : ''}${f.byDm ? h`<small>ведёт мастер</small>` : ''}${gentle && f.kind === 'hero' && f.hp === 0 ? h`<span class="slip-death" data-state="stable">${DOWN_WORD}</span>` : ''}
     <i class="slip-bar" style="--hp:${share.toFixed(3)}"></i></div>`;
 }
 
@@ -96,7 +97,7 @@ export function figureSlip(
     ${notice ? h`<p class="slip-notice" role="status">${notice}</p>` : ''}
     <div class="slip-stats">
       <div><span>КД</span><b>${f.ac ?? '—'}</b></div>
-      ${hpBlock(f)}
+      ${hpBlock(f, campaign.noDeathSaves === true)}
       <div><span>Скорость</span><b>${speed}<small> фт</small></b></div>
       <div><span>Иниц.</span><button type="button" class="init-edit" data-act="fight-keypad" data-id="${f.id}" data-purpose="init" aria-label="Инициатива ${f.init}: изменить" title="Ввести инициативу, брошенную настоящим кубиком"><b>${f.init}</b>${icon('pen')}</button></div>
     </div>

@@ -305,6 +305,12 @@ export interface Campaign {
   readonly world: { readonly worldName?: string; readonly opening?: string };
   /** The age the campaign is written for, as «12+» (offline Stage 1450); older packs have none. */
   readonly audience?: string;
+  /**
+   * The book rolls no death saving throws (its file's `rules.deathSaves: false`, playtest
+   * 2026-12-09): a hero at 0 hit points lies unconscious and rises with 1 after the fight; healing
+   * lifts at once. The card, the DM's fight, both rule pages and the printed sheet follow it.
+   */
+  readonly noDeathSaves?: boolean;
   readonly materials: Readonly<Record<string, string>>;
   /** The controls painted for this book (`dice-d20`, `skill-stealth` …), by path or address. */
   readonly ui: Readonly<Record<string, string>>;

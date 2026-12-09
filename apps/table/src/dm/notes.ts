@@ -47,7 +47,7 @@ export function cluesSpread(campaign: Campaign): SpreadView {
 }
 
 export function referenceSpread(campaign: Campaign, rules = false): SpreadView {
-  if (rules) return rulesSpread();
+  if (rules) return rulesSpread(campaign.noDeathSaves === true);
   const pocket = campaign.pocket ?? {};
   return {
     head: 'Справочник',
@@ -69,7 +69,7 @@ export function referenceSpread(campaign: Campaign, rules = false): SpreadView {
           <div class="fact"><dt>Проверка</dt><dd>к20 + модификатор ≥ сложности. Лёгкая 10, средняя 15, трудная 20.</dd></div>
           <div class="fact"><dt>Преимущество</dt><dd>Два к20, берётся больший; помеха — меньший. Вместе гасят друг друга.</dd></div>
           <div class="fact"><dt>Ход в бою</dt><dd>Перемещение, действие, бонусное действие если есть, одна реакция за раунд.</dd></div>
-          <div class="fact"><dt>0 хитов</dt><dd>Герой падает; спасброски от смерти: к20, 10+ успех, три успеха — стабилен.</dd></div>
+          <div class="fact"><dt>0 хитов</dt><dd>${campaign.noDeathSaves ? 'Герой без сознания; в этой книге спасброски от смерти не бросают — после боя встаёт с 1 хитом.' : 'Герой падает; спасброски от смерти: к20, 10+ успех, три успеха — стабилен.'}</dd></div>
         </dl>
         <p class="muted small">Подробнее — на следующем развороте: «Как вести игру».</p>
       </section>`,
