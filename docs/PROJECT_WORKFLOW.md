@@ -8,6 +8,8 @@ The owner requested fixes for the eleven findings in the playtest of published `
 
 The [work order](../work-orders/LIGHTHOUSE_PLAYTEST_2026-12-09.md) records the scope. The [verification report](../reports/LIGHTHOUSE_PLAYTEST_FIXES_2026-12-09.md) records both player roles, TV evidence, automated journeys and limits.
 
+Published on the owner's request on 2026-12-09. The site serves `bbfb89e6` from the corrective branch, including the updated relay. All eleven scenarios passed on the public site in Chromium and iPad WebKit. The [live verification report](../reports/LIGHTHOUSE_LIVE_2026-12-09.md) includes the public file hashes, browser results and screenshots.
+
 ## Request — the playtest's second part, 2026-12-09
 
 - Owner: «дальше по плану» (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). The session read it
