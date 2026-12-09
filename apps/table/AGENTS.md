@@ -287,3 +287,20 @@ The frame: `styles/frame.css` fits the book to a tablet (no page scroll at 1280 
 pack (`rules.deathSaves: false` in `book.json`), read by `player/death.ts`, `dm/fight-gentle.ts`,
 `dm/rules-page.ts`, `player/card-help.ts` and `print/hero-sheet.ts` — a new place that shows death
 saves asks the campaign first. Journeys `tests/table/playtest-*.spec.ts`.
+
+The playtest's second part (ADR 0112, `reports/PLAYTEST_FIXES_B_2026-12-09.md`). The fight:
+`dm/fight-summary.ts` counts what came off each side; the slip lists opponents first and says
+whose damage is given. The evening: `dm/evening-close.ts` ends it with one press (the word
+`evening` to the phones) — show the TV card before `endEvening`, and write a closing line with
+`begins: false`; `dm/told.ts` builds both cards from the journal's `bright` marks (`clue:`,
+`end:`, a moment's text); `dm/outcome.ts` marks consequences, `dm/reward.ts` and `rewardSlip`
+hand a reward to the table; `restButton` lives in `dm/cards.ts` because `script.ts` is imported by
+tests without a DOM. The TV: `handout-pages.ts` cuts a handout into pages by rows and `castView`
+(`dm/call.ts`) turns them; `fitPaper` sets a page that still runs over a little smaller;
+`shortName` names figures; `styles/tv-sofa.css` holds the sofa's sizes. The card: the `leave`
+sheet asks before another hero. A closed throw leaves the page deaf for half a second
+(`player/throw.ts`). The shelf and the book search by stems (`stem.ts`); `length.ts` writes a
+book's length; `dm/limits.ts` and `dm/scene-clues.ts` show a book's lists and clues;
+`dm/more-below.ts` marks a page with more below (`data-more`). `castButton` takes a fourth
+argument, what it shows, for a screen reader. `dm/book.ts` stands at 500 lines: new presses go
+through the modules it already calls. Journeys `tests/table/playtest-b-*.spec.ts`.
