@@ -120,14 +120,13 @@ describe('a scene played through (playtest 2026-12-09)', () => {
     vi.unstubAllGlobals();
   });
 
-  it('draws the scene’s check in its first «Бросок» step only', () => {
-    const tools = raw('<div class="step-roll">кнопки</div>');
+  it('asks each step for the buttons of its check, and draws what a step answers', () => {
     const twice: Step[] = [...scene.slice(0, 2), { kind: 'roll', text: 'Ещё.' }];
+    const tools = (step: Step) =>
+      step.text === 'Ещё.' ? raw('<div class="step-roll">кнопки</div>') : '';
     const html = script(book, 'd', twice, undefined, undefined, undefined, tools).text;
     expect(html.split('step-roll').length - 1).toBe(1);
-    expect(html.indexOf('step-roll')).toBeLessThan(html.indexOf('Ещё.'));
-    expect(
-      script(book, 'd', scene.slice(0, 1), undefined, undefined, undefined, tools).text,
-    ).not.toContain('step-roll');
+    expect(html.indexOf('step-roll')).toBeGreaterThan(html.indexOf('Ещё.'));
+    expect(script(book, 'd', twice, 'Вслух.', undefined).text).not.toContain('step-roll');
   });
 });

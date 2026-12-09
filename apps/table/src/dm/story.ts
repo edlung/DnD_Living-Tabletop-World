@@ -18,7 +18,7 @@ import {
 import { local as localFight } from './fight-store.ts';
 import { decisionFork, defeatFork, discoveryFork, refusalFork } from './forks.ts';
 import { eveningOn, evenings, journalOf } from './journal.ts';
-import { canHand, restButton } from './hand-ui.ts';
+import { restButton } from './hand-ui.ts';
 import type { Leaf, SpreadView } from './leaves.ts';
 import { marksOf, pathNow } from './path.ts';
 import { pathList, playedButton } from './path-ui.ts';
@@ -26,6 +26,7 @@ import { toldStory, toldTonight } from './told.ts';
 import { whoPlays } from './who-ui.ts';
 import { scenePlayed, script } from './script.ts';
 import { storyPlace } from './back.ts';
+import { askRoll, selfRoll, stepRolls } from './step-roll.ts';
 
 /**
  * The story's spreads (docs/OFFLINE_TABLE_PLAN.md §2): the title page, the contents, and for every
@@ -214,8 +215,7 @@ function checkTools(page: Page, ways: ReturnType<typeof waysOf>): Html {
   return h`${ways.length > 1 ? checkWays(page.check) : ''}
     <div class="cast-row">
       ${ways.length === 1 ? checkWays(page.check) : ''}
-      ${ways.length && canHand() ? h`<button type="button" class="cast is-wide is-quiet" data-act="ask-roll" data-ways="${JSON.stringify(ways.map((way) => way.check))}">${icon('people')}<span>Попросить бросок на телефоне</span></button>` : ''}
-      <button type="button" class="cast is-wide is-quiet" data-act="roll" data-formula="1к20" data-label="${page.title}">${icon('lock')}<span>Бросить себе к20</span></button>
+      ${askRoll(ways)}${selfRoll(page.title)}
     </div>`;
 }
 
@@ -250,10 +250,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
               chapter.pages[index + 1]?.title ?? 'финал вечера',
               undefined,
               // The check's buttons where the DM reads «Бросок» (playtest 2026-12-09, finding 9).
-              page.check && ways.length
-                ? h`<div class="step-roll">${option?.dc ? h`<p class="step-dc">Сложность: <b class="dc">Сл&nbsp;${option.dc}</b></p>` : ''}${checkTools(page, ways)}
-                    <p class="step-heard" role="status" hidden></p></div>`
-                : undefined,
+              stepRolls(page.title, page.check, page.steps),
             )
           : h`${readAloud(page.readAloud)}
       <section class="how"><h3>Как вести сцену</h3>${dmText(page.text, page.people)}</section>
