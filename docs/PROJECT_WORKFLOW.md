@@ -2,6 +2,12 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Lighthouse campaign playtest follow-up, 2026-12-09
+
+The owner requested fixes for the eleven findings in the playtest of published `21c57d4e`, starting with zero-hit-point attacks, isolation of group TVs and late damage confirmations. The corrective work is on `codex/lighthouse-playtest-fixes`, based on `36c10e96f`. That revision adds the previous release record to `21c57d4e`. The playthrough uses the local client, book packs and relay. The owner retains publication and deployment.
+
+The [work order](../work-orders/LIGHTHOUSE_PLAYTEST_2026-12-09.md) records the scope. The [verification report](../reports/LIGHTHOUSE_PLAYTEST_FIXES_2026-12-09.md) records both player roles, TV evidence, automated journeys and limits.
+
 ## Request — the playtest's second part, 2026-12-09
 
 - Owner: «дальше по плану» (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). The session read it
