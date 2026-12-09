@@ -4,6 +4,7 @@ import { attackRangeFt, damageFormula, deathState, distanceFt, isRanged } from '
 import { h, icon, raw, type Html } from '../html.ts';
 import type { FightState, Fighter } from '../link.ts';
 import { ABILITIES, ABILITY, damageType, signed } from '../words.ts';
+import { relayAvailable } from '../remote/relay.ts';
 import { movesList } from './fight-gauge.ts';
 import { isDown, keptHere, phoneSilent } from './fight-state.ts';
 import type { Attempt, Keypad, Mode } from './fight-ui.ts';
@@ -106,7 +107,9 @@ export function figureSlip(
         ? h`<div class="slip-row"><button type="button" class="paper-btn is-hurt" data-act="fight-keypad" data-id="${f.id}" data-purpose="damage">Урон</button>
       <button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="heal">Лечение</button>
       <button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="temp">Врем. хиты</button></div>`
-        : ''
+        : f.kind === 'hero' && f.hp !== null
+          ? h`<div class="slip-row"><button type="button" class="paper-btn is-hurt" data-act="fight-keypad" data-id="${f.id}" data-purpose="damage" title="Число уйдёт на телефон игрока: он принимает урон там">Урон — на телефон игрока</button></div>`
+          : ''
     }
     ${
       phoneSilent(f)
@@ -221,7 +224,7 @@ export function resultSlip(
           ? h`<div class="slip-row">${formula ? h`<button type="button" class="paper-btn is-primary" data-act="fight-damage-roll">Бросить урон ${formula.replace('-', '−')}</button>` : ''}
             <button type="button" class="paper-btn" data-act="fight-keypad" data-id="${target.id}" data-purpose="hit">Ввести урон</button></div>`
           : a.applied
-            ? h`<p class="slip-done">${isHero ? `${target.name} получает ${String(a.damage)} урона — игрок отмечает на телефоне.` : `Снято ${String(a.damage)} хитов.`}</p>
+            ? h`<p class="slip-done">${isHero ? `${target.name} получает ${String(a.damage)} урона — ${relayAvailable() ? 'число ушло на телефон игрока, он принимает его там' : 'игрок отмечает сам'}.` : `Снято ${String(a.damage)} хитов.`}</p>
               <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-idle">Готово</button></div>`
             : h`<div class="damage-line"><span>Урон</span><b>${a.damage}</b></div>
               <div class="slip-row"><button type="button" class="paper-btn is-primary is-hurt" data-act="fight-apply">${isHero ? `${target.name}: −${String(a.damage)} хитов` : `Снять ${String(a.damage)} хитов`}</button>

@@ -111,3 +111,26 @@ export function giftWords(gift: Gift, coinShort: (coin: Coin) => string): string
   ].filter(Boolean);
   return parts.join(', ');
 }
+
+/**
+ * Damage the DM's fight dealt a hero whose hit points the phone keeps (playtest 2026-12-09,
+ * finding 3): the amount and who dealt it. The card offers it; the player takes it or types
+ * another number — the phone stays the hero's authority (ADR 0088).
+ */
+export interface Hurt {
+  readonly id: string;
+  readonly amount: number;
+  readonly by?: string;
+}
+
+export const HURT_MAX = 999;
+export const HURT_BY_MAX = 60;
+
+export function readHurt(body: Readonly<Record<string, unknown>>): Hurt | null {
+  const id = idOf(body['id']);
+  const amount = body['amount'];
+  if (!id || typeof amount !== 'number' || !Number.isInteger(amount)) return null;
+  if (amount < 1 || amount > HURT_MAX) return null;
+  const by = text(body['by'], HURT_BY_MAX);
+  return { id, amount, ...(by ? { by } : {}) };
+}

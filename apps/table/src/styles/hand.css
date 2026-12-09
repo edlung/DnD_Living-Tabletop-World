@@ -87,7 +87,8 @@
 }
 
 /* On the player's card: the notice in the head, and «От мастера». */
-.hand-notice {
+.hand-notice,
+.hurt-notice {
   display: grid;
   gap: 8px;
   margin: 0 0 10px;
@@ -99,18 +100,22 @@
   font-size: 0.95rem;
   line-height: 1.35;
 }
-.hand-notice[hidden] {
+.hand-notice[hidden],
+.hurt-notice[hidden] {
   display: none;
 }
-.hand-notice p {
+.hand-notice p,
+.hurt-notice p {
   margin: 0;
 }
-.hand-notice-row {
+.hand-notice-row,
+.hurt-notice-row {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
-.hand-notice button {
+.hand-notice button,
+.hurt-notice button {
   min-height: 44px;
   padding: 0 16px;
   border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
@@ -121,7 +126,8 @@
   font-weight: 700;
   cursor: pointer;
 }
-.hand-notice button.is-main {
+.hand-notice button.is-main,
+.hurt-notice button.is-main {
   border-color: var(--accent);
   background: var(--accent);
   color: #14100c;
@@ -327,4 +333,13 @@
     width: min(260px, 70vw);
     height: min(260px, 70vw);
   }
+}
+
+/* Damage from the DM's fight (playtest 2026-12-09, finding 3): its own notice, louder than a gift. */
+.hurt-notice {
+  border-width: 2px;
+  border-color: #d9694f;
+}
+.hurt-notice b {
+  font-size: 1.1rem;
 }

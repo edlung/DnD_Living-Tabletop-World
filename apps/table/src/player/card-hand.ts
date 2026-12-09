@@ -20,6 +20,8 @@ export interface HandHost {
   readonly save: (next: Kept) => void;
   /** Draws again what the kept state shows. */
   readonly refresh: () => void;
+  /** Takes damage the DM's fight dealt: the card's own arithmetic, told to the table's book. */
+  readonly hurt: (amount: number) => void;
 }
 
 interface Letter {
@@ -40,6 +42,8 @@ export function bindHand(host: HandHost): {
   readonly rest: (rest: Rest) => void;
   /** Another phone opened this hero too (offline Stage 1590). */
   readonly twice: () => void;
+  /** The DM pressed «Понятно» on this card's call for a pause (playtest finding 4). */
+  readonly seen: () => void;
   readonly stop: () => void;
 } {
   const { root, campaign, hero } = host;
@@ -180,6 +184,13 @@ export function bindHand(host: HandHost): {
         'Этого героя открыл ещё один телефон. Договоритесь, кто им играет: второй игрок берёт другого героя у мастера.',
         [['ok', 'Понятно']],
       );
+    },
+    seen: () => {
+      const words = 'Мастер увидел просьбу о паузе.';
+      // The sheet the call was made from may still be open: its own line says it too.
+      const waiting = root.querySelector<HTMLElement>('.sheet-slot [data-pause-answer]');
+      if (waiting) waiting.textContent = words;
+      say(words, [['ok', 'Понятно']]);
     },
     stop: () => {
       root.removeEventListener('click', onClick);

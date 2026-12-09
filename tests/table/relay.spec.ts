@@ -50,7 +50,8 @@ test('a player’s roll from the phone lands on the TV with the hero’s name', 
 
   // A secret roll: «На ТВ» off, the TV stays quiet.
   await expect(tv.locator('.throw')).toHaveCount(0, { timeout: 15_000 });
-  await phone.getByRole('button', { name: 'Закрыть результат' }).click();
+  // The card's throw goes by itself (playtest 2026-12-09, finding 1).
+  await expect(phone.locator('.throw')).toHaveCount(0, { timeout: 8_000 });
   await toTv.click();
   await expect(toTv).toHaveAttribute('aria-pressed', 'false');
   const posted: string[] = [];

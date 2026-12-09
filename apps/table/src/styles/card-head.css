@@ -105,3 +105,49 @@
     top: calc(var(--head-h, 124px) + 8px);
   }
 }
+
+/* The last roll, kept in the head after its throw went by itself (playtest 2026-12-09, finding 1). */
+.last-roll {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: 10px;
+  background: rgb(8 6 5 / 94%);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+.last-roll[hidden] {
+  display: none;
+}
+.last-roll span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.last-roll b {
+  flex: none;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.last-roll small {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.78rem;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.8;
+}
+.last-roll[data-natural='twenty'] b {
+  color: #ffe08a;
+}
+.last-roll[data-natural='one'] b {
+  color: #f0907a;
+}

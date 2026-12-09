@@ -108,12 +108,22 @@ test('a call for a pause reaches the book without a name', async ({ page, browse
   await phone.getByRole('button', { name: 'Попросить паузу' }).click();
   const sheet = phone.getByRole('dialog', { name: 'Попросить паузу' });
   await sheet.getByRole('button', { name: 'Попросить паузу' }).click();
-  await expect(sheet.locator('.sheet-warn')).toHaveText('Мастер увидел просьбу.');
+  // The call went; the card says «Мастер увидел» only when the DM pressed «Понятно».
+  await expect(sheet.locator('.sheet-warn')).toContainText('Просьба ушла мастеру');
 
   const call = page.locator('.pause-call');
   await expect(call).toContainText('Кто-то за столом просит паузу');
   await expect(call).not.toContainText(name);
+  await expect(page.locator('.dm')).toHaveAttribute('data-pause', 'asked');
+  await expect(phone.locator('.hand-notice')).toBeHidden();
   await call.getByRole('button', { name: 'Понятно' }).click();
   await expect(call).toHaveCount(0);
+  await expect(page.locator('.dm')).not.toHaveAttribute('data-pause', 'asked');
+  // The sheet the player asked from is still open: its own line says it, and the card's notice.
+  await expect(sheet.locator('.sheet-warn')).toHaveText('Мастер увидел просьбу о паузе.', {
+    timeout: 10_000,
+  });
+  await sheet.locator('.sheet-actions').getByRole('button', { name: 'Закрыть' }).click();
+  await expect(phone.locator('.hand-notice').first()).toContainText('Мастер увидел просьбу');
   await phoneContext.close();
 });

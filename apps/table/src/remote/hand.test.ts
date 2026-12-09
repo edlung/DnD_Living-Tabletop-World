@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { askLabel, giftWords, newId, readAsk, readGift, readRest } from './hand.ts';
+import { askLabel, giftWords, newId, readAsk, readGift, readHurt, readRest } from './hand.ts';
 
 describe('what the DM hands a player', () => {
   it('is read anew: a found thing, coins, a note, a handout — one or several', () => {
@@ -90,5 +90,26 @@ describe('a rest the DM calls for the table', () => {
     expect(readRest({ id: 'a1b2c3d4', rest: 'short' })?.rest).toBe('short');
     expect(readRest({ id: 'a1b2c3d4', rest: 'week' })).toBeNull();
     expect(readRest({ rest: 'long' })).toBeNull();
+  });
+});
+
+describe('damage the DM’s fight dealt a hero', () => {
+  it('is read anew: a whole amount in range, the dealer’s name kept short', () => {
+    expect(readHurt({ id: 'a1b2c3d4', amount: 16, by: ' Разбойник  2 ', hp: 3 })).toEqual({
+      id: 'a1b2c3d4',
+      amount: 16,
+      by: 'Разбойник 2',
+    });
+    expect(readHurt({ id: 'a1b2c3d4', amount: 4 })).toEqual({ id: 'a1b2c3d4', amount: 4 });
+    expect(readHurt({ id: 'a1b2c3d4', amount: 4, by: 'я'.repeat(61) })).toEqual({
+      id: 'a1b2c3d4',
+      amount: 4,
+    });
+  });
+
+  it('drops an amount that is not a hit', () => {
+    for (const amount of [0, -3, 2.5, 1000, '7', null])
+      expect(readHurt({ id: 'a1b2c3d4', amount })).toBeNull();
+    expect(readHurt({ amount: 5 })).toBeNull();
   });
 });

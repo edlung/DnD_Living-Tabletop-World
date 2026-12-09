@@ -1,6 +1,7 @@
 import { write } from './journal.ts';
 import { tellCards } from './tell-cards.ts';
 import { tellTurn } from './tell-turn.ts';
+import { tellHurt } from './tell-hurt.ts';
 import { stepBack, whatWas } from './fight-mend.ts';
 import type { Campaign, Encounter } from '../data.ts';
 import { store } from '../html.ts';
@@ -109,6 +110,7 @@ export function forTv(state: FightState): FightState {
  */
 export function save(campaign: Campaign, next: Local, cast: boolean): void {
   const key = keyOf(campaign, next.state.encounter);
+  const before = fights.get(key)?.state ?? null;
   fights.set(key, next);
   store.set(`fight:${key}`, next);
   const tv = current();
@@ -122,6 +124,8 @@ export function save(campaign: Campaign, next: Local, cast: boolean): void {
   tellCards(campaign, next.state, next.started && !next.ended);
   // …and whose turn it is (offline Stage 1550).
   tellTurn(campaign, next.state, next.started && !next.ended);
+  // …and the damage a hero took, when the phone keeps the hero's hit points (playtest finding 3).
+  if (next.started && !next.ended) tellHurt(campaign, before, next.state);
   if (next.started) rememberByDm(campaign, next.state);
 }
 

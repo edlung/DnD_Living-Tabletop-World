@@ -116,7 +116,7 @@ export function conditionsSheet(kept: Kept): Html {
 export function pauseSheet(answer: string): Html {
   return h`<p>Мастер увидит в книге: «Кто-то за столом просит паузу». Ваше имя не передаётся.</p>
     <p class="sheet-hint">Пауза — чтобы передохнуть, сменить сцену или сказать, что что-то в игре неприятно.</p>
-    ${answer ? h`<p class="sheet-warn" role="status">${answer}</p>` : ''}
+    ${answer ? h`<p class="sheet-warn" role="status" data-pause-answer>${answer}</p>` : ''}
     <div class="sheet-actions">
       <button type="button" class="paper-btn is-quiet" data-p="sheet-close">${answer ? 'Закрыть' : 'Отмена'}</button>
       ${answer ? '' : h`<button type="button" class="paper-btn is-primary" data-p="pause-send">Попросить паузу</button>`}
