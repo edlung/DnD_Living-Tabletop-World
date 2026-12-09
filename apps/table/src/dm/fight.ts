@@ -15,7 +15,7 @@ import { show, type FightState } from '../link.ts';
 import { parse, roll, type RollResult, type RollSpec } from '../roll.ts';
 import { dmText } from './cards.ts';
 import { initiativeRoll } from '../fight/initiative.ts';
-import { critFrom } from '../player/subclass.ts';
+import { critFrom, keptD20 } from '../player/subclass.ts';
 import {
   addCondition,
   delay,
@@ -24,19 +24,20 @@ import {
   join,
   keepHeroHp,
   leave,
-  nextTurn,
   removeCondition,
   setConcentration,
   write,
 } from './fight-state.ts';
 import { gaugeLine } from './fight-gauge.ts';
 import { fightSheet, foeBlocks } from './fight-sheet.ts';
-import { foeOf } from './fight-slip.ts';
 import { areaPress, toggled } from './fight-area.ts';
+import { attackOf } from './fight-attacks.ts';
+import { turnPress } from './fight-owed.ts';
 import { hurt, typed } from './fight-keys.ts';
 import { heroJoins } from './fight-mend.ts';
 import {
   encounterOf,
+  lastHeard,
   local,
   remember,
   reset,
@@ -136,8 +137,7 @@ function attempt(
   const a = fighter(state, attackerId);
   const t = fighter(state, targetId);
   if (!encounter || !a || !t) return state;
-  const block =
-    attackIndex === null ? null : foeOf(campaign, encounter, a)?.statBlock.attacks[attackIndex];
+  const block = attackOf(campaign, encounter, a, attackIndex);
   const distance = distanceFt(a, t);
   const coverCell = (encounter.battlefield.cover ?? []).find((c) => c.x === t.x && c.y === t.y);
   const cover = coverBonus(coverCell?.level);
@@ -157,6 +157,7 @@ function attempt(
   });
   let total: number;
   let natural: 'twenty' | 'one' | null;
+  let face = heard?.face ?? null;
   const label = block?.name ?? 'Атака';
   if (block) {
     const result = roller(
@@ -168,6 +169,8 @@ function attempt(
     );
     total = result.total;
     natural = result.natural;
+    // A hero's weapon rolled by the book (playtest finding 10): the d20's face, for a Champion.
+    face = keptD20(result);
   } else {
     total = heard?.total ?? 0;
     natural = heard?.natural ?? null;
@@ -177,10 +180,7 @@ function attempt(
   // A Champion's 19 (18 from the 15th level) is a critical hit too (offline Stage 1410).
   const sheet =
     a.kind === 'hero' ? campaign.heroes.find((hero) => hero.key === a.source)?.sheet : null;
-  const champion =
-    sheet && natural !== 'twenty' && heard?.face && heard.face >= critFrom(sheet)
-      ? heard.face
-      : null;
+  const champion = sheet && natural !== 'twenty' && face && face >= critFrom(sheet) ? face : null;
   if (champion) verdict = 'critical';
   if (verdict === 'hit' && closeCritical(t.conditions ?? [], distance)) verdict = 'critical';
   const said =
@@ -247,6 +247,13 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     commit(area);
     return 'redraw';
   }
+  // The turn passes — unless damage waits to be applied (playtest 2026-12-09, finding 2).
+  const passed = turnPress(act, state, ui);
+  if (passed === 'ui') return 'redraw';
+  if (passed) {
+    commit(passed);
+    return 'redraw';
+  }
   switch (act) {
     case 'fight-close':
       reset(campaign, encounter);
@@ -296,12 +303,6 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       return pick(campaign, found, id) ? 'redraw' : false;
     case 'fight-target':
       return pick(campaign, found, id) ? 'redraw' : false;
-    case 'fight-next':
-      commit(nextTurn(state));
-      ui.picked = null;
-      ui.mode = { kind: 'idle' };
-      ui.notice = null;
-      return 'redraw';
     case 'fight-delay':
       commit(delay(state));
       ui.picked = null;
@@ -318,10 +319,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     case 'fight-damage-roll': {
       if (mode.kind !== 'result') return false;
       const a = fighter(state, mode.attempt.attacker);
-      const block =
-        a && mode.attempt.attack !== null
-          ? foeOf(campaign, encounter, a)?.statBlock.attacks[mode.attempt.attack]
-          : null;
+      const block = attackOf(campaign, encounter, a, mode.attempt.attack);
       if (!block) return false;
       const formula = damageFormula(block.damage, mode.attempt.outcome === 'critical');
       const result = roller(spec(formula, `${a?.name ?? ''}: урон`));
@@ -418,6 +416,8 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       const hero = campaign.heroes.find((x) => x.key === key);
       if (kind === 'hero' && hero) {
         state = heroJoins(state, hero, cell, roll(initiativeRoll(hero.sheet)).total);
+        // No phone spoke for the hero: the book keeps the hit points (playtest finding 10).
+        if (!lastHeard(hero.key)) state = keepHeroHp(state, hero.key, hero.sheet.hitPoints.max);
       } else if (kind === 'foe' && foe) {
         const init = roll(initiativeRoll(foe.statBlock.initiativeBonus)).total;
         state = join(state, { kind: 'foe', foe }, cell, init);
@@ -454,10 +454,7 @@ export function pick(campaign: Campaign, found: Local, id: string): boolean {
       const encounter = encounterOf(campaign, found.state.encounter);
       const a = fighter(found.state, mode.attacker);
       const t = fighter(found.state, id);
-      const block =
-        encounter && a && mode.attack !== null
-          ? foeOf(campaign, encounter, a)?.statBlock.attacks[mode.attack]
-          : undefined;
+      const block = attackOf(campaign, encounter, a, mode.attack);
       // Out of reach: said first; the DM moves the figure or presses «всё равно».
       if (block && a && t && mode.far !== id && distanceFt(a, t) > attackRangeFt(block)) {
         ui.mode = { ...mode, far: id };

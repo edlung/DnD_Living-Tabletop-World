@@ -6,6 +6,7 @@ import { fightBoard, type BoardMarks } from '../tv/views.ts';
 import { damageType, signed } from '../words.ts';
 import { castButton, dmText } from './cards.ts';
 import { areaSlip } from './fight-area.ts';
+import { attackOf } from './fight-attacks.ts';
 import { movesList } from './fight-gauge.ts';
 import { isDown, isOut } from './fight-state.ts';
 import type { Local } from './fight-store.ts';
@@ -73,7 +74,7 @@ function marksOf(campaign: Campaign, encounter: Encounter, state: FightState, ui
     const attacker = state.fighters.find((f) => f.id === mode.attacker);
     const attack =
       attacker && mode.attack !== null
-        ? foeOf(campaign, encounter, attacker)?.statBlock.attacks[mode.attack]
+        ? (attackOf(campaign, encounter, attacker, mode.attack) ?? undefined)
         : undefined;
     const range = attack ? attackRangeFt(attack) : Infinity;
     const reach: Cell[] = [];
@@ -117,7 +118,7 @@ function slipOf(campaign: Campaign, encounter: Encounter, state: FightState, ui:
     case 'target':
       return targetSlip(campaign, encounter, state, mode);
     case 'result':
-      return resultSlip(campaign, encounter, state, mode.attempt);
+      return resultSlip(campaign, encounter, state, mode.attempt, mode.asked);
     case 'keypad':
       return keypadSlip(state, mode.target, mode.purpose, mode.value);
     case 'conditions':

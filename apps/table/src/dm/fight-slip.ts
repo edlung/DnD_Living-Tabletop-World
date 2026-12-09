@@ -5,7 +5,9 @@ import { h, icon, raw, type Html } from '../html.ts';
 import type { FightState, Fighter } from '../link.ts';
 import { ABILITIES, ABILITY, damageType, signed } from '../words.ts';
 import { relayAvailable } from '../remote/relay.ts';
+import { attackOf, attacksOf, foeOf, heroOf } from './fight-attacks.ts';
 import { movesList } from './fight-gauge.ts';
+import { owedAsk } from './fight-owed.ts';
 import { isDown, keptHere, phoneSilent } from './fight-state.ts';
 import type { Attempt, Keypad, Mode } from './fight-ui.ts';
 
@@ -16,12 +18,7 @@ import type { Attempt, Keypad, Mode } from './fight-ui.ts';
  */
 
 /** A figure's block in the book: its own fight's foe, or the same creature from another fight. */
-export function foeOf(campaign: Campaign, encounter: Encounter, f: Fighter): Foe | null {
-  const key = f.source ?? f.id;
-  if (encounter.foes[key]) return encounter.foes[key];
-  for (const e of campaign.encounters) if (e.foes[key]) return e.foes[key];
-  return null;
-}
+export { foeOf };
 
 /** Every creature of the book that can join a fight, once each. */
 export function bookFoes(campaign: Campaign): Foe[] {
@@ -88,9 +85,10 @@ export function figureSlip(
 ): Html {
   const active = state.fighters[state.turn]?.id === f.id;
   const foe = f.kind === 'hero' ? null : foeOf(campaign, encounter, f);
-  const hero = f.kind === 'hero' ? campaign.heroes.find((x) => x.key === (f.source ?? f.id)) : null;
+  const hero = heroOf(campaign, f);
   const speed = foe?.statBlock.speedFt ?? hero?.sheet.speedFt ?? 30;
-  const attacks = foe?.statBlock.attacks ?? [];
+  const attacks = attacksOf(campaign, encounter, f);
+  const perAction = foe?.statBlock.attacksPerAction ?? hero?.sheet.attacksPerAction ?? 1;
   const kept = keptHere(f);
   return h`<header class="slip-head">${face(f, true)}<div>
       <span class="eyebrow">${SIDE[f.side]}${active ? h` · <b class="flag">Ходит</b>` : ''}</span>
@@ -120,7 +118,7 @@ export function figureSlip(
     ${conditionChips(f)}
     ${
       attacks.length
-        ? h`<section class="slip-attacks"><h4>Атаки${(foe?.statBlock.attacksPerAction ?? 1) > 1 ? h` <small>${foe?.statBlock.attacksPerAction ?? 1} за действие</small>` : ''}</h4>${attacks.map(
+        ? h`<section class="slip-attacks"><h4>Атаки${perAction > 1 ? h` <small>${perAction} за действие</small>` : ''}</h4>${hero ? h`<p class="muted small">У героя нет телефона: книга бросит за него.</p>` : ''}${attacks.map(
             (a, index) =>
               h`<button type="button" class="attack-btn" data-act="fight-attack" data-id="${f.id}" data-attack="${index}" ${isDown(f) ? 'disabled' : ''}>
                 <b>${a.name}</b><span>${signed(a.bonus)} к попаданию · ${damageFormula(a.damage).replace('-', '−')} ${damageType(a.damage.type)} · ${isRanged(a) ? `${String(a.normalRangeFt ?? attackRangeFt(a))}/${String(attackRangeFt(a))} фт` : `${String(a.reachFt ?? 5)} фт`}</span></button>`,
@@ -130,7 +128,7 @@ export function figureSlip(
     ${foe ? movesList(foe.statBlock, f.name) : ''}
     ${
       f.kind === 'hero'
-        ? h`<section class="slip-attacks"><h4>Атака героя</h4><p class="muted small">Игрок бросает на телефоне — бросок придёт сюда сам. Без сети введите число, которое он назвал.</p>
+        ? h`<section class="slip-attacks"><h4>${attacks.length ? 'Бросок настоящими кубиками' : 'Атака героя'}</h4><p class="muted small">${attacks.length ? 'Игрок бросил сам — введите число, которое он назвал.' : 'Игрок бросает на телефоне — бросок придёт сюда сам. Без сети введите число, которое он назвал.'}</p>
           <div class="slip-row"><button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="attack">Атака: ввести число</button>
           <button type="button" class="paper-btn is-hurt" data-act="fight-hero-damage" data-id="${f.id}">Урон: ввести число</button></div></section>`
         : ''
@@ -160,10 +158,7 @@ export function targetSlip(
 ): Html {
   const attacker = state.fighters.find((f) => f.id === mode.attacker);
   if (!attacker) return raw('');
-  const attack =
-    mode.attack === null
-      ? null
-      : (foeOf(campaign, encounter, attacker)?.statBlock.attacks[mode.attack] ?? null);
+  const attack = attackOf(campaign, encounter, attacker, mode.attack);
   const reach = attack ? attackRangeFt(attack) : Infinity;
   const far = state.fighters.find((f) => f.id === mode.far);
   const others = state.fighters
@@ -180,6 +175,7 @@ export function targetSlip(
         ? `Атака ${String(mode.heard.total)}: по кому?`
         : `${attack?.name ?? 'Атака'}: по кому?`;
   return h`${back}<header class="slip-head">${face(attacker)}<div><span class="eyebrow">${attacker.name}</span><h3>${what}</h3></div></header>
+    ${owedAsk(state, mode)}
     ${
       far && distanceFt(attacker, far) > reach
         ? h`<div class="slip-warn" role="alert"><b>${far.name} не в досягаемости</b>
@@ -204,12 +200,12 @@ export function resultSlip(
   encounter: Encounter,
   state: FightState,
   a: Attempt,
+  asked = false,
 ): Html {
   const attacker = state.fighters.find((f) => f.id === a.attacker);
   const target = state.fighters.find((f) => f.id === a.target);
   if (!attacker || !target) return raw('');
-  const block =
-    a.attack === null ? null : foeOf(campaign, encounter, attacker)?.statBlock.attacks[a.attack];
+  const block = attackOf(campaign, encounter, attacker, a.attack);
   const formula = block ? damageFormula(block.damage, a.outcome === 'critical') : null;
   // A hero whose hit points a phone keeps: the player marks the hit there.
   const isHero = target.kind === 'hero' && !target.byDm;
@@ -226,7 +222,7 @@ export function resultSlip(
           : a.applied
             ? h`<p class="slip-done">${isHero ? `${target.name} получает ${String(a.damage)} урона — ${relayAvailable() ? 'число ушло на телефон игрока, он принимает его там' : 'игрок отмечает сам'}.` : `Снято ${String(a.damage)} хитов.`}</p>
               <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-idle">Готово</button></div>`
-            : h`<div class="damage-line"><span>Урон</span><b>${a.damage}</b></div>
+            : h`${owedAsk(state, { kind: 'result', attempt: a, asked })}<div class="damage-line"><span>Урон</span><b>${a.damage}</b></div>
               <div class="slip-row"><button type="button" class="paper-btn is-primary is-hurt" data-act="fight-apply">${isHero ? `${target.name}: −${String(a.damage)} хитов` : `Снять ${String(a.damage)} хитов`}</button>
               <button type="button" class="paper-btn" data-act="fight-keypad" data-id="${target.id}" data-purpose="hit">Другое число</button></div>`
         : h`<div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-idle">Готово</button></div>`

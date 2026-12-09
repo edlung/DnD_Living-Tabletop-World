@@ -150,6 +150,13 @@ export function start(campaign: Campaign, encounter: Encounter): Local {
       kept.hp + (sheet.hitPoints.max - kept.max),
     );
   }
+  // A hero no phone ever spoke for is the book's from the first round (playtest 2026-12-09,
+  // finding 10): no press per hero per fight; a phone's first word takes the hero back.
+  for (const f of state.fighters) {
+    const sheet = campaign.heroes.find((x) => x.key === (f.source ?? f.id))?.sheet;
+    if (f.kind === 'hero' && f.hp === null && sheet)
+      state = keepHeroHp(state, f.id, sheet.hitPoints.max);
+  }
   const next = { started: true, state };
   steps.delete(keyOf(campaign, encounter.key));
   save(campaign, next, true);
