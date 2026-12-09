@@ -20,6 +20,7 @@
     "table:build": "pnpm --filter @ltw/table run build",
     "table:floor": "node scripts/table-floor/cli.ts",
     "test:table": "playwright test -c playwright.table.config.ts",
+    "test:table:live-library": "playwright test -c playwright.library.config.ts",
     "dev:table": "pnpm --filter @ltw/table run dev",
     "campaigns:text": "python3 scripts/campaign-text/audit.py",
     "validate": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run context-budget && pnpm run test && pnpm run build && pnpm run table:floor && pnpm run test:table",

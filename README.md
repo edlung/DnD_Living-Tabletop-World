@@ -32,9 +32,30 @@ Other commands:
 | `pnpm run table:build` | the static client in `apps/table/dist/` (any static host; works offline after the first open) |
 | `pnpm run test` | unit tests |
 | `pnpm run test:table` | browser journeys in Chromium and WebKit on an iPad (build the packs and the client first) |
+| `pnpm run test:table:live-library` | checks the full published library offline in Chromium and iPad WebKit |
 | `pnpm run validate` | format, lint, types, context budget, unit tests, build, journeys |
 | `pnpm run validate:ci-local` | the CI workflow's steps in sequence |
 | `pnpm run campaigns:text` | the campaign text audit (`scripts/campaign-text/`) |
+
+## Check the published books offline
+
+With the workspace dependencies installed, run:
+
+```bash
+pnpm exec playwright install chromium webkit
+pnpm run test:table:live-library
+```
+
+The default target is `https://ltw.vardahei.tech`. Set `LTW_TABLE_BASE_URL` to test another
+deployment of the full library. The command reads its published packs directly. Each of the
+54 books gets a fresh browser context on each profile. For an on-demand book, the test returns
+to the shelf and reloads it while the last files are still saving. It also checks the book
+installed on first open. With networking disabled, it reloads the shelf, reopens and reloads the
+DM's book, then decodes every image in its pack. SHA-256 checks compare the offline bytes with
+the published originals fetched by a separate client.
+
+Open the per-book results with `pnpm exec playwright show-report playwright-report/live-library`.
+To rerun one case, for example, use `pnpm run test:table:live-library --project=ipad --grep rain-check`.
 
 ## Layout
 

@@ -72,6 +72,6 @@ task needs.
 | A book's materials | `campaigns/interface/AGENTS.md`: `book-materials/`, `table-materials/`, `themes.json`, `kit/`, `table-ui/` |
 | Dice and sound | `packages/dice/AGENTS.md` (`@ltw/dice`), `packages/sound/AGENTS.md` (`@ltw/sound`) |
 | Native shells (LTW DM on iPad, LTW Player) | `apps/ios/AGENTS.md`, `apps/android/AGENTS.md`, `apps/native-shim/`, ADR 0070 and its amendments |
-| Tests | `tests/AGENTS.md`; unit `pnpm run test`; journeys `pnpm run test:table` (`playwright.table.config.ts`, port 4620) |
+| Tests | `tests/AGENTS.md`; unit `pnpm run test`; journeys `pnpm run test:table` (`playwright.table.config.ts`, port 4620); published shelf `pnpm run test:table:live-library` (`tests/table-library/`, Chromium and iPad WebKit, all 54 books and their pictures offline) |
 | Module boundaries | `workspace-boundaries.json`, `eslint.config.js`, `tests/architecture/`, ADR 0004 |
 | Checks and CI | `.github/workflows/ci.yml` (static, unit, table client, `CI passed`), `scripts/ci-local.sh` (`pnpm run validate:ci-local`), `pnpm run validate`; context budget `scripts/context-budget/` |
