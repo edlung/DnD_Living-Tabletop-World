@@ -272,3 +272,18 @@ new thing the table comes to rely on gets its probe here.
 Offline Stage 1680 (ADR 0107): the builds live in `builds/` (the pack's builder imports them), and
 `hero-class.ts` lays a build the DM chose over the pack's sheet. A view of the DM's device that
 shows a hero takes it through `atTable` (or `classed`), never `campaign.heroes` as the pack wrote it.
+
+Playtest fixes of 2026-12-09 (ADR 0111, `reports/PLAYTEST_FIXES_2026-12-09.md`). The phone:
+`player/card-last.ts` closes the card's throw by itself and keeps its last roll as a line in the
+head; `dm/tell-hurt.ts` and `dm/fight-hurts.ts` send the fight's damage to a phone's hero as the
+word `hurt`, `player/card-hurt.ts` asks the player to take it; `player/card-pause.ts` and
+`dm/phones.ts` say a pause was seen only after the DM's «Понятно» (the word `paused`). The fight:
+`dm/fight-owed.ts` holds a turn while rolled or heard damage waits for its target;
+`dm/fight-attacks.ts` gives the book the weapons of a hero no phone speaks for. The scene:
+`dm/back.ts` keeps the story's place and draws the way back; `dm/step-roll.ts` puts a check's
+buttons on a «Бросок» step; `dm/heard-roll.ts` says a player's roll with the asked difficulty.
+The frame: `styles/frame.css` fits the book to a tablet (no page scroll at 1280 × 800 and
+1024 × 768, the tray in one row). A book's rule on death saves: `Campaign.noDeathSaves` from the
+pack (`rules.deathSaves: false` in `book.json`), read by `player/death.ts`, `dm/fight-gentle.ts`,
+`dm/rules-page.ts`, `player/card-help.ts` and `print/hero-sheet.ts` — a new place that shows death
+saves asks the campaign first. Journeys `tests/table/playtest-*.spec.ts`.

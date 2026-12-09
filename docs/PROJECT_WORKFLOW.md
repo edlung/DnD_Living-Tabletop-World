@@ -2,6 +2,19 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — playtest fixes, 2026-12-09
+
+- Owner: «Проверь игровой опыт мастера и игрока как человек…», then «Чини 1–11»
+  (`reviews/OWNER_TABLE_PLAYTEST_2026-12-09.json`). The playtest's 28 findings are in
+  `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
+  `work-orders/TABLE_PLAYTEST_FIXES_2026-12-09.md`; ADR 0111.
+- Status: findings 1–11 fixed in four pull requests stacked from main 42184f40 —
+  `claude/playtest-phone` (1, 3, 4), `claude/playtest-fight` (2, 10), `claude/playtest-scene`
+  (5, 6, 9, 11), `claude/playtest-frame` (8, 7). Completion report
+  `reports/PLAYTEST_FIXES_2026-12-09.md`. Findings 12–28 are not authorized and wait for the
+  owner's numbers. Merging and deploying stay the owner's; a deploy needs the client and the 55
+  rebuilt books, not the relay.
+
 ## Request — a scene as a script, 2026-12-06
 
 - Owner: the DM's book does not say where to read a person's description, what they say, when a
