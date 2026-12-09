@@ -24,6 +24,8 @@ describe('the title page’s lists', () => {
     expect(includeLine('5 игрока + ведущий')).toBe('5 игроков и мастер');
     expect(includeLine('3 игроков + ведущий')).toBe('3 игрока и мастер');
     expect(includeLine('4 игрока и взрослый ведущий')).toBe('4 игрока и взрослый мастер');
+    expect(includeLine('5 игрока + мастер')).toBe('5 игроков и мастер');
+    expect(includeLine('4 игрока и взрослый мастер')).toBe('4 игрока и взрослый мастер');
     expect(includeLine('Аудитория 12+')).toBe('Аудитория 12+');
   });
 });

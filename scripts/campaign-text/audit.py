@@ -61,7 +61,7 @@ TERMS: list[tuple[str, str, str | None, str]] = [
     ('dice-cyr', r'(?<=\d)к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся как в правилах: 1d6'),
     ('dice-cyr-bare', r'(?<![\w\d])к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся «d20»'),
     ('rest-prolonged', r'продолжительн\w+ отдых\w*', None, 'в правилах приложения — «долгий отдых»'),
-    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж ведущего»'),
+    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж мастера»'),
 ]
 
 READ_ALOUD_MECHANICS = re.compile(
@@ -131,6 +131,7 @@ EXCEPTIONS = json.loads((Path(__file__).parent / 'exceptions.json').read_text('u
 
 import depth  # noqa: E402  (its rules use the regexes above)
 import routes  # noqa: E402
+import dm_word  # noqa: E402
 
 
 def audit(filter_: str | None = None, samples: int = 3):
@@ -172,6 +173,8 @@ def audit(filter_: str | None = None, samples: int = 3):
                         add(rule, p, path, s, m)
                 for m in ABBREV.finditer(s):
                     add('abbrev-evening', p, path, s, m)
+                for m in dm_word.left(f'{camp}/{p.name}', s):
+                    add('dm-word', p, path, s, m)
                 for m in KEBAB.finditer(s):
                     add('raw-key' if m.group(0) in keys else 'kebab-latin', p, path, s, m)
                 for m in LATIN_WORD.finditer(s):

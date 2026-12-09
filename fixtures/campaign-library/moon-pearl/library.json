@@ -14,40 +14,40 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "64ebfe3cd96e30c48adbe7d1001a898757094c2e3e1dcae66a3353ca11a15ce4"
+   "digest": "8766e692e6133eafb765f960a84ad4e53929d852d9542bd618ada5808be1db11"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "58cb5c7d41d3ed8fe0f100fcba872dd3bc62aae33d29f56d08a2d36e416f56fe"
+   "digest": "d0977a4c07df4e50f79dfa2d067b948794a1aa597d7a73a01c82ca2c4a794a81"
   },
   {
    "id": "without-toren",
    "players": 3,
    "label": "3 игрока, без героя «Торен Риф»",
    "file": "packages/without-toren.json",
-   "digest": "87c2770cfed27b8a22ee3874146c68de3526eda96218e8d13376152bc18f88b9"
+   "digest": "c8117cdaf494bd87fbb5667dad072b5eb7871e609989bf13dc6a7d17654dcbd5"
   },
   {
    "id": "without-leya",
    "players": 3,
    "label": "3 игрока, без героя «Лея Скат»",
    "file": "packages/without-leya.json",
-   "digest": "9b3470c4ae45fa9139c294e977abe4ebdd46ec0b63bce2cf3fded67c35f852a9"
+   "digest": "ff19f7c07052ef00dd5142dc2934c88df94c4ab5b98ff7b0a31d26449eec2f94"
   },
   {
    "id": "without-amalia",
    "players": 3,
    "label": "3 игрока, без героя «Амалия Морева»",
    "file": "packages/without-amalia.json",
-   "digest": "b2096de8465c32b83993c972e1737ef6a1a22e69662f4ac71975e563347df376"
+   "digest": "aa6b2efde91b96a3049ebfdb90ed7e63ac5223ee7a9faa897152de9bfe94a932"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "7d60af67c7f3b3cfcafd088f6a054e5f764ab3599d7ff4c95411c667fcede2d2"
+  "sha256": "e968054d2facf1e2a237b7e66f06222020c5988005131cb7df850f5eac380949"
  },
  "generator": "codex-cli imagegen",
  "pictures": [

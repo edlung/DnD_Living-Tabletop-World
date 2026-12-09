@@ -5,7 +5,7 @@
  "audience": "14+",
  "pitch": "При обвале в Белокамье кто-то попросил новое божество оживить высеченного в скале кита и вынести людей. Кит поднялся в воздух. Спасённые машут с его спины, а по площади уже ползёт вмятина в форме огромного плавника. Предстоит понять, куда уходит тяжесть чуда, забраться на летающего великана и выбрать следующую просьбу, которую вы готовы осуществить своими руками.",
  "tone": "Большое чудо на расстоянии вытянутой руки, риск без жестокости, деятельное сочувствие, юмор камнерезов и серьёзные материальные последствия.",
- "duration": "8 сессий; 180 минут: 15 минут на открытие и пересказ, три сцены по 45 минут, 10 минут перерыва, 20 минут на последствия и закрытие. Внутри истории восемь встреч занимают три дня; переходы времени объявляет ведущий.",
+ "duration": "8 сессий; 180 минут: 15 минут на открытие и пересказ, три сцены по 45 минут, 10 минут перерыва, 20 минут на последствия и закрытие. Внутри истории восемь встреч занимают три дня; переходы времени объявляет мастер.",
  "cover": "campaigns/fantasy-2026/unwritten-god/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "5f09ff59d592bbfbe8490c76509f292dcd81e4078c54ac473e02af5424048a72"
+   "digest": "0b865864ff44e8a7c7224e714c9b0380dbec0d18223ef1b19e85650e246e72ce"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "f52f0525e8d1a0d25d85bfad07244107c15d20aeb713e5be274138ce74dab3c7"
+   "digest": "7277015aa865c51110263045c2b9c46c122294a9390f08cb90eb5cd9327b4e32"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "87ee8dc9845a57d58b870e9616e2a9ae1ab9cf087f1f09230d4e843f07b929ad"
+   "digest": "9bfefbbc03cf05b33a88b223d718c09f1b440485f611c3e79cd55fa58e87f230"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "a8450280b43a57d888693f37708c67cd94cd03a2b7c56055c9fc65f5237bb32a"
+   "digest": "e645c394a5d0718ba2cab746a1f620a97a6eaeadf81367b1961d47a3aa33edea"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "aa487cf0ee07d5104137b708f9cdeb146ba3673af4630dd762c4896ba11fa83b"
+   "digest": "06a2aa4d9913606457f06466c27df94630449df52ec41670026af4aa96d6653a"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2bf2ec5f513553cf1742cdbbd1d080901635d514480d61bdd1114b46c9e6edd8"
+   "digest": "bd9d2e4467158fd578f26f04320b3f6b95bddddb14b996d7cf5811ff62f5e4c7"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "e4e95ec00b0cd22cb1c748929a3fe84cc73c44c91f3c46f9d6914230847ca938"
+  "sha256": "799f99f215d3c702640f7ebda4945a9b1961e368c5b4a2f2c25a927197a643ea"
  },
  "generator": "codex-cli imagegen",
  "pictures": [

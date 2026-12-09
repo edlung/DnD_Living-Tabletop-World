@@ -41,7 +41,7 @@ ANALYSIS = {'е': '', 'я': 'а', 'ю': 'у', 'ем': 'ом', 'и': 'е'}
 SKILL_AFTER = r'(?=\s*(?:\)|,|;|:|\s+или\b|\s*/|\s+(?:Сл|СЛ|DC)\b|\s+\d|\s*—|\s+на\b|\s+и\b|\s+либо\b|\.))'
 
 
-# «DM» in Russian text is «ведущий», in the case the sentence needs (docs/CAMPAIGN_TEXT_STANDARD.md §1).
+# «DM» in Russian text is «мастер», in the case the sentence needs (docs/CAMPAIGN_TEXT_STANDARD.md §1).
 VERB = r'[а-яё]+(?:ет|ит|ют|ят|ёт|ут|ется|ится|ал|ил|ел|ял)'
 DM_GENITIVE = (
     r'(решени[юяеи]м?|подтверждени[еяю]м?|удобства|заметки|памятка|подготовка|подготовкой|обменов|'
@@ -54,17 +54,17 @@ DM_INSTRUMENTAL = r'(согласован[аоы]?|подтвержден[аоы
 def fix_dm(s: str) -> str:
     if 'DM' not in s:
         return s
-    s = re.sub(r'\bDM-истин([аеуыо]й?)\b', r'истин\1 ведущего', s)
-    s = re.sub(r'\bDM-(\w+)', r'\1 ведущего', s)
-    s = re.sub(r'\bс\s+DM\b', 'с ведущим', s)
-    s = re.sub(DM_GENITIVE + r'\s+DM\b', r'\1 ведущего', s)
-    s = re.sub(DM_INSTRUMENTAL + r'\s+DM\b', r'\1 ведущим', s)
-    s = re.sub(r'\b(переданн\w+|передать|сообщить|сказать|отдать|показать|написать)\s+DM\b', r'\1 ведущему', s)
-    s = re.sub(r'\b(один|отдельный|только|если|когда|пока|и|или)\s+DM\b', r'\1 ведущий', s)
-    s = re.sub(r'(^|[.!?]\s+|«)DM\b', lambda m: m.group(1) + 'Ведущий', s)
-    s = re.sub(r'\bDM\b(?=\s+(?:не\s+)?' + VERB + r'\b)', 'ведущий', s)
-    s = re.sub(r'(' + VERB + r')\s+DM\b', r'\1 ведущий', s)
-    s = re.sub(r'([;:,—]\s+|\b(?:а|но|затем|потом|тогда)\s+)DM\b', r'\1ведущий', s)
+    s = re.sub(r'\bDM-истин([аеуыо]й?)\b', r'истин\1 мастера', s)
+    s = re.sub(r'\bDM-(\w+)', r'\1 мастера', s)
+    s = re.sub(r'\bс\s+DM\b', 'с мастером', s)
+    s = re.sub(DM_GENITIVE + r'\s+DM\b', r'\1 мастера', s)
+    s = re.sub(DM_INSTRUMENTAL + r'\s+DM\b', r'\1 мастером', s)
+    s = re.sub(r'\b(переданн\w+|передать|сообщить|сказать|отдать|показать|написать)\s+DM\b', r'\1 мастеру', s)
+    s = re.sub(r'\b(один|отдельный|только|если|когда|пока|и|или)\s+DM\b', r'\1 мастер', s)
+    s = re.sub(r'(^|[.!?]\s+|«)DM\b', lambda m: m.group(1) + 'Мастер', s)
+    s = re.sub(r'\bDM\b(?=\s+(?:не\s+)?' + VERB + r'\b)', 'мастер', s)
+    s = re.sub(r'(' + VERB + r')\s+DM\b', r'\1 мастер', s)
+    s = re.sub(r'([;:,—]\s+|\b(?:а|но|затем|потом|тогда)\s+)DM\b', r'\1мастер', s)
     n = len(re.findall(r'\bDM\b', s))
     if n:
         COUNT['dm-left'] += n
