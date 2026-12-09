@@ -248,7 +248,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     // A started fight is one sheet across the book (ADR 0078 §1).
     sheetLayer.innerHTML = view.sheet?.text ?? '';
     sheetLayer.hidden = !view.sheet;
-    drawBack(campaign, leaves, index, leftBody, sheetLayer);
+    drawBack(campaign, leaves, index, leftBody);
     showTurn(sheetLayer);
     must<HTMLElement>(dm, '.spread').classList.toggle('is-sheet', Boolean(view.sheet));
     leftBody.scrollTop = 0;

@@ -6,8 +6,7 @@ import { keepPlace, placeOf } from './place.ts';
 /**
  * The DM's place in the story (playtest 2026-12-09, finding 6). The book remembers the story's
  * last spread — an evening's opening, a scene, an ending — beside the open page. A spread outside
- * the story (a clue, a person, a hero, a fight before its start, a fight's summary) shows the way
- * back to it; «История» opens it; closing a fight's summary returns to it.
+ * the story (a clue, a person, a hero, a fight before its start) shows the way back to it; «История» opens it; closing a fight's summary returns to it.
  */
 const inStory = (leaf: Leaf | undefined): boolean =>
   leaf?.kind === 'chapter' || leaf?.kind === 'scene' || leaf?.kind === 'ending';
@@ -28,14 +27,14 @@ function nameOf(campaign: Campaign, leaf: Leaf): string {
 
 /**
  * Called when a spread is drawn: keeps the story's place, and outside the story puts the way back
- * at the top of the left page and beside «Закрыть итог» of a fight's summary.
+ * at the top of the left page. A fight's summary has one way out, «Закрыть итог», which leads there
+ * too (`book.ts`): a second button for the same step would be two targets for one act.
  */
 export function drawBack(
   campaign: Campaign,
   leaves: readonly Leaf[],
   index: number,
   leftBody: HTMLElement,
-  sheetLayer: HTMLElement,
 ): void {
   const leaf = leaves[index];
   if (inStory(leaf)) {
@@ -45,13 +44,11 @@ export function drawBack(
   const at = storyPlace(campaign, leaves);
   const to = at === null ? undefined : leaves[at];
   if (at === null || !to) return;
-  const button = (cls: string) =>
-    h`<button type="button" class="${cls}" data-act="go" data-to="${at}">${icon('left')}<span>${nameOf(campaign, to)}</span></button>`
-      .text;
-  leftBody.insertAdjacentHTML('afterbegin', button('back-to-story'));
-  sheetLayer
-    .querySelector('.fsheet.is-summary .slip-row')
-    ?.insertAdjacentHTML('beforeend', button('paper-btn back-to-story-btn'));
+  leftBody.insertAdjacentHTML(
+    'afterbegin',
+    h`<button type="button" class="back-to-story" data-act="go" data-to="${at}">${icon('left')}<span>${nameOf(campaign, to)}</span></button>`
+      .text,
+  );
 }
 
 /**

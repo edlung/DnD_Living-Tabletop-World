@@ -54,16 +54,14 @@ test('the DM keeps the place: «Дальше», the way back, the played scenes'
   await expect(dm.locator('.scene-list li.is-played')).toContainText('Три одинаковых звона');
   await expect(dm.locator('.scene-list li.is-played')).toContainText('сыграна');
 
-  // A fight started from its scene: the summary leads back, and closing it returns to the scene.
+  // A fight started from its scene: closing its summary returns to the scene.
   await dm.locator('.scene-list button').nth(2).click();
   await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
   await dm.locator('.fight-card [data-act="start-fight"]').click();
   await expect(dm.locator('.spread.is-sheet .fsheet')).toBeVisible();
   await dm.locator('[data-act="fight-end-ask"]').click();
   await dm.locator('[data-act="fight-end"]').click();
-  await expect(dm.locator('.fsheet.is-summary .back-to-story-btn')).toContainText(
-    'К сцене «Пристань и маленький выбор»',
-  );
+  // The summary has one way out, and it leads back to the scene.
   await dm.getByRole('button', { name: 'Закрыть итог' }).click();
   await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
   await page.locator('.bookmark[data-part="story"]').click();

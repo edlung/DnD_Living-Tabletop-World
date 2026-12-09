@@ -261,11 +261,6 @@
 .back-to-story:hover {
   border-color: var(--accent);
 }
-.back-to-story-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4em;
-}
 /* The evening's scenes: played, and where the table stopped (finding 6). */
 .scene-mark {
   display: inline-flex;
