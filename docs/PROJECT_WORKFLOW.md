@@ -2,6 +2,19 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — the DM is «мастер» in the books, 2026-12-09
+
+- Owner: «Да, начинай» to «Начинать проход «ведущий» → «мастер» по библиотеке?»
+  (`reviews/OWNER_LIBRARY_MASTER_WORD_2026-12-09.json`); work order
+  `work-orders/LIBRARY_MASTER_WORD_2026-12-09.md`.
+- Status: branch `claude/library-master-word` from main 36c10e96, one pull request, **not merged,
+  not deployed**. `scripts/campaign-text/dm_word.py` renames the DM's «ведущий» in the sources and
+  every copy (848 places in 52 DM books, 32 505 in 2 188 files), keeps the story's own «ведущий»
+  and names the craftsmen who stood as a bare «мастер» beside the DM's text; the audit's
+  `dm-word` and `docs/CAMPAIGN_TEXT_STANDARD.md` §1 hold the rule. Completion report
+  `reports/LIBRARY_MASTER_WORD_2026-12-09.md` with the kept places, the session's choices and what
+  was not checked. Still open: «NdN» dice in seven books' prose, the steps' «на странице стола».
+
 ## Request — the playtest's second part, 2026-12-09
 
 - Owner: «дальше по плану» (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). The session read it

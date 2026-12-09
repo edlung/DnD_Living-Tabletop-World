@@ -225,7 +225,7 @@ def pocket_findings(camp: str, src: Path, data: dict[Path, object]):
     file = pocket_file(camp, src)
     pocket = load_pocket(camp, src)
     if pocket is None:
-        yield 'pocket-missing', file, '', 'нет кармана ведущего'
+        yield 'pocket-missing', file, '', 'нет кармана мастера'
         return
     cast, places = campaign_names(data)
     for problem in pocket_problems(pocket, cast, places):

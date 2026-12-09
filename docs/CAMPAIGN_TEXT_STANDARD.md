@@ -21,6 +21,12 @@ Rules words follow the app's glossary `packages/rules/src/srd/ru/terms.json` (SR
 | `спасбросок Ловкости Сл 13`           | `спас-бросок`                     |
 | `НИП` or the person's name            | `NPC`                             |
 | `вечер 2`                             | `в. 2`                            |
+| `мастер` (the DM)                     | `ведущий` as the DM               |
+
+The DM is «мастер», as on the table's own pages (owner request 2026-12-09). «Ведущий» stays where
+it is someone of the story — a walker leading a mountain, a mule's driver, a host — or a
+participle; `scripts/campaign-text/dm_word.py` lists those places, and the audit refuses the word
+anywhere else (`dm-word`).
 
 A check line names the ability and skill, the difficulty, what success gives, what failure costs,
 and a no-roll path; the book reads it as fields (`scripts/campaign-library/book/check-line.ts`).

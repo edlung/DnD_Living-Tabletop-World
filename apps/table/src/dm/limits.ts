@@ -19,9 +19,12 @@ export function splitLimits(exclude: readonly string[] | undefined): {
   };
 }
 
-/** «5 игрока + ведущий», as the studio wrote it, in the table's own words: «5 игроков и мастер». */
+/**
+ * «5 игрока + мастер», as the studio wrote it, in the table's own words: «5 игроков и мастер».
+ * A book laid on the shelf before the library's rename still says «ведущий».
+ */
 export function includeLine(line: string): string {
-  const party = /^(\d+) игрок\S*( и взрослый| \+) ведущий$/.exec(line.trim());
+  const party = /^(\d+) игрок\S*( и взрослый| \+) (?:мастер|ведущий)$/.exec(line.trim());
   if (!party?.[1]) return line;
   const n = Number(party[1]);
   return `${String(n)} ${plural(n, 'игрок', 'игрока', 'игроков')} и ${party[2] === ' и взрослый' ? 'взрослый ' : ''}мастер`;

@@ -14,6 +14,11 @@ the copies the table and the kept studio outputs hold.
   (`source/table-routes.json`): sets the discovery's evening and clues, the lost fight's evening,
   a follow-up place in the source and the book, and checks them; the audit runs the same checks
   (`route-early-discovery`, `route-defeat-evening`, `route-unknown-*`, `route-book-copy`).
+- `dm_word.py [--check]` — the DM is «мастер» in every book, as on the table's pages (owner request
+  2026-12-09): renames the DM's «ведущий» in the sources and every copy alike and refreshes the
+  digests; its `KEEP` lists the story's own «ведущий» (a walker leading a mountain, a mule's
+  driver, a host), its `REWRITE` the sentences changed by hand. The audit's `dm-word` runs the
+  same test over the sources.
 - `fix_terms.py [--dry] [slug]` — deterministic rules-word and key fixes; run prettier after it.
 - `dump.py <series>/<slug> [--part …]` — a campaign's prose as addressed lines.
 - `apply.py <series>/<slug> <patch.json> [--force] [--check]` — replace addressed texts in the
