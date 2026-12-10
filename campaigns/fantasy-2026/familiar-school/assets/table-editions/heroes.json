@@ -19,8 +19,7 @@
     },
     "velt": {
       "gender": "m",
-      "build": "barbarian-berserker",
-      "shield": true
+      "build": "druid-keeper"
     },
     "kora": {
       "gender": "f",

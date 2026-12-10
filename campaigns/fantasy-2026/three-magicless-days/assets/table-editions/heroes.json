@@ -34,7 +34,7 @@
     },
     "hero-rema": {
       "gender": "f",
-      "build": "barbarian-berserker",
+      "build": "bard-storyteller",
       "weapons": [
         "longsword",
         "handaxe"

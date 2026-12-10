@@ -19,7 +19,7 @@
     },
     "ruen-pik": {
       "gender": "m",
-      "build": "barbarian-bulwark"
+      "build": "bard-storyteller"
     },
     "orey-kley": {
       "gender": "m",
@@ -27,7 +27,7 @@
     },
     "nimi-rey": {
       "gender": "f",
-      "build": "paladin-avenger"
+      "build": "druid-keeper"
     }
   }
 }

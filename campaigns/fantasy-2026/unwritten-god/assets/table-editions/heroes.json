@@ -34,7 +34,7 @@
     },
     "bor-sail": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "bard-minstrel",
       "weapons": [
         "longsword",
         "handaxe"
@@ -50,7 +50,7 @@
     },
     "ost-lumen": {
       "gender": "m",
-      "build": "paladin-guardian",
+      "build": "druid-keeper",
       "shield": false,
       "weapons": [
         "quarterstaff"

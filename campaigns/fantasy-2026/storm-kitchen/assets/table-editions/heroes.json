@@ -35,7 +35,7 @@
     },
     "yar-tray": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "bard-minstrel",
       "weapons": [
         "longsword",
         "handaxe"
@@ -51,7 +51,7 @@
     },
     "sev-bench": {
       "gender": "m",
-      "build": "paladin-guardian",
+      "build": "druid-keeper",
       "shield": false,
       "weapons": [
         "quarterstaff"
