@@ -6,7 +6,9 @@ import { buildBook } from '../table-packs/book.ts';
 import {
   BUILDS,
   CLASS,
+  callFor,
   chooseBuilds,
+  fillFor,
   convert,
   type Build,
 } from '../../apps/table/src/builds/builds.ts';
@@ -21,7 +23,8 @@ import { libraryBooks } from '../table-packs/sources.ts';
  * `--class barbarian` (offline Stage 1632 on) gives one hero of each book the new class: one of
  * the class it is taken from, where the book has two and has none of the new class yet.
  * `--share <n>` leaves books for the other classes taken from the same one; `--book <id>` names
- * one book.
+ * one book; `--called [--keep a,b]` gives the class where a spare hero's description calls for it,
+ * `--fill a,b [--loose n]` where nobody is (see below).
  */
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const all = process.argv.includes('--all');
@@ -39,6 +42,22 @@ const lot = (text: string): number => {
   for (let i = 0; i < text.length; i += 1) sum = (sum * 31 + text.charCodeAt(i)) % 9973;
   return sum;
 };
+// `--called` (owner 2026-12-10, «Добавить широко»): the class goes to the spare hero whose
+// description calls for it more than for the hero's own class, of whatever class that hero is
+// (`callFor`); `--keep a,b` names the classes whose heroes stay as they are.
+const byCall = process.argv.includes('--called');
+// `--fill a,b [--loose n]`: where nobody is called, a spare hero of the first of those classes the
+// book has, whose description calls for its own class by n signs at most (`fillFor`); only in a
+// book whose heroes cast spells.
+const fill = process.argv.includes('--fill')
+  ? (process.argv[process.argv.indexOf('--fill') + 1] ?? '').split(',')
+  : null;
+const loose = process.argv.includes('--loose')
+  ? Number(process.argv[process.argv.indexOf('--loose') + 1])
+  : 0;
+const keep = process.argv.includes('--keep')
+  ? (process.argv[process.argv.indexOf('--keep') + 1] ?? '').split(',')
+  : [];
 let named = 0;
 // `--book <id>`: one book only (and without the lot: the book is named).
 const only = process.argv.includes('--book')
@@ -76,19 +95,24 @@ for (const spec of await libraryBooks(root)) {
       weapons: told.heroes[hero.key]?.weapons ?? hero.weapons.map((weapon) => weapon.id),
     }));
     if (listed.some((hero) => hero.classId === taking)) continue;
-    // A patron who is a fiend is not for a book written for the youngest.
-    const age = Number.parseInt(made.audience ?? '', 10);
-    if (CLASS[taking].fromAge && !(age >= CLASS[taking].fromAge)) continue;
     // A class that is its magic stays out of a book whose heroes cast nothing.
     if (CLASS[taking].magicOnly && !made.heroes.some((hero) => hero.spells.length)) continue;
     const core = [...made.parties].sort((x, y) => x.size - y.size)[0]?.party ?? [];
-    const change = convert(listed, taking, core);
+    if (fill && !made.heroes.some((hero) => hero.spells.length)) continue;
+    const change = fill
+      ? fillFor(listed, taking, core, fill, loose)
+      : byCall
+        ? callFor(listed, taking, core, keep)
+        : convert(listed, taking, core);
     if (!change) continue;
-    const called = (BUILDS[change.choice.build]?.signs ?? []).some((sign) =>
-      (listed.find((hero) => hero.key === change.key)?.description ?? '')
-        .toLowerCase()
-        .includes(sign),
-    );
+    const called =
+      byCall ||
+      Boolean(fill) ||
+      (BUILDS[change.choice.build]?.signs ?? []).some((sign) =>
+        (listed.find((hero) => hero.key === change.key)?.description ?? '')
+          .toLowerCase()
+          .includes(sign),
+      );
     // The lot is each class's own: two classes taken from one class do not skip the same books.
     if (!called && !only && share > 1 && lot(`${spec.id}:${taking}`) % share !== 0) continue;
     const gender = told.heroes[change.key]?.gender;

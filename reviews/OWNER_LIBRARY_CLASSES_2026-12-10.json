@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "source": "The owner's answers to the session's question card in one local Claude Code session, 2026-12-10; this record is written by that session.",
+  "context": "Working through «Давай сделаем все что еще осталось в работе» (`reviews/OWNER_LIBRARY_REST_2026-12-10.json`), the session asked the two product questions left from earlier stages and when to deploy.",
+  "questions": [
+    {
+      "question": "Колдун: сейчас в 16 книгах «от 12 лет» один герой-Волшебник стал Колдуном. Его покровитель — Исчадие (в бесплатных правилах SRD другого покровителя нет). С какого возраста книги давать Колдуна?",
+      "options": ["Оставить с 12 лет", "Только с 14 лет", "Только с 16 лет"],
+      "answer": "без ограничений по возрасту"
+    },
+    {
+      "question": "Сейчас на всю библиотеку готовых Бардов 10, Друидов 6, а Воинов и Волшебников по 64. Добавить Бардов и Друидов?",
+      "options": [
+        "Добавить по описанию",
+        "Добавить широко — Бард и Друид в большинство книг, где героев с магией хватает",
+        "Оставить как есть"
+      ],
+      "answer": "Добавить широко"
+    },
+    {
+      "question": "Запрос 239 (кости «1к6», «на странице «Стол»») готов и проверен, а замена «ведущий» → «мастер» уже в main. Когда выкладывать на сайт?",
+      "options": ["Слить 239 и выложить сейчас", "Выложить всё вместе потом"],
+      "answer": "Выложить всё вместе потом"
+    }
+  ],
+  "decision": "The Warlock's age gate is removed; the Bard and the Druid are given by a hero's trade first, then by lot from the plentiful Paladins and Barbarians in books with magic (ADR 0113). Nothing is deployed until the rest of the list is done; merging and deploying stay the owner's and are asked by name."
+}
