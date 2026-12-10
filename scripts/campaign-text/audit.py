@@ -63,6 +63,7 @@ TERMS: list[tuple[str, str, str | None, str]] = [
     ('fight-card-page', r'на странице стола', None, 'карточка боя — на странице «Стол»'),
     ('rest-prolonged', r'продолжительн\w+ отдых\w*', None, 'в правилах приложения — «долгий отдых»'),
     ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж мастера»'),
+    ('dm-abbrev', r'(?<![\w-])(?:ДМ|DM)(?![\w-])', None, 'мастер — «мастер», не «ДМ»'),
 ]
 
 READ_ALOUD_MECHANICS = re.compile(
