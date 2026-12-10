@@ -22,6 +22,16 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
   their trade, 29 by lot from Paladins and Barbarians); Bards in 27 books, Druids in 31; eleven
   books stop calling every hero one of the four base classes. Report
   `reports/LIBRARY_CLASSES_2026-12-10.md`. The owner: deploy everything together at the end.
+- Part 3, the twelve remaining weak books — work order
+  `work-orders/CAMPAIGN_WEAK_BOOKS_2026-12-10.md`, branch `claude/weak-books-2` on part 2, **not
+  merged, not deployed**: the 13 weak books of the story critique less Hollowmere (not on the
+  shelf), rebuilt in their existing fields as stage B was (2 825 fields), critiqued again by fresh
+  critics with a fact-check (average 4,7 → 6,0, confirmed majors 147 → 66, no critical left), then
+  three rounds of local fixes (629, 205 and 83 fields), the first two each read by independent
+  checkers for claims and new contradictions. The audit's `dm-abbrev` now holds «мастер» against
+  «ДМ». Report `reports/CAMPAIGN_WEAK_BOOKS_2026-12-10.md` with the owner's questions (numbers in
+  «Турнир под Кедровой Луной», an ending's title, a new death rule, the endings' requirements in
+  «Почта Красной Дюны», two scene titles the first round changed) and what is left.
 
 ## Request — the DM is «мастер» in the books, 2026-12-09
 
