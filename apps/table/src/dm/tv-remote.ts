@@ -48,11 +48,11 @@ export function bindFarTv(campaign: Campaign, heard: () => void = () => undefine
   };
   sendFar((message) => {
     if (message.type === 'state') state(message.state);
-    else post('roll', message.roll satisfies PublicRoll);
+    else if (message.roll.campaign === campaign.id) post('roll', message.roll satisfies PublicRoll);
   });
-  state(current());
+  state(current(campaign.id));
   const again = window.setInterval(() => {
-    state(current());
+    state(current(campaign.id));
   }, AGAIN_MS);
   return () => {
     window.clearInterval(again);

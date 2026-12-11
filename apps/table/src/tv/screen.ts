@@ -110,36 +110,30 @@ export function mountTv(host: HTMLElement, campaignId: string, options: TvOption
     }, KEEP_CALL_MS);
   };
 
-  const apply = async (state: TvState) => {
-    if (!campaign || campaign.id !== state.campaign) {
-      campaign = await openBook(state.campaign);
-      dress(tv, campaign);
-      shown = '';
-    }
+  let mounted = true;
+  const apply = (state: TvState) => {
+    if (!campaign || !mounted) return;
     paint(state.view);
     call(state);
   };
 
-  void (async () => {
-    campaign = await openBook(campaignId);
+  void openBook(campaignId).then((loaded) => {
+    if (!mounted) return;
+    campaign = loaded;
     dress(tv, campaign);
-    const last = current();
-    if (last && last.campaign === campaignId) await apply(last);
+    const last = current(campaignId);
+    if (last && last.campaign === campaignId) apply(last);
     else paint({ kind: 'cover' });
     dice.warm();
-  })();
+  });
 
-  cleanups.push(
-    onState((state) => {
-      void apply(state);
-    }),
-  );
+  cleanups.push(onState(campaignId, apply));
   const throwRoll = (result: RollResult, by?: { who: string; title: string }) => {
     void dice.show(result, by);
   };
   if (options.listenRolls ?? true) {
     cleanups.push(
-      onRoll((roll) => {
+      onRoll(campaignId, (roll) => {
         throwRoll(
           roll.result,
           roll.who ? { who: roll.who, title: roll.title ?? roll.result.label } : undefined,
@@ -147,7 +141,7 @@ export function mountTv(host: HTMLElement, campaignId: string, options: TvOption
       }),
     );
   }
-  if (!options.embedded) cleanups.push(startTvBeacon());
+  if (!options.embedded) cleanups.push(startTvBeacon(campaignId));
 
   // The pointer hides when still; the TV stays awake while shown.
   let idle = 0;
@@ -189,6 +183,7 @@ export function mountTv(host: HTMLElement, campaignId: string, options: TvOption
   return {
     roll: throwRoll,
     destroy: () => {
+      mounted = false;
       for (const cleanup of cleanups) cleanup();
       window.removeEventListener('keydown', onKey);
       window.clearTimeout(idle);

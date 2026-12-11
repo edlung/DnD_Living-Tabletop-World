@@ -75,7 +75,12 @@ export interface Chapter {
   readonly ending?: string;
   /** The opening's script after its read-aloud (ADR 0110); with it the ending is read aloud. */
   readonly steps?: readonly Step[];
-  readonly consequences?: readonly { readonly if: string; readonly then: string }[];
+  readonly freeOrder?: string;
+  readonly consequences?: readonly {
+    readonly if: string;
+    readonly then: string;
+    readonly group?: string;
+  }[];
   readonly guide?: readonly { readonly title: string; readonly text: string }[];
   readonly detour?: { readonly choice: string; readonly result: string } | null;
   /**

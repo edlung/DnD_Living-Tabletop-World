@@ -1,6 +1,7 @@
 import type { Campaign } from '../data.ts';
 import type { TvView } from '../link.ts';
 import { evening as eveningName } from '../words.ts';
+import { recordedOutcomes } from './outcome.ts';
 import { evenings, spoken, type JournalLine } from './journal.ts';
 
 /**
@@ -129,7 +130,7 @@ export function toldLast(campaign: Campaign, evening: readonly JournalLine[]): T
     line('Побывали', scenes.slice(0, -1), ' → ', SCENES),
     line('Бои', fightsOf(evening), ', '),
     line('Нашли', marked(evening, 'clue:'), ', '),
-    line('Чем кончилось', marked(evening, 'end:'), '; '),
+    line('Чем кончилось', recordedOutcomes(campaign, evening), '; '),
     scenes.length ? `Остановились: ${scenes[scenes.length - 1] ?? ''}` : '',
   ]);
 }
@@ -151,7 +152,7 @@ export function toldTonight(campaign: Campaign, evening: readonly JournalLine[])
     line('Сцены', scenesOf(evening), ' → ', SCENES),
     line('Бои', fightsOf(evening), ', '),
     line('Улики', marked(evening, 'clue:'), ', '),
-    line('Чем кончилось', marked(evening, 'end:'), '; '),
+    line('Чем кончилось', recordedOutcomes(campaign, evening), '; '),
     line('Запомнится', momentsOf(evening), '; '),
   ]);
 }

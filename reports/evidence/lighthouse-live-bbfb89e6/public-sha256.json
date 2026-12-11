@@ -1,0 +1,19 @@
+{
+  "site": "https://ltw.vardahei.tech/",
+  "release": "bbfb89e6",
+  "testedAt": "2026-12-09T21:36:14.702303+00:00",
+  "sha256": {
+    "index.html": "e3b6e5325ceeffa1079d717d8a4ca82ef4ed737f0d571eef3e17e5b34a44638d",
+    "sw.js": "5e4951eec373e242c97c1baad9d8ce56d1d5eb38d1cd31b3474aa7c95819a10b",
+    "manifest.webmanifest": "2db5993af9db4444fd8aef0a576af428bd8b81095cbddcdb9b0c23335d7e7ced",
+    "packs/index.json": "af2c23758c4eebd03cc5708a525db549ce7af1133287ed061a71dd9a37c5fb05",
+    "packs/precache.json": "f65d2416f0167b2669817cc89e102b0830c845b624bced99c18f785ab7e31295",
+    "packs/lighthouse/book.json": "cba7d71634e8d59d74fde8c449da484ed5c58fa2845b35ac2f53a02bdde64e3e",
+    "packs/lighthouse/files.json": "223000dfcb0d4bfd6d590e4a6950ec24ff9942ffa69ca99d2c4d8738eff6641c",
+    "packs/broken-wheel/book.json": "a29ddbb621381f7c4e9a60d2aa3456c5e57fef862db9ba44d6ba181c622ca09b",
+    "assets/hits-data-BpkxxMqN.js": "12e6d74d15064e224db7e34809d158aeb0eb4f43e4838952740f5420e52ecfde",
+    "assets/index-CRAN9h-Q.js": "b1acddf14be339c08f6b6d32c34d62f48b9c12ee8f953ceaac8aaf5250725a16",
+    "assets/index-DSPYviXE.css": "f3277cb0947b3be32f5ab907328f60b307156041ba3cff3b8631562acf0acd33",
+    "assets/stage-BXOIWpuL.js": "090a0629eb86fa4a57c634b6e1c36e64ceffe2e23687a6b040411b71e96a69aa"
+  }
+}

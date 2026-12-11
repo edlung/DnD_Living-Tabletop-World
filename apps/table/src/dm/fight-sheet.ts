@@ -170,6 +170,7 @@ function summarySheet(campaign: Campaign, encounter: Encounter, state: FightStat
       ${downNote(campaign, state)}
       <table class="summary-table"><thead><tr><th>Участник</th><th>Нанёс урона</th><th>Получил</th><th></th></tr></thead>
       <tbody>${s.lines.map((l) => h`<tr class="side-${l.side}"><td>${l.name}</td><td>${l.dealt}</td><td>${l.taken}${l.declared ? h` <small class="summary-said">объявлено ${l.declared}</small>` : ''}</td><td>${fate(l, heroes.has(l.id))}</td></tr>`)}</tbody></table>
+      ${state.log?.some((l) => l.hurtId && l.accepted === undefined) ? h`<p class="muted small" role="status">Ожидается ответ игрока об уроне. Итог обновится, когда карточка подтвердит число.</p>` : ''}
       ${s.lines.some((l) => l.declared) ? h`<p class="muted small">«Объявлено» — урон, который мастер назвал герою с телефоном; «получил» — то, что игрок снял у себя.</p>` : ''}
       <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на закладке «Герои».</p>
       <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-close">Закрыть итог</button>

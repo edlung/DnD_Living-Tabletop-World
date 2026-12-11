@@ -1,4 +1,5 @@
 import { STATE_PREFIX, store } from './html.ts';
+import { forgetFrame } from './tv/frames.ts';
 
 /**
  * A book's groups of players (offline Stage 1600, ADR 0098). One book is led for several groups on
@@ -153,6 +154,7 @@ export function removeGroup(id: string, storage: Storage = localStorage): number
   }
   const mine = keysOfGroup(keys, id);
   for (const key of mine) storage.removeItem(key);
+  forgetFrame(id);
   const list = kept.list.filter((g) => g.n !== n);
   store.set(
     keyOf(book),

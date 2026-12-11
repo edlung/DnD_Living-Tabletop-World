@@ -1,4 +1,6 @@
 import { bookOf } from './groups.ts';
+import { current, remember } from './tv/frames.ts';
+export { current } from './tv/frames.ts';
 import type { Condition } from './fight/conditions.ts';
 import type { DeathSaves } from './fight/rules.ts';
 import type { RollResult } from './roll.ts';
@@ -48,6 +50,9 @@ export interface LogLine {
   readonly fell?: string;
   /** The amount was told to a hero whose phone keeps the hit points: said, not yet taken. */
   readonly declared?: boolean;
+  readonly hurtId?: string;
+  /** Hit points actually lost to this declaration, including zero when absorbed or declined. */
+  readonly accepted?: number;
   /** Hit points the phone of `to` took off, as its status told (playtest 2026-12-09, finding 12). */
   readonly lost?: number;
 }
@@ -96,6 +101,8 @@ export interface TvState {
 }
 
 export interface PublicRoll {
+  readonly hero?: string;
+  readonly combat?: true;
   readonly campaign: string;
   readonly result: RollResult;
   /** A player's roll from the relay (ADR 0077): whose it is, and what is rolled, for the TV. */
@@ -106,16 +113,31 @@ export interface PublicRoll {
 type Message =
   | { readonly ltw: 'offline-table'; readonly type: 'state'; readonly state: TvState }
   | { readonly ltw: 'offline-table'; readonly type: 'roll'; readonly roll: PublicRoll }
-  | { readonly ltw: 'offline-table'; readonly type: 'hello' }
-  | { readonly ltw: 'offline-table'; readonly type: 'beat' };
+  | { readonly ltw: 'offline-table'; readonly type: 'hello'; readonly campaign: string }
+  | { readonly ltw: 'offline-table'; readonly type: 'beat'; readonly campaign: string };
 
 const MARK = 'offline-table';
-const KEY = 'ltw-offline:tv';
 const bus = new EventTarget();
-const channel =
-  typeof BroadcastChannel === 'undefined' ? null : new BroadcastChannel('ltw-offline');
-let tvWindow: Window | null = null;
-let lastBeat = 0;
+const channels = new Map<string, BroadcastChannel>();
+function channelFor(group: string): BroadcastChannel | null {
+  if (typeof BroadcastChannel === 'undefined') return null;
+  const existing = channels.get(group);
+  if (existing) return existing;
+  const channel = new BroadcastChannel('ltw-offline:' + group);
+  channel.addEventListener('message', (event: MessageEvent) => {
+    if (isMessage(event.data) && groupOfMessage(event.data) === group) receive(event.data);
+  });
+  channels.set(group, channel);
+  return channel;
+}
+function groupOfMessage(message: Message): string {
+  if (message.type === 'state') return message.state.campaign;
+  if (message.type === 'roll') return message.roll.campaign;
+  return message.campaign;
+}
+const tvWindows = new Map<string, Window>();
+const beats = new Map<string, number>();
+let nativeBook: string | null = null;
 
 function isMessage(data: unknown): data is Message {
   return typeof data === 'object' && data !== null && (data as { ltw?: unknown }).ltw === MARK;
@@ -140,7 +162,16 @@ function nativeShell(): NativeShell | null {
 export function showBookOnNativeTv(book: string): void {
   const shell = nativeShell();
   // The shell knows books, not their groups (offline Stage 1600): the screen follows the state.
-  if (shell?.app === 'dm') shell.post({ type: 'table-tv', book: bookOf(book) });
+  if (shell?.app === 'dm') {
+    nativeBook = book;
+    shell.post({ type: 'table-tv', book: bookOf(book) });
+    const state = current(book);
+    if (state)
+      shell.post({
+        type: 'table-state',
+        data: JSON.stringify({ ltw: MARK, type: 'state', state }),
+      });
+  }
 }
 
 window.addEventListener('ltw-native', (event: Event) => {
@@ -151,7 +182,20 @@ window.addEventListener('ltw-native', (event: Event) => {
   if (detail?.type !== 'table' || typeof detail.data !== 'string') return;
   try {
     const message: unknown = JSON.parse(detail.data);
-    if (isMessage(message)) receive(message);
+    if (isMessage(message)) {
+      // Bundled iOS shells open the base book on the wired display. Only the shell's
+      // direct message can select its group; ordinary browser TVs keep their own address.
+      if (
+        message.type === 'state' &&
+        nativeShell()?.app === 'tv' &&
+        location.hash.startsWith('#tv-') &&
+        bookOf(location.hash.slice(4)) === bookOf(message.state.campaign) &&
+        location.hash !== '#tv-' + message.state.campaign
+      ) {
+        remember(message.state);
+        location.replace('#tv-' + message.state.campaign);
+      } else receive(message, true);
+    }
   } catch {
     // Not a table message: ignored.
   }
@@ -174,9 +218,9 @@ export function fromFar(heard: { state: TvState } | { roll: PublicRoll }): void 
 
 function send(message: Message): void {
   if (message.type === 'state' || message.type === 'roll') far?.(message);
-  channel?.postMessage(message);
+  channelFor(groupOfMessage(message))?.postMessage(message);
   nativeShell()?.post({ type: 'table-state', data: JSON.stringify(message) });
-  for (const target of [tvWindow, window.opener as Window | null]) {
+  for (const target of [tvWindows.get(groupOfMessage(message)), window.opener as Window | null]) {
     try {
       if (target && !target.closed) target.postMessage(message, location.origin);
     } catch {
@@ -194,7 +238,7 @@ function fresh(id: string): boolean {
   return true;
 }
 
-function receive(message: Message): void {
+function receive(message: Message, fromShell = false): void {
   if (message.type === 'state') {
     if (
       !fresh(
@@ -205,52 +249,27 @@ function receive(message: Message): void {
     remember(message.state);
     bus.dispatchEvent(new CustomEvent('state', { detail: message.state }));
   } else if (message.type === 'roll') {
-    if (!fresh(`roll:${message.roll.result.id}`)) return;
+    if (!fresh(`roll:${message.roll.campaign}:${message.roll.result.id}`)) return;
     bus.dispatchEvent(new CustomEvent('roll', { detail: message.roll }));
-  } else if (message.type === 'hello') {
-    const state = current();
-    if (state) send({ ltw: MARK, type: 'state', state });
-    lastBeat = Date.now();
-    bus.dispatchEvent(new Event('beat'));
   } else {
-    lastBeat = Date.now();
-    bus.dispatchEvent(new Event('beat'));
+    const group = fromShell && nativeBook ? nativeBook : message.campaign;
+    if (!group) return;
+    if (message.type === 'hello' && (location.hash === '#dm-' + group || fromShell)) {
+      const state = current(group);
+      if (state) send({ ltw: MARK, type: 'state', state });
+    }
+    beats.set(group, Date.now());
+    bus.dispatchEvent(new CustomEvent('beat', { detail: group }));
   }
 }
 
-channel?.addEventListener('message', (event: MessageEvent) => {
-  if (isMessage(event.data)) receive(event.data);
-});
 window.addEventListener('message', (event: MessageEvent) => {
   if (event.origin === location.origin && isMessage(event.data)) receive(event.data);
 });
 
-let memory: TvState | null = null;
-
-function remember(state: TvState): void {
-  memory = state;
-  try {
-    sessionStorage.setItem(KEY, JSON.stringify(state));
-    localStorage.setItem(KEY, JSON.stringify(state));
-  } catch {
-    // Remembered in memory only.
-  }
-}
-
-export function current(): TvState | null {
-  if (memory) return memory;
-  try {
-    const text = localStorage.getItem(KEY) ?? sessionStorage.getItem(KEY);
-    memory = text ? (JSON.parse(text) as TvState) : null;
-  } catch {
-    memory = null;
-  }
-  return memory;
-}
-
 /** The DM sends a picture to the TV (and to this tab's own monitor). */
 export function show(campaign: string, view: TvView, call: CheckCall | null = null): TvState {
-  const state: TvState = { campaign, view, call, seq: (current()?.seq ?? 0) + 1 };
+  const state: TvState = { campaign, view, call, seq: (current(campaign)?.seq ?? 0) + 1 };
   remember(state);
   send({ ltw: MARK, type: 'state', state });
   bus.dispatchEvent(new CustomEvent('state', { detail: state }));
@@ -260,14 +279,16 @@ export function show(campaign: string, view: TvView, call: CheckCall | null = nu
 /** A roll for everyone: thrown on the TV over its dimmed picture. */
 export function rollOnTable(roll: PublicRoll): void {
   // A player's roll may come to two tabs of the book at once (ADR 0077): thrown once.
-  if (!fresh(`roll:${roll.result.id}`)) return;
+  if (!fresh(`roll:${roll.campaign}:${roll.result.id}`)) return;
   send({ ltw: MARK, type: 'roll', roll });
   bus.dispatchEvent(new CustomEvent('roll', { detail: roll }));
 }
 
-export function onState(listener: (state: TvState) => void): () => void {
+export function onState(group: string, listener: (state: TvState) => void): () => void {
+  channelFor(group);
   const handler = (event: Event) => {
-    listener((event as CustomEvent<TvState>).detail);
+    const state = (event as CustomEvent<TvState>).detail;
+    if (state.campaign === group) listener(state);
   };
   bus.addEventListener('state', handler);
   return () => {
@@ -275,9 +296,11 @@ export function onState(listener: (state: TvState) => void): () => void {
   };
 }
 
-export function onRoll(listener: (roll: PublicRoll) => void): () => void {
+export function onRoll(group: string, listener: (roll: PublicRoll) => void): () => void {
+  channelFor(group);
   const handler = (event: Event) => {
-    listener((event as CustomEvent<PublicRoll>).detail);
+    const roll = (event as CustomEvent<PublicRoll>).detail;
+    if (roll.campaign === group) listener(roll);
   };
   bus.addEventListener('roll', handler);
   return () => {
@@ -285,21 +308,25 @@ export function onRoll(listener: (roll: PublicRoll) => void): () => void {
   };
 }
 
-export function onBeat(listener: () => void): () => void {
-  bus.addEventListener('beat', listener);
+export function onBeat(group: string, listener: () => void): () => void {
+  channelFor(group);
+  const beat = (e: Event) => {
+    if ((e as CustomEvent<string>).detail === group) listener();
+  };
+  bus.addEventListener('beat', beat);
   return () => {
-    bus.removeEventListener('beat', listener);
+    bus.removeEventListener('beat', beat);
   };
 }
 
 /** Whether a TV window answered in the last few seconds. */
-export const tvAnswers = (): boolean => Date.now() - lastBeat < 6000;
+export const tvAnswers = (group: string): boolean => Date.now() - (beats.get(group) ?? 0) < 6000;
 
 /** The TV's side: says hello, then keeps saying it is there. */
-export function startTvBeacon(): () => void {
-  send({ ltw: MARK, type: 'hello' });
+export function startTvBeacon(campaign: string): () => void {
+  send({ ltw: MARK, type: 'hello', campaign });
   const timer = window.setInterval(() => {
-    send({ ltw: MARK, type: 'beat' });
+    send({ ltw: MARK, type: 'beat', campaign });
   }, 2000);
   return () => {
     window.clearInterval(timer);
@@ -337,6 +364,7 @@ export async function openTvWindow(campaign: string): Promise<boolean> {
   } catch {
     // Refused or unknown: an ordinary window the DM drags to the TV.
   }
-  tvWindow = window.open(url, 'ltw-tv', features);
-  return tvWindow !== null;
+  const opened = window.open(url, 'ltw-tv-' + campaign, features);
+  if (opened) tvWindows.set(campaign, opened);
+  return opened !== null;
 }

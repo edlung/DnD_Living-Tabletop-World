@@ -74,7 +74,7 @@ export function bindMonitor(
     label.textContent = viewLabel(campaign, view);
   };
   const status = () => {
-    const alive = tvAnswers();
+    const alive = tvAnswers(campaign.id);
     root.classList.toggle('is-live', alive);
     help.textContent = alive
       ? 'Окно телевизора открыто и показывает то, что вы выводите.'
@@ -82,7 +82,7 @@ export function bindMonitor(
   };
   // A TV on another device hears the book while the DM has it on (offline Stage 1500).
   let stopFar = bindFarTv(campaign);
-  paint(current());
+  paint(current(campaign.id));
   status();
   const timer = window.setInterval(status, 2000);
 
@@ -132,7 +132,7 @@ export function bindMonitor(
     } else if (what === 'black') {
       show(campaign.id, { kind: 'black' });
     } else if (what === 'uncall') {
-      const state = current();
+      const state = current(campaign.id);
       if (state) show(campaign.id, state.view, null);
     }
   };
@@ -144,11 +144,11 @@ export function bindMonitor(
     }
   };
   document.addEventListener('keydown', onKey);
-  const offState = onState((state) => {
+  const offState = onState(campaign.id, (state) => {
     paint(state);
   });
-  const offBeat = onBeat(status);
-  const offRoll = onRoll((roll) => {
+  const offBeat = onBeat(campaign.id, status);
+  const offRoll = onRoll(campaign.id, (roll) => {
     window.clearTimeout(rollTimer);
     rollBox.textContent = String(roll.result.total);
     rollBox.hidden = false;

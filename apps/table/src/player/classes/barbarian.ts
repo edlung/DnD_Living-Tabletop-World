@@ -116,7 +116,7 @@ export function barbarian(at: number, sheet: Sheet): Feature[] {
       id: 'brutal-strike',
       name: w.brutal,
       text: `При «${w.reckless}» откажитесь от преимущества на одну атаку на Силе: попали — ещё ${dice} урона и ${at >= 17 ? 'два эффекта' : 'эффект'} на выбор. Силовой удар: цель отлетает на 15 футов, вы можете пройти следом без атак по возможности. Подсечка: скорость цели −15 футов до вашего следующего хода.${at >= 13 ? ' Ошеломляющий удар: помеха на следующий спасбросок цели, и она не делает атак по возможности. Раскалывающий удар: следующая атака другого существа по цели — с бонусом +5.' : ''}`,
-      action: { label: w.brutal, formula: dice },
+      action: { combat: true, label: w.brutal, formula: dice },
     });
   }
   if (at >= 11)
@@ -150,7 +150,7 @@ export function berserker(at: number, sheet: Sheet): Feature[] {
       id: 'frenzy',
       name: w.frenzy,
       text: `Пока вы ${w.raging} и бьёте «${w.reckless}»: первая попавшая в ход атака на Силе наносит ещё ${dice} урона того же вида.`,
-      action: { label: w.frenzy, formula: dice },
+      action: { combat: true, label: w.frenzy, formula: dice },
     },
   ];
   if (at >= 6)

@@ -34,6 +34,7 @@ export function bindTell(host: HandHost): {
     readonly kind: string;
     readonly body: Readonly<Record<string, unknown>>;
   }) => void;
+  readonly finishHurt: (lost?: number) => void;
   readonly stop: () => void;
 } {
   const { root, hero } = host;
@@ -96,6 +97,7 @@ export function bindTell(host: HandHost): {
         if (word.body['over'] === true) hand.over();
       } else if (word.kind === 'twice') hand.twice();
     },
+    finishHurt: hurts.finishEdit,
     stop: () => {
       window.clearTimeout(stale);
       hand.stop();

@@ -3,15 +3,7 @@ import { dress, groupWords, type Campaign } from '../data.ts';
 import { DiceStage } from '../dice-stage.ts';
 import { setSound, soundOn } from '../sound.ts';
 import { h, icon, must, raw } from '../html.ts';
-import {
-  current,
-  onRoll,
-  rollOnTable,
-  show,
-  showBookOnNativeTv,
-  tvAnswers,
-  type TvView,
-} from '../link.ts';
+import { current, onRoll, show, showBookOnNativeTv, tvAnswers, type TvView } from '../link.ts';
 import { listenRoom } from '../remote/relay.ts';
 import { tableRoom } from '../remote/room.ts';
 import { mountTv, type TvHandle } from '../tv/screen.ts';
@@ -19,7 +11,7 @@ import { heroesSpread, peopleSpread, worldSpread } from './atlas.ts';
 import { personCard } from './cards.ts';
 import { callOnTv, castView } from './call.ts';
 import { bindBoardDrag } from './fight-drag.ts';
-import { fightHeard, fightStatus } from './fight-heard.ts';
+import { acceptRoll, fightHeard, fightStatus } from './fight-heard.ts';
 import { fightAction, fightSheetOf, fightSpread, startFight, useRoller } from './fight.ts';
 import { type After, afterPress, redrawSheet, showTurn } from './fight-view.ts';
 import { BOOKMARKS, chapterOfLeaf, leavesOf, type Leaf, type SpreadView } from './leaves.ts';
@@ -34,7 +26,7 @@ import { keepPlace, placeOf } from './place.ts';
 import { drawBack, storyPlace, storyTarget } from './back.ts';
 import { checkAt, heardRoll } from './heard-roll.ts';
 import { bindRoom } from './room.ts';
-import { pathAction } from './path-ui.ts';
+import { pathAction, redrawMark } from './path-ui.ts';
 import { copyAction, heroCopies } from './hero-copies.ts';
 import { keepAwake } from '../awake.ts';
 import { saveStateToFile } from '../keep-file.ts';
@@ -142,7 +134,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     tvHere.hidden = true;
   };
   const preview = (ms: number) => {
-    if (tvAnswers() || here) return null;
+    if (tvAnswers(campaign.id) || here) return null;
     pip.hidden = false;
     corner ??= mountTv(must<HTMLElement>(pip, '.pip-tv'), campaign.id, {
       embedded: true,
@@ -164,7 +156,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   cleanups.push(
     // The book stays awake while it is open in front (offline Stage 1360).
     keepAwake(),
-    onRoll((roll) => {
+    onRoll(campaign.id, (roll) => {
       preview(9000)?.roll(
         roll.result,
         roll.who ? { who: roll.who, title: roll.title ?? roll.result.label } : undefined,
@@ -176,7 +168,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     // (ADR 0078).
     listenRoom(tableRoom(campaign.id), campaign.id, {
       roll: (heard) => {
-        rollOnTable(heard);
+        if (!acceptRoll(campaign, heard, toast)) return;
         if (fightHeard(campaign, heard)) redrawFight('slip');
         // The roll in the DM's words, against the open scene's difficulty (playtest finding 11).
         toast(heardRoll(dm, tray, heard, checkAt(campaign, leafAt(index))));
@@ -302,9 +294,14 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     const target = (event.target as Element).closest<HTMLElement>('[data-act]');
     if (!target || !dm.contains(target)) return;
     const act = target.dataset['act'] ?? '';
-    // The path's marks (offline Stage 1420): the page redraws with them.
     if (stepAction(campaign, act, target)) return;
-    if (pathAction(campaign, act, target) || copyAction(campaign, act, target)) {
+    if (pathAction(campaign, act, target)) {
+      redrawMark([leftBody, rightBody], target, () => {
+        go(index);
+      });
+      return;
+    }
+    if (copyAction(campaign, act, target)) {
       go(index);
       return;
     }
@@ -486,7 +483,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   privateDice.warm();
   go(index);
   // A TV still showing another book's picture turns to this book's cover.
-  if (current()?.campaign !== campaign.id) show(campaign.id, { kind: 'cover' });
+  if (!current(campaign.id)) show(campaign.id, { kind: 'cover' });
   // In LTW DM on an iPad the external screen shows this book's TV screen.
   showBookOnNativeTv(campaign.id);
 

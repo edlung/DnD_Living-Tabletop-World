@@ -3,6 +3,9 @@ import { expect, it } from 'vitest';
 import type { FightState, Fighter } from '../link.ts';
 import { damage } from './fight-state.ts';
 import { hurtsOf } from './fight-hurts.ts';
+import { tagDeclarations, settleReceipts } from './fight-receipts.ts';
+import { summary } from './fight-summary.ts';
+import { stepBack } from './fight-mend.ts';
 
 const figure = (id: string, more: Partial<Fighter>): Fighter => ({
   id,
@@ -57,4 +60,30 @@ it('counts each new hit once when two land in one change', () => {
     { hero: 'bran', amount: 4, by: 'Разбойник 2' },
   ]);
   expect(hurtsOf(once, twice)).toEqual([{ hero: 'bran', amount: 4, by: 'Разбойник 2' }]);
+});
+
+it('settles an adjusted or absorbed hit only for its original hero and fight', () => {
+  const original = tagDeclarations(fight, damage(fight, 'bran', 7).state);
+  const next = tagDeclarations(original, damage(original, 'bran', 7).state);
+  const first = original.log?.at(-1)?.hurtId ?? '';
+  const second = next.log?.at(-1)?.hurtId ?? '';
+  expect(first).toMatch(/^[a-z0-9]{6,16}$/);
+  expect(second).not.toBe(first);
+  const receipts = [
+    { id: first, lost: 3 },
+    { id: second, lost: 0 },
+  ];
+  expect(settleReceipts(next, 'mira', receipts, true)).toBe(next);
+  expect(settleReceipts(fight, 'bran', receipts, true)).toBe(fight);
+  const settled = settleReceipts(next, 'bran', receipts, true);
+  expect(summary(settled).lines.find((l) => l.id === 'bran')).toMatchObject({
+    taken: 3,
+    declared: 14,
+  });
+  expect(settled.fighters[0]?.hp).toBe(17);
+  expect(settleReceipts(settled, 'bran', receipts, true)).toBe(settled);
+  expect(hurtsOf(next, settled)).toEqual([]);
+  const back = stepBack(original, settled);
+  expect(summary(back).lines.find((l) => l.id === 'bran')?.taken).toBe(3);
+  expect(hurtsOf(settled, back)).toEqual([]);
 });

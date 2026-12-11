@@ -46,13 +46,14 @@ export interface ComfortHost {
   readonly kept: () => Kept;
   readonly save: (next: Kept) => void;
   /** Throws a roll on the card (and to the TV when the card sends there); returns its result. */
-  readonly throwRoll: (label: string, formula: string) => RollResult;
+  readonly throwRoll: (label: string, formula: string, combat?: boolean) => RollResult;
   /** The book's equipment for the hero, beside what the player wrote down. */
   readonly items: readonly Item[];
   /** Asks the table for a pause; resolves to what to tell the player. */
   readonly askPause: () => Promise<string>;
   /** The book rolls no death saving throws (`Campaign.noDeathSaves`). */
   readonly gentle: boolean;
+  readonly hpClosed: (lost?: number) => void;
 }
 
 export function bindComfort(host: ComfortHost): {
@@ -75,6 +76,9 @@ export function bindComfort(host: ComfortHost): {
     must<HTMLElement>(root, '.hp-now').textContent = String(kept.hp);
     must<HTMLElement>(root, '.hp-note').innerHTML = hpNote(kept, max).text;
     root.classList.toggle('is-down', kept.hp === 0);
+    for (const button of root.querySelectorAll<HTMLButtonElement>('button[data-combat]')) {
+      button.disabled = kept.hp === 0 || button.hasAttribute('data-spent');
+    }
     must<HTMLElement>(root, '.death-slot').innerHTML =
       kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, host.gentle).text : '';
   };
@@ -141,8 +145,9 @@ export function bindComfort(host: ComfortHost): {
       .find((el) => el !== null);
     first?.focus();
   };
-  const close = () => {
+  const close = (lost?: number) => {
     if (!open) return;
+    if (open === 'hp') host.hpClosed(lost);
     open = null;
     paintSheet();
     if (opener?.isConnected) opener.focus();
@@ -203,7 +208,7 @@ export function bindComfort(host: ComfortHost): {
               ? heal(kept, max, n)
               : gainTemp(kept, n),
         );
-        close();
+        close(kind === 'damage' ? kept.hp - host.kept().hp : undefined);
         return true;
       }
       case 'hp':
@@ -256,10 +261,10 @@ export function bindComfort(host: ComfortHost): {
         const all = featuresAt(sheet);
         const feature = all.find((f) => f.id === target.dataset['id']);
         const action = feature?.action;
-        if (!feature || !action) return true;
+        if (!action || (action.combat && kept.hp === 0)) return true;
         const pays = action.spends ? all.find((f) => f.id === action.spends) : undefined;
         if (pays?.uses && usesLeft(kept, pays.id, pays.uses.max) === 0) return true;
-        const result = host.throwRoll(action.label, action.formula);
+        const result = host.throwRoll(action.label, action.formula, action.combat);
         let next = kept;
         if (pays?.uses) next = markUse(next, pays.id, (next.uses?.[pays.id] ?? 0) + 1);
         if (action.heals) next = heal(next, max, result.total);

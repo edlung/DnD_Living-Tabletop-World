@@ -22,6 +22,7 @@ export interface HandHost {
   readonly refresh: () => void;
   /** Takes damage the DM's fight dealt: the card's own arithmetic, told to the table's book. */
   readonly hurt: (amount: number) => void;
+  readonly hurtConfirmed: () => void;
 }
 
 interface Letter {

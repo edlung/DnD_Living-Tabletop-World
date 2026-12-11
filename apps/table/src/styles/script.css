@@ -49,7 +49,7 @@
 .step.is-done .step-body {
   display: none;
 }
-.step.is-done .step-head {
+.step.is-done .step-head > :not(.found-toggle) {
   opacity: 0.55;
 }
 .step.is-done {

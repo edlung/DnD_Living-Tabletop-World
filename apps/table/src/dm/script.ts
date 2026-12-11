@@ -1,6 +1,7 @@
 import type { Campaign, Step } from '../data.ts';
 import { h, icon, raw, store, type Html } from '../html.ts';
 import { castButton, dmText, restButton } from './cards.ts';
+import { foundButton } from './path-ui.ts';
 import { marksOf } from './path.ts';
 
 /**
@@ -144,7 +145,7 @@ function item(
   ].filter(Boolean);
   return h`<li class="${marks.join(' ')}" data-n="${n}">
     <button type="button" class="step-n" data-act="step-done" data-page="${frame.page}" data-n="${n}" aria-pressed="${String(done)}" aria-label="Шаг ${n + 1}: ${done ? 'сыгран, вернуть' : 'отметить сыгранным'}">${done ? icon('check') : String(n + 1)}</button>
-    <div class="step-head"><span class="step-kind">${icon(ICON[kind])}${kind === 'end' ? frame.endLabel : LABEL[kind]}</span>${name}${step?.optional ? h`<span class="step-if">по ситуации</span>` : ''}</div>
+    <div class="step-head"><span class="step-kind">${icon(ICON[kind])}${kind === 'end' ? frame.endLabel : LABEL[kind]}</span>${name}${step?.kind === 'clue' && step.clue && campaign.clues.some((c) => c.key === step.clue) ? foundButton(campaign, step.clue) : ''}${step?.optional ? h`<span class="step-if">по ситуации</span>` : ''}</div>
     <div class="step-body">
       ${step?.when ? h`<p class="when">${step.when}</p>` : ''}
       ${content}${step ? body(campaign, step, frame.next) : ''}${step && frame.roll ? frame.roll(step) : ''}

@@ -238,7 +238,7 @@ export function bindJournal(
       },
     });
   });
-  const offState = onState((state) => {
+  const offState = onState(campaign.id, (state) => {
     if (state.campaign !== campaign.id) return;
     if (state.view.kind === 'cover' || state.view.kind === 'black') return;
     // «Итог вечера» and «Конец истории» close an evening: shown after its end, they begin no new
@@ -251,7 +251,7 @@ export function bindJournal(
       closing ? { begins: false } : {},
     );
   });
-  const offRoll = onRoll((roll) => {
+  const offRoll = onRoll(campaign.id, (roll) => {
     const who = roll.who ? `${roll.who}: ` : '';
     const what = roll.title ?? roll.result.label;
     // A twenty on the die is a moment the table will want to hear of again (`told.ts`).

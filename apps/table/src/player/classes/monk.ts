@@ -154,7 +154,11 @@ export function openHand(at: number, sheet: Sheet): Feature[] {
       id: 'quivering-palm',
       name: sheet.plain ? 'Отложенный приём' : 'Дрожащая ладонь',
       text: `Попав безоружным ударом (4 очка): вы запускаете в цели колебания на ${String(at)} дней. Потом действием или одной атакой завершите их: спасбросок Телосложения Сл ${String(dc(sheet))}; провал — 10к12 силового урона, успех — половина.`,
-      action: { label: sheet.plain ? 'Отложенный приём' : 'Дрожащая ладонь', formula: '10к12' },
+      action: {
+        combat: true,
+        label: sheet.plain ? 'Отложенный приём' : 'Дрожащая ладонь',
+        formula: '10к12',
+      },
     });
   return list;
 }

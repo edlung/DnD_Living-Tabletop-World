@@ -48,7 +48,7 @@ test('a hero’s hit points, fall, death saves and attack reach the fight from t
   await phone.getByRole('button', { name: 'Плюс хит' }).click();
   await expect(phone.locator('.death')).toHaveCount(0);
   await phone.locator('.weapon .roll-pill').first().click();
-  await expect(page.locator('.slip h3')).toHaveText(/^Атака -?\d+: по кому\?$/, {
+  await expect(page.locator('.slip h3')).toHaveText(/^Длинный меч -?\d+: по кому\?$/, {
     timeout: 10_000,
   });
   await phoneContext.close();

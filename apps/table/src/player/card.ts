@@ -16,8 +16,9 @@ import {
 import { ABILITIES, ABILITY, CLASSES, SKILLS, WEAPONS, signed } from '../words.ts';
 import { closeThrow, openThrow } from './throw.ts';
 import { atLevel, MAX_LEVEL } from '../levels.ts';
-import type { RemoteRoll } from '../remote/message.ts';
-import { listenCards, sendRoll, sendStatus } from '../remote/relay.ts';
+import { hurtReceipts } from './card-hurt.ts';
+import { bindCardLink } from './card-link.ts';
+import { listenCards } from '../remote/relay.ts';
 import { deathSave } from '../fight/rules.ts';
 import { downMarkup, NO_SAVES, settled } from './death.ts';
 import { joinedRoom, sendsToTv, setSendsToTv } from '../remote/room.ts';
@@ -115,8 +116,8 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
         const weapon = WEAPONS[w.id];
         if (!r || !weapon) return raw('');
         return h`<article class="weapon">${w.art ? h`<img src="${w.art.src}" alt="" />` : ''}<div><h3>${weapon.name}</h3><p>${weapon.ranged ? 'дальнобойное' : 'рукопашное'} · ${weapon.type}</p></div>
-        <button type="button" class="roll-pill" data-p="roll" data-formula="1к20${signed(r.attack).replace('−', '-')}" data-label="${weapon.name}: атака" data-d20="1">Атака ${signed(r.attack)}</button>
-        <button type="button" class="roll-pill is-damage" data-p="roll" data-formula="${r.damage.replace('−', '-')}" data-label="${weapon.name}: урон">Урон ${r.damage}</button></article>`;
+        <button type="button" class="roll-pill" data-combat data-p="roll" data-formula="1к20${signed(r.attack).replace('−', '-')}" data-label="${weapon.name}: атака" data-d20="1">Атака ${signed(r.attack)}</button>
+        <button type="button" class="roll-pill is-damage" data-combat data-p="roll" data-formula="${r.damage.replace('−', '-')}" data-label="${weapon.name}: урон">Урон ${r.damage}</button></article>`;
       },
     )}</div></section>
     ${featuresPanel(s, kept)}
@@ -216,53 +217,10 @@ export function mountPlayer(
     store.set(key, kept);
     keep.changed();
   };
-  // The hero's hit points and death saves to the table's book (ADR 0078): a moment after the last
-  // change (ten presses of «−1» are one message: the whole table shares one address and the relay
-  // counts posts by it) and every 30 seconds while the card is open, so a book opened later hears
-  // them too.
-  let pending = 0;
-  const tellSoon = () => {
-    window.clearTimeout(pending);
-    pending = window.setTimeout(tellStatus, 700);
-  };
-  // The table's link (offline Stage 1350): each answer of the relay, a roll's or a status's, says
-  // whether this phone reaches the table's book; the line under the header keeps saying it while it
-  // does not, and the dot on «На ТВ» shows it at a glance. Without a link it checks again sooner.
-  const heard = must<HTMLElement>(root, '.tv-heard');
-  let link: 'ok' | 'closed' | 'down' | null = null;
-  let retry = 0;
-  // Answers can come back out of order (a slow one after a later one): only the answer to the
-  // newest question says the state.
-  let asked = 0;
-  let newest = 0;
-  const ask = () => (asked += 1);
-  const paintLink = () => {
-    if (!joinedRoom(campaign.id)) return;
-    root.dataset['link'] = link ?? '';
-    heard.textContent =
-      link === 'down'
-        ? 'Нет связи со столом: называйте результаты вслух'
-        : link === 'closed'
-          ? 'Книга мастера сейчас закрыта: называйте результаты вслух'
-          : sendsToTv(campaign.id)
-            ? ''
-            : 'Броски только на этом телефоне';
-    heard.dataset['state'] = link === 'ok' ? 'heard' : 'missed';
-  };
-  const answered = (n: number, count: number | null) => {
-    if (n < newest) return;
-    newest = n;
-    link = count === null ? 'down' : count === 0 ? 'closed' : 'ok';
-    paintLink();
-    if (link === 'ok') keep.linked();
-    window.clearTimeout(retry);
-    if (link !== 'ok') retry = window.setTimeout(tellStatus, 10_000);
-  };
-  const tellStatus = () => {
-    const room = joinedRoom(campaign.id);
-    if (!room || document.visibilityState === 'hidden') return;
-    const n = ask();
-    void sendStatus(room, {
+  const link = bindCardLink(
+    root,
+    campaign.id,
+    () => ({
       v: 1,
       campaign: campaign.id,
       hero: hero.key,
@@ -270,41 +228,27 @@ export function mountPlayer(
       max,
       saves: kept.saves ?? NO_SAVES,
       device: thisDevice(),
-    }).then((count) => {
-      answered(n, count);
-    });
-  };
-  const beat = window.setInterval(tellStatus, 30_000);
-  const onVisible = () => {
-    tellStatus();
-  };
-  const onOffline = () => {
-    answered(ask(), null);
-  };
-  document.addEventListener('visibilitychange', onVisible);
-  window.addEventListener('online', onVisible);
-  window.addEventListener('offline', onOffline);
-  // A roll for the TV goes to the table's room; the line under the header says what became of it.
-  const tellTable = (message: RemoteRoll) => {
-    const room = joinedRoom(campaign.id);
-    if (!room || !sendsToTv(campaign.id)) return;
-    const n = ask();
-    void sendRoll(room, message).then((count) => {
-      answered(n, count);
-    });
-  };
+      receipts: hurtReceipts(campaign.id, hero.key),
+      sentAt: Date.now(),
+    }),
+    keep.linked,
+  );
   const showLast = lastRoll(root);
-  const throwRoll = (spec: RollSpec) => {
+  const throwRoll = (spec: RollSpec, combat = false) => {
     const { title, kind } = caption(spec.label);
     const who = kind ? `${hero.name} · ${kind}` : hero.name;
     const result = roll(spec);
     const note = critNote(hero.sheet, spec.label, result);
     // The throw goes by itself, as the TV's does; the result stays in the head (playtest finding 1).
-    const request = { campaign: campaign.id, who, title, result, ...(note ? { note } : {}) };
-    void openThrow(root, request, { hold: THROW_HOLD_MS }).then(() => {
+    const publicRoll = { campaign: campaign.id, who, title, result };
+    void openThrow(
+      root,
+      { ...publicRoll, ...(note ? { note } : {}) },
+      { hold: THROW_HOLD_MS },
+    ).then(() => {
       showLast(kind ? `${title}: ${kind}` : title, result);
     });
-    tellTable({ v: 1, campaign: campaign.id, who, title, result });
+    link.tellTable({ v: 1, ...publicRoll, hero: hero.key, ...(combat ? { combat: true } : {}) });
     return result;
   };
   const comfort = bindComfort({
@@ -313,10 +257,13 @@ export function mountPlayer(
     max,
     kept: () => kept,
     save,
-    throwRoll: (label, formula) => throwRoll(parse(formula, label)),
+    throwRoll: (label, formula, combat) => throwRoll(parse(formula, label), combat),
     items: hero.items,
     askPause: () => askPause(campaign.id),
     gentle,
+    hpClosed: (lost) => {
+      tell.finishHurt(lost);
+    },
   });
   const letSleep = keepAwake();
   // The conditions the DM's fight puts on this hero (offline Stage 1400): kept beside the player's
@@ -331,6 +278,7 @@ export function mountPlayer(
     refresh: () => {
       comfort.refresh();
     },
+    hurtConfirmed: link.tellSoon,
     hurt: (amount) => {
       save(takeDamage(kept, max, amount));
       paintHp();
@@ -371,7 +319,7 @@ export function mountPlayer(
     : () => undefined;
   const paintHp = () => {
     comfort.paintHp();
-    tellSoon();
+    link.tellSoon();
   };
   const paintMode = () => {
     for (const b of root.querySelectorAll<HTMLElement>('[data-mode]')) {
@@ -384,7 +332,7 @@ export function mountPlayer(
     const what = target.dataset['p'] ?? '';
     const before = kept;
     if (comfort.press(what, target)) {
-      if (kept.hp !== before.hp || kept.saves !== before.saves) tellSoon();
+      if (kept.hp !== before.hp || kept.saves !== before.saves) link.tellSoon();
       return;
     }
     if (what === 'roll') {
@@ -397,7 +345,7 @@ export function mountPlayer(
         return;
       }
       notice.hidden = true;
-      throwRoll(result);
+      throwRoll(result, target.hasAttribute('data-combat'));
       mode = null;
       paintMode();
     } else if (what === 'mode') {
@@ -448,22 +396,17 @@ export function mountPlayer(
       setSendsToTv(campaign.id, on);
       target.setAttribute('aria-pressed', String(on));
       target.title = on ? 'Броски видны на телевизоре' : 'Броски только на этом телефоне';
-      paintLink();
+      link.paintLink();
     } else if (what === 'sound') {
       setSound(!soundOn());
       target.setAttribute('aria-pressed', String(soundOn()));
       target.innerHTML = `${icon(soundOn() ? 'sound' : 'mute').text}<span>Звук</span>`;
     }
   });
-  root.classList.toggle('is-down', kept.hp === 0);
-  tellStatus();
+  comfort.paintHp();
+  link.tellStatus();
   return () => {
-    window.clearInterval(beat);
-    window.clearTimeout(pending);
-    window.clearTimeout(retry);
-    document.removeEventListener('visibilitychange', onVisible);
-    window.removeEventListener('online', onVisible);
-    window.removeEventListener('offline', onOffline);
+    link.stop();
     comfort.close();
     keep.stop();
     stopCards();

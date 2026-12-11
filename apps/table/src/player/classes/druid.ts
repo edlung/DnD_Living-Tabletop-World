@@ -88,7 +88,7 @@ export function land(at: number, sheet: Sheet): Feature[] {
       id: 'lands-aid',
       name: 'Помощь земли',
       text: `Действие «Магия», тратит «Дикий облик»: сфера радиусом 10 футов в 60 футах от вас. Существа в ней, кого вы выберете, — спасбросок Телосложения Сл ${String(dc)}: ${dice} некротического урона, при успехе половина. Одно существо в сфере по вашему выбору восстанавливает ${dice} хитов.`,
-      action: { label: 'Помощь земли', formula: dice, spends: 'wild-shape' },
+      action: { combat: true, label: 'Помощь земли', formula: dice, spends: 'wild-shape' },
     },
   ];
   if (at >= 6)

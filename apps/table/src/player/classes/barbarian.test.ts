@@ -67,7 +67,11 @@ describe('the Barbarian on the card', () => {
   });
 
   it('rolls the Berserker’s frenzy and the brutal strike with the hero’s numbers', () => {
-    expect(feature(3, 'frenzy')?.action).toEqual({ label: 'Бешенство', formula: '2к6' });
+    expect(feature(3, 'frenzy')?.action).toEqual({
+      label: 'Бешенство',
+      formula: '2к6',
+      combat: true,
+    });
     expect(feature(16, 'frenzy')?.action?.formula).toBe('4к6');
     expect(feature(9, 'brutal-strike')?.action?.formula).toBe('1к10');
     expect(feature(17, 'brutal-strike')?.action?.formula).toBe('2к10');
