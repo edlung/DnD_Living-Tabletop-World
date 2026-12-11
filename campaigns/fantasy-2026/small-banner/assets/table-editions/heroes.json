@@ -23,11 +23,11 @@
     },
     "seya-fold": {
       "gender": "f",
-      "build": "monk-open-hand"
+      "build": "bard-minstrel"
     },
     "ven-ash": {
       "gender": "m",
-      "build": "paladin-guardian"
+      "build": "druid-keeper"
     },
     "dorna-amber": {
       "gender": "f",

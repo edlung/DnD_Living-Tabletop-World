@@ -15,6 +15,13 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
   steps in 54 books); `scripts/campaign-text/table_words.py` on `copies.py`; the standard, the
   audit (`dice-latin`, `fight-card-page`), `apply.py` and `fix_terms.py` hold both. Report
   `reports/LIBRARY_TABLE_WORDS_2026-12-10.md`.
+- Part 2, Bards and Druids widely and a Warlock for any age — the owner's answers «без
+  ограничений по возрасту» and «Добавить широко» (`reviews/OWNER_LIBRARY_CLASSES_2026-12-10.json`),
+  ADR 0113 (proposed), work order `work-orders/LIBRARY_CLASSES_2026-12-10.md`, branch
+  `claude/library-classes` on part 1, **not merged, not deployed**: 42 heroes changed class (13 by
+  their trade, 29 by lot from Paladins and Barbarians); Bards in 27 books, Druids in 31; eleven
+  books stop calling every hero one of the four base classes. Report
+  `reports/LIBRARY_CLASSES_2026-12-10.md`. The owner: deploy everything together at the end.
 
 ## Request — the DM is «мастер» in the books, 2026-12-09
 

@@ -104,7 +104,8 @@
     the Sorcerer left.
 16. **A patron who is a fiend is for a book of twelve and older** (`CLASS.fromAge`): the SRD has
     no other patron, and a book written for the youngest takes no Warlock. In a book without arms
-    the patron's features are named without the Dark One.
+    the patron's features are named without the Dark One. _Amended by ADR 0113: a book of any
+    age; and the Bard and the Druid are given widely._
 
 ## Consequences
 

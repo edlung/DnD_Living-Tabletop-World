@@ -50,7 +50,7 @@
     },
     "aya-zvon": {
       "gender": "f",
-      "build": "barbarian-berserker",
+      "build": "bard-minstrel",
       "weapons": [
         "longsword",
         "handaxe"

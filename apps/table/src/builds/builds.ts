@@ -203,34 +203,29 @@ export function chooseBuilds(
   );
 }
 
-/**
- * The hero of a book who takes a new class (offline Stage 1632 on): one of the class it is taken
- * from, when the book has two at least and one stays; not a hero of the book's smallest party
- * (`core`), whose four trades a table of three or four keeps; the one whose description calls
- * for the class most, the later in the book's order among equals. Null when the book has none
- * to give.
- */
-export function convert(
-  heroes: readonly {
-    readonly key: string;
-    readonly classId: string;
-    readonly description: string;
-    readonly weapons: readonly string[];
-  }[],
+type Listed = {
+  readonly key: string;
+  readonly classId: string;
+  readonly description: string;
+  readonly weapons: readonly string[];
+};
+
+const buildsOf = (classId: string): string[] =>
+  Object.keys(BUILDS).filter((id) => BUILDS[id]?.classId === classId);
+const signsIn = (hero: { description: string }, id: string): number =>
+  (BUILDS[id]?.signs ?? []).filter((s) => hero.description.toLowerCase().includes(s)).length;
+/** How strongly a hero's description calls for one of the builds named. */
+const fit = (hero: { description: string }, ids: readonly string[]): number =>
+  Math.max(0, ...ids.map((id) => signsIn(hero, id)));
+
+/** The build of a class a hero takes, with the shield and the weapons the book allows. */
+function takes(
+  heroes: readonly Listed[],
+  hero: Listed,
   classId: Build['classId'],
-  core: readonly string[],
 ): { key: string; choice: BuildChoice } | null {
-  const origin = ORIGIN[classId];
-  const from = heroes.filter((hero) => hero.classId === origin);
-  if (!origin || from.length < 2) return null;
-  const ids = Object.keys(BUILDS).filter((id) => BUILDS[id]?.classId === classId);
-  const score = (hero: { description: string }, id: string) =>
-    (BUILDS[id]?.signs ?? []).filter((s) => hero.description.toLowerCase().includes(s)).length;
-  const best = (hero: { description: string }) => Math.max(0, ...ids.map((id) => score(hero, id)));
-  const able = from.filter((hero) => !core.includes(hero.key));
-  const hero = [...able].reverse().sort((x, y) => best(y) - best(x))[0];
-  if (!hero) return null;
-  const build = [...ids].sort((x, y) => score(hero, y) - score(hero, x))[0];
+  const ids = buildsOf(classId);
+  const build = [...ids].sort((x, y) => signsIn(hero, y) - signsIn(hero, x))[0];
   if (!build) return null;
   const arms = bearsArms(heroes.map((h) => h.description));
   const shown = /щит/i.test(hero.description);
@@ -247,4 +242,88 @@ export function convert(
       ...(arms ? {} : { weapons: [...(CLASS[classId].weapons ?? hero.weapons)] }),
     },
   };
+}
+
+/**
+ * The hero of a book who takes a new class (offline Stage 1632 on): one of the class it is taken
+ * from, when the book has two at least and one stays; not a hero of the book's smallest party
+ * (`core`), whose four trades a table of three or four keeps; the one whose description calls
+ * for the class most, the later in the book's order among equals. Null when the book has none
+ * to give.
+ */
+export function convert(
+  heroes: readonly Listed[],
+  classId: Build['classId'],
+  core: readonly string[],
+): { key: string; choice: BuildChoice } | null {
+  const origin = ORIGIN[classId];
+  const from = heroes.filter((hero) => hero.classId === origin);
+  if (!origin || from.length < 2) return null;
+  const ids = buildsOf(classId);
+  const best = (hero: { description: string }) => fit(hero, ids);
+  const able = from.filter((hero) => !core.includes(hero.key));
+  const hero = [...able].reverse().sort((x, y) => best(y) - best(x))[0];
+  return hero ? takes(heroes, hero, classId) : null;
+}
+
+/** How many of a class's trade words (`CLASS.calls`) a hero's description holds. */
+const calledBy = (hero: { description: string }, classId: Build['classId']): number =>
+  (CLASS[classId].calls ?? []).filter((word) =>
+    new RegExp(`(?<![а-яё])${word}`, 'iu').test(hero.description),
+  ).length;
+
+/**
+ * The hero a class is called for (owner 2026-12-10, «Добавить широко», for the Bard and the
+ * Druid): a hero outside the book's smallest party (`core`) who is spare — of a class taken from
+ * another, or of a class the book has another hero of — whose description names a trade of the
+ * class (`CLASS.calls`) at least as strongly as its builds' signs call for its own. Heroes of
+ * the classes in `keep` stay as they are. The one called most, the later in the book's order
+ * among equals; null when nobody is.
+ */
+export function callFor(
+  heroes: readonly Listed[],
+  classId: Build['classId'],
+  core: readonly string[],
+  keep: readonly string[] = [],
+): { key: string; choice: BuildChoice } | null {
+  const count = (id: string) => heroes.filter((hero) => hero.classId === id).length;
+  const margin = (hero: Listed) => calledBy(hero, classId) - fit(hero, buildsOf(hero.classId));
+  const called = heroes.filter(
+    (hero) =>
+      !core.includes(hero.key) &&
+      hero.classId !== classId &&
+      !keep.includes(hero.classId) &&
+      (ORIGIN[hero.classId as Build['classId']] !== undefined || count(hero.classId) > 1) &&
+      calledBy(hero, classId) > 0 &&
+      margin(hero) >= 0,
+  );
+  const hero = [...called].reverse().sort((x, y) => margin(y) - margin(x))[0];
+  return hero ? takes(heroes, hero, classId) : null;
+}
+
+/**
+ * The hero a class is given where nobody is called for it (owner 2026-12-10, «Добавить широко»:
+ * the Bard and the Druid in most books with magic): a spare hero outside the smallest party, of
+ * the first class in `from` the book has one of, whose description calls for its own class by
+ * `loose` signs at most — a hero the lot gave a class, not one whose trade is it. The later in
+ * the book's order among equals; null when the book has nobody to give.
+ */
+export function fillFor(
+  heroes: readonly Listed[],
+  classId: Build['classId'],
+  core: readonly string[],
+  from: readonly string[],
+  loose = 0,
+): { key: string; choice: BuildChoice } | null {
+  const free = heroes.filter(
+    (hero) =>
+      !core.includes(hero.key) &&
+      hero.classId !== classId &&
+      from.includes(hero.classId) &&
+      fit(hero, buildsOf(hero.classId)) <= loose,
+  );
+  const hero = [...free]
+    .reverse()
+    .sort((x, y) => from.indexOf(x.classId) - from.indexOf(y.classId))[0];
+  return hero ? takes(heroes, hero, classId) : null;
 }

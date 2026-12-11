@@ -41,10 +41,10 @@
     },
     "domar-pack": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "druid-keeper",
+      "shield": false,
       "weapons": [
-        "longsword",
-        "handaxe"
+        "quarterstaff"
       ]
     },
     "shel-scale": {
@@ -56,8 +56,7 @@
     },
     "zin-echo": {
       "gender": "m",
-      "build": "paladin-guardian",
-      "shield": false,
+      "build": "bard-storyteller",
       "weapons": [
         "quarterstaff"
       ]

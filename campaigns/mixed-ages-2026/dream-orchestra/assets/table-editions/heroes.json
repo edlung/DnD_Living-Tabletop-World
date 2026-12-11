@@ -19,7 +19,7 @@
     },
     "rak-knot": {
       "gender": "m",
-      "build": "barbarian-berserker"
+      "build": "druid-keeper"
     },
     "sona-glass": {
       "gender": "f",
@@ -27,7 +27,7 @@
     },
     "eli-step": {
       "gender": "f",
-      "build": "monk-open-hand"
+      "build": "bard-minstrel"
     }
   }
 }

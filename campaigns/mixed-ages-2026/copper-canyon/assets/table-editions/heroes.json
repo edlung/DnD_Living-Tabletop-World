@@ -35,10 +35,10 @@
     },
     "oleg-iskren": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "druid-keeper",
+      "shield": false,
       "weapons": [
-        "longsword",
-        "handaxe"
+        "quarterstaff"
       ]
     },
     "zoya-trell": {

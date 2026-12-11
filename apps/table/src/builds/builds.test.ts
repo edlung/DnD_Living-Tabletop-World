@@ -435,8 +435,9 @@ describe('the hero of a book who takes a new class', () => {
       spellSlots: { max: [0, 2, 0, 0, 0, 0, 0, 0, 0] },
       spellcasting: [{ source: 'warlock', ability: 'cha', spells: ['eldritch-blast', 'hex'] }],
     });
-    expect(CLASS.warlock).toMatchObject({ magicOnly: true, fromAge: 12 });
-    expect(CLASS.sorcerer.fromAge).toBeUndefined();
+    // A book of any age may have a Warlock (owner 2026-12-10, «без ограничений по возрасту»).
+    expect(CLASS.warlock).toEqual(expect.objectContaining({ magicOnly: true }));
+    expect(Object.keys(CLASS.warlock)).not.toContain('fromAge');
   });
 
   it('keeps the weapons of a book without arms, and a shield where one is described', () => {
