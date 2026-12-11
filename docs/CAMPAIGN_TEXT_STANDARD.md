@@ -21,7 +21,7 @@ Rules words follow the app's glossary `packages/rules/src/srd/ru/terms.json` (SR
 | `спасбросок Ловкости Сл 13`           | `спас-бросок`                     |
 | `НИП` or the person's name            | `NPC`                             |
 | `вечер 2`                             | `в. 2`                            |
-| `мастер` (the DM)                     | `ведущий` as the DM               |
+| `мастер` (the DM)                     | `ведущий` as the DM, `ДМ`, `DM`   |
 
 Dice are written as the table writes them on its buttons and in its journal — `1к6 + 3`, `к20`
 (owner request 2026-12-10; the audit's `dice-latin`). A step that sends the DM to a fight names
