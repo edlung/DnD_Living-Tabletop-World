@@ -34,7 +34,7 @@
     },
     "ryu": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "bard-minstrel",
       "weapons": [
         "longsword",
         "handaxe"
@@ -50,7 +50,7 @@
     },
     "eido": {
       "gender": "m",
-      "build": "paladin-herald",
+      "build": "druid-keeper",
       "shield": false,
       "weapons": [
         "quarterstaff"

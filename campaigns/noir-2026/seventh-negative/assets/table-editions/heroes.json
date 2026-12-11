@@ -33,7 +33,7 @@
     },
     "arkady-res": {
       "gender": "m",
-      "build": "ranger-archer",
+      "build": "bard-storyteller",
       "weapons": [
         "quarterstaff"
       ]

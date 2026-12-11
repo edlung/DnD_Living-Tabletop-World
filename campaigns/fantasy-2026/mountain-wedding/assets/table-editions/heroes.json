@@ -34,7 +34,7 @@
     },
     "borin": {
       "gender": "m",
-      "build": "barbarian-berserker",
+      "build": "bard-minstrel",
       "weapons": [
         "longsword",
         "handaxe"
@@ -50,7 +50,7 @@
     },
     "odar": {
       "gender": "m",
-      "build": "paladin-herald",
+      "build": "druid-keeper",
       "shield": false,
       "weapons": [
         "quarterstaff"

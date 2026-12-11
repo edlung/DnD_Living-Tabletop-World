@@ -58,10 +58,12 @@ TERMS: list[tuple[str, str, str | None, str]] = [
     ('stamina', r'\bВыносливост[ьи]\b(?=\s*(?:\)|\(|Сл|СЛ|,|\d))', None,
      'характеристика — «Телосложение»'),
     ('save-hyphen', r'[Сс]пас-брос', None, '«спасбросок» пишется слитно'),
-    ('dice-cyr', r'(?<=\d)к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся как в правилах: 1d6'),
-    ('dice-cyr-bare', r'(?<![\w\d])к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся «d20»'),
+    ('dice-latin', r'(?<![\w.\-/])\d{0,2}d(?=(?:4|6|8|10|12|20|100)\b)', 'к',
+     'кости пишутся как на столе: 1к6, к20'),
+    ('fight-card-page', r'на странице стола', None, 'карточка боя — на странице «Стол»'),
     ('rest-prolonged', r'продолжительн\w+ отдых\w*', None, 'в правилах приложения — «долгий отдых»'),
-    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж ведущего»'),
+    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж мастера»'),
+    ('dm-abbrev', r'(?<![\w-])(?:ДМ|DM)(?![\w-])', None, 'мастер — «мастер», не «ДМ»'),
 ]
 
 READ_ALOUD_MECHANICS = re.compile(
@@ -83,7 +85,7 @@ LATIN_WORD = re.compile(r'(?<![\w/#.@-])[A-Za-z][A-Za-z]{2,}(?![\w/.@-])')
 KEBAB = re.compile(r'(?<![\w/#.@-])[a-z][a-z0-9]*(?:-[a-z0-9]+)+(?![\w/.@-])')
 MINIMUM = {'opening': 200, 'readAloud': 110, 'ending': 45, 'end': 45, 'appearance': 18, 'play': 100,
            'voice': 12}
-LATIN_OK = {'d20', 'd12', 'd10', 'd8', 'd6', 'd4', 'd100', 'XP', 'ImageGen', 'SRD'}
+LATIN_OK = {'XP', 'ImageGen', 'SRD'}
 
 
 def words(s: str) -> int:
@@ -131,6 +133,7 @@ EXCEPTIONS = json.loads((Path(__file__).parent / 'exceptions.json').read_text('u
 
 import depth  # noqa: E402  (its rules use the regexes above)
 import routes  # noqa: E402
+import dm_word  # noqa: E402
 
 
 def audit(filter_: str | None = None, samples: int = 3):
@@ -172,6 +175,8 @@ def audit(filter_: str | None = None, samples: int = 3):
                         add(rule, p, path, s, m)
                 for m in ABBREV.finditer(s):
                     add('abbrev-evening', p, path, s, m)
+                for m in dm_word.left(f'{camp}/{p.name}', s):
+                    add('dm-word', p, path, s, m)
                 for m in KEBAB.finditer(s):
                     add('raw-key' if m.group(0) in keys else 'kebab-latin', p, path, s, m)
                 for m in LATIN_WORD.finditer(s):

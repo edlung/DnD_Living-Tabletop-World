@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "be19eeb0479f8b34807b980a991253bd2d3cf875bb55806b25559638e35a0d62"
+   "digest": "7cb73c0eeeca9bc40841161e6140f352c80c539b26aa5a5ab3bdb665b9c56846"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "54f8d5c62c10946d144c1f7447eb2e380565126d005bc30d6baed5a2b376265b"
+   "digest": "ed8cd48050e7be78e39df27cce20ebdd6ba5cf664c9da83be0916aea5e2705de"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "086d2389a6f28cfb0c811c3ef780f787fdaeb23997634a7913a3a4424e712845"
+   "digest": "0e63b3a54bacb3e2bd1e088710a354b2a5fadbef749f9b6ecad82c4da8d2da56"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "b036264dab8b0b83c414aac57c04dc5f056f39cd46fb8a74a818105f2333e0e5"
+   "digest": "feebbc194287c47027ded5eb64e92a056490443bd73e9d3e39c038033eb69ab6"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "b61bf37ba23e05b352ee053d0f2b5caffda50d3d5a00b4c41b8c8b8b759ea854"
+   "digest": "239db4da1fb3db6d23c9ac7ff42612a5d8ce22a43eb7f3010137005f056db606"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "aa04eaa83916d15e486e29ba34b9e05e7bf1bd4d496b4a6c0bb2bdc628d4a600"
+   "digest": "971ed28e5b19b5f1fd4414b1a4eee6879b445891f2cfeb335e0ab769726f88dd"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "73275662c6e4d8d8d6e488ba5c35294b43a229cd64d965a04eaf8fbe416a02f0"
+  "sha256": "3f76dab231eb70a3a25b7e4a2ec00e3776a799f1e51a8a100b8adf1c45a57b87"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -2754,7 +2754,7 @@
    "sha256": "befd7defbcf8de09aea78e9aef06cc978a463565340bb2dec8edd169c55fc85d",
    "originalSha256": "67cfb66f9ea3ad699c8c9c5c6782ddd915ea9e84a5e1f2c28001bc6fdc05400b",
    "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as rain-check--clock-roofs.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Крыши Часового квартала» — Мокрая черепица доходного дома, крыша типографии «Вечерний листок» и крыша «Точного часа» с часовой башней и неоновыми буквами.\n\nThe first reference image is the exact layout of the playable field: a 20 by 12 square grid drawn in the middle of the canvas. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on. The flat grey area outside the grid is the same place continuing beyond the field: fill it with matching terrain of lesser importance, no key features there.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 20×12: столбцы 1–20 с запада, ряды 1–12 с севера; по краю парапет. 1–6 — дом Пеля (лестница 1/6–1/7, труба 6/11); 7 — проём, доска 7/4; 8–11 — типография (окно 9/2); 12 — проём, жёлоб с флажками 12/1; 13–20 — «Точный час» (рамы 15/8, 16/11, дверь 20/6–20/7, лестница 14/12–15/12). Герои — 1–2/5–8. Для всех: ход до 3 клеток, диагональ 1; Рывок (действие) +1; Скат вместо Рывка — +2 по прямой, Ловкость (Акробатика) СЛ 12, провал — ничком, встать стоит 2 клетки; больше 5 за ход никто. Проём: прыжок от края до края — 3 клетки движения, Сила (Атлетика) или Ловкость (Акробатика) СЛ 12; провал — карниз: клетка проёма, ничком, 1d4 дробящего; на карнизе нельзя атаковать, толкнуть дальше нельзя; в свой следующий ход существо тратит всё движение и выбирается на соседнюю клетку крыши с той стороны, откуда прыгало; действие у него есть. Мосток — 1 клетка без проверки, на нём одно существо; снять — действие рядом, доска или жёлоб остаются у края; положить обратно — действие рядом. Толкнуть — действие, Сила (Атлетика) против Силы (Атлетики) или Ловкости (Акробатики): на 1 клетку прочь или с ног; столкнутый в проём — 1d4 дробящего, на карнизе, выбирается на сторону, откуда столкнули. Лежачего в\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "prompt": "Generate one image and save it as rain-check--clock-roofs.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Крыши Часового квартала» — Мокрая черепица доходного дома, крыша типографии «Вечерний листок» и крыша «Точного часа» с часовой башней и неоновыми буквами.\n\nThe first reference image is the exact layout of the playable field: a 20 by 12 square grid drawn in the middle of the canvas. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on. The flat grey area outside the grid is the same place continuing beyond the field: fill it with matching terrain of lesser importance, no key features there.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 20×12: столбцы 1–20 с запада, ряды 1–12 с севера; по краю парапет. 1–6 — дом Пеля (лестница 1/6–1/7, труба 6/11); 7 — проём, доска 7/4; 8–11 — типография (окно 9/2); 12 — проём, жёлоб с флажками 12/1; 13–20 — «Точный час» (рамы 15/8, 16/11, дверь 20/6–20/7, лестница 14/12–15/12). Герои — 1–2/5–8. Для всех: ход до 3 клеток, диагональ 1; Рывок (действие) +1; Скат вместо Рывка — +2 по прямой, Ловкость (Акробатика) СЛ 12, провал — ничком, встать стоит 2 клетки; больше 5 за ход никто. Проём: прыжок от края до края — 3 клетки движения, Сила (Атлетика) или Ловкость (Акробатика) СЛ 12; провал — карниз: клетка проёма, ничком, 1к4 дробящего; на карнизе нельзя атаковать, толкнуть дальше нельзя; в свой следующий ход существо тратит всё движение и выбирается на соседнюю клетку крыши с той стороны, откуда прыгало; действие у него есть. Мосток — 1 клетка без проверки, на нём одно существо; снять — действие рядом, доска или жёлоб остаются у края; положить обратно — действие рядом. Толкнуть — действие, Сила (Атлетика) против Силы (Атлетики) или Ловкости (Акробатики): на 1 клетку прочь или с ног; столкнутый в проём — 1к4 дробящего, на карнизе, выбирается на сторону, откуда столкнули. Лежачего в\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
    "references": [
     "ref/rain-check--clock-roofs.layout.png",
     "clock-roofs.png"

@@ -1,0 +1,97 @@
+{
+  "id": "dark-fantasy-2026/last-ferryman",
+  "checked": 13,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-3.json#[1].scenes[2].play дословно; столб высадки (handouts.json#[6].text «если закрыт один, остаются два»), clues.json#[14].statement и world.json#.truth[4] («не может... закрыть само Устье») подтверждают, что обрушение даёт лишь «лишний переход», а слова Ильмы «Дорогу я закрою сама» (sessions-3.json#[0].scenes[1].steps[7].text) миру противоречат — у плана нет ставки."
+    },
+    {
+      "finding": "F02",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Тон в world.json#.tone дословно; все приведённые обезвреживания есть (sessions-1.json#[0].scenes[0].steps[6].text, sessions-2.json#[1].scenes[1].steps[7].text, sessions-3.json#[1].scenes[0].steps[9].text, «успевает на тот или другой край» в sessions-3.json#[1].scenes[2].play), а сверх того encounters.json#[1].tactics: упавший в воду «выходит из боя без урона»; забвение упомянуто только в sessions-3.json#[1].scenes[2].steps[5].text."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-4.json#[1].scenes[0].steps[3].text есть, вечер 8 действительно состоит из чтения условий, раздачи вещей и эпилогов без события (sessions-4.json#[1]). Но повтор преувеличен: лагерь прямо велит не перечитывать правило (sessions-2.json#[0].scenes[1].play, steps[6]), запись Урса (handouts.json#[2]) и столб высадки (handouts.json#[6]) семь строк правила не повторяют — дословно их дублируют только handouts.json#[1] и [3]."
+    },
+    {
+      "finding": "F04",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в cast.json#.heroes[6].hook дословно; Осей и Тимоша вне листов героев не встречаются ни разу, Ивка, Лана и Добра — только в перечне камешков sessions-2.json#[0].scenes[1].steps[4].text, личный вопрос — одной фразой в sessions-4.json#[1].scenes[2].steps[9].text; исключения (довод Ильмы по ключу/чернилам, спотлайт Элдена) критика сама называет."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-3.json#[1].scenes[2].readAloud есть: концы верёвок идут «вверх, к предыдущему широкому выступу», хотя фонарь Ильмы весь путь «впереди, внизу» (sessions-3.json#[0].scenes[2].steps[5].text) и «её люди не появляются за спинами героев» (steps[0].when). В вечере 7 противоречие прямое: кордон занимает «один выбранный ею подход; два других свободны» (sessions-4.json#[0].scenes[0].steps[4].text), а следующая сцена ставит козлы поперёк единственного «пешего спуска к Устью» (sessions-4.json#[0].scenes[1].readAloud)."
+    },
+    {
+      "finding": "F06",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в cast.json#.npcs[2].secret дословно; признание срабатывает автоматически после реплики Ильмы (sessions-4.json#[0].scenes[1].steps[1].text), герои его не запускают, а подготовка — лишь проверка «Урс избегает смотреть на зарубки» (sessions-2.json#[0].scenes[1].steps[7].text). «Невозможность» посылки преувеличена: спросить Ильму из Низовья он не мог, но смысл «решил за нас двоих» остаётся связным; беда в формулировке «не спросив», а не в логике мира."
+    },
+    {
+      "finding": "F07",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в sessions-3.json#[1].scenes[2].steps[5].text дословно, и забвение («не помнят, куда шли») больше нигде не упоминается; сцены Остена с его пассажиром нет. Но «брошена» неверно: саму полку готовят handouts.json#[5], реплики Остена у отвеса (sessions-3.json#[1].scenes[1].steps[3]) и слух pocket.json#.rumours[6], а в вечере 7 унесённого поднимают с нижней полки (sessions-4.json#[0].scenes[2].check) — это неоплаченная деталь, а не провал сюжета."
+    },
+    {
+      "finding": "F08",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-1.json#[1].scenes[0].check дословно; из 21 проверки с броском переноски груза касаются около 11–12 (sessions-1 #[0] сцены 0–2, #[1] сцена 0; sessions-2 #[0] сцены 0, 2, #[1] сцены 0, 1; sessions-3 #[0] сцена 2, #[1] сцена 1; sessions-4 #[0] сцены 0, 2), цена провала — «лишняя ходка», а учитываются дальше только верёвка и почта."
+    },
+    {
+      "finding": "F09",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-4.json#[0].scenes[0].steps[4].text дословно; признание Урса «в любой ветке» (sessions-4.json#[0].scenes[1].steps[5].text), реплики Ильмы о том, что её вытащили, нет нигде — выбор мира не меняет. «Милосердие наказано» преувеличено: после обрушения у спасённой Ильмы лишь один-двое людей, которые отходят при первом слове, и схватки нет (encounters.json#[2].trigger)."
+    },
+    {
+      "finding": "F10",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в sessions-3.json#[0].scenes[1].choices[0] дословно, Убеждение действует только на Борра, а cast.json#.npcs[1].reveal говорит «Прямой отказ героев не заставляет её уступить». Но рычаг назван: «Держу, пока мои люди стоят. Перестанут — перестану и я» (sessions-3.json#[0].scenes[1].steps[0].topics[1].say), поручение разрешает людям уйти (handouts.json#[4]), а consequences[0] считает исход и при утрате людей; мирная ветка сохраняет встречу Урса с Ильмой, так что «только филлер» — преувеличение."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в world.json#.setting дословно; поиск по «хит», «ранен», «травм», «гибн», «без сознания» даёт только «могут быть ранены» и правило воды без урона (encounters.json#[1].tactics). Что будет после проваленных спасбросков от смерти у уже умершего, книга не говорит — а это базовый вопрос мира."
+    },
+    {
+      "finding": "F12",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в handouts.json#[6].text есть, «Проводник покажет путь, но не владеет им» (handouts.json#[0]) и надпись в clues.json#[1].statement тоже канцелярские. Но handouts.json#[7] — анкета игрока, а не запись умерших, в handouts [0] и [6] есть живые человеческие строки («мы искали», «Ждали здесь своих долго»), а надпись на тумбе подразумевается в discovery («Счистить с букв мокрый песок»); это стилистика нескольких строк."
+    },
+    {
+      "finding": "F13",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-1.json#[1].scenes[1].steps[8].text дословно, остальные адреса (sessions-1.json#[0].scenes[2].failForward, sessions-4.json#[0].scenes[0].failForward, clues.json#[11].statement, world.json#.endings[0].requires) тоже на месте; в пакете около 50 оговорок вида «не требует / не обязателен / не являются», и в прочитанных play (например sessions-3.json#[0].scenes[2].play, sessions-4.json#[1].scenes[1].play) их по две–четыре."
+    }
+  ]
+}

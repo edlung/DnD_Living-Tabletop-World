@@ -13,4 +13,5 @@ Since offline Stage 1631 the same file names each hero's `build` (`apps/table/sr
 `BUILDS`), with `shield` and `weapons` where the hero differs: the pack's sheet — abilities,
 skills, weapons, armour class, hit points — is worked out from it, not from the edition's own
 numbers. `node scripts/hero-builds/cli.ts` names a build for a hero that has none; one written by
-hand is kept.
+hand is kept. `--class <id>` gives a new class (ADR 0105); `--called` and `--fill` give the Bard
+and the Druid where a hero's trade calls for them or the lot gave a class (ADR 0113).

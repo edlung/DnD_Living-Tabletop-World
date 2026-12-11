@@ -5,7 +5,7 @@
  "audience": "21+",
  "pitch": "Шесть лет назад переплётчика Марека Грона осудили за пожар товарного двора, унёсший две жизни. Уважаемая попечительница нанимает вас проверить один чертёж из дела. В городе, где свидетельства переписывали аккуратнее, чем проверяли, исправление приговора может потребовать выступить против собственного заказчика.",
  "tone": "Дождь на медных козырьках; уважение, ставшее препятствием; точные вопросы вместо красивой уверенности.",
- "duration": "8 сессий; 180 минут: вступление и повтор 15, три сцены по 45, перерыв 15, завершение 15. Внутриигровые дни назначает ведущий; вечер игры не равен суткам.",
+ "duration": "8 сессий; 180 минут: вступление и повтор 15, три сцены по 45, перерыв 15, завершение 15. Внутриигровые дни назначает мастер; вечер игры не равен суткам.",
  "cover": "campaigns/noir-2026/false-verdict/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "d0829d863ab9f87333b99e22b32fb0833fd6f2485a4f21fbce13756f253e70c2"
+   "digest": "d81364721be549b7d019554f751bf9006484a3feb0cfb4f1d4b4357234fb79b6"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "ad8fd7791a9be7e680bd856b1b72e68c090743247ef218fd1c813d747dd0c921"
+   "digest": "71a35142fd9db24744fe8d778c94a9eafad065c7015e310533310e8e63c1c6ae"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "e2db8f2760210ee0f126cce1e7829c8fd2fdb254e1ca513b35b2495cb6c21833"
+   "digest": "9e1deb3ba025e1271e3031009415aef90b6c681b15bfe992f332efe36db1e32a"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "e4b78069cdd4d72b1476609a16722bcef3aa47b79dd05c015cadcf67c38650f7"
+   "digest": "353ffd9afa1dfe4f01a8a685f0cd03dc6e70b93b5e5bc48a8dcd9c1c98e14879"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "72c32ae30e241f252903b98389a8f2da27116d282a2d49a157522350a267ba18"
+   "digest": "4052c8e2cc01842e73bed275b86a189a1c73edf7c8eddc0627c189be758fb6b6"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "7411081b2d5d6ef6b4540aa05aa12e3fdfa06c3a0c61250657f8ef69f59258e7"
+   "digest": "2ebc59b197d8bcfc8cb083697dfda69ac9b6a5ba687998b7e920a36fffab92ca"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "bfdbb9c34eaa99977d28ba29566bc2b196d4a46fc50d179f807ee42ad62fca50"
+  "sha256": "193f4dd8fdc4cd73a89769c59df3bf6c4310351c85f8ee1dacf9f9ef9a2cf2fa"
  },
  "generator": "codex-cli imagegen",
  "pictures": [

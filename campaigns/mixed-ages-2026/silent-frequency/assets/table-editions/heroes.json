@@ -35,10 +35,10 @@
     },
     "nina-lisk": {
       "gender": "f",
-      "build": "barbarian-berserker",
+      "build": "druid-keeper",
+      "shield": false,
       "weapons": [
-        "longsword",
-        "handaxe"
+        "quarterstaff"
       ]
     },
     "ilya-tesh": {

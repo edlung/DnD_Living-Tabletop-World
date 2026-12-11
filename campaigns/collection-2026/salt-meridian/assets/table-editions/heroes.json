@@ -27,11 +27,11 @@
     },
     "asya-kapel": {
       "gender": "f",
-      "build": "paladin-herald"
+      "build": "bard-minstrel"
     },
     "denis-vetr": {
       "gender": "m",
-      "build": "sorcerer-flame"
+      "build": "druid-stormcaller"
     }
   }
 }

@@ -2,13 +2,61 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — the rest of the list, 2026-12-10
+
+- Owner: «Давай сделаем все что еще осталось в работе»
+  (`reviews/OWNER_LIBRARY_REST_2026-12-10.json`): the two text passes over the library, the 13
+  weak books of the story critique, the owner's decisions on the Warlock's age and the few Bards
+  and Druids, and the site.
+- Part 1, the books written the table's way — work order
+  `work-orders/LIBRARY_TABLE_WORDS_2026-12-10.md`, branch `claude/library-text-passes` from main
+  47555c86, **merged 2026-12-11**: dice as «1к6 + 3» (238 places in 48 books' sources, 2 963
+  with every copy) and a fight's card named «на странице «Стол», с кнопкой «Начать бой»» (178
+  steps in 54 books); `scripts/campaign-text/table_words.py` on `copies.py`; the standard, the
+  audit (`dice-latin`, `fight-card-page`), `apply.py` and `fix_terms.py` hold both. Report
+  `reports/LIBRARY_TABLE_WORDS_2026-12-10.md`.
+- Part 2, Bards and Druids widely and a Warlock for any age — the owner's answers «без
+  ограничений по возрасту» and «Добавить широко» (`reviews/OWNER_LIBRARY_CLASSES_2026-12-10.json`),
+  ADR 0113 (proposed), work order `work-orders/LIBRARY_CLASSES_2026-12-10.md`, branch
+  `claude/library-classes` on part 1, **merged 2026-12-11**: 42 heroes changed class (13 by
+  their trade, 29 by lot from Paladins and Barbarians); Bards in 27 books, Druids in 31; eleven
+  books stop calling every hero one of the four base classes. Report
+  `reports/LIBRARY_CLASSES_2026-12-10.md`. The owner: deploy everything together at the end.
+- Parts 1–3 merged 2026-12-11 after green hosted CI as pull requests 239, 240 and 241 (main
+  d68f22fe). On the owner's «Да, выкладывай» and «сделай чтобы ничего не пропало» the Lighthouse
+  fixes below (live as `bbfb89e6`, never merged) were merged with main on
+  `claude/lighthouse-fixes-main` and published together.
+- Part 3, the twelve remaining weak books — work order
+  `work-orders/CAMPAIGN_WEAK_BOOKS_2026-12-10.md`, branch `claude/weak-books-2` on part 2, **merged
+  2026-12-11**: the 13 weak books of the story critique less Hollowmere (not on the
+  shelf), rebuilt in their existing fields as stage B was (2 825 fields), critiqued again by fresh
+  critics with a fact-check (average 4,7 → 6,0, confirmed majors 147 → 66, no critical left), then
+  three rounds of local fixes (629, 205 and 83 fields), the first two each read by independent
+  checkers for claims and new contradictions. The audit's `dm-abbrev` now holds «мастер» against
+  «ДМ». Report `reports/CAMPAIGN_WEAK_BOOKS_2026-12-10.md` with the owner's questions (numbers in
+  «Турнир под Кедровой Луной», an ending's title, a new death rule, the endings' requirements in
+  «Почта Красной Дюны», two scene titles the first round changed) and what is left.
+
+## Request — the DM is «мастер» in the books, 2026-12-09
+
+- Owner: «Да, начинай» to «Начинать проход «ведущий» → «мастер» по библиотеке?»
+  (`reviews/OWNER_LIBRARY_MASTER_WORD_2026-12-09.json`); work order
+  `work-orders/LIBRARY_MASTER_WORD_2026-12-09.md`.
+- Status: branch `claude/library-master-word` from main 36c10e96, pull request 238, **merged
+  2026-12-10** on the owner's «Да» to «Сливать запрос 238 в main?» (main 47555c86); not deployed. `scripts/campaign-text/dm_word.py` renames the DM's «ведущий» in the sources and
+  every copy (848 places in 52 DM books, 32 505 in 2 188 files), keeps the story's own «ведущий»
+  and names the craftsmen who stood as a bare «мастер» beside the DM's text; the audit's
+  `dm-word` and `docs/CAMPAIGN_TEXT_STANDARD.md` §1 hold the rule. Completion report
+  `reports/LIBRARY_MASTER_WORD_2026-12-09.md` with the kept places, the session's choices and what
+  was not checked. Still open: «NdN» dice in seven books' prose, the steps' «на странице стола».
+
 ## Lighthouse campaign playtest follow-up, 2026-12-09
 
 The owner requested fixes for the eleven findings in the playtest of published `21c57d4e`, starting with zero-hit-point attacks, isolation of group TVs and late damage confirmations. The corrective work is on `codex/lighthouse-playtest-fixes`, based on `36c10e96f`. That revision adds the previous release record to `21c57d4e`. The playthrough uses the local client, book packs and relay. The owner retains publication and deployment.
 
 The [work order](../work-orders/LIGHTHOUSE_PLAYTEST_2026-12-09.md) records the scope. The [verification report](../reports/LIGHTHOUSE_PLAYTEST_FIXES_2026-12-09.md) records both player roles, TV evidence, automated journeys and limits.
 
-Published on the owner's request on 2026-12-09. The site serves `bbfb89e6` from the corrective branch, including the updated relay. All eleven scenarios passed on the public site in Chromium and iPad WebKit. The [live verification report](../reports/LIGHTHOUSE_LIVE_2026-12-09.md) includes the public file hashes, browser results and screenshots.
+Published on the owner's request on 2026-12-09, from the branch, not from main; merged with main on 2026-12-11 (see the request above). The site serves `bbfb89e6` from the corrective branch, including the updated relay. All eleven scenarios passed on the public site in Chromium and iPad WebKit. The [live verification report](../reports/LIGHTHOUSE_LIVE_2026-12-09.md) includes the public file hashes, browser results and screenshots.
 
 ## Request — the playtest's second part, 2026-12-09
 

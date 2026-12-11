@@ -237,12 +237,16 @@ export const CLASS: Readonly<
       readonly shields: boolean;
       /** Feet the class adds to the speed at the level the books begin at. */
       readonly speed?: number;
-      /** The age a book is written for at least, for a hero of it to take the class. */
-      readonly fromAge?: number;
       /** A class that is its magic: no hero takes it in a book whose heroes cast nothing. */
       readonly magicOnly?: true;
       /** What a hero of the class carries in a book without arms, where others keep their own. */
       readonly weapons?: readonly string[];
+      /**
+       * The words of a trade that call a hero to the class (owner 2026-12-10, «Добавить
+       * широко»): regular expressions, each matched at a word's start, stricter than the builds'
+       * signs, which tell a build of the class from another and take «разноцветный» for a flower.
+       */
+      readonly calls?: readonly string[];
     }
   >
 > = {
@@ -253,7 +257,42 @@ export const CLASS: Readonly<
   barbarian: { die: 12, saves: ['str', 'con'], caster: false, shields: true },
   paladin: { die: 10, saves: ['wis', 'cha'], caster: true, casting: 'cha', shields: true },
   ranger: { die: 10, saves: ['str', 'dex'], caster: true, casting: 'wis', shields: true },
-  bard: { die: 8, saves: ['dex', 'cha'], caster: true, casting: 'cha', shields: false },
+  bard: {
+    die: 8,
+    saves: ['dex', 'cha'],
+    caster: true,
+    casting: 'cha',
+    shields: false,
+    calls: [
+      'пев(?:ец|ца|цу|цом|иц|ч|уч)',
+      'пес(?:н|ен)',
+      'напев',
+      'поёт',
+      'поющ',
+      'музык',
+      'лютн',
+      'скрип(?:к|ач)',
+      'флейт',
+      'струн',
+      'барабан',
+      'ритм',
+      'акт(?:ёр|ер|рис)',
+      'артист',
+      'сценическ',
+      'репетиц',
+      'театр',
+      'глашата',
+      'сказител',
+      'рассказчи',
+      'исполнител',
+      'менестрел',
+      'бард',
+      'поэт',
+      'стихотвор',
+      'шут',
+      'хор(?:а|у|ом|е|ист[а-яё]*)?(?![а-яё])',
+    ],
+  },
   druid: {
     die: 8,
     saves: ['int', 'wis'],
@@ -261,6 +300,33 @@ export const CLASS: Readonly<
     casting: 'wis',
     shields: true,
     magicOnly: true,
+    weapons: ['quarterstaff'],
+    calls: [
+      'трав',
+      'лес(?:[ауеоы]|ам|ами|ах|ом|н[а-яё]*)?(?![а-яё])',
+      'рощ',
+      'садов(?:ник|ниц|од)',
+      'огород',
+      'семен',
+      'семян',
+      'рост(?:ок|к)',
+      'кор(?:ень|н[еияю])',
+      'гриб',
+      'мох',
+      'мха',
+      'мхов',
+      'цвет(?:ы|ов|ам|ами|ах|очн[а-яё]*|ник[а-яё]*)(?![а-яё])',
+      'звер',
+      'птиц',
+      'пчел',
+      'пасе[кч]',
+      'пастух',
+      'пастуш',
+      'егер',
+      'ветромер',
+      'знахар',
+      'друид',
+    ],
   },
   sorcerer: {
     die: 6,
@@ -277,7 +343,6 @@ export const CLASS: Readonly<
     casting: 'cha',
     shields: false,
     magicOnly: true,
-    fromAge: 12,
   },
   monk: {
     die: 8,
