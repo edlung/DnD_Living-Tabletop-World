@@ -26,7 +26,13 @@ export default defineConfig({
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
-    { name: 'ipad', use: { ...devices['iPad Pro 11 landscape'] } },
+    {
+      name: 'ipad',
+      use: { ...devices['iPad Pro 11 landscape'] },
+      // WebKit on a hosted runner plays the journeys four to five times slower than a laptop, and
+      // the long book journeys (Lighthouse's story, PR 242) need more than two minutes there.
+      ...(process.env['CI'] && !liveURL ? { timeout: 360_000 } : {}),
+    },
   ],
   webServer: liveURL
     ? []
