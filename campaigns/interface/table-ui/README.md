@@ -9,7 +9,7 @@ Made by Codex CLI on 2026-11-29 in each campaign's own house style (its book set
 reference pictures), at the owner's word («кубики в футере сделай красивыми сгенерированными»,
 «навыки должны быть тоже с иконками»). Originals and prompts:
 `~/Documents/living-tabletop-world-art/offline-table-dice-2026-11-29/` and
-`offline-table-skills-2026-11-29/`. Offline Stage 1290 (2026-11-30) drew the other 51 books the same way, each set's d20 first and the
+`offline-table-skills-2026-11-29/`. Offline Stage 1290 (2026-11-30) drew the other 51 books the same way, each set's к20 first and the
 other dice after it (originals, prompts and `import.mjs` in
 `~/Documents/living-tabletop-world-art/offline-table-books-2026-11-29/`): every library book has its
 set. The newest book, `broken-wheel`, got its set with its book materials and ornament in offline

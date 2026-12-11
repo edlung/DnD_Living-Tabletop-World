@@ -20,7 +20,7 @@ task needs.
 | The demo the client grew from | `docs/design/offline-table/` at `194ca2ae` (removed in Stage 1270 with the online client it read from) |
 | The book's look per campaign | ADR 0075 §1, `docs/design/ravenford-art-bible.md`; the owner's rule: all art by the OpenAI image model |
 | Builds for devices and stores; the evening at a real table | `docs/OFFLINE_RELEASE.md`, `docs/OFFLINE_EVENING_RU.md`; the program's report `reports/OFFLINE_TABLE_PROGRAM.md` |
-| Campaign texts and their audit | `docs/CAMPAIGN_TEXT_STANDARD.md`, `scripts/campaign-text/` (`pnpm run campaigns:text`; `spread.py` changes a text in the source and in every copy the table reads; `dm_word.py` keeps the DM «мастер» in every book); the story critique of all 55 books `reports/CAMPAIGN_STORY_CRITIQUE_2026-11-30.md` and the fixes after it `reports/CAMPAIGN_TEXT_FIXES_2026-12-03.md`; the rehearsed routes `scripts/campaign-text/routes.py` |
+| Campaign texts and their audit | `docs/CAMPAIGN_TEXT_STANDARD.md`, `scripts/campaign-text/` (`pnpm run campaigns:text`; `spread.py` changes a text in the source and in every copy the table reads; `dm_word.py` keeps the DM «мастер» in every book, `table_words.py` the dice and the fight card's page as the table writes them); the story critique of all 55 books `reports/CAMPAIGN_STORY_CRITIQUE_2026-11-30.md` and the fixes after it `reports/CAMPAIGN_TEXT_FIXES_2026-12-03.md`; the rehearsed routes `scripts/campaign-text/routes.py` |
 
 ## Code and tooling
 

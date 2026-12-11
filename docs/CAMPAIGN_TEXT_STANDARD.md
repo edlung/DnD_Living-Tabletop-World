@@ -17,11 +17,16 @@ Rules words follow the app's glossary `packages/rules/src/srd/ru/terms.json` (SR
 | `Мудрость (Внимательность) Сл 12`     | `СЛ 12`, `DC 12`, `Восприятие`    |
 | `Интеллект (Анализ)`                  | `Расследование` as the skill      |
 | `Уход за животными`, `Магия` (Arcana) | `Обращение с животными`, `Аркана` |
-| `КД 13`, `12 хитов`, `1d8 + 2`        | `КБ 13`, `12 HP`, `1к8+2`         |
+| `КД 13`, `12 хитов`, `1к8 + 2`        | `КБ 13`, `12 HP`, `1d8 + 2`       |
 | `спасбросок Ловкости Сл 13`           | `спас-бросок`                     |
 | `НИП` or the person's name            | `NPC`                             |
 | `вечер 2`                             | `в. 2`                            |
 | `мастер` (the DM)                     | `ведущий` as the DM               |
+
+Dice are written as the table writes them on its buttons and in its journal — `1к6 + 3`, `к20`
+(owner request 2026-12-10; the audit's `dice-latin`). A step that sends the DM to a fight names
+the page and the button its card carries: «карточка боя — на странице «Стол», с кнопкой «Начать
+бой»» (`fight-card-page`); `scripts/campaign-text/table_words.py` carries both into every copy.
 
 The DM is «мастер», as on the table's own pages (owner request 2026-12-09). «Ведущий» stays where
 it is someone of the story — a walker leading a mountain, a mule's driver, a host — or a

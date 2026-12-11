@@ -19,6 +19,11 @@ the copies the table and the kept studio outputs hold.
   digests; its `KEEP` lists the story's own «ведущий» (a walker leading a mountain, a mule's
   driver, a host), its `REWRITE` the sentences changed by hand. The audit's `dm-word` runs the
   same test over the sources.
+- `table_words.py [--check]` — the books written the table's way (owner request 2026-12-10): dice
+  as «1к6 + 3» in Russian prose, and a fight's card named by its page and button («на странице
+  «Стол», с кнопкой «Начать бой»»); every copy alike, digests refreshed. The audit's `dice-latin`
+  and `fight-card-page` hold both in the sources. `copies.py` is what this tool and `dm_word.py`
+  share: the list of copies and the digests' refresh.
 - `fix_terms.py [--dry] [slug]` — deterministic rules-word and key fixes; run prettier after it.
 - `dump.py <series>/<slug> [--part …]` — a campaign's prose as addressed lines.
 - `apply.py <series>/<slug> <patch.json> [--force] [--check]` — replace addressed texts in the

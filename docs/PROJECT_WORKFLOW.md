@@ -2,13 +2,27 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — the rest of the list, 2026-12-10
+
+- Owner: «Давай сделаем все что еще осталось в работе»
+  (`reviews/OWNER_LIBRARY_REST_2026-12-10.json`): the two text passes over the library, the 13
+  weak books of the story critique, the owner's decisions on the Warlock's age and the few Bards
+  and Druids, and the site.
+- Part 1, the books written the table's way — work order
+  `work-orders/LIBRARY_TABLE_WORDS_2026-12-10.md`, branch `claude/library-text-passes` from main
+  47555c86, **not merged, not deployed**: dice as «1к6 + 3» (238 places in 48 books' sources, 2 963
+  with every copy) and a fight's card named «на странице «Стол», с кнопкой «Начать бой»» (178
+  steps in 54 books); `scripts/campaign-text/table_words.py` on `copies.py`; the standard, the
+  audit (`dice-latin`, `fight-card-page`), `apply.py` and `fix_terms.py` hold both. Report
+  `reports/LIBRARY_TABLE_WORDS_2026-12-10.md`.
+
 ## Request — the DM is «мастер» in the books, 2026-12-09
 
 - Owner: «Да, начинай» to «Начинать проход «ведущий» → «мастер» по библиотеке?»
   (`reviews/OWNER_LIBRARY_MASTER_WORD_2026-12-09.json`); work order
   `work-orders/LIBRARY_MASTER_WORD_2026-12-09.md`.
-- Status: branch `claude/library-master-word` from main 36c10e96, one pull request, **not merged,
-  not deployed**. `scripts/campaign-text/dm_word.py` renames the DM's «ведущий» in the sources and
+- Status: branch `claude/library-master-word` from main 36c10e96, pull request 238, **merged
+  2026-12-10** on the owner's «Да» to «Сливать запрос 238 в main?» (main 47555c86); not deployed. `scripts/campaign-text/dm_word.py` renames the DM's «ведущий» in the sources and
   every copy (848 places in 52 DM books, 32 505 in 2 188 files), keeps the story's own «ведущий»
   and names the craftsmen who stood as a bare «мастер» beside the DM's text; the audit's
   `dm-word` and `docs/CAMPAIGN_TEXT_STANDARD.md` §1 hold the rule. Completion report
