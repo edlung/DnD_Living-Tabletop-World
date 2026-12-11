@@ -74,7 +74,7 @@ jobs:
     # The product since offline Stage 1270 (docs/OFFLINE_TABLE_PLAN.md): book packs made from the
     # repository, the static build, and its journeys in Chromium and in WebKit on an iPad.
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
 
     env:
       NODE_ENV: test
@@ -124,8 +124,9 @@ jobs:
       - name: Table journeys
         # About 316 journeys in two browsers take some 18 minutes on a hosted runner, and much more
         # on a slow one: offline Stage 1639 stopped at the old limit of 15, and on 2026-12-10 two
-        # runs stopped at 25 with none failed, the same journeys 40–60 % slower than on main.
-        timeout-minutes: 35
+        # runs stopped at 25 with none failed, the same journeys 40–60 % slower than on main. On
+        # 2026-12-11 the Lighthouse book journeys alone took 2–3 minutes each in WebKit (PR 242).
+        timeout-minutes: 45
         run: pnpm run test:table
 
   passed:
