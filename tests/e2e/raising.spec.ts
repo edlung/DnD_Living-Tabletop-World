@@ -54,7 +54,7 @@ test('Elowen casts Revivify on Tamsin, dead a moment ago, outside a fight', asyn
   const player = await (await browser.newContext()).newPage();
   await enterWorld(player, TOKENS.player, 'ui-raising');
   await player
-    .getByRole('region', { name: 'Scene' })
+    .getByRole('list', { name: 'Visible world objects', exact: true })
     .getByRole('button', { name: TAMSIN, exact: true })
     .click();
   const actions = player.getByRole('region', { name: 'Contextual actions' });
@@ -86,7 +86,7 @@ test('a Russian table offers the spells that return the dead in Russian', async 
   const player = await (await browser.newContext()).newPage();
   await enterWorld(player, TOKENS.player, 'ui-raising-ru');
   await player
-    .getByRole('region', { name: 'Сцена' })
+    .getByRole('list', { name: 'Видимые объекты мира', exact: true })
     .getByRole('button', { name: 'Тамсин Квикфут', exact: true })
     .click();
   const actions = player.getByRole('region', { name: 'Действия' });

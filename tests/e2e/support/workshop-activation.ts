@@ -80,4 +80,5 @@ export async function enterActivatedGame(
     await expect(button).toBeEnabled();
     await button.click();
   }
+  await expect(page.locator('.session-shell')).toBeVisible();
 }

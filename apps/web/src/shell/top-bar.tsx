@@ -1,7 +1,9 @@
 import { useT } from '@ltw/ui';
 import { useCallback, useState, type Ref } from 'react';
+import { createPortal } from 'react-dom';
 
 import type { LiveStatus } from '../api/live.ts';
+import { useReadingSlots } from '../book/reading-slots.tsx';
 import { SoundOnButton } from '../audio/sound-on.tsx';
 import { GuideButton, GuideDialog } from '../guide/guide.tsx';
 import { AccountButton } from '../session/account-menu.tsx';
@@ -22,6 +24,7 @@ import { ornamentUrl } from '../visual/ui-kit.ts';
 export function TopBar({
   campaignName,
   playerEdition = false,
+  masterEdition = false,
   status,
   perspective,
   choices,
@@ -34,6 +37,7 @@ export function TopBar({
 }: {
   readonly campaignName: string;
   readonly playerEdition?: boolean;
+  readonly masterEdition?: boolean;
   readonly status: LiveStatus;
   readonly perspective: string;
   readonly choices: readonly { readonly value: string; readonly label: string }[];
@@ -47,6 +51,8 @@ export function TopBar({
 }) {
   const t = useT();
   const signedIn = useSignInKind() === 'session';
+  const bookBar = playerEdition || masterEdition;
+  const reading = useReadingSlots()?.settings;
   // The first-session guide (ADR 0044 §9): on a phone its button sits on the title's row, so the
   // perspective keeps its room beside the controls.
   const [guide, setGuide] = useState(false);
@@ -55,7 +61,7 @@ export function TopBar({
   }, []);
   const controls = (
     <div className="session-controls">
-      {!playerEdition && <ConnectionBadge status={status} />}
+      {!bookBar && <ConnectionBadge status={status} />}
       <SoundOnButton className="sound-on-button" />
       <div className="perspective-control">
         <label htmlFor="perspective">{t('Perspective')}</label>
@@ -78,7 +84,7 @@ export function TopBar({
       </div>
       <GuideButton className="guide-button guide-button--controls" onOpen={openGuide} />
       <IconButton glyph="refresh" label={t('Refresh world')} labelled onClick={onRefresh} />
-      {signedIn && <AccountButton />}
+      {signedIn && (!masterEdition || reading) && <AccountButton />}
       <IconButton
         glyph="leave"
         label={signedIn ? t('Sign out') : t('Leave session')}
@@ -88,35 +94,55 @@ export function TopBar({
       />
     </div>
   );
+  const guideDialog = (
+    <GuideDialog
+      open={guide}
+      dm={dm}
+      onOpen={openGuide}
+      onClose={() => {
+        setGuide(false);
+      }}
+    />
+  );
+  if (reading && bookBar)
+    return (
+      <>
+        {createPortal(
+          <>
+            <h1 className="visually-hidden">{campaignName}</h1>
+            {masterEdition && status !== 'live' && (
+              <div className="reading-connection">
+                <ConnectionBadge status={status} />
+              </div>
+            )}
+            <PlayerSettings>{controls}</PlayerSettings>
+          </>,
+          reading,
+        )}
+        {guideDialog}
+      </>
+    );
   return (
-    <header className="topbar" data-player-bar={playerEdition || undefined}>
+    <header className="topbar" data-player-bar={bookBar || undefined}>
       <div className="topbar-brand">
         <img className="topbar-emblem" src={ornamentUrl('emblem')} alt="" />
-        <span className="topbar-wordmark">{t('Living Tabletop World')}</span>
+        {!masterEdition && <span className="topbar-wordmark">{t('Living Tabletop World')}</span>}
       </div>
       <div className="topbar-title">
         <h1>{campaignName}</h1>
         <span className="topbar-session" ref={sessionSlot} />
-        {!playerEdition && (
+        {!bookBar && (
           <GuideButton className="guide-button guide-button--title" onOpen={openGuide} />
         )}
       </div>
-      {playerEdition ? (
-        <>
-          <ConnectionBadge status={status} />
-          <PlayerSettings>{controls}</PlayerSettings>
-        </>
-      ) : (
-        controls
+      {masterEdition && status !== 'live' && <ConnectionBadge status={status} />}
+      {masterEdition && signedIn && (
+        <div className="master-account">
+          <AccountButton />
+        </div>
       )}
-      <GuideDialog
-        open={guide}
-        dm={dm}
-        onOpen={openGuide}
-        onClose={() => {
-          setGuide(false);
-        }}
-      />
+      {bookBar ? <PlayerSettings>{controls}</PlayerSettings> : controls}
+      {guideDialog}
     </header>
   );
 }

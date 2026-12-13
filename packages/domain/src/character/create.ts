@@ -1,4 +1,10 @@
-import type { CharacterChoices, CharacterSheet, ChoiceProblem } from '@ltw/contracts';
+import type {
+  CharacterAbilityRolls,
+  CharacterChoices,
+  CharacterSheet,
+  ChoiceProblem,
+} from '@ltw/contracts';
+import { currentAbilityRolls } from './ability-rolls.ts';
 
 import { poolDice } from '../combat/port.ts';
 import { decideEquipItem, decideGrantItem } from '../items/decide.ts';
@@ -25,6 +31,7 @@ export interface CharacterBuilderPort {
     language: 'en' | 'ru',
     /** The campaign's starting level (docs/adr/0056-characters-from-the-srd.md §3); 1 if absent. */
     startingLevel?: number,
+    rolls?: CharacterAbilityRolls,
   ):
     | {
         readonly ok: true;
@@ -76,6 +83,9 @@ export function decideCreateCharacter(
     () => dice.roll(6),
     language,
     campaignOptions(context.state).startingLevel,
+    command.choices.abilities.allocation
+      ? currentAbilityRolls(context, context.actor.actorId)
+      : undefined,
   );
   if (!built.ok)
     return reject('INVALID_CHARACTER', 'The choices do not make a character', {
@@ -100,6 +110,7 @@ export function decideCreateCharacter(
         entityId: characterId,
         kind: 'character',
         name: command.name,
+        ...(command.description ? { description: command.description } : {}),
         existsSince: null,
         ...(locationId ? { placement: { locationId, since: null } } : {}),
       }),

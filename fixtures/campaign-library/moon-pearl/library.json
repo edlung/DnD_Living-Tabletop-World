@@ -14,40 +14,41 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "232de1b98435c3fec39ac0a2b1e5102a4d5f3f4abd7c3fbdcd5da604b8c6e6cd"
+   "digest": "0b6db7f1864d759453f9dd462cacf59f33cfb0459610b0f21cae7b362cb678ee"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "ac6cdfe822ccf0925a04b5b46eab830b4a890dad4085e00f6657d0aa2dda2f85"
+   "digest": "527aac2ffc58079d4d6867d965b70bac8de25c7be0aac9b9bed306991bcb9180"
   },
   {
    "id": "without-toren",
    "players": 3,
    "label": "3 игрока, без героя «Торен Риф»",
    "file": "packages/without-toren.json",
-   "digest": "dbd9f0e9d6f56aca150c3677c730f24af001bd07754ac0f3d6006928d3197247"
+   "digest": "fa5978f4fdb1f48b767dbd45f3efb8d31c7537d45bfb2e21e805bcb8082c267a"
   },
   {
    "id": "without-leya",
    "players": 3,
    "label": "3 игрока, без героя «Лея Скат»",
    "file": "packages/without-leya.json",
-   "digest": "375da255c4652d83735db2c111e6f50b5973893cf5c813e1458b3d64f54c42d3"
+   "digest": "88f4aa490af6d1326e40ceb7b476ac26101f7b9861b2a6ba3907fcb0f2804087"
   },
   {
    "id": "without-amalia",
    "players": 3,
    "label": "3 игрока, без героя «Амалия Морева»",
    "file": "packages/without-amalia.json",
-   "digest": "a8a27f5112985fccdb23b700046dae0e1f3498e7b89def738ea1ba34c725e5fb"
+   "digest": "bd80a1f4e8befde61f60965018a99768d9406167b7d84d31d97ac27ca875c61f"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "d02b0b383e3a385e1acefcc0ef9dafd5172c0f5c39ac63676c5c616195667821"
+  "sha256": "984b25c52717c390c01faeabd6dc2e8cdd83a22a40837f5cceb149003c37db35",
+  "illustrations": "campaigns/moon-pearl/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -826,138 +827,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/moon-pearl/assets/runtime/fold-crab.webp",
-   "sha256": "6a6d7a26ca41245ecf32878a5452587fd5f12ab9f5b355d4a5d4e1b2b6219eb7",
-   "originalSha256": "31181e2838036a79570540d99656249756aaa52c1675b75c0d75733a23655def",
-   "generated": "2026-11-08",
-   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, soft rounded folded pincers, brass split-pin joints, warm glass eyes, small blank permit slot. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace. Original premium illustrated family fantasy adventure, tactile gouache and coloured-pencil storybook painting with subtle paper grain, elegant cinematic composition, intricate believable handcrafted details, expressive humane faces, deep ultramarine and luminous teal water, pearl ivory, coral peach and restrained warm gold. Wonder, gentle wit and visual depth; no horror, no graphic injuries, no franchise references. No text, no lettering, no watermark, no border. Every architectural interior is a stable dry air space with ordinary breathable air, the seawater visible outside transparent vaults; characters inside are not swimming.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "quay-chase-foe-5",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "original-party": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-toren": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-leya": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-amalia": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ]
-   },
-   "file": "fold-crab.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/moon-pearl/assets/runtime/fold-crab.webp",
-   "sha256": "6a6d7a26ca41245ecf32878a5452587fd5f12ab9f5b355d4a5d4e1b2b6219eb7",
-   "originalSha256": "31181e2838036a79570540d99656249756aaa52c1675b75c0d75733a23655def",
-   "generated": "2026-11-08",
-   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, soft rounded folded pincers, brass split-pin joints, warm glass eyes, small blank permit slot. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace. Original premium illustrated family fantasy adventure, tactile gouache and coloured-pencil storybook painting with subtle paper grain, elegant cinematic composition, intricate believable handcrafted details, expressive humane faces, deep ultramarine and luminous teal water, pearl ivory, coral peach and restrained warm gold. Wonder, gentle wit and visual depth; no horror, no graphic injuries, no franchise references. No text, no lettering, no watermark, no border. Every architectural interior is a stable dry air space with ordinary breathable air, the seawater visible outside transparent vaults; characters inside are not swimming.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "quay-chase-foe-5",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "original-party": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-toren": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-leya": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ],
-    "without-amalia": [
-     "paper-reception-foe-1",
-     "paper-reception-foe-2",
-     "quay-chase-foe-1",
-     "quay-chase-foe-2",
-     "quay-chase-foe-3",
-     "quay-chase-foe-4",
-     "auction-hall-foe-1",
-     "auction-hall-foe-2"
-    ]
-   },
-   "file": "fold-crab--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "fold-crab.webp"
-  },
-  {
    "source": "campaigns/moon-pearl/assets/runtime/pass.webp",
    "sha256": "7846f837b345cab333544a8ba7c6c370cca67f7883e9c2bd3f055f9588550106",
    "originalSha256": "94771bd24f7abb96a46edba74d219ceb98939be1a80bb3081f4d43ed0f30657e",
@@ -1235,70 +1104,6 @@
    "label": null,
    "purpose": "image",
    "derivedFrom": null
-  },
-  {
-   "source": "campaigns/moon-pearl/assets/runtime/brass-pointer.webp",
-   "sha256": "b47835b1a160176967b516ef2ebed90556ae80235833578ff75f6683799d7398",
-   "originalSha256": "baf8761e695f67e065aa024561c97ce3fe2391349cd9eac6c098b2dd2da1baa3",
-   "generated": "2026-11-13",
-   "prompt": "Use case: illustration-story. Asset: standalone game figure for an original family tabletop adventure, square 1:1, the whole object isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop. A whimsical animated auctioneer's pointer: a slim brass rod as tall as a child, topped with a small mother-of-pearl hand with one pointing finger, a coral tassel below the hand, the rod slightly bent as if alive and hovering upright; friendly, not scary. Match the attached reference figure exactly in medium and palette: tactile gouache and coloured-pencil storybook painting, pearl ivory, coral peach, warm brass gold and touches of teal. No text, no lettering, no logos, no watermark, no border.",
-   "references": [
-    "fold-crab.png"
-   ],
-   "subjects": {
-    "four-players": [
-     "auction-hall-boss"
-    ],
-    "original-party": [
-     "auction-hall-boss"
-    ],
-    "without-toren": [
-     "auction-hall-boss"
-    ],
-    "without-leya": [
-     "auction-hall-boss"
-    ],
-    "without-amalia": [
-     "auction-hall-boss"
-    ]
-   },
-   "file": "brass-pointer.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/moon-pearl/assets/runtime/brass-pointer.webp",
-   "sha256": "b47835b1a160176967b516ef2ebed90556ae80235833578ff75f6683799d7398",
-   "originalSha256": "baf8761e695f67e065aa024561c97ce3fe2391349cd9eac6c098b2dd2da1baa3",
-   "generated": "2026-11-13",
-   "prompt": "Use case: illustration-story. Asset: standalone game figure for an original family tabletop adventure, square 1:1, the whole object isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop. A whimsical animated auctioneer's pointer: a slim brass rod as tall as a child, topped with a small mother-of-pearl hand with one pointing finger, a coral tassel below the hand, the rod slightly bent as if alive and hovering upright; friendly, not scary. Match the attached reference figure exactly in medium and palette: tactile gouache and coloured-pencil storybook painting, pearl ivory, coral peach, warm brass gold and touches of teal. No text, no lettering, no logos, no watermark, no border.",
-   "references": [
-    "fold-crab.png"
-   ],
-   "subjects": {
-    "four-players": [
-     "auction-hall-boss"
-    ],
-    "original-party": [
-     "auction-hall-boss"
-    ],
-    "without-toren": [
-     "auction-hall-boss"
-    ],
-    "without-leya": [
-     "auction-hall-boss"
-    ],
-    "without-amalia": [
-     "auction-hall-boss"
-    ]
-   },
-   "file": "brass-pointer--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "brass-pointer.webp"
   },
   {
    "source": "campaigns/moon-pearl/assets/runtime/pinna.webp",
@@ -1906,6 +1711,586 @@
      "nautilus"
     ]
    }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "2cb2d9f7361a293be4432d2726cd8b6b7c2fbdd853feee89ed053d37e7555999",
+   "originalSha256": "aadada2eaa3936be50afd0868348be952076f326b6a8940b6688da7d7fa99564",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, one large folded pincer held open with a small blank permit tag flipped up and showing, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "paper-reception-foe-1"
+    ],
+    "original-party": [
+     "paper-reception-foe-1"
+    ],
+    "without-toren": [
+     "paper-reception-foe-1"
+    ],
+    "without-leya": [
+     "paper-reception-foe-1"
+    ],
+    "without-amalia": [
+     "paper-reception-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "2cb2d9f7361a293be4432d2726cd8b6b7c2fbdd853feee89ed053d37e7555999",
+   "originalSha256": "aadada2eaa3936be50afd0868348be952076f326b6a8940b6688da7d7fa99564",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, one large folded pincer held open with a small blank permit tag flipped up and showing, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "four-players": [
+     "paper-reception-foe-1"
+    ],
+    "original-party": [
+     "paper-reception-foe-1"
+    ],
+    "without-toren": [
+     "paper-reception-foe-1"
+    ],
+    "without-leya": [
+     "paper-reception-foe-1"
+    ],
+    "without-amalia": [
+     "paper-reception-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "bbba2c30d520e6ed6bb120e735276ca9c4a24a7630de223531ac407da4fcbf0f",
+   "originalSha256": "c53144360003a38592fb93b23c89e9371daf2ab7107769deec1317571fbf644e",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, smaller and more angular than its partner, pincers folded shut, an extra row of accordion paper creases along its back, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "paper-reception-foe-2"
+    ],
+    "original-party": [
+     "paper-reception-foe-2"
+    ],
+    "without-toren": [
+     "paper-reception-foe-2"
+    ],
+    "without-leya": [
+     "paper-reception-foe-2"
+    ],
+    "without-amalia": [
+     "paper-reception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "bbba2c30d520e6ed6bb120e735276ca9c4a24a7630de223531ac407da4fcbf0f",
+   "originalSha256": "c53144360003a38592fb93b23c89e9371daf2ab7107769deec1317571fbf644e",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, smaller and more angular than its partner, pincers folded shut, an extra row of accordion paper creases along its back, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "four-players": [
+     "paper-reception-foe-2"
+    ],
+    "original-party": [
+     "paper-reception-foe-2"
+    ],
+    "without-toren": [
+     "paper-reception-foe-2"
+    ],
+    "without-leya": [
+     "paper-reception-foe-2"
+    ],
+    "without-amalia": [
+     "paper-reception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "d26be70029da2ad900ededbdc5ada0d64c8b5aa78eeb9d93aaeed6267d8f4fc7",
+   "originalSha256": "8a4123e3dd104edbe73cc8391b928374fdc92315add7ca356d41c453a0eabbd0",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab: polished brass shell, two little iron rollers in place of its back legs, front pincers wrapped in soft rope padding so they never scratch cargo, a tiny wooden crate lashed to its back with more rope, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-1"
+    ],
+    "original-party": [
+     "quay-chase-foe-1"
+    ],
+    "without-toren": [
+     "quay-chase-foe-1"
+    ],
+    "without-leya": [
+     "quay-chase-foe-1"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "d26be70029da2ad900ededbdc5ada0d64c8b5aa78eeb9d93aaeed6267d8f4fc7",
+   "originalSha256": "8a4123e3dd104edbe73cc8391b928374fdc92315add7ca356d41c453a0eabbd0",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab: polished brass shell, two little iron rollers in place of its back legs, front pincers wrapped in soft rope padding so they never scratch cargo, a tiny wooden crate lashed to its back with more rope, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-1"
+    ],
+    "original-party": [
+     "quay-chase-foe-1"
+    ],
+    "without-toren": [
+     "quay-chase-foe-1"
+    ],
+    "without-leya": [
+     "quay-chase-foe-1"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "5d22717944ecc5bbb9b79686b2535fea03698746de1d86626c73a7db0cd7d5e6",
+   "originalSha256": "08a7900a8d47381e6b818fc699150a3b1ca35e0440e61f9d22a7deb6628bd054",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab, heavier-built than its partner: a dented brass shell, two sturdy iron rollers in place of its back legs, front pincers wrapped in soft rope padding, a neat coil of spare rope slung over one shoulder, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-2"
+    ],
+    "original-party": [
+     "quay-chase-foe-2"
+    ],
+    "without-toren": [
+     "quay-chase-foe-2"
+    ],
+    "without-leya": [
+     "quay-chase-foe-2"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "5d22717944ecc5bbb9b79686b2535fea03698746de1d86626c73a7db0cd7d5e6",
+   "originalSha256": "08a7900a8d47381e6b818fc699150a3b1ca35e0440e61f9d22a7deb6628bd054",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab, heavier-built than its partner: a dented brass shell, two sturdy iron rollers in place of its back legs, front pincers wrapped in soft rope padding, a neat coil of spare rope slung over one shoulder, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-2"
+    ],
+    "original-party": [
+     "quay-chase-foe-2"
+    ],
+    "without-toren": [
+     "quay-chase-foe-2"
+    ],
+    "without-leya": [
+     "quay-chase-foe-2"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "322f74a644cf81a34a975424e8f5bd1ee6288bdd9f662326cc9b87c2926f92ca",
+   "originalSha256": "5f97f15ba67b616e76000f323135002a3cfeda7a56e24caaf8ed09ef087b99d8",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded entirely from pale overlapping paper receipts, no legible marks, clinging low to the ground with small hooked paper claws, one antenna raised as if squeaking for help, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-3"
+    ],
+    "original-party": [
+     "quay-chase-foe-3"
+    ],
+    "without-toren": [
+     "quay-chase-foe-3"
+    ],
+    "without-leya": [
+     "quay-chase-foe-3"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "322f74a644cf81a34a975424e8f5bd1ee6288bdd9f662326cc9b87c2926f92ca",
+   "originalSha256": "5f97f15ba67b616e76000f323135002a3cfeda7a56e24caaf8ed09ef087b99d8",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded entirely from pale overlapping paper receipts, no legible marks, clinging low to the ground with small hooked paper claws, one antenna raised as if squeaking for help, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-3"
+    ],
+    "original-party": [
+     "quay-chase-foe-3"
+    ],
+    "without-toren": [
+     "quay-chase-foe-3"
+    ],
+    "without-leya": [
+     "quay-chase-foe-3"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "aa325ae4d20c45b005197990e52157e0f32e55eadb0d9261128a77730ea82514",
+   "originalSha256": "30c1963e1ed98831ec4b7a86770379c42baa3d658d5384da31e73a319de5776c",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from slightly crumpled, more weathered paper receipts than its sibling, no legible marks, perched up on its back legs reaching one small claw forward, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-4"
+    ],
+    "original-party": [
+     "quay-chase-foe-4"
+    ],
+    "without-toren": [
+     "quay-chase-foe-4"
+    ],
+    "without-leya": [
+     "quay-chase-foe-4"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "aa325ae4d20c45b005197990e52157e0f32e55eadb0d9261128a77730ea82514",
+   "originalSha256": "30c1963e1ed98831ec4b7a86770379c42baa3d658d5384da31e73a319de5776c",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from slightly crumpled, more weathered paper receipts than its sibling, no legible marks, perched up on its back legs reaching one small claw forward, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-4"
+    ],
+    "original-party": [
+     "quay-chase-foe-4"
+    ],
+    "without-toren": [
+     "quay-chase-foe-4"
+    ],
+    "without-leya": [
+     "quay-chase-foe-4"
+    ],
+    "without-amalia": [
+     "quay-chase-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "23ec4b77014459efe61cdadb2f09a5af55ddf58a18a803e272bb552169df3168",
+   "originalSha256": "cefa74bb247c442783f01da44c750c07feb965201c1d22e63add00ee96aee964",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from pale paper receipts in a different accordion fold pattern than its siblings, clutching a small torn paper ticket stub (no legible marks) in one claw, warm glass eyes, scuttling sideways pose. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "23ec4b77014459efe61cdadb2f09a5af55ddf58a18a803e272bb552169df3168",
+   "originalSha256": "cefa74bb247c442783f01da44c750c07feb965201c1d22e63add00ee96aee964",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from pale paper receipts in a different accordion fold pattern than its siblings, clutching a small torn paper ticket stub (no legible marks) in one claw, warm glass eyes, scuttling sideways pose. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "four-players": [
+     "quay-chase-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "e0d26a2f6c66db1ee3842c63bbcfbe23ffdfd722a15b42f7e93bc03a5c828436",
+   "originalSha256": "7a0c14d9241204f26846fa8757d875e2982d0e037b4873d3ff8f702ea6edb888",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with an iridescent pearly nautilus-shell back (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held open, brass split-pin joints, warm glass eyes, calm patient stance. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "auction-hall-foe-1"
+    ],
+    "original-party": [
+     "auction-hall-foe-1"
+    ],
+    "without-toren": [
+     "auction-hall-foe-1"
+    ],
+    "without-leya": [
+     "auction-hall-foe-1"
+    ],
+    "without-amalia": [
+     "auction-hall-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "e0d26a2f6c66db1ee3842c63bbcfbe23ffdfd722a15b42f7e93bc03a5c828436",
+   "originalSha256": "7a0c14d9241204f26846fa8757d875e2982d0e037b4873d3ff8f702ea6edb888",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with an iridescent pearly nautilus-shell back (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held open, brass split-pin joints, warm glass eyes, calm patient stance. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "four-players": [
+     "auction-hall-foe-1"
+    ],
+    "original-party": [
+     "auction-hall-foe-1"
+    ],
+    "without-toren": [
+     "auction-hall-foe-1"
+    ],
+    "without-leya": [
+     "auction-hall-foe-1"
+    ],
+    "without-amalia": [
+     "auction-hall-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "986ea0f8e59f9f0c60f1726d2919d01977f44bcdffcd7f0f669360dc33d32d43",
+   "originalSha256": "4622916deea2e46b706eac58d9352c544fc8f89ab2671d33c3daca603b832429",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with a duller, more matte nacre shell than its partner (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held firmly closed around nothing, brass split-pin joints, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "auction-hall-foe-2"
+    ],
+    "original-party": [
+     "auction-hall-foe-2"
+    ],
+    "without-toren": [
+     "auction-hall-foe-2"
+    ],
+    "without-leya": [
+     "auction-hall-foe-2"
+    ],
+    "without-amalia": [
+     "auction-hall-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "986ea0f8e59f9f0c60f1726d2919d01977f44bcdffcd7f0f669360dc33d32d43",
+   "originalSha256": "4622916deea2e46b706eac58d9352c544fc8f89ab2671d33c3daca603b832429",
+   "generated": "2026-11-30",
+   "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with a duller, more matte nacre shell than its partner (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held firmly closed around nothing, brass split-pin joints, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "four-players": [
+     "auction-hall-foe-2"
+    ],
+    "original-party": [
+     "auction-hall-foe-2"
+    ],
+    "without-toren": [
+     "auction-hall-foe-2"
+    ],
+    "without-leya": [
+     "auction-hall-foe-2"
+    ],
+    "without-amalia": [
+     "auction-hall-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/runtime/brass-pointer.webp",
+   "sha256": "b47835b1a160176967b516ef2ebed90556ae80235833578ff75f6683799d7398",
+   "originalSha256": "baf8761e695f67e065aa024561c97ce3fe2391349cd9eac6c098b2dd2da1baa3",
+   "generated": "2026-11-13",
+   "prompt": "Use case: illustration-story. Asset: standalone game figure for an original family tabletop adventure, square 1:1, the whole object isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop. A whimsical animated auctioneer's pointer: a slim brass rod as tall as a child, topped with a small mother-of-pearl hand with one pointing finger, a coral tassel below the hand, the rod slightly bent as if alive and hovering upright; friendly, not scary. Match the attached reference figure exactly in medium and palette: tactile gouache and coloured-pencil storybook painting, pearl ivory, coral peach, warm brass gold and touches of teal. No text, no lettering, no logos, no watermark, no border.",
+   "references": [
+    "fold-crab.png"
+   ],
+   "subjects": {
+    "four-players": [
+     "auction-hall-boss"
+    ],
+    "original-party": [
+     "auction-hall-boss"
+    ],
+    "without-toren": [
+     "auction-hall-boss"
+    ],
+    "without-leya": [
+     "auction-hall-boss"
+    ],
+    "without-amalia": [
+     "auction-hall-boss"
+    ]
+   },
+   "file": "encounter-actor-10.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/moon-pearl/assets/runtime/brass-pointer.webp",
+   "sha256": "b47835b1a160176967b516ef2ebed90556ae80235833578ff75f6683799d7398",
+   "originalSha256": "baf8761e695f67e065aa024561c97ce3fe2391349cd9eac6c098b2dd2da1baa3",
+   "generated": "2026-11-13",
+   "prompt": "Use case: illustration-story. Asset: standalone game figure for an original family tabletop adventure, square 1:1, the whole object isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop. A whimsical animated auctioneer's pointer: a slim brass rod as tall as a child, topped with a small mother-of-pearl hand with one pointing finger, a coral tassel below the hand, the rod slightly bent as if alive and hovering upright; friendly, not scary. Match the attached reference figure exactly in medium and palette: tactile gouache and coloured-pencil storybook painting, pearl ivory, coral peach, warm brass gold and touches of teal. No text, no lettering, no logos, no watermark, no border.",
+   "references": [
+    "fold-crab.png"
+   ],
+   "subjects": {
+    "four-players": [
+     "auction-hall-boss"
+    ],
+    "original-party": [
+     "auction-hall-boss"
+    ],
+    "without-toren": [
+     "auction-hall-boss"
+    ],
+    "without-leya": [
+     "auction-hall-boss"
+    ],
+    "without-amalia": [
+     "auction-hall-boss"
+    ]
+   },
+   "file": "encounter-actor-10--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp"
   },
   {
    "file": "world-map.webp",

@@ -104,10 +104,7 @@ test('one press tells the DM alone: not the other player, not the table’s scre
   await expect(card).toHaveCount(1, LIVE);
   await expect(card).toContainText(`${ELOWEN} asks for a pause. Only you see this.`);
   await expectAccessible(dm, 'the DM’s screen with a request for a pause');
-  // It is not table talk: the DM's chat holds no message of it.
-  await openSheet(dm, 'Chat');
-  await expect(dm.locator('#sheet-chat')).not.toContainText('pause');
-  await dm.keyboard.press('Escape');
+  await expect(dm.locator('#dock-chat, #sheet-chat')).toHaveCount(0);
   // Brann's screen keeps its own button and says nothing; the TV says nothing.
   await expect(brann.locator('.pause-asked')).toHaveCount(0);
   await expect(brann.locator('.pause-card')).toHaveCount(0);

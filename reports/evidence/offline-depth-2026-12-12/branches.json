@@ -1,0 +1,28 @@
+[
+  {
+    "name": "chromium",
+    "count": 27,
+    "targets": 156,
+    "invitations": 36,
+    "usedSlots": 6,
+    "isolatedSlots": 6,
+    "linkedSlot": 6,
+    "playerGetsBookTitle": false,
+    "changeWhileLinkedBlocked": true,
+    "olderMasterCopyClearsRoute": true,
+    "errors": []
+  },
+  {
+    "name": "webkit",
+    "count": 27,
+    "targets": 156,
+    "invitations": 36,
+    "usedSlots": 6,
+    "isolatedSlots": 6,
+    "linkedSlot": 6,
+    "playerGetsBookTitle": false,
+    "changeWhileLinkedBlocked": true,
+    "olderMasterCopyClearsRoute": true,
+    "errors": []
+  }
+]

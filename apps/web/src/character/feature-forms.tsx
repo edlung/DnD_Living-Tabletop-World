@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { CharacterSheet, EntityRef, ResourceView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -72,6 +73,7 @@ export function LayOnHands({
             setPoints('');
           }}
         >
+          <PlayerActionGlyph name="hit-points" />
           {t('Heal')}
         </button>
         <button
@@ -81,6 +83,7 @@ export function LayOnHands({
             use('lay-on-hands', { targetId, option: 'cure-poison' });
           }}
         >
+          <PlayerActionGlyph name="blessing" />
           {t('End Poisoned (5 points)')}
         </button>
       </div>
@@ -125,6 +128,7 @@ export function Inspire({
             use('bardic-inspiration', { targetId });
           }}
         >
+          <PlayerActionGlyph name="blessing" />
           {t('Inspire')}
         </button>
       </div>
@@ -176,6 +180,7 @@ export function FontOfMagic({
             use('sorcery-points', { option: 'create-slot', slots: [Number(make)] });
           }}
         >
+          <PlayerActionGlyph name="cast" />
           {t('Make the slot')}
         </button>
       </div>
@@ -203,6 +208,7 @@ export function FontOfMagic({
             use('sorcery-points', { option: 'convert-slot', slots: [Number(turn)] });
           }}
         >
+          <PlayerActionGlyph name="replace" />
           {t('Turn it into points')}
         </button>
       </div>
@@ -261,6 +267,7 @@ export function ArcaneRecovery({
             setChosen([]);
           }}
         >
+          <PlayerActionGlyph name="refresh" />
           {t('Recover the slots')}
         </button>
       </div>

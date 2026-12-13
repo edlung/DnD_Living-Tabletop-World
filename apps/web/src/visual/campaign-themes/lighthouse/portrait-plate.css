@@ -1,0 +1,259 @@
+@media screen {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+    & .hero-dialog {
+      border: 5px solid #294648;
+      border-radius: 8px;
+      box-shadow:
+        0 0 0 1px #b19768,
+        0 3px #d1bd99,
+        0 6px #73614c,
+        0 18px 58px #080f17bd;
+    }
+    & .hero-frame .hero-card {
+      --text: #f8efd9;
+      --text-muted: #e1d6bd;
+      position: relative;
+      color: var(--text);
+      border-color: #9d8557;
+      background:
+        radial-gradient(ellipse at 50% 13%, #345b58, transparent 58%),
+        linear-gradient(105deg, #102b30, #203e40 82%, #12292c);
+    }
+    & .hero-portrait {
+      position: relative;
+      align-self: center;
+      padding: 5px;
+      border: 1px solid #d4b57a;
+      border-radius: 50% 50% 3px 3px / 35% 35% 3px 3px;
+      box-shadow:
+        0 0 0 3px #183134,
+        0 0 0 4px #9f865b;
+      background: #1c3638;
+    }
+    & .hero-portrait .medallion {
+      display: block;
+      width: clamp(148px, 16vw, 205px);
+      height: clamp(190px, 22vw, 267px);
+    }
+    & .hero-portrait .medallion-face {
+      inset: 0;
+      border-radius: 50% 50% 2px 2px / 34% 34% 2px 2px;
+      background: #162c30;
+      box-shadow: inset 0 0 0 1px #b09a6b;
+    }
+    & .hero-portrait .medallion-ring {
+      display: none;
+    }
+    & .hero-portrait .medallion-portrait {
+      object-fit: cover;
+      object-position: center top;
+    }
+    & .hero-level {
+      right: -8px;
+      bottom: -7px;
+      color: #fceccd;
+      border-color: #c6aa72;
+    }
+    & .hero-name {
+      color: #fff2d4;
+      font-size: clamp(2.2rem, 3.4vw, 3.4rem);
+      line-height: 1.02;
+    }
+    & .hero-classes {
+      font-style: italic;
+      font-size: 1.08rem;
+    }
+    & .hero-card .hero-vital {
+      padding: 10px 4px;
+      border: 0;
+      border-top: 1px solid #8d866c;
+      border-radius: 0;
+      background: none;
+    }
+    & .hero-hp {
+      border-top: 3px double #96896a;
+      padding-top: 10px;
+    }
+    & .hero-main {
+      background: var(--leaf);
+      color: #293934;
+    }
+    & .hero-main .hero-tabs {
+      gap: 4px;
+      background: var(--cloth);
+    }
+    & .hero-panel {
+      background: var(--leaf);
+    }
+    & .hero-ability-page {
+      container: ability-page / inline-size;
+    }
+    & .hero-ability-page h3 {
+      margin: 0 0 12px;
+      font-size: clamp(1.35rem, 3cqi, 2rem);
+      color: #29463d;
+    }
+    & .hero-seals {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin: 0;
+    }
+    & .hero-seals label {
+      position: relative;
+      display: grid;
+      grid-template: auto auto / auto 1fr;
+      align-items: center;
+      align-content: center;
+      gap: 3px 8px;
+      min-height: 71px;
+      padding: 9px clamp(8px, 1.3cqi, 16px);
+      border: 1px solid #b9a77e;
+      border-radius: 2px 2px 8px 8px;
+      color: #494636;
+      background: #faf3e0;
+      cursor: pointer;
+    }
+    & .hero-seals label:has(:checked) {
+      color: #fff0cb;
+      border-color: #796b46;
+      background: linear-gradient(120deg, #274e4a, #1b3839);
+      box-shadow: inset 0 -3px #ba9d61;
+    }
+    & .hero-seals label:has(:focus-visible) {
+      outline: 3px solid #266659;
+      outline-offset: 2px;
+    }
+    & .hero-seals input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+    }
+    & .hero-seals .glyph {
+      grid-area: 1 / 1 / 3 / 2;
+      color: #967549;
+      width: clamp(18px, 3cqi, 25px);
+      height: auto;
+      aspect-ratio: 1;
+    }
+    & .hero-seals :checked + .glyph {
+      color: #e5c98e;
+    }
+    & .hero-seals label > span:not(.glyph) {
+      font: 650 clamp(0.9rem, 2.5cqi, 1.15rem)/1.16 var(--font-display);
+    }
+    & .hero-seals strong {
+      font: 650 1.65rem/1 var(--font-display);
+    }
+    & .hero-ability-reading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding-block: 14px;
+      margin: 12px 0 16px;
+      border-block: 3px double #aa9873;
+    }
+    & .ability-script h4 {
+      font: 650 1.55rem/1.05 var(--font-display);
+      color: #25453e;
+      margin: 0 0 4px;
+    }
+    & .ability-script p {
+      margin: 0;
+      color: #584c3b;
+    }
+    & .ability-throws {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    & .ability-throws button {
+      min-height: 44px;
+      padding-inline: 12px;
+    }
+    & .ability-throws button:first-child {
+      color: #fff3d6;
+      background: #244a45;
+      border-color: #244a45;
+    }
+    @container ability-page (max-width: 27rem) {
+      & .hero-seals {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (hover: hover) {
+      & .hero-seals label:not(:has(:checked)):hover {
+        background: #ede0be;
+      }
+    }
+    & .ability-throws button:first-child .glyph {
+      color: #f3d699;
+    }
+    & .hero-panel h3 {
+      font-family: var(--font-display);
+    }
+  }
+}
+@media screen and (min-width: 900px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+    & .hero-frame {
+      grid-template-columns: minmax(265px, 31%) minmax(0, 1fr);
+    }
+    & .hero-card {
+      padding: 32px clamp(20px, 2.5vw, 36px);
+      gap: 19px;
+    }
+    & .hero-panel {
+      padding: clamp(18px, 2.5vw, 36px);
+    }
+  }
+}
+@media screen and (max-width: 899px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+    & .hero-portrait {
+      grid-row: 1;
+      padding: 3px;
+    }
+    & .hero-portrait .medallion {
+      width: clamp(62px, 15vw, 96px);
+      height: clamp(77px, 18vw, 117px);
+    }
+    & .hero-frame .hero-card {
+      gap: 12px 16px;
+      padding: 18px;
+    }
+    & .hero-name {
+      font-size: clamp(1.7rem, 6.3vw, 2.5rem);
+    }
+    & .hero-card .hero-vital {
+      padding: 5px 0;
+    }
+    & .hero-classes {
+      font-size: 1rem;
+    }
+    & .hero-hp {
+      grid-column: 1/-1;
+    }
+    & .hero-level {
+      min-width: 25px;
+      height: 25px;
+      right: -6px;
+      bottom: -5px;
+      padding: 0 3px;
+      font-size: 1rem;
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @media (hover: hover) {
+    [data-campaign-theme='lighthouse'] .hero-portrait {
+      transition: transform 240ms ease-out;
+    }
+    [data-campaign-theme='lighthouse'] .hero-portrait:hover {
+      transform: perspective(680px) rotateY(-3deg) rotateX(1deg);
+    }
+  }
+}

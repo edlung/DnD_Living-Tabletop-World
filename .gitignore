@@ -5,6 +5,10 @@ node_modules/
 # Build output
 dist/
 build/
+apps/web/build-server/
+output/playtest-*/
+output/playtest-*.zip
+docs/design/offline-table/.packing-*/
 coverage/
 *.tsbuildinfo
 playwright-report/

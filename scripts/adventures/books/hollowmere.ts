@@ -13,14 +13,14 @@ import { readSeed } from './seed.ts';
  * The Bells of Hollowmere as a book (docs/adr/0074-dm-book.md §2.8): the eight spreads of the
  * concept in `docs/design/dm-book/story.js`, as written there, put under the adventure's four
  * chapters. The chapters' titles, decisions and consequences are the table of
- * `docs/BUILTIN_ADVENTURES_DM_RU.md`; each chapter's words to read aloud and its ending are in
+ * `docs/BUILTIN_ADVENTURES_DM_RU.md`; each chapter's role prompts, opening and ending are in
  * `hollowmere-chapters.json` (docs/CAMPAIGN_TEXT_STANDARD.md). The tables below only say which
  * seed ID a spread's short name means; no sentence is written here.
  */
 const ROOT = new URL('../../../', import.meta.url);
 const CHAPTER_TEXT = JSON.parse(
   readFileSync(new URL('hollowmere-chapters.json', import.meta.url), 'utf8'),
-) as readonly { readAloud: string; ending: string }[];
+) as readonly { readAloud: string; spotlight: string[]; ending: string }[];
 const PLACE: Readonly<Record<string, string>> = {
   gate: 'north-gate',
   ford: 'willow-ford',
@@ -121,7 +121,7 @@ export function hollowmereBook(): CampaignBook {
       clues: mapped(CLUE),
       handouts: [],
       encounters: mapped(ENCOUNTER),
-      spotlight: [],
+      spotlight: CHAPTER_TEXT[index]?.spotlight ?? [],
       reward: [],
       ending: CHAPTER_TEXT[index]?.ending ?? '',
       consequences: [],

@@ -10,7 +10,7 @@ import {
   type SubmitEvent,
 } from 'react';
 
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 import { claimSeat, readAccount } from './account-flow.ts';
 import {
@@ -218,6 +218,7 @@ function ClaimDialog({
             {busy ? t('Saving…') : t('Save my seat')}
           </button>
           <button type="button" disabled={busy} onClick={onClose}>
+            <PlayerActionGlyph name="time" />
             {t('Not now')}
           </button>
         </div>

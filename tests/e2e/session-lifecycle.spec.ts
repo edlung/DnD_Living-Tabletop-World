@@ -58,7 +58,9 @@ test('narrow viewport supports keyboard entry, selection, and disclosure', async
   await page.getByLabel('Campaign', { exact: true }).fill('ravenford');
   await page.getByRole('button', { name: 'Enter world', exact: true }).focus();
   await page.keyboard.press('Enter');
-  const character = page.getByRole('button', { name: 'Elowen Starwhisper', exact: true });
+  const character = page
+    .getByRole('list', { name: 'Visible world objects' })
+    .getByRole('button', { name: 'Elowen Starwhisper', exact: true });
   await expect(character).toBeVisible();
   await character.focus();
   await page.keyboard.press('Enter');

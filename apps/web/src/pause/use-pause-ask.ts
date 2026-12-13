@@ -1,8 +1,11 @@
-import type { PauseAsksResponse } from '@ltw/contracts';
+import type { LobbyResponse, PauseAsksResponse } from '@ltw/contracts';
 import { useCallback, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
+
+export const awaitingResume = (lobby: LobbyResponse | null) =>
+  lobby !== null && lobby.session !== null && lobby.paused && !lobby.away;
 
 /**
  * A player's own request for a pause (docs/adr/0073-table-ideas.md §2), as their screen reads it:

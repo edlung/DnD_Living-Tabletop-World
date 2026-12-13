@@ -13,7 +13,10 @@ test('full authorized character sheet remains reachable from the selected charac
   page,
 }) => {
   await playerScene(page);
-  await page.getByRole('button', { name: 'Elowen Starwhisper', exact: true }).click();
+  await page
+    .getByRole('list', { name: 'Visible world objects' })
+    .getByRole('button', { name: 'Elowen Starwhisper', exact: true })
+    .click();
   await page.getByRole('button', { name: 'Full character sheet', exact: true }).click();
   const dialog = page.getByRole('dialog', { name: 'Character: Elowen Starwhisper' });
   await expect(dialog).toBeVisible();
@@ -57,7 +60,10 @@ test('late detail response cannot replace the newer selection', async ({ page })
   await expect(
     page.getByRole('complementary', { name: 'Entity details' }).getByRole('status'),
   ).toBeVisible();
-  await page.getByRole('button', { name: 'Elowen Starwhisper', exact: true }).click();
+  await page
+    .getByRole('list', { name: 'Visible world objects' })
+    .getByRole('button', { name: 'Elowen Starwhisper', exact: true })
+    .click();
   const details = page.getByRole('complementary', { name: 'Entity details' });
   await expect(details).toContainText('Elowen Starwhisper');
   await expect(

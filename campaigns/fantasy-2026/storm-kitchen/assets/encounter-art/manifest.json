@@ -1,0 +1,489 @@
+{
+  "sheets": {
+    "storm-kitchen": {
+      "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Кухня на краю грозы\". LANDSCAPE. It is mandatory that it be exactly 5 columns by 3 rows with exactly 15 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nImaginative, original humorous folklore fantasy. Playful craft details in amber, russet, cobalt, emerald and cream. Family friendly.\nTOP ROW: 5 different individuals of type «Бумажный щёлкун». Складчатое сказочное существо размером с чашку, похожее на ожившую бумажную застёжку.\nMIDDLE ROW: 5 different individuals of type «Облачный складкоед». Пушистый завиток из несъедобной для людей облачной тени с двумя весёлыми углублениями вместо глаз.\nBOTTOM ROW: 5 different individuals of type «Узел порыва». Небольшой воздушный завиток с видимой лентой в центре.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design; much older and angular. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "shelf-clickers-foe-1"
+        ],
+        "4-players": [
+          "shelf-clickers-foe-1"
+        ],
+        "5-players": [
+          "shelf-clickers-foe-1"
+        ],
+        "6-players": [
+          "shelf-clickers-foe-1"
+        ],
+        "7-players": [
+          "shelf-clickers-foe-1"
+        ],
+        "8-players": [
+          "shelf-clickers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-37a2046be1.webp",
+        "figure": "foe-37a2046be1--figure.webp"
+      }
+    },
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "shelf-clickers-foe-2"
+        ],
+        "4-players": [
+          "shelf-clickers-foe-2"
+        ],
+        "5-players": [
+          "shelf-clickers-foe-2"
+        ],
+        "6-players": [
+          "shelf-clickers-foe-2"
+        ],
+        "7-players": [
+          "shelf-clickers-foe-2"
+        ],
+        "8-players": [
+          "shelf-clickers-foe-2"
+        ]
+      },
+      "sha256": "f8f709c019283c0cc7207635562521fd8ec163193baa827a4f030c64e4c179f7",
+      "cell": 1,
+      "rect": {
+        "left": 27,
+        "top": 7,
+        "width": 256,
+        "height": 307
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "shelf-clickers-foe-3"
+        ],
+        "5-players": [
+          "shelf-clickers-foe-3"
+        ],
+        "6-players": [
+          "shelf-clickers-foe-3"
+        ],
+        "7-players": [
+          "shelf-clickers-foe-3"
+        ],
+        "8-players": [
+          "shelf-clickers-foe-3"
+        ]
+      },
+      "sha256": "872c3311a56bd694b5a43c350ae0d21e29ccd66e448b86f6c1164d2c893088bf",
+      "cell": 2,
+      "rect": {
+        "left": 353,
+        "top": 32,
+        "width": 259,
+        "height": 282
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "shelf-clickers-foe-4"
+        ],
+        "7-players": [
+          "shelf-clickers-foe-4"
+        ],
+        "8-players": [
+          "shelf-clickers-foe-4"
+        ]
+      },
+      "sha256": "f5a476c56481b7c2f380e3f52f3681fd247c48582481aa732758e6777a5ba125",
+      "cell": 3,
+      "rect": {
+        "left": 660,
+        "top": 87,
+        "width": 282,
+        "height": 226
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "shelf-clickers-foe-5"
+        ],
+        "8-players": [
+          "shelf-clickers-foe-5"
+        ]
+      },
+      "sha256": "d2a234b0a4c2bee66a38ca5333d1f9f2e9ca859e07eeaf96dbf61a9329d6bc13",
+      "cell": 4,
+      "rect": {
+        "left": 1003,
+        "top": 8,
+        "width": 240,
+        "height": 306
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Бумажный щёлкун",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "shelf-clickers-foe-6"
+        ]
+      },
+      "sha256": "2c87e87d60333bdf1141eb25de23ffe16a26c9c783557cbb0a7987c8fd651990",
+      "cell": 5,
+      "rect": {
+        "left": 1313,
+        "top": 14,
+        "width": 270,
+        "height": 299
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "fold-nibblers-foe-1"
+        ],
+        "4-players": [
+          "fold-nibblers-foe-1"
+        ],
+        "5-players": [
+          "fold-nibblers-foe-1"
+        ],
+        "6-players": [
+          "fold-nibblers-foe-1"
+        ],
+        "7-players": [
+          "fold-nibblers-foe-1"
+        ],
+        "8-players": [
+          "fold-nibblers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-bef621021e.webp",
+        "figure": "foe-bef621021e--figure.webp"
+      }
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "fold-nibblers-foe-2"
+        ],
+        "4-players": [
+          "fold-nibblers-foe-2"
+        ],
+        "5-players": [
+          "fold-nibblers-foe-2"
+        ],
+        "6-players": [
+          "fold-nibblers-foe-2"
+        ],
+        "7-players": [
+          "fold-nibblers-foe-2"
+        ],
+        "8-players": [
+          "fold-nibblers-foe-2"
+        ]
+      },
+      "sha256": "478bcf294d625e9785f66a64caa32d006aecc5c26bde7b54eed117d8f07ba87b",
+      "cell": 6,
+      "rect": {
+        "left": 19,
+        "top": 328,
+        "width": 237,
+        "height": 303
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "fold-nibblers-foe-3"
+        ],
+        "5-players": [
+          "fold-nibblers-foe-3"
+        ],
+        "6-players": [
+          "fold-nibblers-foe-3"
+        ],
+        "7-players": [
+          "fold-nibblers-foe-3"
+        ],
+        "8-players": [
+          "fold-nibblers-foe-3"
+        ]
+      },
+      "sha256": "2db2a964708adc8702b960457098d2ae7ae99c9e08fda6156ebe743885424db4",
+      "cell": 7,
+      "rect": {
+        "left": 322,
+        "top": 345,
+        "width": 305,
+        "height": 280
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "fold-nibblers-foe-4"
+        ],
+        "7-players": [
+          "fold-nibblers-foe-4"
+        ],
+        "8-players": [
+          "fold-nibblers-foe-4"
+        ]
+      },
+      "sha256": "b9e42a2ebbb3dacc39efc20b2391c7e16ec83501b7209ab0c4ae6dbb1142744f",
+      "cell": 8,
+      "rect": {
+        "left": 657,
+        "top": 400,
+        "width": 296,
+        "height": 215
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "fold-nibblers-foe-5"
+        ],
+        "8-players": [
+          "fold-nibblers-foe-5"
+        ]
+      },
+      "sha256": "97af8bda669d6df0afbf8500ec661ac493df2c330ce0e5f3e2f79b6c4a849a5d",
+      "cell": 9,
+      "rect": {
+        "left": 991,
+        "top": 336,
+        "width": 267,
+        "height": 290
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Облачный складкоед",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "fold-nibblers-foe-6"
+        ]
+      },
+      "sha256": "d8a58dfd3ced402f0b5a0f652b457f70633eaba474c571b2e322c7d23cc89844",
+      "cell": 10,
+      "rect": {
+        "left": 1314,
+        "top": 336,
+        "width": 265,
+        "height": 288
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "gust-knots-foe-1"
+        ],
+        "4-players": [
+          "gust-knots-foe-1"
+        ],
+        "5-players": [
+          "gust-knots-foe-1"
+        ],
+        "6-players": [
+          "gust-knots-foe-1"
+        ],
+        "7-players": [
+          "gust-knots-foe-1"
+        ],
+        "8-players": [
+          "gust-knots-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-b0f02425da.webp",
+        "figure": "foe-b0f02425da--figure.webp"
+      }
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "gust-knots-foe-2"
+        ],
+        "4-players": [
+          "gust-knots-foe-2"
+        ],
+        "5-players": [
+          "gust-knots-foe-2"
+        ],
+        "6-players": [
+          "gust-knots-foe-2"
+        ],
+        "7-players": [
+          "gust-knots-foe-2"
+        ],
+        "8-players": [
+          "gust-knots-foe-2"
+        ]
+      },
+      "sha256": "258e238dcbc2e62eb59a8cf44931b0d2d683be78e2b115d41d3e7ae4cd4eb17b",
+      "cell": 11,
+      "rect": {
+        "left": 17,
+        "top": 649,
+        "width": 261,
+        "height": 305
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "gust-knots-foe-3"
+        ],
+        "5-players": [
+          "gust-knots-foe-3"
+        ],
+        "6-players": [
+          "gust-knots-foe-3"
+        ],
+        "7-players": [
+          "gust-knots-foe-3"
+        ],
+        "8-players": [
+          "gust-knots-foe-3"
+        ]
+      },
+      "sha256": "a49775e12632d522a2b9f2e4055a8877764bf9084e63db12b0ae552b3c4a1a84",
+      "cell": 12,
+      "rect": {
+        "left": 311,
+        "top": 681,
+        "width": 316,
+        "height": 261
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-15.webp"
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "gust-knots-foe-4"
+        ],
+        "7-players": [
+          "gust-knots-foe-4"
+        ],
+        "8-players": [
+          "gust-knots-foe-4"
+        ]
+      },
+      "sha256": "ef61607d0ad424c751860572add9c80e17c968ee308860c101ff632e029cc362",
+      "cell": 13,
+      "rect": {
+        "left": 652,
+        "top": 710,
+        "width": 307,
+        "height": 238
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-16.webp"
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "gust-knots-foe-5"
+        ],
+        "8-players": [
+          "gust-knots-foe-5"
+        ]
+      },
+      "sha256": "b5bdf2d7a602dc645c776b87f65ee830c4e32e196ed794ed0ce821f2f890d2ce",
+      "cell": 14,
+      "rect": {
+        "left": 982,
+        "top": 650,
+        "width": 283,
+        "height": 303
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-17.webp"
+    },
+    {
+      "role": "Узел порыва",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "gust-knots-foe-6"
+        ]
+      },
+      "sha256": "31383f27f48ca4ef91b8e9d10f20fe2a2a08057b2e7b6467aa883f846a3c6a71",
+      "cell": 15,
+      "rect": {
+        "left": 1286,
+        "top": 651,
+        "width": 306,
+        "height": 303
+      },
+      "sheet": "storm-kitchen",
+      "file": "actor-18.webp"
+    }
+  ]
+}

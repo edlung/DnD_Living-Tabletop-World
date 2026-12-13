@@ -1,0 +1,435 @@
+{
+  "title": "Сад украденной зимы",
+  "sheets": {
+    "story-winter-orchard-1": {
+      "originalSha256": "c4851d037ec6b739c66d1bc5fb66f85340f184cfee38bb8ff1bcce2448a58c1f",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Сад украденной зимы. Тихая Чаша — небольшая долина с открытыми дорогами, действующими домами и обычной сменой времён года. Зимние груши были местным чудом: на морозе они наливались тёплым соком. Теперь больные ищут… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом Фонарей · В Доме Фонарей пахнет чистой шерстью, воском и свежим хлебом: Нема принесла корзинку утренней… | Стул на уровне глаз | Миски меняют места | Закрыть прилавок, открыть дверь\nRow 2, from left to right: Wide view. Зимний сад · Сад Ивара начинается сразу за последним домом Крапивного Рынка: плетень, калитка на ремённых петлях… | Ряды, которые не отвечают вместе | Ошибка не делает человека владельцем | Карта трёх обещаний\nRow 3, from left to right: Wide view. Зеркальный разрез · Тропа спускается в Зеркальный разрез по вырубленным в склоне ступеням. Здесь тише, чем наверху:… | Оборот жетона | Полки несвоевременных отражений | Показ без подопытного\nRow 4, from left to right: Wide view. Моховой колодец · Каменная лестница уходит вниз по стене широкой сухой цистерны, и с каждым шагом становится теплее.… | Не образец для всех | Веточка выбирает пустое стекло | Неделя, которая помещается в дороге\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-winter-orchard-5": {
+      "originalSha256": "56c4f34be31aee18f47a65835a6a4b4bbf7f4c06ce015b2bfa4c778ddae420a2",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Сад украденной зимы. Тихая Чаша — небольшая долина с открытыми дорогами, действующими домами и обычной сменой времён года. Зимние груши были местным чудом: на морозе они наливались тёплым соком. Теперь больные ищут… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Шёлковый чердак · Шёлковый чердак занимает весь верх пустого зернохранилища. Внизу, под полом, гулко и пусто, а… | Пустое не означает ненужное | Девяносто — не навсегда | Карта без назначенного голоса\nRow 2, from left to right: Wide view. Дом Фонарей · Дом Фонарей за эти дни изменился. Вдоль стен стало больше стульев, на доске у входа теснятся… | Крышки без названий | Строка, которую сочли лишней | Обещание размером с коробку\nRow 3, from left to right: Wide view. Белая палата · Белая палата стоит на краю посёлка, в бывшем гостевом доме, и снаружи похожа на обычный постоялый… | Три стула, три разных завтра | Очередь не измеряет ценность | Чужая подпись не становится именем\nRow 4, from left to right: Wide view. Белая палата · Белый рассвет приходит в Тихую Чашу со стороны сада. Зрелые груши на склоне светятся так, что снег… | Белый свет и открытый проход | Не один правильный облик | То, ради чего нужен завтрашний день\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-unfamiliar-hunger",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "087c8e8e174f3c912b87e685550724a1150c9deaa6f9e934be2d47d98ebf7d4c",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-unfamiliar-hunger",
+      "page": "first-unfamiliar-hunger-scene-1",
+      "file": "01-01.webp",
+      "sha256": "11f1f7b7db5b464386818b993ec65b48a842a5bf0e34f960608b7d1117434015",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-unfamiliar-hunger",
+      "page": "first-unfamiliar-hunger-scene-2",
+      "file": "01-02.webp",
+      "sha256": "52088fc4348d1022b841324ce7c224e791f66082dc529a70346a0ee125eb2721",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-unfamiliar-hunger",
+      "page": "first-unfamiliar-hunger-scene-3",
+      "file": "01-03.webp",
+      "sha256": "010e29a4c42002d9cd1a9451f4189bfcfaf0432c8eac2205bc6ce147a9738f95",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-independent-roots",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "163c3ab00decaedbfa02f8ed34c69b5b8a99dde41ba33e25b51d288361516e42",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 240
+      }
+    },
+    {
+      "chapter": "three-independent-roots",
+      "page": "three-independent-roots-scene-1",
+      "file": "02-01.webp",
+      "sha256": "27eef3a438a1b0889808db0ef2908181a5b83549e4c0ed8715c7db1ae101fca5",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 240
+      }
+    },
+    {
+      "chapter": "three-independent-roots",
+      "page": "three-independent-roots-scene-2",
+      "file": "02-02.webp",
+      "sha256": "6c4b75a5bcb7501d47dec5462b0ad29ff2a15027b682e335af9f64e77c09b87c",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 240
+      }
+    },
+    {
+      "chapter": "three-independent-roots",
+      "page": "three-independent-roots-scene-3",
+      "file": "02-03.webp",
+      "sha256": "e35efcd3fa9567769bdcd78e0f47533972c7501d15f3152d71bdeccb6cc5b39e",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 240
+      }
+    },
+    {
+      "chapter": "silver-without-sweetness",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "98c3b38598616b86497846460828d4dc68a77028a6a148e1c43cbaedca033105",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 7,
+        "top": 517,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "silver-without-sweetness",
+      "page": "silver-without-sweetness-scene-1",
+      "file": "03-01.webp",
+      "sha256": "ad81debf20017bc716d1c8361e7a864bde578eb9bc71ebb7583d630b25577c0a",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 391,
+        "top": 517,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "silver-without-sweetness",
+      "page": "silver-without-sweetness-scene-2",
+      "file": "03-02.webp",
+      "sha256": "e9449281936a220a5ee4ebe4ff3444ea59e6160e397ac2230bdd0e6810b2ee59",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 775,
+        "top": 517,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "silver-without-sweetness",
+      "page": "silver-without-sweetness-scene-3",
+      "file": "03-03.webp",
+      "sha256": "4f602801aebc58da2a619b7ec3d5294beb8bb77b38ada382d2e04f20092e0590",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 1159,
+        "top": 517,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "lantern-for-another-self",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "cc8fd0a8975f0148c12f9f1e8f3af84a7d30029440803a4f67fa6ea98d5ef30d",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "lantern-for-another-self",
+      "page": "lantern-for-another-self-scene-1",
+      "file": "04-01.webp",
+      "sha256": "3e9486c1c142166e0f3d5060f445a029d2dcb4c0a002ecaa82cde585cc294304",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "lantern-for-another-self",
+      "page": "lantern-for-another-self-scene-2",
+      "file": "04-02.webp",
+      "sha256": "e41ee418facf05b97d4d2aefa2934ea14988760cb69a2a01581f4cfd0eeb5880",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "lantern-for-another-self",
+      "page": "lantern-for-another-self-scene-3",
+      "file": "04-03.webp",
+      "sha256": "d0c60d4d547519e62ba261f29cebc76c2973dd9f8f70ccf1f9ab9b14bdd5e2c6",
+      "sheet": "story-winter-orchard-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "voice-beneath-the-snow",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "26add6e81e3da93a894576a656537eda1a196691b15de75551b6d70f74888a4c",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "voice-beneath-the-snow",
+      "page": "voice-beneath-the-snow-scene-1",
+      "file": "05-01.webp",
+      "sha256": "a950b395cf6e11a20c7a69856ad977a3ece87a690990ac82eeb2a8bfdc0db519",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "voice-beneath-the-snow",
+      "page": "voice-beneath-the-snow-scene-2",
+      "file": "05-02.webp",
+      "sha256": "d4264b741fc9e827192b241da3ee802e80c3c8ce4a1fd6fd3a60e1370d5f441d",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "voice-beneath-the-snow",
+      "page": "voice-beneath-the-snow-scene-3",
+      "file": "05-03.webp",
+      "sha256": "d75b1dcbff2bc1b4210b0022efbde46a7f52e06381adf6adfc0a55cef5adbfa7",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "mercy-with-missing-lines",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "dc7c756d38aea24a396fb65377bfa00a55db92fc11b40c679d0403b6bae28431",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "mercy-with-missing-lines",
+      "page": "mercy-with-missing-lines-scene-1",
+      "file": "06-01.webp",
+      "sha256": "e57ffa33f91d743db5e7cdb765cd71ff9a166d73cbe6d9c939396691dabe6397",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "mercy-with-missing-lines",
+      "page": "mercy-with-missing-lines-scene-2",
+      "file": "06-02.webp",
+      "sha256": "3dfe7ea8d302c02d40dcf3bad9875ef49e5bc72eb7e6092b4feb9c9929395975",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "mercy-with-missing-lines",
+      "page": "mercy-with-missing-lines-scene-3",
+      "file": "06-03.webp",
+      "sha256": "fe7f3bff8cbdd85a1c8aa787d44e1f3e3f4909a762f2600b1e0e4811360493f3",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "each-by-their-own-name",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "f18866383767d2dd00124e24e0f16b2b5b3f14401373da1e45622c66704bb90c",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "each-by-their-own-name",
+      "page": "each-by-their-own-name-scene-1",
+      "file": "07-01.webp",
+      "sha256": "467b124654050aa36d45dd4a1656524e56280cd8272b437b4e0ddf48c237237e",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "each-by-their-own-name",
+      "page": "each-by-their-own-name-scene-2",
+      "file": "07-02.webp",
+      "sha256": "478a0cada4cc50117d994b68a82c0a34539417ea2196051cf8b5d8f30f5f66d5",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "each-by-their-own-name",
+      "page": "each-by-their-own-name-scene-3",
+      "file": "07-03.webp",
+      "sha256": "575d2cb6bdcc8d6eb1e4c1d023f4b8b0ff563329c46ef3e54741ff2656a0b322",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "after-the-white-dawn",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "155fcd9b8ab498a0d84ad8621990808935455739877c2e57861b8c0a10cf0fbb",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-white-dawn",
+      "page": "after-the-white-dawn-scene-1",
+      "file": "08-01.webp",
+      "sha256": "ce3c160fc8f29c741e04e778a707afb08950b140085bf4e9503a3c166c6cbb89",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-white-dawn",
+      "page": "after-the-white-dawn-scene-2",
+      "file": "08-02.webp",
+      "sha256": "845e4cb33cc97ffa5c019b32db40b19673c1a48a72faa22be41a14c9860d9d99",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-white-dawn",
+      "page": "after-the-white-dawn-scene-3",
+      "file": "08-03.webp",
+      "sha256": "63d40999394209ae2b763ff7c0a65392db2e4dca205c9a195ffd3eb7571c7c8a",
+      "sheet": "story-winter-orchard-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

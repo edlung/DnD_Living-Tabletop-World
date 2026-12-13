@@ -54,7 +54,7 @@ test('a player’s star is the table’s, a wish is the DM’s alone', async ({ 
       name: 'Ask everyone for stars and wishes on the table’s screens',
       exact: true,
     }),
-  ).toBeChecked();
+  ).toHaveCount(0);
   await sheet
     .getByRole('checkbox', { name: 'Write a chapter about this session', exact: true })
     .uncheck();

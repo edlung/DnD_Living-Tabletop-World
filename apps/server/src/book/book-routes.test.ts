@@ -64,6 +64,24 @@ describe('the DM’s book', () => {
     ).toBeNull();
   });
 
+  it('shows private chapter and scene illustrations only for this DM’s open book', async () => {
+    const { app } = await russian();
+    const endpoint = BOOK + '/illustration/';
+    const leaf = endpoint + 'ravenford-site';
+    for (const token of [TOKENS.player, TOKENS.outsider])
+      expect((await get(app, leaf, token)).statusCode).toBe(404);
+    for (const invalid of ['other-book', 'manifest.json', '01-01.webp'])
+      expect((await get(app, endpoint + invalid, TOKENS.dm)).statusCode).toBe(404);
+    const chapter = await get(app, endpoint + 'ravenford-1', TOKENS.dm);
+    const page = await get(app, leaf, TOKENS.dm);
+    expect(page.headers['cache-control']).toContain('no-store');
+    for (const response of [chapter, page]) {
+      expect(response.statusCode).toBe(200);
+      expect(response.json<{ image: string }>().image).toMatch(/^data:image\/webp;base64,UklGR/);
+    }
+    expect(chapter.body).not.toEqual(page.body);
+  });
+
   it('keeps the DM’s place and drops what the book does not have', async () => {
     const { app, engine } = await russian();
     const before = (await engine.load('ravenford'))?.history.length;

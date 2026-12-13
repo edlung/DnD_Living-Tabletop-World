@@ -162,11 +162,6 @@ export async function closeEvening(
     return stop('end');
   }
 
-  // The prompt for stars and wishes, then each star as it comes: best effort, the DM's Session
-  // sheet shows them again. Screens the DM unpairs next show nothing of it.
-  if (plan.stars && !plan.unpair) {
-    await api.post('display/cast', { cast: { kind: 'stars' } }, wait()).catch(() => undefined);
-  }
   let unpaired = false;
   if (plan.unpair) {
     unpaired = await api.post('displays/revoke', {}, wait()).then(

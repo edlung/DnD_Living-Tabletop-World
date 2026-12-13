@@ -2,6 +2,10 @@
 node_modules/
 dist/
 build/
+apps/web/build-server/
+# Local captures contain full historical copies and generated reports.
+output/playtest-*/
+docs/design/offline-table/.packing-*/
 coverage/
 playwright-report/
 test-results/

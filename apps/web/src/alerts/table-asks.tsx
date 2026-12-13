@@ -16,7 +16,7 @@ import { TroubleNotice } from '../report/screen-troubles.tsx';
 import { RestBanner } from '../rest/sheet-rest.tsx';
 import { nativeHaptic } from '../native/signals.ts';
 import { LobbyBanner } from '../session/lobby-banner.tsx';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { FIGHT_QUIET_ID } from '../world/fight-quiet.ts';
 import { useScreenAwake, useTitleCount } from './screen.ts';
 import { useSlotRoom } from './slot-room.ts';
@@ -33,6 +33,8 @@ import { newWaits, waitsOf, type Wait } from './waits.ts';
  * phone that slept comes back to it.
  */
 export function TableAsks({
+  promptsOnPage = null,
+  tuckMeeting = false,
   meetingSlot,
   api,
   isDm,
@@ -48,6 +50,8 @@ export function TableAsks({
   onReadHandout,
   beside,
 }: {
+  readonly promptsOnPage?: 'book' | 'dice' | null;
+  readonly tuckMeeting?: boolean;
   readonly meetingSlot: HTMLDivElement | null | undefined;
   readonly api: WorldApi;
   readonly isDm: boolean;
@@ -101,6 +105,9 @@ export function TableAsks({
         api={api}
         actorId={actorId}
         isDm={isDm}
+        bookHome={promptsOnPage === 'book'}
+        journal={meetingSlot?.dataset['bookLeaf'] === 'journal'}
+        lobbyInPanels={meetingSlot !== undefined}
         fightSlot={encounter !== null && !meetingSlot ? FIGHT_QUIET_ID : null}
         onOpenChronicle={onOpenChronicle}
         onOpenBook={onOpenBook}
@@ -125,7 +132,9 @@ export function TableAsks({
       {meetingSlot === undefined ? (
         evening
       ) : (
-        <MeetingControls page={meetingSlot}>{evening}</MeetingControls>
+        <MeetingControls page={meetingSlot} tucked={tuckMeeting}>
+          {evening}
+        </MeetingControls>
       )}
       {/* A player's quiet request for a pause (docs/adr/0073-table-ideas.md §2): the DM's alone. */}
       {isDm && <PauseAsks api={api} />}
@@ -134,7 +143,8 @@ export function TableAsks({
       {/* What this table's screens reported when they broke (docs/adr/0073-table-ideas.md §1). */}
       {isDm && <TroubleNotice api={api} />}
 
-      {table &&
+      {!promptsOnPage &&
+        table &&
         characterId !== null &&
         asked.map((request) => (
           <div key={request.requestId} className="rest-banner asked-check">
@@ -149,36 +159,40 @@ export function TableAsks({
             <AnswerCheck request={request} />
           </div>
         ))}
-      {table?.unreadHandouts.map((handout) => (
-        <div key={handout.handoutId} className="rest-banner asked-check">
-          <p className="asked-check-what">
-            <Glyph name="journal" />
-            <span className="rest-banner-text">
-              {t('The DM gave you a handout: {title}', { title: handout.title })}
-            </span>
-          </p>
-          <button
-            type="button"
-            className="primary-button"
-            onClick={() => {
-              table.readHandout(handout.handoutId);
-              onReadHandout(handout.handoutId);
-            }}
-          >
-            {t('Read')}
-          </button>
-        </div>
-      ))}
+      {promptsOnPage !== 'book' &&
+        table?.unreadHandouts.map((handout) => (
+          <div key={handout.handoutId} className="rest-banner asked-check">
+            <p className="asked-check-what">
+              <Glyph name="journal" />
+              <span className="rest-banner-text">
+                {t('The DM gave you a handout: {title}', { title: handout.title })}
+              </span>
+            </p>
+            <button
+              type="button"
+              className="primary-button"
+              onClick={() => {
+                table.readHandout(handout.handoutId);
+                onReadHandout(handout.handoutId);
+              }}
+            >
+              <PlayerActionGlyph name="journal" />
+              {t('Read')}
+            </button>
+          </div>
+        ))}
     </div>
   );
 }
 
 /** Moving the same controls between the stage and the book keeps an evening's unwritten star. */
 function MeetingControls({
+  tucked,
   page,
   children,
 }: {
   readonly page: HTMLDivElement | null;
+  readonly tucked: boolean;
   readonly children: ReactNode;
 }) {
   const anchor = useRef<HTMLSpanElement>(null);
@@ -189,11 +203,11 @@ function MeetingControls({
   });
   useLayoutEffect(() => {
     if (page) page.append(host);
-    else anchor.current?.after(host);
+    else if (!tucked) anchor.current?.after(host);
     return () => {
       host.remove();
     };
-  }, [host, page]);
+  }, [host, page, tucked]);
   return (
     <>
       <span hidden ref={anchor} />

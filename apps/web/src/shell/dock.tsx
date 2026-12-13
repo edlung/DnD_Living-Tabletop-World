@@ -1,6 +1,9 @@
 import { useT } from '@ltw/ui';
-import { useRef, useState } from 'react';
+import { useContext, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { useReadingSlots } from '../book/reading-slots.tsx';
 
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { useBookPresent } from '../book/presence.ts';
 import { useDiceTable } from '../dice/table.tsx';
 import { useSignInKind } from '../session/sign-in-kind.ts';
@@ -21,6 +24,9 @@ interface Item {
   /** Something waits there (the DM's open draft): a marker, and its words as a description. */
   readonly waiting?: string;
 }
+
+const MASTER_TABS: Item['id'][] = ['book', 'scene', 'screen', 'encounter', 'dice'];
+const READING_TABS: Item['id'][] = ['scene', 'screen', 'dice', 'encounter'];
 
 function DockButton({
   item,
@@ -113,11 +119,13 @@ function DockButton({
  */
 export function Dock({
   isDm,
+  battlefield = false,
   shell,
   drafts = 0,
   characterId,
 }: {
   readonly isDm: boolean;
+  readonly battlefield?: boolean;
   readonly shell: Shell;
   /** The DM's open drafts: "Add to the world" is marked while one waits (after a reload too). */
   readonly drafts?: number;
@@ -136,15 +144,23 @@ export function Dock({
   // Table talk (ADR 0044 §1): marked while others' messages wait to be read; Dice while a check
   // the DM asked of this player waits (§3).
   const table = useDiceTable();
-  const unread = table?.chat.unread ?? 0;
+  const inPersonBook = useContext(CampaignThemeContext) === 'lighthouse';
+  const reading = useReadingSlots()?.dock;
   const handoutsWaiting = table?.unreadHandouts.length ?? 0;
   const asked =
     table && !table.isDm && table.requests.status === 'ready'
       ? table.requests.value.requests.filter((request) => request.status === 'open').length
       : 0;
   const world: Item[] = [
-    { id: 'scene', label: t('Scene'), short: t('Scene'), glyph: 'look' },
-    { id: 'places', label: t('Places'), short: t('Places'), glyph: 'map' },
+    shell.masterEdition && battlefield
+      ? { id: 'scene', label: t('Battlefield'), short: t('Battle'), glyph: 'map' }
+      : { id: 'scene', label: t('Scene'), short: t('Scene'), glyph: 'look' },
+    {
+      id: 'places',
+      label: t(inPersonBook ? 'World map' : 'Places'),
+      short: t(inPersonBook ? 'Map' : 'Places'),
+      glyph: 'map',
+    },
     {
       id: 'journal',
       label: t('Journal'),
@@ -161,17 +177,6 @@ export function Dock({
       glyph: 'roll',
       ...(asked > 0 ? { waiting: t('Checks the DM asked for: {count}', { count: asked }) } : {}),
     },
-    {
-      id: 'chat',
-      label: t('Chat'),
-      short: t('Chat'),
-      glyph: 'talk',
-      ...(unread > 0 ? { waiting: t('New messages: {count}', { count: unread }) } : {}),
-    },
-    // Online, the table's screen on every player's screen (ADR 0044 §5).
-    ...(table?.online === true && !isDm
-      ? ([{ id: 'shared', label: t('Table screen'), short: t('Screen'), glyph: 'live' }] as const)
-      : []),
     { id: 'chronicle', label: t('Chronicle'), short: t('Chronicle'), glyph: 'chronicle' },
   ];
   // The acting character's sheet and pack (Stage 500). The DM's perspective has no character of
@@ -190,7 +195,13 @@ export function Dock({
         // The campaign's story (docs/adr/0074-dm-book.md §3.8): first, where it has a book.
         ...(hasBook
           ? ([
-              { id: 'book', label: t('Book'), short: t('Book'), glyph: 'perform', dm: true },
+              {
+                id: 'book',
+                label: t('Book'),
+                short: t('Book'),
+                glyph: shell.masterEdition ? 'chapter' : 'perform',
+                dm: true,
+              },
             ] as const)
           : []),
         { id: 'party', label: t('Party'), short: t('Party'), glyph: 'party', dm: true },
@@ -242,20 +253,30 @@ export function Dock({
   // The rules reference (docs/adr/0055-rules-reference-and-toolbox.md §2), everyone's: the first
   // to wait under More, and shown among the world's tools.
   const rules: Item = { id: 'rules', label: t('Rules'), short: t('Rules'), glyph: 'study' };
-  const items = [...world, ...dm, rules];
+  const tools = [...world, ...dm, rules].filter(
+    (item) =>
+      (!inPersonBook || (item.id !== 'chat' && item.id !== 'shared')) &&
+      !(reading && item.id === 'book'),
+  );
+  const tabs = shell.masterEdition
+    ? (reading ? READING_TABS : MASTER_TABS).flatMap((id) => tools.filter((item) => item.id === id))
+    : tools;
+  const otherTools = shell.masterEdition ? tools.filter((item) => !tabs.includes(item)) : [];
   const nav = useRef<HTMLElement>(null);
   // More's list stays open while the dock is measured again; it closes once nothing needs it.
   const [moreOpen, setMoreOpen] = useState(false);
   const fit = useDockFit(
     nav,
-    items.length,
-    items.map((item) => `${item.label}/${item.short}`).join('|'),
+    tabs.length,
+    tabs.map((item) => `${item.label}/${item.short}`).join('|'),
     (fits) => {
-      if (fits.shown === items.length) setMoreOpen(false);
+      if (fits.shown === tools.length) setMoreOpen(false);
     },
+    reading,
   );
-  const shown = new Set(items.slice(0, fit.shown).map((item) => item.id));
-  const rest = items.slice(fit.shown);
+  const pinned = tabs.slice(0, fit.shown);
+  const shown = new Set(pinned.map((item) => item.id));
+  const rest = [...tabs.slice(fit.shown), ...otherTools];
   const entry = (item: Item, pick?: () => void) => (
     <li key={item.id}>
       <DockButton item={item} shell={shell} onCharacter={onCharacter} onPick={pick} />
@@ -267,18 +288,22 @@ export function Dock({
     </li>
   );
   const dmShown = dm.filter((item) => shown.has(item.id));
-  return (
+  const dock = (
     <nav
       ref={nav}
       className="dock"
+      data-master-dock={shell.masterEdition || undefined}
       data-words={fit.words}
       data-dm={isDm || undefined}
       aria-label={t('World tools')}
     >
       <ul className="dock-items">
-        {[...world, rules].filter((item) => shown.has(item.id)).map((item) => entry(item))}
+        {(shell.masterEdition
+          ? pinned
+          : [...world, rules].filter((item) => shown.has(item.id))
+        ).map((item) => entry(item))}
       </ul>
-      {dmShown.length > 0 && (
+      {!shell.masterEdition && dmShown.length > 0 && (
         <ul className="dock-items dock-items--dm" aria-label={t('DM tools')}>
           {dmShown.map((item) => entry(item))}
         </ul>
@@ -295,4 +320,5 @@ export function Dock({
       )}
     </nav>
   );
+  return reading ? createPortal(dock, reading) : dock;
 }

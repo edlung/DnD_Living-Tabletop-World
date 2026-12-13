@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "4ac0111b384d9356803a83be9988c493e2d75eae09db4bea74e8f080ecb9a732"
+   "digest": "06bd98a85147e0ed254a0b56fee673f8d5561933294ffc65cc2ea84cf4e37d9d"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "34580a3dd8dd78490c5074a8a94e9910ef13d7344549fe4256f0133724e2c410"
+   "digest": "e0e5f78cf0a4d7000beebf36c1d58d672cfa8f103a2334f0b45b77b71e71b719"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "68c379fae30e2dc69f650bcb247cfd8af4257798c446e498cc5e2590ce3703bc"
+   "digest": "03c745bb16f96845eb9040e5459b062a7876588206f64b920cd82986e019a65e"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "8fc914f75802cf587a223cd8627b2ce4a52d8881fa77157be029f17b690d18f8"
+   "digest": "b9753ae7d9e890e6cdf9d351207a7f395efe22ced5fa441929c3aad50fdfebff"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "a7dc23c35bc143d12174335a4963e9530a761f3dcdfc08016e5f353c1af7acbd"
+   "digest": "4b8321dc1163a2ec36f38dfe253208265aa0b9f008d2d32554b4c7a0667c997d"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "196f4c5c6850d73dbe39b8e88d5abbe0ecf4eaefeae6ad7c6ef1571507496f2e"
+   "digest": "ea2d7bcf8d3eae89b5f508a3483ff3ef7c719d89a6a3f3886c29b34ea82203c2"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "e652d80b63ac2f467978e5c44079f5eee9c021282d8c33e5de7aa7765e828c66"
+  "sha256": "1aaeacec3157bf465990f488331a2f2d88caa509123cabe63e885758db8110bf",
+  "illustrations": "campaigns/noir-2026/seventh-negative/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1280,306 +1281,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-ef6ddad726.webp",
-   "sha256": "4e7ba43dc0499a3d597319b8dd98e21539c917d9385f61b7227001a7e7286998",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий реквизита",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2"
-    ],
-    "4-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3"
-    ],
-    "5-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3"
-    ],
-    "6-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4"
-    ],
-    "7-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4",
-     "yard-cart-foe-5"
-    ],
-    "8-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4",
-     "yard-cart-foe-5",
-     "yard-cart-foe-6"
-    ]
-   },
-   "file": "foe-ef6ddad726.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-ef6ddad726.webp",
-   "sha256": "4e7ba43dc0499a3d597319b8dd98e21539c917d9385f61b7227001a7e7286998",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий реквизита",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2"
-    ],
-    "4-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3"
-    ],
-    "5-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3"
-    ],
-    "6-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4"
-    ],
-    "7-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4",
-     "yard-cart-foe-5"
-    ],
-    "8-players": [
-     "yard-cart-foe-1",
-     "yard-cart-foe-2",
-     "yard-cart-foe-3",
-     "yard-cart-foe-4",
-     "yard-cart-foe-5",
-     "yard-cart-foe-6"
-    ]
-   },
-   "file": "foe-ef6ddad726--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-ef6ddad726.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-b264f1dbb2.webp",
-   "sha256": "c2815996306d94c16818432767614a61439d5507e09122c2ac64032954f30c5c",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дежурный студийной охраны",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2"
-    ],
-    "4-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3"
-    ],
-    "5-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3"
-    ],
-    "6-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4"
-    ],
-    "7-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4",
-     "gate-pressure-foe-5"
-    ],
-    "8-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4",
-     "gate-pressure-foe-5",
-     "gate-pressure-foe-6"
-    ]
-   },
-   "file": "foe-b264f1dbb2.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-b264f1dbb2.webp",
-   "sha256": "c2815996306d94c16818432767614a61439d5507e09122c2ac64032954f30c5c",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дежурный студийной охраны",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2"
-    ],
-    "4-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3"
-    ],
-    "5-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3"
-    ],
-    "6-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4"
-    ],
-    "7-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4",
-     "gate-pressure-foe-5"
-    ],
-    "8-players": [
-     "gate-pressure-foe-1",
-     "gate-pressure-foe-2",
-     "gate-pressure-foe-3",
-     "gate-pressure-foe-4",
-     "gate-pressure-foe-5",
-     "gate-pressure-foe-6"
-    ]
-   },
-   "file": "foe-b264f1dbb2--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-b264f1dbb2.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-c9422b0678.webp",
-   "sha256": "3dc686a9fd99b7408b5a995da27ca20dc0c117d14a305736eed3fbedba8d70fb",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сопровождающий закрытого показа",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2"
-    ],
-    "4-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3"
-    ],
-    "5-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3"
-    ],
-    "6-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4"
-    ],
-    "7-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4",
-     "closed-set-pressure-foe-5"
-    ],
-    "8-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4",
-     "closed-set-pressure-foe-5",
-     "closed-set-pressure-foe-6"
-    ]
-   },
-   "file": "foe-c9422b0678.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-c9422b0678.webp",
-   "sha256": "3dc686a9fd99b7408b5a995da27ca20dc0c117d14a305736eed3fbedba8d70fb",
-   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сопровождающий закрытого показа",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2"
-    ],
-    "4-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3"
-    ],
-    "5-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3"
-    ],
-    "6-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4"
-    ],
-    "7-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4",
-     "closed-set-pressure-foe-5"
-    ],
-    "8-players": [
-     "closed-set-pressure-foe-1",
-     "closed-set-pressure-foe-2",
-     "closed-set-pressure-foe-3",
-     "closed-set-pressure-foe-4",
-     "closed-set-pressure-foe-5",
-     "closed-set-pressure-foe-6"
-    ]
-   },
-   "file": "foe-c9422b0678--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-c9422b0678.webp"
-  },
-  {
    "source": "campaigns/noir-2026/seventh-negative/assets/table/npcs-vera-kors.webp",
    "sha256": "a5d8f43622e9560a37d255b2575db8d52895f5ca73c7a3937e4abb7c489c45b2",
    "originalSha256": "87c44cd798d3748cfd0c0ab249fa24a7ec191b30b6c680d63fa9179d8141aa55",
@@ -2104,6 +1805,960 @@
     ],
     "8-players": [
      "stage-seven"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-ef6ddad726.webp",
+   "sha256": "4e7ba43dc0499a3d597319b8dd98e21539c917d9385f61b7227001a7e7286998",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий реквизита",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-cart-foe-1"
+    ],
+    "4-players": [
+     "yard-cart-foe-1"
+    ],
+    "5-players": [
+     "yard-cart-foe-1"
+    ],
+    "6-players": [
+     "yard-cart-foe-1"
+    ],
+    "7-players": [
+     "yard-cart-foe-1"
+    ],
+    "8-players": [
+     "yard-cart-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-ef6ddad726.webp",
+   "sha256": "4e7ba43dc0499a3d597319b8dd98e21539c917d9385f61b7227001a7e7286998",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий реквизита",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-cart-foe-1"
+    ],
+    "4-players": [
+     "yard-cart-foe-1"
+    ],
+    "5-players": [
+     "yard-cart-foe-1"
+    ],
+    "6-players": [
+     "yard-cart-foe-1"
+    ],
+    "7-players": [
+     "yard-cart-foe-1"
+    ],
+    "8-players": [
+     "yard-cart-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "c02050b77c85e5ac2e7b97ec59f4f355ef30dd400a7a8919e22fe8f126c058ac",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 1. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "yard-cart-foe-2"
+    ],
+    "4-players": [
+     "yard-cart-foe-2"
+    ],
+    "5-players": [
+     "yard-cart-foe-2"
+    ],
+    "6-players": [
+     "yard-cart-foe-2"
+    ],
+    "7-players": [
+     "yard-cart-foe-2"
+    ],
+    "8-players": [
+     "yard-cart-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "c02050b77c85e5ac2e7b97ec59f4f355ef30dd400a7a8919e22fe8f126c058ac",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 1. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "yard-cart-foe-2"
+    ],
+    "4-players": [
+     "yard-cart-foe-2"
+    ],
+    "5-players": [
+     "yard-cart-foe-2"
+    ],
+    "6-players": [
+     "yard-cart-foe-2"
+    ],
+    "7-players": [
+     "yard-cart-foe-2"
+    ],
+    "8-players": [
+     "yard-cart-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "f5229a1498d7f7ee17159685eefbc96ac0fd8d60b5ae1db1af535c96756f4feb",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 2. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "yard-cart-foe-3"
+    ],
+    "5-players": [
+     "yard-cart-foe-3"
+    ],
+    "6-players": [
+     "yard-cart-foe-3"
+    ],
+    "7-players": [
+     "yard-cart-foe-3"
+    ],
+    "8-players": [
+     "yard-cart-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "f5229a1498d7f7ee17159685eefbc96ac0fd8d60b5ae1db1af535c96756f4feb",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 2. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "yard-cart-foe-3"
+    ],
+    "5-players": [
+     "yard-cart-foe-3"
+    ],
+    "6-players": [
+     "yard-cart-foe-3"
+    ],
+    "7-players": [
+     "yard-cart-foe-3"
+    ],
+    "8-players": [
+     "yard-cart-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "ca94a79ce4427d9a8d2645b5decc99927963fe50073a257772d4ec41bfd6229b",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 3. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "yard-cart-foe-4"
+    ],
+    "7-players": [
+     "yard-cart-foe-4"
+    ],
+    "8-players": [
+     "yard-cart-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "ca94a79ce4427d9a8d2645b5decc99927963fe50073a257772d4ec41bfd6229b",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 3. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "yard-cart-foe-4"
+    ],
+    "7-players": [
+     "yard-cart-foe-4"
+    ],
+    "8-players": [
+     "yard-cart-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "c12e53881c3d269fd218668f045a62afe7182a5bc13ae07238a289fb251532bb",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 4. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "yard-cart-foe-5"
+    ],
+    "8-players": [
+     "yard-cart-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "c12e53881c3d269fd218668f045a62afe7182a5bc13ae07238a289fb251532bb",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 4. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "yard-cart-foe-5"
+    ],
+    "8-players": [
+     "yard-cart-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "a2f6a817c97df1aa9f456f97a99e378afb2ea06eaaa0de4f2ade98eb9f079d58",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 5. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "yard-cart-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "a2f6a817c97df1aa9f456f97a99e378afb2ea06eaaa0de4f2ade98eb9f079d58",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 5. Наёмный сопровождающий реквизита",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "yard-cart-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-b264f1dbb2.webp",
+   "sha256": "c2815996306d94c16818432767614a61439d5507e09122c2ac64032954f30c5c",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дежурный студийной охраны",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gate-pressure-foe-1"
+    ],
+    "4-players": [
+     "gate-pressure-foe-1"
+    ],
+    "5-players": [
+     "gate-pressure-foe-1"
+    ],
+    "6-players": [
+     "gate-pressure-foe-1"
+    ],
+    "7-players": [
+     "gate-pressure-foe-1"
+    ],
+    "8-players": [
+     "gate-pressure-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-b264f1dbb2.webp",
+   "sha256": "c2815996306d94c16818432767614a61439d5507e09122c2ac64032954f30c5c",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дежурный студийной охраны",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gate-pressure-foe-1"
+    ],
+    "4-players": [
+     "gate-pressure-foe-1"
+    ],
+    "5-players": [
+     "gate-pressure-foe-1"
+    ],
+    "6-players": [
+     "gate-pressure-foe-1"
+    ],
+    "7-players": [
+     "gate-pressure-foe-1"
+    ],
+    "8-players": [
+     "gate-pressure-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "75d2545542762e6efb967731f6d41f8240129038ee3ef1ec612bfff8892e8187",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 2. Дежурный студийной охраны",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "gate-pressure-foe-2"
+    ],
+    "4-players": [
+     "gate-pressure-foe-2"
+    ],
+    "5-players": [
+     "gate-pressure-foe-2"
+    ],
+    "6-players": [
+     "gate-pressure-foe-2"
+    ],
+    "7-players": [
+     "gate-pressure-foe-2"
+    ],
+    "8-players": [
+     "gate-pressure-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "75d2545542762e6efb967731f6d41f8240129038ee3ef1ec612bfff8892e8187",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 2. Дежурный студийной охраны",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "gate-pressure-foe-2"
+    ],
+    "4-players": [
+     "gate-pressure-foe-2"
+    ],
+    "5-players": [
+     "gate-pressure-foe-2"
+    ],
+    "6-players": [
+     "gate-pressure-foe-2"
+    ],
+    "7-players": [
+     "gate-pressure-foe-2"
+    ],
+    "8-players": [
+     "gate-pressure-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "7a2a1c6b1e5685f76bb841b0fc243cbb943bb0092eb7b5ded77ab2eab09c9407",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 7. Дежурный студийной охраны",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "gate-pressure-foe-3"
+    ],
+    "5-players": [
+     "gate-pressure-foe-3"
+    ],
+    "6-players": [
+     "gate-pressure-foe-3"
+    ],
+    "7-players": [
+     "gate-pressure-foe-3"
+    ],
+    "8-players": [
+     "gate-pressure-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "7a2a1c6b1e5685f76bb841b0fc243cbb943bb0092eb7b5ded77ab2eab09c9407",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 7. Дежурный студийной охраны",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "gate-pressure-foe-3"
+    ],
+    "5-players": [
+     "gate-pressure-foe-3"
+    ],
+    "6-players": [
+     "gate-pressure-foe-3"
+    ],
+    "7-players": [
+     "gate-pressure-foe-3"
+    ],
+    "8-players": [
+     "gate-pressure-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "846ebfff8864942427586085699df51e7a953aa4a5dab4f0a3635fff2554524c",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 8. Дежурный студийной охраны",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "gate-pressure-foe-4"
+    ],
+    "7-players": [
+     "gate-pressure-foe-4"
+    ],
+    "8-players": [
+     "gate-pressure-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "846ebfff8864942427586085699df51e7a953aa4a5dab4f0a3635fff2554524c",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 8. Дежурный студийной охраны",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "gate-pressure-foe-4"
+    ],
+    "7-players": [
+     "gate-pressure-foe-4"
+    ],
+    "8-players": [
+     "gate-pressure-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "e391814502a6456887a5447cb330577e440aa9b2b23b9d6fb7c859f8a2338ac2",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 9. Дежурный студийной охраны",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "gate-pressure-foe-5"
+    ],
+    "8-players": [
+     "gate-pressure-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "e391814502a6456887a5447cb330577e440aa9b2b23b9d6fb7c859f8a2338ac2",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 9. Дежурный студийной охраны",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "gate-pressure-foe-5"
+    ],
+    "8-players": [
+     "gate-pressure-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "b88c2c2b1bc4db490970b6b04746d8b233bf63ecb6a9f9cb51cd20086dd10dc9",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 10. Дежурный студийной охраны",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "gate-pressure-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "b88c2c2b1bc4db490970b6b04746d8b233bf63ecb6a9f9cb51cd20086dd10dc9",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 10. Дежурный студийной охраны",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "gate-pressure-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-c9422b0678.webp",
+   "sha256": "3dc686a9fd99b7408b5a995da27ca20dc0c117d14a305736eed3fbedba8d70fb",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сопровождающий закрытого показа",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "4-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/table/foes-foe-c9422b0678.webp",
+   "sha256": "3dc686a9fd99b7408b5a995da27ca20dc0c117d14a305736eed3fbedba8d70fb",
+   "originalSha256": "b85428d4b0315f434b9f9691bca93e22264aa77619ea046bb0584d51b5dadac5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сопровождающий закрытого показа",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "4-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-1"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "d376a65734cb9d64edb9ef1fa920683b6e6f11c4236f815b41f8fbedbe4adf36",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 11. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "4-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "d376a65734cb9d64edb9ef1fa920683b6e6f11c4236f815b41f8fbedbe4adf36",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 11. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "4-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-2"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "6e1e434926c504f036a1c2e178522515e1c35e88b5cd1cb9314942dfe0dbac29",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 12. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "6e1e434926c504f036a1c2e178522515e1c35e88b5cd1cb9314942dfe0dbac29",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 12. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "5-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "6-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-3"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "86c73fa4e7d0e7da1e6ec90bd89f8022dc11b768a2841f61b7283734ad1da301",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 13. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "closed-set-pressure-foe-4"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-4"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "86c73fa4e7d0e7da1e6ec90bd89f8022dc11b768a2841f61b7283734ad1da301",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 13. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "closed-set-pressure-foe-4"
+    ],
+    "7-players": [
+     "closed-set-pressure-foe-4"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "bf6a5ee33a69594253f63ae97d5feb896325cf76deed18bdf8450fd1e3df9cb4",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 14. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "closed-set-pressure-foe-5"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "bf6a5ee33a69594253f63ae97d5feb896325cf76deed18bdf8450fd1e3df9cb4",
+   "originalSha256": "e13fd90ce576657f7eba7c4ef2f6158faaf6849e1fb8fd00d19d4555e55ce663",
+   "generated": "2026-12-12",
+   "prompt": "Sheet seventh-negative, cell 14. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "closed-set-pressure-foe-5"
+    ],
+    "8-players": [
+     "closed-set-pressure-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "fc9dd57891280e037a717d7497dc032abf547416cb2103c6ac2f1062a3a6387d",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 11. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "closed-set-pressure-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/seventh-negative/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "fc9dd57891280e037a717d7497dc032abf547416cb2103c6ac2f1062a3a6387d",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 11. Сопровождающий закрытого показа",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "closed-set-pressure-foe-6"
     ]
    }
   },

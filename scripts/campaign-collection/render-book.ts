@@ -1,3 +1,4 @@
+import { opponentFigures } from '../campaign-shared/printable-figures.ts';
 import { tableGuide } from '../campaign-shared/table-guide.ts';
 import { artOf, figure } from '../campaign-shared/campaign-art.ts';
 import { COLLECTION_ROOT, type Source } from './source.ts';
@@ -36,10 +37,7 @@ export function renderBook(s: Source): string {
         `<article class="panel">${figure(art, i.key)}<div class="eyebrow">Вечер ${i.appears}${i.evidence ? ' · улика' : ''}</div><h2>${esc(i.name)}</h2>${p(i.description)}${p(i.use)}</article>`,
     )
     .join('');
-  const tokens = [...art.values()]
-    .filter((a) => a.kind === 'token')
-    .map((a) => figure(art, a.id))
-    .join('');
+  const tokens = art.size ? opponentFigures(w.slug, esc) : '';
   const endings = w.endings
     .map((e) => box(e.title, p(`Условия: ${e.requires}`) + p(e.outcome) + p(`Цена: ${e.cost}`)))
     .join('');

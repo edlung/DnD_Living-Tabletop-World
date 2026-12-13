@@ -1,0 +1,44 @@
+.interval-title {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #0b1b25f5, #10263493 56%, #071a270a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 4cqh 6cqw 10cqh;
+  text-align: center;
+  color: #fff7de;
+}
+.interval-title svg {
+  color: #f3ce88;
+  width: min(8cqw, 11cqh);
+  height: min(8cqw, 11cqh);
+  margin-bottom: 2cqh;
+}
+.interval-title h1 {
+  font: 700 min(9cqw, 14cqh)/1 var(--display);
+  color: inherit;
+  margin: 0;
+  text-wrap: balance;
+}
+.interval-title p {
+  margin: 3cqh 0 0;
+  font: min(4cqw, 6cqh)/1.24 var(--reader);
+  max-width: 31em;
+  text-wrap: balance;
+}
+.card-rest .interval-title {
+  background: linear-gradient(0deg, #0d2a22f7, #243221ac 55%, transparent);
+}
+.card-victory .interval-title {
+  background: linear-gradient(0deg, #3e2511f7, #3b260c9c 55%, transparent);
+}
+.card-evening img {
+  filter: brightness(0.7) saturate(0.78);
+}
+@media (max-aspect-ratio: 3/4) {
+  #frame .interval-title {
+    padding-bottom: 18cqh;
+  }
+}

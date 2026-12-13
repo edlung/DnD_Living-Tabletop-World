@@ -1,0 +1,435 @@
+{
+  "title": "Кухня на краю грозы",
+  "sheets": {
+    "story-storm-kitchen-1": {
+      "originalSha256": "385e8b995655c11cb39531ed42facbdbbbd4dfa98813fa5e307e7774761cfaad",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Кухня на краю грозы. Кухня Четвёртая ложка стоит на неподвижной базальтовой террасе над долиной Оваль. Рядом растут облачные травы, а солнечные эха созревают в пустых раковинах. Погодные духи едят вымышленные вкусы… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Кухня «Четвёртая ложка» · Утро в Четвёртой ложке начинается с запаха облачных трав, которые кто-то оставил у порога, и с… | Четыре двери и одна кухня | Первый маленький сервис | Меню, которое пока можно менять\nRow 2, from left to right: Wide view. Рынок невозможных вкусов · Рынок невозможных вкусов собирается вокруг круглого камня, отполированного локтями торговцев, и… | Не самая дорогая полка | Поворот, который не повторяется | Лавка одного блюда\nRow 3, from left to right: Wide view. Ткацкие навесы тени · Под ткацкими навесами прохладно, как в летнем погребе, хотя над долиной печёт солнце. Полотна… | Полотно, которое возвращает складку | Самое тихое блюдо | Петля без погони\nRow 4, from left to right: Wide view. Комната проб · Комната проб светла, как зимнее утро: широкие столы, пустые чаши, подписанные образцы, у некоторых… | Два ответа на один вопрос | Две половинки одного лепестка | Два маленьких пира одновременно\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-storm-kitchen-5": {
+      "originalSha256": "c21fbf716da097559b7ab7a45fc344bdcf66f5a1425e501083cd6fb8ee9b5e68",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Кухня на краю грозы. Кухня Четвёртая ложка стоит на неподвижной базальтовой террасе над долиной Оваль. Рядом растут облачные травы, а солнечные эха созревают в пустых раковинах. Погодные духи едят вымышленные вкусы… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Сад тёплых раковин · В полдень сад тёплых раковин звенит, как связка стеклянных бус на ветру. Радужные раковины висят на… | Блик, придуманный сегодня | Собрать мягкую тень | Цена последнего оттенка\nRow 2, from left to right: Wide view. Кухня «Четвёртая ложка» · В Четвёртой ложке впервые тесно: на столах лежат настоящие партии из кладовой, в прозрачном лотке… | Из опыта в рецепт | Четыре финиша, разные старты | Цена собственного меню\nRow 3, from left to right: Wide view. Комната проб · Накануне часа равновесия грозы над парапетом подходят ближе: они по-прежнему беззвучны, но теперь… | Вкус после первого знакомства | Поднос делает лишний круг | Последняя строка перед гостями\nRow 4, from left to right: Wide view. Грозовая терраса · Час равновесия наступает тихо. Полосы времён года, которые всю неделю лежали в долине порознь, на… | Первый курс приходит одновременно | Блюдо меняется за столом | Что останется после посуды\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "invitation-on-empty-plate",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "25c7fa245e9cd8705ad9368d6181b406b676c9318e15c84807edb8731b998a6d",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "invitation-on-empty-plate",
+      "page": "invitation-on-empty-plate-scene-1",
+      "file": "01-01.webp",
+      "sha256": "95c51932214125b4c12a88e2c6bdd35931bceeac034540b39f69edcefcb1c5f3",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "invitation-on-empty-plate",
+      "page": "invitation-on-empty-plate-scene-2",
+      "file": "01-02.webp",
+      "sha256": "620cb01efdf98fb14ea4fca3044377239eb129541506e6fe5ec7c8d1a4a6e515",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 774,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "invitation-on-empty-plate",
+      "page": "invitation-on-empty-plate-scene-3",
+      "file": "01-03.webp",
+      "sha256": "f586d883a0605a672797ebb2ee4be816353d982d8da4e4ba2f59924549b8ac5c",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 1158,
+        "top": 7,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "market-of-possible-flavours",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "39e3ba89fce3241fab7f0eb820f84bc9a6d6ee8d56bb9f30b2254f45e210e9d8",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "market-of-possible-flavours",
+      "page": "market-of-possible-flavours-scene-1",
+      "file": "02-01.webp",
+      "sha256": "2286bd2e8eb1cc4c7e224483680df21a5a18eeee8009ca3d5f2acca978b15f59",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "market-of-possible-flavours",
+      "page": "market-of-possible-flavours-scene-2",
+      "file": "02-02.webp",
+      "sha256": "35d36c303812ca75c06ffa3b22441db101d41a41905ad6279ad14fffc567d055",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 774,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "market-of-possible-flavours",
+      "page": "market-of-possible-flavours-scene-3",
+      "file": "02-03.webp",
+      "sha256": "c6560cc34fa5ce3a1c1b2f4d18e7dc5524ec6678441529626558e2c36c362e14",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 1158,
+        "top": 263,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "shapes-that-can-be-eaten",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "3ea3ed2655b156814548d064addb77688a55d02357bde6409cd67a8075930890",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shapes-that-can-be-eaten",
+      "page": "shapes-that-can-be-eaten-scene-1",
+      "file": "03-01.webp",
+      "sha256": "9f89f085f9f79b82763eecbba993b81bf9450d1a55a655544f0bc7fcde00b346",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shapes-that-can-be-eaten",
+      "page": "shapes-that-can-be-eaten-scene-2",
+      "file": "03-02.webp",
+      "sha256": "73e4004e017d25298a7e23598ad254e3a7f96d2f3231dfde6e8d46a1ac7cec4d",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 774,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shapes-that-can-be-eaten",
+      "page": "shapes-that-can-be-eaten-scene-3",
+      "file": "03-03.webp",
+      "sha256": "3ab786da990cc59e3dbef0335f6b4c15c87297467a2390202f5c2e6fd8bd9eb8",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 1158,
+        "top": 519,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "one-dish-two-worlds",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "0ad67377713be3a8e2a8decf2e52cdb4965f7416518d585a0a7b89584618be73",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "one-dish-two-worlds",
+      "page": "one-dish-two-worlds-scene-1",
+      "file": "04-01.webp",
+      "sha256": "8c85efa46b4948b3782bd819768e25a078a28c1b1a087da9db4a02d38f1ab85f",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 369,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "one-dish-two-worlds",
+      "page": "one-dish-two-worlds-scene-2",
+      "file": "04-02.webp",
+      "sha256": "6b31840e1ad7b1f519b383e9aecffeb75ae9eab08d3d94ea476e6c5dba8b3c40",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 774,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "one-dish-two-worlds",
+      "page": "one-dish-two-worlds-scene-3",
+      "file": "04-03.webp",
+      "sha256": "e350edbb3c0f18fd7e2f6abcc35d8dfe1a6a46ddf415fff14d56632030ab032a",
+      "sheet": "story-storm-kitchen-1",
+      "rect": {
+        "left": 1158,
+        "top": 774,
+        "width": 371,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "harvest-with-a-fair-price",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "17f193f958e1e2a421252cd19e062f24546bf9d1152277e94d588b0eac814be0",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "harvest-with-a-fair-price",
+      "page": "harvest-with-a-fair-price-scene-1",
+      "file": "05-01.webp",
+      "sha256": "214db2d8a20368eca69ab098829bd713e250e6ae222820f8a2d2b4f26833cb47",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "harvest-with-a-fair-price",
+      "page": "harvest-with-a-fair-price-scene-2",
+      "file": "05-02.webp",
+      "sha256": "6a61985ff736a8fdf083659a233d65a917cc4d07e61ce1d4b929741ffb77a1e6",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "harvest-with-a-fair-price",
+      "page": "harvest-with-a-fair-price-scene-3",
+      "file": "05-03.webp",
+      "sha256": "3cfd01e304a7769b601e9cf7b1de11b906ed2c3633b38403d0f1ca66ac6ec06c",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "menu-with-four-handwritings",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "f5cd47f58e7ea837f067f9c52dc84c902a7d89e24fddb51c4426d789567414a7",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "menu-with-four-handwritings",
+      "page": "menu-with-four-handwritings-scene-1",
+      "file": "06-01.webp",
+      "sha256": "4bf4d3d60bb2e6ab41bfc36388b27c3f1a85e9378cda61db4128b007eec1f9ef",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "menu-with-four-handwritings",
+      "page": "menu-with-four-handwritings-scene-2",
+      "file": "06-02.webp",
+      "sha256": "0d525a651e8d8f2d29536548599a16397678d834b6b33be53f19ec336e527f19",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "menu-with-four-handwritings",
+      "page": "menu-with-four-handwritings-scene-3",
+      "file": "06-03.webp",
+      "sha256": "58b5c07d0b7e367557591837c9a1eabb807e201d5b08bf2c776380b976560d0a",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "dress-rehearsal-with-a-turn",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "669111755a73f50fc586eca69505b70df011fa0de401fa3dc1e7b02e4c138b14",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "dress-rehearsal-with-a-turn",
+      "page": "dress-rehearsal-with-a-turn-scene-1",
+      "file": "07-01.webp",
+      "sha256": "0b0e02d719b9158d09a22146967a0bc2a18a4dd8dc45f2f483bf317b77a99d1a",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "dress-rehearsal-with-a-turn",
+      "page": "dress-rehearsal-with-a-turn-scene-2",
+      "file": "07-02.webp",
+      "sha256": "84ecc891190dcd5614ebd419bfd5a8e7bb51d1020bd66f6539b6b0e56e8c87a3",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "dress-rehearsal-with-a-turn",
+      "page": "dress-rehearsal-with-a-turn-scene-3",
+      "file": "07-03.webp",
+      "sha256": "5b7e0205b6d732730d2dad02028e9f85f7f1419c48d2db20783741f21ecc2211",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-feasts-at-one-hour",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "3a7450de72e3664e936f8c19955b8e148e43e6836a45fe749fa1760fff86eb59",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "four-feasts-at-one-hour",
+      "page": "four-feasts-at-one-hour-scene-1",
+      "file": "08-01.webp",
+      "sha256": "6db6f87031c3afe7cde671df2bde78ce80682e7159a13716c908b131181d3bef",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "four-feasts-at-one-hour",
+      "page": "four-feasts-at-one-hour-scene-2",
+      "file": "08-02.webp",
+      "sha256": "3c95f8070dd49fadf1dd906fd0aad897bb5f1bd61947b31f019e31835b117fab",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "four-feasts-at-one-hour",
+      "page": "four-feasts-at-one-hour-scene-3",
+      "file": "08-03.webp",
+      "sha256": "4b93964ea2045c0bfc8c3ecf61c2a36a5247f81ef08e68e65f5ecc72a2133da5",
+      "sheet": "story-storm-kitchen-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

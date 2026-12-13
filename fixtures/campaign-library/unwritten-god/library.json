@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "90330da733ef20edbb70e3eeabb1eaab7709455237eeb582733bd92a437240d9"
+   "digest": "4c9fb178dcca2a38be6e3e97d1121cb8da0bade5fdf1d1c9d7cfa703bcae409b"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "670229260632eec7c08aac712f3806e6f3fd60bf985e577c879b4b6e5ad860f9"
+   "digest": "9539b16789a18e1ac811bcb74c11b7bad3d4749b8c6d8f9f96c455a24828c105"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "0ed3ca76d0fe974e47dec335f8e99c85dfe38ce3bf2a3385cc9f8767a8febb23"
+   "digest": "37d62ca6e7240ee85f4a76bc186d31dea771a02606c76ae70b4450e09ff3e63d"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "1885f0fc37c9e3fad4049e4e3a2fdb3af53729ee74b03590256ad07aee854e2e"
+   "digest": "c06d0074a34c802d0c0d1945b9c648ad54adb4b54652ab91659d3b8b09babbb3"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "36c138a7ac2f5bf71b948e135f9262b1ac9dcaec8189377c10143369b94e9abe"
+   "digest": "73af0ff93ad88fd16f9cc921f9f75c60e22ee6f4da742b29ff64fc666d3195e2"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "0b9bc4e23c35673e0892697015385ed2f6f9b67eef6c7e9492a75479950a1fb0"
+   "digest": "9202b86cb21d6f63d65eae9e4ec8f5cc2125af1ba240a1b1c316285e2172b8c7"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "17bbc1713d4deba7b96c81d10ff933abca5e0a23d43ecf9e768a0bcf908a914b"
+  "sha256": "73081f52f7086189bcf70ae9e6d76b3ffacb097aa72801b1d578dd35319a51c3",
+  "illustrations": "campaigns/fantasy-2026/unwritten-god/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1181,306 +1182,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9ace8d31ff.webp",
-   "sha256": "ab8d4433d839231f8cec9620a78e9e33e5f58f0903b7ccf239ead74e00f60ab5",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каменная ласта",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2"
-    ],
-    "4-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3"
-    ],
-    "5-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3"
-    ],
-    "6-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4"
-    ],
-    "7-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4",
-     "ledge-swallows-foe-5"
-    ],
-    "8-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4",
-     "ledge-swallows-foe-5",
-     "ledge-swallows-foe-6"
-    ]
-   },
-   "file": "foe-9ace8d31ff.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9ace8d31ff.webp",
-   "sha256": "ab8d4433d839231f8cec9620a78e9e33e5f58f0903b7ccf239ead74e00f60ab5",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каменная ласта",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2"
-    ],
-    "4-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3"
-    ],
-    "5-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3"
-    ],
-    "6-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4"
-    ],
-    "7-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4",
-     "ledge-swallows-foe-5"
-    ],
-    "8-players": [
-     "ledge-swallows-foe-1",
-     "ledge-swallows-foe-2",
-     "ledge-swallows-foe-3",
-     "ledge-swallows-foe-4",
-     "ledge-swallows-foe-5",
-     "ledge-swallows-foe-6"
-    ]
-   },
-   "file": "foe-9ace8d31ff--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9ace8d31ff.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-4ab8fd951c.webp",
-   "sha256": "00d0e79b683eaea7feb3870d561ca4eeebb54c8f8a005fc2baadbcbd57e50d2a",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Карьерный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2"
-    ],
-    "4-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3"
-    ],
-    "5-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3"
-    ],
-    "6-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4"
-    ],
-    "7-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4",
-     "quarry-watch-foe-5"
-    ],
-    "8-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4",
-     "quarry-watch-foe-5",
-     "quarry-watch-foe-6"
-    ]
-   },
-   "file": "foe-4ab8fd951c.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-4ab8fd951c.webp",
-   "sha256": "00d0e79b683eaea7feb3870d561ca4eeebb54c8f8a005fc2baadbcbd57e50d2a",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Карьерный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2"
-    ],
-    "4-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3"
-    ],
-    "5-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3"
-    ],
-    "6-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4"
-    ],
-    "7-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4",
-     "quarry-watch-foe-5"
-    ],
-    "8-players": [
-     "quarry-watch-foe-1",
-     "quarry-watch-foe-2",
-     "quarry-watch-foe-3",
-     "quarry-watch-foe-4",
-     "quarry-watch-foe-5",
-     "quarry-watch-foe-6"
-    ]
-   },
-   "file": "foe-4ab8fd951c--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-4ab8fd951c.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9269213901.webp",
-   "sha256": "748fe8ab994c04fde4f483983f70b55e462776a3561d2ed48afdcdf95d019305",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каменный клешневик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2"
-    ],
-    "4-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3"
-    ],
-    "5-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3"
-    ],
-    "6-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4"
-    ],
-    "7-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4",
-     "reef-claws-foe-5"
-    ],
-    "8-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4",
-     "reef-claws-foe-5",
-     "reef-claws-foe-6"
-    ]
-   },
-   "file": "foe-9269213901.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9269213901.webp",
-   "sha256": "748fe8ab994c04fde4f483983f70b55e462776a3561d2ed48afdcdf95d019305",
-   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каменный клешневик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2"
-    ],
-    "4-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3"
-    ],
-    "5-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3"
-    ],
-    "6-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4"
-    ],
-    "7-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4",
-     "reef-claws-foe-5"
-    ],
-    "8-players": [
-     "reef-claws-foe-1",
-     "reef-claws-foe-2",
-     "reef-claws-foe-3",
-     "reef-claws-foe-4",
-     "reef-claws-foe-5",
-     "reef-claws-foe-6"
-    ]
-   },
-   "file": "foe-9269213901--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9269213901.webp"
-  },
-  {
    "source": "campaigns/fantasy-2026/unwritten-god/assets/table/npcs-nev.webp",
    "sha256": "8919c28242ec041588812841200ee272121054c2724b97236dfa5ed666ee1a80",
    "originalSha256": "2456b9bc02f41e97eaf377f1ab69666d072de2608f794670b5b9cc36a9b5fdf4",
@@ -1906,6 +1607,960 @@
     ],
     "8-players": [
      "quiet-maw"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9ace8d31ff.webp",
+   "sha256": "ab8d4433d839231f8cec9620a78e9e33e5f58f0903b7ccf239ead74e00f60ab5",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каменная ласта",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "4-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9ace8d31ff.webp",
+   "sha256": "ab8d4433d839231f8cec9620a78e9e33e5f58f0903b7ccf239ead74e00f60ab5",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каменная ласта",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "4-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-1"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "65242dd1fcce7a4408aa8e2fcc7df277b0d839ece71ff25fdbbdfc28f9ee98ce",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 1. Каменная ласта",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "4-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "65242dd1fcce7a4408aa8e2fcc7df277b0d839ece71ff25fdbbdfc28f9ee98ce",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 1. Каменная ласта",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "4-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-2"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "537641edadf2303f27c6e5770b8ecc7973153086def011762b649617a2216ce0",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 2. Каменная ласта",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "537641edadf2303f27c6e5770b8ecc7973153086def011762b649617a2216ce0",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 2. Каменная ласта",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "5-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "6-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-3"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "2f8bd8c61aa7d32b96f286f52d3c48aa87eb21d6e0349ee972b05535fa2fe9cc",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 3. Каменная ласта",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "ledge-swallows-foe-4"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-4"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "2f8bd8c61aa7d32b96f286f52d3c48aa87eb21d6e0349ee972b05535fa2fe9cc",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 3. Каменная ласта",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "ledge-swallows-foe-4"
+    ],
+    "7-players": [
+     "ledge-swallows-foe-4"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "e4656f11929bb91567d00be77070b390ef9d5cfb1f57ece6e090fc622c7375b0",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 4. Каменная ласта",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "ledge-swallows-foe-5"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "e4656f11929bb91567d00be77070b390ef9d5cfb1f57ece6e090fc622c7375b0",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 4. Каменная ласта",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "ledge-swallows-foe-5"
+    ],
+    "8-players": [
+     "ledge-swallows-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "a20826e2ee5122b524098b31f369fd1367ad062132a6f0f6ac2ebd181a841a4c",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 5. Каменная ласта",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "ledge-swallows-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "a20826e2ee5122b524098b31f369fd1367ad062132a6f0f6ac2ebd181a841a4c",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 5. Каменная ласта",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "ledge-swallows-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-4ab8fd951c.webp",
+   "sha256": "00d0e79b683eaea7feb3870d561ca4eeebb54c8f8a005fc2baadbcbd57e50d2a",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Карьерный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "quarry-watch-foe-1"
+    ],
+    "4-players": [
+     "quarry-watch-foe-1"
+    ],
+    "5-players": [
+     "quarry-watch-foe-1"
+    ],
+    "6-players": [
+     "quarry-watch-foe-1"
+    ],
+    "7-players": [
+     "quarry-watch-foe-1"
+    ],
+    "8-players": [
+     "quarry-watch-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-4ab8fd951c.webp",
+   "sha256": "00d0e79b683eaea7feb3870d561ca4eeebb54c8f8a005fc2baadbcbd57e50d2a",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Карьерный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "quarry-watch-foe-1"
+    ],
+    "4-players": [
+     "quarry-watch-foe-1"
+    ],
+    "5-players": [
+     "quarry-watch-foe-1"
+    ],
+    "6-players": [
+     "quarry-watch-foe-1"
+    ],
+    "7-players": [
+     "quarry-watch-foe-1"
+    ],
+    "8-players": [
+     "quarry-watch-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "4e96034b853fea54a58cc357c1c11cb41c9960198cdf4d49f88b0713a4dde660",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 6. Карьерный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "quarry-watch-foe-2"
+    ],
+    "4-players": [
+     "quarry-watch-foe-2"
+    ],
+    "5-players": [
+     "quarry-watch-foe-2"
+    ],
+    "6-players": [
+     "quarry-watch-foe-2"
+    ],
+    "7-players": [
+     "quarry-watch-foe-2"
+    ],
+    "8-players": [
+     "quarry-watch-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "4e96034b853fea54a58cc357c1c11cb41c9960198cdf4d49f88b0713a4dde660",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 6. Карьерный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "quarry-watch-foe-2"
+    ],
+    "4-players": [
+     "quarry-watch-foe-2"
+    ],
+    "5-players": [
+     "quarry-watch-foe-2"
+    ],
+    "6-players": [
+     "quarry-watch-foe-2"
+    ],
+    "7-players": [
+     "quarry-watch-foe-2"
+    ],
+    "8-players": [
+     "quarry-watch-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "339782cfc47fe1733a116fab7584d797d816e50509d0aeedac3fddbceb7333a9",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 7. Карьерный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "quarry-watch-foe-3"
+    ],
+    "5-players": [
+     "quarry-watch-foe-3"
+    ],
+    "6-players": [
+     "quarry-watch-foe-3"
+    ],
+    "7-players": [
+     "quarry-watch-foe-3"
+    ],
+    "8-players": [
+     "quarry-watch-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "339782cfc47fe1733a116fab7584d797d816e50509d0aeedac3fddbceb7333a9",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 7. Карьерный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "quarry-watch-foe-3"
+    ],
+    "5-players": [
+     "quarry-watch-foe-3"
+    ],
+    "6-players": [
+     "quarry-watch-foe-3"
+    ],
+    "7-players": [
+     "quarry-watch-foe-3"
+    ],
+    "8-players": [
+     "quarry-watch-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "4c26e1390f262dd50eb0a44487ea1b3d21ea263a46cc6fbf28ae7f63d372680a",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 8. Карьерный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "quarry-watch-foe-4"
+    ],
+    "7-players": [
+     "quarry-watch-foe-4"
+    ],
+    "8-players": [
+     "quarry-watch-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "4c26e1390f262dd50eb0a44487ea1b3d21ea263a46cc6fbf28ae7f63d372680a",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 8. Карьерный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "quarry-watch-foe-4"
+    ],
+    "7-players": [
+     "quarry-watch-foe-4"
+    ],
+    "8-players": [
+     "quarry-watch-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "7cbc59a0d3260228ea806027dd159bc4c644fabafb40cef2612698d7adcdd020",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 9. Карьерный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "quarry-watch-foe-5"
+    ],
+    "8-players": [
+     "quarry-watch-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "7cbc59a0d3260228ea806027dd159bc4c644fabafb40cef2612698d7adcdd020",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 9. Карьерный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "quarry-watch-foe-5"
+    ],
+    "8-players": [
+     "quarry-watch-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "e4fbbb72bc83d6e6ea637134b187fa669f32b48ea86af78bce62832af9485a3f",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 10. Карьерный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "quarry-watch-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "e4fbbb72bc83d6e6ea637134b187fa669f32b48ea86af78bce62832af9485a3f",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 10. Карьерный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "quarry-watch-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9269213901.webp",
+   "sha256": "748fe8ab994c04fde4f483983f70b55e462776a3561d2ed48afdcdf95d019305",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каменный клешневик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reef-claws-foe-1"
+    ],
+    "4-players": [
+     "reef-claws-foe-1"
+    ],
+    "5-players": [
+     "reef-claws-foe-1"
+    ],
+    "6-players": [
+     "reef-claws-foe-1"
+    ],
+    "7-players": [
+     "reef-claws-foe-1"
+    ],
+    "8-players": [
+     "reef-claws-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/table/foes-foe-9269213901.webp",
+   "sha256": "748fe8ab994c04fde4f483983f70b55e462776a3561d2ed48afdcdf95d019305",
+   "originalSha256": "49d9c153ed90bb323db1cd5c141b195cf72ca290d433c64c6be5c9ec3b43cc82",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каменный клешневик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reef-claws-foe-1"
+    ],
+    "4-players": [
+     "reef-claws-foe-1"
+    ],
+    "5-players": [
+     "reef-claws-foe-1"
+    ],
+    "6-players": [
+     "reef-claws-foe-1"
+    ],
+    "7-players": [
+     "reef-claws-foe-1"
+    ],
+    "8-players": [
+     "reef-claws-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "21e7de5649513f37afbe8f5e3a9592a623d3f4962a669fe65c8281e0edd1f8ba",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 11. Каменный клешневик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "reef-claws-foe-2"
+    ],
+    "4-players": [
+     "reef-claws-foe-2"
+    ],
+    "5-players": [
+     "reef-claws-foe-2"
+    ],
+    "6-players": [
+     "reef-claws-foe-2"
+    ],
+    "7-players": [
+     "reef-claws-foe-2"
+    ],
+    "8-players": [
+     "reef-claws-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "21e7de5649513f37afbe8f5e3a9592a623d3f4962a669fe65c8281e0edd1f8ba",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 11. Каменный клешневик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "reef-claws-foe-2"
+    ],
+    "4-players": [
+     "reef-claws-foe-2"
+    ],
+    "5-players": [
+     "reef-claws-foe-2"
+    ],
+    "6-players": [
+     "reef-claws-foe-2"
+    ],
+    "7-players": [
+     "reef-claws-foe-2"
+    ],
+    "8-players": [
+     "reef-claws-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "49ef4c7c36d97ea2be40eba84376b59e314b811daf98694e0c060a51ce2d2ea7",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 12. Каменный клешневик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "reef-claws-foe-3"
+    ],
+    "5-players": [
+     "reef-claws-foe-3"
+    ],
+    "6-players": [
+     "reef-claws-foe-3"
+    ],
+    "7-players": [
+     "reef-claws-foe-3"
+    ],
+    "8-players": [
+     "reef-claws-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "49ef4c7c36d97ea2be40eba84376b59e314b811daf98694e0c060a51ce2d2ea7",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 12. Каменный клешневик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "reef-claws-foe-3"
+    ],
+    "5-players": [
+     "reef-claws-foe-3"
+    ],
+    "6-players": [
+     "reef-claws-foe-3"
+    ],
+    "7-players": [
+     "reef-claws-foe-3"
+    ],
+    "8-players": [
+     "reef-claws-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "78508c4f050ec1823a5e212e47323ce8a549a3d59b738d8d79048faac050106b",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 13. Каменный клешневик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "reef-claws-foe-4"
+    ],
+    "7-players": [
+     "reef-claws-foe-4"
+    ],
+    "8-players": [
+     "reef-claws-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "78508c4f050ec1823a5e212e47323ce8a549a3d59b738d8d79048faac050106b",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 13. Каменный клешневик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "reef-claws-foe-4"
+    ],
+    "7-players": [
+     "reef-claws-foe-4"
+    ],
+    "8-players": [
+     "reef-claws-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "5c504bcc1f9183fa5f27237436b32a0e3e857e6be83427a6426588accbf19bac",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 14. Каменный клешневик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "reef-claws-foe-5"
+    ],
+    "8-players": [
+     "reef-claws-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "5c504bcc1f9183fa5f27237436b32a0e3e857e6be83427a6426588accbf19bac",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 14. Каменный клешневик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "reef-claws-foe-5"
+    ],
+    "8-players": [
+     "reef-claws-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "8dd7380542f85894cba4f0002aa6a155e5c1aaec6ba8fe238b324da151d4da28",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 15. Каменный клешневик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "reef-claws-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/unwritten-god/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "8dd7380542f85894cba4f0002aa6a155e5c1aaec6ba8fe238b324da151d4da28",
+   "originalSha256": "c7991c46b98825859cbd5da9123622c3a0d12afd2204bbc50efcb53b006ee9ca",
+   "generated": "2026-12-12",
+   "prompt": "Sheet unwritten-god, cell 15. Каменный клешневик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "reef-claws-foe-6"
     ]
    }
   },

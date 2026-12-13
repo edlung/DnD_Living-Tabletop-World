@@ -1,0 +1,435 @@
+{
+  "title": "Школа перепутанных фамильяров",
+  "sheets": {
+    "story-familiar-school-1": {
+      "originalSha256": "0f5d7a8af89b8f3c7a1838bb1740a93c889191fb81b29895fd1e179d9a383cfa",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Школа перепутанных фамильяров. Косая долина полна уступов, зарослей и огромных насекомых. Школа учит людей и разумных фамильяров действовать вместе; здесь бывают ученики разных возрастов. Отклик — добровольная сказочная… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Двор Второго Крыла · Белый шов делит школьные ворота пополам, как нитка, которой кто-то прошил утро. Рама лёгкая, из… | Прочитать обе половины таблички | Лестница для саламандры | Куда идти после двора\nRow 2, from left to right: Wide view. Щетинистый склон · Щетинистый склон шуршит, хотя ветра почти нет: высокая жёсткая трава трётся сама о себя, и кажется,… | Ограда, которую можно снять | Рисунок на упаковке | Перехват или предупреждение\nRow 3, from left to right: Wide view. Белая нора · Белая нора начинается с корня — толстого, светлого, изогнутого, как окаменевшая молния. Говорят,… | Свет с двух сторон | Разница между двумя распоряжениями | Оставить доступ следующим\nRow 4, from left to right: Wide view. Три уступа · Три уступа поднимаются над заросшим оврагом широкими каменными ступенями, будто здесь когда-то… | Пара, которая уже договорилась | Крылья не вместо рук | Приказ приходится выполнить самому\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-familiar-school-5": {
+      "originalSha256": "5e693ba5ae90aa934063617b25c1d5d08a0c0d91ac186004b6c19b1675cc2ed0",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Школа перепутанных фамильяров. Косая долина полна уступов, зарослей и огромных насекомых. Школа учит людей и разумных фамильяров действовать вместе; здесь бывают ученики разных возрастов. Отклик — добровольная сказочная… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Полотняная галерея · Просека пахнет смолой и пыльной парусиной. Учебные тенты, натянутые между деревьями, образуют… | Сначала увидеть выходы | Ёж выбирает, что спасать | Пост без задержанных\nRow 2, from left to right: Wide view. Висячая расселина · Висячая расселина звенит от ветра: по её краям растут гибкие деревья с серебристой корой, и ветви,… | Чьё поручение выполняется | Подойти снаружи | Объявленная операция\nRow 3, from left to right: Wide view. Гулкая поляна · Гулкая поляна открывается внезапно, сразу за последними деревьями, и первое, что замечаешь, — звук:… | Предупреждение вместо приказа | Вынести то, что можно вынести | План с правом передумать\nRow 4, from left to right: Wide view. Раздвоенная скала · Раздвоенная скала стоит над тропой, как два поднятых заячьих уха, и между ними тянет прохладным… | Попытка объявлена вслух | Вместе, но с разными заданиями | Кто идёт рядом после этого\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "gate-across-morning",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "d3d9f05645d5dec1a226a76a24e0f7121a68ee74203ea74781ef994b2f791dff",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "gate-across-morning",
+      "page": "gate-across-morning-scene-1",
+      "file": "01-01.webp",
+      "sha256": "b2d642774cb43ab301ed9201622d7b162310846ce277f0a639115bfa028240b9",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "gate-across-morning",
+      "page": "gate-across-morning-scene-2",
+      "file": "01-02.webp",
+      "sha256": "4b6736267e33dc3b34fa337b51b0582626ee0f33a7804c4cbbc42c503995314b",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "gate-across-morning",
+      "page": "gate-across-morning-scene-3",
+      "file": "01-03.webp",
+      "sha256": "7bc52e322c732a414960cfab0c434a2309e55f7b9055b2b511a35c1d67946d8a",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-lines-on-slope",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "ce1115e5a65b3eb5f1481b9d3da4284cb9f0499615c4b562a1016665496fae6d",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-lines-on-slope",
+      "page": "three-lines-on-slope-scene-1",
+      "file": "02-01.webp",
+      "sha256": "10357431bf68d63db2a08dcf85ddcf2206afea3c9dbf8189f284eee77b2c2361",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-lines-on-slope",
+      "page": "three-lines-on-slope-scene-2",
+      "file": "02-02.webp",
+      "sha256": "e2da59d4e6f3c3d2a5f5c6cc732c8fe101a91f70d3879356048e132d8e91b3f8",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-lines-on-slope",
+      "page": "three-lines-on-slope-scene-3",
+      "file": "02-03.webp",
+      "sha256": "83a7e5340b9910a0341abaaa5796a7c108ad36b83cb1a2d37067d51bfb04679d",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "orders-under-root",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "897e4661eebdd0814a86784b9dcf2ad4f8faba73f41e7c6c80156ba134165a32",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "orders-under-root",
+      "page": "orders-under-root-scene-1",
+      "file": "03-01.webp",
+      "sha256": "088d96766af0a2fe705f7a9f782cff4cec221e95b014e3c5b20cc281d637f785",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "orders-under-root",
+      "page": "orders-under-root-scene-2",
+      "file": "03-02.webp",
+      "sha256": "c3ac42c7da3927935b796e41adb42254061c35bfe549af4bcf3cdd35078be064",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "orders-under-root",
+      "page": "orders-under-root-scene-3",
+      "file": "03-03.webp",
+      "sha256": "f7e0b8104f778289abb8628b8bd3626a2f40a3d169af0f7a0cae2035cc7fa2d6",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-refusals-on-ledges",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "106e0b642f0984a0466624beb8ec88f8ec9c68133066c7a729283de9b21e861e",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-refusals-on-ledges",
+      "page": "two-refusals-on-ledges-scene-1",
+      "file": "04-01.webp",
+      "sha256": "07bc69c36022f08c553571c0b6412254b3a283b2b16dcd190badfe24e65ad2f1",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-refusals-on-ledges",
+      "page": "two-refusals-on-ledges-scene-2",
+      "file": "04-02.webp",
+      "sha256": "66aa0a26a1b62ac92b6ebc6bef28cd8f7fe14d75b9fe395b3a1719c2a3861453",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-refusals-on-ledges",
+      "page": "two-refusals-on-ledges-scene-3",
+      "file": "04-03.webp",
+      "sha256": "9f08aa9e3f092d9b71fdf897e4a57bb726bc5ecfd30fe82f11fa315acf0ea267",
+      "sheet": "story-familiar-school-1",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "canvas-rescue",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "07fecdad1889b8485fe94c8c76e17f2a6e74e160076f648d3196e0506e963585",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "canvas-rescue",
+      "page": "canvas-rescue-scene-1",
+      "file": "05-01.webp",
+      "sha256": "84ee5b58dd4f4e679e5383b3e326d69d9ab7f64a341dc2c53278635d77abda31",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "canvas-rescue",
+      "page": "canvas-rescue-scene-2",
+      "file": "05-02.webp",
+      "sha256": "9a954aea6daa2736f96523cf1589f6b13f22394d7973f6bfc4041e5b0e37b7fb",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "canvas-rescue",
+      "page": "canvas-rescue-scene-3",
+      "file": "05-03.webp",
+      "sha256": "806f266e0f0ba4b8e5791405369f41882783715c1dfe74bd611b570656c90a0f",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "unfasten-the-blockade",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "e9cf5e0414703759cce504b7c6ebdb58e9f9c38c264b270de3c9e80b51fd6479",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unfasten-the-blockade",
+      "page": "unfasten-the-blockade-scene-1",
+      "file": "06-01.webp",
+      "sha256": "cd94b997eb4aba27ee423f5d5f8113027197923a55ad3fdf512e93e8c34fe4b3",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unfasten-the-blockade",
+      "page": "unfasten-the-blockade-scene-2",
+      "file": "06-02.webp",
+      "sha256": "33355f615109b562f99cae6e6ce8417738b7b42fad020e6dc7bc3683a4973bb4",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unfasten-the-blockade",
+      "page": "unfasten-the-blockade-scene-3",
+      "file": "06-03.webp",
+      "sha256": "7f2728151fa326a520e7a17ed3fc4a41c84d5de7888e225bb540ec0d7ee56262",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "camp-with-open-choices",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "de93ccaa2be60793fe6545b59baf6f9bd8f994718e119678ba42f9d07580a1b5",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "camp-with-open-choices",
+      "page": "camp-with-open-choices-scene-1",
+      "file": "07-01.webp",
+      "sha256": "207d14b5e1a22ee850952d19babb31802ec4a7cfbfdd81eb857d51073b896afc",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "camp-with-open-choices",
+      "page": "camp-with-open-choices-scene-2",
+      "file": "07-02.webp",
+      "sha256": "e54e0ba73d975f3d030bfea34eee58c60f23d03cbabe241b981d36f7c61fd54f",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "camp-with-open-choices",
+      "page": "camp-with-open-choices-scene-3",
+      "file": "07-03.webp",
+      "sha256": "a3cdb09b3ed7c29dcf950a84e036d430162afd06b6707d6e9e2b5f90b16f791c",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hands-on-the-open-leaf",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "e5311406de4ede8558a17f10f3e10e26734129def316d0dc0c2d6d461e41e3f8",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hands-on-the-open-leaf",
+      "page": "hands-on-the-open-leaf-scene-1",
+      "file": "08-01.webp",
+      "sha256": "61430a6dbaa88f0885b89fb2d412a8e8c703c22e7451595bcd20b52b2570984c",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hands-on-the-open-leaf",
+      "page": "hands-on-the-open-leaf-scene-2",
+      "file": "08-02.webp",
+      "sha256": "b599a49baa81ec073de3fa44d70ea275396d56d9a29f7028424fd344e9a90579",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hands-on-the-open-leaf",
+      "page": "hands-on-the-open-leaf-scene-3",
+      "file": "08-03.webp",
+      "sha256": "b9258c7d6bdad4febe724022430abc90712176d0a00fd45d441c5da2ef50e68a",
+      "sheet": "story-familiar-school-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

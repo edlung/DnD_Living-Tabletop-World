@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { InventoryItem } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId } from 'react';
@@ -40,6 +41,7 @@ export function PartyStash({
                   onTake(item.itemId);
                 }}
               >
+                <PlayerActionGlyph name="give" />
                 {t('Take')}
               </button>
             </li>

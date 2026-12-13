@@ -4,6 +4,7 @@ import type {
   CharacterSheet,
   ClassId,
   DamageType,
+  Skill,
   WeaponId,
 } from '@ltw/contracts';
 
@@ -110,6 +111,9 @@ export const evasion = (sheet: CharacterSheet): boolean =>
 
 /** Reliable Talent: a d20 of 9 or lower is a 10 for a check with a skill it is proficient in. */
 export const reliableTalent = (sheet: CharacterSheet): boolean => levelIn(sheet, 'rogue') >= 7;
+
+export const skillCheckMinimum = (sheet: CharacterSheet, skill: Skill): 1 | 10 =>
+  reliableTalent(sheet) && sheet.skills.proficient.includes(skill) ? 10 : 1;
 
 /** The class features the World Engine applies on its own, as the sheet shows them. */
 export function appliedFeatures(sheet: CharacterSheet): AppliedFeature[] {

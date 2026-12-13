@@ -1,0 +1,273 @@
+{
+  "games": [
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "numbers": ["17", "17", "17"],
+      "phase": "Через мастера · Показано на ТВ",
+      "afterClose": "Экран стола\n\nОжидание подключения · Откройте ТВ из книги или листа"
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "numbers": ["10", "10", "10"],
+      "phase": "Через мастера · Показано на ТВ",
+      "afterClose": "Экран стола\n\nОжидание подключения · Откройте ТВ из книги или листа"
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "numbers": ["4", "4", "4"],
+      "phase": "Через мастера · Показано на ТВ",
+      "afterClose": "Экран стола\n\nОжидание подключения · Откройте ТВ из книги или листа"
+    }
+  ],
+  "scans": [
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "duration",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "queued",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "next",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "visible",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "screen",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "guide",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "offer",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "compare",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 320,
+      "height": 480,
+      "step": "outcome",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "duration",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "queued",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "next",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "visible",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "screen",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "guide",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "offer",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "compare",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "webkit",
+      "width": 568,
+      "height": 320,
+      "step": "outcome",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "duration",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "queued",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "next",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "visible",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "screen",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "guide",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "offer",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "compare",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    },
+    {
+      "name": "chromium",
+      "width": 1366,
+      "height": 820,
+      "step": "outcome",
+      "overflow": false,
+      "offscreen": [],
+      "violations": []
+    }
+  ]
+}

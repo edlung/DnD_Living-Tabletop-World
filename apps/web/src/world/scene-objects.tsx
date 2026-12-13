@@ -58,7 +58,11 @@ function SceneObject({
         <strong>{name}</strong>
         <span className="name-plate-kind">{t(entity.kind)}</span>
       </span>
-      <span className="object-state" id={stateId}>
+      <span
+        className="object-state"
+        id={stateId}
+        data-ordinary={(entity.status === 'active' && !condition(entity)) || undefined}
+      >
         {entity.status ? statusWord(t, entity.kind, entity.status) : t('Not observed')}
         {entity.vitals?.wounded ? t(' · wounded') : ''}
         {entity.vitals?.unconscious ? t(' · unconscious') : ''}
@@ -76,11 +80,13 @@ function SceneObject({
 export function SceneObjects({
   present,
   directory,
+  labels,
   selectedId,
   onSelect,
 }: {
   readonly present: readonly EntityPresentation[];
   readonly directory: readonly EntityRef[];
+  readonly labels?: ReadonlyMap<string, string>;
   readonly selectedId: string | null;
   readonly onSelect: (entityId: string, kind: EntityKind) => void;
 }) {
@@ -92,6 +98,7 @@ export function SceneObjects({
           <SceneObject
             entity={entity}
             name={
+              labels?.get(entity.entityId) ??
               directory.find((item) => item.entityId === entity.entityId)?.name ??
               unidentifiedName(t, entity.kind)
             }

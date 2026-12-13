@@ -78,31 +78,16 @@ describe('the story cast over HTTP', () => {
       table.send('POST', `${BASE}/display/cast`, { cookie }, { cast });
     const read = (cookie: string) => table.send('GET', `${BASE}/display/cast`, { cookie });
 
-    expect((await put({ kind: 'story', entityId: SECRET, text: WORDS })).statusCode).toBe(200);
-    // The DM reads the cast as cast; the display the words alone, and nothing of the picture.
-    expect((await read(dm)).json<CastResponse>().cast).toEqual({
-      kind: 'story',
-      entityId: SECRET,
-      text: WORDS,
-    });
-    const shown = await read(display);
-    expect(shown.json<CastResponse>().cast).toEqual({ kind: 'story', entityId: null, text: WORDS });
-    expect(shown.body).not.toContain(SECRET);
-
-    expect((await put({ kind: 'story', entityId: 'market-square', text: WORDS })).statusCode).toBe(
-      200,
+    expect((await put({ kind: 'story', entityId: SECRET, text: WORDS })).statusCode).toBe(400);
+    await table.displays.writeCast(
+      'ravenford',
+      { kind: 'story', entityId: SECRET, text: WORDS },
+      new Date(table.clock.now()).toISOString(),
     );
-    expect((await read(display)).json<CastResponse>().cast).toMatchObject({
-      entityId: 'market-square',
-    });
-    // A picture of nothing in the world, words too long, and a display's own try are refused.
-    expect((await put({ kind: 'story', entityId: 'no-such-thing', text: WORDS })).statusCode).toBe(
-      404,
-    );
-    expect((await put({ kind: 'story', text: 'x'.repeat(STORY_CAST_CHARS + 1) })).statusCode).toBe(
-      400,
-    );
-    expect((await put({ kind: 'story', text: WORDS }, display)).statusCode).toBe(403);
+    const receipt = await read(display);
+    expect(receipt.json<CastResponse>().cast).toEqual({ kind: 'scene', locationId: null });
+    expect(receipt.body).not.toContain(SECRET);
+    expect(receipt.body).not.toContain(WORDS);
     await table.app.close();
   });
 });

@@ -6,10 +6,11 @@ import type {
   KnowledgeView,
 } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
-import { useCallback } from 'react';
+import { useCallback, useContext } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { NpcProfile, type ProfileEditing } from '../authoring/npc-profile.tsx';
 import { NpcShop } from '../dm/npc-shop.tsx';
 import { ChangeByHand } from '../dm/editors/change-by-hand.tsx';
@@ -18,8 +19,8 @@ import { ContextActions } from '../exploration/context-actions.tsx';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { EntityImages } from '../images/entity-images.tsx';
 import { useHeldImage } from '../visual/approved-images.ts';
-import { Glyph } from '../visual/glyph.tsx';
-import { isFigure } from '../visual/glyph-map.ts';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
+import { isFigure, kindGlyph } from '../visual/glyph-map.ts';
 import { IconButton } from '../visual/icon-button.tsx';
 import { KnowledgeBadge, KnowledgeCards } from '../visual/knowledge-cards.tsx';
 import { Medallion } from '../visual/medallion.tsx';
@@ -87,10 +88,11 @@ export function EntityDetails({
   readonly profileEditing?: ProfileEditing | null;
 }) {
   const t = useT();
+  const bookCard = useContext(CampaignThemeContext) === 'lighthouse';
   const acting = effectivePerspective.startsWith('CHARACTER:');
   const image = usePortrait(api, entityId);
   // People keep their round portrait; a thing or a place shows its approved image as a plate.
-  const plate = useHeldImage(isFigure(kind) ? null : image);
+  const plate = useHeldImage(bookCard || !isFigure(kind) ? image : null);
   const load = useCallback(
     async (signal: AbortSignal) => {
       const path = `entities/${encodeURIComponent(entityId)}`;
@@ -111,6 +113,17 @@ export function EntityDetails({
     (kind === 'character' && effectivePerspective === `CHARACTER:${entityId}`);
   const visible = resource.status === 'ready' ? resource.value.context?.context.visibleState : null;
   const names = distinctNames(t, directory);
+  const fullSheet = canReadSheet && (
+    <div className="sheet-access">
+      <button className="primary-button" aria-haspopup="dialog" onClick={onOpenSheet}>
+        <PlayerActionGlyph name="character" />
+        {t('Full character sheet')}
+      </button>
+    </div>
+  );
+  const illustrations = (
+    <EntityImages entityId={entityId} kind={kind} name={name ?? unidentifiedName(t, kind)} />
+  );
   return (
     <>
       <header className={`details-header${plate.held ? ' details-header--plate' : ''}`}>
@@ -122,7 +135,7 @@ export function EntityDetails({
           <Medallion image={image} kind={kind} size="xl" />
         )}
         <div className="details-title">
-          <p className="eyebrow">{t('A closer look')}</p>
+          {!bookCard && <p className="eyebrow">{t('A closer look')}</p>}
           <h2>{name ?? unidentifiedName(t, kind)}</h2>
           <p className="entity-kind">{t(kind)}</p>
         </div>
@@ -141,6 +154,7 @@ export function EntityDetails({
         />
       ) : (
         <>
+          {bookCard && fullSheet}
           {resource.value.context && visible && (
             <>
               <ul className="details-facts">
@@ -180,6 +194,7 @@ export function EntityDetails({
           )}
           {resource.value.knowledge && (
             <Leads
+              bookCard={bookCard}
               knowledge={resource.value.knowledge}
               entityId={entityId}
               names={names}
@@ -215,18 +230,25 @@ export function EntityDetails({
               presentIds={presentIds}
             />
           )}
-          <EntityImages entityId={entityId} kind={kind} name={name ?? unidentifiedName(t, kind)} />
+          {bookCard ? (
+            <details key={entityId} className="disclosure card-illustrations">
+              <summary>
+                <PlayerActionGlyph name="picture" />
+                {t('Illustrations')}
+              </summary>
+              {illustrations}
+            </details>
+          ) : (
+            illustrations
+          )}
           <details className="disclosure">
-            <summary>{t('Full knowledge')}</summary>
+            <summary>
+              <PlayerActionGlyph name="evidence" />
+              {t('Full knowledge')}
+            </summary>
             <KnowledgeCards knowledge={resource.value.knowledge?.knowledge ?? []} />
           </details>
-          {canReadSheet && (
-            <div className="sheet-access">
-              <button className="primary-button" aria-haspopup="dialog" onClick={onOpenSheet}>
-                {t('Full character sheet')}
-              </button>
-            </div>
-          )}
+          {!bookCard && fullSheet}
         </>
       )}
     </>
@@ -238,11 +260,13 @@ export function EntityDetails({
  * contradictions to look at. Nothing is shown when there is neither (no heading over nothing).
  */
 function Leads({
+  bookCard,
   knowledge,
   entityId,
   names,
   onSelect,
 }: {
+  readonly bookCard: boolean;
   readonly knowledge: EntityKnowledgeResponse;
   readonly entityId: string;
   readonly names: ReadonlyMap<string, string>;
@@ -262,11 +286,19 @@ function Leads({
           {related.map((entity) => (
             <button
               key={entity.entityId}
+              aria-label={
+                bookCard
+                  ? t('Explore {place}', { place: names.get(entity.entityId) ?? entity.name })
+                  : undefined
+              }
               onClick={() => {
                 onSelect(entity.entityId, entity.kind);
               }}
             >
-              {t('Explore {place}', { place: names.get(entity.entityId) ?? entity.name })}
+              <PlayerActionGlyph name={bookCard ? kindGlyph(entity.kind) : 'travel'} />
+              {bookCard
+                ? (names.get(entity.entityId) ?? entity.name)
+                : t('Explore {place}', { place: names.get(entity.entityId) ?? entity.name })}
             </button>
           ))}
         </div>

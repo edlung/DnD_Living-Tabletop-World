@@ -21,7 +21,7 @@ import { accountData, forgetAccount, type PrivacyDependencies } from './privacy.
 export function registerPrivacyRoutes(
   app: FastifyInstance,
   deps: AccountRouteDependencies &
-    Pick<PrivacyDependencies, 'chat' | 'table' | 'reflections' | 'ending' | 'notes'>,
+    Pick<PrivacyDependencies, 'chat' | 'table' | 'reflections' | 'ending' | 'notes' | 'studio'>,
 ): void {
   const { accounts, accountLimits, credentials, clock } = deps.signIn;
   const privacy: PrivacyDependencies = {

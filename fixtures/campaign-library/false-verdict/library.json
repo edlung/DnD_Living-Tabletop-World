@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "e56529589ae13baa8b51247e86348e54f2d645f1de68f1c6bf98a397ad8abee9"
+   "digest": "8f5b15fdfc951406efa2e1ff350b454ab0095a3ceacfc221e67c096772171c01"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "1640000ee5a9fb9e5740a26fcc0e1006add7dbf8621fc0cee5120d0327fc26c8"
+   "digest": "fc14050703d246e6464a7cd2ee63fc1aa342e2f5c79a9712e871188599ce046a"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "bf172fdf650a15c74a690b56e042f13607b35dcced646c7efba31838c7ec350c"
+   "digest": "83b17b032326bc1cd339d0480ed01e5abbcf97260ea505342b36c4708abf9df1"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "e8c2a4746c597a1cd0179495b3b8be099dca9ac1634bf8d1949815b5e31b6e4e"
+   "digest": "83a4250d97f8a22e529f04e375ced473ad9fa54b6c050cfb6576411072ca5b46"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "31c6433ad565a0c04537dfa88200815aa8ed5997a738c2a2b4ba1a3fe5b5553f"
+   "digest": "d26e1397ab939f88c591aefa8d53dcdf4b64e22e0a58ffe9ba4c0031b7da615a"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2195cc465b3ad175ba39a126376be6235d8c9f7d6bbdcd0237716c476076c54e"
+   "digest": "90a22b9ef4b7222384aa31cfc51d54d875c9589f60eb589b58f961a92c24c8fc"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "ac10dce1712f55fbc4400f5ea7ee8e4d18681188710301349f99ac8c5557667d"
+  "sha256": "5c8ed50b5fc133ce6850b1b110af7231ae86b98c2c042f0a06a3e7597a117dc7",
+  "illustrations": "campaigns/noir-2026/false-verdict/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -917,306 +918,6 @@
    "derivedFrom": "denis-brom.webp"
   },
   {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-1686f60e19.webp",
-   "sha256": "a2b99653aeaa74918f52040a17435d2ddfa1cb061bd72050fe9a0008b882dfde",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сторож товарного двора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2"
-    ],
-    "4-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3"
-    ],
-    "5-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3"
-    ],
-    "6-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4"
-    ],
-    "7-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4",
-     "yard-passage-foe-5"
-    ],
-    "8-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4",
-     "yard-passage-foe-5",
-     "yard-passage-foe-6"
-    ]
-   },
-   "file": "foe-1686f60e19.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-1686f60e19.webp",
-   "sha256": "a2b99653aeaa74918f52040a17435d2ddfa1cb061bd72050fe9a0008b882dfde",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сторож товарного двора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2"
-    ],
-    "4-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3"
-    ],
-    "5-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3"
-    ],
-    "6-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4"
-    ],
-    "7-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4",
-     "yard-passage-foe-5"
-    ],
-    "8-players": [
-     "yard-passage-foe-1",
-     "yard-passage-foe-2",
-     "yard-passage-foe-3",
-     "yard-passage-foe-4",
-     "yard-passage-foe-5",
-     "yard-passage-foe-6"
-    ]
-   },
-   "file": "foe-1686f60e19--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-1686f60e19.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-8bf532f132.webp",
-   "sha256": "4fe88e3146a4aaab3cb0e02c33f2cbe150c9093ffff96bb545c4222e25e11072",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Архивный дежурный",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2"
-    ],
-    "4-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3"
-    ],
-    "5-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3"
-    ],
-    "6-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4"
-    ],
-    "7-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4",
-     "archive-frame-foe-5"
-    ],
-    "8-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4",
-     "archive-frame-foe-5",
-     "archive-frame-foe-6"
-    ]
-   },
-   "file": "foe-8bf532f132.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-8bf532f132.webp",
-   "sha256": "4fe88e3146a4aaab3cb0e02c33f2cbe150c9093ffff96bb545c4222e25e11072",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Архивный дежурный",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2"
-    ],
-    "4-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3"
-    ],
-    "5-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3"
-    ],
-    "6-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4"
-    ],
-    "7-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4",
-     "archive-frame-foe-5"
-    ],
-    "8-players": [
-     "archive-frame-foe-1",
-     "archive-frame-foe-2",
-     "archive-frame-foe-3",
-     "archive-frame-foe-4",
-     "archive-frame-foe-5",
-     "archive-frame-foe-6"
-    ]
-   },
-   "file": "foe-8bf532f132--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-8bf532f132.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-0c04e35ffc.webp",
-   "sha256": "5f73658b9612d459234b18d4c749303b26f2244a2d69daa7915df88dcdb11542",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2"
-    ],
-    "4-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3"
-    ],
-    "5-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3"
-    ],
-    "6-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4"
-    ],
-    "7-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4",
-     "hall-door-foe-5"
-    ],
-    "8-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4",
-     "hall-door-foe-5",
-     "hall-door-foe-6"
-    ]
-   },
-   "file": "foe-0c04e35ffc.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-0c04e35ffc.webp",
-   "sha256": "5f73658b9612d459234b18d4c749303b26f2244a2d69daa7915df88dcdb11542",
-   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2"
-    ],
-    "4-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3"
-    ],
-    "5-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3"
-    ],
-    "6-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4"
-    ],
-    "7-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4",
-     "hall-door-foe-5"
-    ],
-    "8-players": [
-     "hall-door-foe-1",
-     "hall-door-foe-2",
-     "hall-door-foe-3",
-     "hall-door-foe-4",
-     "hall-door-foe-5",
-     "hall-door-foe-6"
-    ]
-   },
-   "file": "foe-0c04e35ffc--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-0c04e35ffc.webp"
-  },
-  {
    "source": "campaigns/noir-2026/false-verdict/assets/table/places-claims-office.webp",
    "sha256": "5511b1b170c8fd1006889d58f2d4fb13d3d241e58f1e38966f42495b19416186",
    "originalSha256": "56cf095be5d6dca201af0095feb7b4101c20738a5306a97b893d57a6cff779c1",
@@ -1939,6 +1640,960 @@
     ],
     "8-players": [
      "hearing-hall"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-1686f60e19.webp",
+   "sha256": "a2b99653aeaa74918f52040a17435d2ddfa1cb061bd72050fe9a0008b882dfde",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сторож товарного двора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-passage-foe-1"
+    ],
+    "4-players": [
+     "yard-passage-foe-1"
+    ],
+    "5-players": [
+     "yard-passage-foe-1"
+    ],
+    "6-players": [
+     "yard-passage-foe-1"
+    ],
+    "7-players": [
+     "yard-passage-foe-1"
+    ],
+    "8-players": [
+     "yard-passage-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-1686f60e19.webp",
+   "sha256": "a2b99653aeaa74918f52040a17435d2ddfa1cb061bd72050fe9a0008b882dfde",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сторож товарного двора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-passage-foe-1"
+    ],
+    "4-players": [
+     "yard-passage-foe-1"
+    ],
+    "5-players": [
+     "yard-passage-foe-1"
+    ],
+    "6-players": [
+     "yard-passage-foe-1"
+    ],
+    "7-players": [
+     "yard-passage-foe-1"
+    ],
+    "8-players": [
+     "yard-passage-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "8c8cbdbfe533ca28eb62045a336fc4a2441a64e72932a2995ef1037096fc1ca0",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 1. Сторож товарного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "yard-passage-foe-2"
+    ],
+    "4-players": [
+     "yard-passage-foe-2"
+    ],
+    "5-players": [
+     "yard-passage-foe-2"
+    ],
+    "6-players": [
+     "yard-passage-foe-2"
+    ],
+    "7-players": [
+     "yard-passage-foe-2"
+    ],
+    "8-players": [
+     "yard-passage-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "8c8cbdbfe533ca28eb62045a336fc4a2441a64e72932a2995ef1037096fc1ca0",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 1. Сторож товарного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "yard-passage-foe-2"
+    ],
+    "4-players": [
+     "yard-passage-foe-2"
+    ],
+    "5-players": [
+     "yard-passage-foe-2"
+    ],
+    "6-players": [
+     "yard-passage-foe-2"
+    ],
+    "7-players": [
+     "yard-passage-foe-2"
+    ],
+    "8-players": [
+     "yard-passage-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "602141cdab5e988d0e320d137472d12e60f5463bc7b7b0eddfb1ec76ccd09ca9",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 2. Сторож товарного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "yard-passage-foe-3"
+    ],
+    "5-players": [
+     "yard-passage-foe-3"
+    ],
+    "6-players": [
+     "yard-passage-foe-3"
+    ],
+    "7-players": [
+     "yard-passage-foe-3"
+    ],
+    "8-players": [
+     "yard-passage-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "602141cdab5e988d0e320d137472d12e60f5463bc7b7b0eddfb1ec76ccd09ca9",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 2. Сторож товарного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "yard-passage-foe-3"
+    ],
+    "5-players": [
+     "yard-passage-foe-3"
+    ],
+    "6-players": [
+     "yard-passage-foe-3"
+    ],
+    "7-players": [
+     "yard-passage-foe-3"
+    ],
+    "8-players": [
+     "yard-passage-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "31926944d806dddea40d9d987a3fd6fa46ad6b359c64e92e0b65df8f0530d8d6",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 3. Сторож товарного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "yard-passage-foe-4"
+    ],
+    "7-players": [
+     "yard-passage-foe-4"
+    ],
+    "8-players": [
+     "yard-passage-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "31926944d806dddea40d9d987a3fd6fa46ad6b359c64e92e0b65df8f0530d8d6",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 3. Сторож товарного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "yard-passage-foe-4"
+    ],
+    "7-players": [
+     "yard-passage-foe-4"
+    ],
+    "8-players": [
+     "yard-passage-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "455bb64653788046fe176b0c3c459edcf933836492bb6549bcecb83b4b4a904e",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 4. Сторож товарного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "yard-passage-foe-5"
+    ],
+    "8-players": [
+     "yard-passage-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "455bb64653788046fe176b0c3c459edcf933836492bb6549bcecb83b4b4a904e",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 4. Сторож товарного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "yard-passage-foe-5"
+    ],
+    "8-players": [
+     "yard-passage-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "6bf8ce765a39009fd37ac06323cbfcbdbf31fbb63009f8fbfa621549e0b91576",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 5. Сторож товарного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "yard-passage-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "6bf8ce765a39009fd37ac06323cbfcbdbf31fbb63009f8fbfa621549e0b91576",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 5. Сторож товарного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "yard-passage-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-8bf532f132.webp",
+   "sha256": "4fe88e3146a4aaab3cb0e02c33f2cbe150c9093ffff96bb545c4222e25e11072",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Архивный дежурный",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "archive-frame-foe-1"
+    ],
+    "4-players": [
+     "archive-frame-foe-1"
+    ],
+    "5-players": [
+     "archive-frame-foe-1"
+    ],
+    "6-players": [
+     "archive-frame-foe-1"
+    ],
+    "7-players": [
+     "archive-frame-foe-1"
+    ],
+    "8-players": [
+     "archive-frame-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-8bf532f132.webp",
+   "sha256": "4fe88e3146a4aaab3cb0e02c33f2cbe150c9093ffff96bb545c4222e25e11072",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Архивный дежурный",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "archive-frame-foe-1"
+    ],
+    "4-players": [
+     "archive-frame-foe-1"
+    ],
+    "5-players": [
+     "archive-frame-foe-1"
+    ],
+    "6-players": [
+     "archive-frame-foe-1"
+    ],
+    "7-players": [
+     "archive-frame-foe-1"
+    ],
+    "8-players": [
+     "archive-frame-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "62a2d63abc0681ee297e86d1099f1d60f2f8e57e9f69e024677389093a0cc449",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 6. Архивный дежурный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "archive-frame-foe-2"
+    ],
+    "4-players": [
+     "archive-frame-foe-2"
+    ],
+    "5-players": [
+     "archive-frame-foe-2"
+    ],
+    "6-players": [
+     "archive-frame-foe-2"
+    ],
+    "7-players": [
+     "archive-frame-foe-2"
+    ],
+    "8-players": [
+     "archive-frame-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "62a2d63abc0681ee297e86d1099f1d60f2f8e57e9f69e024677389093a0cc449",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 6. Архивный дежурный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "archive-frame-foe-2"
+    ],
+    "4-players": [
+     "archive-frame-foe-2"
+    ],
+    "5-players": [
+     "archive-frame-foe-2"
+    ],
+    "6-players": [
+     "archive-frame-foe-2"
+    ],
+    "7-players": [
+     "archive-frame-foe-2"
+    ],
+    "8-players": [
+     "archive-frame-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "5fa29af6af120be9d1f65a9c3db748f22435f4fc996571f561809cd19ed0f53a",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 7. Архивный дежурный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "archive-frame-foe-3"
+    ],
+    "5-players": [
+     "archive-frame-foe-3"
+    ],
+    "6-players": [
+     "archive-frame-foe-3"
+    ],
+    "7-players": [
+     "archive-frame-foe-3"
+    ],
+    "8-players": [
+     "archive-frame-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "5fa29af6af120be9d1f65a9c3db748f22435f4fc996571f561809cd19ed0f53a",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 7. Архивный дежурный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "archive-frame-foe-3"
+    ],
+    "5-players": [
+     "archive-frame-foe-3"
+    ],
+    "6-players": [
+     "archive-frame-foe-3"
+    ],
+    "7-players": [
+     "archive-frame-foe-3"
+    ],
+    "8-players": [
+     "archive-frame-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "18d1d17f2f1ef9a8ea80d162f4693e00461fb24ee2d15f9a6f8b9926741389d3",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 8. Архивный дежурный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "archive-frame-foe-4"
+    ],
+    "7-players": [
+     "archive-frame-foe-4"
+    ],
+    "8-players": [
+     "archive-frame-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "18d1d17f2f1ef9a8ea80d162f4693e00461fb24ee2d15f9a6f8b9926741389d3",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 8. Архивный дежурный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "archive-frame-foe-4"
+    ],
+    "7-players": [
+     "archive-frame-foe-4"
+    ],
+    "8-players": [
+     "archive-frame-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "e3744f1e10fe4dbd73d13847def44fe179aa5cc54de789fa6c2394e7a794ac39",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 9. Архивный дежурный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "archive-frame-foe-5"
+    ],
+    "8-players": [
+     "archive-frame-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "e3744f1e10fe4dbd73d13847def44fe179aa5cc54de789fa6c2394e7a794ac39",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 9. Архивный дежурный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "archive-frame-foe-5"
+    ],
+    "8-players": [
+     "archive-frame-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "a1e07ab2a75aa653c0d1beadc6b186c2f848a522b986710f17a89a221ad04a79",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 10. Архивный дежурный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "archive-frame-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "a1e07ab2a75aa653c0d1beadc6b186c2f848a522b986710f17a89a221ad04a79",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 10. Архивный дежурный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "archive-frame-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-0c04e35ffc.webp",
+   "sha256": "5f73658b9612d459234b18d4c749303b26f2244a2d69daa7915df88dcdb11542",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "hall-door-foe-1"
+    ],
+    "4-players": [
+     "hall-door-foe-1"
+    ],
+    "5-players": [
+     "hall-door-foe-1"
+    ],
+    "6-players": [
+     "hall-door-foe-1"
+    ],
+    "7-players": [
+     "hall-door-foe-1"
+    ],
+    "8-players": [
+     "hall-door-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/table/foes-foe-0c04e35ffc.webp",
+   "sha256": "5f73658b9612d459234b18d4c749303b26f2244a2d69daa7915df88dcdb11542",
+   "originalSha256": "5903122c45c56d8035a8536d1c664c782988eecf370fa7d86f60dead490e9cc2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "hall-door-foe-1"
+    ],
+    "4-players": [
+     "hall-door-foe-1"
+    ],
+    "5-players": [
+     "hall-door-foe-1"
+    ],
+    "6-players": [
+     "hall-door-foe-1"
+    ],
+    "7-players": [
+     "hall-door-foe-1"
+    ],
+    "8-players": [
+     "hall-door-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "cf5a574d3dd49503a4cd9b2ca0150f7f0065cf0bbc9eef05c13e71038557c9f6",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 11. Упрямый посетитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "hall-door-foe-2"
+    ],
+    "4-players": [
+     "hall-door-foe-2"
+    ],
+    "5-players": [
+     "hall-door-foe-2"
+    ],
+    "6-players": [
+     "hall-door-foe-2"
+    ],
+    "7-players": [
+     "hall-door-foe-2"
+    ],
+    "8-players": [
+     "hall-door-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "cf5a574d3dd49503a4cd9b2ca0150f7f0065cf0bbc9eef05c13e71038557c9f6",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 11. Упрямый посетитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "hall-door-foe-2"
+    ],
+    "4-players": [
+     "hall-door-foe-2"
+    ],
+    "5-players": [
+     "hall-door-foe-2"
+    ],
+    "6-players": [
+     "hall-door-foe-2"
+    ],
+    "7-players": [
+     "hall-door-foe-2"
+    ],
+    "8-players": [
+     "hall-door-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "4f6dc1c03dbda18d157a1bb42356fb3721aa35564f4cb4f288fc3b060493342f",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 12. Упрямый посетитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "hall-door-foe-3"
+    ],
+    "5-players": [
+     "hall-door-foe-3"
+    ],
+    "6-players": [
+     "hall-door-foe-3"
+    ],
+    "7-players": [
+     "hall-door-foe-3"
+    ],
+    "8-players": [
+     "hall-door-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "4f6dc1c03dbda18d157a1bb42356fb3721aa35564f4cb4f288fc3b060493342f",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 12. Упрямый посетитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "hall-door-foe-3"
+    ],
+    "5-players": [
+     "hall-door-foe-3"
+    ],
+    "6-players": [
+     "hall-door-foe-3"
+    ],
+    "7-players": [
+     "hall-door-foe-3"
+    ],
+    "8-players": [
+     "hall-door-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "75b58438f187e22487cb9ed43a51e52e3d3809cff934efa9558da5d13563db94",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 13. Упрямый посетитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "hall-door-foe-4"
+    ],
+    "7-players": [
+     "hall-door-foe-4"
+    ],
+    "8-players": [
+     "hall-door-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "75b58438f187e22487cb9ed43a51e52e3d3809cff934efa9558da5d13563db94",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 13. Упрямый посетитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "hall-door-foe-4"
+    ],
+    "7-players": [
+     "hall-door-foe-4"
+    ],
+    "8-players": [
+     "hall-door-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "0bf8b2797a84da67e44a5b046d5c0567ac31b3220b543431cadc61b1ad1db8c2",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 14. Упрямый посетитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "hall-door-foe-5"
+    ],
+    "8-players": [
+     "hall-door-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "0bf8b2797a84da67e44a5b046d5c0567ac31b3220b543431cadc61b1ad1db8c2",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 14. Упрямый посетитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "hall-door-foe-5"
+    ],
+    "8-players": [
+     "hall-door-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "c2a2cd6aa3244f26f048fbb93acfe34544ab53c77970e299b1ef01c0060d6241",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 15. Упрямый посетитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "hall-door-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/false-verdict/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "c2a2cd6aa3244f26f048fbb93acfe34544ab53c77970e299b1ef01c0060d6241",
+   "originalSha256": "36711f7f76b0f5558c94454691836bfde6c8d17b40f7e58c4887d38adb198d50",
+   "generated": "2026-12-12",
+   "prompt": "Sheet false-verdict, cell 15. Упрямый посетитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "hall-door-foe-6"
     ]
    }
   },

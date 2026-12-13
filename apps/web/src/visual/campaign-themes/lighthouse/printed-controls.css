@@ -1,0 +1,276 @@
+/* Editing marks belong to the printed line. The focus ring appears when the reader uses the keyboard. */
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse']
+    :is(
+      .edition-manuscript,
+      .sheet--dice .sheet-body,
+      .builder-body,
+      .hero-panel,
+      .chronicle-frame,
+      .dmb-page,
+      .entity-folio
+    ) {
+    &
+      :is(
+        input:not([type]),
+        input[type='text'],
+        input[type='number'],
+        input[type='search'],
+        input[type='email'],
+        select,
+        textarea
+      ):not([readonly]) {
+      --input-ink: #322c21;
+      width: auto;
+      max-width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      color: var(--input-ink);
+      accent-color: #376154;
+      background-color: #f9efd773;
+      border: 0;
+      border-bottom: 1px solid #92734e;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 6px 9px;
+      font-family: var(--font-body);
+      font-size: max(1rem, 16px);
+      line-height: 1.35;
+    }
+    &
+      :is(
+        input:not([type]),
+        input[type='text'],
+        input[type='number'],
+        input[type='search'],
+        input[type='email'],
+        select,
+        textarea
+      ):focus-visible {
+      outline: 2px solid #81452c;
+      outline-offset: 0;
+      background-color: #fff4d7;
+    }
+    & select {
+      padding-inline-end: 36px !important;
+      background-position: right 12px center;
+    }
+    & select option {
+      color: #302c21;
+      background: #f7eacb;
+    }
+    & input:is([type='checkbox'], [type='radio']) {
+      accent-color: #2e5a4c;
+    }
+    & textarea:not([readonly]) {
+      display: block;
+      width: 100%;
+      min-height: 5.7rem;
+      line-height: 1.8;
+      background-image: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent calc(1.8em - 1px),
+        #a88d623d calc(1.8em - 1px),
+        #a88d623d 1.8em
+      );
+      background-position: 0 -0.32em;
+    }
+    & :is(fieldset, .toolbox-card, .panel-card, .field-group) {
+      min-width: 0;
+      border-inline: 0;
+      box-shadow: none;
+    }
+    & :is(.field-hint, .muted) {
+      color: #5d503e;
+    }
+    & :is(.primary-button, .dmb-button--main) {
+      background: #214a40;
+      color: #fff3d1;
+      border: 0;
+      border-radius: 2px;
+      box-shadow: none;
+    }
+    & :is(.primary-button, .dmb-button--main):enabled:hover {
+      background: #315d4e;
+      color: #fff7e7;
+    }
+    & :is(.quiet-button, .text-button, .dmb-button:not(.dmb-button--main), .secondary-button) {
+      color: #315147;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    &
+      :is(
+        .quiet-button,
+        .text-button,
+        .secondary-button,
+        .dmb-button:not(.dmb-button--main)
+      ):enabled:hover {
+      color: #803c2a;
+    }
+    & label {
+      font-family: var(--font-body);
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .hero-tabs .hero-tab,
+  .session-shell[data-campaign-theme='lighthouse'] .book-views button {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .session-shell[data-campaign-theme='lighthouse']
+    :is(.hero-tabs .hero-tab[aria-selected='true'], .book-views button[aria-pressed='true']) {
+    box-shadow: inset 0 -3px #a87c3f;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .builder-dialog[data-edition='lighthouse'] {
+    & .builder-nav::before {
+      border: 0;
+      outline: 0;
+    }
+    & .builder-nav-step {
+      border: 0;
+      border-bottom: 1px solid #98795055;
+      border-radius: 0;
+    }
+    & .builder-cards {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+      gap: 0 16px;
+    }
+    & .builder-cards .builder-card {
+      align-content: center;
+      padding: 12px 6px;
+      border: 0;
+      border-bottom: 1px solid #a0855666;
+      color: #364638;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+    & .builder-card-art {
+      border: 0;
+    }
+    & .builder-cards .builder-card-name {
+      color: inherit;
+      font: 650 1.28rem/1.1 var(--font-display);
+    }
+    & .builder-cards .builder-card:enabled:hover {
+      color: #773d28;
+      background: #a88b5420;
+    }
+    & .builder-cards .builder-card[aria-checked='true'] {
+      background: #2b4c3f;
+      color: #fff1ce;
+    }
+    & .builder-card[aria-checked='true'] .builder-card-line {
+      color: #fff1ce;
+    }
+    & .builder-card:focus-visible {
+      outline: 2px solid #793d29;
+      outline-offset: -2px;
+    }
+    & .builder-nav-step[aria-current='step'] {
+      background: linear-gradient(90deg, #c1a26838, transparent);
+      color: #623a28;
+      box-shadow: inset 3px 0 #956740;
+    }
+    & .builder-nav-step[aria-current='step'] :is(.glyph, .builder-nav-number) {
+      color: #72492e;
+    }
+    & .builder-nav-step[aria-current='step'] .builder-nav-number {
+      background: transparent;
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .hero-frame {
+    & .hero-main :is(.hero-visible-description, .hero-panel) {
+      background: var(--press-paper);
+    }
+    & .hero-visible-description {
+      color: #51412c;
+      font-style: italic;
+    }
+    & .hero-seals label {
+      background: none;
+      border: 0;
+      border-bottom: 1px solid #93764b77;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    & .hero-seals label:has(:checked) {
+      background: #294c41;
+      color: #fff1cc;
+      box-shadow: inset 0 -2px #ab894b;
+    }
+    & .hero-card {
+      --text: #294437;
+      --text-muted: #5b4931;
+      --gold: #805d32;
+      color: var(--text);
+      border-inline: 0;
+      background: linear-gradient(90deg, transparent 93%, #795d3740), var(--press-paper);
+    }
+    & .hero-card :is(.hero-kicker, .hero-classes, .hero-hp-label, .hero-vital dt) {
+      color: #5d4932;
+    }
+    & .hero-card :is(.hero-name, .hero-hp-value, .hero-vital dd) {
+      color: #2c493a;
+    }
+    & .hero-card .hero-portrait {
+      padding: 0;
+      border: 0;
+      box-shadow: none;
+    }
+    & .hero-card .hero-level {
+      background: #365342;
+      color: #fff2cc;
+      border-width: 1px;
+    }
+    & .hero-card .hero-hp,
+    & .hero-card .hero-vital {
+      border-top: 1px solid #a78c6099;
+    }
+    @media (min-width: 901px) {
+      & .hero-card {
+        gap: clamp(10px, 2dvh, 22px);
+        padding: clamp(26px, 5dvh, 60px) clamp(32px, 5vw, 82px);
+      }
+      & .hero-card .medallion {
+        width: clamp(160px, 24dvh, 270px);
+        height: clamp(195px, 31dvh, 350px);
+      }
+      & .hero-name {
+        font: 600 clamp(2.5rem, 4vw, 4.6rem)/1 var(--font-display);
+      }
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .chronicle-frame .book-header {
+    border: 0;
+    border-radius: 0;
+    & .book-views button {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      color: #faebc9;
+    }
+    & .book-views button[aria-pressed='true'] {
+      color: #ffedbd;
+      background: linear-gradient(0deg, #b89b622e, transparent);
+      box-shadow: inset 0 -2px #cfb47d;
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse']
+    .chronicle-frame
+    .book-page--status
+    .book-empty::before {
+    content: none;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .builder-dialog .builder-body > h3,
+  .session-shell[data-campaign-theme='lighthouse'] .chronicle-book .book-page h3 {
+    font: 600 clamp(1.7rem, 3.2vw, 3rem)/1.04 var(--font-display);
+    color: #274c42;
+    text-wrap: balance;
+  }
+}

@@ -216,6 +216,38 @@ export function plateAnchor(
 ): PlateAnchor {
   // A figure spanning several squares stands in the middle of them (ADR 0049 §1).
   const x = (square.x + span / 2) * layout.cell;
+  if (
+    besideRows &&
+    span === 1 &&
+    others.some(({ square: at }) => at.x === square.x && Math.abs(at.y - square.y) === 1)
+  ) {
+    // A label below a column of portraits or figures covers the next head. Lead it to open ground.
+    const columns = layout.plane.width / layout.cell;
+    const preferred = square.x < columns / 2 ? 1 : -1;
+    const base = projectPoint(layout, {
+      x,
+      y: (square.y + (layout.tilt ? FIGURE_BASE : 0.5)) * layout.cell,
+    });
+    for (const direction of [preferred, -preferred]) {
+      const edge = square.x + 0.5 + direction * 0.65;
+      const start = direction > 0 ? edge : edge - room;
+      const end = start + room;
+      if (start < 0 || end > columns) continue;
+      if (
+        others.some(
+          ({ square: at, span: size }) =>
+            at.y <= square.y && at.y + size > square.y && at.x < end && at.x + size > start,
+        )
+      )
+        continue;
+      return {
+        x: base.x + direction * layout.cell * base.scale * 0.65,
+        y: base.y,
+        scale: base.scale,
+        edge: direction > 0 ? 'left' : 'right',
+      };
+    }
+  }
   if (!layout.tilt) {
     return {
       x,
@@ -227,31 +259,6 @@ export function plateAnchor(
   const front = projectPoint(layout, { x, y: (square.y + BASE_FRONT * span) * layout.cell });
   const below: PlateAnchor = { x: front.x, y: front.y, scale: front.scale, edge: 'top' };
   const own = figureBox(layout, { square, span });
-  if (
-    besideRows &&
-    span === 1 &&
-    others.some(({ square: at }) => at.x === square.x && Math.abs(at.y - square.y) === 1)
-  ) {
-    // In a column of tall miniatures, name each at its own base, towards open ground.
-    const columns = layout.plane.width / layout.cell;
-    const right = square.x < columns / 2;
-    const start = right ? square.x + 1 : square.x - room;
-    const end = right ? start + room : square.x;
-    const free =
-      start >= 0 &&
-      end <= columns &&
-      !others.some(
-        ({ square: at, span: size }) =>
-          at.y <= square.y && at.y + size > square.y && at.x < end && at.x + size > start,
-      );
-    if (free)
-      return {
-        x: own.base.x + (right ? 1 : -1) * layout.cell * own.scale * 0.65,
-        y: own.base.y,
-        scale: own.scale,
-        edge: right ? 'left' : 'right',
-      };
-  }
   const headY = own.top - HEAD_GAP * layout.cell * own.scale;
   const above: PlateAnchor = { x: own.base.x, y: headY, scale: own.scale, edge: 'bottom' };
   const plateBox = (anchor: PlateAnchor): Box => {

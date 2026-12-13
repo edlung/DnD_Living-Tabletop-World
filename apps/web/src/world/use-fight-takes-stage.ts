@@ -1,7 +1,19 @@
 import type { EncounterView } from '@ltw/contracts';
-import { useEffect, type RefObject } from 'react';
+import { useEffect, useState, type RefObject } from 'react';
 import { askedWindowOf } from '../combat/reaction-prompt.tsx';
 import type { Shell } from '../shell/use-shell.ts';
+
+/** A scene choice belongs to that encounter. The next fight opens on its own board. */
+export function useEncounterView(encounter: EncounterView | null) {
+  const [sceneFor, setSceneFor] = useState<string | null>(null);
+  const id = encounter?.encounterId ?? null;
+  return {
+    battlefield: id !== null && sceneFor !== id,
+    chooseView: (view: 'scene' | 'battlefield') => {
+      setSceneFor(view === 'scene' ? id : null);
+    },
+  };
+}
 
 /**
  * A fight that begins takes the stage (Stage 540 walkthrough): the selection's panel — a place, a

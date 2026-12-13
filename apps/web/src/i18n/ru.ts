@@ -50,6 +50,11 @@ registerRussian({
   'Nearby places': 'Ближайшие места',
   'World view': 'Вид на мир',
   'In this scene': 'В этой сцене',
+  'People in the scene': 'Персонажи',
+  'Scene creatures': 'Существа',
+  'Objects and features': 'Объекты',
+  'Unidentified feature': 'Неизвестная деталь',
+  'Party at the table': 'Состав отряда',
   '{count} visible': 'Видно: {count}',
   'Scene conditions': 'Условия сцены',
   'This location is known, but it is not observed in this perspective.':

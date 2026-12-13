@@ -26,6 +26,9 @@ export function LanguageChoice({
   const offered = options.languages.filter(
     (one) => !SECRET.has(one.languageId) && (rogue || !one.rare),
   );
+  const rare = new Set(
+    offered.filter((language) => language.rare).map((language) => language.languageId),
+  );
   return (
     <>
       <Several
@@ -33,6 +36,7 @@ export function LanguageChoice({
         wanted={rogue ? 3 : 2}
         from={offered.map((one) => one.languageId)}
         chosen={draft.languages ?? []}
+        canChoose={(id) => !rare.has(id) || !draft.languages?.some((chosen) => rare.has(chosen))}
         nameOf={(id) => {
           const one = offered.find((language) => language.languageId === id);
           return one ? (one.rare ? t('{language} (rare)', { language: one.name }) : one.name) : id;

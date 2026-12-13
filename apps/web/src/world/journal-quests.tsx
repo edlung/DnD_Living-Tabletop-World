@@ -1,5 +1,6 @@
 import type { QuestListResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { useCallback, useId } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
@@ -33,7 +34,10 @@ export function JournalQuests({
   const { quests, handQuests } = resource.value;
   return (
     <section className="sheet-section" aria-labelledby={`${id}-title`}>
-      <h3 id={`${id}-title`}>{t('Quests')}</h3>
+      <h3 id={`${id}-title`} className="quest-heading">
+        <PlayerActionGlyph name="quest" />
+        {t('Quests')}
+      </h3>
       {quests.length === 0 && handQuests.length === 0 && (
         <p className="muted">{t('No quest has begun yet.')}</p>
       )}

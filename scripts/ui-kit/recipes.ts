@@ -3,8 +3,14 @@
  * mechanical; the picture itself is the image model's.
  */
 export type Recipe =
-  /** A 4x4 sheet's cells in reading order; null leaves a cell out (an icon the kit already has). */
-  | { readonly kind: 'glyphs'; readonly names: readonly (string | null)[]; readonly size: number }
+  /** A sheet's cells in reading order; null leaves out a sign the kit already has. */
+  | {
+      readonly kind: 'glyphs';
+      readonly files: readonly (string | null)[];
+      readonly size: number;
+      readonly grid?: 1 | 4;
+      readonly transparentSource?: true;
+    }
   | { readonly kind: 'unscreen'; readonly out: string; readonly width: number }
   | {
       readonly kind: 'flood';
@@ -13,6 +19,13 @@ export type Recipe =
       readonly seeds?: readonly [number, number][];
     }
   | { readonly kind: 'art'; readonly out: string; readonly width: number; readonly quality: number }
+  | {
+      readonly kind: 'art-grid';
+      readonly files: readonly string[];
+      readonly columns: number;
+      readonly rows: number;
+      readonly size: number;
+    }
   | {
       readonly kind: 'tile';
       readonly out: string;
@@ -32,7 +45,29 @@ import {
 const ITEM_CATALOG_IDS = ITEM_CATALOG.map((entry) => entry.itemId);
 // SRD catalog pictures (2026-11-15): the client's own lists name them (`srd-art-names.ts`).
 const SRD_ITEM_IDS: readonly string[] = SRD_ITEM_ART;
-const glyphs = (...names: (string | null)[]): Recipe => ({ kind: 'glyphs', names, size: 128 });
+const checkEngravings = (...names: string[]): Recipe => ({
+  kind: 'art-grid',
+  files: names.map((name) => `campaigns/lighthouse/dice/checks/${name}.png`),
+  columns: 4,
+  rows: 2,
+  size: 128,
+});
+const glyphs = (...names: (string | null)[]): Recipe => ({
+  kind: 'glyphs',
+  files: names.map((name) => name && `glyphs/${name}.png`),
+  size: 128,
+});
+
+// New meanings enter the common alphabet. Existing signs get a Lighthouse edition.
+const lighthouseGlyphs = (...names: string[]): Recipe => ({
+  kind: 'glyphs',
+  files: names.map((name) =>
+    ['pack', 'quest', 'known-lore', 'rules-reference', 'volume'].includes(name)
+      ? `glyphs/${name}.png`
+      : `campaigns/lighthouse/glyphs/${name}.png`,
+  ),
+  size: 128,
+});
 
 /** The pictures by kind (ADR 0055 §6); `apps/web/src/visual/ui-kit-names.ts` KIND_NAMES lists them. */
 const KIND_PICTURES = [
@@ -88,6 +123,112 @@ const KIND_PICTURES = [
 ] as const;
 
 export const RECIPES: Readonly<Record<string, Recipe>> = {
+  'lighthouse-sound': { kind: 'glyphs', files: ['glyphs/sound.png'], size: 128, grid: 1 },
+  'lighthouse-folio-turn': {
+    kind: 'glyphs',
+    files: ['campaigns/lighthouse/glyphs/folio-turn.png'],
+    size: 128,
+    grid: 1,
+    transparentSource: true,
+  },
+  'lighthouse-dice-marks': {
+    kind: 'art-grid',
+    files: ['d4', 'd6', 'd8', 'd10', 'd12', 'd20', 'd100', 'nature'].map(
+      (name) => `campaigns/lighthouse/dice/${name}.png`,
+    ),
+    columns: 4,
+    rows: 2,
+    size: 128,
+  },
+  'lighthouse-throw-linen': {
+    kind: 'art',
+    out: 'campaigns/lighthouse/dice/throw-linen.webp',
+    width: 1600,
+    quality: 78,
+  },
+  'lighthouse-check-abilities': checkEngravings(
+    'str',
+    'dex',
+    'con',
+    'int',
+    'wis',
+    'cha',
+    'athletics',
+    'acrobatics',
+  ),
+  'lighthouse-check-skills-a': checkEngravings(
+    'sleight-of-hand',
+    'stealth',
+    'arcana',
+    'history',
+    'investigation',
+    'religion',
+    'animal-handling',
+    'insight',
+  ),
+  'lighthouse-check-skills-b': checkEngravings(
+    'medicine',
+    'perception',
+    'survival',
+    'deception',
+    'intimidation',
+    'performance',
+    'persuasion',
+  ),
+  'lighthouse-book-glyphs': lighthouseGlyphs(
+    'chapter',
+    'journal',
+    'quest',
+    'chronicle',
+    'map',
+    'party',
+    'character',
+    'encounter',
+    'roll',
+    'talk',
+    'bookmark',
+    'dawn',
+    'study',
+    'cast',
+    'look',
+    'add-character',
+  ),
+  'lighthouse-table-glyphs': lighthouseGlyphs(
+    'volume',
+    'known-lore',
+    'rules-reference',
+    'history',
+    'settings',
+    'more',
+    'live',
+    'place',
+    'flat',
+    'tilt',
+    'speed',
+    'search-area',
+    'zoom-in',
+    'zoom-out',
+    'target',
+    'inspect',
+  ),
+  'lighthouse-gear-glyphs': lighthouseGlyphs(
+    'pack',
+    'hit-points',
+    'armor-class',
+    'initiative',
+    'trade',
+    'give',
+    'use-item',
+    'help',
+    'melee',
+    'ranged',
+    'move',
+    'end-turn',
+    'confirm',
+    'close',
+    'chevron-left',
+    'chevron-right',
+  ),
   'icons-world': glyphs(
     'talk',
     'ask',

@@ -4,6 +4,7 @@ import { actorIdSchema, entityIdSchema } from '../kernel/identifiers.ts';
 import { entityNameSchema } from '../kernel/world-commands.ts';
 import { srdIdSchema } from '../srd/catalog.ts';
 import { srdLanguageSchema } from './languages.ts';
+import { abilityAllocationSchema } from './ability-rolls.ts';
 import {
   ABILITIES,
   CLASS_IDS,
@@ -16,7 +17,8 @@ import {
 /**
  * A new character as the builder's choices (docs/adr/0056-characters-from-the-srd.md §2): a class,
  * a species with its option, a background with its ability increases, the ability scores by the
- * standard array, point buy or the World Engine's rolls (4d6 with the lowest dropped, the highest to the ability ranked first), skills, tools, equipment and spells. The
+ * standard array, point buy or the World Engine's rolls (4d6 with the lowest dropped, assigned
+ * by the player), skills, tools, equipment and spells. The
  * client proposes them; the World Engine builds the sheet from the SRD's numbers and refuses what
  * does not hold.
  */
@@ -63,8 +65,10 @@ export const characterChoicesSchema = z
         method: z.enum(ABILITY_METHODS),
         /** The scores before the background's increases: the standard array's or point buy's. */
         base: scores.optional(),
-        /** For `rolled`: the abilities from the one to take the highest roll to the lowest's. */
+        /** Earlier clients ranked abilities before the engine rolled at creation. */
         priority: z.array(z.enum(ABILITIES)).length(6).optional(),
+        /** Interactive rolls reference the rolling actor's recorded set. */
+        allocation: abilityAllocationSchema.optional(),
       })
       .strict(),
     /** The background's increases: +2 and +1 to two of its three, or +1 to each. */
@@ -134,6 +138,7 @@ export const createCharacterCommandSchema = z
   .object({
     type: z.literal('CreateCharacter'),
     name: entityNameSchema,
+    description: z.string().trim().max(1200).optional(),
     choices: characterChoicesSchema,
     /** Its player; absent: the DM keeps it for an invitation. */
     playerActorId: actorIdSchema.optional(),

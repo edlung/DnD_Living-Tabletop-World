@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { basename, dirname, join } from 'node:path';
+import sharp from 'sharp';
 
 import { floodOut, glyphCells, glyphMask, load, seamless, toSharp, unscreen } from './pixels.ts';
 import { CHANNEL, CONCEPTS, RECIPES, type Recipe } from './recipes.ts';
@@ -13,6 +14,7 @@ import { CHANNEL, CONCEPTS, RECIPES, type Recipe } from './recipes.ts';
 interface PromptRecord {
   readonly refs: readonly string[];
   readonly prompt: string;
+  readonly channel?: string;
 }
 
 interface ManifestEntry {
@@ -39,6 +41,10 @@ const manifest: Record<string, ManifestEntry> = await readFile(manifestPath, 'ut
 const describe = (recipe: Recipe): string => {
   switch (recipe.kind) {
     case 'glyphs':
+      if (recipe.transparentSource)
+        return `single transparent glyph composited onto black, trimmed to ink and converted to a ${String(recipe.size)} px PNG alpha mask`;
+      if (recipe.grid === 1)
+        return `single glyph trimmed to ink; luminance to alpha mask; ${String(recipe.size)} px PNG`;
       return `4x4 sheet sliced by empty gaps; luminance to alpha mask; ${String(recipe.size)} px PNG`;
     case 'unscreen':
       return `black to alpha by brightness, colour un-premultiplied; trimmed; ${String(recipe.width)} px WebP`;
@@ -46,6 +52,8 @@ const describe = (recipe: Recipe): string => {
       return `edge-connected black to alpha, 1 px soft edge; trimmed; ${String(recipe.width)} px WebP`;
     case 'art':
       return `resized to ${String(recipe.width)} px wide; WebP q${String(recipe.quality)}`;
+    case 'art-grid':
+      return `${recipe.columns}×${recipe.rows} sheet cut by cell, trimmed to alpha, fitted into ${recipe.size} px PNG`;
     case 'tile':
       return `wrapped to tile seamlessly (offset blend); ${String(recipe.width)} px; WebP q${String(recipe.quality)}`;
   }
@@ -62,13 +70,21 @@ async function build(name: string, recipe: Recipe): Promise<string[]> {
   const root = join(assets ?? '', 'ui-kit');
   switch (recipe.kind) {
     case 'glyphs': {
-      const cells = glyphCells(image);
+      const grid = recipe.grid ?? 4;
+      if (recipe.transparentSource) {
+        const { data } = image;
+        for (let pixel = 0; pixel < data.length; pixel += 4) {
+          const alpha = (data[pixel + 3] ?? 0) / 255;
+          for (let channel = pixel; channel < pixel + 3; channel++)
+            data[channel] = (data[channel] ?? 0) * alpha;
+        }
+      }
+      const cells = glyphCells(image, grid, grid);
       const files: string[] = [];
-      for (const [index, glyph] of recipe.names.entries()) {
+      for (const [index, file] of recipe.files.entries()) {
         const cell = cells[index];
-        if (!cell) throw new Error(`${name}: glyph ${glyph ?? String(index)} not found`);
-        if (glyph === null) continue;
-        const file = `glyphs/${glyph}.png`;
+        if (!cell) throw new Error(`${name}: glyph ${file ?? String(index)} not found`);
+        if (file === null) continue;
         await write(join(root, file), await glyphMask(image, cell, recipe.size));
         files.push(file);
       }
@@ -96,6 +112,26 @@ async function build(name: string, recipe: Recipe): Promise<string[]> {
       await write(join(root, recipe.out), data);
       return [recipe.out];
     }
+    case 'art-grid': {
+      const edge = (cell: number, length: number, cells: number) =>
+        Math.round((cell * length) / cells);
+      for (const [index, file] of recipe.files.entries()) {
+        const column = index % recipe.columns;
+        const row = Math.floor(index / recipe.columns);
+        const left = edge(column, image.width, recipe.columns);
+        const top = edge(row, image.height, recipe.rows);
+        const width = edge(column + 1, image.width, recipe.columns) - left;
+        const height = edge(row + 1, image.height, recipe.rows) - top;
+        const cell = await toSharp(image).extract({ left, top, width, height }).png().toBuffer();
+        const data = await sharp(cell)
+          .trim({ threshold: 8 })
+          .resize({ width: recipe.size, height: recipe.size, fit: 'inside' })
+          .png({ compressionLevel: 9 })
+          .toBuffer();
+        await write(join(root, file), data);
+      }
+      return [...recipe.files];
+    }
   }
 }
 
@@ -119,7 +155,7 @@ for (const name of names) {
       references: record.refs.map(
         (ref) => CONCEPTS[ref] ?? `ui-kit:${basename(ref).replace(/\.png$/, '')}`,
       ),
-      channel: CHANNEL,
+      channel: record.channel ?? CHANNEL,
       generated,
       originalSha256: createHash('sha256').update(original).digest('hex'),
       recipe: describe(recipe),

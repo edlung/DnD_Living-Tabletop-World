@@ -29,7 +29,9 @@ step 'Migrate again (idempotent)'; pnpm run db:migrate
 step 'Seed Ravenford';             pnpm run seed:ravenford
 step 'Seed again (idempotent)';    pnpm run seed:ravenford
 step 'Integration tests';          pnpm run test:integration
-step 'Chromium for UI journeys';  pnpm exec playwright install chromium
+step 'Browsers for UI journeys';  pnpm exec playwright install chromium webkit
+step 'Offline edition';           pnpm run offline:check
+step 'Network client';            pnpm run build:server
 step 'UI and API journeys';       pnpm run test:e2e
 # The CI workflow's Deployment check (Docker, free ports 80/443); LTW_SKIP_DEPLOY_CHECK=1 skips it.
 if [ "${LTW_SKIP_DEPLOY_CHECK:-}" != 1 ]; then

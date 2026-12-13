@@ -26,3 +26,16 @@ Scope: `work-orders/CAMPAIGN_EDITORIAL_2026-11-22.md` and the original library r
 - `table-pictures.ts` binds the individual portraits, props, location paintings and transparent figures to entities in each edition. `prepare-table-art.mjs` processes the original art sheets and records the source hashes.
 - The library build also writes each playable edition under the book's `assets/table-editions/`.
   The interface build adds a portable GM gallery there. All its links stay inside the book.
+
+## Campaign sheets
+
+Originals and prompts live in the owner's art workspace. The repository holds the selected
+WebP pictures, their subject bindings, the source hashes and crop coordinates. Process sheets
+mechanically with `node scripts/campaign-library/cut-illustrations.mjs <workspace>`.
+Each input is `images/<id>.png` with a companion JSON containing the prompt, grid dimensions
+and the ordered figures (`names`) or book panels (`cells`). Read the corresponding cells in
+`cuts/<id>/index.json` and inspect uncertain cuts before selecting them.
+
+Never replace individual bindings with one picture per encounter. A different party size
+can move a different role to the same key. Keep the book plates private to the DM. Do not
+copy them into a player export, public static folder or entry shared with the table display.

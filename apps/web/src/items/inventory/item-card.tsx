@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { WorldApi } from '../../api/client.ts';
 import { ItemPicture } from './item-picture.tsx';
 import {
@@ -216,6 +217,7 @@ export function ItemCard({
         <div className="item-actions">
           {item.unidentified && (attuning !== null || (canTaste && potion)) && (
             <button type="button" onClick={onIdentify}>
+              <PlayerActionGlyph name="inspect" />
               {attuning === 'dm'
                 ? t('Reveal what it is')
                 : potion
@@ -231,6 +233,7 @@ export function ItemCard({
                 onRun({ type: 'UseItem', itemId: item.itemId, charges: 1 });
               }}
             >
+              <PlayerActionGlyph name="cast" />
               {t('Use a charge')}
             </button>
           )}
@@ -271,6 +274,7 @@ export function ItemCard({
                     onRun({ type: 'EquipItem', itemId: item.itemId, slot: chosenSlot });
                 }}
               >
+                <PlayerActionGlyph name="armor-class" />
                 {catalog?.category === 'weapon' || catalog?.category === 'shield'
                   ? t('Wield')
                   : t('Wear')}
@@ -290,6 +294,7 @@ export function ItemCard({
                       onRun({ type: 'UnequipItem', itemId: occupant.itemId });
                     }}
                   >
+                    <PlayerActionGlyph name="undo" />
                     {t('Take off {item}', { item: occupant.name })}
                   </button>
                 </>
@@ -304,6 +309,7 @@ export function ItemCard({
                 onRun({ type: 'UnequipItem', itemId: item.itemId });
               }}
             >
+              <PlayerActionGlyph name="undo" />
               {t('Take off')}
             </button>
           )}
@@ -316,6 +322,7 @@ export function ItemCard({
                 onRun({ type: 'UseItem', itemId: item.itemId });
               }}
             >
+              <PlayerActionGlyph name="use-item" />
               {t('Use')}
             </button>
           )}
@@ -361,6 +368,7 @@ export function ItemCard({
                   setToHolderId('');
                 }}
               >
+                <PlayerActionGlyph name="give" />
                 {t('Give')}
               </button>
             </span>
@@ -373,6 +381,7 @@ export function ItemCard({
                 onRun({ type: 'GiveItem', itemId: item.itemId, toHolderId: PARTY_STASH, ...part });
               }}
             >
+              <PlayerActionGlyph name="candidate" />
               {t('Put in the stash')}
             </button>
           )}
@@ -384,6 +393,7 @@ export function ItemCard({
                 onRun({ type: 'DropItem', itemId: item.itemId, ...part });
               }}
             >
+              <PlayerActionGlyph name="discard" />
               {t('Drop')}
             </button>
           )}

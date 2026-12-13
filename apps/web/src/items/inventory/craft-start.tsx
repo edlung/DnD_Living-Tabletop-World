@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import { MAX_CRAFT_QUANTITY, type CraftingResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -46,7 +47,10 @@ export function CraftStart({
   const tools = [...new Set(recipes.map((one) => one.toolName))];
   return (
     <details className="craft-start">
-      <summary>{t('Begin a project')}</summary>
+      <summary>
+        <PlayerActionGlyph name="utilize" />
+        {t('Begin a project')}
+      </summary>
       <div className="craft-form">
         <div className="account-field">
           <label htmlFor={`${ids}-what`}>{t('What to make')}</label>
@@ -171,6 +175,7 @@ export function CraftStart({
             );
           }}
         >
+          <PlayerActionGlyph name="utilize" />
           {t('Begin the work')}
         </button>
       </div>

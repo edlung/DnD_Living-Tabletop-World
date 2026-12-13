@@ -6,6 +6,7 @@ import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { useRereadOn } from '../world/use-world-data.ts';
+import { AtlasSheet, type AtlasOptions } from './atlas-sheet.tsx';
 import { MapCanvas } from './map-canvas.tsx';
 import { MapEditor } from './map-editor.tsx';
 import { TERRAIN_WORDS } from './travel-words.ts';
@@ -33,7 +34,9 @@ export function WorldMap({
   onRun,
   places,
   onPlace,
+  atlas,
 }: WorldMapProps & {
+  readonly atlas?: AtlasOptions | undefined;
   /** The places the viewer knows, for the DM's editor. */
   readonly places: readonly { readonly entityId: string; readonly name: string }[];
   readonly onPlace: (placeId: string) => void;
@@ -64,45 +67,26 @@ export function WorldMap({
   const routes = map.routes.filter(
     (route) => pinned.has(route.from.entityId) || pinned.has(route.to.entityId),
   );
-  return (
-    <section className="sheet-section world-map" aria-labelledby={`${ids}-title`}>
-      <h3 id={`${ids}-title`}>
-        {shown ? t('Map of {region}', { region: shown.region.name }) : t('Map')}
-      </h3>
-      {map.regions.length > 1 && shown && (
-        <div className="field">
-          <label htmlFor={`${ids}-region`}>{t('Region')}</label>
-          <select
-            id={`${ids}-region`}
-            value={shown.region.entityId}
-            onChange={(event) => {
-              setChosen(event.target.value);
-            }}
-          >
-            {map.regions.map((one) => (
-              <option key={one.region.entityId} value={one.region.entityId}>
-                {one.region.name}
-              </option>
-            ))}
-          </select>
-        </div>
-      )}
-      {shown ? (
-        <MapCanvas
-          api={api}
-          regionId={shown.region.entityId}
-          pins={shown.pins}
-          routes={routes}
-          hereId={map.hereId}
-          onPlace={onPlace}
-        />
-      ) : (
-        <p className="muted">
-          {isDm
-            ? t('No map yet: choose a place whose picture is the map, and pin places on it.')
-            : t('No map of these lands yet.')}
-        </p>
-      )}
+  const selector = map.regions.length > 1 && shown && (
+    <div className="field">
+      <label htmlFor={`${ids}-region`}>{t('Region')}</label>
+      <select
+        id={`${ids}-region`}
+        value={shown.region.entityId}
+        onChange={(event) => {
+          setChosen(event.target.value);
+        }}
+      >
+        {map.regions.map((one) => (
+          <option key={one.region.entityId} value={one.region.entityId}>
+            {one.region.name}
+          </option>
+        ))}
+      </select>
+    </div>
+  );
+  const tools = (
+    <>
       {routes.length > 0 && (
         <ul className="map-route-list" aria-label={t('Routes')}>
           {routes.map((route) => (
@@ -131,6 +115,44 @@ export function WorldMap({
           />
         </>
       )}
+    </>
+  );
+  if (atlas)
+    return (
+      <AtlasSheet
+        api={api}
+        map={map}
+        region={shown}
+        selector={selector}
+        tools={tools}
+        options={atlas}
+        isDm={isDm}
+        onPlace={onPlace}
+      />
+    );
+  return (
+    <section className="sheet-section world-map" aria-labelledby={`${ids}-title`}>
+      <h3 id={`${ids}-title`}>
+        {shown ? t('Map of {region}', { region: shown.region.name }) : t('Map')}
+      </h3>
+      {selector}
+      {shown ? (
+        <MapCanvas
+          api={api}
+          regionId={shown.region.entityId}
+          pins={shown.pins}
+          routes={routes}
+          hereId={map.hereId}
+          onPlace={onPlace}
+        />
+      ) : (
+        <p className="muted">
+          {isDm
+            ? t('No map yet: choose a place whose picture is the map, and pin places on it.')
+            : t('No map of these lands yet.')}
+        </p>
+      )}
+      {tools}
     </section>
   );
 }

@@ -1,0 +1,435 @@
+{
+  "title": "Вдовы соляного моря",
+  "sheets": {
+    "story-salt-widows-1": {
+      "originalSha256": "df3520838990a10051305f96361dfa0f99273a39ecb95850979fc168b7ce117f",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Вдовы соляного моря. Соль Отлива — белое дно бывшего моря: корка соли поверх густого рассола, каменные острова, исполинские старые раковины, торчащие из пласта, как дома. Ладьи ходят по дну на полозьях под парусом;… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Порог Вдов · На столе долей Порога Вдов распята дублёная шкура — карта белого дна, вся в надрезах, старых и… | Нож в доле | Вдовьи платки | Утопленная лестница\nRow 2, from left to right: Wide view. Звонкие плиты · Рассвет второго дня. Полозья Седьмой доли шипят по соли, и от каждого толчка вздрагивает вдовий… | Палочка Луты | Поющие плиты | Корка ломается\nRow 3, from left to right: Wide view. Чёрная линька · Из соли торчат чёрные панцири — старые, сброшенные, огромные, как крыши утонувшего города: скаты,… | Удар с венцом | Палуба Чёрной Сети | Ночь на линьке\nRow 4, from left to right: Wide view. Три Глотка · Три Глотка показываются издалека: сначала два дыма, потом каменная площадка, лежащая посреди белого… | Вода за меру | Обломок мачты | Две дороги к башне\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-salt-widows-5": {
+      "originalSha256": "bbd883d9b1052eb404c90182634a64c38732c3fd6b1569ef764e07e0441802bf",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Вдовы соляного моря. Соль Отлива — белое дно бывшего моря: корка соли поверх густого рассола, каменные острова, исполинские старые раковины, торчащие из пласта, как дома. Ладьи ходят по дну на полозьях под парусом;… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Клык Бурь · Клык Бурь поднимается из соли узкой каменной грядой, будто кто-то снизу воткнул в белое дно… | Клык Бурь | Три полукруга | Соляная пурга\nRow 2, from left to right: Wide view. Пустая поварня · Каменный островок чернеет на белом дне, и на нём — низкая поварня старой артели, сложенная из того… | Стол для гостей | Полный заряд | Ночные гости\nRow 3, from left to right: Wide view. Рыжий разрез · Рыжие стены поднимаются из белого дна, как порезы на старой коже, и чем дальше, тем выше: сначала… | Борозда за кормой | Сухие Зубья в рассоле | У входа в Котёл\nRow 4, from left to right: Wide view. Котёл Неприливов · Рассвет над Котлом Неприливов. Огромная впадина лежит между каменными рёбрами, такая широкая, что… | Котёл пуст | Черта | Белорез\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "knives-on-the-map",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "342bb2aef3e658285e75b3415fc4a6933d89505933abc70de466c76baaeec72f",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "knives-on-the-map",
+      "page": "knives-on-the-map-scene-1",
+      "file": "01-01.webp",
+      "sha256": "d79eaf52a048a297c229fb3840069da8152bb471bb59d7dcccaa3eba3caaa21a",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "knives-on-the-map",
+      "page": "knives-on-the-map-scene-2",
+      "file": "01-02.webp",
+      "sha256": "2b406f0bae206a96234ed1f48c450122b83a86e10b3de559c6561e30675e9db0",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "knives-on-the-map",
+      "page": "knives-on-the-map-scene-3",
+      "file": "01-03.webp",
+      "sha256": "6fd7e1d354ac124c6c91f174d43f2dec4a9637fa5d4083c8eac484dd64ee56f6",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ringing-crust",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "450397c7c773e50c2899c079527d46bbc31ca319da57f92be37ed1f5b9d23bdc",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ringing-crust",
+      "page": "ringing-crust-scene-1",
+      "file": "02-01.webp",
+      "sha256": "c2674f6232499ef2d154ac28f918258534964bec66a11cb338e228445cb51b36",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ringing-crust",
+      "page": "ringing-crust-scene-2",
+      "file": "02-02.webp",
+      "sha256": "c4e61668b369ba37fa8c4f5771bd2c6608279a6caec06a04064d72361ced0151",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ringing-crust",
+      "page": "ringing-crust-scene-3",
+      "file": "02-03.webp",
+      "sha256": "e91095d8d5745dcfa03539b63f0240d98f33f04270a37a8f76a87fcde8728fc1",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "someone-elses-harvest",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "a4b635e8e4daa16d28cbe3e827d99a88f5239692c619c12cf66fdc546cfc386d",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-harvest",
+      "page": "someone-elses-harvest-scene-1",
+      "file": "03-01.webp",
+      "sha256": "27025ea78a5c1561c4e322bfeaaf1f125fd7deea1cdfa7a8c6b2bd96d0143b40",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-harvest",
+      "page": "someone-elses-harvest-scene-2",
+      "file": "03-02.webp",
+      "sha256": "a5a46282320262f31f4d0859b6bcb59d9985c5e50f54ed21040cb12341af81c3",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-harvest",
+      "page": "someone-elses-harvest-scene-3",
+      "file": "03-03.webp",
+      "sha256": "cccac24f1a51a5e7c360b990bc1627a0ac07ae99dc193fe86107354f52b6c4d9",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "two-fires-one-well",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "8d051e446f03eb2b50a798c6abcefed8658e2d18cf6fed7c41981f01518abc40",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "two-fires-one-well",
+      "page": "two-fires-one-well-scene-1",
+      "file": "04-01.webp",
+      "sha256": "da32b379e7ca275e17fdfbbf9cc13fd3381042398e09f8328cdbd84b11a580ea",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "two-fires-one-well",
+      "page": "two-fires-one-well-scene-2",
+      "file": "04-02.webp",
+      "sha256": "902da83f9a09e0bfd7eb9beb547b709afc5b87ee6ab849e15a025f415b5c391b",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "two-fires-one-well",
+      "page": "two-fires-one-well-scene-3",
+      "file": "04-03.webp",
+      "sha256": "460d9cb24f3d1a8ef135a2d517ca724a93a5303c8d809fc36124b34d8e2cded7",
+      "sheet": "story-salt-widows-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "measuring-wall",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "91cadfd00fb49c4e50a7542a30922b79b28716621f6c3c9144f4017744e51d96",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "measuring-wall",
+      "page": "measuring-wall-scene-1",
+      "file": "05-01.webp",
+      "sha256": "e794e5cbfb59baa703d3971232efce40ad0a2efd7846fade2ceafec431249e4b",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "measuring-wall",
+      "page": "measuring-wall-scene-2",
+      "file": "05-02.webp",
+      "sha256": "f82a422131dea4073a9c52a6c5cd557dee9651891b83b7f4eb45b7420353e402",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "measuring-wall",
+      "page": "measuring-wall-scene-3",
+      "file": "05-03.webp",
+      "sha256": "cbd4a92deb2441ff70f457f929d26a05832fb52bf7bc0710b0238225bd9cb274",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "iva-box",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "176c4b42cfec2d7b4306724eafa80b1784efb5577a7949a807b873db9d7d2726",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "iva-box",
+      "page": "iva-box-scene-1",
+      "file": "06-01.webp",
+      "sha256": "e1613f959e2f0b85f751c41cedaf4d6f0aaf5033a626a7048c425b1259deb9ca",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "iva-box",
+      "page": "iva-box-scene-2",
+      "file": "06-02.webp",
+      "sha256": "538d2727ff946dc7dd53bb94bc4d1e102b18b09e4821fd70a08b10a00dbf28b7",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "iva-box",
+      "page": "iva-box-scene-3",
+      "file": "06-03.webp",
+      "sha256": "2dea1bfc71e06b5e81f6ba1043a912edd964ddd92e728bb7bff4cc048da66642",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-trail-behind",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "e28e4fb16c58670e7df17bf3c4730d705ee0c2e5ee40607982ac2d0b85fcbb87",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-trail-behind",
+      "page": "the-trail-behind-scene-1",
+      "file": "07-01.webp",
+      "sha256": "152ff3682069b2984725e9be66df14977e38e478c8875427f4b209d7f445dc72",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-trail-behind",
+      "page": "the-trail-behind-scene-2",
+      "file": "07-02.webp",
+      "sha256": "33af12f4d6d3437efa4325b7cabad07172323b40c1f9978f064be96aad11e253",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-trail-behind",
+      "page": "the-trail-behind-scene-3",
+      "file": "07-03.webp",
+      "sha256": "63d721069d71423d3d6a0bd24217debc041c69e487ab8767df15f2b27c0cd4fc",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "on-the-widows-line",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "feed726d562461581af37df294e4455d838038fc4b3f7e49c8c2f91a89d3f5ae",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "on-the-widows-line",
+      "page": "on-the-widows-line-scene-1",
+      "file": "08-01.webp",
+      "sha256": "4f9af8fe9e89b526e63c34e2a2661ba781d82bbc353c4c6398bd596b40dbc74c",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "on-the-widows-line",
+      "page": "on-the-widows-line-scene-2",
+      "file": "08-02.webp",
+      "sha256": "2c13fc7716144f04f5fa8b449cd10438c2a7f5d010402c67d1034a19d158128f",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "on-the-widows-line",
+      "page": "on-the-widows-line-scene-3",
+      "file": "08-03.webp",
+      "sha256": "a3174d3bcf8e69be9ba1590513580cd1d1d2548bb789bb9b0ef4d55a49a33ef6",
+      "sheet": "story-salt-widows-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

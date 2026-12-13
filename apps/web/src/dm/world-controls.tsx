@@ -6,6 +6,7 @@ import { useResource } from '../api/resource.ts';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { phaseGlyph, weatherGlyph } from '../visual/glyph-map.ts';
+import { useRereadOn } from '../world/use-world-data.ts';
 import { formatWorldTime, nextMorning } from './world-time.ts';
 import { useT } from '@ltw/ui';
 
@@ -57,7 +58,8 @@ export function DmWorldControls({
       ),
     [api, locationId],
   );
-  const { resource: now } = useResource(`clock:${locationId}:${String(revision)}`, loadNow);
+  const { resource: now, reread } = useResource(`clock:${locationId}`, loadNow);
+  useRereadOn(revision, reread);
   const scene = now.status === 'ready' ? now.value : null;
   const next = scene ? nextMorning(scene.worldTime) : null;
   const sky = scene?.location.weather ?? null;

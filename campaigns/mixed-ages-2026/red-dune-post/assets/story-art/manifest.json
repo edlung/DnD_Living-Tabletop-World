@@ -1,0 +1,435 @@
+{
+  "title": "Почта Красной Дюны",
+  "sheets": {
+    "story-red-dune-post-1": {
+      "originalSha256": "edd60fa0a7e5813535aa5607d46835341e59b470db6ead683138d5cfeefdb621",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Почта Красной Дюны. Это выдуманный Марс с прозрачными куполами, смешными почтовыми традициями и хрупкими светящимися соляными сообществами. Научная фантастика здесь — только новое описание привычных правил: воин,… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Почтовый дом · Мира ставит белый ящик на почтовые весы. Латунные гирьки в форме маленьких куполов звякают, стрелка… | Кому принадлежит адрес | Три ленты, семь мест | Объявление, которое нужно исправить\nRow 2, from left to right: Wide view. Стеклянная Развилка · Стеклянная Развилка гудит, как улей под колпаком. Крытый узел висит над местом, где дорога из… | Полка тех, кого ещё нет | Приглашение не приказ | Ответ, который нельзя сократить\nRow 3, from left to right: Wide view. Архив Отзвука · Архив Отзвука начинается с пяти ступенек вниз и таблички Чай — только у двери. Внизу прохладно и… | Конверт Орена | Что обещала фотография | Письмо без просьбы простить\nRow 4, from left to right: Wide view. Оранжерея Четвёртый Рассвет · Дорожка к Четвёртому Рассвету выметена так чисто, что на красном песке видны следы метлы — ровные… | Билет, на котором не хватает имени | Место не нужно заполнять | Следующее имя\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-red-dune-post-5": {
+      "originalSha256": "f0a2b4592c3564554536a281188a30e0fa086cc689b0bfb33213cb287905881f",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Почта Красной Дюны. Это выдуманный Марс с прозрачными куполами, смешными почтовыми традициями и хрупкими светящимися соляными сообществами. Научная фантастика здесь — только новое описание привычных правил: воин,… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Поющие соляные террасы · Дорога к Поющим террасам выводит из-под купола на открытый склон, и раньше ветра здесь слышна… | Вы пришли к человеку или к докладу | Синий полдень, если хочется посмотреть | Необязательное слово прости\nRow 2, from left to right: Wide view. Ветряная Гавань · Ветряная Гавань встречает гулом погрузчиков и запахом сушёных яблок из северных теплиц. Под высоким… | Один связной не отвечает за всех | Куда деть уже заказанную сцену | Кто понесёт последний ответ\nRow 3, from left to right: Wide view. Подвесной тракт · Подвесной тракт перекинут через неглубокий разлом, как прозрачная линейка через чернильницу. Под… | Можно помочь и можно не обещать | Финишируют даже флажки | Прочитать после слова согласны\nRow 4, from left to right: Wide view. Приёмный сад · Приёмный сад когда-то был павильоном цветочной выставки, и стеклянный свод над ним до сих пор… | Финишная книга не заполняется сама | Последняя доставка Эльде | Что напишут вашим героям\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "parcel-without-council",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "611d798148c8ca46111ca0d110e7d5da7c7559f05eed98edc95482aa9471352a",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "parcel-without-council",
+      "page": "parcel-without-council-scene-1",
+      "file": "01-01.webp",
+      "sha256": "4d6329b362d3fdd45c532be336ecca5a04fa9037f54cfe49854aabeffa69d9f6",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "parcel-without-council",
+      "page": "parcel-without-council-scene-2",
+      "file": "01-02.webp",
+      "sha256": "46d7febd4f5b6014087a7d70e7bf7fff7618437b6e8875a595f574b1427936bd",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "parcel-without-council",
+      "page": "parcel-without-council-scene-3",
+      "file": "01-03.webp",
+      "sha256": "8a28702095213647558fb45683d06c4720a12c12296a62f9ff7e87789885ab67",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "route-of-two-speeds",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "e92153af55ca1c48dc1285eb39cd28b70ecc82b85e6c96e2ef31509fb82ddfc1",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "route-of-two-speeds",
+      "page": "route-of-two-speeds-scene-1",
+      "file": "02-01.webp",
+      "sha256": "328a7a9163f91e596f24767976a583d3389fa3acc054cd86c51a93b6e04ebc25",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "route-of-two-speeds",
+      "page": "route-of-two-speeds-scene-2",
+      "file": "02-02.webp",
+      "sha256": "4bc733f8222b76f6ec76a591b88f4aa0fd1451a2abf3f34de49d3ef7967339f9",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "route-of-two-speeds",
+      "page": "route-of-two-speeds-scene-3",
+      "file": "02-03.webp",
+      "sha256": "05de67b1c6ac8e4cd747004c0a72b14dc20130da019a74fd7eab5cbfe38b2462",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "letters-not-verdicts",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "2e0f4906e4b53a0917a9af1ddca5805f4c09f991b2f5d566b9301407656ef657",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "letters-not-verdicts",
+      "page": "letters-not-verdicts-scene-1",
+      "file": "03-01.webp",
+      "sha256": "eb2f24b6249175880f7356d0cdc7828c0231556d9b66e3c1cbfb016b0d1dda0d",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "letters-not-verdicts",
+      "page": "letters-not-verdicts-scene-2",
+      "file": "03-02.webp",
+      "sha256": "7d0d87faea798b273ff20119b6496f4653a125b3e5fa64cc914ee1b418d97c29",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "letters-not-verdicts",
+      "page": "letters-not-verdicts-scene-3",
+      "file": "03-03.webp",
+      "sha256": "d595ef320c8e7305b28c6066135bd6880a1a65b10b1c45b438e6c86223550cf5",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "return-address",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "84a5a45dddc254c9d5dea6bf9a81542bafc5bed3268882751e63e4fa47331aec",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "return-address",
+      "page": "return-address-scene-1",
+      "file": "04-01.webp",
+      "sha256": "545bf9371e26483699106a17668399ed2cc4267cbcf487ff72657b9d302fa86a",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "return-address",
+      "page": "return-address-scene-2",
+      "file": "04-02.webp",
+      "sha256": "b4dbeaea9dfe9e5556301cf221924a874ac19a02cd8cdb023974efda47fab5e6",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "return-address",
+      "page": "return-address-scene-3",
+      "file": "04-03.webp",
+      "sha256": "364dce2e772557217cf97cf27ab91e908d0e321d83d7f67eab4c303b8c54ff01",
+      "sheet": "story-red-dune-post-1",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "quiet-invitation",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "74455110cba8f1ff516880a03b73f250100e89056e3933b63d088314b04d3fce",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "quiet-invitation",
+      "page": "quiet-invitation-scene-1",
+      "file": "05-01.webp",
+      "sha256": "8872aa1b29c25f1b050b7bc3ee5cf94914b8851d1f72e2fab59e37a7c8f0e9ea",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "quiet-invitation",
+      "page": "quiet-invitation-scene-2",
+      "file": "05-02.webp",
+      "sha256": "a9edd2c705c7a25ced513aec27825b73cc32dfa25dd62042a5107b61d881d294",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "quiet-invitation",
+      "page": "quiet-invitation-scene-3",
+      "file": "05-03.webp",
+      "sha256": "5df532be8d3a1bdeb91e3e452ca76ab66bb4b78b95c7eeab2b167cdc7149e53d",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "festival-of-many-nos",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "bf1e07b526d56df9e33e15c421aafcb64c8393cb7a8316b01eaf52e53d53384f",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "festival-of-many-nos",
+      "page": "festival-of-many-nos-scene-1",
+      "file": "06-01.webp",
+      "sha256": "b2cc49dc2d51660129737aac3fa8d34638bff99cb86e449e96aa3dff2bbe2ef1",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "festival-of-many-nos",
+      "page": "festival-of-many-nos-scene-2",
+      "file": "06-02.webp",
+      "sha256": "d6cdca5be0949c5d05f24249de747430e4cad08f3a5a2358159921cf42baa5c8",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "festival-of-many-nos",
+      "page": "festival-of-many-nos-scene-3",
+      "file": "06-03.webp",
+      "sha256": "7b5d182f0d7a39ae60e5e41bb1fe3c3114dee27ce654e2d9ee08a7eb20c809c5",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-counter-mail",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "f38e5d88eeee7446001bf98a31191fd38e72b72c1e82efe451aa65cbe7543382",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "last-counter-mail",
+      "page": "last-counter-mail-scene-1",
+      "file": "07-01.webp",
+      "sha256": "145c6c6c1fb38199b2c97300988b27155229d209a3ad1642425a6cabf922ffb4",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "last-counter-mail",
+      "page": "last-counter-mail-scene-2",
+      "file": "07-02.webp",
+      "sha256": "b5cbda22fda4bdad0434809ae29be64dd31eaf7a8b98324fda95c059c70975b3",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "last-counter-mail",
+      "page": "last-counter-mail-scene-3",
+      "file": "07-03.webp",
+      "sha256": "326f41a30fbaad51c20fe97acdd9e784309c9cf65f8c3de674d0f37e571c037b",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-place-for-the-answer",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "4e095f104c34dda25d1a3b71a0d117e2f0ce99038a9b6ef64a12684807b8a229",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "a-place-for-the-answer",
+      "page": "a-place-for-the-answer-scene-1",
+      "file": "08-01.webp",
+      "sha256": "0f787303991cf75ad4c32930df3537695ccca5f7c4fd612597426387a89500ad",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "a-place-for-the-answer",
+      "page": "a-place-for-the-answer-scene-2",
+      "file": "08-02.webp",
+      "sha256": "9e1f9091e1f67249e49b4f4a515dc2306a35f1c0e468348793394141eee73ff2",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "a-place-for-the-answer",
+      "page": "a-place-for-the-answer-scene-3",
+      "file": "08-03.webp",
+      "sha256": "f2a5ad45be6a090242406be9f2b30d40e90dafe9b11b4b575cc2a9ec52e87d0d",
+      "sheet": "story-red-dune-post-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

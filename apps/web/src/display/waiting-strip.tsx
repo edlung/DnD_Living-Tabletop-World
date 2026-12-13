@@ -62,12 +62,14 @@ export function WaitingStrip({
   refresh,
   directory,
   low,
+  only,
 }: {
   readonly api: WorldApi;
   readonly refresh: number;
   readonly directory: readonly EntityRef[];
   /** Beside the battlefield the strip stands at the foot, clear of the turn order. */
   readonly low: boolean;
+  readonly only?: readonly string[] | undefined;
 }) {
   const load = useCallback(
     (signal: AbortSignal) => api.get<CheckRequestsResponse>('check-requests', signal),
@@ -77,7 +79,12 @@ export function WaitingStrip({
   useRereadOn(refresh, asked.reread);
   const waiting =
     asked.resource.status === 'ready'
-      ? asked.resource.value.requests.filter((request) => request.status === 'open')
+      ? asked.resource.value.requests.filter(
+          (request) =>
+            request.status === 'open' &&
+            !request.private &&
+            (!only || only.includes(request.characterId)),
+        )
       : [];
   return (
     <div className={low ? 'display-waiting-strip is-low' : 'display-waiting-strip'}>

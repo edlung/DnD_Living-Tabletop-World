@@ -1,0 +1,224 @@
+#panel:has(.desk-board) {
+  width: min(1000px, calc(100vw - 26px));
+  max-height: 94dvh;
+}
+#panel:has(.desk-board) .panel-body {
+  padding: 14px clamp(12px, 2.2vw, 22px) 24px;
+}
+.desk-board nav {
+  margin-bottom: 12px;
+}
+.desk-board nav button {
+  font: 600 14px var(--sans);
+  padding: 8px 12px;
+  color: #365047;
+  border: 1px solid #b9a87f;
+  border-radius: 5px;
+  background: #fbf5e4;
+}
+.desk-board nav [aria-pressed='true'],
+.desk-board nav [aria-pressed='true']:hover:enabled {
+  color: #fff5d6;
+  background: #203e3b;
+  border-color: #203e3b;
+}
+.desk-board nav button:last-child {
+  margin-left: auto;
+}
+.desk-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 6px;
+  color: #fff6df;
+  background: #112c2d;
+}
+.desk-banner img,
+.desk-banner:after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 38%;
+}
+.desk-banner:after {
+  content: '';
+  background: linear-gradient(90deg, #122728fa, #102523e8 44%, #16262577 82%, #14292520);
+}
+.desk-banner div {
+  width: min(80%, 620px);
+  padding: 18px 22px;
+}
+.desk-banner h3 {
+  color: inherit;
+  font-size: clamp(26px, 3vw, 36px);
+  margin: 6px 0;
+}
+.desk-banner .fine {
+  color: #edcf8f;
+}
+.desk-banner p {
+  margin: 0;
+  font-size: 18px;
+  text-shadow: 0 1px 3px #0a1918;
+}
+.desk-primary {
+  margin: 12px 0;
+}
+.desk-primary button {
+  padding: 9px 12px;
+  font-size: 14px;
+  flex: 1 1 auto;
+}
+.desk-grid,
+.threads {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  gap: 18px;
+}
+.threads {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 18px;
+  align-items: start;
+}
+.desk-grid > section,
+.threads > article {
+  padding: 15px;
+  min-width: 0;
+  background: #fffcf34f;
+  border: 1px solid #cdb791a3;
+  border-radius: 6px;
+}
+.desk-grid article {
+  padding: 14px 0;
+  border-top: 1px solid #cdb791a3;
+  margin-top: 8px;
+}
+.desk-grid article p,
+.threads details p,
+.crew-member strong {
+  white-space: pre-wrap;
+}
+.desk-grid .paper-action,
+.threads .paper-action {
+  padding: 6px 8px;
+  text-align: left;
+}
+.crew-member,
+.island-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.crew-member img,
+.island-title img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border-radius: 50%;
+  border: 1px solid #a78b5c;
+}
+.crew-member small,
+.crew-member strong {
+  display: block;
+}
+.crew-member small {
+  font: 13px var(--sans);
+  color: var(--muted);
+}
+.crew-member strong,
+.effect {
+  color: #765020;
+}
+.crew-member + p,
+[data-desk-rolls] {
+  font: 14px/1.4 var(--sans);
+  color: var(--muted);
+}
+[data-desk-rolls] button {
+  display: block;
+}
+.island-title img {
+  width: 70px;
+  height: 70px;
+}
+.island-title h3 {
+  margin-bottom: 0;
+}
+.threads details label {
+  padding: 4px 0 10px;
+  border-left: 2px solid #bfa679;
+  padding-left: 10px;
+}
+.threads details details {
+  background: none;
+}
+.task label {
+  cursor: pointer;
+}
+.task input:checked + span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.queue-row {
+  grid-template-columns: minmax(0, 1fr) 40px 40px;
+  padding: 6px;
+}
+.queue-row.current {
+  background: #d6c08850;
+}
+.queue-row input {
+  grid-column: 1/-1;
+  margin-top: 0;
+}
+@media (max-width: 720px) {
+  .desk-grid,
+  .threads {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .desk-grid > section,
+  .threads > article {
+    padding: 12px;
+  }
+  .desk-banner div {
+    width: 100%;
+    padding: 14px;
+  }
+  .desk-banner:after {
+    background: #102625cf;
+  }
+  .desk-banner p {
+    font-size: 16px;
+  }
+  .desk-board nav button {
+    flex: 1 1 42%;
+    padding: 6px;
+    font-size: 13px;
+  }
+  .desk-primary button {
+    flex: 1 1 30%;
+    padding: 7px;
+  }
+}
+.focus-tools {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.focus-tools button {
+  min-width: 40px;
+  min-height: 40px;
+}
+.focus-tools output {
+  font: 600 14px var(--sans);
+}
+[data-focus-map] p {
+  font: 16px/1.35 var(--reader);
+  margin: 6px 0 12px;
+}

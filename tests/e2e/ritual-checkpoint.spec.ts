@@ -16,13 +16,8 @@ import {
 } from './support/sign-in.ts';
 
 /**
- * The ritual's checkpoint (docs/MEMORY_RITUAL_PLAN.md, Stage 760; ADR 0071 §1–4): one evening from
- * end to end with the DM, two players and the table's screen, on the invitation-mode servers —
- * the agreement read and understood, play, the evening closed with its chapter, stars and wishes,
- * the next date in the lobby and in the list of campaigns, and the next evening opened with
- * "Previously…". Then what each screen was sent: the party's view, nobody else's wish, no list of
- * who has agreed, none of the DM's secrets. Chromium on a laptop and WebKit on an iPad, each on a
- * campaign of its own. No trace or screenshot is kept: the pages show links.
+ * Two players read the agreement, request a private pause and leave reflections. The DM sets
+ * the next meeting and reads the recap while the television shows the scene.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -103,7 +98,7 @@ test('one evening from the agreement to “Previously…”, on every screen', a
   await expect(elowen.locator('nav.dock')).toBeVisible(LIVE);
   await expect(brann.locator('nav.dock')).toBeVisible(LIVE);
 
-  // 1. The agreement: written, shown on the TV, read and understood by both players.
+  // 1. The agreement: written by the DM and understood on both players’ devices.
   await openSheet(dm, 'Session');
   const sheet = dm.locator('#sheet-session');
   const agreement = sheet.getByRole('region', { name: 'The table’s agreement' });
@@ -111,10 +106,8 @@ test('one evening from the agreement to “Previously…”, on every screen', a
     .getByLabel('Our sign for a pause (optional)', { exact: true })
     .fill('Raise a hand');
   await agreement.getByRole('button', { name: 'Save the agreement', exact: true }).click();
-  await agreement
-    .getByRole('button', { name: 'Show the agreement on the table’s screens', exact: true })
-    .click();
-  await expect(tv.locator('.display-agreement')).toContainText('Raise a hand', LIVE);
+  await expect(tv.locator('.display-scene')).toBeVisible(LIVE);
+  await expect(tv.locator('main')).not.toContainText('Raise a hand');
   for (const player of [elowen, brann]) {
     const card = player.locator('.agreement-card');
     await card.getByRole('button', { name: 'Read it', exact: true }).click({ timeout: 20_000 });
@@ -142,7 +135,7 @@ test('one evening from the agreement to “Previously…”, on every screen', a
   await asked.getByRole('button', { name: 'Not now', exact: true }).click();
   await expect(asked).toHaveCount(0, LIVE);
 
-  // 3. The evening closes with its chapter; the TV stays paired and asks for stars and wishes.
+  // 3. The evening closes with its chapter; the players receive their reflections and the TV stays paired.
   await sheet.getByRole('button', { name: 'End the session', exact: true }).click();
   await sheet
     .getByRole('group', { name: 'The evening’s moments' })
@@ -153,8 +146,7 @@ test('one evening from the agreement to “Previously…”, on every screen', a
     /Chapter written( as the plain record: [^.]+)?\./,
     LIVE,
   );
-  const stars = tv.locator('.display-stars');
-  await expect(stars).toContainText('A star for tonight: what did you like?', LIVE);
+  await expect(tv.locator('.display-scene')).toBeVisible(LIVE);
 
   // 4. Stars and wishes: each player's star is the table's, each wish the DM's alone.
   for (const [player, star, wish] of [
@@ -166,7 +158,7 @@ test('one evening from the agreement to “Previously…”, on every screen', a
     await card.getByLabel('A star: what did you like best?', { exact: true }).fill(star);
     await card.getByLabel('A wish: what do you want next time?', { exact: true }).fill(wish);
     await card.getByRole('button', { name: 'Keep them', exact: true }).click();
-    await expect(stars).toContainText(star, LIVE);
+    await expect(card).toContainText(star, LIVE);
   }
   const words720 = sheet.getByRole('region', { name: 'Stars and wishes' });
   await words720.getByText(/^Wishes: 2/).click();
@@ -190,31 +182,27 @@ test('one evening from the agreement to “Previously…”, on every screen', a
   }
   await expect(elowen.getByRole('region', { name: 'Previously…' })).toContainText(FIRST, LIVE);
 
-  // 6. The next evening opens with "Previously…" on the TV; the date for a later day stays.
-  await expect(
-    sheet.getByRole('checkbox', {
-      name: 'Open with “Previously…” on the table’s screen',
-      exact: true,
-    }),
-  ).toBeChecked();
+  // The DM has the recap to read aloud; the TV keeps the scene.
   await sheet.getByRole('button', { name: 'Start the session', exact: true }).click();
   await expect(sheet.getByRole('button', { name: 'Pause the game', exact: true })).toBeVisible(
     LIVE,
   );
-  const recap = tv.locator('.display-chronicle');
-  await expect(recap.getByRole('heading', { level: 1, name: FIRST })).toBeVisible(LIVE);
-  await expect(recap).toContainText('Previously…');
+  const recap = sheet
+    .locator('details')
+    .filter({ has: dm.locator('summary', { hasText: 'Previously…' }) });
+  await recap.locator('summary').click();
+  await expect(recap).toContainText(FIRST, LIVE);
+  await expect(tv.locator('.display-scene')).toBeVisible(LIVE);
   await expect(next).toContainText('in 6 days');
   await dm.getByRole('button', { name: 'My campaigns', exact: true }).click();
   await expect(
     dm.getByRole('region', { name: 'Your campaigns', exact: true }).locator('.next-game--hub'),
   ).toContainText(/Next game: .* — in 6 days\s+At Grandma’s/, LIVE);
 
-  // What each screen was sent. The TV: the party's view — the chapter, the stars — and no wish,
+  // What each screen was sent. The TV receives only the illustrated scene. No wish,
   // no list of who agreed, none of the DM's secrets.
   const onTv = await tvReceived();
-  expect(onTv).toContain(FIRST);
-  expect(onTv).toContain(ELOWEN_STAR);
+  expect(onTv).not.toContain(ELOWEN_STAR);
   for (const wish of [ELOWEN_WISH, BRANN_WISH]) {
     expect(onTv, 'the screen received a wish').not.toContain(wish);
   }

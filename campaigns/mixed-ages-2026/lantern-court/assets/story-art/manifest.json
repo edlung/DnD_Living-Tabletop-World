@@ -1,0 +1,435 @@
+{
+  "title": "Суд Фонарей",
+  "sheets": {
+    "story-lantern-court-1": {
+      "originalSha256": "413c4decd241d7c6770fe5c183f71841ee190113486beae10220fadfbc914d7a",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Суд Фонарей. В Фонарном Пределе звери и чудесные существа разрешают некоторые споры перед временной скамьёй добровольных вопросителей. Красный Штандарт — единственный предмет этого дела; от него не зависит… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Крыльцо прошений · Крыльцо прошений освещено так ровно, что у собравшихся почти нет теней. На столе лежат чистые… | Свеча, которую можно не брать | Не кто прав, а чего просит | Подлинник до решения\nRow 2, from left to right: Wide view. Круг тихого поединка · Круг тихого поединка лежит за судом, на ровной поляне у пруда. Гладкие каменные столбики стоят по… | Четыре камешка вместо поединка | Пустая подставка Карда | Сильнейшая версия чужого довода\nRow 3, from left to right: Wide view. Дом остывшей искры · Дом остывшей искры встречает теплом, которое чувствуется раньше, чем открывается дверь: толстые… | Полномочие не равно единомыслию | Опыт с разрешённым лоскутом | Чужое нетерпение\nRow 4, from left to right: Wide view. Тростниковый балкон · Тростниковый балкон стоит на сваях над самым прудом, и доски под ногами чуть пружинят, когда по… | Страница без пропуска | Поправка без уничтожения свидетеля | Что подтверждает печать хранения\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-lantern-court-5": {
+      "originalSha256": "4e2598857474854b56efde3655130bbcdf37b46dd543a1a8973e476f58506f49",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Суд Фонарей. В Фонарном Пределе звери и чудесные существа разрешают некоторые споры перед временной скамьёй добровольных вопросителей. Красный Штандарт — единственный предмет этого дела; от него не зависит… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Комната нитей · В Комнате нитей сегодня тесно: на натянутых под потолком нитях сохнут пробные лоскуты, и сквозь них… | Три результата на белой доске | Исполнитель читает буквально | Возражение своему любимому решению\nRow 2, from left to right: Wide view. Зал раскрытых фонарей · Зал раскрытых фонарей полон, но тих. Под куполом висят фонари в форме раскрытых ладоней, и Эйра… | Что лежит перед скамьёй | Одинаково трудные вопросы | Факт ещё не вывод\nRow 3, from left to right: Wide view. Зал раскрытых фонарей · Второй вечер в Зале раскрытых фонарей начинается без шёпота. Фонари под куполом зажжены заранее,… | Последний вопрос меняет довод | Цена произносится вслух | Решение принадлежит скамье\nRow 4, from left to right: Wide view. Ступени решения · Ступени решения укрыты навесом, и под ним сегодня впервые зажжён большой фонарь — тот, что… | Предмет меняется или остаётся | Серьга не становится знаменем | Разговор, который не является приговором\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "two-seals",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "32f6fb0ac609ce9d4be0c5b2181fefba8072791c6faa563abad53c0cf15950df",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-seals",
+      "page": "two-seals-scene-1",
+      "file": "01-01.webp",
+      "sha256": "4b38993b1a56dfeb6b9aeb4f4ee18001412a211e35e499636ed2ab6cbcdb4b7d",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-seals",
+      "page": "two-seals-scene-2",
+      "file": "01-02.webp",
+      "sha256": "868b192ca727ea6a03c7bb18ba58c71a25efc39964cd7116d6e8edf5f7b0921b",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-seals",
+      "page": "two-seals-scene-3",
+      "file": "01-03.webp",
+      "sha256": "78837dc05017e2d40d9f1ae2cd5f4004398761ab920a1364b6f3a7ad937120be",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whole-trophy",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "9425d2121d582635e166ce77a1b4ee8cbe74da62fb9cff7cb1ddec7bdc01258e",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whole-trophy",
+      "page": "whole-trophy-scene-1",
+      "file": "02-01.webp",
+      "sha256": "85f1c3217680ba850619a141eddb432c84f7b60c446267fc574fb00e037ee0de",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whole-trophy",
+      "page": "whole-trophy-scene-2",
+      "file": "02-02.webp",
+      "sha256": "f05b51d037fe7d7ece589dd3df5b50ad706f82010d6f87aee42e8f495ecb6cb1",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whole-trophy",
+      "page": "whole-trophy-scene-3",
+      "file": "02-03.webp",
+      "sha256": "b7339f29f56ecec82c9314a5b08e33ae4eb659fd18239de4783fc5b2ef4977e3",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-breath",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "311ce467aec5c2eff56276e25e12d1d16ce7478bab8882cdfb65093b35415514",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-breath",
+      "page": "last-breath-scene-1",
+      "file": "03-01.webp",
+      "sha256": "def9d5dfb109b901f70c9062276cdcad85173b5f6a73a3027a7c1624e2c565e4",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-breath",
+      "page": "last-breath-scene-2",
+      "file": "03-02.webp",
+      "sha256": "9bfcee53a3d8e908f0329204cfa1484512a8aaca724eaf0f96b1c804c343e282",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-breath",
+      "page": "last-breath-scene-3",
+      "file": "03-03.webp",
+      "sha256": "d341dd568f6c4ad9a8fb7cfc3291f676661034c77d7ab7c4dd1126d794292930",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "witness-limits",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "ba080729508ba49cda0522c419553d95d22f16dd7f54ba44f61e7de55f28aaaf",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "witness-limits",
+      "page": "witness-limits-scene-1",
+      "file": "04-01.webp",
+      "sha256": "0a511b2655a5917901c90c192359ada897d0385ed4777939ae1ec4a737c6f500",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "witness-limits",
+      "page": "witness-limits-scene-2",
+      "file": "04-02.webp",
+      "sha256": "5629e4beb85cf11f7fa02f33dfe6bcd07ff470e4bc0cdd235fd81cd8816b40f8",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "witness-limits",
+      "page": "witness-limits-scene-3",
+      "file": "04-03.webp",
+      "sha256": "9375ec21e70bdd1f691346a727b93d7a0c681d076cca0269aaeabb4d5c569313",
+      "sheet": "story-lantern-court-1",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "price-of-order",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "bb5219b324e424bc375c891536a308b4ea8424d460320f6fb3fff835cf5bd162",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "price-of-order",
+      "page": "price-of-order-scene-1",
+      "file": "05-01.webp",
+      "sha256": "e138a8673b720f0729fc28650f9d9be62b30951e7bc37b2e2ef8aa70cace797c",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "price-of-order",
+      "page": "price-of-order-scene-2",
+      "file": "05-02.webp",
+      "sha256": "b49cf062495fec3055ba7286bf1f69b7ad8980dfc96685fe79aa9845912b9280",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "price-of-order",
+      "page": "price-of-order-scene-3",
+      "file": "05-03.webp",
+      "sha256": "d066f7176ccee0ce281e50ee8b75c03db0452b9a0635a36c8befff6de386ab84",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "open-hearing",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "e627a4f62cb8792038c09b6cf3f91741232d1afeef1882a88bce93920ba3cdb6",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "open-hearing",
+      "page": "open-hearing-scene-1",
+      "file": "06-01.webp",
+      "sha256": "5d54f524568e3768a556dff96736536b407f0ab90a40f341acbaa928a7e0d23b",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "open-hearing",
+      "page": "open-hearing-scene-2",
+      "file": "06-02.webp",
+      "sha256": "bdd84fe5ddd4560c3d731094b454f81cef7facc8f1175678cc32043059d16869",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "open-hearing",
+      "page": "open-hearing-scene-3",
+      "file": "06-03.webp",
+      "sha256": "c0dbdacba5c0e625659d02a6292f0c8e2c0c24d70f0e27d4fc22f4be5bfbf5db",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "deciding-hearing",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "3f317c069b629730d63d8fbbf06970cc1aebde0afa1eec3238a13c681235ecd8",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "deciding-hearing",
+      "page": "deciding-hearing-scene-1",
+      "file": "07-01.webp",
+      "sha256": "0e2d2988aa5ee2a084df0f77cad8705b05bb5d8ec845a66c8cbd6ee6d0bf43ee",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "deciding-hearing",
+      "page": "deciding-hearing-scene-2",
+      "file": "07-02.webp",
+      "sha256": "9cda39bf75a0f678e4da1630939931bd30440966686e766651aa3bda0019b0f5",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "deciding-hearing",
+      "page": "deciding-hearing-scene-3",
+      "file": "07-03.webp",
+      "sha256": "f19be3d4d707e9adedec5f5868c3e03048ce4be6e466c57f5f15e833c5e882a2",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "precedent-lived",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "b79727c2e288578804e2b85b9d77011f8958aa05a3e7052e2040d59bc4776db6",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "precedent-lived",
+      "page": "precedent-lived-scene-1",
+      "file": "08-01.webp",
+      "sha256": "ae82fd41e2002ba902a5b2af80d33d3eb97b3e164361fee8fa67541fc3215727",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "precedent-lived",
+      "page": "precedent-lived-scene-2",
+      "file": "08-02.webp",
+      "sha256": "35b4f7e6455c2c3f2b916e28a1a4055e5c4d5f36f3c15005206c83e8a9571380",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "precedent-lived",
+      "page": "precedent-lived-scene-3",
+      "file": "08-03.webp",
+      "sha256": "90a7f74759e1fec468a5b57dfcfc48c97ab069bdfcaf326c65c1b6ccb44ca541",
+      "sheet": "story-lantern-court-5",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    }
+  ]
+}

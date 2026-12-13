@@ -1,4 +1,5 @@
 import { useCallback, useState, useSyncExternalStore } from 'react';
+import type { Grid } from './geometry.ts';
 
 /** Where the board stands tilted by default, and where a phone offers zoom (design §6). */
 export const WIDE = '(min-width: 1200px)';
@@ -17,7 +18,7 @@ export type BoardMode = 'flat' | 'tilted';
  */
 export interface BoardView {
   readonly mode: BoardMode;
-  /** Relative to the size that fits the available space. */
+  /** Relative to the current framing, either the whole board or the handheld viewport. */
   readonly zoom: number;
   readonly narrow: boolean;
   readonly choose: (mode: BoardMode) => void;
@@ -25,7 +26,13 @@ export interface BoardView {
   readonly zoomOut: (() => void) | null;
   readonly fit?: () => void;
   readonly minCell?: number;
+  /** A flat handheld map opens framed on the playing area. Fit shows every square. */
+  readonly fillViewport?: boolean;
+  /** Fit this visible part of the map when the shared screen frames the fighting party. */
+  readonly frame?: Grid;
   readonly sideLabels?: boolean;
+  /** Stand the public miniatures on an overhead map without tilting the playing surface. */
+  readonly standingFigures?: boolean;
   /** The largest square in pixels; the table's screen, seen across a room, allows more. */
   readonly maxCell?: number;
 }
@@ -55,7 +62,8 @@ export function useBoardView(prefer?: BoardMode, mapFirst = false): BoardView {
   const zoomable = narrow || mapFirst;
   const [chosen, setChosen] = useState<BoardMode | null>(null);
   const [chosenStep, setStep] = useState<number | null>(null);
-  const step = chosenStep ?? ZOOMS.indexOf(mapFirst && (narrow || wide) ? 1.5 : 1);
+  const [wholeMap, setWholeMap] = useState(false);
+  const step = chosenStep ?? ZOOMS.indexOf(mapFirst && wide ? 1.5 : 1);
   return {
     mode: chosen ?? prefer ?? (wide ? 'tilted' : 'flat'),
     zoom: zoomable ? (ZOOMS[step] ?? 1) : 1,
@@ -64,9 +72,11 @@ export function useBoardView(prefer?: BoardMode, mapFirst = false): BoardView {
     ...(mapFirst && {
       maxCell: 180,
       sideLabels: true,
-      ...(chosenStep === ZOOMS.indexOf(1) && { minCell: 1 }),
+      fillViewport: !wide && !wholeMap,
+      ...(wholeMap && { minCell: 1 }),
       fit() {
         setChosen('flat');
+        setWholeMap(true);
         setStep(ZOOMS.indexOf(1));
       },
     }),

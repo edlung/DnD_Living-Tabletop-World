@@ -1,3 +1,4 @@
+import type { ChatDependencies } from '../chat/chat-routes.ts';
 import type { CreatedInvitationResponse } from '@ltw/contracts';
 import type { WorldEngine } from '@ltw/domain';
 import type { FastifyInstance, LightMyRequestResponse } from 'fastify';
@@ -180,6 +181,7 @@ export async function signInTable(
   options: {
     readonly limits?: Partial<LimitSettings>;
     readonly accountLimits?: Partial<AccountLimitSettings>;
+    readonly chat?: ChatDependencies;
     readonly logger?: Logger;
     readonly credentials?: CredentialStore;
     readonly engine?: WorldEngine;
@@ -227,6 +229,7 @@ export async function signInTable(
       ),
       logger: options.logger ?? createLogger({ service: 'sign-in-test', level: 'silent' }),
       signIn,
+      ...(options.chat ? { chat: options.chat } : {}),
       ...(options.workshop ? { workshop: options.workshop } : {}),
       ...(options.trustedProxies === undefined ? {} : { trustedProxies: options.trustedProxies }),
     },

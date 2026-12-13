@@ -2,6 +2,7 @@ import { z } from 'zod';
 
 import { bootstrapCampaignCommandSchema } from '../campaign/bootstrap.ts';
 import { createCharacterCommandSchema } from '../rules/character-choices.ts';
+import { rollCharacterAbilityCommandSchema } from '../rules/ability-rolls.ts';
 import { setCampaignOptionsCommandSchema } from '../campaign/options.ts';
 
 import {
@@ -279,6 +280,7 @@ export const kernelCommandSchema = z
     infectWithContagionCommandSchema,
     contagionCourseCommandSchema,
     createCharacterCommandSchema,
+    rollCharacterAbilityCommandSchema,
     setCampaignOptionsCommandSchema,
   ])
   .superRefine((command, context) => {
@@ -386,6 +388,7 @@ export const KERNEL_COMMAND_TYPES = [
   'InfectWithContagion',
   'ContagionCourse',
   'CreateCharacter',
+  'RollCharacterAbility',
   'SetCampaignOptions',
   'AskPortrait',
 ] as const satisfies readonly KernelCommandType[];

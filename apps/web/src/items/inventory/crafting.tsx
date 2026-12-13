@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { CraftingResponse, CraftProjectView } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useId, useState } from 'react';
@@ -125,6 +126,7 @@ function ProjectRow({
                 onAbandon();
               }}
             >
+              <PlayerActionGlyph name="discard" />
               {t('Give it up')}
             </button>
             <button
@@ -133,6 +135,7 @@ function ProjectRow({
                 setAsking(false);
               }}
             >
+              <PlayerActionGlyph name="bookmark" />
               {t('Keep at it')}
             </button>
           </span>
@@ -146,6 +149,7 @@ function ProjectRow({
               setAsking(true);
             }}
           >
+            <PlayerActionGlyph name="discard" />
             {t('Give up')}
           </button>
         ))}

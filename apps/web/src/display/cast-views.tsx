@@ -1,13 +1,7 @@
 import type {
   CastResponse,
-  CheckRequestsResponse,
-  ChronicleListResponse,
-  DisplayJoinResponse,
   EncounterResponse,
-  EntityPresentationResponse,
   EntityRef,
-  LobbyResponse,
-  RollFeedResponse,
   ScenePresentationResponse,
 } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
@@ -21,22 +15,14 @@ import { InitiativeStrip } from '../combat/hud/initiative-strip.tsx';
 import { useCombatantLabels } from '../combat/labels.ts';
 import { marksReader, type ShownMark } from '../combat/use-marks.ts';
 import { formatWorldTime } from '../dm/world-time.ts';
-import { TABLE_PATH } from '../session/invitation-link.ts';
 import { useApprovedImage } from '../visual/approved-images.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { phaseGlyph, weatherGlyph } from '../visual/glyph-map.ts';
-import { QrCode } from '../visual/qr-code.tsx';
 import { textureUrl } from '../visual/ui-kit.ts';
-import { newestPartyChapter } from '../chronicle/book-chapters.ts';
-import { Previously } from '../chronicle/previously.tsx';
-import { NextGameLine } from '../ritual/next-game.tsx';
-import { AgreementCast } from '../ritual/agreement.tsx';
-import { StarsCast } from '../ritual/stars-cast.tsx';
 import { useRereadOn } from '../world/use-world-data.ts';
-import { DiceFaces } from '../dice/dice-faces.tsx';
+import { battleFrame } from './battle-frame.ts';
 import { PlaceCard } from './place-card.tsx';
 import { campaignTheme } from '../visual/campaign-themes/index.ts';
-import { WaitingList } from './waiting-strip.tsx';
 
 /**
  * What the table's screen shows, by the DM's cast (docs/adr/0042-table-display.md §3): each view
@@ -54,30 +40,11 @@ interface Props {
 
 export function CastView(props: Props) {
   const { cast } = props.cast;
-  switch (cast.kind) {
-    case 'scene':
-      return <SceneCast {...props} place={props.cast.place ?? null} />;
-    case 'battlefield':
-      return <BattleCast {...props} zoom={cast.zoom} focus={cast.focus} />;
-    case 'dice':
-      return <DiceCast {...props} />;
-    case 'title':
-      return <TitleCard title={cast.title} subtitle={cast.subtitle} />;
-    case 'chronicle':
-      return <ChronicleCast {...props} />;
-    case 'stars':
-      return <StarsCast api={props.api} refresh={props.refresh} />;
-    case 'agreement':
-      return <AgreementCast api={props.api} refresh={props.refresh} />;
-    case 'picture':
-      return <PictureCast {...props} entityId={cast.entityId} />;
-    case 'story':
-      return <StoryCast {...props} entityId={cast.entityId} text={cast.text} />;
-    case 'join':
-      return <JoinCast {...props} />;
-    case 'blank':
-      return <div className="display-blank" aria-label={props.campaignName} role="img" />;
-  }
+  return cast.kind === 'battlefield' ? (
+    <BattleCast {...props} zoom={cast.zoom} focus={cast.focus} />
+  ) : (
+    <SceneCast {...props} place={props.cast.place ?? null} />
+  );
 }
 
 /**
@@ -109,7 +76,9 @@ function SceneCast(props: Props & { readonly place: string | null }) {
   const t = useT();
   const place = props.place ?? '';
   const scene = useRead(props, `scene:${place}`, (api, signal) =>
-    api.get<ScenePresentationResponse>(`locations/${encodeURIComponent(place)}/scene`, signal),
+    place
+      ? api.get<ScenePresentationResponse>(`locations/${encodeURIComponent(place)}/scene`, signal)
+      : Promise.resolve(null),
   );
   const art = useApprovedImage(scene?.location.image ?? null);
   const name = nameIn(props.directory, props.place);
@@ -208,7 +177,7 @@ function Battle({
 }) {
   const t = useT();
   const labelOf = useCombatantLabels(encounter);
-  // Tilted like a table on a wide screen, flat on a small one (as on the world screen).
+  // The Lighthouse frames the party from above and stands their public figures on the map.
   const wide = useMedia(WIDE);
   const narrow = useMedia(NARROW);
   const present = (id: string) => scene?.present.find((one) => one.entityId === id);
@@ -219,6 +188,7 @@ function Battle({
     scene?.present.some((one) =>
       encounter.combatants.some((entry) => entry.entity.entityId === one.entityId),
     ) ?? false;
+  const framing = sideLabels && focus === null ? battleFrame(encounter) : null;
   const kept = focus ?? encounter.currentCombatantId;
   const centre = encounter.combatants.find((entry) => entry.entity.entityId === kept)?.position;
   return (
@@ -237,10 +207,12 @@ function Battle({
           imageOf={imageOf}
           figureOf={figureOf}
           battleMap={fought && scene ? scene.location.battleMap : null}
-          centreOn={centre ?? null}
+          centreOn={framing?.centre ?? centre ?? null}
           marks={marks}
           view={{
-            mode: wide ? 'tilted' : 'flat',
+            mode: wide && !sideLabels ? 'tilted' : 'flat',
+            standingFigures: sideLabels,
+            ...(framing && { frame: framing.grid, minCell: 1 }),
             sideLabels,
             zoom,
             narrow,
@@ -252,42 +224,6 @@ function Battle({
           onPick={() => undefined}
         />
       </div>
-    </section>
-  );
-}
-
-function DiceCast(props: Props) {
-  const t = useT();
-  const feed = useRead(props, 'rolls', (api, signal) => api.get<RollFeedResponse>('rolls', signal));
-  const asked = useRead(props, 'asked', (api, signal) =>
-    api.get<CheckRequestsResponse>('check-requests', signal),
-  );
-  const latest = (feed?.rolls ?? [])
-    .filter((roll) => !roll.hidden && !roll.private)
-    .slice(-3)
-    .reverse();
-  const waiting = (asked?.requests ?? []).filter((request) => request.status === 'open');
-  return (
-    <section className="display-dice" aria-label={t('The table’s rolls')}>
-      <WaitingList waiting={waiting} directory={props.directory} />
-      {latest.length === 0 ? (
-        <p className="display-quiet">{t('No rolls yet.')}</p>
-      ) : (
-        <ol className="display-rolls">
-          {latest.map((roll, index) => (
-            <li key={roll.rollId} className={index === 0 ? 'is-latest' : undefined}>
-              <span className="display-roller">{roll.roller?.name ?? t('The DM')}</span>
-              <span className="display-total">
-                {roll.groups.reduce((sum, group) => sum + group.total, 0)}
-              </span>
-              {/* With its dice (ADR 0059 §5). */}
-              {roll.groups.map((group, throwIndex) => (
-                <DiceFaces key={throwIndex} group={group} />
-              ))}
-            </li>
-          ))}
-        </ol>
-      )}
     </section>
   );
 }
@@ -307,122 +243,6 @@ export function TitleCard({
         <h1>{title}</h1>
         {subtitle !== '' && <p>{subtitle}</p>}
       </div>
-    </section>
-  );
-}
-
-function ChronicleCast(props: Props) {
-  const t = useT();
-  const list = useRead(props, 'chronicle', (api, signal) =>
-    api.get<ChronicleListResponse>('chronicle', signal),
-  );
-  // "Previously…" (ADR 0071 §1.4): the party's newest chapter, as every other screen shows it.
-  const chapter = list ? newestPartyChapter(list.chapters) : null;
-  if (!chapter)
-    return <TitleCard title={t('The Chronicle is still empty')} subtitle={props.campaignName} />;
-  return (
-    <section className="display-chronicle" aria-label={chapter.title}>
-      <Previously api={props.api} chapter={chapter} heading="h1" />
-    </section>
-  );
-}
-
-function PictureCast(props: Props & { readonly entityId: string }) {
-  const path = `entities/${encodeURIComponent(props.entityId)}/presentation`;
-  const shown = useRead(props, `picture:${path}`, (api, signal) =>
-    api.get<EntityPresentationResponse>(path, signal),
-  );
-  const art = useApprovedImage(shown?.presentation.image ?? null);
-  const name = nameIn(props.directory, props.entityId);
-  // Nothing approved to show: its name on a title card, never a dark screen that looks broken.
-  if (!art) return <TitleCard title={name ?? props.campaignName} subtitle="" />;
-  return (
-    <figure className="display-picture">
-      <img src={art} alt={name ?? ''} />
-      {name && <figcaption>{name}</figcaption>}
-    </figure>
-  );
-}
-
-/**
- * Theatre of the mind (docs/adr/0073-table-ideas.md §8): one large picture the party knows — the
- * game's key art where there is none — and the words someone reads aloud, each paragraph its own.
- */
-function StoryCast(props: Props & { readonly entityId: string | null; readonly text: string }) {
-  const t = useT();
-  const path =
-    props.entityId === null ? null : `entities/${encodeURIComponent(props.entityId)}/presentation`;
-  const shown = useRead(props, `story:${path ?? ''}`, (api, signal) =>
-    path === null ? Promise.resolve(null) : api.get<EntityPresentationResponse>(path, signal),
-  );
-  const art = useApprovedImage(shown?.presentation.image ?? null);
-  const name = nameIn(props.directory, props.entityId);
-  const paragraphs = props.text.split(/\n+/).filter((line) => line.trim() !== '');
-  // Much text, or many short lines (a verse, a riddle), stands smaller so that all of it fits;
-  // a line or two stand large, to be read from across the room.
-  const load =
-    props.text.length > 450 || paragraphs.length > 6
-      ? 'long'
-      : props.text.length > 250 || paragraphs.length > 3
-        ? 'mid'
-        : props.text.length <= 90 && paragraphs.length <= 2
-          ? 'brief'
-          : 'short';
-  return (
-    <section className="display-story" data-load={load} aria-label={t('A story read aloud')}>
-      <img
-        className="display-story-art"
-        src={art ?? textureUrl('brand-keyart')}
-        alt={art !== null && name !== null ? name : ''}
-      />
-      <div className="display-story-scrim" aria-hidden="true" />
-      <div className="display-story-words">
-        {paragraphs.map((paragraph, index) => (
-          <p key={`${String(index)}:${paragraph}`}>{paragraph}</p>
-        ))}
-      </div>
-    </section>
-  );
-}
-
-function JoinCast(props: Props) {
-  const t = useT();
-  const join = useRead(props, 'join', (api, signal) =>
-    api.get<DisplayJoinResponse>('display/join', signal, false),
-  );
-  const chronicle = useRead(props, 'chronicle', (api, signal) =>
-    api.get<ChronicleListResponse>('chronicle', signal),
-  );
-  const last = chronicle?.chapters.at(-1) ?? null;
-  // When the table meets again (ADR 0071 §3), under the way in.
-  const lobby = useRead(props, 'lobby', (api, signal) => api.get<LobbyResponse>('lobby', signal));
-  return (
-    <section className="display-join" aria-label={t('Join the table')}>
-      <div className="display-join-card">
-        <h1>{props.campaignName}</h1>
-        {join?.link && join.code ? (
-          <>
-            <QrCode text={join.link} label={t('QR code to join the table')} />
-            <p>{t('Scan with your phone and choose your hero.')}</p>
-            <p className="display-code">{`${join.code.slice(0, 4)} ${join.code.slice(4)}`}</p>
-            <p className="display-hint">
-              {t('Or open {address} and type this code.', {
-                address: `${window.location.host}${TABLE_PATH}`,
-              })}
-            </p>
-          </>
-        ) : (
-          <p>{t('The DM has not opened the table to join yet.')}</p>
-        )}
-        {lobby?.nextGame && <NextGameLine next={lobby.nextGame} className="next-game--display" />}
-      </div>
-      {last && (
-        <aside className="display-recap">
-          <h2>{t('Last time')}</h2>
-          <p className="display-recap-title">{last.title}</p>
-          {last.prose.paragraphs[0] && <p>{last.prose.paragraphs[0].text}</p>}
-        </aside>
-      )}
     </section>
   );
 }

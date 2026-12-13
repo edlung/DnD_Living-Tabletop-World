@@ -17,12 +17,8 @@ import {
 test.afterEach(closePages);
 
 /**
- * "Previously…" on every screen (docs/adr/0071-memory-and-ritual.md §1.4, Stage 710), on the
- * invitation-mode servers, where the table's screen lives: the DM closes an evening with its
- * chapter and keeps the TV paired; the next session opens online with "Previously…" — the TV
- * shows it large, the player's Table screen opens with it, the DM's panel holds the same words
- * to read aloud — and "Show the scene" moves every screen on. The TV received the party's view
- * and nothing more. No trace or screenshot is kept: the pages show links.
+ * The DM closes an evening, writes a reflection and reads the next recap aloud. A paired TV
+ * keeps its selected location and receives no private wishes.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -44,7 +40,7 @@ function collectBodies(page: Page): () => Promise<string> {
   return async () => (await Promise.all(bodies)).join('\n');
 }
 
-test('the next evening opens with “Previously…” on the TV and an online player’s screen', async ({
+test('the DM reads the recap for the next evening while the TV keeps its illustration', async ({
   browser,
 }) => {
   test.setTimeout(180_000);
@@ -102,74 +98,36 @@ test('the next evening opens with “Previously…” on the TV and an online pl
   await expect(closed).toContainText(/Chapter written( as the plain record: [^.]+)?\./, LIVE);
   await expect(closed).not.toContainText('The table’s screens are unpaired.');
 
-  // The TV asks for stars and wishes (ADR 0071 §2), then shows each star as it comes: the DM
-  // writes for a player who said theirs aloud. A wish never reaches the screen.
-  const stars = tv.locator('.display-stars');
-  await expect(stars).toContainText(
-    'A star for tonight: what did you like? A wish for next time: what do you want?',
-    LIVE,
-  );
-  await expectAccessible(tv, 'the table’s screen asking for stars and wishes');
+  const television = tv.locator('.display-scene');
+  await expect(television).toBeVisible(LIVE);
   const after = sheet.getByRole('region', { name: 'Stars and wishes' });
   await after.getByText('Write a star and a wish for someone', { exact: true }).click();
   await after.getByLabel('Whose words', { exact: true }).selectOption({ label: 'Brann Ironvale' });
   await after.getByLabel('Star (everyone reads it)', { exact: true }).fill(BRANN_STAR);
   await after.getByLabel('Wish (only you read it)', { exact: true }).fill(BRANN_WISH);
   await after.getByRole('button', { name: 'Keep them', exact: true }).click();
-  await expect(stars).toContainText(BRANN_STAR, LIVE);
-  await expect(stars).toContainText('Brann Ironvale');
-  await expectAccessible(tv, 'the evening’s stars on the table’s screen');
+  await expect(after).toContainText(BRANN_STAR, LIVE);
+  await expect(tv.locator('main')).not.toContainText(BRANN_WISH);
+  await expectAccessible(tv, 'the paired television at the end of the evening');
   await expect(player.getByRole('region', { name: 'Previously…' })).toContainText(FIRST, LIVE);
 
-  // The next session opens online with "Previously…".
-  await expect(
-    sheet.getByRole('checkbox', {
-      name: 'Open with “Previously…” on the table’s screen',
-      exact: true,
-    }),
-  ).toBeChecked();
-  await sheet.getByRole('radio', { name: 'Online', exact: true }).check();
+  await expect(sheet.getByRole('radio', { name: 'Online', exact: true })).toHaveCount(0);
   await sheet.getByRole('button', { name: 'Start the session', exact: true }).click();
   await expect(sheet.getByRole('button', { name: 'Pause the game', exact: true })).toBeVisible(
     LIVE,
   );
   await expect(sheet.getByRole('alert')).toHaveCount(0);
 
-  // The TV: the recap, large.
-  const recap = tv.locator('.display-chronicle');
-  await expect(recap.getByRole('heading', { level: 1, name: FIRST })).toBeVisible(LIVE);
-  await expect(recap).toContainText('Previously…');
-  await expect(recap.locator('.previously-passage')).not.toHaveCount(0);
-  await expectAccessible(tv, 'the recap on the table’s screen');
-
-  // The online player's Table screen opens with the same recap.
-  const shared = player.locator('#sheet-shared');
-  await expect(shared.getByRole('heading', { level: 1, name: FIRST })).toBeVisible(LIVE);
-  await expect(shared).toContainText('Previously…');
-  await expectAccessible(player, 'the recap on the player’s Table screen');
-
-  // The DM reads it aloud from the running session's panel, then shows the scene everywhere.
-  const aloud = sheet.getByRole('article', { name: FIRST });
-  await expect(aloud).toContainText(
-    'The table’s screens show this now. Read it aloud, then show the scene.',
-    LIVE,
-  );
-  await expectAccessible(dm, 'the recap to read aloud');
-  await aloud.getByRole('button', { name: 'Show the scene', exact: true }).click();
-  await expect(sheet.getByRole('article', { name: FIRST })).toHaveCount(0, LIVE);
-  // The card went with its button: focus is on the session's own controls, and the sheet says so.
-  await expect(sheet.getByRole('button', { name: 'Pause the game', exact: true })).toBeFocused();
-  // (The sheet's own status: the next game's form beside it has one too.)
-  await expect(sheet.locator('.session-status')).toContainText(
-    'The scene is on the table’s screens.',
-  );
-  await expect(tv.locator('.display-chronicle')).toHaveCount(0, LIVE);
-  await expect(shared.getByRole('heading', { level: 1, name: FIRST })).toHaveCount(0, LIVE);
-
-  // The screen read the party's view only: the DM's line to the party, none of the DM's secrets.
+  const recap = sheet
+    .locator('details')
+    .filter({ has: dm.locator('summary', { hasText: 'Previously…' }) });
+  await recap.locator('summary').click();
+  await expect(recap.getByRole('article', { name: FIRST })).toContainText(LINE, LIVE);
+  await expectAccessible(dm, 'the running session’s recap to read aloud');
+  await expect(player.locator('#sheet-shared')).toHaveCount(0);
+  await expect(television).toBeVisible();
   const bodies = await received();
-  expect(bodies).toContain(FIRST);
-  expect(bodies).toContain(BRANN_STAR);
+  expect(bodies).not.toContain(BRANN_STAR);
   expect(bodies, 'the screen received a wish').not.toContain(BRANN_WISH);
   for (const marker of boundary.forbiddenMarkers.PARTY) {
     expect(bodies, `the screen received ${marker}`).not.toContain(marker);

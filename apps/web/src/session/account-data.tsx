@@ -1,7 +1,7 @@
 import { useT } from '@ltw/ui';
 import { useEffect, useRef, useState, type SubmitEvent } from 'react';
 
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { deleteAccount } from './account-flow.ts';
 import { Field } from './account-forms.tsx';
 
@@ -146,6 +146,7 @@ function DeleteAccountDialog({
           </p>
           <div className="action-row">
             <button className="primary-button" autoFocus onClick={onDeleted}>
+              <PlayerActionGlyph name="close" />
               {t('Close')}
             </button>
           </div>
@@ -199,6 +200,7 @@ function DeleteAccountDialog({
               {busy ? t('Deleting…') : t('Delete my account')}
             </button>
             <button ref={keep} type="button" disabled={busy} onClick={onCancel}>
+              <PlayerActionGlyph name="confirm" />
               {t('Keep my account')}
             </button>
           </div>

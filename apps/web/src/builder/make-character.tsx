@@ -2,7 +2,7 @@ import { useT } from '@ltw/ui';
 import { useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { BuilderDialog, type BuilderPlayer } from './builder-dialog.tsx';
 
 /**
@@ -42,6 +42,7 @@ export function MakeCharacter({
           setOpen(true);
         }}
       >
+        <PlayerActionGlyph name="add-character" />
         {t('Make a character')}
       </button>
       <BuilderDialog

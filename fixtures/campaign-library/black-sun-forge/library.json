@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ed45730eeaa07a7fa9d8f054f711a196b67bcea58a1d5e131465ecfde601f8ed"
+   "digest": "62243ee5b3bda8974414102bf2adcfa409da9e665e9c45b957fde986bf5a1909"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "c2053e1912895a484b3162dbf4251ceb951a0422960891758a2c6a7087bb29a2"
+   "digest": "1092c850a5e1f0054802a9e481f305281545b6133097bb6da046240c4c760604"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "b58d8ca789393979a95d90c96d124d3e7e7f2ae60f1c862ee69951b8ba8ec47e"
+   "digest": "f2671a1fa8a687c931a119a05db8fa47db933eb892fe9fa200d436904d7c29a7"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "1b842c850039d1648c023bc3930447a6e30a642f695bf4f22ff964f9ef3e8117"
+   "digest": "24ad0610ac936217c629bd2f1a1917dceb0168490265756d7a8132ad51b119f2"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "31bc46c369685b6a068800c250863a44988c261670e129da237bc6442bf584c5"
+   "digest": "0c70190883a670b3113f8ae29917c9d431d90eebef618a9553f54460dc9aab12"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "3870fe59e61065f8aea40e4cc43d027735fae41a1eff55cb4b69c0639640f987"
+  "sha256": "05453aea2e0ffb71ff847888cc2f745334bb1d87a6abf6414c6c57cdb6cb99e8",
+  "illustrations": "campaigns/dark-fantasy-2026/black-sun-forge/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1052,258 +1053,6 @@
    "derivedFrom": "sera-nem.webp"
   },
   {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-d86e44d8cd.webp",
-   "sha256": "46fa052e67f4dd20094822ad6a25c13b5b2dab8b9d5496abab2565d4fcae99fd",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Страж Вейры",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2"
-    ],
-    "4-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3"
-    ],
-    "5-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3"
-    ],
-    "6-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3",
-     "thread-watch-foe-4"
-    ],
-    "7-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3",
-     "thread-watch-foe-4",
-     "thread-watch-foe-5"
-    ]
-   },
-   "file": "foe-d86e44d8cd.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-d86e44d8cd.webp",
-   "sha256": "46fa052e67f4dd20094822ad6a25c13b5b2dab8b9d5496abab2565d4fcae99fd",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Страж Вейры",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2"
-    ],
-    "4-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3"
-    ],
-    "5-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3"
-    ],
-    "6-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3",
-     "thread-watch-foe-4"
-    ],
-    "7-players": [
-     "thread-watch-foe-1",
-     "thread-watch-foe-2",
-     "thread-watch-foe-3",
-     "thread-watch-foe-4",
-     "thread-watch-foe-5"
-    ]
-   },
-   "file": "foe-d86e44d8cd--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-d86e44d8cd.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-75b43de95f.webp",
-   "sha256": "65defb4719a02b10342e5399d0f84d75bf95e670cbb3894c5e9cb918c161a6c9",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сборщик стружки",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2"
-    ],
-    "4-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3"
-    ],
-    "5-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3"
-    ],
-    "6-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3",
-     "clinker-collectors-foe-4"
-    ],
-    "7-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3",
-     "clinker-collectors-foe-4",
-     "clinker-collectors-foe-5"
-    ]
-   },
-   "file": "foe-75b43de95f.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-75b43de95f.webp",
-   "sha256": "65defb4719a02b10342e5399d0f84d75bf95e670cbb3894c5e9cb918c161a6c9",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сборщик стружки",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2"
-    ],
-    "4-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3"
-    ],
-    "5-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3"
-    ],
-    "6-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3",
-     "clinker-collectors-foe-4"
-    ],
-    "7-players": [
-     "clinker-collectors-foe-1",
-     "clinker-collectors-foe-2",
-     "clinker-collectors-foe-3",
-     "clinker-collectors-foe-4",
-     "clinker-collectors-foe-5"
-    ]
-   },
-   "file": "foe-75b43de95f--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-75b43de95f.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-6be5e61e5b.webp",
-   "sha256": "230069ec4034615ceece752698dc02d2ca6cc8b6774764539cff326032b48550",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Носильщик печати",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2"
-    ],
-    "4-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3"
-    ],
-    "5-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3"
-    ],
-    "6-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3",
-     "seal-carriers-foe-4"
-    ],
-    "7-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3",
-     "seal-carriers-foe-4",
-     "seal-carriers-foe-5"
-    ]
-   },
-   "file": "foe-6be5e61e5b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-6be5e61e5b.webp",
-   "sha256": "230069ec4034615ceece752698dc02d2ca6cc8b6774764539cff326032b48550",
-   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Носильщик печати",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2"
-    ],
-    "4-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3"
-    ],
-    "5-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3"
-    ],
-    "6-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3",
-     "seal-carriers-foe-4"
-    ],
-    "7-players": [
-     "seal-carriers-foe-1",
-     "seal-carriers-foe-2",
-     "seal-carriers-foe-3",
-     "seal-carriers-foe-4",
-     "seal-carriers-foe-5"
-    ]
-   },
-   "file": "foe-6be5e61e5b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-6be5e61e5b.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/npcs-veyra-dal.webp",
    "sha256": "1521ad3a6f49c971c9ad2d2cc25d9e9754a5dfdc79f2b12e6ed028439f14314e",
    "originalSha256": "a44c07a3fb2412276c67ab56a2c13ec07b5c9222755116e9688b722394ff9662",
@@ -1690,6 +1439,762 @@
     ],
     "7-players": [
      "threshold-hall"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-d86e44d8cd.webp",
+   "sha256": "46fa052e67f4dd20094822ad6a25c13b5b2dab8b9d5496abab2565d4fcae99fd",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Страж Вейры",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "thread-watch-foe-1"
+    ],
+    "4-players": [
+     "thread-watch-foe-1"
+    ],
+    "5-players": [
+     "thread-watch-foe-1"
+    ],
+    "6-players": [
+     "thread-watch-foe-1"
+    ],
+    "7-players": [
+     "thread-watch-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-d86e44d8cd.webp",
+   "sha256": "46fa052e67f4dd20094822ad6a25c13b5b2dab8b9d5496abab2565d4fcae99fd",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Страж Вейры",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "thread-watch-foe-1"
+    ],
+    "4-players": [
+     "thread-watch-foe-1"
+    ],
+    "5-players": [
+     "thread-watch-foe-1"
+    ],
+    "6-players": [
+     "thread-watch-foe-1"
+    ],
+    "7-players": [
+     "thread-watch-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "65f93f8c2e2a465d3700d503bbf4ee6b6fd18ed2a8371a29d9fb6dbba16cf711",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 1. Страж Вейры",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "thread-watch-foe-2"
+    ],
+    "4-players": [
+     "thread-watch-foe-2"
+    ],
+    "5-players": [
+     "thread-watch-foe-2"
+    ],
+    "6-players": [
+     "thread-watch-foe-2"
+    ],
+    "7-players": [
+     "thread-watch-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "65f93f8c2e2a465d3700d503bbf4ee6b6fd18ed2a8371a29d9fb6dbba16cf711",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 1. Страж Вейры",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "thread-watch-foe-2"
+    ],
+    "4-players": [
+     "thread-watch-foe-2"
+    ],
+    "5-players": [
+     "thread-watch-foe-2"
+    ],
+    "6-players": [
+     "thread-watch-foe-2"
+    ],
+    "7-players": [
+     "thread-watch-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "d841cc794bb224497db6b1b6f34bd0217b9dec1c0363539d76c381e566e3dbcb",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 2. Страж Вейры",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "thread-watch-foe-3"
+    ],
+    "5-players": [
+     "thread-watch-foe-3"
+    ],
+    "6-players": [
+     "thread-watch-foe-3"
+    ],
+    "7-players": [
+     "thread-watch-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "d841cc794bb224497db6b1b6f34bd0217b9dec1c0363539d76c381e566e3dbcb",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 2. Страж Вейры",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "thread-watch-foe-3"
+    ],
+    "5-players": [
+     "thread-watch-foe-3"
+    ],
+    "6-players": [
+     "thread-watch-foe-3"
+    ],
+    "7-players": [
+     "thread-watch-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "923329f97027df297af3db279d082e38f684c7ee0688f9afd226d5a7edcb8127",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 3. Страж Вейры",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "thread-watch-foe-4"
+    ],
+    "7-players": [
+     "thread-watch-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "923329f97027df297af3db279d082e38f684c7ee0688f9afd226d5a7edcb8127",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 3. Страж Вейры",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "thread-watch-foe-4"
+    ],
+    "7-players": [
+     "thread-watch-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "a691ed678568afee810d67be9fe9e9350d1d40b5fae737ba070d9a2a6913333a",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 4. Страж Вейры",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "thread-watch-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "a691ed678568afee810d67be9fe9e9350d1d40b5fae737ba070d9a2a6913333a",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 4. Страж Вейры",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "thread-watch-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-75b43de95f.webp",
+   "sha256": "65defb4719a02b10342e5399d0f84d75bf95e670cbb3894c5e9cb918c161a6c9",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сборщик стружки",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "4-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-75b43de95f.webp",
+   "sha256": "65defb4719a02b10342e5399d0f84d75bf95e670cbb3894c5e9cb918c161a6c9",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сборщик стружки",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "4-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-1"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "c394f3e636d4e025c4ab147510f5bcff94da1710e8b4be7300da5f795e010549",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 5. Сборщик стружки",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "4-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "c394f3e636d4e025c4ab147510f5bcff94da1710e8b4be7300da5f795e010549",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 5. Сборщик стружки",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "4-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-2"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "9a842b85686c6219ef1ead6668ce38d4f63d4c9fcb481c6e749a265210f8d89b",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 6. Сборщик стружки",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "9a842b85686c6219ef1ead6668ce38d4f63d4c9fcb481c6e749a265210f8d89b",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 6. Сборщик стружки",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "5-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "6-players": [
+     "clinker-collectors-foe-3"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "0f5cec9dd5d3d2a8af30fc3d8bcfadc7ca526d998f7356f7643236c4e457b085",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 7. Сборщик стружки",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "clinker-collectors-foe-4"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "0f5cec9dd5d3d2a8af30fc3d8bcfadc7ca526d998f7356f7643236c4e457b085",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 7. Сборщик стружки",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "clinker-collectors-foe-4"
+    ],
+    "7-players": [
+     "clinker-collectors-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "7db07675cb7464052fdf57ee5a19979039f72df75b151af63df34d077658cd83",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 8. Сборщик стружки",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "clinker-collectors-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "7db07675cb7464052fdf57ee5a19979039f72df75b151af63df34d077658cd83",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 8. Сборщик стружки",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "clinker-collectors-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-6be5e61e5b.webp",
+   "sha256": "230069ec4034615ceece752698dc02d2ca6cc8b6774764539cff326032b48550",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Носильщик печати",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "seal-carriers-foe-1"
+    ],
+    "4-players": [
+     "seal-carriers-foe-1"
+    ],
+    "5-players": [
+     "seal-carriers-foe-1"
+    ],
+    "6-players": [
+     "seal-carriers-foe-1"
+    ],
+    "7-players": [
+     "seal-carriers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/table/foes-foe-6be5e61e5b.webp",
+   "sha256": "230069ec4034615ceece752698dc02d2ca6cc8b6774764539cff326032b48550",
+   "originalSha256": "f9c516a11b2782a3efd9906dfb3e1b8c09f69441b8dd63207c69fde25bba8679",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Носильщик печати",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "seal-carriers-foe-1"
+    ],
+    "4-players": [
+     "seal-carriers-foe-1"
+    ],
+    "5-players": [
+     "seal-carriers-foe-1"
+    ],
+    "6-players": [
+     "seal-carriers-foe-1"
+    ],
+    "7-players": [
+     "seal-carriers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "36cf54778a3a072ce2b1266fa11ecbcee9f4275db8fdf10bece19899409f669b",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 9. Носильщик печати",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "seal-carriers-foe-2"
+    ],
+    "4-players": [
+     "seal-carriers-foe-2"
+    ],
+    "5-players": [
+     "seal-carriers-foe-2"
+    ],
+    "6-players": [
+     "seal-carriers-foe-2"
+    ],
+    "7-players": [
+     "seal-carriers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "36cf54778a3a072ce2b1266fa11ecbcee9f4275db8fdf10bece19899409f669b",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 9. Носильщик печати",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "seal-carriers-foe-2"
+    ],
+    "4-players": [
+     "seal-carriers-foe-2"
+    ],
+    "5-players": [
+     "seal-carriers-foe-2"
+    ],
+    "6-players": [
+     "seal-carriers-foe-2"
+    ],
+    "7-players": [
+     "seal-carriers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "bd298a5f0a02b470dcbfe4393b2131ee8427c757f3b84dda2bbf1789e3c29ed5",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 10. Носильщик печати",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "seal-carriers-foe-3"
+    ],
+    "5-players": [
+     "seal-carriers-foe-3"
+    ],
+    "6-players": [
+     "seal-carriers-foe-3"
+    ],
+    "7-players": [
+     "seal-carriers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "bd298a5f0a02b470dcbfe4393b2131ee8427c757f3b84dda2bbf1789e3c29ed5",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 10. Носильщик печати",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "seal-carriers-foe-3"
+    ],
+    "5-players": [
+     "seal-carriers-foe-3"
+    ],
+    "6-players": [
+     "seal-carriers-foe-3"
+    ],
+    "7-players": [
+     "seal-carriers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "b1e78a878527c1804f73605ddf7df3a0d3efc1f67d78b682f2d315f329539c79",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 11. Носильщик печати",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "seal-carriers-foe-4"
+    ],
+    "7-players": [
+     "seal-carriers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "b1e78a878527c1804f73605ddf7df3a0d3efc1f67d78b682f2d315f329539c79",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 11. Носильщик печати",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "seal-carriers-foe-4"
+    ],
+    "7-players": [
+     "seal-carriers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "ef1a73299ccb67d88791f53d09e86883786d602a319f4696dbc8e30b7aef8e6d",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 12. Носильщик печати",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "seal-carriers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/black-sun-forge/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "ef1a73299ccb67d88791f53d09e86883786d602a319f4696dbc8e30b7aef8e6d",
+   "originalSha256": "8973eafd48b3ebb92b36dfe1953bae582157dc72be015403a0e01ec87f369bfa",
+   "generated": "2026-12-12",
+   "prompt": "Sheet black-sun-forge, cell 12. Носильщик печати",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "seal-carriers-foe-5"
     ]
    }
   },

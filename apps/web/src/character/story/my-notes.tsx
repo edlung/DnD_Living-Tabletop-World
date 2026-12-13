@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import {
   MAX_PLAYER_NOTES,
   NOTE_BODY_CHARS,
@@ -133,6 +134,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
             {t('Your notes could not be read.')}
           </p>
           <button type="button" onClick={retry}>
+            <PlayerActionGlyph name="refresh" />
             {t('Try again')}
           </button>
         </div>
@@ -153,6 +155,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
               setEditing({ noteId: crypto.randomUUID(), fresh: true, title: '', body: '' });
             }}
           >
+            <PlayerActionGlyph name="chronicle" />
             {t('Write a note')}
           </button>
           {resource.status === 'ready' && notes.length > 0 && (
@@ -211,6 +214,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                 state === 'busy' || (editing.title.trim() === '' && editing.body.trim() === '')
               }
             >
+              <PlayerActionGlyph name="confirm" />
               {t('Save the note')}
             </button>
             <button
@@ -221,6 +225,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                 requestAnimationFrame(() => opener.current?.focus());
               }}
             >
+              <PlayerActionGlyph name="cancel" />
               {t('Cancel')}
             </button>
           </div>
@@ -259,6 +264,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                       if (state !== 'busy') remove(note);
                     }}
                   >
+                    <PlayerActionGlyph name="discard" />
                     {t('Yes, delete it')}
                   </button>
                   <button
@@ -268,6 +274,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                       backTo(note.noteId);
                     }}
                   >
+                    <PlayerActionGlyph name="bookmark" />
                     {t('Keep it')}
                   </button>
                 </div>
@@ -291,6 +298,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                       });
                     }}
                   >
+                    <PlayerActionGlyph name="chronicle" />
                     {t('Change')}
                   </button>
                   <button
@@ -306,6 +314,7 @@ export function MyNotes({ api }: { readonly api: WorldApi }) {
                       setAsking(note.noteId);
                     }}
                   >
+                    <PlayerActionGlyph name="discard" />
                     {t('Delete')}
                   </button>
                 </div>

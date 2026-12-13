@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { SrdBlock } from '@ltw/contracts';
 import { useRef } from 'react';
 
@@ -64,6 +65,7 @@ export function SrdBlocks({
                             onEntry(entryId);
                           }}
                         >
+                          <PlayerActionGlyph name="link" />
                           {name}
                         </button>
                       ) : (

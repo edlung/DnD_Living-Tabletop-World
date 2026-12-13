@@ -436,6 +436,7 @@ registerRussian({
   'infect with a contagion': 'заразить болезнью',
   'a contagion’s course': 'течение болезни',
   'make a character': 'создать персонажа',
+  'roll ability scores': 'бросить кубики характеристик',
   'change hit points': 'изменить хиты',
   'set a condition': 'наложить или снять состояние',
   'set Exhaustion': 'установить истощение',

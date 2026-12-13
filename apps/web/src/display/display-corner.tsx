@@ -87,11 +87,12 @@ export function DisplayCorner({
     <div ref={corner} className={`display-corner${state}`}>
       <span className="display-name">{name}</span>
       {waiting ? (
-        <button className="primary-button display-sound-on" onClick={unlockAudio}>
+        <button key="unlock" className="primary-button display-sound-on" onClick={unlockAudio}>
           {t('Sound on')}
         </button>
       ) : (
         <button
+          key="toggle"
           className="quiet-button"
           onClick={() => {
             // Turned on again by a press: the press lets the browser play too.

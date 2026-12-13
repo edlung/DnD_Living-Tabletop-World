@@ -1,15 +1,19 @@
 import { randomUUID } from 'node:crypto';
 
 import type {
+  AbilityDice,
+  CharacterAbilityRolls,
   CharacterChoices,
   CharacterCreatedResponse,
   CharacterOptionsResponse,
   CharacterPreviewResponse,
   CharacterSheetResponse,
 } from '@ltw/contracts';
+import { countAbilityDice } from '@ltw/contracts';
 import { describe, expect, it } from 'vitest';
 
-import { get, post, ravenfordApp, TOKENS } from '../testing/ravenford-app.ts';
+import { get, post, ravenfordApp, seededEngine, TOKENS } from '../testing/ravenford-app.ts';
+import { worldRolls } from '../dice/world-rolls.ts';
 
 /**
  * The character builder over HTTP (docs/adr/0056-characters-from-the-srd.md §2): what it offers,
@@ -56,6 +60,12 @@ describe('the character builder’s routes', () => {
       'Soldier',
     ]);
     expect(options.originFeats).toHaveLength(4);
+    expect(
+      options.backgrounds.find((entry) => entry.backgroundId === 'acolyte')?.magicInitiateList,
+    ).toBe('cleric');
+    expect(
+      options.backgrounds.find((entry) => entry.backgroundId === 'sage')?.magicInitiateList,
+    ).toBe('wizard');
     expect(options.spells).toHaveLength(339);
     expect(options.levelFeats.map((one) => one.category)).toContain('Epic Boon');
     const wizard = options.classes.find((one) => one.classId === 'wizard');
@@ -144,5 +154,122 @@ describe('the character builder’s routes', () => {
     );
     expect(refused.statusCode).toBe(422);
     expect(JSON.stringify(refused.json())).toContain('fightingStyle');
+  });
+
+  it('keeps six private, ordered throws through retries and uses their assigned values exactly once', async () => {
+    const dice: [AbilityDice, AbilityDice, AbilityDice, AbilityDice, AbilityDice, AbilityDice] = [
+      [1, 1, 6, 4],
+      [6, 6, 6, 6],
+      [1, 1, 1, 1],
+      [2, 3, 5, 6],
+      [4, 4, 4, 3],
+      [2, 5, 3, 6],
+    ];
+    const sequence = dice.flat();
+    let drawn = 0;
+    const engine = await seededEngine(undefined, undefined, {
+      next: () => Math.ceil((((sequence[drawn++ % sequence.length] ?? 1) - 1) * 2 ** 32) / 6),
+    });
+    drawn = 0;
+    const app = await ravenfordApp(engine);
+    const path = BASE + '/characters/ability-rolls';
+    const read = async (who: string) => (await get(app, path, who)).json<CharacterAbilityRolls>();
+    const { set } = await read(TOKENS.player);
+    const cast = (index: number) => post(app, path, { set, index }, TOKENS.player);
+    expect((await get(app, path, TOKENS.outsider)).statusCode).toBe(404);
+    expect(
+      (await post(app, path, { set, index: 0, faces: [6, 6, 6, 6] }, TOKENS.player)).statusCode,
+    ).toBe(400);
+    const pair = await Promise.all([cast(0), cast(0)]);
+    const first = pair[0].json<CharacterAbilityRolls>();
+    expect(first.rolls).toEqual([dice[0]]);
+    expect(pair[1].json()).toEqual(first);
+    expect((await cast(2)).statusCode).toBe(422);
+    expect((await read(TOKENS.dm)).rolls).toEqual([]);
+    const slots = [2, 0, 1, 5, 3, 4] as const;
+    const choices: CharacterChoices = {
+      ...fighter,
+      abilities: { method: 'rolled', allocation: { set, slots: [...slots] } },
+    };
+    const preview = async (picked: CharacterChoices, who: string = TOKENS.player) =>
+      (
+        await post(app, BASE + '/characters/preview', { choices: picked }, who)
+      ).json<CharacterPreviewResponse>();
+    expect((await preview(choices)).sheet).toBeNull();
+    // A rejected out-of-order command may draw entropy, but it never commits a throw.
+    drawn = 4;
+    for (let i = 1; i < 6; i++) expect((await cast(i)).statusCode).toBe(200);
+    expect((await read(TOKENS.player)).rolls).toEqual(dice);
+    expect(countAbilityDice(dice[0])).toEqual({ dropped: 0, total: 11 });
+    const snapshot = await engine.load('ravenford');
+    if (!snapshot) throw new Error('missing seeded campaign');
+    const receipts = snapshot.history.filter((event) => event.type === 'CharacterAbilityRolled');
+    expect(receipts).toHaveLength(6);
+    expect(worldRolls(receipts, snapshot.state)).toEqual([]);
+    const target = receipts[0];
+    if (!target) throw new Error('missing recorded throw');
+    expect(
+      await engine.execute({
+        commandId: randomUUID(),
+        campaignId: 'ravenford',
+        actor: { kind: 'user', actorId: 'dm-ravenford' },
+        command: { type: 'UndoCommand', targetCommandId: target.causation.commandId },
+      }),
+    ).toMatchObject({ status: 'rejected', code: 'UNDO_NOT_SUPPORTED' });
+    expect((await cast(6)).statusCode).toBe(400);
+    expect((await preview(choices, TOKENS.dm)).sheet).toBeNull();
+    expect(
+      (
+        await preview({
+          ...choices,
+          abilities: { method: 'rolled', allocation: { set, slots: [0, 0, 1, 2, 3, 4] } },
+        })
+      ).sheet,
+    ).toBeNull();
+    const expected = { str: 5, dex: 11, con: 19, int: 14, wis: 14, cha: 12 };
+    const proposal = { requestId: randomUUID(), name: 'Lark', choices };
+    expect((await preview(choices)).sheet?.abilities).toEqual(expected);
+    const prior = drawn;
+    const made = await post(app, BASE + '/characters', proposal, TOKENS.player);
+    expect(made.statusCode).toBe(201);
+    expect(drawn).toBe(prior);
+    expect((await post(app, BASE + '/characters', proposal, TOKENS.player)).json()).toEqual(
+      made.json(),
+    );
+    const id = made.json<CharacterCreatedResponse>().characterId;
+    expect(
+      (
+        await get(app, `${BASE}/entities/${id}/sheet?perspective=DM`, TOKENS.dm)
+      ).json<CharacterSheetResponse>().sheet.abilities,
+    ).toEqual(expected);
+    expect(await read(TOKENS.player)).toEqual({ set: id, rolls: [] });
+    expect(
+      (
+        await post(
+          app,
+          BASE + '/characters',
+          { ...proposal, requestId: randomUUID() },
+          TOKENS.player,
+        )
+      ).statusCode,
+    ).toBe(422);
+    const undoCreation = (requestId: string) =>
+      engine.execute({
+        campaignId: 'ravenford',
+        commandId: randomUUID(),
+        actor: { kind: 'user', actorId: 'dm-ravenford' },
+        command: { type: 'UndoCommand', targetCommandId: `characters.create.${requestId}` },
+      });
+    expect((await undoCreation(proposal.requestId)).status).toBe('accepted');
+    expect(await read(TOKENS.player)).toEqual({ set, rolls: dice });
+    const again = { ...proposal, requestId: randomUUID() };
+    const remake = await post(app, BASE + '/characters', again, TOKENS.player);
+    expect(remake.statusCode).toBe(201);
+    const nextSet = remake.json<CharacterCreatedResponse>().characterId;
+    expect((await post(app, path, { set: nextSet, index: 0 }, TOKENS.player)).statusCode).toBe(200);
+    expect(await undoCreation(again.requestId)).toMatchObject({
+      status: 'rejected',
+      code: 'UNDO_UNSAFE',
+    });
   });
 });

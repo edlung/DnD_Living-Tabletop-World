@@ -1,6 +1,6 @@
 import type { RollEntry, RollFeedResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useContext, useEffect, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
@@ -10,6 +10,9 @@ import { playImpacts } from '../dice/audio.ts';
 import { useDiceSettings } from '../dice/settings.ts';
 import { DiceFaces } from '../dice/dice-faces.tsx';
 import { RollPlayback } from '../dice/roll-playback.tsx';
+import { takeForDice } from '../dice/recorded-dice.ts';
+import { playRecordedLanding } from '../dice/recorded-playback.ts';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import {
   purposeWords,
   resultWords,
@@ -69,23 +72,44 @@ export function BigRoll({
   readonly compact: boolean;
   readonly playerDice3d: boolean;
 }) {
-  const t = useT();
-  const settings = useDiceSettings();
-  useWaitForSound('cues', settings.sound);
   const load = useCallback(
     (signal: AbortSignal) => api.get<RollFeedResponse>('rolls', signal),
     [api],
   );
   const feed = useResource('display-big-rolls', load);
   useRereadOn(refresh, feed.reread);
+  return (
+    <RollOverlay
+      rolls={feed.resource.status === 'ready' ? feed.resource.value.rolls : null}
+      compact={compact}
+      playerDice3d={playerDice3d}
+      fromSelection={false}
+    />
+  );
+}
+
+/** Shared rolls start with a baseline. A new spotlight already has a server-side cutoff. */
+export function RollOverlay({
+  rolls,
+  compact,
+  playerDice3d,
+  fromSelection,
+}: {
+  rolls: readonly RollEntry[] | null;
+  compact: boolean;
+  playerDice3d: boolean;
+  fromSelection: boolean;
+}) {
+  const t = useT();
+  const settings = useDiceSettings();
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
+  useWaitForSound('cues', settings.sound);
   const seen = useRef<Set<string> | null>(null);
   const [queue, setQueue] = useState<readonly { entry: RollEntry; physical: boolean }[]>([]);
   useEffect(() => {
-    if (feed.resource.status !== 'ready') return;
-    const { rolls } = feed.resource.value;
+    if (!rolls) return;
     if (seen.current === null) {
-      seen.current = new Set(rolls.map((roll) => roll.rollId));
-      return;
+      seen.current = new Set(fromSelection ? [] : rolls.map((roll) => roll.rollId));
     }
     const known = seen.current;
     const fresh = freshRolls(rolls, known);
@@ -96,13 +120,10 @@ export function BigRoll({
         ...fresh.map((entry) => ({
           entry,
           physical:
-            playerDice3d &&
-            entry.roller !== null &&
-            !entry.entered &&
-            entry.groups.some((group) => group.dice.length > 0),
+            playerDice3d && !entry.entered && entry.groups.some((group) => group.dice.length > 0),
         })),
       ]);
-  }, [feed.resource, playerDice3d]);
+  }, [rolls, playerDice3d, fromSelection]);
   useEffect(() => {
     if (!playerDice3d) setQueue((queued) => queued.filter((item) => !item.physical));
   }, [playerDice3d]);
@@ -112,15 +133,16 @@ export function BigRoll({
   sound.current = settings;
   useEffect(() => {
     if (!shown) return;
+    const run = new AbortController();
     const timers = shown.groups.map((group, index) =>
       window.setTimeout(() => {
         if (!sound.current.sound) return;
         const cue = cueFor(shown, index);
-        // The number plate has no physical collisions to play, so use a short clatter.
-        if (cue !== null) playCue(cue, sound.current.volume);
-        else if (group.dice.length > 0) {
-          playImpacts(clatter(group.dice.length), sound.current.volume);
-        }
+        const take = lighthouse ? takeForDice(group.dice) : null;
+        if (take && !shown.entered) playRecordedLanding(take, run.signal);
+        else if (!take && cue !== null) playCue(cue, sound.current.volume, run.signal);
+        else if (!take && group.dice.length > 0)
+          playImpacts(clatter(group.dice.length), sound.current.volume, run.signal);
       }, index * THROW_MS),
     );
     timers.push(
@@ -129,9 +151,10 @@ export function BigRoll({
       }, SHOW_MS),
     );
     return () => {
+      run.abort();
       for (const timer of timers) window.clearTimeout(timer);
     };
-  }, [shown]);
+  }, [shown, lighthouse]);
   const table = shown ? tableResult(shown) : null;
   return (
     <>
@@ -151,7 +174,7 @@ export function BigRoll({
           data-roll={shown.rollId}
         >
           <p className="display-big-who">
-            <span>{rollerWords(t, shown.roller)}</span>
+            <span>{rollerWords(t, shown.roller, shown.subject)}</span>
             <span>{subjectWords(t, shown.subject)}</span>
           </p>
           {shown.groups.map((_, index) => (

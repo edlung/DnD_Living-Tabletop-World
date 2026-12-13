@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import {
   TRANSMUTABLE,
   type ContextSpell,
@@ -129,6 +130,7 @@ export function SpellChoice({
               cast(undefined);
             }}
           >
+            <PlayerActionGlyph name="cast" />
             {t('Cast {spell}', { spell: t(spell.name) })}
           </button>
         ) : (
@@ -142,11 +144,13 @@ export function SpellChoice({
                 cast({ slotLevel });
               }}
             >
+              <PlayerActionGlyph name="concentration" />
               {t('Level {level} slot', { level: slotLevel })}
             </button>
           ))
         )}
         <button type="button" onClick={onCancel}>
+          <PlayerActionGlyph name="cancel" />
           {t('Cancel')}
         </button>
       </div>

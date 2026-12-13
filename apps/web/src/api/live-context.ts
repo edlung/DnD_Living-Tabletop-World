@@ -27,9 +27,9 @@ export const useLiveRetry = (): boolean => useContext(LiveRetryContext);
 /**
  * After every read in a live session (a first load, a read a signal caused, a re-read after the
  * viewer's own action), one more background read follows once a comparison cycle (1 s) has
- * surely passed since that read completed; that trailing read is followed by none. A change
- * undone within one cycle never reaches the fingerprint, so without this a screen that read the
- * state in between could keep it (Stage 310 part A limitation).
+ * passed since that read completed. A change undone within one cycle never reaches the
+ * fingerprint. If the trailing read itself discovers a pending player check or a pause, the
+ * affected screen continues checking that projection until the wait ends.
  */
 export const TRAILING_REREAD_MS = 1_500;
 

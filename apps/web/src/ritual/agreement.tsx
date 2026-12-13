@@ -3,7 +3,7 @@ import { useT } from '@ltw/ui';
 import { useId, useLayoutEffect, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 import { limitWords, sayUnderstood, toneWords, useAgreement } from './agreement-words.ts';
 
@@ -118,6 +118,7 @@ export function AgreementCard({
               setOpen(true);
             }}
           >
+            <PlayerActionGlyph name="chapter" />
             {t('Read it')}
           </button>
           <button
@@ -126,6 +127,7 @@ export function AgreementCard({
               setLater(true);
             }}
           >
+            <PlayerActionGlyph name="time" />
             {t('Later')}
           </button>
         </div>
@@ -171,6 +173,7 @@ export function AgreementCard({
               aria-disabled={state === 'busy'}
               onClick={() => void understood()}
             >
+              <PlayerActionGlyph name="confirm" />
               {t('Understood')}
             </button>
           </div>

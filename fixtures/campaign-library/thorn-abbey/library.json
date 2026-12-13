@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "b8acf8645df8e1ddf71a26d5e614be1fe670ca2d52312e676eeb31122613f11c"
+   "digest": "fb6eb6b008bff4e87124bdaab76c22cf0fad8d51b1d0e1d4291f467c0f241983"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "4892d2150ea5f9ab236a72ba406278a4d661afe5b1f17dac6605600d6ecb82cc"
+   "digest": "0515c7b1d64d0e4329f38db5828066a5e09a2150ececbabbcf16dbde7cbf6950"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "465c055eceb471f6a9c466eec7f24a4d90a5dff610ef66a42155f9b90d49ae33"
+   "digest": "3256a48d034cc865de32c209cdb4e42be431572691582927e5736c34be67018a"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "df5a3da473cb17c7d33d7783edcd4ea291c24d137c4604f8a46fd3ad0a5337c2"
+   "digest": "dd3cfac52511d3a9b86811ce2f4533a9a48ade0a49f58e764edaf91af36e70ca"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "9824fd673cc88cc5fdf95f0285c8678f8d16e13defd69d6bb6a25fc08d9680b5"
+   "digest": "8d134665da7815e54478997f95915992208a65b63178e9b137ddd73152fdf24d"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "16491c965264766a8cd6773c547edd90e85cf78b79b177877f07dd11cffbdeab"
+  "sha256": "4058804b1200a1d38b376eda52713821a6bc6417fdbc8741e29e8040729d7dff",
+  "illustrations": "campaigns/dark-fantasy-2026/thorn-abbey/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -992,258 +993,6 @@
    "derivedFrom": "teren-yasen.webp"
   },
   {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-9e7bd4c840.webp",
-   "sha256": "79128894216908eef8613a100bcf9e72a3449b4e5170e268a5671080972238e8",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плетёный водонос",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2"
-    ],
-    "4-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3"
-    ],
-    "5-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3"
-    ],
-    "6-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3",
-     "root-waterbearers-foe-4"
-    ],
-    "7-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3",
-     "root-waterbearers-foe-4",
-     "root-waterbearers-foe-5"
-    ]
-   },
-   "file": "foe-9e7bd4c840.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-9e7bd4c840.webp",
-   "sha256": "79128894216908eef8613a100bcf9e72a3449b4e5170e268a5671080972238e8",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плетёный водонос",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2"
-    ],
-    "4-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3"
-    ],
-    "5-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3"
-    ],
-    "6-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3",
-     "root-waterbearers-foe-4"
-    ],
-    "7-players": [
-     "root-waterbearers-foe-1",
-     "root-waterbearers-foe-2",
-     "root-waterbearers-foe-3",
-     "root-waterbearers-foe-4",
-     "root-waterbearers-foe-5"
-    ]
-   },
-   "file": "foe-9e7bd4c840--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9e7bd4c840.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-dc61f733cb.webp",
-   "sha256": "34f763495274999ab9086956769b0b49acec8fd9cfcdc183a495855e515e26f6",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пустой дорожный плащ",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2"
-    ],
-    "4-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3"
-    ],
-    "5-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3"
-    ],
-    "6-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3",
-     "empty-cloaks-foe-4"
-    ],
-    "7-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3",
-     "empty-cloaks-foe-4",
-     "empty-cloaks-foe-5"
-    ]
-   },
-   "file": "foe-dc61f733cb.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-dc61f733cb.webp",
-   "sha256": "34f763495274999ab9086956769b0b49acec8fd9cfcdc183a495855e515e26f6",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пустой дорожный плащ",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2"
-    ],
-    "4-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3"
-    ],
-    "5-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3"
-    ],
-    "6-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3",
-     "empty-cloaks-foe-4"
-    ],
-    "7-players": [
-     "empty-cloaks-foe-1",
-     "empty-cloaks-foe-2",
-     "empty-cloaks-foe-3",
-     "empty-cloaks-foe-4",
-     "empty-cloaks-foe-5"
-    ]
-   },
-   "file": "foe-dc61f733cb--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-dc61f733cb.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-73dd84cc7c.webp",
-   "sha256": "d3120d8ca3cee5e5e3f30a6ba6971d3c8daa9fb6a14bb0606549dca7b035334d",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Терновый щитоносец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2"
-    ],
-    "4-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3"
-    ],
-    "5-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3"
-    ],
-    "6-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3",
-     "briar-shields-foe-4"
-    ],
-    "7-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3",
-     "briar-shields-foe-4",
-     "briar-shields-foe-5"
-    ]
-   },
-   "file": "foe-73dd84cc7c.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-73dd84cc7c.webp",
-   "sha256": "d3120d8ca3cee5e5e3f30a6ba6971d3c8daa9fb6a14bb0606549dca7b035334d",
-   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Терновый щитоносец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2"
-    ],
-    "4-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3"
-    ],
-    "5-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3"
-    ],
-    "6-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3",
-     "briar-shields-foe-4"
-    ],
-    "7-players": [
-     "briar-shields-foe-1",
-     "briar-shields-foe-2",
-     "briar-shields-foe-3",
-     "briar-shields-foe-4",
-     "briar-shields-foe-5"
-    ]
-   },
-   "file": "foe-73dd84cc7c--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-73dd84cc7c.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/npcs-rada-lis.webp",
    "sha256": "650e85fc270109a7460117d49b263a47ca70a21327bbead2a7cd3bfbada7b0dd",
    "originalSha256": "f6c41a792eeaa890be5a031ad2b1128f442144ecad1ddb2dbfd1208d1fbb4162",
@@ -1600,6 +1349,762 @@
     ],
     "7-players": [
      "watch-gallery"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-9e7bd4c840.webp",
+   "sha256": "79128894216908eef8613a100bcf9e72a3449b4e5170e268a5671080972238e8",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плетёный водонос",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "4-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-9e7bd4c840.webp",
+   "sha256": "79128894216908eef8613a100bcf9e72a3449b4e5170e268a5671080972238e8",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плетёный водонос",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "4-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-1"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "f2177aa1d2286adebf0c04a1883d205b7e5e19aea5fc7222a94964e8ffa26557",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 1. Плетёный водонос",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "4-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "f2177aa1d2286adebf0c04a1883d205b7e5e19aea5fc7222a94964e8ffa26557",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 1. Плетёный водонос",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "4-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-2"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "97df3492b5cf453eb09bb257d5db60be8dba4a3cff506987857e925cce519c34",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 2. Плетёный водонос",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "97df3492b5cf453eb09bb257d5db60be8dba4a3cff506987857e925cce519c34",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 2. Плетёный водонос",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "5-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "6-players": [
+     "root-waterbearers-foe-3"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "6a249fb01e5d756cc4dadd5423c690f3494f0391aeb10b15c2dc1cfdebb8f162",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 3. Плетёный водонос",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "root-waterbearers-foe-4"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "6a249fb01e5d756cc4dadd5423c690f3494f0391aeb10b15c2dc1cfdebb8f162",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 3. Плетёный водонос",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "root-waterbearers-foe-4"
+    ],
+    "7-players": [
+     "root-waterbearers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "6a92c8dca57a3a0b5b9f61b6aed6a6a94abb2fca378f679e560538761db02683",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 4. Плетёный водонос",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "root-waterbearers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "6a92c8dca57a3a0b5b9f61b6aed6a6a94abb2fca378f679e560538761db02683",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 4. Плетёный водонос",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "root-waterbearers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-dc61f733cb.webp",
+   "sha256": "34f763495274999ab9086956769b0b49acec8fd9cfcdc183a495855e515e26f6",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пустой дорожный плащ",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "4-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-dc61f733cb.webp",
+   "sha256": "34f763495274999ab9086956769b0b49acec8fd9cfcdc183a495855e515e26f6",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пустой дорожный плащ",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "4-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-1"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "b667b69b087671836bab25230d2a822056a7f8f0a3bd7480a38f1eebc0ed135b",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 5. Пустой дорожный плащ",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "4-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "b667b69b087671836bab25230d2a822056a7f8f0a3bd7480a38f1eebc0ed135b",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 5. Пустой дорожный плащ",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "4-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-2"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "5277f6c48d7d4eb5ad1da32a2126e6cbeeeb13df99c39d817ce88b3ce8392c0d",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 6. Пустой дорожный плащ",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "5277f6c48d7d4eb5ad1da32a2126e6cbeeeb13df99c39d817ce88b3ce8392c0d",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 6. Пустой дорожный плащ",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "5-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "6-players": [
+     "empty-cloaks-foe-3"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "952f83aa9bb01be1c39c18f128f0440d8e6494ac65c95a3ae318d640326655cf",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 7. Пустой дорожный плащ",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "empty-cloaks-foe-4"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "952f83aa9bb01be1c39c18f128f0440d8e6494ac65c95a3ae318d640326655cf",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 7. Пустой дорожный плащ",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "empty-cloaks-foe-4"
+    ],
+    "7-players": [
+     "empty-cloaks-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "96bb0fb20a503caddc3d2c37542518d85c785bd3367efa532f62ce86459176a9",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 8. Пустой дорожный плащ",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "empty-cloaks-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "96bb0fb20a503caddc3d2c37542518d85c785bd3367efa532f62ce86459176a9",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 8. Пустой дорожный плащ",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "empty-cloaks-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-73dd84cc7c.webp",
+   "sha256": "d3120d8ca3cee5e5e3f30a6ba6971d3c8daa9fb6a14bb0606549dca7b035334d",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Терновый щитоносец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "briar-shields-foe-1"
+    ],
+    "4-players": [
+     "briar-shields-foe-1"
+    ],
+    "5-players": [
+     "briar-shields-foe-1"
+    ],
+    "6-players": [
+     "briar-shields-foe-1"
+    ],
+    "7-players": [
+     "briar-shields-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/table/foes-foe-73dd84cc7c.webp",
+   "sha256": "d3120d8ca3cee5e5e3f30a6ba6971d3c8daa9fb6a14bb0606549dca7b035334d",
+   "originalSha256": "dd010ff685108f627ef72a75247f109ecb092448e68dd8264328fac742cb3c1f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Терновый щитоносец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "briar-shields-foe-1"
+    ],
+    "4-players": [
+     "briar-shields-foe-1"
+    ],
+    "5-players": [
+     "briar-shields-foe-1"
+    ],
+    "6-players": [
+     "briar-shields-foe-1"
+    ],
+    "7-players": [
+     "briar-shields-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "60adc1a2e6e974a558f08aeba347ef5840d83c789de0deed6f3f81b418de41db",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 9. Терновый щитоносец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "briar-shields-foe-2"
+    ],
+    "4-players": [
+     "briar-shields-foe-2"
+    ],
+    "5-players": [
+     "briar-shields-foe-2"
+    ],
+    "6-players": [
+     "briar-shields-foe-2"
+    ],
+    "7-players": [
+     "briar-shields-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "60adc1a2e6e974a558f08aeba347ef5840d83c789de0deed6f3f81b418de41db",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 9. Терновый щитоносец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "briar-shields-foe-2"
+    ],
+    "4-players": [
+     "briar-shields-foe-2"
+    ],
+    "5-players": [
+     "briar-shields-foe-2"
+    ],
+    "6-players": [
+     "briar-shields-foe-2"
+    ],
+    "7-players": [
+     "briar-shields-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "aa77253c18459456fee3f92c2220fc3c65ec99a36076f5f302775a802f990281",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 10. Терновый щитоносец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "briar-shields-foe-3"
+    ],
+    "5-players": [
+     "briar-shields-foe-3"
+    ],
+    "6-players": [
+     "briar-shields-foe-3"
+    ],
+    "7-players": [
+     "briar-shields-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "aa77253c18459456fee3f92c2220fc3c65ec99a36076f5f302775a802f990281",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 10. Терновый щитоносец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "briar-shields-foe-3"
+    ],
+    "5-players": [
+     "briar-shields-foe-3"
+    ],
+    "6-players": [
+     "briar-shields-foe-3"
+    ],
+    "7-players": [
+     "briar-shields-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "c71c2681e63baa8d775a4245dec203c1c2a4f1b409d2750c4a782c64d8da3e59",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 11. Терновый щитоносец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "briar-shields-foe-4"
+    ],
+    "7-players": [
+     "briar-shields-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "c71c2681e63baa8d775a4245dec203c1c2a4f1b409d2750c4a782c64d8da3e59",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 11. Терновый щитоносец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "briar-shields-foe-4"
+    ],
+    "7-players": [
+     "briar-shields-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "bff63f4dd4352f2f915921d5cb9de4d8accde780e13f24f17220cf47a3d86e75",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 12. Терновый щитоносец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "briar-shields-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/thorn-abbey/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "bff63f4dd4352f2f915921d5cb9de4d8accde780e13f24f17220cf47a3d86e75",
+   "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet thorn-abbey, cell 12. Терновый щитоносец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "briar-shields-foe-5"
     ]
    }
   },

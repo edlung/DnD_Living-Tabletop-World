@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { Check, CheckRequestView, RollMode } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -155,6 +156,7 @@ export function AnswerCheck({ request }: { readonly request: CheckRequestView })
               if (faces) answer({ faces });
             }}
           >
+            <PlayerActionGlyph name="confirm" />
             {t('Enter the roll')}
           </button>
         </>
@@ -167,6 +169,7 @@ export function AnswerCheck({ request }: { readonly request: CheckRequestView })
             answer({});
           }}
         >
+          <PlayerActionGlyph name="roll" />
           {t('Roll')}
         </button>
       )}
@@ -178,6 +181,7 @@ export function AnswerCheck({ request }: { readonly request: CheckRequestView })
             setEntering(!entering);
           }}
         >
+          <PlayerActionGlyph name="roll" />
           {t('My own dice')}
         </button>
       )}

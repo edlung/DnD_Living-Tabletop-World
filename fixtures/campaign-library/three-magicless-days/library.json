@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "5135284046bb08acf7cbd90e8efdc5cd238e516c16b28240931d18e4ae141c0d"
+   "digest": "a262719e38b9535dae2100982640d7d1a8dc1d4c8d0829b37e127c378e6eeae7"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "c42c4e69525e183b96b2f2886553c3ecbea74058eb8029d295fcb89fb0339126"
+   "digest": "5163a7edc6037aac551bded6e882533fb2fb88318d041df8005311e3a91db5d9"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "26a37efc2b673cb040afc740c4ecf0beb71729b04878d261ca6bc04eb5c78f5b"
+   "digest": "a7103a6e401ee73eab6adb628d1db6d7eee7eb4656c862cf2c81c861a2ea8faf"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "fef8d945cda3f5a7295f78fe2e9a8920f193c08d352e3b4009191152924773bb"
+   "digest": "1e1f86793a52f99a0e79500fefd3a87861c2a600358c7fd8514da477febd3f57"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "f68be550ccb351314a8bb5f6c45885ab22d5b7400421e7032128beb1c45d6508"
+   "digest": "f25490748b6236e0ca9bf5141c9697ee4096d3dabd3c6e92282e010e1126a8f3"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2b64839744a266be924d41d7ec49c01ea62a5b0685936e113fc4b72f279de232"
+   "digest": "696fa1ca8b41405eb3fb74c88adaa695c46c7533178b2dc1184227ba74c127c2"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "aae1e348f22c73c48b26192fbe3f06db88cdb0ba49a4f5570cbe5853aafe6da8"
+  "sha256": "1355e8fbaa0471eee24960aa56610da8aa13e1e6b28e3ecc3bc9758d86335418",
+  "illustrations": "campaigns/fantasy-2026/three-magicless-days/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1214,306 +1215,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-38890e33cc.webp",
-   "sha256": "1c775896842f6f6d63671daadfb123c2dafb779b8b1c5a1a8dfb515e1ec85b03",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Любопытная дворовая коза",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2"
-    ],
-    "4-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3"
-    ],
-    "5-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3"
-    ],
-    "6-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4"
-    ],
-    "7-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4",
-     "ribbon-goats-foe-5"
-    ],
-    "8-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4",
-     "ribbon-goats-foe-5",
-     "ribbon-goats-foe-6"
-    ]
-   },
-   "file": "foe-38890e33cc.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-38890e33cc.webp",
-   "sha256": "1c775896842f6f6d63671daadfb123c2dafb779b8b1c5a1a8dfb515e1ec85b03",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Любопытная дворовая коза",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2"
-    ],
-    "4-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3"
-    ],
-    "5-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3"
-    ],
-    "6-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4"
-    ],
-    "7-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4",
-     "ribbon-goats-foe-5"
-    ],
-    "8-players": [
-     "ribbon-goats-foe-1",
-     "ribbon-goats-foe-2",
-     "ribbon-goats-foe-3",
-     "ribbon-goats-foe-4",
-     "ribbon-goats-foe-5",
-     "ribbon-goats-foe-6"
-    ]
-   },
-   "file": "foe-38890e33cc--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-38890e33cc.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-872e1eb50d.webp",
-   "sha256": "9922267501169173a660c9fae3c6e0cd83791c8c6b99ea91b879d567be6affc6",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ленточный ветрошмыг",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2"
-    ],
-    "4-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3"
-    ],
-    "5-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3"
-    ],
-    "6-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4"
-    ],
-    "7-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4",
-     "ribbon-whirlers-foe-5"
-    ],
-    "8-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4",
-     "ribbon-whirlers-foe-5",
-     "ribbon-whirlers-foe-6"
-    ]
-   },
-   "file": "foe-872e1eb50d.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-872e1eb50d.webp",
-   "sha256": "9922267501169173a660c9fae3c6e0cd83791c8c6b99ea91b879d567be6affc6",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ленточный ветрошмыг",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2"
-    ],
-    "4-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3"
-    ],
-    "5-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3"
-    ],
-    "6-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4"
-    ],
-    "7-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4",
-     "ribbon-whirlers-foe-5"
-    ],
-    "8-players": [
-     "ribbon-whirlers-foe-1",
-     "ribbon-whirlers-foe-2",
-     "ribbon-whirlers-foe-3",
-     "ribbon-whirlers-foe-4",
-     "ribbon-whirlers-foe-5",
-     "ribbon-whirlers-foe-6"
-    ]
-   },
-   "file": "foe-872e1eb50d--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-872e1eb50d.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-c419e75bca.webp",
-   "sha256": "a372a0bbe60af13642010ec7feeceef218cb338950801fb867db482465106060",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Картонный рыцарь любительской сцены",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2"
-    ],
-    "4-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3"
-    ],
-    "5-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3"
-    ],
-    "6-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4"
-    ],
-    "7-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4",
-     "cardboard-knights-foe-5"
-    ],
-    "8-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4",
-     "cardboard-knights-foe-5",
-     "cardboard-knights-foe-6"
-    ]
-   },
-   "file": "foe-c419e75bca.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-c419e75bca.webp",
-   "sha256": "a372a0bbe60af13642010ec7feeceef218cb338950801fb867db482465106060",
-   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Картонный рыцарь любительской сцены",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2"
-    ],
-    "4-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3"
-    ],
-    "5-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3"
-    ],
-    "6-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4"
-    ],
-    "7-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4",
-     "cardboard-knights-foe-5"
-    ],
-    "8-players": [
-     "cardboard-knights-foe-1",
-     "cardboard-knights-foe-2",
-     "cardboard-knights-foe-3",
-     "cardboard-knights-foe-4",
-     "cardboard-knights-foe-5",
-     "cardboard-knights-foe-6"
-    ]
-   },
-   "file": "foe-c419e75bca--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-c419e75bca.webp"
-  },
-  {
    "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/npcs-rada.webp",
    "sha256": "0edad30e45db6a39056b11a8c044630015349e73871cac0558737575196e4c3e",
    "originalSha256": "17e61b1beb640fc233c6b766cb051b0431dc775bdcf9da115897d8372c26ab8f",
@@ -1939,6 +1640,960 @@
     ],
     "8-players": [
      "open-court"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-38890e33cc.webp",
+   "sha256": "1c775896842f6f6d63671daadfb123c2dafb779b8b1c5a1a8dfb515e1ec85b03",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Любопытная дворовая коза",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "4-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-38890e33cc.webp",
+   "sha256": "1c775896842f6f6d63671daadfb123c2dafb779b8b1c5a1a8dfb515e1ec85b03",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Любопытная дворовая коза",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "4-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-1"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "50f43312b500d0d9deae69272dabc342518242acd2b1ade072e16b39be8cdd28",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 1. Любопытная дворовая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "4-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "50f43312b500d0d9deae69272dabc342518242acd2b1ade072e16b39be8cdd28",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 1. Любопытная дворовая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "4-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-2"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "07b80c5d5824190eb12c2ef7b3818137333904fba1a70724c47fc38e9597b948",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 2. Любопытная дворовая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "07b80c5d5824190eb12c2ef7b3818137333904fba1a70724c47fc38e9597b948",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 2. Любопытная дворовая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "5-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "6-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-3"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "c89604366ad6ae9923e84d9f600d69f75def55003725003291c1e1c5d7012692",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 3. Любопытная дворовая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "ribbon-goats-foe-4"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-4"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "c89604366ad6ae9923e84d9f600d69f75def55003725003291c1e1c5d7012692",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 3. Любопытная дворовая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "ribbon-goats-foe-4"
+    ],
+    "7-players": [
+     "ribbon-goats-foe-4"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "114156b343d1e8c94c6ea61b890198bca40b442bfdc94767c5397aac525b3d02",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 4. Любопытная дворовая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "ribbon-goats-foe-5"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "114156b343d1e8c94c6ea61b890198bca40b442bfdc94767c5397aac525b3d02",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 4. Любопытная дворовая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "ribbon-goats-foe-5"
+    ],
+    "8-players": [
+     "ribbon-goats-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "3b501e48b2cf4c463be9b0ec7ca5eaddc1983793ea9ca09d85b794494eb0c695",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 5. Любопытная дворовая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "ribbon-goats-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "3b501e48b2cf4c463be9b0ec7ca5eaddc1983793ea9ca09d85b794494eb0c695",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 5. Любопытная дворовая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "ribbon-goats-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-872e1eb50d.webp",
+   "sha256": "9922267501169173a660c9fae3c6e0cd83791c8c6b99ea91b879d567be6affc6",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ленточный ветрошмыг",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "4-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-872e1eb50d.webp",
+   "sha256": "9922267501169173a660c9fae3c6e0cd83791c8c6b99ea91b879d567be6affc6",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ленточный ветрошмыг",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "4-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-1"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "4a846c7b4e2125b9e6801160593c21aca6e73662675124f313f45c91f09486de",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 6. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "4-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "4a846c7b4e2125b9e6801160593c21aca6e73662675124f313f45c91f09486de",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 6. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "4-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-2"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "a0b96bd66fbf5114cd62ba28c1c9f2777937e3f4700e5fd57aad9b66597effb9",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 7. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "a0b96bd66fbf5114cd62ba28c1c9f2777937e3f4700e5fd57aad9b66597effb9",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 7. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "5-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "6-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-3"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "f4ee877d5e5f7ef3cc654e7d883033da3fe4f57ab81e95e12c9b5c2a67340036",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 8. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "ribbon-whirlers-foe-4"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-4"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "f4ee877d5e5f7ef3cc654e7d883033da3fe4f57ab81e95e12c9b5c2a67340036",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 8. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "ribbon-whirlers-foe-4"
+    ],
+    "7-players": [
+     "ribbon-whirlers-foe-4"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "4f656ff4d50f2bd71fe462f1d0f29bac63415f6b62cb98ebca3689181bd22dcb",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 9. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "ribbon-whirlers-foe-5"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "4f656ff4d50f2bd71fe462f1d0f29bac63415f6b62cb98ebca3689181bd22dcb",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 9. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "ribbon-whirlers-foe-5"
+    ],
+    "8-players": [
+     "ribbon-whirlers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "f8a93290dd3be6c91b638a235eed59cf625bf3642e0152685f8ed23a24c82fee",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 10. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "ribbon-whirlers-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "f8a93290dd3be6c91b638a235eed59cf625bf3642e0152685f8ed23a24c82fee",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 10. Ленточный ветрошмыг",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "ribbon-whirlers-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-c419e75bca.webp",
+   "sha256": "a372a0bbe60af13642010ec7feeceef218cb338950801fb867db482465106060",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Картонный рыцарь любительской сцены",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "4-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/table/foes-foe-c419e75bca.webp",
+   "sha256": "a372a0bbe60af13642010ec7feeceef218cb338950801fb867db482465106060",
+   "originalSha256": "06c28808dab0ece6c7da56fef360707c78b53fcb01a7893661abed390454cfad",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Картонный рыцарь любительской сцены",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "4-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-1"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "6b530c8031a29e4fedaf6e6941f17d8c8416a860a3e9afaf4847fca87a21059a",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 11. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "4-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "6b530c8031a29e4fedaf6e6941f17d8c8416a860a3e9afaf4847fca87a21059a",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 11. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "4-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-2"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "73baab72282037336668ec6dff24ac5c33dfa66d01487dc2c0780efed9c7da8f",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 12. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "73baab72282037336668ec6dff24ac5c33dfa66d01487dc2c0780efed9c7da8f",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 12. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "5-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "6-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-3"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "a2a1f23f0586cded9471789f8f629cee5924b98015a390945c59c26b09950e16",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 13. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "cardboard-knights-foe-4"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-4"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "a2a1f23f0586cded9471789f8f629cee5924b98015a390945c59c26b09950e16",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 13. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "cardboard-knights-foe-4"
+    ],
+    "7-players": [
+     "cardboard-knights-foe-4"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "35fd2f5a2b4b573e07b1f33e9d13f2658bfd8fff5944831cede1091f1eba5965",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 14. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "cardboard-knights-foe-5"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "35fd2f5a2b4b573e07b1f33e9d13f2658bfd8fff5944831cede1091f1eba5965",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 14. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "cardboard-knights-foe-5"
+    ],
+    "8-players": [
+     "cardboard-knights-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "93d3d0b311df848e5d4a25ed2f7da01590227b7d20783612793e05a27b09fc56",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 15. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "cardboard-knights-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/three-magicless-days/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "93d3d0b311df848e5d4a25ed2f7da01590227b7d20783612793e05a27b09fc56",
+   "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+   "generated": "2026-12-12",
+   "prompt": "Sheet three-magicless-days, cell 15. Картонный рыцарь любительской сцены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "cardboard-knights-foe-6"
     ]
    }
   },

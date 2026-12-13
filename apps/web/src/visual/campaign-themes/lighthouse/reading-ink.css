@@ -1,0 +1,359 @@
+/* Tools that normally live on the dark table also appear printed inside the
+   two books. Resolve their semantic colours at the page, including popovers
+   hosted there. The board and the throwing cloth have their own illumination. */
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    & .book-opening,
+    & .sheet[data-full-book] > .sheet-body:has(> .status-panel) {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: grid;
+      place-items: center;
+      background: var(--press-paper);
+      color: var(--family-caption);
+      & .stage-status {
+        position: static;
+      }
+      & .status-panel {
+        color: inherit;
+        background: transparent;
+        box-shadow: none;
+        border: 0;
+        font-style: italic;
+      }
+    }
+    &
+      :is(
+        .sheet[data-printed],
+        .edition-manuscript,
+        .folio-index,
+        .hero-frame,
+        .hero-panel,
+        .builder-dialog,
+        .chronicle-frame,
+        .entity-folio,
+        .guide-dialog,
+        .reading-bar,
+        .scene-spread,
+        .atlas-register
+      ) {
+      color-scheme: light;
+      --text: var(--family-ink);
+      --text-muted: var(--family-caption);
+      --ink-950: var(--family-paper);
+      --ink-900: var(--family-wash);
+      --ink-850: #e5dbc4;
+      --glass: var(--family-paper);
+      --glass-raised: #faf5e7;
+      --glass-soft: #eee6d590;
+      --control-hover-base: var(--family-wash);
+      --line: var(--family-hairline);
+      --line-strong: #a18b6b;
+      --field-edge: #8b765a;
+      --teal: var(--family-green);
+      --teal-fill: #dce4d4;
+      --gold: #735632;
+      --gold-bright: #60472b;
+      --gold-deep: #735632;
+      --danger: #8d332b;
+      --magic: #614379;
+      --page: var(--family-paper);
+      --page-ink: var(--family-ink);
+      --page-ink-muted: var(--family-caption);
+      --rubric: var(--family-rubric);
+      --k-fact: var(--k-fact-ink);
+      --k-evidence: var(--k-evidence-ink);
+      --k-testimony: var(--k-testimony-ink);
+      --k-rumor: var(--k-rumor-ink);
+      --k-inference: var(--k-inference-ink);
+      --k-hypothesis: var(--k-hypothesis-ink);
+      --k-contradiction: var(--k-contradiction-ink);
+      --k-unknown: var(--k-unknown-ink);
+      --k-secret: var(--k-secret-ink);
+    }
+
+    & .edition-contents .sheet-header {
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      column-gap: clamp(8px, 1.2vw, 16px);
+      &::after {
+        content: none;
+      }
+      & h2 {
+        color: var(--family-ink);
+        font-weight: 500;
+        overflow-wrap: anywhere;
+      }
+    }
+    & .edition-manuscript {
+      & :is(h3, .tool-group h3, .sheet-section h3) {
+        color: var(--family-green);
+        font-weight: 600;
+        letter-spacing: -0.018em;
+        line-height: 1.15;
+      }
+      & :is(.sheet-section, .tool-group) > h3:first-child {
+        margin-block-start: 0;
+      }
+      & :is(.tool-group, fieldset, .action-row) {
+        min-inline-size: 0;
+      }
+      &
+        :is(
+          .hand-form,
+          .quest-card,
+          .party-card,
+          .ready-fight,
+          .rules-parts,
+          .dm-notes,
+          .handout-card
+        ) {
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        color: var(--family-ink);
+        background: transparent;
+      }
+      & :is(.hand-form, .quest-card) {
+        padding: 0.85rem 0;
+        border-block-start: 1px solid var(--family-hairline);
+      }
+      & :is(.quest-status, .memory-meta) {
+        color: var(--family-caption);
+        font-variant-numeric: tabular-nums;
+      }
+      & .quest-status {
+        border: 0;
+        padding-inline: 0;
+      }
+      & :is(.party-list, .directory-list) {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+        gap: 0.65rem 1.2rem;
+      }
+      & .party-card {
+        padding: 0.65rem 0 1rem;
+        border-bottom: 1px solid var(--family-hairline);
+      }
+      & :is(.party-card-actions, .action-row, .rules-tags) {
+        flex-wrap: wrap;
+        gap: 0.35rem 0.75rem;
+      }
+      &
+        :is(
+          .party-card-actions button,
+          .rules-tags button,
+          .rules-parts button,
+          .rules-list button
+        ) {
+        min-height: 44px;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+        box-shadow: none;
+        color: var(--family-green);
+      }
+      & .rules-parts {
+        flex-wrap: wrap;
+        padding: 0;
+        gap: 0.25rem 0.8rem;
+        border-bottom: 1px solid var(--family-hairline);
+      }
+      & .rules-tags button,
+      & .rules-parts button {
+        padding-inline: 0.25rem;
+      }
+      & .rules-parts button[aria-selected='true'],
+      & .rules-tags button[aria-pressed='true'],
+      & .rules-list button[aria-current='true'] {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+      }
+      &
+        :is(.field, .hand-form, .screen-pair-form)
+        :is(input:not([type='checkbox'], [type='radio']), select, textarea) {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+        color: var(--family-ink);
+      }
+      & :is(input, textarea)::placeholder {
+        color: var(--family-caption);
+        opacity: 1;
+      }
+    }
+
+    & .reading-bar {
+      &
+        .dock[data-master-dock]
+        .dock-button:is(.is-current, [aria-expanded='true'], [aria-pressed='true']),
+      & .dock.player-dock .dock-button[aria-expanded='true'] {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+        border-color: transparent;
+        box-shadow: none;
+      }
+      &
+        :is(
+          .dock .dock-more-list:not([hidden]),
+          .player-settings .session-controls,
+          .reading-bookmarks
+        ) {
+        background-color: var(--family-paper);
+        color: var(--family-ink);
+      }
+      & :is(.dock .dock-more-list:not([hidden]), .player-settings .session-controls) {
+        background-image: none;
+        border: 1px solid var(--family-hairline);
+        border-radius: 2px;
+        box-shadow: 0 8px 22px #352c1f26;
+        padding: 0.6rem;
+      }
+      & :is(.dock .dock-more-list .dock-more-item, .session-controls button) {
+        color: var(--family-green);
+        background: none;
+        border: 0;
+        box-shadow: none;
+        min-height: 44px;
+        text-align: start;
+      }
+      & .session-controls :is(label, .perspective-hint) {
+        color: var(--family-caption);
+      }
+      & .session-controls select {
+        background-color: var(--family-wash);
+        color: var(--family-ink);
+      }
+      & :is(.dock-more-item, .session-controls button):enabled:hover {
+        color: var(--family-rubric);
+      }
+    }
+    & .hero-dialog .story-leaves button {
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      color: var(--family-green);
+      box-shadow: none;
+    }
+    & .hero-dialog .story-leaves button[aria-pressed='true'] {
+      color: var(--family-rubric);
+      background: var(--family-wash);
+    }
+    @media (min-width: 900px) {
+      & .hero-dialog .hero-main {
+        container: hero-leaf / inline-size;
+      }
+      @container hero-leaf (max-width: 44rem) {
+        & .hero-dialog .hero-main .hero-tabs {
+          display: grid;
+          grid-auto-columns: minmax(0, 1fr);
+          grid-auto-flow: column;
+          gap: 0.2rem;
+          padding: 0.35rem 3.6rem 0.35rem 0.65rem;
+        }
+        & .hero-dialog .hero-tabs .hero-tab {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          gap: 0.2rem;
+          min-width: 0;
+          min-height: 44px;
+          padding: 0.25rem 0.1rem;
+          white-space: normal;
+        }
+        & .hero-dialog .hero-tab-full {
+          display: none;
+        }
+        & .hero-dialog .hero-tab-compact {
+          display: inline;
+        }
+      }
+    }
+    & .chronicle-dialog .chronicle-frame .keepsake-scroll {
+      background: var(--press-paper);
+      color: var(--family-ink);
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    /* The portrait is a marginal illustration. A late image can fill its space
+       without moving the name or making the reader's paragraph narrower. */
+    & .chronicle-frame .known-entry {
+      --tile-height: 3.9rem;
+      grid-template-columns: minmax(0, 1fr) 4.8rem;
+      grid-template-rows: minmax(var(--tile-height), auto);
+      gap: 0.45rem 0.85rem;
+      padding: 0.7rem 0 0.9rem;
+      background: none;
+      border: 0;
+      border-block-end: 1px solid var(--family-hairline);
+      border-radius: 0;
+      & .known-entry-text {
+        display: contents;
+      }
+      & h4 {
+        grid-area: 1 / 1;
+        align-self: center;
+        margin: 0;
+        color: var(--family-green);
+        font-size: 1.2rem;
+      }
+      & .known-entry-text > :not(h4) {
+        grid-column: 1 / -1;
+      }
+      & .keepsake-tile {
+        grid-area: 1 / 2;
+        justify-self: end;
+        width: 100%;
+      }
+      & .keepsake-tile img {
+        width: 100%;
+        height: var(--tile-height);
+        border: 0;
+        border-radius: 2px;
+      }
+      &:is([data-kind='npc'], [data-kind='creature'], [data-kind='character']) .keepsake-tile {
+        width: var(--tile-height);
+      }
+      &:is([data-kind='npc'], [data-kind='creature'], [data-kind='character']) img {
+        object-position: center top;
+        border-radius: 50% 50% 2px 2px;
+      }
+    }
+    & .chronicle-frame :is(.keepsake-face, .keepsake-tiles--faces .keepsake-tile) img {
+      object-position: center top;
+    }
+    & .guide-dialog:not(.builder-dialog),
+    & .entity-folio .entity-folio-page {
+      background: var(--press-paper);
+      color: var(--family-ink);
+    }
+    & .guide-dialog:not(.builder-dialog) :is(.guide-header, .guide-footer, .guide-parts) {
+      background: transparent;
+      color: var(--family-ink);
+    }
+    & .world-main[data-volume='book'] .lighthouse-scene .scene-spread {
+      background: var(--press-paper);
+      color: var(--family-ink);
+    }
+    & .atlas-register:not([hidden]) {
+      background: var(--press-paper);
+      color: var(--family-ink);
+    }
+    &
+      :is(
+        .edition-manuscript,
+        .hero-panel,
+        .builder-body,
+        .chronicle-frame,
+        .guide-page,
+        .atlas-register
+      ) {
+      & :is(button, summary, select):focus-visible {
+        outline: 2px solid var(--family-rubric);
+        outline-offset: -2px;
+      }
+    }
+  }
+}

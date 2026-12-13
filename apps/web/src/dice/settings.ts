@@ -63,7 +63,7 @@ function read(): DiceSettings {
 let current: DiceSettings | null = null;
 const listeners = new Set<() => void>();
 
-const snapshot = (): DiceSettings => (current ??= read());
+export const getDiceSettings = (): DiceSettings => (current ??= read());
 
 /**
  * The size of this screen's text, on the page's root: every size in the styles is in `rem`, so the
@@ -71,13 +71,13 @@ const snapshot = (): DiceSettings => (current ??= read());
  * table's display is not a viewer's screen: its type is sized by the screen itself.
  */
 export function applyTextSize(root: HTMLElement = document.documentElement): void {
-  const size = snapshot().textSize;
+  const size = getDiceSettings().textSize;
   if (size === 'normal') delete root.dataset['textSize'];
   else root.dataset['textSize'] = size;
 }
 
 export function changeDiceSettings(change: Partial<DiceSettings>): void {
-  current = { ...snapshot(), ...change };
+  current = { ...getDiceSettings(), ...change };
   try {
     window.localStorage.setItem(KEY, JSON.stringify(current));
   } catch {
@@ -87,7 +87,7 @@ export function changeDiceSettings(change: Partial<DiceSettings>): void {
   for (const listener of listeners) listener();
 }
 
-const subscribe = (listener: () => void) => {
+export const onDiceSettingsChange = (listener: () => void) => {
   listeners.add(listener);
   return () => {
     listeners.delete(listener);
@@ -95,7 +95,7 @@ const subscribe = (listener: () => void) => {
 };
 
 export const useDiceSettings = (): DiceSettings =>
-  useSyncExternalStore(subscribe, snapshot, () => DEFAULTS);
+  useSyncExternalStore(onDiceSettingsChange, getDiceSettings, () => DEFAULTS);
 
 /** Whether dice roll across the screen now: the setting, or the system's motion preference. */
 export function animates(settings: DiceSettings): boolean {

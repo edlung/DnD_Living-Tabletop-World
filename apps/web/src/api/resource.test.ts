@@ -47,7 +47,8 @@ describe('the order of reads', () => {
 /**
  * The trailing read: a change undone within one comparison cycle raises no signal, so in a
  * live session every read, whatever caused it, is followed by one more a cycle after it
- * completed. The trailing read itself is followed by none.
+ * completed. The default reader stops there. A reader with a visible prompt also checks for
+ * its resolution.
  */
 describe('the reads of a generation', () => {
   beforeEach(() => {
@@ -64,7 +65,7 @@ describe('the reads of a generation', () => {
   }
 
   /** A generation whose reads answer when the test says. */
-  function generation(live = true, retry = false) {
+  function generation(live = true, retry = false, whileWaiting?: (value: number) => boolean) {
     const reads: Pending[] = [];
     const shown: Resource<number>[] = [];
     const reader = new GenerationReads<number>({
@@ -75,6 +76,7 @@ describe('the reads of a generation', () => {
       show: (resource) => shown.push(resource),
       live,
       retry,
+      whileWaiting,
     });
     /** Answers the newest read and lets the answer land. */
     const answer = async (value: number) => {
@@ -124,6 +126,35 @@ describe('the reads of a generation', () => {
     await answer(4);
     await wait(TRAILING_REREAD_MS * 10);
     expect(reads).toHaveLength(4);
+  });
+
+  it('clears a prompt that appeared in the trailing read and was withdrawn between live comparisons', async () => {
+    const { reader, reads, answer, shown } = generation(true, false, (open) => open > 0);
+    reader.start();
+    await answer(0);
+    await wait(TRAILING_REREAD_MS);
+    await answer(1);
+    // The DM withdraws the prompt before the live hub sees it. No signal follows.
+    await wait(10_000);
+    expect(reads).toHaveLength(3);
+    await answer(0);
+    expect(shown.at(-1)).toEqual({ status: 'ready', value: 0 });
+    await wait(30_000);
+    expect(reads).toHaveLength(3);
+  });
+
+  it('keeps the visible prompt on a failed recheck and stops until another signal', async () => {
+    const { reader, reads, answer, shown } = generation(true, false, (open) => open > 0);
+    reader.start();
+    await answer(1);
+    await wait(TRAILING_REREAD_MS);
+    await answer(1);
+    await wait(10_000);
+    expect(reads).toHaveLength(3);
+    reads.at(-1)?.reject(new ApiError(401));
+    await wait(30_000);
+    expect(shown.at(-1)).toEqual({ status: 'ready', value: 1 });
+    expect(reads).toHaveLength(3);
   });
 
   it('lets a newer read replace a pending trailing read', async () => {

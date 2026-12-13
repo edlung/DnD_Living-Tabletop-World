@@ -134,11 +134,18 @@ export function playCueInto(
   out: AudioNode,
   cue: Cue,
   volume: number,
+  signal?: AbortSignal,
 ): void {
+  if (signal?.aborted) return;
   const start = context.currentTime + 0.02;
   const level = context.createGain();
   level.gain.value = volume * 0.8;
   level.connect(out);
+  let remaining = VOICES[cue].length;
+  const quiet = () => {
+    level.gain.setTargetAtTime(0, context.currentTime, 0.003);
+  };
+  signal?.addEventListener('abort', quiet, { once: true });
   for (const voice of VOICES[cue]) {
     const at = start + voice.at;
     const end = at + voice.seconds;
@@ -167,14 +174,22 @@ export function playCueInto(
       noise.connect(shape).connect(envelope);
       source = noise;
     }
+    source.onended = () => {
+      source.disconnect();
+      envelope.disconnect();
+      if (--remaining === 0) {
+        signal?.removeEventListener('abort', quiet);
+        level.disconnect();
+      }
+    };
     source.start(at);
     source.stop(end + 0.02);
   }
 }
 
 /** Plays a cue on this screen at the dice's volume; silent for none, or until a press unlocked sound. */
-export function playCue(cue: Cue | null, volume: number): void {
+export function playCue(cue: Cue | null, volume: number, signal?: AbortSignal): void {
   const sound = soundOut();
   if (!sound || cue === null || volume <= 0) return;
-  playCueInto(sound.context, sound.out, cue, volume);
+  playCueInto(sound.context, sound.out, cue, volume, signal);
 }

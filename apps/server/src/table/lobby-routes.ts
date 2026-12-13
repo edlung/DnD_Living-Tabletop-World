@@ -74,7 +74,7 @@ export function registerLobbyRoutes(app: FastifyInstance, deps: LobbyRouteDepend
       nextGame === null ? new Map() : await coming.read(path.campaignId, nextGame.at);
     const body: LobbyResponse = {
       perspective: context.perspective.label,
-      mode: table.mode,
+      mode: 'table',
       paused: table.paused,
       dice: table.dice,
       session: session ? { sessionId: session.sessionId, title: session.title } : null,
@@ -173,7 +173,7 @@ export function registerLobbyRoutes(app: FastifyInstance, deps: LobbyRouteDepend
       return sendError(reply, request, 'UNPROCESSABLE');
     }
     const next = {
-      mode: body.mode ?? before.mode,
+      mode: 'table' as const,
       paused: body.paused ?? before.paused,
       absent: [...absent].sort(),
       dice: body.dice ?? before.dice,
@@ -196,7 +196,7 @@ export function registerLobbyRoutes(app: FastifyInstance, deps: LobbyRouteDepend
     if ((next.nextGame?.at ?? null) !== (before.nextGame?.at ?? null)) {
       await coming.clear(path.campaignId);
     }
-    if (before.mode === 'online' && next.mode !== 'online') deps.voice?.end(path.campaignId);
+    if (before.mode === 'online') deps.voice?.end(path.campaignId);
     request.log.info(
       {
         mode: next.mode,

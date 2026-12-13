@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "ash-tithe": {
+      "originalSha256": "f4f436880da5ad779ff541ea98487bef51ff681b62c8f6459f720cfdc6bc733b",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Десятина пепельных рыцарей\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nDark folkloric fantasy, weathered textures of wood, tarnished bronze, verdigris, ash and velvet. Atmospheric and uncanny.\nTOP ROW: 4 different individuals of type «Пепельный сборщик».\nMIDDLE ROW: 4 different individuals of type «Зольный ловчий».\nBOTTOM ROW: 4 different individuals of type «Страж жаровни».\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Пепельный сборщик",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "tithe-collectors-foe-1"
+        ],
+        "4-players": [
+          "tithe-collectors-foe-1"
+        ],
+        "5-players": [
+          "tithe-collectors-foe-1"
+        ],
+        "6-players": [
+          "tithe-collectors-foe-1"
+        ],
+        "7-players": [
+          "tithe-collectors-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-1e6d33502b.webp",
+        "figure": "foe-1e6d33502b--figure.webp"
+      }
+    },
+    {
+      "role": "Пепельный сборщик",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "tithe-collectors-foe-2"
+        ],
+        "4-players": [
+          "tithe-collectors-foe-2"
+        ],
+        "5-players": [
+          "tithe-collectors-foe-2"
+        ],
+        "6-players": [
+          "tithe-collectors-foe-2"
+        ],
+        "7-players": [
+          "tithe-collectors-foe-2"
+        ]
+      },
+      "sha256": "0b0109e275bcc2443919985a9651f43eab3f6f6c3e949d5e51194d8f5c60326f",
+      "cell": 1,
+      "rect": {
+        "left": 75,
+        "top": 5,
+        "width": 191,
+        "height": 351
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Пепельный сборщик",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "tithe-collectors-foe-3"
+        ],
+        "5-players": [
+          "tithe-collectors-foe-3"
+        ],
+        "6-players": [
+          "tithe-collectors-foe-3"
+        ],
+        "7-players": [
+          "tithe-collectors-foe-3"
+        ]
+      },
+      "sha256": "957211d48f0adb00bebac491f6f6aec8a0ff0c9e5381751dbc659e6c6e58146c",
+      "cell": 2,
+      "rect": {
+        "left": 407,
+        "top": 29,
+        "width": 268,
+        "height": 328
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Пепельный сборщик",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "tithe-collectors-foe-4"
+        ],
+        "7-players": [
+          "tithe-collectors-foe-4"
+        ]
+      },
+      "sha256": "ae98e65078682b5494e5a35c0a3a10aab1798b5680d3cc919bb3924d36fab394",
+      "cell": 3,
+      "rect": {
+        "left": 774,
+        "top": 64,
+        "width": 262,
+        "height": 293
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Пепельный сборщик",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "tithe-collectors-foe-5"
+        ]
+      },
+      "sha256": "5996b6dc31c9ee8c158cd1a100a077f5768df49db067e8536edfb6b4920101f0",
+      "cell": 4,
+      "rect": {
+        "left": 1139,
+        "top": 9,
+        "width": 237,
+        "height": 348
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Зольный ловчий",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "cinder-hunt-foe-1"
+        ],
+        "4-players": [
+          "cinder-hunt-foe-1"
+        ],
+        "5-players": [
+          "cinder-hunt-foe-1"
+        ],
+        "6-players": [
+          "cinder-hunt-foe-1"
+        ],
+        "7-players": [
+          "cinder-hunt-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-6aa1993841.webp",
+        "figure": "foe-6aa1993841--figure.webp"
+      }
+    },
+    {
+      "role": "Зольный ловчий",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "cinder-hunt-foe-2"
+        ],
+        "4-players": [
+          "cinder-hunt-foe-2"
+        ],
+        "5-players": [
+          "cinder-hunt-foe-2"
+        ],
+        "6-players": [
+          "cinder-hunt-foe-2"
+        ],
+        "7-players": [
+          "cinder-hunt-foe-2"
+        ]
+      },
+      "sha256": "f5911853bf68df9b9a3bc6feaf6a7881c66b58255601ebc5b80415ea9a72df66",
+      "cell": 5,
+      "rect": {
+        "left": 58,
+        "top": 366,
+        "width": 230,
+        "height": 352
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Зольный ловчий",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "cinder-hunt-foe-3"
+        ],
+        "5-players": [
+          "cinder-hunt-foe-3"
+        ],
+        "6-players": [
+          "cinder-hunt-foe-3"
+        ],
+        "7-players": [
+          "cinder-hunt-foe-3"
+        ]
+      },
+      "sha256": "185c0de3571c25f07eb0c91526e577f2b1f34c367b8b67e285f9220b748f6bb4",
+      "cell": 6,
+      "rect": {
+        "left": 405,
+        "top": 388,
+        "width": 269,
+        "height": 328
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Зольный ловчий",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "cinder-hunt-foe-4"
+        ],
+        "7-players": [
+          "cinder-hunt-foe-4"
+        ]
+      },
+      "sha256": "da4ff0f2c469635a1dec86a51e732a3c7514dc0641902ad624725c029eaa81cc",
+      "cell": 7,
+      "rect": {
+        "left": 776,
+        "top": 419,
+        "width": 272,
+        "height": 295
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Зольный ловчий",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "cinder-hunt-foe-5"
+        ]
+      },
+      "sha256": "4b914d863b9776d9349084e657172e1fffa5aa46135bb20b13043c983ee05c9a",
+      "cell": 8,
+      "rect": {
+        "left": 1157,
+        "top": 370,
+        "width": 220,
+        "height": 345
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Страж жаровни",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "brazier-wardens-foe-1"
+        ],
+        "4-players": [
+          "brazier-wardens-foe-1"
+        ],
+        "5-players": [
+          "brazier-wardens-foe-1"
+        ],
+        "6-players": [
+          "brazier-wardens-foe-1"
+        ],
+        "7-players": [
+          "brazier-wardens-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-b89fca207d.webp",
+        "figure": "foe-b89fca207d--figure.webp"
+      }
+    },
+    {
+      "role": "Страж жаровни",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "brazier-wardens-foe-2"
+        ],
+        "4-players": [
+          "brazier-wardens-foe-2"
+        ],
+        "5-players": [
+          "brazier-wardens-foe-2"
+        ],
+        "6-players": [
+          "brazier-wardens-foe-2"
+        ],
+        "7-players": [
+          "brazier-wardens-foe-2"
+        ]
+      },
+      "sha256": "9d57ca97f4f9fd42e2113b6149baf69a963017fe750ef6f1ba99c4d485631c51",
+      "cell": 9,
+      "rect": {
+        "left": 53,
+        "top": 729,
+        "width": 246,
+        "height": 347
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Страж жаровни",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "brazier-wardens-foe-3"
+        ],
+        "5-players": [
+          "brazier-wardens-foe-3"
+        ],
+        "6-players": [
+          "brazier-wardens-foe-3"
+        ],
+        "7-players": [
+          "brazier-wardens-foe-3"
+        ]
+      },
+      "sha256": "f765ccea085dea246944c828007cc9d130f9efdb1803c02129a17f2caf508910",
+      "cell": 10,
+      "rect": {
+        "left": 405,
+        "top": 737,
+        "width": 271,
+        "height": 339
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Страж жаровни",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "brazier-wardens-foe-4"
+        ],
+        "7-players": [
+          "brazier-wardens-foe-4"
+        ]
+      },
+      "sha256": "0beab7f7f5701330c82396006a56d0f0f6c8f21cfe16aed1f6d84a4109c85408",
+      "cell": 11,
+      "rect": {
+        "left": 766,
+        "top": 762,
+        "width": 289,
+        "height": 315
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Страж жаровни",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "brazier-wardens-foe-5"
+        ]
+      },
+      "sha256": "89ced907417f9a0a9aacf4dbf6b997dda78b143bc99de5b7925fa3620eddffae",
+      "cell": 12,
+      "rect": {
+        "left": 1130,
+        "top": 727,
+        "width": 245,
+        "height": 352
+      },
+      "sheet": "ash-tithe",
+      "file": "actor-15.webp"
+    }
+  ]
+}

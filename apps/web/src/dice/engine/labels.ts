@@ -118,18 +118,41 @@ function canvas(): [HTMLCanvasElement, CanvasRenderingContext2D] {
   return [element, context];
 }
 
+/** Traditional pips remain readable on a small d6 at any rotation. Indices are on a 3×3 grid. */
+const PIPS = [[4], [0, 8], [0, 4, 8], [0, 2, 6, 8], [0, 2, 4, 6, 8], [0, 2, 3, 5, 6, 8]];
+
 /** The texture and glow of a face showing one number. */
-export function faceTextures(kind: DieKind, text: string, art: FaceArt) {
+export function faceTextures(kind: DieKind, text: string, art: FaceArt, pipped = false) {
   const size = SIZE * FONT[kind];
   const y = SIZE / 2 + SIZE * (OFFSET[kind] ?? 0);
   const [color, paint] = canvas();
   ground(paint, art, kind);
-  numeral(paint, text, SIZE / 2, y, size, 0, true, art.ink);
   const [glow, light] = canvas();
   light.fillStyle = '#000';
   light.fillRect(0, 0, SIZE, SIZE);
-  // Only gold numerals glow.
-  if (art.ink === 'gold') numeral(light, text, SIZE / 2, y, size, 0, false, art.ink);
+  if (pipped) {
+    const spots = new Path2D();
+    for (const cell of PIPS[Number(text) - 1] ?? []) {
+      // The square's UVs point a corner up. Align the rows to its edges and clear its bevel.
+      const col = (cell % 3) - 1;
+      const row = Math.floor(cell / 3) - 1;
+      const cx = SIZE * (0.5 + (col - row) * 0.128);
+      const cy = SIZE * (0.5 + (col + row) * 0.128);
+      const radius = SIZE * 0.067;
+      spots.moveTo(cx + radius, cy);
+      spots.arc(cx, cy, radius, 0, Math.PI * 2);
+    }
+    paint.strokeStyle = '#34271c';
+    paint.lineWidth = SIZE * 0.035;
+    paint.stroke(spots);
+    paint.fillStyle = '#fff1bd';
+    paint.fill(spots);
+    light.fillStyle = '#d5ac6a';
+    light.fill(spots);
+  } else {
+    numeral(paint, text, SIZE / 2, y, size, 0, true, art.ink);
+    if (art.ink === 'gold') numeral(light, text, SIZE / 2, y, size, 0, false, art.ink);
+  }
   return { map: textureOf(color), emissiveMap: textureOf(glow) };
 }
 

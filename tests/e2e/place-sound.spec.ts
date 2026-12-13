@@ -9,12 +9,8 @@ import { SIGN_IN_CAMPAIGNS, SIGN_IN_ORIGIN, WORDS, joinAsDm } from './support/si
 test.afterEach(closePages);
 
 /**
- * A scene that brings its sound (docs/adr/0073-table-ideas.md §6, Stage 850), on the
- * invitation-mode servers, where the table's screen lives: the DM keeps a sound for a place where
- * the place is shown; showing it switches the sound on — the TV plays it, Session shows it — and
- * the DM's own choice still changes it afterwards. What plays is read from the screen's sound
- * element (`data-ambience`), as `atmosphere.spec.ts` does. No trace or screenshot is kept: the
- * pages show links.
+ * A sound saved with a known location follows its illustration to the TV. The DM can override
+ * the sound in Session. The second journey covers the Russian controls.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -43,60 +39,38 @@ test('showing a place switches its sound on, and the DM’s choice still stands 
   await tv.getByRole('button', { name: 'Sound on', exact: true }).click();
   await expect(sound(tv)).toHaveAttribute('data-sound', 'on');
 
-  // The DM chooses a place to show: its own sound is kept right there.
-  const form = screen.getByRole('region', { name: 'What the screens show' });
-  await form.getByRole('radio', { name: 'A place’s scene', exact: true }).check();
-  // "Where the party is" names no place to keep a sound for.
-  await expect(form.getByRole('group', { name: /^The sound of/ })).toHaveCount(0);
-  // And says that the place the party is in may bring its own.
-  await expect(form).toContainText(
-    'If the place the party is in has a kept sound, showing it switches that sound on.',
-  );
-  await form.getByLabel('Place', { exact: true }).selectOption({ label: 'North Gate' });
-  const own = form.getByRole('group', { name: 'The sound of North Gate' });
-  await expect(own).toContainText(
-    'When you show this place, the table’s sound changes to what is kept here',
-  );
-  const keep = own.getByRole('button', { name: 'Keep this sound for the place', exact: true });
-  await expect(keep).toHaveAttribute('aria-disabled', 'true');
-  await own.getByLabel('Ambience', { exact: true }).selectOption({ label: 'Rain' });
-  await expectAccessible(dm, 'the cast form with a place’s own sound');
-  await keep.click();
-  await expect(own.getByRole('status')).toHaveText('Kept.', LIVE);
-  // Keeping it changes nothing the table hears.
-  await expect(sound(tv)).not.toHaveAttribute('data-ambience', 'rain');
-
-  // Showing the place does: the TV plays rain, and the sheet says what changed — and goes on
-  // saying it, though the form is made anew with the cast.
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  await expect(
-    screen.getByText('Showing the place changed the table’s sound: ambience.', { exact: true }),
-  ).toBeVisible(LIVE);
+  const location = screen.getByLabel('Illustrated location', { exact: true });
+  const gate = await location
+    .getByRole('option', { name: 'North Gate', exact: true })
+    .getAttribute('value');
+  if (!gate) throw new Error('North Gate is missing from the known locations');
+  const preset = '/api/campaigns/' + campaign + '/dm/place-sounds/' + encodeURIComponent(gate);
+  const change = (ambience: string | null) =>
+    dm.request.post(preset, {
+      data: { ambience, trackId: null },
+      headers: { origin: SIGN_IN_ORIGIN },
+    });
+  expect((await change('rain')).status()).toBe(204);
+  await location.selectOption(gate);
+  await expect(tv.getByRole('heading', { name: 'North Gate', exact: true })).toBeVisible(LIVE);
   await expect(sound(tv)).toHaveAttribute('data-ambience', 'rain', LIVE);
+  await expect(screen.locator('.screen-sounded')).toContainText(
+    'Showing the place changed the table’s sound: ambience.',
+  );
 
-  // Session shows what plays, and the DM changes it there as before.
   await openSheet(dm, 'Session');
-  const choice = dm.locator('#sheet-session').getByLabel('The table’s sound', { exact: true });
-  await expect(choice).toHaveValue('rain', LIVE);
-  await choice.selectOption({ label: 'No sound' });
-  await expect(sound(tv)).toHaveAttribute('data-ambience', 'none', LIVE);
+  const choice = dm.getByLabel('The table’s sound', { exact: true });
+  await expect(choice).toHaveValue('rain');
+  await choice.selectOption({ label: 'Night' });
+  await expect(sound(tv)).toHaveAttribute('data-ambience', 'night', LIVE);
 
-  // A place without a sound of its own leaves the table's sound alone.
   await openSheet(dm, 'Table screen');
-  await form.getByLabel('Place', { exact: true }).selectOption({ label: 'Market Square' });
-  const shown = await form.getByLabel('Place', { exact: true }).elementHandle();
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  // The form is made anew once the cast is read back: until then a choice made in it is undone.
-  await expect.poll(() => shown.evaluate((node) => node.isConnected), LIVE).toBe(false);
-  await expect(form).toContainText('Now: A place’s scene', LIVE);
-  await expect(sound(tv)).toHaveAttribute('data-ambience', 'none');
-  // The kept sound is there when the place is chosen again.
-  await form.getByLabel('Place', { exact: true }).selectOption({ label: 'North Gate' });
-  await expect(own.getByLabel('Ambience', { exact: true })).toHaveValue('rain', LIVE);
-  // Both left as they are: the press takes the place's sound away, and says so.
-  await own.getByLabel('Ambience', { exact: true }).selectOption({ label: 'Leave as it is' });
-  await own.getByRole('button', { name: 'Remove this place’s sound', exact: true }).click();
-  await expect(own.getByRole('status')).toHaveText('Removed.', LIVE);
+  await location.selectOption('');
+  await expect(tv.getByRole('heading', { name: 'Market Square' })).toBeVisible(LIVE);
+  expect((await change(null)).status()).toBe(204);
+  await location.selectOption(gate);
+  await expect(tv.getByRole('heading', { name: 'North Gate' })).toBeVisible(LIVE);
+  await expect(sound(tv)).toHaveAttribute('data-ambience', 'night');
 });
 
 test('по-русски: звук места в форме показа', async ({ browser }) => {
@@ -105,15 +79,12 @@ test('по-русски: звук места в форме показа', async 
   const dm = await freshPage(browser, { locale: 'ru-RU' });
   await joinAsDm(dm, SIGN_IN_CAMPAIGNS.placeSoundRu, 0, WORDS.ru);
   await openSheet(dm, 'Экран стола');
-  const form = dm.locator('#sheet-screen').getByRole('region', { name: 'Что показывают экраны' });
-  await form.getByRole('radio', { name: 'Сцену места', exact: true }).check();
-  const places = form.getByLabel('Место', { exact: true });
-  // Any named place: the second choice, after "where the party is".
-  await places.selectOption({ index: 1 });
-  const own = form.getByRole('group', { name: /^Звук места: / });
-  await expect(own).toContainText('звук стола сменится на сохранённый здесь', LIVE);
-  await own.getByLabel('Фон', { exact: true }).selectOption({ label: 'Дождь' });
-  await own.getByRole('button', { name: 'Сохранить звук для места', exact: true }).click();
-  await expect(own.getByRole('status')).toHaveText('Сохранено.', LIVE);
-  await expectAccessible(dm, 'форма показа со звуком места');
+  const location = dm.getByLabel('Иллюстрация места', { exact: true });
+  await location.selectOption({ index: 1 });
+  await expect(location).not.toHaveValue('');
+  await openSheet(dm, 'Сессия');
+  const soundChoice = dm.locator('#sheet-session').getByLabel('Звук стола', { exact: true });
+  await soundChoice.selectOption('rain');
+  await expect(soundChoice).toHaveValue('rain');
+  await expectAccessible(dm, 'выбор звука для очной игры');
 });

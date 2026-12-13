@@ -16,7 +16,7 @@ import type {
   TableSound,
 } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { createContext, useCallback, useContext, useEffect, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react';
 
 import { ApiError, type WorldApi } from '../api/client.ts';
 import { useResource, type Resource } from '../api/resource.ts';
@@ -37,6 +37,10 @@ export interface DiceTable {
   readonly takeFresh: () => void;
   /** Rolls still flying: the log and the announcement wait until they land. */
   readonly flying: ReadonlySet<string>;
+  /** A roll initiated on this device and the control that should regain focus after its throw. */
+  readonly localThrows: ReadonlyMap<string, HTMLElement | null>;
+  readonly playerAudience: 'table' | 'dm';
+  readonly setPlayerAudience: (value: 'table' | 'dm') => void;
   readonly land: (rollId: string) => void;
   readonly roll: (body: TableRollRequest) => Promise<boolean>;
   readonly ask: (body: CheckRequestInput) => Promise<boolean>;
@@ -91,11 +95,23 @@ export const useDiceTable = (): DiceTable | null => useContext(DiceTableContext)
 /** Most rolls animated after one read: an older backlog is only listed. */
 const AT_ONCE = 3;
 
+function savedAudience(key: string): 'table' | 'dm' {
+  try {
+    return sessionStorage.getItem(key) === 'dm' ? 'dm' : 'table';
+  } catch {
+    return 'table';
+  }
+}
+
+const awaitingCheck = (feed: CheckRequestsResponse) =>
+  feed.requests.some((request) => request.status === 'open');
+
 export function useDiceTableState(
   api: WorldApi,
   revision: number,
   perspective: string,
   characterId: string | null,
+  chatEnabled = true,
 ): DiceTable {
   const t = useT();
   const isDm = perspective === 'DM';
@@ -127,10 +143,10 @@ export function useDiceTableState(
   );
   const loadChat = useCallback(
     (signal: AbortSignal) =>
-      rolling
+      rolling && chatEnabled
         ? api.get<ChatLogResponse>('chat', signal)
         : Promise.resolve({ perspective, messages: [] }),
-    [api, rolling, perspective],
+    [api, rolling, perspective, chatEnabled],
   );
   const chatLog = useResource(`chat:${scope}`, loadChat);
   // The campaign's dice (ADR 0044 §4), from the table's state; the live stream covers it.
@@ -186,7 +202,11 @@ export function useDiceTableState(
             !(isDm ? message.speaker === null : message.speaker?.entityId === characterId),
         ).length;
   const feed = useResource(`rolls:${scope}`, loadFeed);
-  const requests = useResource(`check-requests:${scope}`, loadRequests);
+  const requests = useResource(
+    `check-requests:${scope}`,
+    loadRequests,
+    !isDm && characterId !== null ? awaitingCheck : undefined,
+  );
   const rest = useResource(`rest:${scope}`, loadRest);
   useRereadOn(revision, feed.reread);
   useRereadOn(revision, requests.reread);
@@ -220,15 +240,41 @@ export function useDiceTableState(
       }
     }
   }
+  // A screen refresh must preserve a player's choice of a private throw.
+  const audienceSeat = 'ltw.roll-audience:' + api.campaignId + '|' + perspective;
+  const [audience, setAudience] = useState(() => ({
+    seat: audienceSeat,
+    value: savedAudience(audienceSeat),
+  }));
+  if (audience.seat !== audienceSeat)
+    setAudience({ seat: audienceSeat, value: savedAudience(audienceSeat) });
+  const localThrows = useRef(new Map<string, HTMLElement | null>());
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const write = useCallback(
     /** `conflict`: what a 409 means here, in the viewer's words. */
     async (path: string, body: unknown, conflict?: string) => {
+      const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
       setBusy(true);
       setError(null);
       try {
-        await api.post(path, body, AbortSignal.timeout(15_000), true);
+        const response = await api.post<{ roll?: RollEntry } | null>(
+          path,
+          body,
+          AbortSignal.timeout(15_000),
+          true,
+        );
+        if (
+          response?.roll &&
+          (path === 'rolls' || path.endsWith('/reroll') || path.endsWith('/roll'))
+        ) {
+          const origins = localThrows.current;
+          origins.set(response.roll.rollId, trigger);
+          if (origins.size > 32) {
+            const first = origins.keys().next();
+            if (!first.done) origins.delete(first.value);
+          }
+        }
         feed.reread();
         requests.reread();
         return true;
@@ -256,6 +302,16 @@ export function useDiceTableState(
       setFresh([]);
     },
     flying,
+    localThrows: localThrows.current,
+    playerAudience: audience.value,
+    setPlayerAudience: (value) => {
+      setAudience({ seat: audienceSeat, value });
+      try {
+        sessionStorage.setItem(audienceSeat, value);
+      } catch {
+        /* Keep the choice in memory when browser storage is unavailable. */
+      }
+    },
     land: (rollId) => {
       setFlying((now) => {
         const next = new Set(now);

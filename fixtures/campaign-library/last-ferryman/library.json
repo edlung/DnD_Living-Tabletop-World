@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ed107fc173463dba5079cdc39aca83eeb0109a96722434cc0a80a85caa271228"
+   "digest": "1f063e489953783b137570f30fff15f2761a0a67f27ba75fda4be599ff3d58e6"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "8b8bf4f29d047f3cd7228a352be759b535e18f067f5d48fdc7ddc8cab8b42795"
+   "digest": "cd23e1b980c0a9c3f43bfe7da225b5b1b960e2bca43a1af58d81307124b8afc6"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "de0bf609e1a24b44316460eb47cb17266febec0da523fa14a94f087904fbd903"
+   "digest": "a11c68adb7b7742f6ef3f705f1cfaf4b98d8daa49906821a0fe07d7dec10dcc3"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "f12651a4af0d32306a9c332a9d7ca0734555c32a60c4fc75f25515b551b4d736"
+   "digest": "a01a6a650925bdd48b35be24ad052a25810251d3c34aa0b4ae5c11b8e2361d3a"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "68c2ac022a46015b6cf1617ab58df55bdaf1f160279941f4dfa486df8abe83db"
+   "digest": "8184c4846bddaab19f2ff4458f2546c75f25301fd7af3ac079df7416fcc8af6a"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "a3bf1911c3d8b53b8a74107e2a2a6afc4daa6781144bb037ed93745fdf094232"
+  "sha256": "d54c507c952f3612e65d1b1baa944e7d03a915c7a6de17708fd21115944790fb",
+  "illustrations": "campaigns/dark-fantasy-2026/last-ferryman/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1022,258 +1023,6 @@
    "derivedFrom": "leya-rush.webp"
   },
   {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-5ec068f890.webp",
-   "sha256": "43beacfa7ab1679f39a0470e6c5c20f2f04402ebf5365645ea49cb3025b725ea",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дежурный Ильмы",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2"
-    ],
-    "4-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3"
-    ],
-    "5-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3"
-    ],
-    "6-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3",
-     "held-slip-foe-4"
-    ],
-    "7-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3",
-     "held-slip-foe-4",
-     "held-slip-foe-5"
-    ]
-   },
-   "file": "foe-5ec068f890.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-5ec068f890.webp",
-   "sha256": "43beacfa7ab1679f39a0470e6c5c20f2f04402ebf5365645ea49cb3025b725ea",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дежурный Ильмы",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2"
-    ],
-    "4-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3"
-    ],
-    "5-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3"
-    ],
-    "6-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3",
-     "held-slip-foe-4"
-    ],
-    "7-players": [
-     "held-slip-foe-1",
-     "held-slip-foe-2",
-     "held-slip-foe-3",
-     "held-slip-foe-4",
-     "held-slip-foe-5"
-    ]
-   },
-   "file": "foe-5ec068f890--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-5ec068f890.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-9542c29215.webp",
-   "sha256": "c0c147eaf0bd459ac1968dbfd7ee8ab0dd56d45749a44dcd62fc59c8a644f27e",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Перехватчик на карнизе",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2"
-    ],
-    "4-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3"
-    ],
-    "5-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3"
-    ],
-    "6-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3",
-     "river-interception-foe-4"
-    ],
-    "7-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3",
-     "river-interception-foe-4",
-     "river-interception-foe-5"
-    ]
-   },
-   "file": "foe-9542c29215.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-9542c29215.webp",
-   "sha256": "c0c147eaf0bd459ac1968dbfd7ee8ab0dd56d45749a44dcd62fc59c8a644f27e",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Перехватчик на карнизе",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2"
-    ],
-    "4-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3"
-    ],
-    "5-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3"
-    ],
-    "6-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3",
-     "river-interception-foe-4"
-    ],
-    "7-players": [
-     "river-interception-foe-1",
-     "river-interception-foe-2",
-     "river-interception-foe-3",
-     "river-interception-foe-4",
-     "river-interception-foe-5"
-    ]
-   },
-   "file": "foe-9542c29215--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9542c29215.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-3b26f89c3c.webp",
-   "sha256": "4d5abaeee01216137b2893f96927cab696f17bb8a84bd9c34f6b1857a3096fbb",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Удерживающий высадку",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2"
-    ],
-    "4-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3"
-    ],
-    "5-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3"
-    ],
-    "6-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3",
-     "landing-cordon-foe-4"
-    ],
-    "7-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3",
-     "landing-cordon-foe-4",
-     "landing-cordon-foe-5"
-    ]
-   },
-   "file": "foe-3b26f89c3c.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-3b26f89c3c.webp",
-   "sha256": "4d5abaeee01216137b2893f96927cab696f17bb8a84bd9c34f6b1857a3096fbb",
-   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Удерживающий высадку",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2"
-    ],
-    "4-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3"
-    ],
-    "5-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3"
-    ],
-    "6-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3",
-     "landing-cordon-foe-4"
-    ],
-    "7-players": [
-     "landing-cordon-foe-1",
-     "landing-cordon-foe-2",
-     "landing-cordon-foe-3",
-     "landing-cordon-foe-4",
-     "landing-cordon-foe-5"
-    ]
-   },
-   "file": "foe-3b26f89c3c--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-3b26f89c3c.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/npcs-osten.webp",
    "sha256": "7703809672d73625e8246e9a4aae2c6599d01d5c82c9c07597f417b725b926a7",
    "originalSha256": "5740f87157ef72479bda635533bad1002226b0830815e3a5bf65cd0761e61065",
@@ -1630,6 +1379,762 @@
     ],
     "7-players": [
      "last-landing"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-5ec068f890.webp",
+   "sha256": "43beacfa7ab1679f39a0470e6c5c20f2f04402ebf5365645ea49cb3025b725ea",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дежурный Ильмы",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "held-slip-foe-1"
+    ],
+    "4-players": [
+     "held-slip-foe-1"
+    ],
+    "5-players": [
+     "held-slip-foe-1"
+    ],
+    "6-players": [
+     "held-slip-foe-1"
+    ],
+    "7-players": [
+     "held-slip-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-5ec068f890.webp",
+   "sha256": "43beacfa7ab1679f39a0470e6c5c20f2f04402ebf5365645ea49cb3025b725ea",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дежурный Ильмы",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "held-slip-foe-1"
+    ],
+    "4-players": [
+     "held-slip-foe-1"
+    ],
+    "5-players": [
+     "held-slip-foe-1"
+    ],
+    "6-players": [
+     "held-slip-foe-1"
+    ],
+    "7-players": [
+     "held-slip-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "0fc049c17d87c9cfc42ef6be6605b8a565cd3fe17efdbbd4755812f887ed7756",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 1. Дежурный Ильмы",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "held-slip-foe-2"
+    ],
+    "4-players": [
+     "held-slip-foe-2"
+    ],
+    "5-players": [
+     "held-slip-foe-2"
+    ],
+    "6-players": [
+     "held-slip-foe-2"
+    ],
+    "7-players": [
+     "held-slip-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "0fc049c17d87c9cfc42ef6be6605b8a565cd3fe17efdbbd4755812f887ed7756",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 1. Дежурный Ильмы",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "held-slip-foe-2"
+    ],
+    "4-players": [
+     "held-slip-foe-2"
+    ],
+    "5-players": [
+     "held-slip-foe-2"
+    ],
+    "6-players": [
+     "held-slip-foe-2"
+    ],
+    "7-players": [
+     "held-slip-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "ef827628cb532155306f97d4974277357720fd292488c716d62d6d0572665db7",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 2. Дежурный Ильмы",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "held-slip-foe-3"
+    ],
+    "5-players": [
+     "held-slip-foe-3"
+    ],
+    "6-players": [
+     "held-slip-foe-3"
+    ],
+    "7-players": [
+     "held-slip-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "ef827628cb532155306f97d4974277357720fd292488c716d62d6d0572665db7",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 2. Дежурный Ильмы",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "held-slip-foe-3"
+    ],
+    "5-players": [
+     "held-slip-foe-3"
+    ],
+    "6-players": [
+     "held-slip-foe-3"
+    ],
+    "7-players": [
+     "held-slip-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "dedf1ee9850fd1218d9b9d449f6d8bfb368bd880eed10eb2ad3e22a3c95ab9c7",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 3. Дежурный Ильмы",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "held-slip-foe-4"
+    ],
+    "7-players": [
+     "held-slip-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "dedf1ee9850fd1218d9b9d449f6d8bfb368bd880eed10eb2ad3e22a3c95ab9c7",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 3. Дежурный Ильмы",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "held-slip-foe-4"
+    ],
+    "7-players": [
+     "held-slip-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "fa72cc1600151e78ed668f639d46c6ff5d7ae19bc4e99ac10fe5015d11452a70",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 4. Дежурный Ильмы",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "held-slip-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "fa72cc1600151e78ed668f639d46c6ff5d7ae19bc4e99ac10fe5015d11452a70",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 4. Дежурный Ильмы",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "held-slip-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-9542c29215.webp",
+   "sha256": "c0c147eaf0bd459ac1968dbfd7ee8ab0dd56d45749a44dcd62fc59c8a644f27e",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Перехватчик на карнизе",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "river-interception-foe-1"
+    ],
+    "4-players": [
+     "river-interception-foe-1"
+    ],
+    "5-players": [
+     "river-interception-foe-1"
+    ],
+    "6-players": [
+     "river-interception-foe-1"
+    ],
+    "7-players": [
+     "river-interception-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-9542c29215.webp",
+   "sha256": "c0c147eaf0bd459ac1968dbfd7ee8ab0dd56d45749a44dcd62fc59c8a644f27e",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Перехватчик на карнизе",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "river-interception-foe-1"
+    ],
+    "4-players": [
+     "river-interception-foe-1"
+    ],
+    "5-players": [
+     "river-interception-foe-1"
+    ],
+    "6-players": [
+     "river-interception-foe-1"
+    ],
+    "7-players": [
+     "river-interception-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "02a899ab66436c5b565bfa25848475b269a0817f30a47c07438d662527ae83a0",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 5. Перехватчик на карнизе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "river-interception-foe-2"
+    ],
+    "4-players": [
+     "river-interception-foe-2"
+    ],
+    "5-players": [
+     "river-interception-foe-2"
+    ],
+    "6-players": [
+     "river-interception-foe-2"
+    ],
+    "7-players": [
+     "river-interception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "02a899ab66436c5b565bfa25848475b269a0817f30a47c07438d662527ae83a0",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 5. Перехватчик на карнизе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "river-interception-foe-2"
+    ],
+    "4-players": [
+     "river-interception-foe-2"
+    ],
+    "5-players": [
+     "river-interception-foe-2"
+    ],
+    "6-players": [
+     "river-interception-foe-2"
+    ],
+    "7-players": [
+     "river-interception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "4eb25060089797c3c29213728a68dbc2816b514faa76fe4bbcde24031ca77583",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 6. Перехватчик на карнизе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "river-interception-foe-3"
+    ],
+    "5-players": [
+     "river-interception-foe-3"
+    ],
+    "6-players": [
+     "river-interception-foe-3"
+    ],
+    "7-players": [
+     "river-interception-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "4eb25060089797c3c29213728a68dbc2816b514faa76fe4bbcde24031ca77583",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 6. Перехватчик на карнизе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "river-interception-foe-3"
+    ],
+    "5-players": [
+     "river-interception-foe-3"
+    ],
+    "6-players": [
+     "river-interception-foe-3"
+    ],
+    "7-players": [
+     "river-interception-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "d397ba093591f8f81eb8928869d62a4227b5cd31870909f20ca018729aec243d",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 7. Перехватчик на карнизе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "river-interception-foe-4"
+    ],
+    "7-players": [
+     "river-interception-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "d397ba093591f8f81eb8928869d62a4227b5cd31870909f20ca018729aec243d",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 7. Перехватчик на карнизе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "river-interception-foe-4"
+    ],
+    "7-players": [
+     "river-interception-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "cd4f058ab060515e4dc5a87b0167a6b72580411b8c5df91ca1f2cd57e0261ee9",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 8. Перехватчик на карнизе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "river-interception-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "cd4f058ab060515e4dc5a87b0167a6b72580411b8c5df91ca1f2cd57e0261ee9",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 8. Перехватчик на карнизе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "river-interception-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-3b26f89c3c.webp",
+   "sha256": "4d5abaeee01216137b2893f96927cab696f17bb8a84bd9c34f6b1857a3096fbb",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Удерживающий высадку",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "landing-cordon-foe-1"
+    ],
+    "4-players": [
+     "landing-cordon-foe-1"
+    ],
+    "5-players": [
+     "landing-cordon-foe-1"
+    ],
+    "6-players": [
+     "landing-cordon-foe-1"
+    ],
+    "7-players": [
+     "landing-cordon-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/table/foes-foe-3b26f89c3c.webp",
+   "sha256": "4d5abaeee01216137b2893f96927cab696f17bb8a84bd9c34f6b1857a3096fbb",
+   "originalSha256": "bbac8f5ef96808e1911c23d4aeba16e42cfeeb6bd4c16aab3b7756d58904cb4b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Удерживающий высадку",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "landing-cordon-foe-1"
+    ],
+    "4-players": [
+     "landing-cordon-foe-1"
+    ],
+    "5-players": [
+     "landing-cordon-foe-1"
+    ],
+    "6-players": [
+     "landing-cordon-foe-1"
+    ],
+    "7-players": [
+     "landing-cordon-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "2c3ec58a9d7ef55c1dd6c411aec7fe35124096087a67a13f6153bea60280310b",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 9. Удерживающий высадку",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "landing-cordon-foe-2"
+    ],
+    "4-players": [
+     "landing-cordon-foe-2"
+    ],
+    "5-players": [
+     "landing-cordon-foe-2"
+    ],
+    "6-players": [
+     "landing-cordon-foe-2"
+    ],
+    "7-players": [
+     "landing-cordon-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "2c3ec58a9d7ef55c1dd6c411aec7fe35124096087a67a13f6153bea60280310b",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 9. Удерживающий высадку",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "landing-cordon-foe-2"
+    ],
+    "4-players": [
+     "landing-cordon-foe-2"
+    ],
+    "5-players": [
+     "landing-cordon-foe-2"
+    ],
+    "6-players": [
+     "landing-cordon-foe-2"
+    ],
+    "7-players": [
+     "landing-cordon-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "efe350113cc3003468d2b415a43e460dbe16fd13cfbbfbe527da07c1391b2a24",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 10. Удерживающий высадку",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "landing-cordon-foe-3"
+    ],
+    "5-players": [
+     "landing-cordon-foe-3"
+    ],
+    "6-players": [
+     "landing-cordon-foe-3"
+    ],
+    "7-players": [
+     "landing-cordon-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "efe350113cc3003468d2b415a43e460dbe16fd13cfbbfbe527da07c1391b2a24",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 10. Удерживающий высадку",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "landing-cordon-foe-3"
+    ],
+    "5-players": [
+     "landing-cordon-foe-3"
+    ],
+    "6-players": [
+     "landing-cordon-foe-3"
+    ],
+    "7-players": [
+     "landing-cordon-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "d83d57b8d7ec6da73ce53ba75ad3eff6afe7e13153a6ba8a7bae330607082380",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 11. Удерживающий высадку",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "landing-cordon-foe-4"
+    ],
+    "7-players": [
+     "landing-cordon-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "d83d57b8d7ec6da73ce53ba75ad3eff6afe7e13153a6ba8a7bae330607082380",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 11. Удерживающий высадку",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "landing-cordon-foe-4"
+    ],
+    "7-players": [
+     "landing-cordon-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "6ac63fa478de675299d4414566d9ac17e03ec8f58efaca8b55b88796f8e70095",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 12. Удерживающий высадку",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "landing-cordon-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/last-ferryman/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "6ac63fa478de675299d4414566d9ac17e03ec8f58efaca8b55b88796f8e70095",
+   "originalSha256": "6de401fc98537cc2e482104058de56cda4c1da2598e2826eb14036ac6478587c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-ferryman, cell 12. Удерживающий высадку",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "landing-cordon-foe-5"
     ]
    }
   },

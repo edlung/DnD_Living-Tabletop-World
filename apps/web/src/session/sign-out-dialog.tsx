@@ -2,7 +2,7 @@ import { useT } from '@ltw/ui';
 import { useEffect, useRef, useState } from 'react';
 
 import { inApp } from '../native/shell.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { Connection, GameSignOutGuard } from '../api/client.ts';
 import { signOutAccount } from './account-flow.ts';
 import { useSessionAccount } from './account-menu.tsx';
@@ -113,6 +113,7 @@ export function SignOutDialog({
           {busy ? t('Signing out…') : t('Sign out')}
         </button>
         <button ref={stay} disabled={busy} onClick={onCancel}>
+          <PlayerActionGlyph name="confirm" />
           {t('Stay signed in')}
         </button>
       </div>

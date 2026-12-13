@@ -1,12 +1,10 @@
-import type { LobbyResponse, SessionListResponse, TableDice, TableMode } from '@ltw/contracts';
+import type { LobbyResponse, SessionListResponse, TableDice } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useEffect, useId, useRef, useState, type SubmitEvent } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
-import { recapParagraphs } from '../chronicle/book-chapters.ts';
 import { chapterMessage } from '../chronicle/chapter-message.ts';
-import { usePreviously } from '../chronicle/previously.tsx';
 import { AgreementTool } from '../ritual/agreement-tool.tsx';
 import { CampaignEnd } from '../ritual/campaign-end.tsx';
 import { useEnding } from '../ritual/ending.ts';
@@ -24,12 +22,9 @@ import { SoundChoice } from './sound-choice.tsx';
 import type { DmTableCommand } from './table-commands.ts';
 
 /**
- * A session at the table (docs/adr/0043-dm-screen.md §6), on the DM's Session sheet: who is here,
- * ready or absent; the session's start (at the table or online, opened with "Previously…"), its
- * pause and its end — and at the end the evening closed (`session-running.tsx`,
- * docs/adr/0071-memory-and-ritual.md §1): its moments kept, the table's screens unpaired, guest
- * seats freed, the party's chapter written. The start and the end are the World Engine's; the
- * rest is the table's.
+ * The DM's Session sheet holds attendance, recap and pause (ADR 0043 §6). The World Engine
+ * starts and ends play. Closing the evening writes its chapter, frees guest seats and
+ * unpairs screens (ADR 0071 §1).
  */
 export function SessionSheet({
   api,
@@ -131,24 +126,9 @@ export function SessionSheet({
           <StartForm
             api={api}
             locked={locked}
-            revision={revision + round}
-            onStart={(title, mode, previously) => {
+            onStart={(title) => {
               setEnded(null);
               void (async () => {
-                // The recap is cast first: a screen that goes online with the session opens with
-                // it. A cast that fails does not hold the session back; the sheet says so.
-                const cast = previously
-                  ? await api
-                      .post(
-                        'display/cast',
-                        { cast: { kind: 'chronicle' } },
-                        AbortSignal.timeout(20_000),
-                      )
-                      .then(
-                        () => true,
-                        () => false,
-                      )
-                  : true;
                 // The game that was dated begins: its date has done its work (one for a later
                 // day stays). Read now: a date just changed may not have come back to the sheet.
                 const dated = await api
@@ -156,8 +136,7 @@ export function SessionSheet({
                   .then((now) => now.nextGame ?? null)
                   .catch(() => table.nextGame ?? null);
                 const begun = dated && Date.parse(dated.at) <= Date.now() + 12 * 3_600_000;
-                await change(begun ? { mode, nextGame: null } : { mode });
-                if (!cast) setFailed(true);
+                await change(begun ? { mode: 'table', nextGame: null } : { mode: 'table' });
                 onRun({ type: 'StartSession', title });
               })();
             }}
@@ -166,7 +145,6 @@ export function SessionSheet({
           <Running
             title={table.session.title}
             sessionId={table.session.sessionId}
-            mode={table.mode}
             paused={table.paused}
             locked={locked}
             revision={revision + round}
@@ -387,14 +365,11 @@ function EveningClosed({
 function StartForm({
   api,
   locked,
-  revision,
   onStart,
 }: {
   readonly api: WorldApi;
   readonly locked: boolean;
-  readonly revision: number;
-  /** `previously`: the table's screen opens with the recap. */
-  readonly onStart: (title: string, mode: TableMode, previously: boolean) => void;
+  readonly onStart: (title: string) => void;
 }) {
   const t = useT();
   const ids = useId();
@@ -405,16 +380,13 @@ function StartForm({
   const sessions = useResource('dm-sessions', load);
   const count = sessions.resource.status === 'ready' ? sessions.resource.value.sessions.length : 0;
   const [title, setTitle] = useState<string | null>(null);
-  const [mode, setMode] = useState<TableMode>('table');
   const [attempted, setAttempted] = useState(false);
-  const previously = usePreviously(api, true, revision);
-  const [recap, setRecap] = useState(true);
   const shown = title ?? t('Session {number}', { number: count + 1 });
   const submit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
     setAttempted(true);
     if (shown.trim() === '') return;
-    onStart(shown.trim(), mode, recap && previously.chapter !== null);
+    onStart(shown.trim());
   };
   return (
     <section className="tool-group" aria-labelledby={`${ids}-title`}>
@@ -438,46 +410,6 @@ function StartForm({
             />
           )}
         </Field>
-        <fieldset className="hand-choice">
-          <legend>{t('Where you play')}</legend>
-          {(['table', 'online'] as const).map((option) => (
-            <label key={option}>
-              <input
-                type="radio"
-                name={`${ids}-mode`}
-                checked={mode === option}
-                onChange={() => {
-                  setMode(option);
-                }}
-              />
-              {option === 'table' ? t('At the table') : t('Online')}
-            </label>
-          ))}
-        </fieldset>
-        {previously.chapter !== null && (
-          <>
-            <label className="session-recap-choice">
-              <input
-                type="checkbox"
-                checked={recap}
-                onChange={(event) => {
-                  setRecap(event.target.checked);
-                }}
-              />
-              {t('Open with “Previously…” on the table’s screen')}
-            </label>
-            {/* In brief, so the start stays in view: the whole of it is read from the session's
-                panel once it runs. */}
-            {recap && (
-              <div className="previously-brief previously-brief--form">
-                <p className="previously-brief-title">{previously.chapter.title}</p>
-                <p className="previously-brief-opening">
-                  {recapParagraphs(previously.chapter).at(-1) ?? ''}
-                </p>
-              </div>
-            )}
-          </>
-        )}
         <div className="action-row">
           <button type="submit" className="primary-button" disabled={locked}>
             <Glyph name="confirm" />

@@ -36,7 +36,13 @@ export function libraryJson(c: LibraryCampaign) {
       file: `packages/${v.id}.json`,
       digest: v.digest,
     })),
-    book: { file: 'book.json', sha256: createHash('sha256').update(bookJson(c)).digest('hex') },
+    book: {
+      file: 'book.json',
+      sha256: createHash('sha256').update(bookJson(c)).digest('hex'),
+      illustrations: new URL('assets/story-art/', c.root).href.slice(
+        new URL('../../', import.meta.url).href.length,
+      ),
+    },
     generator: 'codex-cli imagegen',
     pictures: c.pictures.map((picture) =>
       Object.fromEntries(Object.entries(picture).filter(([key]) => key !== 'bytes')),

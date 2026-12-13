@@ -48,6 +48,7 @@ const rehearsal = process.argv.includes('--lighthouse-rehearsal');
 const rawStore = new InMemoryEventStore();
 const bootstrap = await seedSignInCampaigns(rawStore);
 const credentials = new InMemoryCredentialStore();
+const accounts = new InMemoryAccountStore();
 const displays = new InMemoryDisplayStore();
 await seedDmInvitations(credentials, seed);
 const baseSignIn: SignInDependencies = {
@@ -78,7 +79,7 @@ const baseSignIn: SignInDependencies = {
   ),
   openLinks: new OpenTableLinks(),
   // Accounts (ADR 0041), their limits raised like the redeem limits: one loopback client.
-  accounts: new InMemoryAccountStore(),
+  accounts,
   accountLimits: new AccountLimits(
     {
       ...ACCOUNT_LIMITS,
@@ -162,7 +163,7 @@ app.post<{ Params: { name: string } }>('/testing/workshop-revoke/:name', async (
 await app.listen({ host: '127.0.0.1', port: SIGN_IN_PORTS.api });
 if (rehearsal && process.send) {
   const { prepareLighthouse } = await import('./lighthouse-rehearsal.ts');
-  process.send(await prepareLighthouse(app, credentials, seed));
+  process.send(await prepareLighthouse(app, credentials, accounts));
 }
 
 for (const signal of ['SIGINT', 'SIGTERM'] as const) {

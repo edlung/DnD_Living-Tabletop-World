@@ -169,7 +169,6 @@
   line-height: inherit;
   vertical-align: baseline;
   border: 0;
-  border-bottom: 2px solid color-mix(in srgb, var(--dmb-link) 60%, transparent);
   background: none;
   color: var(--dmb-link);
   font: inherit;
@@ -189,6 +188,9 @@
   color: var(--dmb-muted);
   font-size: 0.9em;
   text-align: center;
+}
+.dmb-turn [aria-hidden='true'][disabled] {
+  display: none;
 }
 .dmb-button {
   display: inline-flex;
@@ -315,6 +317,7 @@
 }
 .dmb-side-body p {
   margin: 0 0 0.6em;
+  white-space: pre-line;
 }
 .dmb .dmb-side-body h4 {
   margin: 0.9em 0 0.3em;
@@ -445,7 +448,6 @@
 }
 .dmb .dmb-link:hover:enabled,
 .dmb .dmb-link[aria-expanded='true'] {
-  border-color: transparent transparent var(--dmb-link);
   background: color-mix(in srgb, var(--dmb-link) 14%, transparent);
 }
 .dmb .dmb-plate-frame:hover:enabled {

@@ -110,8 +110,6 @@
   padding: 0.25rem 0.5rem;
   margin-left: -0.5rem;
   font-size: 0.875rem;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
 /* On the sign-in panel the button shares the tagline's row, and wraps under it when narrow. */
 .sign-in-foot {

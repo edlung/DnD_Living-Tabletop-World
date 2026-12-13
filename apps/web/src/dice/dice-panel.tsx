@@ -1,13 +1,12 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { EntityRef } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useId } from 'react';
+import { useContext, useId, useLayoutEffect, useRef } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { ChatSheet } from '../chat/chat-sheet.tsx';
-import { CheerRow, TableCheers } from '../comforts/cheers.tsx';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { TextSizeChoice } from '../comforts/text-size.tsx';
 import { RandomTables } from '../library/random-tables.tsx';
-import { SharedScreenSheet } from '../online/shared-screen.tsx';
 import { Sheet } from '../shell/sheet.tsx';
 import type { Shell } from '../shell/use-shell.ts';
 import { unlockAudio } from './audio.ts';
@@ -29,7 +28,10 @@ function DiceSettingsForm() {
   const ids = useId();
   return (
     <details className="disclosure dice-settings">
-      <summary>{t('This screen: sound, motion, text size')}</summary>
+      <summary>
+        <PlayerActionGlyph name="settings" />
+        {t('This screen: sound, motion, text size')}
+      </summary>
       {/* The size of this screen's text (docs/adr/0072-keepsakes.md §3). */}
       <TextSizeChoice id={`${ids}-text`} />
       <label className="dice-toggle">
@@ -112,52 +114,80 @@ export function DicePanel({
   readonly shell: Shell;
   readonly characters: readonly EntityRef[];
 }) {
+  const inPersonBook = useContext(CampaignThemeContext) === 'lighthouse';
+  const rollPage = useRef<HTMLDivElement>(null);
+  const logPage = useRef<HTMLDivElement>(null);
+  const leafIds = useId();
+  useLayoutEffect(() => {
+    if (inPersonBook && shell.sheet === 'dice' && rollPage.current) {
+      const paper = rollPage.current.closest('.sheet-body');
+      if (paper) paper.scrollTop = 0;
+      rollPage.current.scrollTop = 0;
+    }
+  }, [inPersonBook, shell.sheet]);
   const t = useT();
   const table = useDiceTable();
-  // Who cheers (docs/adr/0072-keepsakes.md §3): the DM, or the character this screen plays.
-  const hero = table?.characterId ?? null;
-  const author = hero === null ? null : (characters.find((one) => one.entityId === hero) ?? null);
   return (
-    <TableCheers
-      api={api}
-      author={author && { entityId: author.entityId, name: author.name }}
-      canGive={table !== null && (table.isDm || hero !== null)}
+    <Sheet
+      id="dice"
+      title={t('Dice')}
+      glyph="roll"
+      open={shell.sheet === 'dice'}
+      backToBook={shell.returnsToPlayerBook}
+      onClose={shell.closeSheet}
     >
-      <Sheet
-        id="dice"
-        title={t('Dice')}
-        glyph="roll"
-        open={shell.sheet === 'dice'}
-        backToBook={shell.returnsToPlayerBook}
-        onClose={shell.closeSheet}
-      >
-        <div className="dice-panel">
-          <div className="dice-panel-main">
-            {/* First, where a thumb finds it on a phone: one press cheers the table (ADR 0072 §3). */}
-            {!shell.playerEdition && <CheerRow />}
-            <Requests characters={characters} />
-            <RollBuilder characters={characters} readyD20={shell.playerEdition} />
-            {shell.playerEdition && <CheerRow />}
-            <CheckRoller />
-            <AskForCheck characters={characters} />
-            <RandomTables api={api} />
-            {table?.error && (
-              <p className="field-error" role="alert">
-                {table.error}
-              </p>
-            )}
-          </div>
-          <div className="dice-panel-log">
-            <RollLog />
-            {/* Last, beside the rolls: this screen's own sound, motion and text size. */}
-            <DiceSettingsForm />
-          </div>
+      <div className="dice-panel">
+        {inPersonBook && (
+          <nav className="dice-page-index" aria-label={t('In this section')}>
+            {(
+              [
+                [rollPage, 'roll', 'Roll dice', '-roll'],
+                [logPage, 'history', 'Recent rolls', '-log'],
+              ] as const
+            ).map(([ref, glyph, label, suffix]) => (
+              <button
+                key={suffix}
+                type="button"
+                aria-controls={leafIds + suffix}
+                onClick={() => {
+                  ref.current?.focus({ preventScroll: true });
+                  ref.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
+                }}
+              >
+                <PlayerActionGlyph name={glyph} />
+                {t(label)}
+              </button>
+            ))}
+          </nav>
+        )}
+        <div className="dice-panel-main" id={leafIds + '-roll'} ref={rollPage} tabIndex={-1}>
+          <Requests
+            master={shell.sheet === 'dice' && table?.isDm ? { api, characters } : undefined}
+          />
+          <RollBuilder
+            api={api}
+            characters={characters}
+            readyD20={shell.playerEdition}
+            bookStyle={inPersonBook}
+          />
+          <CheckRoller />
+          <AskForCheck
+            characters={characters}
+            portraitApi={inPersonBook && shell.sheet === 'dice' ? api : undefined}
+          />
+          <RandomTables api={api} />
+          {table?.error && (
+            <p className="field-error" role="alert">
+              {table.error}
+            </p>
+          )}
         </div>
-      </Sheet>
-      {/* The table's talk beside its dice (ADR 0044 §1): one table, its rolls woven in. */}
-      <ChatSheet api={api} shell={shell} characters={characters} />
-      {/* Online, the table's screen on every player's screen (ADR 0044 §5). */}
-      <SharedScreenSheet api={api} shell={shell} />
-    </TableCheers>
+        <div className="dice-panel-log" id={leafIds + '-log'} ref={logPage} tabIndex={-1}>
+          <RollLog />
+          {/* Last, beside the rolls: this screen's own sound, motion and text size. */}
+          <DiceSettingsForm />
+        </div>
+      </div>
+    </Sheet>
   );
 }

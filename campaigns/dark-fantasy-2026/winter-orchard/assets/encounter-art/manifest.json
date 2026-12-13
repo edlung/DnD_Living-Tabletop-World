@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "winter-orchard": {
+      "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Сад украденной зимы\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nDark folkloric fantasy, weathered textures of wood, tarnished bronze, verdigris, ash and velvet. Atmospheric and uncanny.\nTOP ROW: 4 different individuals of type «Холодный отблеск». Пустой серебряный силуэт без человеческого лица.\nMIDDLE ROW: 4 different individuals of type «Плетёный сторож».\nBOTTOM ROW: 4 different individuals of type «Пустой распорядитель». Одушевлённый белый плащ на деревянной стойке, без человека внутри и без скрытой человеческой жертвы..\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Холодный отблеск",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "mirror-echoes-foe-1"
+        ],
+        "4-players": [
+          "mirror-echoes-foe-1"
+        ],
+        "5-players": [
+          "mirror-echoes-foe-1"
+        ],
+        "6-players": [
+          "mirror-echoes-foe-1"
+        ],
+        "7-players": [
+          "mirror-echoes-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-8ed209b87f.webp",
+        "figure": "foe-8ed209b87f--figure.webp"
+      }
+    },
+    {
+      "role": "Холодный отблеск",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "mirror-echoes-foe-2"
+        ],
+        "4-players": [
+          "mirror-echoes-foe-2"
+        ],
+        "5-players": [
+          "mirror-echoes-foe-2"
+        ],
+        "6-players": [
+          "mirror-echoes-foe-2"
+        ],
+        "7-players": [
+          "mirror-echoes-foe-2"
+        ]
+      },
+      "sha256": "257be5aa1825531632063c5acf73e33e12b3e308a041525599bc88dae9cca982",
+      "cell": 1,
+      "rect": {
+        "left": 80,
+        "top": 9,
+        "width": 218,
+        "height": 338
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Холодный отблеск",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "mirror-echoes-foe-3"
+        ],
+        "5-players": [
+          "mirror-echoes-foe-3"
+        ],
+        "6-players": [
+          "mirror-echoes-foe-3"
+        ],
+        "7-players": [
+          "mirror-echoes-foe-3"
+        ]
+      },
+      "sha256": "27094488f3b02faa675504bfcbac165194549b5b750a01ccf478c7f4311e7cb7",
+      "cell": 2,
+      "rect": {
+        "left": 414,
+        "top": 51,
+        "width": 260,
+        "height": 294
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Холодный отблеск",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "mirror-echoes-foe-4"
+        ],
+        "7-players": [
+          "mirror-echoes-foe-4"
+        ]
+      },
+      "sha256": "df33ad98d9e728568437671eac63cde9f1e8561690ac740720c2c50227a26427",
+      "cell": 3,
+      "rect": {
+        "left": 763,
+        "top": 62,
+        "width": 261,
+        "height": 282
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Холодный отблеск",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "mirror-echoes-foe-5"
+        ]
+      },
+      "sha256": "421aafc7e25276e1b0d1981d75d5795c42f61accdc8cc34315098d117391b208",
+      "cell": 4,
+      "rect": {
+        "left": 1149,
+        "top": 11,
+        "width": 228,
+        "height": 336
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Плетёный сторож",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "lamp-wickers-foe-1"
+        ],
+        "4-players": [
+          "lamp-wickers-foe-1"
+        ],
+        "5-players": [
+          "lamp-wickers-foe-1"
+        ],
+        "6-players": [
+          "lamp-wickers-foe-1"
+        ],
+        "7-players": [
+          "lamp-wickers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-a8d0908a8a.webp",
+        "figure": "foe-a8d0908a8a--figure.webp"
+      }
+    },
+    {
+      "role": "Плетёный сторож",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "lamp-wickers-foe-2"
+        ],
+        "4-players": [
+          "lamp-wickers-foe-2"
+        ],
+        "5-players": [
+          "lamp-wickers-foe-2"
+        ],
+        "6-players": [
+          "lamp-wickers-foe-2"
+        ],
+        "7-players": [
+          "lamp-wickers-foe-2"
+        ]
+      },
+      "sha256": "e008c19c27eda533ac7084959dd63a61e90ead6c04ad1cced94a1f79c78a5480",
+      "cell": 5,
+      "rect": {
+        "left": 77,
+        "top": 362,
+        "width": 227,
+        "height": 348
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Плетёный сторож",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "lamp-wickers-foe-3"
+        ],
+        "5-players": [
+          "lamp-wickers-foe-3"
+        ],
+        "6-players": [
+          "lamp-wickers-foe-3"
+        ],
+        "7-players": [
+          "lamp-wickers-foe-3"
+        ]
+      },
+      "sha256": "787afc9cba00ee0c8368eb98bb68843010aa13eb6b43f4ed35ddd435965254cd",
+      "cell": 6,
+      "rect": {
+        "left": 408,
+        "top": 395,
+        "width": 279,
+        "height": 315
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Плетёный сторож",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "lamp-wickers-foe-4"
+        ],
+        "7-players": [
+          "lamp-wickers-foe-4"
+        ]
+      },
+      "sha256": "aa5b344345df7f2543850ae448bc658e0456c1a4d87c71ebe94f7da552c91e12",
+      "cell": 7,
+      "rect": {
+        "left": 757,
+        "top": 386,
+        "width": 277,
+        "height": 323
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Плетёный сторож",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "lamp-wickers-foe-5"
+        ]
+      },
+      "sha256": "898249d5cd5b07de6776ff5ebe31fba825f648992a9f91e944c6a78d22c56f16",
+      "cell": 8,
+      "rect": {
+        "left": 1122,
+        "top": 369,
+        "width": 257,
+        "height": 341
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Пустой распорядитель",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "white-ushers-foe-1"
+        ],
+        "4-players": [
+          "white-ushers-foe-1"
+        ],
+        "5-players": [
+          "white-ushers-foe-1"
+        ],
+        "6-players": [
+          "white-ushers-foe-1"
+        ],
+        "7-players": [
+          "white-ushers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-9caccf6d2b.webp",
+        "figure": "foe-9caccf6d2b--figure.webp"
+      }
+    },
+    {
+      "role": "Пустой распорядитель",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "white-ushers-foe-2"
+        ],
+        "4-players": [
+          "white-ushers-foe-2"
+        ],
+        "5-players": [
+          "white-ushers-foe-2"
+        ],
+        "6-players": [
+          "white-ushers-foe-2"
+        ],
+        "7-players": [
+          "white-ushers-foe-2"
+        ]
+      },
+      "sha256": "78292aa18cc29620a0a85d81b1b75ede4a613b13240a862cea95a9bf0ecac719",
+      "cell": 9,
+      "rect": {
+        "left": 40,
+        "top": 726,
+        "width": 225,
+        "height": 345
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Пустой распорядитель",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "white-ushers-foe-3"
+        ],
+        "5-players": [
+          "white-ushers-foe-3"
+        ],
+        "6-players": [
+          "white-ushers-foe-3"
+        ],
+        "7-players": [
+          "white-ushers-foe-3"
+        ]
+      },
+      "sha256": "f487a56f1b3d89707cdfe8299c8cdd02bf5e504414110361d9a897c543d5f72b",
+      "cell": 10,
+      "rect": {
+        "left": 395,
+        "top": 757,
+        "width": 276,
+        "height": 315
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Пустой распорядитель",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "white-ushers-foe-4"
+        ],
+        "7-players": [
+          "white-ushers-foe-4"
+        ]
+      },
+      "sha256": "db44e435361b46a9e00a3448ad698ad0b3a8d846b7e8cb3b45cec3141600e02a",
+      "cell": 11,
+      "rect": {
+        "left": 754,
+        "top": 770,
+        "width": 273,
+        "height": 293
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Пустой распорядитель",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "white-ushers-foe-5"
+        ]
+      },
+      "sha256": "ef53fe41bfe3503da37146ceb5cf9ea18493d205368890dc5d8bccfca7bce96a",
+      "cell": 12,
+      "rect": {
+        "left": 1137,
+        "top": 727,
+        "width": 243,
+        "height": 343
+      },
+      "sheet": "winter-orchard",
+      "file": "actor-15.webp"
+    }
+  ]
+}

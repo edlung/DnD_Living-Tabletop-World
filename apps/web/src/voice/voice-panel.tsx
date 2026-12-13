@@ -3,7 +3,7 @@ import { useEffect, useId, useRef, type KeyboardEvent } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { inApp } from '../native/shell.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { PeerControls } from './peer-controls.tsx';
 import { useVoice } from './use-voice.ts';
 
@@ -58,6 +58,7 @@ export function VoicePanel({ api, isDm }: { readonly api: WorldApi; readonly isD
                 session.join();
               }}
             >
+              <PlayerActionGlyph name="talk" />
               {shown.status === 'joining' ? t('Joining the voice…') : t('Join the voice')}
             </button>
           )}
@@ -73,6 +74,7 @@ export function VoicePanel({ api, isDm }: { readonly api: WorldApi; readonly isD
                 session.setOpen(!shown.open);
               }}
             >
+              <PlayerActionGlyph name="talk" />
               {shown.open ? t('Microphone on') : t('Microphone off')}
             </button>
             {!shown.open && (
@@ -100,6 +102,7 @@ export function VoicePanel({ api, isDm }: { readonly api: WorldApi; readonly isD
                   session.hold(false);
                 }}
               >
+                <PlayerActionGlyph name="talk" />
                 {t('Hold to talk')}
               </button>
             )}
@@ -110,6 +113,7 @@ export function VoicePanel({ api, isDm }: { readonly api: WorldApi; readonly isD
                 session.leave();
               }}
             >
+              <PlayerActionGlyph name="leave" />
               {t('Leave the voice')}
             </button>
           </div>

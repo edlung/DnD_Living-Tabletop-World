@@ -3,6 +3,7 @@ import { useT } from '@ltw/ui';
 import type { SheetId, Shell } from '../shell/use-shell.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import type { GlyphName } from '../visual/ui-kit-names.ts';
+import { ReadingBar } from './reading-bar.tsx';
 
 /**
  * The book's bookmarks (docs/adr/0074-dm-book.md §3.7): its two views — the pages and the
@@ -29,12 +30,64 @@ export function BookMarks({
   view,
   shell,
   onView,
+  leaf,
+  onLeaf,
 }: {
   readonly view: 'spread' | 'path';
   readonly shell: Shell;
+  readonly leaf: 'story' | 'guide';
+  readonly onLeaf: (leaf: 'story' | 'guide') => void;
   readonly onView: (view: 'spread' | 'path') => void;
 }) {
   const t = useT();
+  if (shell.masterEdition) {
+    const bookmarks = (
+      <nav className="dmb-marks folio-bookmarks" aria-label={t('Bookmarks')}>
+        <button
+          type="button"
+          className="dmb-mark master-spread-tab"
+          aria-pressed={view === 'spread'}
+          onClick={() => {
+            onView('spread');
+          }}
+        >
+          <Glyph name="chapter" /> {t('Pages')}
+        </button>
+        {(
+          [
+            ['story', 'The story', 'chapter'],
+            ['guide', 'Behind the screen', 'perform'],
+          ] as const
+        ).map(([id, label, glyph]) => (
+          <button
+            type="button"
+            key={id}
+            className="dmb-mark master-leaf-tab"
+            aria-pressed={view === 'spread' && leaf === id}
+            onClick={() => {
+              onView('spread');
+              onLeaf(id);
+            }}
+          >
+            <Glyph name={glyph} /> {t(label)}
+          </button>
+        ))}
+        <button
+          type="button"
+          className="dmb-mark"
+          aria-pressed={view === 'path'}
+          onClick={() => {
+            onView('path');
+          }}
+        >
+          <Glyph name="journal" /> {t('The path')}
+        </button>
+      </nav>
+    );
+    const page =
+      view === 'path' ? 'The path' : leaf === 'guide' ? 'Behind the screen' : 'The story';
+    return shell.sheet === 'book' ? <ReadingBar page={t(page)}>{bookmarks}</ReadingBar> : bookmarks;
+  }
   return (
     <nav className="dmb-marks" aria-label={t('Bookmarks')}>
       <button

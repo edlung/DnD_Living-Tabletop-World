@@ -18,7 +18,7 @@ test.afterEach(closePages);
  * "Previously…" while the table waits and finds the party's chapter in their own book; the DM's
  * start form offers the recap. Then an evening of which nothing is kept: no chapter, said plainly,
  * and the recap stays the last chapter there is. Chromium on a laptop and WebKit on an iPad, each
- * on a campaign of its own; the table's screen and an online player's are in
+ * on a campaign of its own; the paired television is covered in
  * `evening-ritual-screens.spec.ts`.
  */
 test.describe.configure({ mode: 'serial' });
@@ -124,23 +124,14 @@ test('the DM closes an evening; its chapter and “Previously…” reach the pl
   await player.keyboard.press('Escape');
   await player.getByRole('button', { name: 'I am ready', exact: true }).click();
 
-  // The next session: the start form offers "Previously…" with the words to read; this DM starts
-  // without it (the screens' side is `evening-ritual-screens.spec.ts`).
+  // The next evening starts independently of the public television.
   // Opening the chapter put the sheet away; the DM comes back to it for the next evening.
   await openSheet(dm, 'Session');
   await expect(sheet.getByLabel('Title', { exact: true })).toHaveValue('Session 2');
-  const opening = sheet.getByRole('checkbox', {
-    name: 'Open with “Previously…” on the table’s screen',
-    exact: true,
-  });
-  await expect(opening).toBeChecked();
-  // The recap in brief: its title and where the evening left off — the DM's own line.
-  const preview = sheet.locator('.previously-brief--form');
-  await expect(preview).toContainText(FIRST);
-  await expect(preview).toContainText(LINE);
-  await expectAccessible(dm, 'the start form with the recap');
-  await opening.uncheck();
-  await expect(preview).toHaveCount(0);
+  await expect(
+    sheet.getByRole('checkbox', { name: 'Open with “Previously…” on the table’s screen' }),
+  ).toHaveCount(0);
+  await expectAccessible(dm, 'the start form for the next evening');
   await sheet.getByRole('button', { name: 'Start the session', exact: true }).click();
   await expect(sheet.getByRole('button', { name: 'Pause the game', exact: true })).toBeVisible(
     WAIT,

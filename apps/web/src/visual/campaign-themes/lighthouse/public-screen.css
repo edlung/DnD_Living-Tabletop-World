@@ -9,12 +9,12 @@
     cursor: pointer;
   }
   .display[data-campaign-theme='lighthouse'] {
+    & .display-cast {
+      animation: none;
+    }
     & .display-dice-stage:popover-open {
-      color: #fbecd0;
-      background:
-        radial-gradient(ellipse at 50% 42%, #09141d22 12%, #101b26b8 92%),
-        var(--desk) center / cover,
-        #192a31;
+      color: #382b1e;
+      background: var(--throw-surface);
     }
     & .display-dice-stage .dice-canvas {
       position: absolute;
@@ -33,7 +33,8 @@
       justify-items: center;
       text-align: center;
       border: 3px double var(--foil);
-      background: #182a31f5;
+      background: #392a1e;
+      color: #fff1cc;
     }
     & .display-dice-stage .dice-plate-who {
       font-size: clamp(1rem, 2.6vmin, 2.2rem);
@@ -73,6 +74,16 @@
     & .display-battle {
       gap: 1vmin;
       padding: 1vmin 1vmin 1.5vmin;
+    }
+    & .board--flat .token.has-miniature :is(.token-ring, .token-plate--room) {
+      display: none;
+    }
+    & .board--flat .token.has-miniature .token-figure {
+      top: auto;
+      bottom: calc(var(--cell) * 0.42);
+    }
+    & .board--flat .token.has-miniature .miniature {
+      --mini-h: calc(var(--cell) * 0.96);
     }
     & .initiative-band,
     & .display-place-card,

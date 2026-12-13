@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { RulesEntryResponse, RulesIndexResponse, SrdGlossaryTag } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useEffect, useRef, useState } from 'react';
@@ -6,6 +7,16 @@ import { Field } from '../session/account-forms.tsx';
 import { useScrollEdges } from '../visual/scroll-edges.ts';
 import { useReference, useRulesApi } from './reference-data.ts';
 import { SrdBlocks } from './srd-blocks.tsx';
+import type { GlyphName } from '../visual/ui-kit-names.ts';
+
+const TAG_GLYPHS: Readonly<Record<SrdGlossaryTag, GlyphName>> = {
+  Action: 'melee',
+  'Area of Effect': 'target',
+  Attitude: 'talk',
+  Condition: 'wounded',
+  Hazard: 'warning',
+};
+const ruleGlyph = (tag: SrdGlossaryTag | null): GlyphName => (tag ? TAG_GLYPHS[tag] : 'study');
 
 const TAGS: readonly { readonly tag: SrdGlossaryTag | null; readonly label: string }[] = [
   { tag: null, label: 'All' },
@@ -81,6 +92,7 @@ export function RulesGlossary({ index }: { readonly index: RulesIndexResponse })
                 setTag(entry.tag);
               }}
             >
+              <PlayerActionGlyph name={ruleGlyph(entry.tag)} />
               {t(entry.label)}
             </button>
           ))}
@@ -100,6 +112,7 @@ export function RulesGlossary({ index }: { readonly index: RulesIndexResponse })
                   setChosen(entry.entryId);
                 }}
               >
+                <PlayerActionGlyph name={ruleGlyph(entry.tag)} />
                 <span className="directory-name" lang={index.language}>
                   {entry.name}
                 </span>
@@ -175,6 +188,7 @@ function GlossaryEntry({
       data-more-after={edges.after || undefined}
     >
       <button type="button" className="rules-back" onClick={onBack}>
+        <PlayerActionGlyph name="chevron-left" />
         {t('All rules')}
       </button>
       {resource.status !== 'ready' ? (
@@ -211,6 +225,7 @@ function GlossaryEntry({
                         onEntry(id);
                       }}
                     >
+                      <PlayerActionGlyph name="link" />
                       {names.get(id) ?? id}
                     </button>
                   </li>

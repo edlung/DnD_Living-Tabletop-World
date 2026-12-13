@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { InventoryItem, MerchantOfferResponse } from '@ltw/contracts';
 import { StatusPanel, useLanguage, useT } from '@ltw/ui';
 import { useCallback, useId } from 'react';
@@ -98,6 +99,7 @@ export function ShopPanel({
                     trade('BuyItem', item.itemId);
                   }}
                 >
+                  <PlayerActionGlyph name="trade" />
                   {t('Buy')}
                 </button>
               </li>
@@ -129,6 +131,7 @@ export function ShopPanel({
                   trade('SellItem', item.itemId);
                 }}
               >
+                <PlayerActionGlyph name="give" />
                 {t('Sell')}
               </button>
             </li>

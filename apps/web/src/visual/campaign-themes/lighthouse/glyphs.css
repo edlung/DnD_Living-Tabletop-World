@@ -1,0 +1,50 @@
+/* The ink is currentColor on parchment, cloth and selected tabs. */
+@media screen {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'],
+  .display[data-campaign-theme='lighthouse'],
+  .sign-in:has([data-seat-edition='lighthouse']) {
+    --glyph-chapter: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/chapter.png');
+    --glyph-journal: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/journal.png');
+    --glyph-chronicle: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/chronicle.png');
+    --glyph-map: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/map.png');
+    --glyph-party: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/party.png');
+    --glyph-character: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/character.png');
+    --glyph-encounter: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/encounter.png');
+    --glyph-roll: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/roll.png');
+    --glyph-talk: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/talk.png');
+    --glyph-bookmark: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/bookmark.png');
+    --glyph-dawn: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/dawn.png');
+    --glyph-study: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/study.png');
+    --glyph-cast: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/cast.png');
+    --glyph-look: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/look.png');
+    --glyph-add-character: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/add-character.png');
+    --glyph-history: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/history.png');
+    --glyph-settings: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/settings.png');
+    --glyph-more: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/more.png');
+    --glyph-live: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/live.png');
+    --glyph-place: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/place.png');
+    --glyph-flat: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/flat.png');
+    --glyph-tilt: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/tilt.png');
+    --glyph-speed: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/speed.png');
+    --glyph-search-area: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/search-area.png');
+    --glyph-zoom-in: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/zoom-in.png');
+    --glyph-zoom-out: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/zoom-out.png');
+    --glyph-target: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/target.png');
+    --glyph-inspect: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/inspect.png');
+    --glyph-hit-points: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/hit-points.png');
+    --glyph-armor-class: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/armor-class.png');
+    --glyph-initiative: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/initiative.png');
+    --glyph-trade: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/trade.png');
+    --glyph-give: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/give.png');
+    --glyph-use-item: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/use-item.png');
+    --glyph-help: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/help.png');
+    --glyph-melee: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/melee.png');
+    --glyph-ranged: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/ranged.png');
+    --glyph-move: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/move.png');
+    --glyph-end-turn: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/end-turn.png');
+    --glyph-confirm: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/confirm.png');
+    --glyph-close: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/close.png');
+    --glyph-chevron-left: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/chevron-left.png');
+    --glyph-chevron-right: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/chevron-right.png');
+  }
+}

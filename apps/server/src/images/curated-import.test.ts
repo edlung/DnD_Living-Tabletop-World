@@ -91,7 +91,12 @@ describe('the curated set', { timeout: SLOW_MS }, () => {
     const figure = await generator.generate(
       brief('creature-589f6668', { variant: 'derived', label: 'figure', purpose: 'figure' }),
     );
-    expect(figure.bytes).toEqual(set.bytesOf('goblin-raider--figure.webp'));
+    expect(figure.bytes).toEqual(set.bytesOf('goblin-raider-2--figure.webp'));
+    const first = await generator.generate(
+      brief('creature-10fb59d4', { variant: 'derived', label: 'figure', purpose: 'figure' }),
+    );
+    expect(first.bytes).toEqual(set.bytesOf('goblin-raider--figure.webp'));
+    expect(first.bytes).not.toEqual(figure.bytes);
     const map = await generator.generate(
       brief('old-trade-road', { variant: 'derived', label: 'map', purpose: 'battle-map' }),
     );

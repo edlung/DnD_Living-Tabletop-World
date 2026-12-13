@@ -2,7 +2,7 @@ import { WEAPON_IDS, type ReactionAttackOption, type WeaponId } from '@ltw/contr
 import { readableLabel, useT, type Translate } from '@ltw/ui';
 import { useId } from 'react';
 
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { ignoreReaction, opportunityAttack } from './combat-bindings.ts';
 import { weaponWords } from './combat-art.ts';
 import { useCombatantLabels } from './labels.ts';
@@ -96,6 +96,7 @@ export function OpportunityPrompt({
                 });
               }}
             >
+              <PlayerActionGlyph name="cancel" />
               {t('Let it go')}
             </button>
           </div>

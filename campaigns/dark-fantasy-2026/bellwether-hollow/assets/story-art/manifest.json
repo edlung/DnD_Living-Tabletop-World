@@ -1,0 +1,435 @@
+{
+  "title": "Долина без последнего звона",
+  "sheets": {
+    "story-bellwether-hollow-1": {
+      "originalSha256": "8e9aec52ddafcec2721accce0d1ef4bb4dcfb70779920f509bdea04fc62613a3",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Долина без последнего звона. Сырая долина пастбищ, грушевых садов и низких звонниц. За холмами есть обычные дороги; на юге речка уходит в необитаемую каменную теснину. Вечерние колокола охраняют узнавание соседей. Старый… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Площадь Вересова Колодца · После шестого удара над площадью Вересова Колодца стоит такая тишина, что слышно, как капает с… | Место за хлебным столом | Голос с пустого крыльца | Куда идти вместе\nRow 2, from left to right: Wide view. Сад перевязанных ветвей · Сад перевязанных ветвей старше любого дома в Лощине. Груши здесь так стары, что тяжёлые ветви не… | Наблюдатели на верхней дорожке | Кому отвечает пустой плащ | Последний удар над ручьём\nRow 3, from left to right: Wide view. Мельница Стоячей Воды · Мельница Стоячей Воды молчит уже много лет: её колесо до половины ушло в чёрный пруд, и на лопастях… | Опыт, которому можно возразить | Чашка на чужом рабочем столе | Что именно мы обещаем поймать\nRow 4, from left to right: Wide view. Брод Зеркальной Гальки · Брод Зеркальной Гальки получил имя за плоские светлые камни на дне: в тихую погоду они отражают… | Игра, которую не надо выигрывать | Берег, на котором можно остановиться | Пустая миска для незваного\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-bellwether-hollow-5": {
+      "originalSha256": "395de697d36f3ef014059e2af3b765d873438af671d26b67e812ca660ef0bcbf",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Долина без последнего звона. Сырая долина пастбищ, грушевых садов и низких звонниц. За холмами есть обычные дороги; на юге речка уходит в необитаемую каменную теснину. Вечерние колокола охраняют узнавание соседей. Старый… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Площадь Вересова Колодца · Сумерки над Вересовым Колодцем наступают быстро: туман с пастбищ поднимается к окнам, и площадь за… | Три дела до темноты | Просьба, которую никто не произносил | Оставить свет за собой\nRow 2, from left to right: Wide view. Тёплый медный выработок · Тёплый медный выработок — неглубокая чаша в склоне холма, откуда Лощина когда-то брала медь на все… | Цена, которую можно назвать заранее | Проверка без охотника | Кто вернётся последним\nRow 3, from left to right: Wide view. Звонница Последнего Воздуха · Звонница Последнего Воздуха стоит на невысоком гребне за пастбищем, открытая всем ветрам: четыре… | Дорога для последнего возвращающегося | То, чего Гость не знает | Проверка слова нет\nRow 4, from left to right: Wide view. Звонница Последнего Воздуха · Вечер приходит на гребень вместе с туманом: долина внизу тонет в нём по самые крыши, и над белым… | До удара | Куда уйдёт выпущенное эхо | Утро, которое нужно прожить\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "evening-without-name",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "e5a87995f07ec114665ae924574fe6586866340c9f072effb546cf30166b9bb5",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "evening-without-name",
+      "page": "evening-without-name-scene-1",
+      "file": "01-01.webp",
+      "sha256": "df0a8f30f7265d854e9ac945396712ab96f7a5f685ed9b42907b85b899252eda",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "evening-without-name",
+      "page": "evening-without-name-scene-2",
+      "file": "01-02.webp",
+      "sha256": "baeb8da3bc4e70b69781aaedf851da3383bec2641c0a476bfca9343b472145aa",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "evening-without-name",
+      "page": "evening-without-name-scene-3",
+      "file": "01-03.webp",
+      "sha256": "9fa0673115d9ced3f4a7dce5dd34be647259c30565a8284497041bd9f1b16c13",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "shadow-in-the-orchard",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "712b79958fc44500464650608c807499bef0e7706de80113581fc733167e0aa6",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shadow-in-the-orchard",
+      "page": "shadow-in-the-orchard-scene-1",
+      "file": "02-01.webp",
+      "sha256": "25f13e074ebfd08adc55d945933a3c7f3d6dedc5cc88932d86f6f466d395bb70",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shadow-in-the-orchard",
+      "page": "shadow-in-the-orchard-scene-2",
+      "file": "02-02.webp",
+      "sha256": "6010c5f5d0010322c9fbcceee24fbebc947f858ea30eee62441f9b3b0f7d28b7",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "shadow-in-the-orchard",
+      "page": "shadow-in-the-orchard-scene-3",
+      "file": "02-03.webp",
+      "sha256": "9f6629d6a371a6d6c038da6dbe6c992e09bdb2da19e1b2233b1eb6f69af8dc34",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "mill-of-unspoken-echoes",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "e0df9bbeca0dc2e4f5d95a0d35c4d21dbbf427f6aeedcbcb417b02d1a204babb",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "mill-of-unspoken-echoes",
+      "page": "mill-of-unspoken-echoes-scene-1",
+      "file": "03-01.webp",
+      "sha256": "a9dee85e800e8733b833a9a5a868a4081ffc74efc4257e1e55e0bb746d95692e",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "mill-of-unspoken-echoes",
+      "page": "mill-of-unspoken-echoes-scene-2",
+      "file": "03-02.webp",
+      "sha256": "08420dc274d04acc803784559e63a1b45769d75f9ccc2981df7d363a3e2fa154",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "mill-of-unspoken-echoes",
+      "page": "mill-of-unspoken-echoes-scene-3",
+      "file": "03-03.webp",
+      "sha256": "2768c904e2d6483339c0b9be565198fa79eada7c82342f612a75dfceb0ee4ba4",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "game-at-the-water",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "4cc9ac3c7047a2e4287833a25e5bac13c686138cc736d5a9b2f91599d3426bd9",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 7,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "game-at-the-water",
+      "page": "game-at-the-water-scene-1",
+      "file": "04-01.webp",
+      "sha256": "3fcfaf30bf7c0725b84c41cb89f20d21ef824bb9a703d7430e91366ecd5fc0e0",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 391,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "game-at-the-water",
+      "page": "game-at-the-water-scene-2",
+      "file": "04-02.webp",
+      "sha256": "5841496fa539cb775baada7d899bf5f443f36ec76d3059ae4d5b73959c0c3ee3",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 775,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "game-at-the-water",
+      "page": "game-at-the-water-scene-3",
+      "file": "04-03.webp",
+      "sha256": "ed9ae30b737a26d5b3092174d4984ef95f2b28b00c655096a5eb734997ef10b8",
+      "sheet": "story-bellwether-hollow-1",
+      "rect": {
+        "left": 1159,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "night-of-borrowed-voices",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "dacda0a38210fc43d5479f19ee222df19f46b8977e77d8189febcc5757328f39",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-borrowed-voices",
+      "page": "night-of-borrowed-voices-scene-1",
+      "file": "05-01.webp",
+      "sha256": "7d9d12d7aaeeadf83dac6a7a8c64d4e1132ff996e0a93d3cb410a5e73518416b",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-borrowed-voices",
+      "page": "night-of-borrowed-voices-scene-2",
+      "file": "05-02.webp",
+      "sha256": "4d493686a845723eb249ca4e5009a6f0f7a068b59fbd2662ffe24c0e604b38bf",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-borrowed-voices",
+      "page": "night-of-borrowed-voices-scene-3",
+      "file": "05-03.webp",
+      "sha256": "aec2c7593d14b90576480633be15cbd8eedd35dcb2ba3928166f618c24510bd2",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-trails-of-one-lure",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "b0680fbca059fcb223e428e4c649ac58f124c00369ce20feb32f6f8e2d476771",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-trails-of-one-lure",
+      "page": "three-trails-of-one-lure-scene-1",
+      "file": "06-01.webp",
+      "sha256": "165e79ecb7d9a396ae7b2d308b6b8293e24cc2266f70912337974de294aa551b",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-trails-of-one-lure",
+      "page": "three-trails-of-one-lure-scene-2",
+      "file": "06-02.webp",
+      "sha256": "cf4747a8bd4d340318ea5e8e606acbdc1f52552dcd723bd186d7f3df8f25d42b",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-trails-of-one-lure",
+      "page": "three-trails-of-one-lure-scene-3",
+      "file": "06-03.webp",
+      "sha256": "43e5fa94830714ea52b7e71595ddd62fbdcdf0df2b1b5d84e30a906b0dac1e35",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "where-shadow-arrives-first",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "cbee150822168a054330ea6606dc7554bb3e93f48a7fd191bb1a6c5ff7b4d6a0",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "where-shadow-arrives-first",
+      "page": "where-shadow-arrives-first-scene-1",
+      "file": "07-01.webp",
+      "sha256": "1222e2847d6bc01225aedff15740e667986676ae6aec60db18c4e74e70dc22a0",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "where-shadow-arrives-first",
+      "page": "where-shadow-arrives-first-scene-2",
+      "file": "07-02.webp",
+      "sha256": "470fb96ae6c91964241fbfd019e24ddc14cd79b4984cf2068c4f8d97f6675411",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "where-shadow-arrives-first",
+      "page": "where-shadow-arrives-first-scene-3",
+      "file": "07-03.webp",
+      "sha256": "b7080b4cb298eb98ecd293ac0290d661e251409bccbc24a30645c4b301378c98",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-chime-first-morning",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "b3bbcd85e6e34a61e0beddebc05acd5fe627400b63789390bb9820b46230e7f6",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-chime-first-morning",
+      "page": "last-chime-first-morning-scene-1",
+      "file": "08-01.webp",
+      "sha256": "3a882a039eae742038361896c351d7bcbd5d09e83f70fbd5c8652e1f67a74dcb",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-chime-first-morning",
+      "page": "last-chime-first-morning-scene-2",
+      "file": "08-02.webp",
+      "sha256": "e7d14d9f772324dbca95e6387d7216b1dee2e71b666010db3449e74446f23b6e",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-chime-first-morning",
+      "page": "last-chime-first-morning-scene-3",
+      "file": "08-03.webp",
+      "sha256": "ae65a3214a692070b10a78119df42e77507b849cd8f32af5fe6ae008771ffe80",
+      "sheet": "story-bellwether-hollow-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -12,7 +12,9 @@ import { expect, type Locator, type Page } from '@playwright/test';
  * laptop too.
  */
 export const dockButton = (page: Page, name: string): Locator =>
-  page.locator('nav.dock').getByRole('button', { name, exact: true, includeHidden: true });
+  page
+    .getByRole('button', { name, exact: true, includeHidden: true })
+    .and(page.locator('nav.dock button, #dock-more-list button'));
 
 /** The dock's More, where items that do not fit wait. */
 export const dockMore = (page: Page): Locator => page.locator('#dock-more');
@@ -36,6 +38,12 @@ export async function revealDockButton(page: Page, name: string): Promise<Locato
   await dockSettled(page);
   const button = dockButton(page, name);
   await expect(button).toBeAttached();
+  if (!(await button.isVisible())) {
+    const field = page.locator(
+      '.world-main[data-volume="battle"] .field-panels[aria-expanded="false"]',
+    );
+    if (await field.isVisible()) await field.click();
+  }
   if (!(await button.isVisible())) {
     const more = dockMore(page);
     if ((await more.getAttribute('aria-expanded')) !== 'true') await more.click();

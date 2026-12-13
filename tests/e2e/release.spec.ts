@@ -17,8 +17,7 @@ import {
  * Bells of Hollowmere from the hub and invites three players, who join with logins of their own.
  * - At the table: a TV pairs by its code and shows the scene; the session starts at the table; a
  *   player's roll reaches the DM; the TV follows; the session ends and the players wait for the next.
- * - Online: the session starts online; every player has the table's screen and follows the DM's
- *   title card; what one player says in chat the others and the DM read.
+ * A second table checks the privacy of a pause between the player and the DM.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -75,10 +74,10 @@ async function table(browser: Browser, index: number, prefix: string) {
   return { dm, players };
 }
 
-async function startSession(dm: Page, where: 'At the table' | 'Online'): Promise<void> {
+async function startSession(dm: Page): Promise<void> {
   await openSheet(dm, 'Session');
   const sheet = dm.locator('#sheet-session');
-  await sheet.getByRole('radio', { name: where, exact: true }).check();
+  await expect(sheet.getByRole('radio', { name: 'Online', exact: true })).toHaveCount(0);
   await sheet.getByRole('button', { name: 'Start the session', exact: true }).click();
   await expect(sheet.getByRole('button', { name: 'Pause the game', exact: true })).toBeVisible();
 }
@@ -106,7 +105,7 @@ test('at the table: the DM, the TV and three players play a session', async ({ b
   await dm.keyboard.press('Escape');
 
   // The session starts at the table: every player's waiting banner goes.
-  await startSession(dm, 'At the table');
+  await startSession(dm);
   for (const player of players) {
     await expect(player.getByText('The session has not started yet.')).toBeHidden();
   }
@@ -118,8 +117,8 @@ test('at the table: the DM, the TV and three players play a session', async ({ b
   const dice = first.locator('#sheet-dice');
   await dice.getByRole('button', { name: 'Add a d20', exact: true }).click();
   await dice.getByRole('button', { name: 'Roll', exact: true }).click();
-  await openSheet(dm, 'Chat');
-  await expect(dm.locator('#sheet-chat .chat-line--roll')).toHaveCount(1);
+  await openSheet(dm, 'Dice');
+  await expect(dm.locator('#sheet-dice .dice-log-entry')).toHaveCount(1);
   await dm.keyboard.press('Escape');
 
   // The session ends: the players wait for the next one; the TV still shows the table.
@@ -133,34 +132,25 @@ test('at the table: the DM, the TV and three players play a session', async ({ b
   await expect(tv.locator('main.display')).toBeVisible();
 });
 
-test('online: every player has the table’s screen and the table’s talk', async ({ browser }) => {
+test('a pause asked from a personal sheet reaches only the DM of the three-player table', async ({
+  browser,
+}) => {
   test.setTimeout(240_000);
-  const { dm, players } = await table(browser, 1, 'online');
-  await startSession(dm, 'Online');
-  for (const player of players) await expect(dockButton(player, 'Table screen')).toBeAttached();
-
-  // The DM's title card reaches every player's table's screen.
-  await openSheet(dm, 'Table screen');
-  const form = dm.locator('#sheet-screen').getByRole('region', { name: 'What the screens show' });
-  await form.getByRole('radio', { name: 'A title card', exact: true }).check();
-  await form.getByLabel('Title', { exact: true }).fill('The Bells Ring');
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  for (const player of players) {
-    await expect(
-      player.locator('#sheet-shared').getByRole('heading', { name: 'The Bells Ring' }),
-    ).toBeVisible();
-  }
+  const { dm, players } = await table(browser, 1, 'private-pause');
+  await startSession(dm);
   await dm.keyboard.press('Escape');
-
-  // One player speaks to the table; the others and the DM read it.
-  const [speaker, ...others] = players;
-  if (!speaker) throw new Error('no player');
-  await openSheet(speaker, 'Chat');
-  const chat = speaker.locator('#sheet-chat');
-  await chat.getByLabel('Message', { exact: true }).fill('The bells are under the mill pond.');
-  await chat.getByLabel('Message', { exact: true }).press('Enter');
-  for (const reader of [dm, ...others]) {
-    await openSheet(reader, 'Chat');
-    await expect(reader.locator('#sheet-chat')).toContainText('The bells are under the mill pond.');
+  const [asker, ...others] = players;
+  if (!asker) throw new Error('no player');
+  await asker.getByRole('button', { name: 'Ask for a pause', exact: true }).click();
+  await expect(dm.locator('.pause-card')).toContainText(PARTY[0] + ' asks for a pause');
+  for (const other of others) {
+    await expect(other.getByRole('button', { name: 'Ask for a pause', exact: true })).toBeVisible();
+    await expect(
+      other.locator('.pause-card, .pause-asked, #sheet-shared, #sheet-chat'),
+    ).toHaveCount(0);
   }
+  await dm.locator('.pause-card').getByRole('button', { name: 'Not now', exact: true }).click();
+  await expect(asker.locator('.pause-asked')).toContainText(
+    'The DM has seen that you asked for a pause.',
+  );
 });

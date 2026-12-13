@@ -3,7 +3,7 @@ import { useT } from '@ltw/ui';
 import { useState } from 'react';
 
 import { Field } from '../session/account-forms.tsx';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { kindGlyph } from '../visual/glyph-map.ts';
 import { distinctNames } from './entity-words.ts';
 
@@ -61,6 +61,7 @@ export function JournalKnown({
                 setKind(null);
               }}
             >
+              <PlayerActionGlyph name="journal" />
               {t('All')} <span className="journal-count">{directory.length}</span>
             </button>
             {kinds.map((one) => (
@@ -72,6 +73,7 @@ export function JournalKnown({
                   setKind(one);
                 }}
               >
+                <PlayerActionGlyph name={kindGlyph(one)} />
                 {t(one)}{' '}
                 <span className="journal-count">
                   {directory.filter((entity) => entity.kind === one).length}

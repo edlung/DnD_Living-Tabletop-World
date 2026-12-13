@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "67c598d5de2e5e5d88cbe69b19958efaab71aff71acf59a9d789ede1191027c4"
+   "digest": "283c56a9a817d59e2cd6a2befc0f1136db7fd9aafcc45bdfa035ae361e77d010"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "9ed930d17f766434b72fb8ac49f33c6f33a0dd97517e3df35f88d5f6b08bfe46"
+   "digest": "878bf5c4f1a1848bd88a0ddae6fad119d017d1c99d93f7f921cf3ab5c3e13a3c"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "a8e49b5c77595b007b8171e4b34740bfb8cbde3cf6135d8a7693831372672041"
+   "digest": "53362cff30f5c4fa3cb8d44d20c70a0624050963736eb55f5ef52d26e9509771"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "99332a87b7af3d506ae90ec0efa7ff145c799d31295d2200d1b95b04c666df08"
+   "digest": "8f6ad607e0ed5c326064bf961ba6334123a5a1ae19785cc5aa10d06fe37dbf32"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "0fe7d3c4f0a829a3b2623569b48d8dbbc5eeade3f75d1f002182cdc5da14df4a"
+   "digest": "3afeb811822386edec0ceb2f42467af36a82d19ca23cb655da14cf3b11110105"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "94c42404d32e753c1a781304ad8d263576cb695ae5bc9263e76165bf104338f9"
+  "sha256": "f3f880ab8753510b656c18e74072a7019dd726601d0e7146d8b8f4ba6351dcee",
+  "illustrations": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -832,258 +833,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-5cfb95ba9d.webp",
-   "sha256": "cd9121debc9c5b439d5553f02b95b573ef8f780db4c5b14e1b176f93f4cc6521",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Садовая складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2"
-    ],
-    "4-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3"
-    ],
-    "5-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3"
-    ],
-    "6-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3",
-     "orchard-folds-foe-4"
-    ],
-    "7-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3",
-     "orchard-folds-foe-4",
-     "orchard-folds-foe-5"
-    ]
-   },
-   "file": "foe-5cfb95ba9d.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-5cfb95ba9d.webp",
-   "sha256": "cd9121debc9c5b439d5553f02b95b573ef8f780db4c5b14e1b176f93f4cc6521",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Садовая складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2"
-    ],
-    "4-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3"
-    ],
-    "5-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3"
-    ],
-    "6-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3",
-     "orchard-folds-foe-4"
-    ],
-    "7-players": [
-     "orchard-folds-foe-1",
-     "orchard-folds-foe-2",
-     "orchard-folds-foe-3",
-     "orchard-folds-foe-4",
-     "orchard-folds-foe-5"
-    ]
-   },
-   "file": "foe-5cfb95ba9d--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-5cfb95ba9d.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-05c932be83.webp",
-   "sha256": "a9d8a4c1e162a2bbb0947be9858c7aba356cbf17f6afad38e535a032f0d6d117",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Мельничная складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2"
-    ],
-    "4-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3"
-    ],
-    "5-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3"
-    ],
-    "6-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3",
-     "mill-hushers-foe-4"
-    ],
-    "7-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3",
-     "mill-hushers-foe-4",
-     "mill-hushers-foe-5"
-    ]
-   },
-   "file": "foe-05c932be83.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-05c932be83.webp",
-   "sha256": "a9d8a4c1e162a2bbb0947be9858c7aba356cbf17f6afad38e535a032f0d6d117",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Мельничная складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2"
-    ],
-    "4-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3"
-    ],
-    "5-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3"
-    ],
-    "6-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3",
-     "mill-hushers-foe-4"
-    ],
-    "7-players": [
-     "mill-hushers-foe-1",
-     "mill-hushers-foe-2",
-     "mill-hushers-foe-3",
-     "mill-hushers-foe-4",
-     "mill-hushers-foe-5"
-    ]
-   },
-   "file": "foe-05c932be83--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-05c932be83.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-f82b47ccb2.webp",
-   "sha256": "66c47107b3fdd9d998927c6b6f51a1a5e027bb63afbd809addf3d3b13bb06e87",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Башенная складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2"
-    ],
-    "4-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3"
-    ],
-    "5-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3"
-    ],
-    "6-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3",
-     "belfry-shards-foe-4"
-    ],
-    "7-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3",
-     "belfry-shards-foe-4",
-     "belfry-shards-foe-5"
-    ]
-   },
-   "file": "foe-f82b47ccb2.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-f82b47ccb2.webp",
-   "sha256": "66c47107b3fdd9d998927c6b6f51a1a5e027bb63afbd809addf3d3b13bb06e87",
-   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Башенная складка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2"
-    ],
-    "4-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3"
-    ],
-    "5-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3"
-    ],
-    "6-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3",
-     "belfry-shards-foe-4"
-    ],
-    "7-players": [
-     "belfry-shards-foe-1",
-     "belfry-shards-foe-2",
-     "belfry-shards-foe-3",
-     "belfry-shards-foe-4",
-     "belfry-shards-foe-5"
-    ]
-   },
-   "file": "foe-f82b47ccb2--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-f82b47ccb2.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/heroes-milena-bridge.webp",
    "sha256": "ba110dbb364445eb55d1cacd91f5e25c35b34382d4b877864ad2faff1361b8f9",
    "originalSha256": "0d4160995814e3ccaeda4b12162f27ef963ebb1c2f6458467741ce08a2351935",
@@ -1660,6 +1409,762 @@
     ],
     "7-players": [
      "last-belfry"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-5cfb95ba9d.webp",
+   "sha256": "cd9121debc9c5b439d5553f02b95b573ef8f780db4c5b14e1b176f93f4cc6521",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Садовая складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "orchard-folds-foe-1"
+    ],
+    "4-players": [
+     "orchard-folds-foe-1"
+    ],
+    "5-players": [
+     "orchard-folds-foe-1"
+    ],
+    "6-players": [
+     "orchard-folds-foe-1"
+    ],
+    "7-players": [
+     "orchard-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-5cfb95ba9d.webp",
+   "sha256": "cd9121debc9c5b439d5553f02b95b573ef8f780db4c5b14e1b176f93f4cc6521",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Садовая складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "orchard-folds-foe-1"
+    ],
+    "4-players": [
+     "orchard-folds-foe-1"
+    ],
+    "5-players": [
+     "orchard-folds-foe-1"
+    ],
+    "6-players": [
+     "orchard-folds-foe-1"
+    ],
+    "7-players": [
+     "orchard-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "194b66d15fa46344788fcce40903065202c729dfd89268948a2571b34ebe3cb3",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 1. Садовая складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "orchard-folds-foe-2"
+    ],
+    "4-players": [
+     "orchard-folds-foe-2"
+    ],
+    "5-players": [
+     "orchard-folds-foe-2"
+    ],
+    "6-players": [
+     "orchard-folds-foe-2"
+    ],
+    "7-players": [
+     "orchard-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "194b66d15fa46344788fcce40903065202c729dfd89268948a2571b34ebe3cb3",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 1. Садовая складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "orchard-folds-foe-2"
+    ],
+    "4-players": [
+     "orchard-folds-foe-2"
+    ],
+    "5-players": [
+     "orchard-folds-foe-2"
+    ],
+    "6-players": [
+     "orchard-folds-foe-2"
+    ],
+    "7-players": [
+     "orchard-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "e7bbce43b6c3b93896cf4c421dd1d5c614b65c3b04c7ff1681340ec2225221fa",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 2. Садовая складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "orchard-folds-foe-3"
+    ],
+    "5-players": [
+     "orchard-folds-foe-3"
+    ],
+    "6-players": [
+     "orchard-folds-foe-3"
+    ],
+    "7-players": [
+     "orchard-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "e7bbce43b6c3b93896cf4c421dd1d5c614b65c3b04c7ff1681340ec2225221fa",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 2. Садовая складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "orchard-folds-foe-3"
+    ],
+    "5-players": [
+     "orchard-folds-foe-3"
+    ],
+    "6-players": [
+     "orchard-folds-foe-3"
+    ],
+    "7-players": [
+     "orchard-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "ed3418339cf0d797fc173435cb02f7a638ef97204f8018acc966b157a704081f",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 3. Садовая складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "orchard-folds-foe-4"
+    ],
+    "7-players": [
+     "orchard-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "ed3418339cf0d797fc173435cb02f7a638ef97204f8018acc966b157a704081f",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 3. Садовая складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "orchard-folds-foe-4"
+    ],
+    "7-players": [
+     "orchard-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "150cee7cc049e18e629a1f807c9ed46580b2acbe79e4c861735e6686bc293cda",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 4. Садовая складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "orchard-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "150cee7cc049e18e629a1f807c9ed46580b2acbe79e4c861735e6686bc293cda",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 4. Садовая складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "orchard-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-05c932be83.webp",
+   "sha256": "a9d8a4c1e162a2bbb0947be9858c7aba356cbf17f6afad38e535a032f0d6d117",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Мельничная складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mill-hushers-foe-1"
+    ],
+    "4-players": [
+     "mill-hushers-foe-1"
+    ],
+    "5-players": [
+     "mill-hushers-foe-1"
+    ],
+    "6-players": [
+     "mill-hushers-foe-1"
+    ],
+    "7-players": [
+     "mill-hushers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-05c932be83.webp",
+   "sha256": "a9d8a4c1e162a2bbb0947be9858c7aba356cbf17f6afad38e535a032f0d6d117",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Мельничная складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mill-hushers-foe-1"
+    ],
+    "4-players": [
+     "mill-hushers-foe-1"
+    ],
+    "5-players": [
+     "mill-hushers-foe-1"
+    ],
+    "6-players": [
+     "mill-hushers-foe-1"
+    ],
+    "7-players": [
+     "mill-hushers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "666cdd9cf4c04faa115afbe7e6ac10704f5c57fdf07d92a6a843ed6e19859ab2",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 5. Мельничная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "mill-hushers-foe-2"
+    ],
+    "4-players": [
+     "mill-hushers-foe-2"
+    ],
+    "5-players": [
+     "mill-hushers-foe-2"
+    ],
+    "6-players": [
+     "mill-hushers-foe-2"
+    ],
+    "7-players": [
+     "mill-hushers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "666cdd9cf4c04faa115afbe7e6ac10704f5c57fdf07d92a6a843ed6e19859ab2",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 5. Мельничная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "mill-hushers-foe-2"
+    ],
+    "4-players": [
+     "mill-hushers-foe-2"
+    ],
+    "5-players": [
+     "mill-hushers-foe-2"
+    ],
+    "6-players": [
+     "mill-hushers-foe-2"
+    ],
+    "7-players": [
+     "mill-hushers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "4bf4a2ead6c2728e7eeee7496e59be3aad7ff1c5dd0683891768b1eabc949c4f",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 6. Мельничная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "mill-hushers-foe-3"
+    ],
+    "5-players": [
+     "mill-hushers-foe-3"
+    ],
+    "6-players": [
+     "mill-hushers-foe-3"
+    ],
+    "7-players": [
+     "mill-hushers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "4bf4a2ead6c2728e7eeee7496e59be3aad7ff1c5dd0683891768b1eabc949c4f",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 6. Мельничная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "mill-hushers-foe-3"
+    ],
+    "5-players": [
+     "mill-hushers-foe-3"
+    ],
+    "6-players": [
+     "mill-hushers-foe-3"
+    ],
+    "7-players": [
+     "mill-hushers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "3d61be3d4f8d3ff28b14a4b5fef30ae5035106bafbae6923931314ab1bd4fa65",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 7. Мельничная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "mill-hushers-foe-4"
+    ],
+    "7-players": [
+     "mill-hushers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "3d61be3d4f8d3ff28b14a4b5fef30ae5035106bafbae6923931314ab1bd4fa65",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 7. Мельничная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "mill-hushers-foe-4"
+    ],
+    "7-players": [
+     "mill-hushers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "bfd430557270b386a600c457524824a46fb6517d6182724ab36b0242d2cca977",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 8. Мельничная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "mill-hushers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "bfd430557270b386a600c457524824a46fb6517d6182724ab36b0242d2cca977",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 8. Мельничная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "mill-hushers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-f82b47ccb2.webp",
+   "sha256": "66c47107b3fdd9d998927c6b6f51a1a5e027bb63afbd809addf3d3b13bb06e87",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Башенная складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "belfry-shards-foe-1"
+    ],
+    "4-players": [
+     "belfry-shards-foe-1"
+    ],
+    "5-players": [
+     "belfry-shards-foe-1"
+    ],
+    "6-players": [
+     "belfry-shards-foe-1"
+    ],
+    "7-players": [
+     "belfry-shards-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/table/foes-foe-f82b47ccb2.webp",
+   "sha256": "66c47107b3fdd9d998927c6b6f51a1a5e027bb63afbd809addf3d3b13bb06e87",
+   "originalSha256": "a5fefef2db679a28fda7224dd6e6f8ccd0b9d3b1644deffb81b5d3a125b55625",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Башенная складка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "belfry-shards-foe-1"
+    ],
+    "4-players": [
+     "belfry-shards-foe-1"
+    ],
+    "5-players": [
+     "belfry-shards-foe-1"
+    ],
+    "6-players": [
+     "belfry-shards-foe-1"
+    ],
+    "7-players": [
+     "belfry-shards-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "c5b1db22741d14c97549696aa1df2c4de44ca7b1cb33553a4f3b2c346c1929d8",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 9. Башенная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "belfry-shards-foe-2"
+    ],
+    "4-players": [
+     "belfry-shards-foe-2"
+    ],
+    "5-players": [
+     "belfry-shards-foe-2"
+    ],
+    "6-players": [
+     "belfry-shards-foe-2"
+    ],
+    "7-players": [
+     "belfry-shards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "c5b1db22741d14c97549696aa1df2c4de44ca7b1cb33553a4f3b2c346c1929d8",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 9. Башенная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "belfry-shards-foe-2"
+    ],
+    "4-players": [
+     "belfry-shards-foe-2"
+    ],
+    "5-players": [
+     "belfry-shards-foe-2"
+    ],
+    "6-players": [
+     "belfry-shards-foe-2"
+    ],
+    "7-players": [
+     "belfry-shards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "85bb212ce8b1972fbad21474c14936064b54891fd0c3bd6b14404c523a0e1923",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 10. Башенная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "belfry-shards-foe-3"
+    ],
+    "5-players": [
+     "belfry-shards-foe-3"
+    ],
+    "6-players": [
+     "belfry-shards-foe-3"
+    ],
+    "7-players": [
+     "belfry-shards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "85bb212ce8b1972fbad21474c14936064b54891fd0c3bd6b14404c523a0e1923",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 10. Башенная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "belfry-shards-foe-3"
+    ],
+    "5-players": [
+     "belfry-shards-foe-3"
+    ],
+    "6-players": [
+     "belfry-shards-foe-3"
+    ],
+    "7-players": [
+     "belfry-shards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "724e2acdcf6b9e3b46c3e17273d87b73ff7da0ede80a43f9baa1e7ddf7782ea3",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 11. Башенная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "belfry-shards-foe-4"
+    ],
+    "7-players": [
+     "belfry-shards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "724e2acdcf6b9e3b46c3e17273d87b73ff7da0ede80a43f9baa1e7ddf7782ea3",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 11. Башенная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "belfry-shards-foe-4"
+    ],
+    "7-players": [
+     "belfry-shards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "17b2c4e49aae55c82270161c83ec70f16e1684c18e15485a8f0fac913daf39c0",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 12. Башенная складка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "belfry-shards-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/bellwether-hollow/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "17b2c4e49aae55c82270161c83ec70f16e1684c18e15485a8f0fac913daf39c0",
+   "originalSha256": "20bc202c9f95ddedb1c56381120eb68d50bcbba761873c2e7fe18963ef9013ea",
+   "generated": "2026-12-12",
+   "prompt": "Sheet bellwether-hollow, cell 12. Башенная складка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "belfry-shards-foe-5"
     ]
    }
   },

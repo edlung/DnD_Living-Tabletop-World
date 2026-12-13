@@ -1,0 +1,73 @@
+@media screen {
+  [data-campaign-theme='lighthouse'] .dice-panel button.dice-illustrated-select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    inline-size: 100%;
+    min-block-size: 44px;
+    padding: 6px 10px;
+    background: #95734112;
+    border: 0;
+    border-radius: 0;
+    color: var(--press-ink);
+    box-shadow: none;
+    font: 600 1rem/1.25 var(--font-display);
+    overflow-wrap: anywhere;
+  }
+  [data-campaign-theme='lighthouse']
+    .dice-panel
+    button.dice-illustrated-select:is(:hover, :focus, [aria-expanded='true']) {
+    outline: 0;
+    background: #dfd5b0;
+  }
+  .dice-illustrated-select > .glyph:last-child {
+    margin-inline-start: auto;
+    inline-size: 14px;
+    block-size: 14px;
+  }
+  .dice-illustrated-options {
+    position: fixed;
+    inset: auto;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0 0 4px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 0;
+    box-shadow: 0 6px 16px #352b2160;
+    background: #f4ebd6;
+    color: #302d25;
+  }
+  .dice-option-heading {
+    padding: 8px 10px 4px;
+    color: #675231;
+    font: 650 0.9rem/1.2 var(--font-display);
+  }
+  .dice-illustrated-options [role='option'] {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-block-size: 44px;
+    padding: 4px 10px;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+  .dice-illustrated-options [role='option'][aria-selected='true'] {
+    font-weight: 700;
+  }
+  .dice-illustrated-options [role='option']:is([data-active], :hover) {
+    background: #e4d8b9;
+    color: #382e20;
+  }
+  :is(.dice-illustrated-select, .dice-illustrated-options) :is(.glyph, .skill-engraving) {
+    color: #675231;
+  }
+  .dice-audience :is(.dice-illustrated-select, .dice-illustrated-options) .medallion {
+    --m: 32px;
+  }
+  .dice-audience :is(.dice-illustrated-select, [role='option']) > .glyph:first-child {
+    inline-size: 24px;
+    block-size: 24px;
+    margin-inline: 4px;
+  }
+}

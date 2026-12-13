@@ -1,5 +1,6 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { useT } from '@ltw/ui';
-import { Fragment, useId, useLayoutEffect, useRef, useState } from 'react';
+import { useId, useLayoutEffect, useRef, useState } from 'react';
 
 import { IconButton } from '../visual/icon-button.tsx';
 
@@ -25,6 +26,7 @@ export function AboutButton() {
           setOpen(true);
         }}
       >
+        <PlayerActionGlyph name="info" />
         {t('About this game')}
       </button>
       <AboutDialog
@@ -74,32 +76,22 @@ function AboutDialog({ open, onClose }: { readonly open: boolean; readonly onClo
           This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by
           Wizards of the Coast LLC, available at{' '}
           <a href={SRD_URL} target="_blank" rel="noopener noreferrer">
-            <UrlText url={SRD_URL} />
+            {SRD_URL}
           </a>
           . The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International
           License, available at{' '}
           <a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">
-            <UrlText url={LICENSE_URL} />
+            {LICENSE_URL}
           </a>
           .
         </blockquote>
       </section>
       <footer className="guide-footer about-footer">
         <button type="button" className="primary-button" onClick={onClose}>
+          <PlayerActionGlyph name="confirm" />
           {t('Done')}
         </button>
       </footer>
     </dialog>
   );
-}
-
-/** A web address as it reads, free to break after a slash on a narrow screen. */
-function UrlText({ url }: { readonly url: string }) {
-  const parts = url.split(/(?<=\/)(?!\/)/);
-  return parts.map((part, index) => (
-    <Fragment key={part + String(index)}>
-      {part}
-      {index < parts.length - 1 && <wbr />}
-    </Fragment>
-  ));
 }

@@ -16,15 +16,8 @@ import {
 } from './support/sign-in.ts';
 
 /**
- * The close of Part 2 (docs/MEMORY_RITUAL_PLAN.md, Stage 799; ADR 0072 §1–3): a campaign's last
- * evening and what it leaves, with the DM, two players and the table's screen, on the
- * invitation-mode servers — a cheer on every screen, the DM's break, the evening closed with its
- * chapter and a star, the campaign finished with closing words, a keepsake chosen by a player and
- * one by the DM for another, the whole book down to "The end", applause for its last page, and
- * the adventure among those finished in the DM's list. Then what each screen was sent: the
- * party's view, nobody else's wish, none of the DM's secrets, and of a cheer its mark and a name.
- * Chromium on a laptop and WebKit on an iPad, each on a campaign of its own. No trace or
- * screenshot is kept: the pages show links.
+ * Two players, the DM and a paired TV finish a campaign. The personal screens keep their text
+ * size, reflections, keepsakes and book. The TV keeps the public illustration.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -52,8 +45,6 @@ function collectBodies(page: Page): () => Promise<string> {
   });
   return async () => (await Promise.all(bodies)).join('\n');
 }
-
-const cheerRow = (page: Page) => page.getByRole('group', { name: 'Without words', exact: true });
 
 test('a last evening, the campaign’s end and its book, on every screen', async ({ browser }) => {
   test.setTimeout(360_000);
@@ -100,12 +91,9 @@ test('a last evening, the campaign’s end and its book, on every screen', async
   await expect(elowen.locator('nav.dock')).toBeVisible(LIVE);
   await expect(brann.locator('nav.dock')).toBeVisible(LIVE);
 
-  // 1. Small comforts in play. Brann applauds: the TV, the DM and Elowen see whose it is.
+  // Personal controls stay on the player’s device while the table displays the scene.
   await openSheet(brann, 'Dice');
-  await cheerRow(brann).getByRole('button', { name: 'Applause', exact: true }).click();
-  const onScreen = tv.locator('.cheer-layer--display');
-  await expect(onScreen.locator('.cheer-by')).toHaveText(BRANN, LIVE);
-  await expect(onScreen.locator('.cheer')).toHaveCount(0, LIVE);
+  await expect(brann.getByRole('group', { name: 'Without words' })).toHaveCount(0);
   // Elowen reads at the largest text; nobody else's screen changes.
   await openSheet(elowen, 'Dice');
   const dice = elowen.locator('#sheet-dice');
@@ -116,7 +104,7 @@ test('a last evening, the campaign’s end and its book, on every screen', async
   await expect(tv.locator('html')).not.toHaveAttribute('data-text-size');
 
   // The DM's break: the count stands a few seconds short of an hour (the count itself is
-  // `break-timer.test.ts`'s); the TV says "Break", the players wait, and the table comes back.
+  // `break-timer.test.ts`'s); the players wait, the TV holds its scene, and the table comes back.
   const sessionId = await dm.evaluate(async (id) => {
     const lobby = (await (await fetch(`/api/campaigns/${id}/lobby?perspective=DM`)).json()) as {
       session: { sessionId: string } | null;
@@ -150,9 +138,7 @@ test('a last evening, the campaign’s end and its book, on every screen', async
     .selectOption({ label: 'After 60 minutes of play' });
   const ask = dm.getByRole('region', { name: 'Time for a break?', exact: true });
   await ask.getByRole('button', { name: 'Take a break', exact: true }).click(LIVE);
-  await expect(
-    tv.locator('.display-title').getByRole('heading', { level: 1, name: 'Break', exact: true }),
-  ).toBeVisible(LIVE);
+  await expect(tv.locator('.display-scene')).toBeVisible(LIVE);
   for (const player of [elowen, brann]) await expect(player.getByText(PAUSED)).toBeVisible(LIVE);
   await dm
     .getByRole('region', { name: 'Break', exact: true })
@@ -182,7 +168,8 @@ test('a last evening, the campaign’s end and its book, on every screen', async
     .getByLabel('A wish: what do you want next time?', { exact: true })
     .fill(ELOWEN_WISH);
   await starsCard.getByRole('button', { name: 'Keep them', exact: true }).click();
-  await expect(tv.locator('.display-stars')).toContainText(ELOWEN_STAR, LIVE);
+  await expect(starsCard).toContainText(ELOWEN_STAR, LIVE);
+  await expect(tv.locator('.display-stars')).toHaveCount(0);
 
   // 3. The DM finishes the campaign with closing words; every lobby says so.
   const end = sheet.getByRole('region', { name: 'The adventure’s end' });
@@ -240,17 +227,8 @@ test('a last evening, the campaign’s end and its book, on every screen', async
   await expect(book).not.toContainText(ELOWEN_WISH);
   await dialog.getByRole('button', { name: 'Close the Chronicle', exact: true }).click();
 
-  // 6. Applause for the last page: a finished campaign refuses play and still takes a cheer.
-  // (From Chat: at a laptop's size the finished adventure's card lies over the top of an open
-  // sheet, where Dice keeps its row.)
-  await openSheet(brann, 'Chat');
-  await brann
-    .locator('#sheet-chat')
-    .getByRole('group', { name: 'Without words', exact: true })
-    .getByRole('button', { name: 'Love it!', exact: true })
-    .click();
-  await expect(onScreen.locator('.cheer-by')).toHaveText(BRANN, LIVE);
-  await expect(dm.locator('.cheer-layer .cheer-by')).toHaveText(BRANN, LIVE);
+  // The finished campaign can still be read on a personal device.
+  await expect(brann.locator('#sheet-chat')).toHaveCount(0);
 
   // 7. The home between worlds: the adventure among those finished in the DM's list, its heroes
   // and what they keep, the book first.
@@ -262,12 +240,9 @@ test('a last evening, the campaign’s end and its book, on every screen', async
   await expect(finished).toContainText(carried);
   await expect(finished.getByRole('button', { name: /^The book of / })).toBeVisible();
 
-  // What each screen was sent. The TV: the party's view — the chapter, the star, the cheers —
-  // and no wish, none of the DM's secrets. (It asks for nothing of the end: no cast shows it.)
+  // The television’s view excludes the players’ reflections and the DM’s secrets.
   const onTv = await tvReceived();
-  expect(onTv).toContain(FIRST);
-  expect(onTv).toContain(ELOWEN_STAR);
-  expect(onTv).toContain('"mark":"applause"');
+  expect(onTv).not.toContain(ELOWEN_STAR);
   expect(onTv, 'the screen received a wish').not.toContain(ELOWEN_WISH);
   for (const marker of boundary.forbiddenMarkers.PARTY) {
     expect(onTv, `the screen received ${marker}`).not.toContain(marker);
@@ -281,8 +256,4 @@ test('a last evening, the campaign’s end and its book, on every screen', async
   const toBrann = await brannReceived();
   expect(toBrann, 'a player received another’s wish').not.toContain(ELOWEN_WISH);
   expect(toBrann).toContain(KEPT_LINE);
-  // Of a cheer a screen is sent its mark and who gave it, and nothing else.
-  expect(toElowen).toMatch(
-    /"cheers":\[\{"cheerId":"[0-9a-f-]{36}","mark":"applause","by":\{"entityId":"[^"]+","name":"Brann Ironvale"\}\}\]/,
-  );
 });

@@ -1,0 +1,435 @@
+{
+  "title": "Приговор под копирку",
+  "sheets": {
+    "story-false-verdict-1": {
+      "originalSha256": "808d5e54b23f211824f87c698770c35234e93a3f2d5c2782d8c5e523a5b97e17",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Приговор под копирку. Ровель — вымышленный промышленный город трамваев, бумажных пропусков и фотографических мастерских. Герои работают временной артелью проверки старых дел. Листы воина, плута, жреца и волшебника… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Приёмная артели прошений · Восемнадцать часов. По медному козырьку приёмной течёт дождь, и под ним, у самой двери, собирается… | Заказ с узкой рамкой | Чьё признание | Карта происхождения\nRow 2, from left to right: Wide view. Кафе «Льняная чашка» · Кафе Льняная чашка стоит напротив трамвайной остановки, и окна в нём запотевают так быстро, что… | Вопрос без подсказки | Слова до рисунка | То, что закрывает козырёк\nRow 3, from left to right: Wide view. Чертёжная палата · Чертёжная палата встречает тишиной, какая бывает только в читальнях: шуршит калька, поскрипывает… | Легенда на срезанном поле | Возвращённый задаток | Самый удобный виновный\nRow 4, from left to right: Wide view. Дом взаимной помощи · В Доме взаимной помощи пахнет горячим бельём и супом. Внизу, в общей столовой, рабочие с соседних… | Стрелка между голосами | Доброта с условием | Помощь не носит фамилии\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-false-verdict-5": {
+      "originalSha256": "5a6fba18e7496aee6858544b9c3a36669edc9df252d1ef3f1ddd3317fce650ea",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Приговор под копирку. Ровель — вымышленный промышленный город трамваев, бумажных пропусков и фотографических мастерских. Герои работают временной артелью проверки старых дел. Листы воина, плута, жреца и волшебника… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Фотографическая мастерская «Матовая грань» · В витрине Матовой грани выставлены фасады Ровеля: доходные дома, ворота складов, трамвайное депо, и… | Не только подпись на снимке | Бирка важнее эффектности | Холодная реконструкция\nRow 2, from left to right: Wide view. Двор Седьмой линии · Во Дворе Седьмой линии работает только одно крыло. Здесь пахнет мешковиной, машинным маслом и… | Три номера вместо слуха | Ключ не показывает руку | Ответ без развязки\nRow 3, from left to right: Wide view. Приёмная артели прошений · Вечер в приёмной артели прошений. Дождь снова стучит по медному козырьку, в сушилке у печки висят… | Что действительно доедет до стола | Сильное возражение | Чужая свобода, своё требование\nRow 4, from left to right: Wide view. Зал предметного разбора · Зал предметного разбора невелик: высокие узкие окна, по которым ползут капли, часы на голой стене и… | Предмет вместо толпы | Последняя удобная подмена | Кому вернуть чистый лист\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "one-clean-page",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "91ca8b25fa6e71af32f2ddb31c5bba6f8e3fd5150ea9ca9924d6a2cc957449af",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "one-clean-page",
+      "page": "one-clean-page-scene-1",
+      "file": "01-01.webp",
+      "sha256": "91b036a71c1af79294bfa4944f5907a3f42465a64f1201c915b79af53e07e538",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "one-clean-page",
+      "page": "one-clean-page-scene-2",
+      "file": "01-02.webp",
+      "sha256": "c19bd6171a95a86e35b2ec5183b5ac82476aaf861de779cfb1c0c472b67de0e9",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "one-clean-page",
+      "page": "one-clean-page-scene-3",
+      "file": "01-03.webp",
+      "sha256": "0f747b634605a36c82f07f4dec431865f4a3e93e2bb7a8c94795f8a0ea3308d9",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "two-separate-memories",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "0cf205090505eb91504060572f228ed21266f003860ddf1e1dc4cb2bf86d3ad2",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-separate-memories",
+      "page": "two-separate-memories-scene-1",
+      "file": "02-01.webp",
+      "sha256": "467828bf40a0241d5edc5e070374d961a02d953469042e1cee256263fd008700",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-separate-memories",
+      "page": "two-separate-memories-scene-2",
+      "file": "02-02.webp",
+      "sha256": "fd5d970b1b5cc43a9765bdcb398d87c54918d6e01a2dd37b04d2db1ac0c3f528",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-separate-memories",
+      "page": "two-separate-memories-scene-3",
+      "file": "02-03.webp",
+      "sha256": "4b357835d582e5b8a3d380d3cfc21fc8cd238e9b2e55eaca9d3375cf9dca460c",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "unbuilt-window",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "a3fc9f38ecfc2a76a790688e0bbf70047bd7415c791f0b6451094ce3ea170668",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unbuilt-window",
+      "page": "unbuilt-window-scene-1",
+      "file": "03-01.webp",
+      "sha256": "2c0fa7635fe02a22d0b20584f042430a8d728ddb07555ae6fb90a7c0c2756007",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unbuilt-window",
+      "page": "unbuilt-window-scene-2",
+      "file": "03-02.webp",
+      "sha256": "cf904ca1528fa2c265753ca9e7605f691207e10fff9a9ad75cd3a1e4bf1eadce",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unbuilt-window",
+      "page": "unbuilt-window-scene-3",
+      "file": "03-03.webp",
+      "sha256": "9b3913b8d4cf67bf85b78bd4257c5026da3489cae3b0c8a5302038490cb7fc39",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "client-in-the-margin",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "9da4d5b4ea271ca4ec15b7805e1df47cbc51b91d557a56bc82ba68266c75da50",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 7,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "client-in-the-margin",
+      "page": "client-in-the-margin-scene-1",
+      "file": "04-01.webp",
+      "sha256": "55617dbb8fcda51b20e2cad3fbf73a0fed35f07b19b3bb41572718e1c4339733",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 391,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "client-in-the-margin",
+      "page": "client-in-the-margin-scene-2",
+      "file": "04-02.webp",
+      "sha256": "351e21fc8df119a0bf9aff56ee1da160ff2e207a02dbc42f7d7631787c2b6bc9",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 775,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "client-in-the-margin",
+      "page": "client-in-the-margin-scene-3",
+      "file": "04-03.webp",
+      "sha256": "d4fc1f75d3b8b032295c81dfd896296d036d7d18f95bfed5359bacaf3b5c8ac3",
+      "sheet": "story-false-verdict-1",
+      "rect": {
+        "left": 1159,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "wall-before-and-after",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "de80db50a7351fa6efcd7b79a6a05c022a09be54ab0be16fda1cd62487c40fed",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "wall-before-and-after",
+      "page": "wall-before-and-after-scene-1",
+      "file": "05-01.webp",
+      "sha256": "26122f50f720f3ffa7c39eec9c37b0c6c576b03110b945bf16cc0ea0a979b84f",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "wall-before-and-after",
+      "page": "wall-before-and-after-scene-2",
+      "file": "05-02.webp",
+      "sha256": "c9dce35f0f8acb1b66acc50078cca9c7f4bfa9a52d4602dad963ea26a72cbb0e",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "wall-before-and-after",
+      "page": "wall-before-and-after-scene-3",
+      "file": "05-03.webp",
+      "sha256": "1948776940e1d372004eff315fbee711649d83dcae524b0f58a7b8a5e4886a8d",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "different-name-same-form",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "f12224d2f94db86b6bfb1c8d633695c2a84c989b29d60ef581fdb386cfcc6f00",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "different-name-same-form",
+      "page": "different-name-same-form-scene-1",
+      "file": "06-01.webp",
+      "sha256": "694852345feb5f86e8ecd7c684c72064a9ca0278cc1e8ed927f63af64e41b0ae",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "different-name-same-form",
+      "page": "different-name-same-form-scene-2",
+      "file": "06-02.webp",
+      "sha256": "5e50842db81b07b4a8d223e1280bef36731b22bbcf3775420b5705a4ce25ab81",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "different-name-same-form",
+      "page": "different-name-same-form-scene-3",
+      "file": "06-03.webp",
+      "sha256": "31f76c5bda561dbc0391f27b5533b32d78e979afe928c4c3ce1e60563d21fd71",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-claim-to-test",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "f25388ca78c1a99997cc6118843b37b1120a18969fcb7991f2ca4fb26e9fddba",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-claim-to-test",
+      "page": "one-claim-to-test-scene-1",
+      "file": "07-01.webp",
+      "sha256": "d5c66feab1447549c8132a1de9d3a7774188ae0028648cf4a17d32051f3ed388",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-claim-to-test",
+      "page": "one-claim-to-test-scene-2",
+      "file": "07-02.webp",
+      "sha256": "67f27d32aa25ee725ec4e77508f88cacc8fcaabba2fbb0acf2efb9d444e38e0f",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-claim-to-test",
+      "page": "one-claim-to-test-scene-3",
+      "file": "07-03.webp",
+      "sha256": "a159b68dd56af318935d7e2124b5c20f9c0c7340cb6e2765f79d1d76b1d3fec0",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hearing-without-a-confession",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "8a1966f401f3b01478fb1e51cbe823951469ad643d234af86ad83eb825f352ee",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hearing-without-a-confession",
+      "page": "hearing-without-a-confession-scene-1",
+      "file": "08-01.webp",
+      "sha256": "69405c91f21a9d0e64a834b74a6c09b0df7eb8761550046afd3c39f6af52a4b5",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hearing-without-a-confession",
+      "page": "hearing-without-a-confession-scene-2",
+      "file": "08-02.webp",
+      "sha256": "65864b1b84503b818802d82e889da85dbc4aae5654eb03ebcb5ded3aad87f879",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hearing-without-a-confession",
+      "page": "hearing-without-a-confession-scene-3",
+      "file": "08-03.webp",
+      "sha256": "a01188a6cc3b5fa323d6bffd5e6ff1114daebbe8a08424e29b752a4343ff5f88",
+      "sheet": "story-false-verdict-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

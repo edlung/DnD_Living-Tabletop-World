@@ -1,0 +1,139 @@
+/* The binding stays on the table while a leaf turns. A sheet-rise underneath
+   a captured leaf would print the scene behind it into the snapshot. */
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    & .reading-bar .glyph {
+      /* WebKit otherwise switches sampling of these small engraved masks on the first 3D turn. */
+      image-rendering: pixelated;
+    }
+    & .sheet,
+    & .sheet--book .dmb-page {
+      animation: none;
+    }
+    & .world-main[data-volume='book']:has(.sheet:not([hidden])) > .stage {
+      background: var(--family-paper);
+    }
+    & .lighthouse-scene[inert] {
+      visibility: hidden;
+    }
+  }
+}
+
+/* The return face and the edge uncovering it use the same projected width. */
+@property --folio-landed {
+  syntax: '<number>';
+  inherits: false;
+  initial-value: 1;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  :root[data-folio-turn] {
+    /* The menu and the incoming pages keep painting in their normal layers. */
+    view-transition-name: none;
+    --folio-motion: 480ms ease-in-out both;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] [data-turn-face] {
+    background-color: var(--family-paper);
+  }
+  [data-turn-face='verso'] {
+    view-transition-name: folio-verso;
+  }
+  [data-turn-face='recto'] {
+    view-transition-name: folio-recto;
+  }
+  [data-turn-face='leaf'] {
+    view-transition-name: folio-leaf;
+  }
+  :root[data-folio-turn]::view-transition {
+    pointer-events: none;
+  }
+  :root[data-folio-turn]::view-transition-group(*) {
+    animation: none;
+  }
+  :root[data-folio-turn]::view-transition-old(*),
+  :root[data-folio-turn]::view-transition-new(*) {
+    mix-blend-mode: normal;
+    animation: none;
+  }
+  :root[data-folio-turn]::view-transition-group(folio-leaf),
+  :root[data-folio-turn]::view-transition-group(folio-recto),
+  :root[data-folio-turn]::view-transition-group(folio-verso) {
+    /* Perspective can project the edge beyond the top of the page. */
+    overflow: clip;
+    z-index: 1;
+  }
+  :root[data-folio-turn='forward']::view-transition-old(folio-recto),
+  :root[data-folio-turn='back']::view-transition-old(folio-verso),
+  :root[data-folio-turn]::view-transition-old(folio-leaf) {
+    --edge: -90deg;
+    transform-origin: left center;
+    z-index: 2;
+    animation: folio-fold-out var(--folio-motion);
+  }
+  :root[data-folio-turn='forward']::view-transition-old(folio-verso),
+  :root[data-folio-turn='back']::view-transition-old(folio-recto) {
+    --covered: inset(0 100% 0 0);
+    animation: folio-uncover var(--folio-motion);
+  }
+  :root[data-folio-turn='back']::view-transition-old(folio-recto) {
+    --covered: inset(0 0 0 100%);
+  }
+  :root[data-folio-turn] .session-shell[data-campaign-theme='lighthouse'] [data-turn-landing] {
+    transform-origin: right center;
+    transform: rotateY(acos(var(--folio-landed)));
+    animation: folio-land var(--folio-motion);
+  }
+  :root[data-folio-turn]
+    .session-shell[data-campaign-theme='lighthouse']
+    [data-turn-landing='back'] {
+    transform-origin: left center;
+    transform: rotateY(calc(0deg - acos(var(--folio-landed))));
+  }
+  :root[data-folio-turn='back']::view-transition-old(folio-verso),
+  :root[data-folio-turn='back']::view-transition-old(folio-leaf) {
+    --edge: 90deg;
+    transform-origin: right center;
+  }
+  :root[data-folio-turn]::view-transition-old(folio-leaf) {
+    animation-name: folio-single;
+  }
+  @keyframes folio-single {
+    from {
+      transform: perspective(1500px) rotateY(0);
+      filter: brightness(1);
+    }
+    to {
+      transform: perspective(1500px) rotateY(var(--edge));
+      filter: brightness(0.9);
+    }
+  }
+  @keyframes folio-fold-out {
+    0% {
+      transform: perspective(1950px) rotateY(0);
+      filter: brightness(1);
+    }
+    50%,
+    100% {
+      transform: perspective(1950px) rotateY(var(--edge));
+      filter: brightness(0.9);
+    }
+  }
+  @keyframes folio-uncover {
+    0%,
+    50% {
+      clip-path: inset(0);
+    }
+    100% {
+      clip-path: var(--covered);
+    }
+  }
+  @keyframes folio-land {
+    0%,
+    50% {
+      --folio-landed: 0;
+    }
+    100% {
+      --folio-landed: 1;
+    }
+  }
+}

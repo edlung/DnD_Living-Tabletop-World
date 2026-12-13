@@ -1,0 +1,445 @@
+.creation-cast-fields,
+.creation-live-controls {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+}
+.creation-live-controls {
+  margin-block: 12px 20px;
+  border-color: #ae915a;
+}
+.creation-cast-fields .field {
+  margin: 0;
+  max-width: 38rem;
+}
+.creation-cast-fields select {
+  width: 100%;
+}
+.creation-cast-fields legend,
+.creation-live-controls legend {
+  padding-inline: 6px;
+  font-weight: 700;
+}
+.creation-cast-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  min-height: 48px;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.creation-cast-option:has(input:checked) {
+  border-color: #b79c69;
+  box-shadow: inset 3px 0 #b79c69;
+}
+.creation-cast-option input {
+  flex: none;
+  margin: 0;
+  width: 18px;
+  height: 18px;
+}
+.creation-cast-option span {
+  display: grid;
+  gap: 4px;
+}
+.creation-cast-option strong {
+  color: var(--text);
+}
+.creation-cast-option:has(input:checked) strong {
+  color: var(--gold-bright);
+}
+.creation-cast-option:hover {
+  background: var(--glass-raised);
+}
+.creation-cast-option small {
+  font-size: 0.9rem;
+}
+.creation-live-controls button {
+  justify-self: start;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.creation-other-casts {
+  cursor: pointer;
+  padding: 12px 8px;
+  min-height: 44px;
+  color: var(--text);
+}
+.creation-other-casts .glyph {
+  margin-inline: 4px 8px;
+}
+.creation-publisher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  margin: 0 0 12px;
+  background: #1a3939;
+  color: #ffebbd;
+  border: 1px solid #b59b64;
+  border-radius: 6px;
+}
+
+.creation-tv {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  box-sizing: border-box;
+  overflow: auto;
+  padding: clamp(12px, 3vmin, 44px);
+  color: #fff1d1;
+  background: #16292b;
+  background-image: linear-gradient(#0a1c20b8, #07191de8), var(--desk);
+  background-size: cover;
+  background-position: center;
+  font-family: var(--font-display, Georgia, serif);
+  font-variant-numeric: tabular-nums;
+}
+.creation-tv :is(h1, h2, p, dl, dd, ol, ul) {
+  margin: 0;
+}
+.creation-tv h1,
+.creation-tv h2 {
+  line-height: 1.08;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.creation-tv h1 {
+  font-size: clamp(30px, 5vw, 88px);
+  color: #fff0c8;
+}
+.creation-tv h2 {
+  font-size: clamp(26px, 3.6vw, 64px);
+  color: #29372e;
+}
+.tv-creation-by {
+  font-size: clamp(18px, 2vw, 37px);
+  color: #f2d497;
+  overflow-wrap: anywhere;
+}
+.tv-throw {
+  display: grid;
+  grid-template-rows: auto minmax(140px, 1fr) auto;
+  gap: clamp(8px, 2vmin, 24px);
+}
+.tv-throw header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.tv-score-bank {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, 0.5vw, 10px);
+  list-style: none;
+  padding: 0;
+}
+.tv-score-bank li {
+  display: grid;
+  place-items: center;
+  width: clamp(30px, 3.6vw, 66px);
+  height: clamp(35px, 4.2vw, 74px);
+  border: 1px solid #bd9d64;
+  border-radius: 4px;
+  background: #204441;
+  color: #ffeab7;
+  font-weight: 700;
+  font-size: clamp(18px, 2.4vw, 42px);
+}
+.tv-score-bank li[data-empty] {
+  border-style: dotted;
+  color: #dbc598;
+  background: #1f3334;
+}
+.tv-throw .ability-tray {
+  height: 100%;
+  min-height: 0;
+  border-radius: 12px;
+  border: 2px solid #ac8e57;
+}
+.tv-throw .ability-drop-mark {
+  width: clamp(22px, 3vw, 56px);
+  height: clamp(22px, 3vw, 56px);
+  font-size: clamp(18px, 2.4vw, 46px);
+}
+.tv-throw footer {
+  display: grid;
+  place-items: center;
+  min-height: clamp(64px, 14vmin, 180px);
+  text-align: center;
+  font-size: clamp(18px, 2.1vw, 36px);
+}
+.tv-throw .ability-result {
+  gap: 8px;
+}
+.tv-throw :is(.ability-equation, .ability-still-dice) {
+  gap: clamp(6px, 1vw, 20px);
+}
+.tv-throw :is(.ability-equation, .ability-still-dice) :is(span, del) {
+  width: clamp(38px, 5vw, 92px);
+  height: clamp(38px, 5vw, 92px);
+  font-size: clamp(24px, 3vw, 58px);
+}
+.tv-throw .ability-equation strong {
+  font-size: clamp(40px, 5.8vw, 104px);
+}
+.tv-creator-joining {
+  position: absolute;
+  z-index: 12;
+  left: 50%;
+  bottom: 6vmin;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: min(16rem, 85vw);
+  padding: 12px 24px;
+  border: 1px solid #bda268;
+  border-radius: 8px;
+  background: #12282b;
+  color: #fff0c8;
+  text-align: center;
+}
+.tv-creator-joining span {
+  color: #e4cc99;
+}
+.tv-creator-joining strong {
+  font-size: clamp(20px, 2.4vw, 40px);
+}
+.tv-folio {
+  display: grid;
+  place-items: center;
+}
+.tv-spread {
+  width: min(100%, 98rem);
+  min-height: min(78dvh, 900px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  border: 2px solid #aa8c51;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 36px #02090799;
+}
+.tv-cover {
+  display: grid;
+  position: relative;
+  align-content: end;
+  isolation: isolate;
+  min-height: 220px;
+  background: #16282a;
+  overflow: hidden;
+  padding: clamp(20px, 3.4vw, 64px);
+}
+.tv-cover img,
+.tv-cover::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.tv-cover img {
+  object-fit: cover;
+}
+.tv-cover::after {
+  content: '';
+  background: linear-gradient(0deg, #0a2023 0%, #0a2023eb 17%, #0a2023b5 43%, transparent 78%);
+}
+.tv-cover h1 {
+  margin: 8px 0;
+}
+.tv-cover div > p:last-child:not(:first-child) {
+  font-size: clamp(18px, 2.15vw, 38px);
+  color: #f4e0b4;
+}
+.tv-parchment {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(14px, 2.2vmin, 32px);
+  padding: clamp(18px, 3.6vw, 68px);
+  background: #f4e1b8 url('../visual/campaign-themes/lighthouse/vellum.webp') center/cover;
+  color: #342b20;
+  font-size: clamp(18px, 1.9vw, 34px);
+  box-shadow: inset 8px 0 16px #846c3d33;
+}
+.tv-leaf-number,
+.tv-identity dt,
+.tv-abilities dt {
+  color: #514331;
+  font-size: clamp(16px, 1.5vw, 26px);
+}
+.tv-identity,
+.tv-abilities {
+  display: grid;
+  gap: 12px;
+}
+.tv-identity div {
+  display: grid;
+  gap: 4px;
+  border-bottom: 1px solid #9c875e;
+  padding-bottom: 8px;
+}
+.tv-abilities {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tv-abilities div {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding-block: 8px;
+  border-block-start: 1px solid #a69068;
+}
+.tv-abilities dt {
+  overflow-wrap: anywhere;
+}
+.tv-abilities dd {
+  font-weight: 700;
+  font-size: clamp(24px, 2.8vw, 50px);
+}
+.tv-choices {
+  padding-inline-start: 1.1em;
+  overflow-wrap: anywhere;
+  columns: 2 11em;
+  column-gap: 1.4em;
+}
+.tv-choices li {
+  break-inside: avoid;
+  margin-block: 4px;
+}
+@media (min-width: 641px) {
+  .tv-cover {
+    background:
+      linear-gradient(#10272999, #11292bbe),
+      var(--desk) center / cover;
+  }
+  .tv-cover img {
+    height: 72%;
+    object-position: 50% 42%;
+    mask-image: linear-gradient(180deg, #000 72%, transparent);
+  }
+  .tv-cover::after {
+    background: linear-gradient(0deg, #102728 2%, #102728d4 24%, #10272833 48%, transparent 75%);
+  }
+}
+@media (max-width: 640px) {
+  .tv-spread {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .tv-cover {
+    min-height: clamp(120px, 22dvh, 240px);
+    padding: 16px;
+  }
+  .tv-cover img {
+    object-position: center 45%;
+  }
+  .tv-cover::after {
+    background: linear-gradient(0deg, #102626f2, #10262655);
+  }
+  .tv-abilities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tv-throw header {
+    gap: 8px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tv-spread {
+    animation: tv-open-folio 0.35s ease-out;
+  }
+  @keyframes tv-open-folio {
+    from {
+      opacity: 0.5;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* A short caption beside the scene. The board keeps its size and the turn band stays visible. */
+.display-spotlight {
+  position: absolute;
+  inset: clamp(12px, 2.5vmin, 42px) auto auto clamp(12px, 2.5vmin, 42px);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 1.6vmin, 24px);
+  width: max-content;
+  max-width: min(42vw, 35rem);
+  padding: clamp(10px, 1.7vmin, 24px);
+  border: 1px solid #b69b68;
+  border-radius: 8px;
+  background: linear-gradient(115deg, #192e31, #152126);
+  color: #fff2d6;
+  box-shadow: 0 3px 16px #0a0f1385;
+}
+.display-spotlight .medallion {
+  --m: clamp(44px, 7.5vmin, 6.5rem);
+  flex: none;
+}
+.display-spotlight-words {
+  display: grid;
+  min-width: 0;
+  gap: 0.15em;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.display-spotlight small {
+  color: #e4c58c;
+  font-size: clamp(0.85rem, 1.8vmin, 1.4rem);
+}
+.display-spotlight strong {
+  font: 700 clamp(1.3rem, 3.6vmin, 3rem)/1.1 var(--font-display);
+}
+.display-spotlight .spotlight-action {
+  font-size: clamp(1rem, 2.45vmin, 2rem);
+}
+.display-battle .display-spotlight {
+  inset-block: auto clamp(12px, 2.5vmin, 42px);
+}
+.display-battle:has(.display-spotlight) .token.is-selected .token-ring {
+  outline: 3px solid #ffe1a1;
+  outline-offset: 2px;
+  box-shadow: 0 0 14px 4px #dca753bd;
+}
+.display-battle:has(.display-spotlight) .token.is-selected .miniature-light {
+  background: radial-gradient(closest-side, #fff0c6 32%, #e9b344b8 72%, transparent);
+  box-shadow: 0 0 12px 4px #e9b34491;
+}
+.display:has(.display-spotlight) .display-waiting-strip {
+  inset: 2vmin 2vmin auto auto;
+  max-width: 43vw;
+  translate: none;
+}
+.display:has(.display-spotlight) .display-waiting-strip.is-low {
+  inset: auto 2vmin 6vmin auto;
+}
+@media (max-width: 600px) {
+  .display-spotlight {
+    max-width: calc(100% - 24px);
+  }
+  .display-battle .display-spotlight {
+    inset-block-end: 4.6rem;
+  }
+  .display:has(.display-spotlight) .display-waiting-strip {
+    inset: 30% 12px auto;
+    max-width: none;
+  }
+  .display:has(.display-spotlight) .display-waiting-strip.is-low {
+    inset: 25% 12px auto;
+  }
+}

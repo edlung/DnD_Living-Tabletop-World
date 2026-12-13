@@ -106,6 +106,7 @@ export interface AppConfig {
   /** The asset worker (docs/adr/0022-asset-identity.md §4) and its image generator (ADR 0035). */
   readonly assets: {
     /** Pause between worker runs; 0 disables the worker. */
+    readonly heroPortraitKey?: Secret;
     readonly workerIntervalMs: number;
     readonly generationTimeoutMs: number;
     /**
@@ -273,6 +274,8 @@ const envSchema = z.object({
       .refine(isImageModel, `must be one of ${Object.keys(IMAGE_MODELS).join(', ')}`)
       .default(DEFAULT_IMAGE_MODEL),
   ),
+  LTW_HERO_PORTRAITS: z.enum(['off', 'openai']).default('off'),
+  OPENAI_API_KEY: z.preprocess(emptyAsUndefined, z.string().trim().min(1).optional()),
   OPENROUTER_API_KEY: z.preprocess(emptyAsUndefined, z.string().trim().min(1).optional()),
 });
 
@@ -365,6 +368,8 @@ export function loadConfig(env: Env = process.env): AppConfig {
     ]);
     issues.push(...routeIssues(routes, 'runtime', keyed));
   }
+  if (values.LTW_HERO_PORTRAITS === 'openai' && values.OPENAI_API_KEY === undefined)
+    issues.push('OPENAI_API_KEY: required for LTW_HERO_PORTRAITS=openai');
   const openRouterKey = values.OPENROUTER_API_KEY;
   if (values.LTW_IMAGE_GENERATOR === 'openrouter-openai' && openRouterKey === undefined) {
     issues.push('OPENROUTER_API_KEY: required for LTW_IMAGE_GENERATOR=openrouter-openai');
@@ -415,6 +420,9 @@ export function loadConfig(env: Env = process.env): AppConfig {
     allowNewerSchema: values.LTW_ALLOW_NEWER_SCHEMA === 'true',
     voiceRelay,
     assets: Object.freeze({
+      ...(values.LTW_HERO_PORTRAITS === 'openai' && values.OPENAI_API_KEY
+        ? { heroPortraitKey: new Secret(values.OPENAI_API_KEY) }
+        : {}),
       workerIntervalMs: values.LTW_ASSET_WORKER_INTERVAL_MS,
       generationTimeoutMs:
         values.LTW_ASSET_TIMEOUT_MS ??

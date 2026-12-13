@@ -1,6 +1,7 @@
 import { expect as baseExpect, type Locator } from '@playwright/test';
 
 import { expectAccessible } from './support/axe.ts';
+import { checkNameFocus, checkSelectArrow } from './support/builder-controls.ts';
 import { test } from './support/journey.ts';
 import { enterWorld, TOKENS } from './support/session.ts';
 import { openCharacter, openSheet } from './support/shell.ts';
@@ -41,6 +42,11 @@ test('the DM makes a level 1 character step by step and may invite a player to h
   await next(dialog);
   // The standard array as offered; Strength and Constitution raised by the Soldier.
   await expect(dialog.getByLabel('Strength', { exact: true })).toHaveValue('15');
+  const strength = dialog.getByLabel('Strength', { exact: true });
+  await checkSelectArrow(strength);
+  await strength.selectOption('14');
+  await expect(dialog.getByLabel('Dexterity', { exact: true })).toHaveValue('15');
+  await strength.selectOption('15');
   await next(dialog);
 
   const skills = dialog.getByRole('group', { name: /^Class skills/ });
@@ -60,6 +66,13 @@ test('the DM makes a level 1 character step by step and may invite a player to h
   await dialog
     .getByLabel('Gaming Set', { exact: true })
     .selectOption({ label: 'Dice (Gaming Set)' });
+  const diceSet = dialog.getByLabel('Gaming Set', { exact: true });
+  const selectedSet = await diceSet.inputValue();
+  const classKit = dialog.getByRole('group', { name: 'From your class' });
+  for (const label of [/^B\b/, /^A\b/]) {
+    await classKit.getByRole('radio', { name: label }).check();
+    await expect(diceSet).toHaveValue(selectedSet);
+  }
   await next(dialog);
   await expect(dialog).toContainText('Your class casts no spells at level 1.');
   await next(dialog);
@@ -67,13 +80,53 @@ test('the DM makes a level 1 character step by step and may invite a player to h
   // Every step holds: the summary shows her numbers; the World Engine makes her.
   await expect(dialog.locator('.builder-nav-open')).toHaveCount(0);
   await expect(dialog).toContainText('Chain Mail');
-  await dialog.getByLabel('Name', { exact: true }).fill('Brunna Stonehand');
+  const name = dialog.getByLabel('Name', { exact: true });
+  const submit = dialog.getByRole('button', { name: 'Make the character', exact: true });
+  await name.fill('Brunna Stonehand');
+  await checkNameFocus(dm, name);
+  const steps = dialog.locator('.builder-nav-step');
+  await steps.first().click();
+  await dialog.getByRole('radio', { name: /^Fighter/ }).click();
+  await steps.last().click();
+  await expect(name).toHaveValue('Brunna Stonehand');
+  await expect(submit).toBeEnabled();
+  // A fresh change invalidates the old preview immediately. A temporary failure is recoverable.
+  await dm.route('**/characters/preview', (route) => route.abort(), { times: 1 });
+  await steps.nth(3).click();
+  await skills.getByLabel('Acrobatics', { exact: true }).uncheck();
+  await steps.last().click();
+  await expect(submit).toBeDisabled();
+  await dialog.getByRole('button', { name: 'Try again' }).click();
+  await dialog
+    .getByRole('group', { name: 'Choices to finish' })
+    .getByRole('button', { name: 'Skills' })
+    .click();
+  await skills.getByLabel('Acrobatics', { exact: true }).check();
+  await steps.last().click();
+  await expect(submit).toBeEnabled();
+  await expect(name).toHaveValue('Brunna Stonehand');
   await expectAccessible(dm, 'the builder’s last step');
-  await dialog.getByRole('button', { name: 'Make the character', exact: true }).click();
+  // The World Engine has saved the first submission, but the browser never received its reply.
+  const attempts: string[] = [];
+  await dm.route('**/characters', async (route) => {
+    attempts.push(route.request().postData() ?? '');
+    if (attempts.length === 1) {
+      const result = await route.fetch();
+      expect(result.status()).toBe(201);
+      await route.abort();
+    } else await route.continue();
+  });
+  await name.press('Enter');
+  const retry = dialog.getByRole('button', { name: 'Retry creation' });
+  await expect(retry).toBeEnabled();
+  await expect(name).toBeDisabled();
+  await retry.click();
   await expect(
     sheet.getByRole('status').filter({ hasText: 'Brunna Stonehand is made.' }),
   ).toBeVisible();
   await expect(dialog).toBeHidden();
+  expect(attempts).toHaveLength(2);
+  expect(attempts[1]).toBe(attempts[0]);
   await expect(
     sheet
       .getByLabel('Character', { exact: true })
@@ -100,6 +153,28 @@ test('a step whose choices do not hold is marked, and a Russian table reads it i
   await expect(dialog.locator('.builder-nav-open').first()).toBeVisible();
   await expect(dialog).toContainText('Выберите одно из: Дроу, Высший эльф, Лесной эльф');
   await expectAccessible(dm, 'the Russian builder');
+  // A translated background still prescribes the SRD spell list. An unfinished feat can be previewed.
+  await dialog.getByRole('radio', { name: /^Прислужник/ }).click();
+  const steps = dialog.locator('.builder-nav-step');
+  await steps.nth(5).click();
+  const feat = dialog.getByRole('group', { name: 'Посвящённый в магию', exact: true });
+  const ownCantrips = feat.getByRole('group', { name: /заговор/i });
+  const firstCantrip = ownCantrips.getByRole('checkbox').first();
+  const partial = dm.waitForResponse(
+    (r) => r.url().endsWith('/characters/preview') && r.request().method() === 'POST',
+  );
+  await firstCantrip.check();
+  expect((await partial).status()).toBe(200);
+  await expect(feat.getByRole('radiogroup')).toHaveCount(0);
+  await expect(ownCantrips).toContainText('Священное пламя');
+  await steps.nth(2).click();
+  await dialog.getByRole('radio', { name: 'Покупка очков' }).check();
+  for (const ability of ['Сила', 'Ловкость', 'Телосложение'])
+    await dialog.getByLabel(ability, { exact: true }).selectOption('15');
+  const intelligence = dialog.getByLabel('Интеллект', { exact: true });
+  await expect(intelligence.locator('option[value="9"]')).toBeDisabled();
+  await dialog.getByLabel('Сила', { exact: true }).selectOption('14');
+  await expect(intelligence.locator('option[value="9"]')).toBeEnabled();
 });
 
 test('a player makes another character of their own from the character dialog', async ({
@@ -120,6 +195,33 @@ test('a player makes another character of their own from the character dialog', 
     await languages.getByLabel(language, { exact: true }).check();
   await expect(languages.getByLabel('Thieves’ Cant (rare)', { exact: true })).toHaveCount(0);
   await next(dialog);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await dialog.getByRole('radio', { name: 'Roll 4d6' }).click();
+  const cast = dialog.getByRole('button', { name: /^Throw 4d6/ });
+  const totals: number[] = [];
+  for (let i = 0; i < 6; i++) {
+    await cast.click();
+    await expect(dialog.locator('.ability-bank li:not([data-empty])')).toHaveCount(i + 1);
+    const row = dialog.locator('.ability-equation');
+    const faces = (await row.locator('span, del').allTextContents()).map(Number);
+    const discarded = Math.min(...faces);
+    await expect(row.locator('del')).toHaveText(String(discarded));
+    const sum = faces.reduce((a, b) => a + b, 0) - discarded;
+    await expect(row.locator('strong')).toHaveText(String(sum));
+    totals.push(sum);
+    if (i === 0) {
+      await expect(dialog.getByRole('button', { name: 'Next', exact: true })).toBeDisabled();
+      await dialog.getByRole('button', { name: 'Back', exact: true }).click();
+      await next(dialog);
+      await expect(dialog.locator('.ability-equation strong')).toHaveText(String(sum));
+    }
+  }
+  await dialog.getByRole('button', { name: 'Assign scores', exact: true }).click();
+  const selects = dialog.locator('.ability-assignments select');
+  for (let i = 0; i < 6; i++) await selects.nth(i).selectOption(String(i));
+  await selects.first().selectOption('1');
+  await expect(selects.nth(1)).toHaveValue('0');
+  await expect(dialog.getByRole('status').filter({ hasText: '6 of 6 assigned' })).toBeVisible();
   await next(dialog);
   const skills = dialog.getByRole('group', { name: /^Class skills/ });
   for (const skill of ['Acrobatics', 'Athletics', 'Deception', 'Insight'])
@@ -132,6 +234,7 @@ test('a player makes another character of their own from the character dialog', 
     await masteries.getByLabel(weapon, { exact: true }).check();
   for (let step = 0; step < 3; step += 1) await next(dialog);
   await expect(dialog.locator('.builder-nav-open')).toHaveCount(0);
+  await expect(dialog.locator('.builder-summary')).toContainText(`Strength ${String(totals[1])} (`);
   await dialog.getByLabel('Name', { exact: true }).fill('Pip Underbough');
   await dialog.getByRole('button', { name: 'Make the character', exact: true }).click();
   await expect(

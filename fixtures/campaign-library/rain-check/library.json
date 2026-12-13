@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "62ff29b3ceaf11f18a39e8383bc639057aa20371a733d077b5a6a8849752de7d"
+   "digest": "a1bddae18aad9762819478abeed30d56539639df2a2e7edc62ca5e7ebf8e1907"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "6f63d994677b4bfc1203871d159673b82f44df0c6a2387d71dfbb4d097a37e69"
+   "digest": "93871f505b385c3f43ce700cd7126264749a118bd93d6dab5022bd830acf5e2a"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "1be9e9d731156effd311a1afeb270dfce6922c586aaa7dc066e59d518cee450f"
+   "digest": "ec19313bf5dbd9d56a2116e31e6a36c9f624cec5ac916e5f6371ae636af2f8a1"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "7307c6d214446b3feb57e04695bd1940dee9b2b5e8ecea72c005acc852fbbbad"
+   "digest": "86a45a4e14978960851d60302360875679f838f929cf0823ec2b2fe5b47b8863"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "6256ba3e2898bfbcfffd20f3b0d271ad50878c93ea37020d2feab4135ce13f2e"
+   "digest": "e498ca38768e6604b5c4c10703e20541569486b33312be7e8cd0534cd0a8ca13"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2ac7239a18a8cb8a2f1bb46328a9a2d48eee1be89f1eb1587ed2424c1ef69381"
+   "digest": "edc65224a5771ab0d6bce0929c133d0e915958a2833fd066ef38b082f20987bf"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "9e99de84a3bfd9198397b20e2654df61fd5d5a84ed58a3a50f77c75e3b67d419"
+  "sha256": "4a918b664171fe0f7c54bbf635d399162d3bd9452fe032ef0563c53514eccf96",
+  "illustrations": "campaigns/noir-2026/rain-check/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1534,390 +1535,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-catcher.webp",
-   "sha256": "f29884a08b4de8af6b024f866e34c2e932709dd7d1311364dd633b832717d3d6",
-   "originalSha256": "b2ccb742cda02efd89ccf61d158a5a8920ea0f40a4af55fdd1ae0e5605d0bbff",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-catcher.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hired bounty catcher in a wet flat cap and rough coat, a knife at the boot, a small crossbow held low and pointed down, wary.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2"
-    ],
-    "4-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3"
-    ],
-    "5-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4"
-    ],
-    "6-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5"
-    ],
-    "7-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5"
-    ],
-    "8-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5",
-     "depot-shot-foe-6"
-    ]
-   },
-   "file": "token-catcher.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-catcher.webp",
-   "sha256": "f29884a08b4de8af6b024f866e34c2e932709dd7d1311364dd633b832717d3d6",
-   "originalSha256": "b2ccb742cda02efd89ccf61d158a5a8920ea0f40a4af55fdd1ae0e5605d0bbff",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-catcher.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hired bounty catcher in a wet flat cap and rough coat, a knife at the boot, a small crossbow held low and pointed down, wary.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2"
-    ],
-    "4-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3"
-    ],
-    "5-players": [
-     "dock-catchers-foe-2",
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "market-scouts-foe-2",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4"
-    ],
-    "6-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5"
-    ],
-    "7-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5"
-    ],
-    "8-players": [
-     "dock-catchers-foe-3",
-     "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
-     "market-scouts-foe-3",
-     "market-scouts-foe-4",
-     "depot-shot-foe-1",
-     "depot-shot-foe-2",
-     "depot-shot-foe-3",
-     "depot-shot-foe-4",
-     "depot-shot-foe-5",
-     "depot-shot-foe-6"
-    ]
-   },
-   "file": "token-catcher--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-catcher.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-watchman.webp",
-   "sha256": "03ae40864286f0fb850d2b2df13383904cf2e76531d19573d4809e7e0c115b5d",
-   "originalSha256": "3e25783b41557abe5dcf7f3dbdbabcd06856e958984f92d9fc6fcdf546a39885",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-watchman.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. An insurance company tracker in a grey cloak with a clock-face badge on the lapel, a hunting bow held low, a short cleaver at the hip, cool and precise.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "market-scouts-foe-1"
-    ],
-    "4-players": [
-     "market-scouts-foe-1"
-    ],
-    "5-players": [
-     "market-scouts-foe-1"
-    ],
-    "6-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ],
-    "7-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ],
-    "8-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ]
-   },
-   "file": "token-watchman.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-watchman.webp",
-   "sha256": "03ae40864286f0fb850d2b2df13383904cf2e76531d19573d4809e7e0c115b5d",
-   "originalSha256": "3e25783b41557abe5dcf7f3dbdbabcd06856e958984f92d9fc6fcdf546a39885",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-watchman.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. An insurance company tracker in a grey cloak with a clock-face badge on the lapel, a hunting bow held low, a short cleaver at the hip, cool and precise.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "market-scouts-foe-1"
-    ],
-    "4-players": [
-     "market-scouts-foe-1"
-    ],
-    "5-players": [
-     "market-scouts-foe-1"
-    ],
-    "6-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ],
-    "7-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ],
-    "8-players": [
-     "market-scouts-foe-1",
-     "market-scouts-foe-2"
-    ]
-   },
-   "file": "token-watchman--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-watchman.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-loader.webp",
-   "sha256": "beec3668d94d7cc6b652129eb42c4441f1f69fbc65ac3812328492d6148f433f",
-   "originalSha256": "6227deee01efe996ea26a15346b573dddd228418d6cc2d818e4880f2aa47477d",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-loader.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A burly dock loader in a canvas jacket with tar-stained sleeves and a cargo hook on his belt, fists ready, rain-soaked.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "dock-catchers-foe-1"
-    ],
-    "4-players": [
-     "dock-catchers-foe-1"
-    ],
-    "5-players": [
-     "dock-catchers-foe-1"
-    ],
-    "6-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ],
-    "7-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ],
-    "8-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ]
-   },
-   "file": "token-loader.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-loader.webp",
-   "sha256": "beec3668d94d7cc6b652129eb42c4441f1f69fbc65ac3812328492d6148f433f",
-   "originalSha256": "6227deee01efe996ea26a15346b573dddd228418d6cc2d818e4880f2aa47477d",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-loader.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A burly dock loader in a canvas jacket with tar-stained sleeves and a cargo hook on his belt, fists ready, rain-soaked.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "dock-catchers-foe-1"
-    ],
-    "4-players": [
-     "dock-catchers-foe-1"
-    ],
-    "5-players": [
-     "dock-catchers-foe-1"
-    ],
-    "6-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ],
-    "7-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ],
-    "8-players": [
-     "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
-    ]
-   },
-   "file": "token-loader--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-loader.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-klara.webp",
-   "sha256": "329b040947df3922f660cdf1c478b0540403b775d54957979bcdf43dc3fc8fe2",
-   "originalSha256": "dd485b59410e4cd6195ee9a413817b88abae5a7c516d96faf65f2858fefc784a",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-klara.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A woman in a fitted black coat and wet black veil holding a cane with a brass knob, a small pistol held down at her side, rain streaming, unreadable face.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "roof-duel-boss"
-    ],
-    "4-players": [
-     "roof-duel-boss"
-    ],
-    "5-players": [
-     "roof-duel-boss"
-    ],
-    "6-players": [
-     "roof-duel-boss"
-    ],
-    "7-players": [
-     "roof-duel-boss"
-    ],
-    "8-players": [
-     "roof-duel-boss"
-    ]
-   },
-   "file": "token-klara.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-klara.webp",
-   "sha256": "329b040947df3922f660cdf1c478b0540403b775d54957979bcdf43dc3fc8fe2",
-   "originalSha256": "dd485b59410e4cd6195ee9a413817b88abae5a7c516d96faf65f2858fefc784a",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-klara.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A woman in a fitted black coat and wet black veil holding a cane with a brass knob, a small pistol held down at her side, rain streaming, unreadable face.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "roof-duel-boss"
-    ],
-    "4-players": [
-     "roof-duel-boss"
-    ],
-    "5-players": [
-     "roof-duel-boss"
-    ],
-    "6-players": [
-     "roof-duel-boss"
-    ],
-    "7-players": [
-     "roof-duel-boss"
-    ],
-    "8-players": [
-     "roof-duel-boss"
-    ]
-   },
-   "file": "token-klara--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-klara.webp"
-  },
-  {
    "source": "campaigns/noir-2026/rain-check/illustrations/cards/travel-kit.webp",
    "sha256": "7ad4dbf3de10a441abac546a0472eb4ac298108a78dffdf5e1d800cbea800150",
    "originalSha256": "052bde4aac2ace7d9c69e6d07c100f4089c9d0965d84715aaed0a8f4b1ae8b1a",
@@ -2781,6 +2398,982 @@
     ],
     "8-players": [
      "clock-roofs"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "28f9b0afffc14fc3362d235513b9788bfa244ea5944c76ddf5c36158b9aa63b3",
+   "originalSha256": "6973c080c7b03d3ebdbb017c6395b14cfcd392a9e070b7b77feea16537f4c522",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "depot-shot-foe-1"
+    ],
+    "4-players": [
+     "depot-shot-foe-1"
+    ],
+    "5-players": [
+     "depot-shot-foe-1"
+    ],
+    "6-players": [
+     "depot-shot-foe-1"
+    ],
+    "7-players": [
+     "depot-shot-foe-1"
+    ],
+    "8-players": [
+     "depot-shot-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "28f9b0afffc14fc3362d235513b9788bfa244ea5944c76ddf5c36158b9aa63b3",
+   "originalSha256": "6973c080c7b03d3ebdbb017c6395b14cfcd392a9e070b7b77feea16537f4c522",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "3-players": [
+     "depot-shot-foe-1"
+    ],
+    "4-players": [
+     "depot-shot-foe-1"
+    ],
+    "5-players": [
+     "depot-shot-foe-1"
+    ],
+    "6-players": [
+     "depot-shot-foe-1"
+    ],
+    "7-players": [
+     "depot-shot-foe-1"
+    ],
+    "8-players": [
+     "depot-shot-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "d78d40dd786a772fcd7140ffb027da2fb35a606ec811f15665aad07bf0d69b83",
+   "originalSha256": "018531cecf0afe233c21254abc55003bdc05dd4aceae3982da4a28550ef2ff29",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "depot-shot-foe-2"
+    ],
+    "4-players": [
+     "depot-shot-foe-2"
+    ],
+    "5-players": [
+     "depot-shot-foe-2"
+    ],
+    "6-players": [
+     "depot-shot-foe-2"
+    ],
+    "7-players": [
+     "depot-shot-foe-2"
+    ],
+    "8-players": [
+     "depot-shot-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "d78d40dd786a772fcd7140ffb027da2fb35a606ec811f15665aad07bf0d69b83",
+   "originalSha256": "018531cecf0afe233c21254abc55003bdc05dd4aceae3982da4a28550ef2ff29",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "depot-shot-foe-2"
+    ],
+    "4-players": [
+     "depot-shot-foe-2"
+    ],
+    "5-players": [
+     "depot-shot-foe-2"
+    ],
+    "6-players": [
+     "depot-shot-foe-2"
+    ],
+    "7-players": [
+     "depot-shot-foe-2"
+    ],
+    "8-players": [
+     "depot-shot-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "343cc2cfc95ec97dd2322cd5c6460f3646b0ac4c702eadc5632117ca5046136c",
+   "originalSha256": "ae409b09bc3e65b7b3942a47c5ef2e2faa82a3336780fd3644b078b85a377f67",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "depot-shot-foe-3"
+    ],
+    "5-players": [
+     "depot-shot-foe-3"
+    ],
+    "6-players": [
+     "depot-shot-foe-3"
+    ],
+    "7-players": [
+     "depot-shot-foe-3"
+    ],
+    "8-players": [
+     "depot-shot-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "343cc2cfc95ec97dd2322cd5c6460f3646b0ac4c702eadc5632117ca5046136c",
+   "originalSha256": "ae409b09bc3e65b7b3942a47c5ef2e2faa82a3336780fd3644b078b85a377f67",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "depot-shot-foe-3"
+    ],
+    "5-players": [
+     "depot-shot-foe-3"
+    ],
+    "6-players": [
+     "depot-shot-foe-3"
+    ],
+    "7-players": [
+     "depot-shot-foe-3"
+    ],
+    "8-players": [
+     "depot-shot-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "8543c00192d058744d16ba99f0a2ca7870fa193cadd653fd4202e5be9e652c0c",
+   "originalSha256": "b37cf902a3839eea4c8b021df244ed95a0e8540532bb12c13647f635000b37e4",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 5: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "depot-shot-foe-4"
+    ],
+    "6-players": [
+     "depot-shot-foe-4"
+    ],
+    "7-players": [
+     "depot-shot-foe-4"
+    ],
+    "8-players": [
+     "depot-shot-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "8543c00192d058744d16ba99f0a2ca7870fa193cadd653fd4202e5be9e652c0c",
+   "originalSha256": "b37cf902a3839eea4c8b021df244ed95a0e8540532bb12c13647f635000b37e4",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 5: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "5-players": [
+     "depot-shot-foe-4"
+    ],
+    "6-players": [
+     "depot-shot-foe-4"
+    ],
+    "7-players": [
+     "depot-shot-foe-4"
+    ],
+    "8-players": [
+     "depot-shot-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "cd9361aee23915ed96f031d42fa9e8521bb13d03022fc40ec818ec5574125e79",
+   "originalSha256": "6e46fd28450505690ee12087405bb90bb0a24dd970e13a231e7a94f732542305",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 6: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "depot-shot-foe-5"
+    ],
+    "7-players": [
+     "depot-shot-foe-5"
+    ],
+    "8-players": [
+     "depot-shot-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "cd9361aee23915ed96f031d42fa9e8521bb13d03022fc40ec818ec5574125e79",
+   "originalSha256": "6e46fd28450505690ee12087405bb90bb0a24dd970e13a231e7a94f732542305",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as depot-shot-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 6: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "6-players": [
+     "depot-shot-foe-5"
+    ],
+    "7-players": [
+     "depot-shot-foe-5"
+    ],
+    "8-players": [
+     "depot-shot-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "906a9405609fe3a1e2270c30d656218c60236c9a9e3808b1191a60eb56b40e4c",
+   "originalSha256": "dee75e0ca9c35275610e5a5e8e116aee67ff1c300b5ff290a7cbc83ab57a61b7",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 1: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "depot-shot-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "906a9405609fe3a1e2270c30d656218c60236c9a9e3808b1191a60eb56b40e4c",
+   "originalSha256": "dee75e0ca9c35275610e5a5e8e116aee67ff1c300b5ff290a7cbc83ab57a61b7",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 1: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "depot-shot-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "a006ee101b1589d918979b9cf4adc3e8982dd3b5e4ef01248d4bb4d9dde177c9",
+   "originalSha256": "caa4b0f87e08ba4b4360c20e8fbc6832f273e3219dad9a52f105f0eb4f3e09aa",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-2"
+    ],
+    "4-players": [
+     "dock-catchers-foe-2"
+    ],
+    "5-players": [
+     "dock-catchers-foe-2"
+    ],
+    "6-players": [
+     "dock-catchers-foe-3"
+    ],
+    "7-players": [
+     "dock-catchers-foe-3"
+    ],
+    "8-players": [
+     "dock-catchers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "a006ee101b1589d918979b9cf4adc3e8982dd3b5e4ef01248d4bb4d9dde177c9",
+   "originalSha256": "caa4b0f87e08ba4b4360c20e8fbc6832f273e3219dad9a52f105f0eb4f3e09aa",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-2"
+    ],
+    "4-players": [
+     "dock-catchers-foe-2"
+    ],
+    "5-players": [
+     "dock-catchers-foe-2"
+    ],
+    "6-players": [
+     "dock-catchers-foe-3"
+    ],
+    "7-players": [
+     "dock-catchers-foe-3"
+    ],
+    "8-players": [
+     "dock-catchers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "4ecb62d400f34c243f54c8fe4a2c0f1631a57e2ce43fa3ada43a7f9f46aea322",
+   "originalSha256": "a8f7cc34c4cef32d7ea412a3afeb44b0ee5ad866aa950a26943a50fca5ea1dc3",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-3"
+    ],
+    "4-players": [
+     "dock-catchers-foe-3"
+    ],
+    "5-players": [
+     "dock-catchers-foe-3"
+    ],
+    "6-players": [
+     "dock-catchers-foe-4"
+    ],
+    "7-players": [
+     "dock-catchers-foe-4"
+    ],
+    "8-players": [
+     "dock-catchers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "4ecb62d400f34c243f54c8fe4a2c0f1631a57e2ce43fa3ada43a7f9f46aea322",
+   "originalSha256": "a8f7cc34c4cef32d7ea412a3afeb44b0ee5ad866aa950a26943a50fca5ea1dc3",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-3"
+    ],
+    "4-players": [
+     "dock-catchers-foe-3"
+    ],
+    "5-players": [
+     "dock-catchers-foe-3"
+    ],
+    "6-players": [
+     "dock-catchers-foe-4"
+    ],
+    "7-players": [
+     "dock-catchers-foe-4"
+    ],
+    "8-players": [
+     "dock-catchers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "0f54671805fe4070ec83bd8371d4c419d7204b8d3ae263d485ab707fb28fdf58",
+   "originalSha256": "07a689a6c9166b5f57d7fb1c9cc76f5f426576a886956dfa62f6c31bb63882d2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "dock-catchers-foe-4"
+    ],
+    "6-players": [
+     "dock-catchers-foe-5"
+    ],
+    "7-players": [
+     "dock-catchers-foe-5"
+    ],
+    "8-players": [
+     "dock-catchers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "0f54671805fe4070ec83bd8371d4c419d7204b8d3ae263d485ab707fb28fdf58",
+   "originalSha256": "07a689a6c9166b5f57d7fb1c9cc76f5f426576a886956dfa62f6c31bb63882d2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "5-players": [
+     "dock-catchers-foe-4"
+    ],
+    "6-players": [
+     "dock-catchers-foe-5"
+    ],
+    "7-players": [
+     "dock-catchers-foe-5"
+    ],
+    "8-players": [
+     "dock-catchers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "2548d478b8fc687a257b4dfc2419382bb61dadc2da598c537412ccaa0b9b4ba0",
+   "originalSha256": "c35edef6426bb2c997665780d7584902ed56eb27cc546d4949132deeb24964ee",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an indigo scarf over the lower face, thick gloves, a long coil of rope or chain at the hip; walking forward; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "dock-catchers-foe-6"
+    ],
+    "8-players": [
+     "dock-catchers-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "2548d478b8fc687a257b4dfc2419382bb61dadc2da598c537412ccaa0b9b4ba0",
+   "originalSha256": "c35edef6426bb2c997665780d7584902ed56eb27cc546d4949132deeb24964ee",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as dock-catchers-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an indigo scarf over the lower face, thick gloves, a long coil of rope or chain at the hip; walking forward; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "dock-catchers-foe-6"
+    ],
+    "8-players": [
+     "dock-catchers-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "bd3f097d2e5a998a27f6602a9f91044ce03390e935e1a934ec76880b28a9747d",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 3. Наёмный ловец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "market-scouts-foe-2"
+    ],
+    "4-players": [
+     "market-scouts-foe-2"
+    ],
+    "5-players": [
+     "market-scouts-foe-2"
+    ],
+    "6-players": [
+     "market-scouts-foe-3"
+    ],
+    "7-players": [
+     "market-scouts-foe-3"
+    ],
+    "8-players": [
+     "market-scouts-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "bd3f097d2e5a998a27f6602a9f91044ce03390e935e1a934ec76880b28a9747d",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 3. Наёмный ловец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "3-players": [
+     "market-scouts-foe-2"
+    ],
+    "4-players": [
+     "market-scouts-foe-2"
+    ],
+    "5-players": [
+     "market-scouts-foe-2"
+    ],
+    "6-players": [
+     "market-scouts-foe-3"
+    ],
+    "7-players": [
+     "market-scouts-foe-3"
+    ],
+    "8-players": [
+     "market-scouts-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "40fd6dd53d28ef5f95e8fadfe2b6436d60392b4ccd96d1082635b812659fe2fc",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 1. Наёмный ловец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "market-scouts-foe-4"
+    ],
+    "7-players": [
+     "market-scouts-foe-4"
+    ],
+    "8-players": [
+     "market-scouts-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "40fd6dd53d28ef5f95e8fadfe2b6436d60392b4ccd96d1082635b812659fe2fc",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 1. Наёмный ловец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "6-players": [
+     "market-scouts-foe-4"
+    ],
+    "7-players": [
+     "market-scouts-foe-4"
+    ],
+    "8-players": [
+     "market-scouts-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/runtime/nina-run.webp",
+   "sha256": "add790ba319960efbd198767b72135dadf2a582bb4cf2a59782a3aa3805a1941",
+   "originalSha256": "3ba228b58b9b3b41eafc4d1283e71214be2b6feaa1c7a14fb109355333d23566",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as nina-run.png in the current directory.\nCharacter portrait, vertical 2:3, waist-up. Klara Run, a 41-year-old woman in mourning: a fitted black coat, her black veil lifted, a brand-new black umbrella with the shop's cardboard tag still on the handle, perfectly dry gloves despite the rain, composed and sorrowful. Rainy noir city backdrop softly out of focus. No text.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "roof-duel-boss"
+    ],
+    "4-players": [
+     "roof-duel-boss"
+    ],
+    "5-players": [
+     "roof-duel-boss"
+    ],
+    "6-players": [
+     "roof-duel-boss"
+    ],
+    "7-players": [
+     "roof-duel-boss"
+    ],
+    "8-players": [
+     "roof-duel-boss"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/table/npcs-nina-run.webp",
+   "sha256": "8dc917299075a3773ce8a6234e3939d2f3ece57bfea21d6daac0e5f15c0054d2",
+   "originalSha256": "66225e88833d9a2b40e1f033ac1d7afef6441d16706d58ede9d16a8ecad2e716",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Клара Рун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "roof-duel-boss"
+    ],
+    "4-players": [
+     "roof-duel-boss"
+    ],
+    "5-players": [
+     "roof-duel-boss"
+    ],
+    "6-players": [
+     "roof-duel-boss"
+    ],
+    "7-players": [
+     "roof-duel-boss"
+    ],
+    "8-players": [
+     "roof-duel-boss"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-loader.webp",
+   "sha256": "beec3668d94d7cc6b652129eb42c4441f1f69fbc65ac3812328492d6148f433f",
+   "originalSha256": "6227deee01efe996ea26a15346b573dddd228418d6cc2d818e4880f2aa47477d",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-loader.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A burly dock loader in a canvas jacket with tar-stained sleeves and a cargo hook on his belt, fists ready, rain-soaked.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-1"
+    ],
+    "4-players": [
+     "dock-catchers-foe-1"
+    ],
+    "5-players": [
+     "dock-catchers-foe-1"
+    ],
+    "6-players": [
+     "dock-catchers-foe-1"
+    ],
+    "7-players": [
+     "dock-catchers-foe-1"
+    ],
+    "8-players": [
+     "dock-catchers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-14.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-loader.webp",
+   "sha256": "beec3668d94d7cc6b652129eb42c4441f1f69fbc65ac3812328492d6148f433f",
+   "originalSha256": "6227deee01efe996ea26a15346b573dddd228418d6cc2d818e4880f2aa47477d",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-loader.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A burly dock loader in a canvas jacket with tar-stained sleeves and a cargo hook on his belt, fists ready, rain-soaked.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "dock-catchers-foe-1"
+    ],
+    "4-players": [
+     "dock-catchers-foe-1"
+    ],
+    "5-players": [
+     "dock-catchers-foe-1"
+    ],
+    "6-players": [
+     "dock-catchers-foe-1"
+    ],
+    "7-players": [
+     "dock-catchers-foe-1"
+    ],
+    "8-players": [
+     "dock-catchers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-14--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "251f982556ce081bbcef502589bec610a80f436617615b90cd7cb760f0bd8c35",
+   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-2, cell 7. Грузчик артели Корда",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "dock-catchers-foe-2"
+    ],
+    "7-players": [
+     "dock-catchers-foe-2"
+    ],
+    "8-players": [
+     "dock-catchers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "251f982556ce081bbcef502589bec610a80f436617615b90cd7cb760f0bd8c35",
+   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-2, cell 7. Грузчик артели Корда",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "6-players": [
+     "dock-catchers-foe-2"
+    ],
+    "7-players": [
+     "dock-catchers-foe-2"
+    ],
+    "8-players": [
+     "dock-catchers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-watchman.webp",
+   "sha256": "03ae40864286f0fb850d2b2df13383904cf2e76531d19573d4809e7e0c115b5d",
+   "originalSha256": "3e25783b41557abe5dcf7f3dbdbabcd06856e958984f92d9fc6fcdf546a39885",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-watchman.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. An insurance company tracker in a grey cloak with a clock-face badge on the lapel, a hunting bow held low, a short cleaver at the hip, cool and precise.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "market-scouts-foe-1"
+    ],
+    "4-players": [
+     "market-scouts-foe-1"
+    ],
+    "5-players": [
+     "market-scouts-foe-1"
+    ],
+    "6-players": [
+     "market-scouts-foe-1"
+    ],
+    "7-players": [
+     "market-scouts-foe-1"
+    ],
+    "8-players": [
+     "market-scouts-foe-1"
+    ]
+   },
+   "file": "encounter-actor-16.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/runtime/token-watchman.webp",
+   "sha256": "03ae40864286f0fb850d2b2df13383904cf2e76531d19573d4809e7e0c115b5d",
+   "originalSha256": "3e25783b41557abe5dcf7f3dbdbabcd06856e958984f92d9fc6fcdf546a39885",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-watchman.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. An insurance company tracker in a grey cloak with a clock-face badge on the lapel, a hunting bow held low, a short cleaver at the hip, cool and precise.\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "market-scouts-foe-1"
+    ],
+    "4-players": [
+     "market-scouts-foe-1"
+    ],
+    "5-players": [
+     "market-scouts-foe-1"
+    ],
+    "6-players": [
+     "market-scouts-foe-1"
+    ],
+    "7-players": [
+     "market-scouts-foe-1"
+    ],
+    "8-players": [
+     "market-scouts-foe-1"
+    ]
+   },
+   "file": "encounter-actor-16--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "143111136bd18219498a8f24584e2a192af0b040c047fbf586ff523a8a59be02",
+   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-2, cell 8. Следопыт «Точного часа»",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "market-scouts-foe-2"
+    ],
+    "7-players": [
+     "market-scouts-foe-2"
+    ],
+    "8-players": [
+     "market-scouts-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/rain-check/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "143111136bd18219498a8f24584e2a192af0b040c047fbf586ff523a8a59be02",
+   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-2, cell 8. Следопыт «Точного часа»",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "6-players": [
+     "market-scouts-foe-2"
+    ],
+    "7-players": [
+     "market-scouts-foe-2"
+    ],
+    "8-players": [
+     "market-scouts-foe-2"
     ]
    }
   },

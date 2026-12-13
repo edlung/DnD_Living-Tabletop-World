@@ -40,56 +40,58 @@ export function BoardControls({
   const t = useT();
   return (
     <div className="board-controls" role="group" aria-label={t('Board view')}>
-      {tools && (
-        <>
-          <IconButton
-            glyph="speed"
-            label={t('Measure')}
-            aria-pressed={tools.measuring}
-            onClick={tools.onMeasure}
-          />
-          <IconButton
-            glyph="search-area"
-            label={t('A spell’s area')}
-            aria-pressed={tools.laying}
-            onClick={tools.onArea}
-          />
-          {tools.onMark && (
+      <div className="board-play-tools">
+        {tools && (
+          <>
             <IconButton
-              glyph="target"
-              label={t('Mark the board')}
-              aria-pressed={tools.marking}
-              onClick={tools.onMark}
+              glyph="speed"
+              label={t('Measure')}
+              aria-pressed={tools.measuring}
+              onClick={tools.onMeasure}
             />
-          )}
-        </>
-      )}
-      {paint && (
+            <IconButton
+              glyph="search-area"
+              label={t('A spell’s area')}
+              aria-pressed={tools.laying}
+              onClick={tools.onArea}
+            />
+            {tools.onMark && (
+              <IconButton
+                glyph="target"
+                label={t('Mark the board')}
+                aria-pressed={tools.marking}
+                onClick={tools.onMark}
+              />
+            )}
+          </>
+        )}
+        {paint && (
+          <IconButton
+            glyph="map"
+            label={t('Paint the ground')}
+            aria-pressed={paint.on}
+            onClick={paint.onToggle}
+          />
+        )}
         <IconButton
-          glyph="map"
-          label={t('Paint the ground')}
-          aria-pressed={paint.on}
-          onClick={paint.onToggle}
+          glyph="flat"
+          label={t('Flat board')}
+          aria-pressed={view.mode === 'flat'}
+          onClick={() => {
+            view.choose('flat');
+          }}
         />
-      )}
-      <IconButton
-        glyph="flat"
-        label={t('Flat board')}
-        aria-pressed={view.mode === 'flat'}
-        onClick={() => {
-          view.choose('flat');
-        }}
-      />
-      <IconButton
-        glyph="tilt"
-        label={t('Tilted board')}
-        aria-pressed={view.mode === 'tilted'}
-        onClick={() => {
-          view.choose('tilted');
-        }}
-      />
+        <IconButton
+          glyph="tilt"
+          label={t('Tilted board')}
+          aria-pressed={view.mode === 'tilted'}
+          onClick={() => {
+            view.choose('tilted');
+          }}
+        />
+      </div>
       {(view.narrow || view.zoomIn !== null || view.zoomOut !== null) && (
-        <>
+        <div className="board-camera-tools">
           {view.fit && (
             <IconButton glyph="map" label={t('Fit the whole battlefield')} onClick={view.fit} />
           )}
@@ -105,7 +107,7 @@ export function BoardControls({
             disabled={view.zoomIn === null}
             onClick={() => view.zoomIn?.()}
           />
-        </>
+        </div>
       )}
     </div>
   );

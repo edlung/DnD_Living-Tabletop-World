@@ -1,0 +1,120 @@
+@media screen {
+  [data-campaign-theme='lighthouse'] {
+    --throw-linen: #d7c3a3;
+    --throw-surface: var(--throw-linen)
+      url('../../../assets/ui-kit/campaigns/lighthouse/dice/throw-linen.webp') center / cover
+      no-repeat;
+    & .throw-table[open],
+    & .display-dice-stage:popover-open,
+    & .ability-tray {
+      isolation: isolate;
+      background: var(--throw-surface);
+      color: #382b1e;
+    }
+    & .ability-tray {
+      box-shadow: inset 0 0 20px #745a382b;
+    }
+    & .ability-tray-inscription {
+      color: #453422;
+      text-shadow: none;
+    }
+    & .throw-table[open] {
+      pointer-events: auto;
+    }
+    & .throw-table[data-watching][open] {
+      position: fixed;
+      z-index: 12;
+      inset: auto max(12px, env(safe-area-inset-right)) calc(var(--dock-h) + 28px) auto;
+      width: min(20rem, 64vw);
+      height: min(14rem, 29dvh);
+      border: 1px solid #ae945e;
+      border-radius: 5px;
+      box-shadow: 0 8px 24px #39291968;
+    }
+    & .throw-table[data-watching] .throw-table-heading {
+      inset: 4px 4px auto 8px;
+    }
+    & .throw-table[data-watching] .throw-table-heading > span {
+      font-size: 0.98rem;
+    }
+    & .throw-table[data-watching] .throw-table-close {
+      width: 44px;
+      height: 44px;
+    }
+    & .throw-table[data-watching] .dice-plate {
+      position: absolute;
+      inset: auto 0 0;
+      translate: 0 0;
+      width: 100%;
+      min-width: 0;
+      max-width: none;
+      max-height: 45%;
+      padding: 4px 8px;
+      gap: 0;
+      border: 0;
+      box-shadow: none;
+    }
+    & .throw-table::backdrop {
+      background: var(--throw-linen);
+    }
+    & .throw-table-heading {
+      position: absolute;
+      z-index: 1;
+      inset: max(18px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) auto
+        max(18px, env(safe-area-inset-left));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    & .throw-table-heading > span {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #392b1d;
+      font: 600 clamp(1.35rem, 3vmin, 2.1rem)/1.1 var(--font-display);
+    }
+    & .throw-table-close {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      background: #533d2a;
+      border: 1px solid #987747;
+      color: #f8e5bd;
+    }
+    & .throw-table-close:hover {
+      background: #715437;
+    }
+    & .throw-table-close:focus-visible {
+      outline-offset: 3px;
+    }
+    & .throw-table .dice-plate,
+    & .display-dice-stage .dice-plate {
+      inset: auto auto max(4dvh, 19px, env(safe-area-inset-bottom)) 50%;
+      translate: -50% 0;
+      padding: 12px 22px;
+      width: max-content;
+      min-width: min(15rem, 85%);
+      max-width: min(90%, 56rem);
+      max-height: 33dvh;
+      overflow-y: auto;
+      color: #fff1cc;
+      background: #392a1e;
+      border: 1px solid #ae945e;
+      border-radius: 3px;
+      box-shadow:
+        0 0 0 3px #634c35,
+        0 0 0 4px #9b8151,
+        0 5px 14px #3b291963;
+    }
+    & .throw-table .dice-plate-who {
+      color: #e5ca91;
+      justify-content: center;
+    }
+    & .throw-table .dice-plate-line {
+      justify-content: center;
+    }
+  }
+}

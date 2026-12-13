@@ -28,7 +28,6 @@ export function EveningWords({
   const t = useT();
   const ids = useId();
   const { sessions, reread } = useReflections(api, revision);
-  const [cast, setCast] = useState<'shown' | 'failed' | null>(null);
   if (sessions === null || sessions.length === 0) return null;
   const [latest, ...earlier] = sessions;
   if (!latest) return null;
@@ -41,35 +40,6 @@ export function EveningWords({
       <SessionWords session={latest} headed />
       {latest.open && (
         <WriteFor api={api} session={latest} characters={characters} onKept={reread} />
-      )}
-      <div className="action-row">
-        <button
-          type="button"
-          onClick={() => {
-            setCast(null);
-            void api
-              .post('display/cast', { cast: { kind: 'stars' } }, AbortSignal.timeout(20_000))
-              .then(
-                () => {
-                  setCast('shown');
-                },
-                () => {
-                  setCast('failed');
-                },
-              );
-          }}
-        >
-          <Glyph name="live" />
-          {t('Show the stars on the table’s screens')}
-        </button>
-      </div>
-      <p role="status" className="muted evening-status">
-        {cast === 'shown' ? t('The table’s screens show the stars. Wishes stay with you.') : ''}
-      </p>
-      {cast === 'failed' && (
-        <p role="alert" className="authoring-notice error">
-          {t('The stars could not be shown on the table’s screens. Try again.')}
-        </p>
       )}
       {earlier.length > 0 && (
         <details className="evening-earlier">

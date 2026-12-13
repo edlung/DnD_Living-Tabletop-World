@@ -4,7 +4,10 @@ import { useId } from 'react';
 
 import { ABILITY_NAMES, className } from '../character/words.ts';
 import { builderArtUrl } from '../visual/ui-kit.ts';
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
+import type { GlyphName } from '../visual/ui-kit-names.ts';
 import { Field, Problems } from './builder-fields.tsx';
+import { availableOriginFeat } from './builder-draft.ts';
 import { LanguageChoice } from './builder-languages.tsx';
 import type { Builder } from './use-builder.ts';
 
@@ -17,11 +20,13 @@ import type { Builder } from './use-builder.ts';
 /** A row of cards to pick one from: each a name and a line, and its GPT picture where it has one. */
 function Cards<T extends string>({
   label,
+  glyph,
   items,
   chosen,
   onChoose,
 }: {
   readonly label: string;
+  readonly glyph: GlyphName;
   readonly items: readonly {
     readonly id: T;
     readonly name: string;
@@ -34,21 +39,58 @@ function Cards<T extends string>({
   readonly onChoose: (id: T) => void;
 }) {
   return (
-    <div className="builder-cards" role="radiogroup" aria-label={label}>
-      {items.map((item) => (
+    <div
+      className="builder-cards"
+      role="radiogroup"
+      aria-label={label}
+      onKeyDown={(event) => {
+        const radios = Array.from(
+          event.currentTarget.querySelectorAll<HTMLButtonElement>('button'),
+        );
+        const index = radios.indexOf(event.target as HTMLButtonElement);
+        if (index < 0) return;
+        let next: number;
+        switch (event.key) {
+          case 'Home':
+            next = 0;
+            break;
+          case 'End':
+            next = radios.length - 1;
+            break;
+          case 'ArrowLeft':
+          case 'ArrowUp':
+            next = (index + radios.length - 1) % radios.length;
+            break;
+          case 'ArrowRight':
+          case 'ArrowDown':
+            next = (index + 1) % radios.length;
+            break;
+          default:
+            return;
+        }
+        event.preventDefault();
+        radios[next]?.focus();
+        radios[next]?.click();
+      }}
+    >
+      {items.map((item, index) => (
         <button
           key={item.id}
           type="button"
           role="radio"
           aria-checked={chosen === item.id}
+          tabIndex={chosen === item.id || (chosen === null && index === 0) ? 0 : -1}
           lang={item.lang}
           className={item.art ? 'builder-card builder-card--art' : 'builder-card'}
           onClick={() => {
-            onChoose(item.id);
+            if (chosen !== item.id) onChoose(item.id);
           }}
         >
           {item.art && <img className="builder-card-art" src={item.art} alt="" />}
-          <span className="builder-card-name">{item.name}</span>
+          <span className="builder-card-name">
+            {!item.art && <PlayerActionGlyph name={glyph} />}
+            {item.name}
+          </span>
           <span className="builder-card-line">{item.line}</span>
         </button>
       ))}
@@ -70,6 +112,7 @@ export function ClassStep({
     <div className="builder-step">
       <Cards
         label={t('Class')}
+        glyph="character"
         items={options.classes.map((one) => ({
           id: one.classId,
           name: className(t, one.classId),
@@ -84,9 +127,9 @@ export function ClassStep({
           // A new class starts its own choices over.
           update({
             classId,
-            skills: [],
             expertise: [],
-            tools: [],
+            fightingStyle: undefined,
+            order: undefined,
             cantrips: [],
             spells: [],
             spellbook: [],
@@ -136,6 +179,7 @@ export function OriginStep({
       <h3>{t('Species')}</h3>
       <Cards
         label={t('Species')}
+        glyph="party"
         items={options.species.map((one) => ({
           id: one.speciesId,
           lang: one.language === options.language ? undefined : one.language,
@@ -152,7 +196,6 @@ export function OriginStep({
             size: undefined,
             speciesAbility: undefined,
             originFeat: undefined,
-            moreSkills: [],
           });
         }}
       />
@@ -220,7 +263,11 @@ export function OriginStep({
             >
               <option value="">{t('Choose…')}</option>
               {options.originFeats.map((feat) => (
-                <option key={feat.featId} value={feat.featId}>
+                <option
+                  key={feat.featId}
+                  value={feat.featId}
+                  disabled={!availableOriginFeat(feat, background)}
+                >
                   {feat.name}
                 </option>
               ))}
@@ -248,6 +295,7 @@ export function OriginStep({
       <h3>{t('Background')}</h3>
       <Cards
         label={t('Background')}
+        glyph="history"
         items={options.backgrounds.map((one) => ({
           id: one.backgroundId,
           lang: one.language === options.language ? undefined : one.language,
@@ -295,7 +343,9 @@ function AbilityPick({
             onChange(event.target.value as Ability);
           }}
         >
-          <option value="">{t('Choose…')}</option>
+          <option value="" disabled>
+            {t('Choose…')}
+          </option>
           {from.map((ability) => (
             <option key={ability} value={ability}>
               {t(ABILITY_NAMES[ability])}
@@ -351,7 +401,12 @@ function Increases({
             from={raises}
             value={increases.plus2}
             onChange={(plus2) => {
-              builder.update({ increases: { ...increases, plus2 } });
+              builder.update({
+                increases: {
+                  plus2,
+                  plus1: plus2 === increases.plus1 ? increases.plus2 : increases.plus1,
+                },
+              });
             }}
           />
           <AbilityPick
@@ -359,7 +414,12 @@ function Increases({
             from={raises}
             value={increases.plus1}
             onChange={(plus1) => {
-              builder.update({ increases: { ...increases, plus1 } });
+              builder.update({
+                increases: {
+                  plus1,
+                  plus2: plus1 === increases.plus2 ? increases.plus1 : increases.plus2,
+                },
+              });
             }}
           />
         </div>

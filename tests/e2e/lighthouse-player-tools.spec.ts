@@ -8,7 +8,9 @@ import type {
 import type { CharacterSheetResponse } from '../../packages/contracts/src/rules/character-view.ts';
 import type { LobbyResponse } from '../../packages/contracts/src/session/lobby.ts';
 import { expectAccessible } from './support/axe.ts';
+import { chooseBookPage } from './support/lighthouse-reading.ts';
 import { makeLighthouseTable } from './support/lighthouse.ts';
+import { companions, portraitSource } from './support/lighthouse-art.ts';
 import { closePages, freshPage } from './support/pages.ts';
 import { openSheet } from './support/shell.ts';
 import { SIGN_IN_CAMPAIGNS, SIGN_IN_ORIGIN } from './support/sign-in.ts';
@@ -33,9 +35,8 @@ async function takeSeat(p: Page, link: string, name: RegExp) {
 }
 
 async function leaf(p: Page, name: string) {
-  const button = book(p).getByRole('navigation').getByRole('button', { name, exact: true });
-  await button.click();
-  await expect(button).toHaveAttribute('aria-current', 'page');
+  await chooseBookPage(book(p), name);
+  await expect(book(p).locator('.folio-bookmarks [aria-current="page"]')).toHaveText(name);
 }
 
 async function read<T>(page: Page, path: string, perspective = 'DM'): Promise<T> {
@@ -46,7 +47,7 @@ async function read<T>(page: Page, path: string, perspective = 'DM'): Promise<T>
 
 async function notesOf(p: Page) {
   await leaf(p, 'Дневник');
-  await book(p).getByRole('button', { name: 'Личные заметки и предыстория' }).click();
+  await book(p).getByRole('button', { name: 'Мои заметки', exact: true }).click();
   const notes = p.getByRole('dialog').getByRole('region', { name: 'Мои заметки' });
   await expect(notes).toBeVisible();
   return notes;
@@ -96,6 +97,7 @@ test('three Lighthouse seats use their own book, private handouts, notes and mee
   await mine.getByRole('button', { name: 'Сохранить заметку' }).click();
   await expect(mine.locator('.story-notes li')).toContainText(secret);
   await asya.keyboard.press('Escape');
+  await leaf(asya, 'Дневник');
   const journalLink = book(asya).getByRole('button', { name: 'Открытия и материалы' });
   await journalLink.click();
   await asya.reload();
@@ -104,10 +106,7 @@ test('three Lighthouse seats use their own book, private handouts, notes and mee
     .getByRole('button', { name: /^Закрыть:/ })
     .click();
   await expect(journalLink).toBeFocused();
-  await expect(book(asya).getByRole('button', { name: 'Дневник', exact: true })).toHaveAttribute(
-    'aria-current',
-    'page',
-  );
+  await expect(book(asya).locator('.folio-bookmarks [aria-current="page"]')).toHaveText('Дневник');
 
   const title = 'Ключ для Аси';
   const clue = 'В сундуке у восточного окна лежит вторая линза.';
@@ -128,7 +127,9 @@ test('three Lighthouse seats use their own book, private handouts, notes and mee
     .getByRole('button', { name: /^Закрыть:/ })
     .click();
   await expect(book(asya).locator('.folio-new-handout')).toHaveCount(0);
-  await expect(book(asya).locator('.folio-handouts')).toContainText(title);
+  await journalLink.click();
+  await expect(handout).toContainText(clue);
+  await asya.locator('#sheet-journal .sheet-close').click();
   for (const other of [finn, tess]) {
     const theirs = await notesOf(other);
     await expect(theirs.locator('.story-notes li')).toHaveCount(0);
@@ -139,59 +140,33 @@ test('three Lighthouse seats use their own book, private handouts, notes and mee
     );
   }
 
-  await leaf(asya, 'Отряд');
+  await leaf(asya, 'Место');
   const party = book(asya).locator('.folio-companions');
   await expect(party.locator('.rail-member')).toHaveCount(3);
+  const faces = await Promise.all(
+    companions.map((name) =>
+      portraitSource(party.locator('.rail-member').filter({ hasText: name })),
+    ),
+  );
+  expect(new Set(faces).size).toBe(3);
   await party.getByRole('button', { name: /Финн/ }).click();
-  await expect(asya.locator('.detail-panel:not([hidden])')).toContainText('Финн');
+  await expect(asya.locator('dialog.entity-folio:modal')).toContainText('Финн');
   await asya.keyboard.press('Escape');
   await expect(party.getByRole('button', { name: /Финн/ })).toBeFocused();
 
-  await leaf(asya, 'Встреча');
-  const meeting = book(asya).locator('.folio-meeting');
-  await meeting.getByRole('button', { name: 'Я готов', exact: true }).click();
-  await expect(meeting.getByRole('button', { name: 'Готов — отменить' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
-  const when = new Date(Date.now() + 7 * 86400_000).toISOString();
-  expect(
-    (
-      await dm.request.post(path + '/lobby', {
-        headers,
-        params: { perspective: 'DM' },
-        data: {
-          mode: 'online',
-          nextGame: { at: when, note: 'Продолжение у причала' },
-        },
-      })
-    ).ok(),
-  ).toBe(true);
-  await meeting.getByRole('button', { name: 'Приду' }).click();
-  await expect(meeting.getByRole('button', { name: 'Приду' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
-  await expect(book(asya).getByRole('button', { name: 'Экран стола' })).toBeVisible();
-  await book(asya).getByRole('button', { name: 'Правила' }).click();
-  await asya
-    .locator('#sheet-rules')
-    .getByRole('button', { name: /^Закрыть:/ })
-    .click();
-  await expect(book(asya).getByRole('button', { name: 'Правила' })).toBeFocused();
+  await leaf(asya, 'Герой');
+  await expect(book(asya).getByRole('button', { name: 'Экран стола' })).toHaveCount(0);
+  const rules = book(asya).getByRole('button', { name: 'Правила' });
+  await rules.click();
+  await asya.locator('#sheet-rules .sheet-close').click();
+  await expect(rules).toBeFocused();
 
   await startSession(dm);
-  await meeting.getByRole('button', { name: 'Что я могу сделать?' }).click();
-  await expect(asya.locator('dialog.hint-dialog:modal')).toBeVisible();
-  await asya.keyboard.press('Escape');
-  await meeting.getByRole('button', { name: 'Попросить паузу' }).click();
-  await expect(meeting.locator('.pause-asked')).toBeVisible();
-  await expect(dm.locator('.pause-card')).toContainText('Ася');
-  await leaf(finn, 'Встреча');
-  await expect(book(finn).getByRole('button', { name: 'Попросить паузу' })).toBeVisible();
-  await expect(book(finn).locator('.pause-asked')).toHaveCount(0);
-  await expectAccessible(asya, 'the player’s Lighthouse meeting page');
-
+  await leaf(asya, 'Дневник');
+  await leaf(finn, 'Дневник');
+  const meeting = book(asya).locator('.folio-meeting');
+  await expect(book(asya).getByRole('button', { name: 'Я готов', exact: true })).toHaveCount(0);
+  await expectAccessible(asya, 'the player’s in-person journal');
   const session = dm.locator('#sheet-session');
   await session.getByRole('button', { name: 'Завершить сессию', exact: true }).click();
   await session.getByLabel(/^Главное за вечер/).fill('Мы зажгли обе линзы.');
@@ -202,13 +177,14 @@ test('three Lighthouse seats use their own book, private handouts, notes and mee
   const wish = 'Хочу поговорить с хранителем архива.';
   await stars.getByLabel(/^Звезда:/).fill(memory);
   await stars.getByLabel(/^Пожелание:/).fill(wish);
-  await leaf(asya, 'Отряд');
-  await leaf(asya, 'Встреча');
+  await leaf(asya, 'Место');
+  await leaf(asya, 'Дневник');
   await expect(stars.getByLabel(/^Пожелание:/)).toHaveValue(wish);
   await stars.getByRole('button', { name: 'Сохранить', exact: true }).click();
   const otherStars = book(finn).locator('.stars-card');
   await expect(otherStars).toContainText(memory);
   await expect(otherStars).not.toContainText(wish);
+  await leaf(asya, 'Дневник');
   await book(asya).getByRole('button', { name: 'Хроника', exact: true }).click();
   await expect(asya.locator('.chronicle-dialog[open]')).toContainText('Мы зажгли обе линзы.');
 });
@@ -255,6 +231,22 @@ test('a Lighthouse player answers a reaction over an unsaved page and resumes wr
     .getByRole('button', { name: 'Начать: Смотрители причала' })
     .click();
   await expect(asya.getByRole('region', { name: 'Поле боя', exact: true })).toBeVisible();
+  for (const name of companions) {
+    const inOrder = asya.locator('.initiative-entry').filter({ hasText: name });
+    const onMap = asya.locator(`.board--flat .board-square[aria-label*="${name}"]`);
+    expect(await portraitSource(onMap)).toBe(await portraitSource(inOrder));
+    const clear = await onMap.locator('.medallion-face').evaluate((face) => {
+      const { left, right, top, height } = face.getBoundingClientRect();
+      const plates = face.closest('.board')?.querySelectorAll('.board-plate .token-plate') ?? [];
+      return Array.from(plates).every((plate) => {
+        const box = plate.getBoundingClientRect();
+        return (
+          box.right <= left || box.left >= right || box.bottom <= top || box.top >= top + height / 2
+        );
+      });
+    });
+    expect(clear).toBe(true);
+  }
   const path = '/api/campaigns/' + table.campaignId;
   const encounter = async () => {
     const { encounter: fight } = await read<EncounterResponse>(dm, path + '/encounter');
@@ -280,7 +272,7 @@ test('a Lighthouse player answers a reaction over an unsaved page and resumes wr
     await command(dm, path, { type: 'EndTurn', combatantId: fight.currentCombatantId });
     fight = await encounter();
   }
-  await asya.locator('#dock-player-book').click();
+  await asya.getByRole('button', { name: 'В книгу', exact: true }).click();
   const notes = await notesOf(asya);
   await notes.getByRole('button', { name: 'Написать заметку' }).click();
   const draft = notes.getByLabel('Заметка', { exact: true });

@@ -1,7 +1,7 @@
 {
   "modelRequested": "gpt-6-astra",
   "effortRequested": "max",
-  "sourceSha256": "c54cd3290f1855c638a4ce5ce3f88b91c9a9ee9850cb913f3a9782191fc54c66",
+  "sourceSha256": "5f97d69d9f97b96803d67a94e65f4a93af29b7864ae1282ff248e3528c2c7a58",
   "content": {
     "sessions": 8,
     "scenes": 24,
@@ -27,7 +27,7 @@
   "variants": [
     {
       "size": 3,
-      "sha256": "1c0c3c5f4aa3e14e0e6aca04f0a997374832f5867703b979d741f6446c68605b",
+      "sha256": "297911739b770d7f0df99dec742c9ee7c66388db96947af0229e1d4be1ac3f54",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -40,7 +40,7 @@
     },
     {
       "size": 4,
-      "sha256": "6ae0d39129c573bbb461d0e7d3c8d531f968a295ac434b534d7313dc1765b50e",
+      "sha256": "aa3c2712eff6b7eecba103375bed736e23bf060f05b72bc577288a42336347cf",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -53,7 +53,7 @@
     },
     {
       "size": 5,
-      "sha256": "22f47e1bf1d65aeae20487eb0b01c2eb852c4ea874e7a41f390c1192e1131444",
+      "sha256": "8dbf0cac26a7313eff1e30779b51da184f00e6ad972e115fa1b0c5abc9a868e6",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -66,7 +66,7 @@
     },
     {
       "size": 6,
-      "sha256": "76660f22cb62270d1283ac0fdc0348b48f2936615c0b900661a68701c5d9e450",
+      "sha256": "a07d7d000ebfc87cc0102b2db22afd3c48638534a5dbe026d70eaf993a0b7d51",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -79,7 +79,7 @@
     },
     {
       "size": 7,
-      "sha256": "fcb9b51f4e3cf424cd406ae6d24cd60f3288e91914a51b3363a3bc0b1e506013",
+      "sha256": "d5e6bf70cdaeb21794519d31fa7f6dd065ce4c1562bc676730078bfc71338abd",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -92,7 +92,7 @@
     },
     {
       "size": 8,
-      "sha256": "6057ca8233c64408cbd6fdb3fbce4ab1f62b98eb1f1e9faea7c66d4ffd6b382b",
+      "sha256": "37fcf4345feb405df0eb13c2b5bd8e4f4de13cd515619976bf0d8abb2a31de12",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],

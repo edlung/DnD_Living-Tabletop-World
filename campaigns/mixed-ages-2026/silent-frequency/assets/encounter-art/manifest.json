@@ -1,0 +1,393 @@
+{
+  "sheets": {
+    "silent-frequency": {
+      "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Нулевая частота\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Распорядитель подрядчика». Взрослый работник в одинаковом сером жилете, уверенный, что действует по обычной накладной.\nMIDDLE ROW: 4 different individuals of type «Упрямый доброволец». Взрослый горожанин в плаще с нарисованной медной буквой.\nBOTTOM ROW: 4 different individuals of type «Служащий подрядчика». Взрослый служащий с папкой учётных бланков, считающий возвращение оригиналов обычным требованием начальства..\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    },
+    "singles-2": {
+      "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+      "prompt": "Draw ONE high-quality fantasy tabletop game sprite sheet, authentic transparent alpha background. Exactly twelve meticulously painted cutout characters arranged on a regular 4 COLUMN by 3 ROW grid. All in one original premium narrative game illustration style, fine gouache texture, semi-realistic anatomy, warm raking golden rim light from upper left, detailed cloth, readable faces, confident expressive gestures, earthy luminous colours. Entire bodies, shoes visible. Each figure stands alone as a single connected sprite, occupying about 80% of its cell height. Strictly center every figure in its own grid cell, with generous transparent margins between figures on all sides. All adults. No weapons, ground shadow, scenery, speech, words, names, numbers, ground, bases, cell lines, labels, floating items, checkerboards or borders. TOP ROW left to right: stocky bulky 1930s man with red beard, rain-soaked flat cap, ocher oilskin overcoat and tall leather gaiters, low crouch peering left, one hand touching cobblestones but no ground depicted; athletic brown skinned female film studio guard with cropped curly hair in soaked blue-black uniform jacket trimmed with bright gold braid, one hand raised high directing traffic, sturdy shoes; lean elderly tracker with flat cap and olive green souwester wrapped around his shoulders, pale handlebar moustache, a coil of heavy rope over his arm, stepping forward holding magnifier to eye; small severe woman in unmarked tan uniform rain jacket, black fingerless leather gloves, blunt silver bob, dark purple scarf, blowing a whistle. MIDDLE ROW left to right: burly jolly adult porter in rolled up cream shirt, red garters, ink-stained dark patterned waistcoat, suspenders and dark trousers struggling to carry a large hatbox; strong 35 year old security man with short dark beard, ordinary steel blue 1930s factory watch coat and headphones, holding brass torch down by side leaning forward suspiciously; extrovert gossip, elegantly dressed middle-aged man in white dinner jacket with maroon bow tie, ebony mustache, bowing deep in extravagant greeting, cane under one arm; small stout self-important 1930s clerk with blue luminous reading lenses on nose, russet suit, bow tie, carrying huge stack of ledger files up to his chin, belly sticking out. BOTTOM ROW left to right: adult 35 year old stout female factory guard in a bottle green work overcoat, little flower-print kerchief, steel lunch pail hooked on one arm, keys on belt, gesturing out right; fantasy coachyard night watchman in a sweeping dark bronze rain cloak and deep green hood, crouched forward to examine a muddy trail with a bright amber lantern close to his feet; mature 1930s gentleman movie usher with bright burgundy duty armband on a sky blue dress shirt, slicked dark hair, hand shading his eyes from the projector, dark blue trousers; solemn fantasy marshal’s guard in a dark metal cuirass and black hood with silver cross insignia, kneeling on one knee with his head bowed, rich copper-red velvet cape.",
+      "generated": "2026-12-13",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Распорядитель подрядчика",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "crate-standoff-foe-1"
+        ],
+        "4-players": [
+          "crate-standoff-foe-1"
+        ],
+        "5-players": [
+          "crate-standoff-foe-1"
+        ],
+        "6-players": [
+          "crate-standoff-foe-1"
+        ],
+        "7-players": [
+          "crate-standoff-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-257c104849.webp",
+        "figure": "foe-257c104849--figure.webp"
+      }
+    },
+    {
+      "role": "Распорядитель подрядчика",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "crate-standoff-foe-2"
+        ],
+        "4-players": [
+          "crate-standoff-foe-2"
+        ],
+        "5-players": [
+          "crate-standoff-foe-2"
+        ],
+        "6-players": [
+          "crate-standoff-foe-2"
+        ],
+        "7-players": [
+          "crate-standoff-foe-2"
+        ]
+      },
+      "sha256": "8fa11769fca214deaad66374a29fb172ecd1fb3850319e1b92b5029a73934c11",
+      "cell": 1,
+      "rect": {
+        "left": 101,
+        "top": 6,
+        "width": 181,
+        "height": 351
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Распорядитель подрядчика",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "crate-standoff-foe-3"
+        ],
+        "5-players": [
+          "crate-standoff-foe-3"
+        ],
+        "6-players": [
+          "crate-standoff-foe-3"
+        ],
+        "7-players": [
+          "crate-standoff-foe-3"
+        ]
+      },
+      "sha256": "a986aa91f5a612ebb706c19555aef48510a3ae6d7b9ed2b6a81a3e5c891db32f",
+      "cell": 2,
+      "rect": {
+        "left": 421,
+        "top": 37,
+        "width": 257,
+        "height": 320
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Распорядитель подрядчика",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "crate-standoff-foe-4"
+        ],
+        "7-players": [
+          "crate-standoff-foe-4"
+        ]
+      },
+      "sha256": "6deb2031f11cafd9b41e6df265fa71905d19c28cdbc0185f9202791bffdf65f4",
+      "cell": 3,
+      "rect": {
+        "left": 799,
+        "top": 33,
+        "width": 242,
+        "height": 323
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Распорядитель подрядчика",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "crate-standoff-foe-5"
+        ]
+      },
+      "sha256": "9f40380513ddf316dcfeb4b98cc68efbccca7879e098619bd15a4173251673be",
+      "cell": 4,
+      "rect": {
+        "left": 1164,
+        "top": 7,
+        "width": 172,
+        "height": 350
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Упрямый доброволец",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "terrace-standoff-foe-1"
+        ],
+        "4-players": [
+          "terrace-standoff-foe-1"
+        ],
+        "5-players": [
+          "terrace-standoff-foe-1"
+        ],
+        "6-players": [
+          "terrace-standoff-foe-1"
+        ],
+        "7-players": [
+          "terrace-standoff-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-13de720e49.webp",
+        "figure": "foe-13de720e49--figure.webp"
+      }
+    },
+    {
+      "role": "Упрямый доброволец",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "terrace-standoff-foe-2"
+        ],
+        "4-players": [
+          "terrace-standoff-foe-2"
+        ],
+        "5-players": [
+          "terrace-standoff-foe-2"
+        ],
+        "6-players": [
+          "terrace-standoff-foe-2"
+        ],
+        "7-players": [
+          "terrace-standoff-foe-2"
+        ]
+      },
+      "sha256": "eac9515bdd6ab9cd53eb363f11419debdc26af8abf2f3e5860bd31ca14b2bacc",
+      "cell": 5,
+      "rect": {
+        "left": 45,
+        "top": 366,
+        "width": 276,
+        "height": 353
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Упрямый доброволец",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "terrace-standoff-foe-3"
+        ],
+        "5-players": [
+          "terrace-standoff-foe-3"
+        ],
+        "6-players": [
+          "terrace-standoff-foe-3"
+        ],
+        "7-players": [
+          "terrace-standoff-foe-3"
+        ]
+      },
+      "sha256": "0fed8f41bc6ce38f6adff4f8f6385d919c1baa8137f02f3a30900e8f84ed68e1",
+      "cell": 6,
+      "rect": {
+        "left": 402,
+        "top": 401,
+        "width": 269,
+        "height": 316
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Упрямый доброволец",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "terrace-standoff-foe-4"
+        ],
+        "7-players": [
+          "terrace-standoff-foe-4"
+        ]
+      },
+      "sha256": "250c06f59836dc4557ed27406adc8bcdd7d3192ab9e16fc58cafc2f1a97185ee",
+      "cell": 7,
+      "rect": {
+        "left": 763,
+        "top": 403,
+        "width": 269,
+        "height": 313
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Упрямый доброволец",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "terrace-standoff-foe-5"
+        ]
+      },
+      "sha256": "3e4a82d483aa0cfb32fadb89dd12ee30cef823ffdb3885080920d18f336fa557",
+      "cell": 8,
+      "rect": {
+        "left": 1137,
+        "top": 371,
+        "width": 258,
+        "height": 347
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Служащий подрядчика",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "papers-standoff-foe-1"
+        ],
+        "4-players": [
+          "papers-standoff-foe-1"
+        ],
+        "5-players": [
+          "papers-standoff-foe-1"
+        ],
+        "6-players": [
+          "papers-standoff-foe-1"
+        ],
+        "7-players": [
+          "papers-standoff-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-28ec8104ec.webp",
+        "figure": "foe-28ec8104ec--figure.webp"
+      }
+    },
+    {
+      "role": "Служащий подрядчика",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "papers-standoff-foe-2"
+        ],
+        "4-players": [
+          "papers-standoff-foe-2"
+        ],
+        "5-players": [
+          "papers-standoff-foe-2"
+        ],
+        "6-players": [
+          "papers-standoff-foe-2"
+        ],
+        "7-players": [
+          "papers-standoff-foe-2"
+        ]
+      },
+      "sha256": "a624488741a72dac485a5df023eb9378d6f1c5e7734cd1db0ceec619e4e7c4e8",
+      "cell": 8,
+      "rect": {
+        "left": 1182,
+        "top": 365,
+        "width": 200,
+        "height": 357
+      },
+      "sheet": "singles-2",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Служащий подрядчика",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "papers-standoff-foe-3"
+        ],
+        "5-players": [
+          "papers-standoff-foe-3"
+        ],
+        "6-players": [
+          "papers-standoff-foe-3"
+        ],
+        "7-players": [
+          "papers-standoff-foe-3"
+        ]
+      },
+      "sha256": "649393b15922e66f949e86a0f655f2c94cc6aa2675d5a58242d0e9f570f246a0",
+      "cell": 10,
+      "rect": {
+        "left": 417,
+        "top": 763,
+        "width": 244,
+        "height": 316
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Служащий подрядчика",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "papers-standoff-foe-4"
+        ],
+        "7-players": [
+          "papers-standoff-foe-4"
+        ]
+      },
+      "sha256": "309695fb9e9b734e6a1c04e3078d91f7fa7826081cefc8589fbfe4ad043d8cad",
+      "cell": 11,
+      "rect": {
+        "left": 779,
+        "top": 759,
+        "width": 237,
+        "height": 324
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Служащий подрядчика",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "papers-standoff-foe-5"
+        ]
+      },
+      "sha256": "6734138c4b05fd19d1c08de8549f660ba22d995e1d745a1e16393160f9ca5259",
+      "cell": 12,
+      "rect": {
+        "left": 1184,
+        "top": 727,
+        "width": 190,
+        "height": 357
+      },
+      "sheet": "silent-frequency",
+      "file": "actor-15.webp"
+    }
+  ]
+}

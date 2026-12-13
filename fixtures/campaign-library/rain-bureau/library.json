@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ac975e43c5a57e0f20039f4410bcf86dd53eac00d84357a878be37d8f78818c5"
+   "digest": "fb3f36e04567a2c4a4dc529ff5258066fd41e142dc59bc4775554fefc88267fa"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "559e74abefe8ee10aed47f171f60d9e12b852a6156cff92719af8bae2bcd8345"
+   "digest": "f3918cb630848d9def5172e4a9d4e77b408764a9104b4c13fddb4b0b802f5a82"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "30cfb028240d0a51c7945c2b0d945751cc0675b0f2140baa8e4ddf21e9ea361a"
+   "digest": "33c811425144266ece85dff3afb0f5b29a61bcd70b013bd9db5e686a9b560881"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "babf3a37c990c11c50402b9c09ce37bcc06a3426de75b8f80d06e9ddd3eb32ce"
+   "digest": "bb3800fd5fde2e83eead1cb2929f6038f1108c9a3c091fc0807647ed0c9e012c"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "4fdf447c81bf94ca52542191587d7ab7cf8b402652ad1620f21f0b2d301a724f"
+   "digest": "34779a3bb35d7106ad3db2e99aba6e0a4c293e8741afe2fcc4cd2b73168cf329"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "3646ca1e573f3811e3cd4a389dda2d12a86fc59004b6ca960bbff27d209fbe22"
+  "sha256": "60bbfbaf7b8733c371994220d809c59085d58a386518c1afc6dffb7abfc77673",
+  "illustrations": "campaigns/mixed-ages-2026/rain-bureau/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1082,258 +1083,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-0110213c0b.webp",
-   "sha256": "b237c672aa35a1949808e406b87bba1b55f22ea0dc8ade14a38359f2c689b767",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плащ на лёгком каркасе",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2"
-    ],
-    "4-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3"
-    ],
-    "5-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3"
-    ],
-    "6-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3",
-     "cloak-guards-foe-4"
-    ],
-    "7-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3",
-     "cloak-guards-foe-4",
-     "cloak-guards-foe-5"
-    ]
-   },
-   "file": "foe-0110213c0b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-0110213c0b.webp",
-   "sha256": "b237c672aa35a1949808e406b87bba1b55f22ea0dc8ade14a38359f2c689b767",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плащ на лёгком каркасе",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2"
-    ],
-    "4-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3"
-    ],
-    "5-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3"
-    ],
-    "6-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3",
-     "cloak-guards-foe-4"
-    ],
-    "7-players": [
-     "cloak-guards-foe-1",
-     "cloak-guards-foe-2",
-     "cloak-guards-foe-3",
-     "cloak-guards-foe-4",
-     "cloak-guards-foe-5"
-    ]
-   },
-   "file": "foe-0110213c0b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-0110213c0b.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-81d38d2cad.webp",
-   "sha256": "7c1819c192f09462928773297d3786da4856614f80d4ece8827db8d53f328432",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каркасный дублёр",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2"
-    ],
-    "4-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3"
-    ],
-    "5-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3"
-    ],
-    "6-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3",
-     "frame-doubles-foe-4"
-    ],
-    "7-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3",
-     "frame-doubles-foe-4",
-     "frame-doubles-foe-5"
-    ]
-   },
-   "file": "foe-81d38d2cad.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-81d38d2cad.webp",
-   "sha256": "7c1819c192f09462928773297d3786da4856614f80d4ece8827db8d53f328432",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Каркасный дублёр",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2"
-    ],
-    "4-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3"
-    ],
-    "5-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3"
-    ],
-    "6-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3",
-     "frame-doubles-foe-4"
-    ],
-    "7-players": [
-     "frame-doubles-foe-1",
-     "frame-doubles-foe-2",
-     "frame-doubles-foe-3",
-     "frame-doubles-foe-4",
-     "frame-doubles-foe-5"
-    ]
-   },
-   "file": "foe-81d38d2cad--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-81d38d2cad.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-335d98bcc8.webp",
-   "sha256": "4ee0ea5b6b992500fcce5aa5414c820a42e8aeccc85262ebafe9745d04c991bc",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Зонтичный статист",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2"
-    ],
-    "4-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3"
-    ],
-    "5-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3"
-    ],
-    "6-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3",
-     "umbrella-extras-foe-4"
-    ],
-    "7-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3",
-     "umbrella-extras-foe-4",
-     "umbrella-extras-foe-5"
-    ]
-   },
-   "file": "foe-335d98bcc8.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-335d98bcc8.webp",
-   "sha256": "4ee0ea5b6b992500fcce5aa5414c820a42e8aeccc85262ebafe9745d04c991bc",
-   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Зонтичный статист",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2"
-    ],
-    "4-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3"
-    ],
-    "5-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3"
-    ],
-    "6-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3",
-     "umbrella-extras-foe-4"
-    ],
-    "7-players": [
-     "umbrella-extras-foe-1",
-     "umbrella-extras-foe-2",
-     "umbrella-extras-foe-3",
-     "umbrella-extras-foe-4",
-     "umbrella-extras-foe-5"
-    ]
-   },
-   "file": "foe-335d98bcc8--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-335d98bcc8.webp"
-  },
-  {
    "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/npcs-vera.webp",
    "sha256": "455b075cf92c93511a2ad27bbaa24686bb0dd7ed4878e6b5580b431e8613971f",
    "originalSha256": "75f7adb1f17c2280f2ace8b0ee528bc80b63d490d812443b55c6ce4195381f52",
@@ -1750,6 +1499,762 @@
     ],
     "7-players": [
      "civic-table"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-0110213c0b.webp",
+   "sha256": "b237c672aa35a1949808e406b87bba1b55f22ea0dc8ade14a38359f2c689b767",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плащ на лёгком каркасе",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cloak-guards-foe-1"
+    ],
+    "4-players": [
+     "cloak-guards-foe-1"
+    ],
+    "5-players": [
+     "cloak-guards-foe-1"
+    ],
+    "6-players": [
+     "cloak-guards-foe-1"
+    ],
+    "7-players": [
+     "cloak-guards-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-0110213c0b.webp",
+   "sha256": "b237c672aa35a1949808e406b87bba1b55f22ea0dc8ade14a38359f2c689b767",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плащ на лёгком каркасе",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cloak-guards-foe-1"
+    ],
+    "4-players": [
+     "cloak-guards-foe-1"
+    ],
+    "5-players": [
+     "cloak-guards-foe-1"
+    ],
+    "6-players": [
+     "cloak-guards-foe-1"
+    ],
+    "7-players": [
+     "cloak-guards-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "284932d358684802ac3420c8fd6cb6fe80ea23c9473611420061cca87bb1ea8c",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 1. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "cloak-guards-foe-2"
+    ],
+    "4-players": [
+     "cloak-guards-foe-2"
+    ],
+    "5-players": [
+     "cloak-guards-foe-2"
+    ],
+    "6-players": [
+     "cloak-guards-foe-2"
+    ],
+    "7-players": [
+     "cloak-guards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "284932d358684802ac3420c8fd6cb6fe80ea23c9473611420061cca87bb1ea8c",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 1. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "cloak-guards-foe-2"
+    ],
+    "4-players": [
+     "cloak-guards-foe-2"
+    ],
+    "5-players": [
+     "cloak-guards-foe-2"
+    ],
+    "6-players": [
+     "cloak-guards-foe-2"
+    ],
+    "7-players": [
+     "cloak-guards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "b2598e0167510ba652d15b932519d44652f273dd4e66783ab8f160d89b7e0760",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 2. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "cloak-guards-foe-3"
+    ],
+    "5-players": [
+     "cloak-guards-foe-3"
+    ],
+    "6-players": [
+     "cloak-guards-foe-3"
+    ],
+    "7-players": [
+     "cloak-guards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "b2598e0167510ba652d15b932519d44652f273dd4e66783ab8f160d89b7e0760",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 2. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "cloak-guards-foe-3"
+    ],
+    "5-players": [
+     "cloak-guards-foe-3"
+    ],
+    "6-players": [
+     "cloak-guards-foe-3"
+    ],
+    "7-players": [
+     "cloak-guards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "29c475a671adf68a0dcd88c872ab9c59a4393c4dd8a2d07d5588b67a1dca776a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 3. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "cloak-guards-foe-4"
+    ],
+    "7-players": [
+     "cloak-guards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "29c475a671adf68a0dcd88c872ab9c59a4393c4dd8a2d07d5588b67a1dca776a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 3. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "cloak-guards-foe-4"
+    ],
+    "7-players": [
+     "cloak-guards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "aaa3b72c2a3dffd8f0e81220e35b3b98e433105f490d343bdab8ee399ac18805",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 4. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "cloak-guards-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "aaa3b72c2a3dffd8f0e81220e35b3b98e433105f490d343bdab8ee399ac18805",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 4. Плащ на лёгком каркасе",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "cloak-guards-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-81d38d2cad.webp",
+   "sha256": "7c1819c192f09462928773297d3786da4856614f80d4ece8827db8d53f328432",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каркасный дублёр",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "frame-doubles-foe-1"
+    ],
+    "4-players": [
+     "frame-doubles-foe-1"
+    ],
+    "5-players": [
+     "frame-doubles-foe-1"
+    ],
+    "6-players": [
+     "frame-doubles-foe-1"
+    ],
+    "7-players": [
+     "frame-doubles-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-81d38d2cad.webp",
+   "sha256": "7c1819c192f09462928773297d3786da4856614f80d4ece8827db8d53f328432",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Каркасный дублёр",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "frame-doubles-foe-1"
+    ],
+    "4-players": [
+     "frame-doubles-foe-1"
+    ],
+    "5-players": [
+     "frame-doubles-foe-1"
+    ],
+    "6-players": [
+     "frame-doubles-foe-1"
+    ],
+    "7-players": [
+     "frame-doubles-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "4f8cb7118b0e049c8d4ff141aeae8cdf81ea73b32602c8c7e9097965a90368ac",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 5. Каркасный дублёр",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "frame-doubles-foe-2"
+    ],
+    "4-players": [
+     "frame-doubles-foe-2"
+    ],
+    "5-players": [
+     "frame-doubles-foe-2"
+    ],
+    "6-players": [
+     "frame-doubles-foe-2"
+    ],
+    "7-players": [
+     "frame-doubles-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "4f8cb7118b0e049c8d4ff141aeae8cdf81ea73b32602c8c7e9097965a90368ac",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 5. Каркасный дублёр",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "frame-doubles-foe-2"
+    ],
+    "4-players": [
+     "frame-doubles-foe-2"
+    ],
+    "5-players": [
+     "frame-doubles-foe-2"
+    ],
+    "6-players": [
+     "frame-doubles-foe-2"
+    ],
+    "7-players": [
+     "frame-doubles-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "e434a4753e51424e70cb7904a33742a06414f92fe9e763efa9a782cc644de9b4",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 6. Каркасный дублёр",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "frame-doubles-foe-3"
+    ],
+    "5-players": [
+     "frame-doubles-foe-3"
+    ],
+    "6-players": [
+     "frame-doubles-foe-3"
+    ],
+    "7-players": [
+     "frame-doubles-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "e434a4753e51424e70cb7904a33742a06414f92fe9e763efa9a782cc644de9b4",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 6. Каркасный дублёр",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "frame-doubles-foe-3"
+    ],
+    "5-players": [
+     "frame-doubles-foe-3"
+    ],
+    "6-players": [
+     "frame-doubles-foe-3"
+    ],
+    "7-players": [
+     "frame-doubles-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "a3d2a20707851533ae510eee671e6a9c8fa3f623ee78fe9fab771a5e0b4c5a1a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 7. Каркасный дублёр",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "frame-doubles-foe-4"
+    ],
+    "7-players": [
+     "frame-doubles-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "a3d2a20707851533ae510eee671e6a9c8fa3f623ee78fe9fab771a5e0b4c5a1a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 7. Каркасный дублёр",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "frame-doubles-foe-4"
+    ],
+    "7-players": [
+     "frame-doubles-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "1a4c45339a490e90f8a8693fddf513f50e685deb5ce34097814194231d5adc18",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 8. Каркасный дублёр",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "frame-doubles-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "1a4c45339a490e90f8a8693fddf513f50e685deb5ce34097814194231d5adc18",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 8. Каркасный дублёр",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "frame-doubles-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-335d98bcc8.webp",
+   "sha256": "4ee0ea5b6b992500fcce5aa5414c820a42e8aeccc85262ebafe9745d04c991bc",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Зонтичный статист",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "4-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/table/foes-foe-335d98bcc8.webp",
+   "sha256": "4ee0ea5b6b992500fcce5aa5414c820a42e8aeccc85262ebafe9745d04c991bc",
+   "originalSha256": "39dec74f9819b9ebd0cf0f5893dcda688f04e4a52d7e407ef6b444f2958d373c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Зонтичный статист",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "4-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-1"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "d59761e67b873d73a40c081ffb89b8206f4a1acadc1b1fc7b4888e21e6eb7048",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 9. Зонтичный статист",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "4-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "d59761e67b873d73a40c081ffb89b8206f4a1acadc1b1fc7b4888e21e6eb7048",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 9. Зонтичный статист",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "4-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-2"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "d3ae7417e35136147263984bfe8bcf4106c67cd6cff5997e2d25b45cb0065342",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 10. Зонтичный статист",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "d3ae7417e35136147263984bfe8bcf4106c67cd6cff5997e2d25b45cb0065342",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 10. Зонтичный статист",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "5-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "6-players": [
+     "umbrella-extras-foe-3"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "8efba823e0b0fce108c2e1ca3c12479df3a7666aee624c753eb554d33a65c738",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 11. Зонтичный статист",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "umbrella-extras-foe-4"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "8efba823e0b0fce108c2e1ca3c12479df3a7666aee624c753eb554d33a65c738",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 11. Зонтичный статист",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "umbrella-extras-foe-4"
+    ],
+    "7-players": [
+     "umbrella-extras-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "4cb11996cf180c7b22e2c50011352715f20b97d171d04803500d97a1e3c4400a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 12. Зонтичный статист",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "umbrella-extras-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/rain-bureau/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "4cb11996cf180c7b22e2c50011352715f20b97d171d04803500d97a1e3c4400a",
+   "originalSha256": "26ede90e3d73429b4c6f7a1cf505b89fe5357a2b06659327e319215f259e0cd9",
+   "generated": "2026-12-12",
+   "prompt": "Sheet rain-bureau, cell 12. Зонтичный статист",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "umbrella-extras-foe-5"
     ]
    }
   },

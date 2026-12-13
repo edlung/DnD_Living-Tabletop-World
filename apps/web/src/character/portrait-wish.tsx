@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { CommandResult } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -85,6 +86,7 @@ export function PortraitWish({
         </p>
         <div className="action-row">
           <button type="submit" disabled={typed === '' || busy}>
+            <PlayerActionGlyph name="picture" />
             {t(asked === null ? 'Ask for a portrait' : 'Change the wish')}
           </button>
         </div>

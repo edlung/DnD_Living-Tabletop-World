@@ -379,7 +379,12 @@ export function CombatPanel({
       aria-label={t('Battlefield')}
       onKeyDown={onKeyDown}
     >
-      <InitiativeStrip encounter={encounter} actorId={actorId} imageOf={imageOf} />
+      <InitiativeStrip
+        encounter={encounter}
+        actorId={actorId}
+        imageOf={imageOf}
+        followTurn={view.sideLabels === true}
+      />
       <ActiveCard api={api} encounter={encounter} actorId={actorId} imageOf={imageOf} />
       <Board
         encounter={encounter}

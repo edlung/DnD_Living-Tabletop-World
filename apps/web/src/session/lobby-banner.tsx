@@ -8,13 +8,14 @@ import { useResource } from '../api/resource.ts';
 import { recapParagraphs } from '../chronicle/book-chapters.ts';
 import { Previously, usePreviously } from '../chronicle/previously.tsx';
 import { PauseAsk } from '../pause/pause-ask.tsx';
+import { awaitingResume } from '../pause/use-pause-ask.ts';
 import { calendarHref, NextGameLine, useCalendarFile } from '../ritual/next-game.tsx';
 import { AgreementCard } from '../ritual/agreement.tsx';
 import { ComingAsk } from '../ritual/coming.tsx';
 import { useEnding } from '../ritual/ending.ts';
 import { FinishedCard } from '../ritual/keepsake-card.tsx';
 import { StarsCard } from '../ritual/stars-card.tsx';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 
 /**
  * A player's view of the table around a session (docs/adr/0043-dm-screen.md §6): while no session
@@ -35,6 +36,9 @@ export function LobbyBanner({
   onOpenBook,
   beside,
   fightSlot = null,
+  lobbyInPanels = false,
+  bookHome = false,
+  journal = false,
 }: {
   readonly api: WorldApi;
   /** The acting character; none, no player's banner. */
@@ -47,6 +51,9 @@ export function LobbyBanner({
    * clear of the turn order; none outside a fight.
    */
   readonly fightSlot?: string | null;
+  readonly lobbyInPanels?: boolean;
+  readonly bookHome?: boolean;
+  readonly journal?: boolean;
   /** Opens the book at a chapter. */
   readonly onOpenChronicle: (chronicleId: string) => void;
   /** Opens the campaign's whole book. */
@@ -55,7 +62,11 @@ export function LobbyBanner({
   const t = useT();
   const language = useLanguage();
   const load = useCallback((signal: AbortSignal) => api.get<LobbyResponse>('lobby', signal), [api]);
-  const lobby = useResource(`lobby:${actorId ?? ''}`, load);
+  const lobby = useResource(
+    `lobby:${actorId ?? ''}`,
+    load,
+    !isDm && actorId !== null ? awaitingResume : undefined,
+  );
   const [busy, setBusy] = useState(false);
   const calendarFile = useCalendarFile();
   const end = useEnding(api);
@@ -101,6 +112,23 @@ export function LobbyBanner({
     );
   }
   if (isDm || actorId === null) return null;
+  if (bookHome)
+    return (
+      <>
+        {paused ? (
+          <p className="folio-health-note">
+            {t('The DM paused the game. It waits until they resume.')}
+          </p>
+        ) : (
+          <AgreementCard api={api} characterId={actorId} />
+        )}
+        {session === null && (
+          <div hidden={!journal}>
+            <StarsCard api={api} characterId={actorId} />
+          </div>
+        )}
+      </>
+    );
   const mine = characters.find((entry) => entry.character.entityId === actorId);
   // A game in play has no lobby; the table's agreement still asks to be read (a campaign may
   // begin with its first session already open).
@@ -119,9 +147,9 @@ export function LobbyBanner({
       </>
     );
   }
-  return (
+  const lobbyCards = (
     <>
-      <div className="lobby-banner">
+      <div className="lobby-banner" data-awaiting-session={session === null || undefined}>
         <Glyph name={paused ? 'time' : 'party'} />
         {session !== null ? (
           <span>{t('The DM paused the game. It waits until they resume.')}</span>
@@ -150,6 +178,7 @@ export function LobbyBanner({
                     });
                 }}
               >
+                <PlayerActionGlyph name={mine.ready ? 'undo' : 'ready'} />
                 {mine.ready ? t('Ready — undo') : t('I am ready')}
               </button>
             )}
@@ -180,6 +209,12 @@ export function LobbyBanner({
       {session === null && <LobbyPreviously api={api} onOpenChronicle={onOpenChronicle} />}
     </>
   );
+  // A preview fight can start before the session. Its table cards stay in Battle panels;
+  // the full map and its End turn control remain reachable.
+  if (session === null && lobbyInPanels && fightSlot) {
+    return slot?.isConnected ? createPortal(lobbyCards, slot) : null;
+  }
+  return lobbyCards;
 }
 
 /**
@@ -227,6 +262,7 @@ function LobbyPreviously({
               setOpen(false);
             }}
           >
+            <PlayerActionGlyph name="close" />
             {t('Close the recap')}
           </button>
         </div>
@@ -253,6 +289,7 @@ function LobbyPreviously({
             } else setOpen(true);
           }}
         >
+          <PlayerActionGlyph name="chapter" />
           {t('Read the recap')}
         </button>
         <button
@@ -261,6 +298,7 @@ function LobbyPreviously({
             setHidden(true);
           }}
         >
+          <PlayerActionGlyph name="hide" />
           {t('Hide the recap')}
         </button>
       </div>

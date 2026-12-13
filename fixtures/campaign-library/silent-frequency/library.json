@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "85e526138c4e8ecf2d55091b479b7ac614a2da92fa2ecc0d7a2863ccc6b9d189"
+   "digest": "32216b28ec3d4348547b8b68f96a68ffea01da28b81e60e14ab179f00eae9aa9"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "ba53aefb99ea76c3ee8e1f7845ca92c4ec35b61ee4360c88ee9fc1c86069906c"
+   "digest": "16ee1ddce435ec7d4bc50787c2f93f9163d5f9aff00b7f16c8974ef279ee9571"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "5d238641767d336be77d0b04533348cfddc962018b12010c8540324d00bb29f7"
+   "digest": "a3fa2326a2678b56564d5180c6b9a8aa7c24c2073d20948e653a9dc040ac7550"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "dda2b565f24673a8405da36fbfcb5bbb8f9a71dd4224a16d6db7c226d5dd3ddc"
+   "digest": "f85b376d25946e3c35731d20386986dbaaff83985daa90c431e47d191e9b7f7e"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "2db42cb65d351435cce5c7a53fdd503d69e6f5471e806b3e9a93dd3be4eb79f1"
+   "digest": "98c1d175f704696f3b1b4db63af2d4fe9d7867152a9c301da6c6be891f506cc1"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "447fbec5991803e61fae02588953b6e4d7eb1c0fa045783bc43bdf056558cc25"
+  "sha256": "c5b2845875f20e3a748e6facda776e4c4605881f3012e9989ad7fdaafa37be60",
+  "illustrations": "campaigns/mixed-ages-2026/silent-frequency/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1112,258 +1113,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-257c104849.webp",
-   "sha256": "c0d7be119e08367a6e127df9bc0c4dbf77cccef307b67666b71f62a515aec39a",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Распорядитель подрядчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2"
-    ],
-    "4-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3"
-    ],
-    "5-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3"
-    ],
-    "6-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3",
-     "crate-standoff-foe-4"
-    ],
-    "7-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3",
-     "crate-standoff-foe-4",
-     "crate-standoff-foe-5"
-    ]
-   },
-   "file": "foe-257c104849.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-257c104849.webp",
-   "sha256": "c0d7be119e08367a6e127df9bc0c4dbf77cccef307b67666b71f62a515aec39a",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Распорядитель подрядчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2"
-    ],
-    "4-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3"
-    ],
-    "5-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3"
-    ],
-    "6-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3",
-     "crate-standoff-foe-4"
-    ],
-    "7-players": [
-     "crate-standoff-foe-1",
-     "crate-standoff-foe-2",
-     "crate-standoff-foe-3",
-     "crate-standoff-foe-4",
-     "crate-standoff-foe-5"
-    ]
-   },
-   "file": "foe-257c104849--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-257c104849.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-13de720e49.webp",
-   "sha256": "932dbd3a0381ba45ddf19a6a2c84899e835afebf17f5d59cdb782d2fc20c5f88",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый доброволец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2"
-    ],
-    "4-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3"
-    ],
-    "5-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3"
-    ],
-    "6-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3",
-     "terrace-standoff-foe-4"
-    ],
-    "7-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3",
-     "terrace-standoff-foe-4",
-     "terrace-standoff-foe-5"
-    ]
-   },
-   "file": "foe-13de720e49.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-13de720e49.webp",
-   "sha256": "932dbd3a0381ba45ddf19a6a2c84899e835afebf17f5d59cdb782d2fc20c5f88",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый доброволец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2"
-    ],
-    "4-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3"
-    ],
-    "5-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3"
-    ],
-    "6-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3",
-     "terrace-standoff-foe-4"
-    ],
-    "7-players": [
-     "terrace-standoff-foe-1",
-     "terrace-standoff-foe-2",
-     "terrace-standoff-foe-3",
-     "terrace-standoff-foe-4",
-     "terrace-standoff-foe-5"
-    ]
-   },
-   "file": "foe-13de720e49--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-13de720e49.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-28ec8104ec.webp",
-   "sha256": "6bf86c384b85b9135f0114938b3df0aa0a2b344e50e367665dc6a40a178223da",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Служащий подрядчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2"
-    ],
-    "4-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3"
-    ],
-    "5-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3"
-    ],
-    "6-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3",
-     "papers-standoff-foe-4"
-    ],
-    "7-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3",
-     "papers-standoff-foe-4",
-     "papers-standoff-foe-5"
-    ]
-   },
-   "file": "foe-28ec8104ec.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-28ec8104ec.webp",
-   "sha256": "6bf86c384b85b9135f0114938b3df0aa0a2b344e50e367665dc6a40a178223da",
-   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Служащий подрядчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2"
-    ],
-    "4-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3"
-    ],
-    "5-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3"
-    ],
-    "6-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3",
-     "papers-standoff-foe-4"
-    ],
-    "7-players": [
-     "papers-standoff-foe-1",
-     "papers-standoff-foe-2",
-     "papers-standoff-foe-3",
-     "papers-standoff-foe-4",
-     "papers-standoff-foe-5"
-    ]
-   },
-   "file": "foe-28ec8104ec--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-28ec8104ec.webp"
-  },
-  {
    "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/npcs-nora-vinter.webp",
    "sha256": "a68226e1715845351ceed65dec50dd5cd2ccd8550d31f8bdc0443427a16ccbf6",
    "originalSha256": "05e33920788f11bb7ce15c977b74d797bdb531e1342bd248dbabdd6e3e611757",
@@ -1780,6 +1529,762 @@
     ],
     "7-players": [
      "glass-arcade"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-257c104849.webp",
+   "sha256": "c0d7be119e08367a6e127df9bc0c4dbf77cccef307b67666b71f62a515aec39a",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Распорядитель подрядчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crate-standoff-foe-1"
+    ],
+    "4-players": [
+     "crate-standoff-foe-1"
+    ],
+    "5-players": [
+     "crate-standoff-foe-1"
+    ],
+    "6-players": [
+     "crate-standoff-foe-1"
+    ],
+    "7-players": [
+     "crate-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-257c104849.webp",
+   "sha256": "c0d7be119e08367a6e127df9bc0c4dbf77cccef307b67666b71f62a515aec39a",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Распорядитель подрядчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crate-standoff-foe-1"
+    ],
+    "4-players": [
+     "crate-standoff-foe-1"
+    ],
+    "5-players": [
+     "crate-standoff-foe-1"
+    ],
+    "6-players": [
+     "crate-standoff-foe-1"
+    ],
+    "7-players": [
+     "crate-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "8fa11769fca214deaad66374a29fb172ecd1fb3850319e1b92b5029a73934c11",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 1. Распорядитель подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "crate-standoff-foe-2"
+    ],
+    "4-players": [
+     "crate-standoff-foe-2"
+    ],
+    "5-players": [
+     "crate-standoff-foe-2"
+    ],
+    "6-players": [
+     "crate-standoff-foe-2"
+    ],
+    "7-players": [
+     "crate-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "8fa11769fca214deaad66374a29fb172ecd1fb3850319e1b92b5029a73934c11",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 1. Распорядитель подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "crate-standoff-foe-2"
+    ],
+    "4-players": [
+     "crate-standoff-foe-2"
+    ],
+    "5-players": [
+     "crate-standoff-foe-2"
+    ],
+    "6-players": [
+     "crate-standoff-foe-2"
+    ],
+    "7-players": [
+     "crate-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "a986aa91f5a612ebb706c19555aef48510a3ae6d7b9ed2b6a81a3e5c891db32f",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 2. Распорядитель подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "crate-standoff-foe-3"
+    ],
+    "5-players": [
+     "crate-standoff-foe-3"
+    ],
+    "6-players": [
+     "crate-standoff-foe-3"
+    ],
+    "7-players": [
+     "crate-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "a986aa91f5a612ebb706c19555aef48510a3ae6d7b9ed2b6a81a3e5c891db32f",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 2. Распорядитель подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "crate-standoff-foe-3"
+    ],
+    "5-players": [
+     "crate-standoff-foe-3"
+    ],
+    "6-players": [
+     "crate-standoff-foe-3"
+    ],
+    "7-players": [
+     "crate-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "6deb2031f11cafd9b41e6df265fa71905d19c28cdbc0185f9202791bffdf65f4",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 3. Распорядитель подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "crate-standoff-foe-4"
+    ],
+    "7-players": [
+     "crate-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "6deb2031f11cafd9b41e6df265fa71905d19c28cdbc0185f9202791bffdf65f4",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 3. Распорядитель подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "crate-standoff-foe-4"
+    ],
+    "7-players": [
+     "crate-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "9f40380513ddf316dcfeb4b98cc68efbccca7879e098619bd15a4173251673be",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 4. Распорядитель подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "crate-standoff-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "9f40380513ddf316dcfeb4b98cc68efbccca7879e098619bd15a4173251673be",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 4. Распорядитель подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "crate-standoff-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-13de720e49.webp",
+   "sha256": "932dbd3a0381ba45ddf19a6a2c84899e835afebf17f5d59cdb782d2fc20c5f88",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый доброволец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "4-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-13de720e49.webp",
+   "sha256": "932dbd3a0381ba45ddf19a6a2c84899e835afebf17f5d59cdb782d2fc20c5f88",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый доброволец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "4-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-1"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "eac9515bdd6ab9cd53eb363f11419debdc26af8abf2f3e5860bd31ca14b2bacc",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 5. Упрямый доброволец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "4-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "eac9515bdd6ab9cd53eb363f11419debdc26af8abf2f3e5860bd31ca14b2bacc",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 5. Упрямый доброволец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "4-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-2"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "0fed8f41bc6ce38f6adff4f8f6385d919c1baa8137f02f3a30900e8f84ed68e1",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 6. Упрямый доброволец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "0fed8f41bc6ce38f6adff4f8f6385d919c1baa8137f02f3a30900e8f84ed68e1",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 6. Упрямый доброволец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "5-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "6-players": [
+     "terrace-standoff-foe-3"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "250c06f59836dc4557ed27406adc8bcdd7d3192ab9e16fc58cafc2f1a97185ee",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 7. Упрямый доброволец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "terrace-standoff-foe-4"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "250c06f59836dc4557ed27406adc8bcdd7d3192ab9e16fc58cafc2f1a97185ee",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 7. Упрямый доброволец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "terrace-standoff-foe-4"
+    ],
+    "7-players": [
+     "terrace-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "3e4a82d483aa0cfb32fadb89dd12ee30cef823ffdb3885080920d18f336fa557",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 8. Упрямый доброволец",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "terrace-standoff-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "3e4a82d483aa0cfb32fadb89dd12ee30cef823ffdb3885080920d18f336fa557",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 8. Упрямый доброволец",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "terrace-standoff-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-28ec8104ec.webp",
+   "sha256": "6bf86c384b85b9135f0114938b3df0aa0a2b344e50e367665dc6a40a178223da",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Служащий подрядчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "papers-standoff-foe-1"
+    ],
+    "4-players": [
+     "papers-standoff-foe-1"
+    ],
+    "5-players": [
+     "papers-standoff-foe-1"
+    ],
+    "6-players": [
+     "papers-standoff-foe-1"
+    ],
+    "7-players": [
+     "papers-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/table/foes-foe-28ec8104ec.webp",
+   "sha256": "6bf86c384b85b9135f0114938b3df0aa0a2b344e50e367665dc6a40a178223da",
+   "originalSha256": "c0552a7c33c67cf719858fba8beb752b70934ec2b618ebb93ab3028cd0f6ec77",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Служащий подрядчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "papers-standoff-foe-1"
+    ],
+    "4-players": [
+     "papers-standoff-foe-1"
+    ],
+    "5-players": [
+     "papers-standoff-foe-1"
+    ],
+    "6-players": [
+     "papers-standoff-foe-1"
+    ],
+    "7-players": [
+     "papers-standoff-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "a624488741a72dac485a5df023eb9378d6f1c5e7734cd1db0ceec619e4e7c4e8",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 8. Служащий подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "papers-standoff-foe-2"
+    ],
+    "4-players": [
+     "papers-standoff-foe-2"
+    ],
+    "5-players": [
+     "papers-standoff-foe-2"
+    ],
+    "6-players": [
+     "papers-standoff-foe-2"
+    ],
+    "7-players": [
+     "papers-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "a624488741a72dac485a5df023eb9378d6f1c5e7734cd1db0ceec619e4e7c4e8",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 8. Служащий подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "papers-standoff-foe-2"
+    ],
+    "4-players": [
+     "papers-standoff-foe-2"
+    ],
+    "5-players": [
+     "papers-standoff-foe-2"
+    ],
+    "6-players": [
+     "papers-standoff-foe-2"
+    ],
+    "7-players": [
+     "papers-standoff-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "649393b15922e66f949e86a0f655f2c94cc6aa2675d5a58242d0e9f570f246a0",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 10. Служащий подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "papers-standoff-foe-3"
+    ],
+    "5-players": [
+     "papers-standoff-foe-3"
+    ],
+    "6-players": [
+     "papers-standoff-foe-3"
+    ],
+    "7-players": [
+     "papers-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "649393b15922e66f949e86a0f655f2c94cc6aa2675d5a58242d0e9f570f246a0",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 10. Служащий подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "papers-standoff-foe-3"
+    ],
+    "5-players": [
+     "papers-standoff-foe-3"
+    ],
+    "6-players": [
+     "papers-standoff-foe-3"
+    ],
+    "7-players": [
+     "papers-standoff-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "309695fb9e9b734e6a1c04e3078d91f7fa7826081cefc8589fbfe4ad043d8cad",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 11. Служащий подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "papers-standoff-foe-4"
+    ],
+    "7-players": [
+     "papers-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "309695fb9e9b734e6a1c04e3078d91f7fa7826081cefc8589fbfe4ad043d8cad",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 11. Служащий подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "papers-standoff-foe-4"
+    ],
+    "7-players": [
+     "papers-standoff-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "6734138c4b05fd19d1c08de8549f660ba22d995e1d745a1e16393160f9ca5259",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 12. Служащий подрядчика",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "papers-standoff-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/silent-frequency/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "6734138c4b05fd19d1c08de8549f660ba22d995e1d745a1e16393160f9ca5259",
+   "originalSha256": "9c45753e9bf765330f42ddf42f6a7e5127f511488f7186d883b31b474b4b78a3",
+   "generated": "2026-12-12",
+   "prompt": "Sheet silent-frequency, cell 12. Служащий подрядчика",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "papers-standoff-foe-5"
     ]
    }
   },

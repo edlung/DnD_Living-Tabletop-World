@@ -16,11 +16,11 @@
     return pending;
   }
   function surface(sides) {
-    return (
-      '<div class="dice-stage" data-state="loading" role="group" aria-label="Стол для броска"><span class="ground-shadow" aria-hidden="true"></span><canvas aria-hidden="true"></canvas><img class="loading-die" src="art/item-d' +
-      sides +
-      '.webp" alt=""><span class="stage-sample" aria-hidden="true"></span></div>'
-    );
+    const preview =
+      sides === 6 || sides === 20
+        ? `<img class="loading-die" src="art/item-d${sides}.webp" alt="">`
+        : '';
+    return `<div class="dice-stage" data-state="loading" role="group" aria-label="Стол для броска"><span class="ground-shadow" aria-hidden="true"></span><canvas aria-hidden="true"></canvas>${preview}<span class="stage-sample" aria-hidden="true"></span></div>`;
   }
   function randomSource(seed) {
     let n = seed >>> 0;

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import {
   ABILITIES,
   type CharacterOptionsResponse,
@@ -168,6 +169,7 @@ export function LevelDialog({
           }
           onClick={() => void take()}
         >
+          <PlayerActionGlyph name="approve" />
           {t(taking ? 'Taking…' : 'Take the level')}
         </button>
       </footer>

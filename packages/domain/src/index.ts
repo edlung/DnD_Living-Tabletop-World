@@ -258,4 +258,5 @@ export {
 
 export { partyMemberIds, isPartyMember } from './knowledge/party.ts';
 export { decideCreateCharacter, type CharacterBuilderPort } from './character/create.ts';
+export { currentAbilityRolls } from './character/ability-rolls.ts';
 export { CREATE_CHARACTER_IDS } from './character/limits.ts';

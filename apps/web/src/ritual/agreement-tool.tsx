@@ -57,7 +57,6 @@ export function AgreementTool({
   const t = useT();
   const ids = useId();
   const { answer, reread } = useAgreement(api, revision);
-  const [cast, setCast] = useState<'shown' | 'failed' | null>(null);
   const [marking, setMarking] = useState<string | null>(null);
   const [unmarked, setUnmarked] = useState(false);
   if (answer === null) return null;
@@ -125,39 +124,6 @@ export function AgreementTool({
                 </p>
               )}
             </>
-          )}
-          <div className="action-row">
-            <button
-              type="button"
-              onClick={() => {
-                setCast(null);
-                void api
-                  .post(
-                    'display/cast',
-                    { cast: { kind: 'agreement' } },
-                    AbortSignal.timeout(20_000),
-                  )
-                  .then(
-                    () => {
-                      setCast('shown');
-                    },
-                    () => {
-                      setCast('failed');
-                    },
-                  );
-              }}
-            >
-              <Glyph name="live" />
-              {t('Show the agreement on the table’s screens')}
-            </button>
-          </div>
-          <p role="status" className="muted evening-status">
-            {cast === 'shown' ? t('The table’s screens show the agreement. Read it aloud.') : ''}
-          </p>
-          {cast === 'failed' && (
-            <p role="alert" className="authoring-notice error">
-              {t('The agreement could not be shown on the table’s screens. Try again.')}
-            </p>
           )}
         </>
       )}

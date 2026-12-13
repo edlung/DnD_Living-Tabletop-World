@@ -79,6 +79,28 @@ button {
 button:disabled {
   cursor: default;
 }
+select:not([multiple]):is(:not([size]), [size='1']) {
+  appearance: none;
+  min-height: 44px;
+  padding-inline-end: 32px;
+  background-image: conic-gradient(
+    from -45deg at 50% 100%,
+    currentColor 0 90deg,
+    transparent 90deg
+  );
+  background-position: right 12px center;
+  background-size: 10px 5px;
+  background-repeat: no-repeat;
+}
+select:not([multiple]):is(:not([size]), [size='1']):dir(rtl) {
+  background-position: left 12px center;
+}
+@media (forced-colors: active) {
+  select:not([multiple]):is(:not([size]), [size='1']) {
+    appearance: auto;
+    background-image: none;
+  }
+}
 button:focus-visible,
 a:focus-visible,
 summary:focus-visible,

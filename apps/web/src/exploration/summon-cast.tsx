@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { ContextSpell, KernelCommandOf, SummonChoice } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -49,6 +50,7 @@ export function SummonCast({
                 });
               }}
             >
+              <PlayerActionGlyph name="concentration" />
               {t('Level {level} slot', { level: slotLevel })}
             </button>
           ))
@@ -61,10 +63,12 @@ export function SummonCast({
               onRun({ kind: 'command', command: { ...command, summon: choice } });
             }}
           >
+            <PlayerActionGlyph name="cast" />
             {t('Cast {spell}', { spell: t(spell.name) })}
           </button>
         )}
         <button type="button" onClick={onCancel}>
+          <PlayerActionGlyph name="cancel" />
           {t('Cancel')}
         </button>
       </div>

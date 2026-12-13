@@ -1,0 +1,435 @@
+{
+  "title": "Аббатство спящих шипов",
+  "sheets": {
+    "story-thorn-abbey-1": {
+      "originalSha256": "fbf98d634fb37396afecb469c27e9db593d4f07a4e46b6610617474d9746144b",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Аббатство спящих шипов. Долина Верескового Порога живёт ремеслом и садами. Двенадцать лет назад обитель перестала принимать постоянных жильцов; её защитная изгородь осталась. Сегодня сюда вернулись несколько бывших… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Двор паломников · Под навесом двора пахнет сухой мятой и горячей медью. Посреди двора стоит тележка, гружённая… | Три сухих места | Тележка, которой обещали дом | Чьи шаги возвращаются\nRow 2, from left to right: Wide view. Подвесная водосборня · Старая мельница встречает вас холодом и запахом ила. Колесо за стеной не вертится уже много лет,… | Два берега одной комнаты | Чаши идут навстречу | Камень, который вернули\nRow 3, from left to right: Wide view. Поворачивающийся клуатр · Клуатр — квадрат крытых галерей вокруг мокрого газона, на котором стоят мраморные стулья,… | Четвёртая третья арка | Последний рисунок | Тот, кто видит фонарь\nRow 4, from left to right: Wide view. Дом чужой весны · Дверь Дома чужой весны закрывается за вами мягко, без стука. За окнами сереет дождь и гнутся под… | Комната без вечера | Трое на маленькой кружке | Покрывало за порогом\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-thorn-abbey-5": {
+      "originalSha256": "143577866885f5dc46ee2bbf61ec98d3eea8ecf2fbd546993d2d2fa47d63cbaa",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Аббатство спящих шипов. Долина Верескового Порога живёт ремеслом и садами. Двенадцать лет назад обитель перестала принимать постоянных жильцов; её защитная изгородь осталась. Сегодня сюда вернулись несколько бывших… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Сад непринятых даров · Сад непринятых даров тянется в сумерках дальше, чем позволяют стены: белые песчаные тропы петляют… | Света хватит до скамьи | Клумба, которую помнят лучше людей | Три пустые скамьи\nRow 2, from left to right: Wide view. Галерея последней стражи · Галерея последней стражи тянется по гребню стены, и ветер здесь свистит в щелях каменных щитов,… | Три слова, которым тесно вместе | Белая ступень вместо старого обвала | Выбрать незавершённость\nRow 3, from left to right: Wide view. Галерея последней стражи · Серый ветер приходит по-настоящему. Сначала с перевала тянет мокрым железом, потом вереск на… | Никого не назначить последним | Щит, дождь или чужое плечо | Первый сухой камень\nRow 4, from left to right: Wide view. Нижние Ступени · Утро приходит в долину Верескового Порога медленно и мокро. Серый ветер ушёл за перевал, оставив… | Дорога в настоящем времени | Семя без поручителя | Страница, которую можно не закончить\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "twice-open-gate",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "c5fa7f31ecbf5eb28e7a875b82e6fadd383dd34efcf5b4b0feb7b92ada22e6c8",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twice-open-gate",
+      "page": "twice-open-gate-scene-1",
+      "file": "01-01.webp",
+      "sha256": "9ef9b4662b98527954d2209200707175797371fff097913b2b9e44e3e9749ef9",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twice-open-gate",
+      "page": "twice-open-gate-scene-2",
+      "file": "01-02.webp",
+      "sha256": "4ff02df850c0b5b833c12b58d20e705636ebd80da242215303da7e9bb3d80dfe",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twice-open-gate",
+      "page": "twice-open-gate-scene-3",
+      "file": "01-03.webp",
+      "sha256": "226cc95a7d2894e7d9f5ae09a3cfe21a123409fffec8bff37c8125aa5a1223a1",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "river-overhead",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "8eccf5a9b636dfe7dc3a46d346dd11d97b3a38e9dc0903665996c0ef3ff54231",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "river-overhead",
+      "page": "river-overhead-scene-1",
+      "file": "02-01.webp",
+      "sha256": "18623b22a30fed556f09c04aea7a989a97229cb8eda77d8b166165660dfb9d56",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "river-overhead",
+      "page": "river-overhead-scene-2",
+      "file": "02-02.webp",
+      "sha256": "7c00b8bb6c1b02e28f64fdc80660ecd34c2519dcb6a3ec9744a8d149f09ca73d",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "river-overhead",
+      "page": "river-overhead-scene-3",
+      "file": "02-03.webp",
+      "sha256": "3d36f51acf5c4b3699a0bfd2a389651e501429976de216101ad6133031cd5b79",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cloister-without-doors",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "53d725043a9359c3d946a73ca7a0c8af9978312fd431100b6f362a4b00bf3773",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "cloister-without-doors",
+      "page": "cloister-without-doors-scene-1",
+      "file": "03-01.webp",
+      "sha256": "76f9d9bc6ed4bc851c5dd4a13621574371dccc043905e2d05b1df0c22c15c99d",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "cloister-without-doors",
+      "page": "cloister-without-doors-scene-2",
+      "file": "03-02.webp",
+      "sha256": "3b3393ca366acb74b4c146d0f7433b21b931c089521ef7f72965e312b10260d1",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "cloister-without-doors",
+      "page": "cloister-without-doors-scene-3",
+      "file": "03-03.webp",
+      "sha256": "c231775e0898eefa1d9dd58c89c7d8ffb8f7070fc9f8356b12d58f83f1653c10",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "borrowed-spring",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "e69d06e5ba0ffcff5bbad02f407643ca1b8ee5a0f3c79386a5f8760ccb2189cd",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 7,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "borrowed-spring",
+      "page": "borrowed-spring-scene-1",
+      "file": "04-01.webp",
+      "sha256": "d3427b46b978f02fe240e8e1d28857382488154c9bbf9ab1a1a4032a66b92dba",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 391,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "borrowed-spring",
+      "page": "borrowed-spring-scene-2",
+      "file": "04-02.webp",
+      "sha256": "33833439df85a53b7a16599557c2f1f7674695a3ff4629adaaab9c7da7fb91bd",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 775,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "borrowed-spring",
+      "page": "borrowed-spring-scene-3",
+      "file": "04-03.webp",
+      "sha256": "7d944edd06ad058f2b1db800158e228acd00b34d4fe28212200bf7701e5b446e",
+      "sheet": "story-thorn-abbey-1",
+      "rect": {
+        "left": 1159,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "unaccepted-gifts",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "924d739df47388f4690cc4c72c3c454203c960fd851139f436578d51ee28b804",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "unaccepted-gifts",
+      "page": "unaccepted-gifts-scene-1",
+      "file": "05-01.webp",
+      "sha256": "4db568c60ad53837345200945b8aa699c85672ec766dfe3222224f571cdfabaf",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "unaccepted-gifts",
+      "page": "unaccepted-gifts-scene-2",
+      "file": "05-02.webp",
+      "sha256": "bb82f43a738a751fe029621ec89e5532107ba8926ed74bba71bcd619b4293559",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "unaccepted-gifts",
+      "page": "unaccepted-gifts-scene-3",
+      "file": "05-03.webp",
+      "sha256": "766ce9f1d538a2c80c98dfe5bf1ae26af7850754826d6180cba52f86876ed84a",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "elsen-last-watch",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "e4e0db719edda4412fa6983fb0acc0648bf5959f881c24224c225e561955ba13",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "elsen-last-watch",
+      "page": "elsen-last-watch-scene-1",
+      "file": "06-01.webp",
+      "sha256": "1237392ee223f92ba851362ad0b3136cb17f2205424cbe0446c6e3ababacfd02",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "elsen-last-watch",
+      "page": "elsen-last-watch-scene-2",
+      "file": "06-02.webp",
+      "sha256": "8b56b43454a4fb32258f57a22272b49866cef7c635135ef492471be4b24dd245",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "elsen-last-watch",
+      "page": "elsen-last-watch-scene-3",
+      "file": "06-03.webp",
+      "sha256": "3aefdd64031ace2ee7d76173899721f01884850e968e5339f3294dc3437fa86e",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "pilgrimage-backwards",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "d45c8ab038ebe79ba27ce4b7df2fdb8e10b5d36fdc3b9c87d0d3d96874c30670",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "pilgrimage-backwards",
+      "page": "pilgrimage-backwards-scene-1",
+      "file": "07-01.webp",
+      "sha256": "ac9aa4226ba72dc0cf88ac674028a0f2132ed82360dd698ec691bbc1777946fe",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "pilgrimage-backwards",
+      "page": "pilgrimage-backwards-scene-2",
+      "file": "07-02.webp",
+      "sha256": "6e9b91b1dca8e786fc3b59af7af0061a805c369799f85c1df2d7519ac3d06765",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "pilgrimage-backwards",
+      "page": "pilgrimage-backwards-scene-3",
+      "file": "07-03.webp",
+      "sha256": "2d7a172b8651e5440e718300d1a897ca1c98646fc8513f17b7bc11f436f4efaa",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "first-unpreserved-flowers",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "ac09fd033de81859db9febf1f4d940ee9ecf27a2fad2911e1a97ab6f35f5a0a6",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-unpreserved-flowers",
+      "page": "first-unpreserved-flowers-scene-1",
+      "file": "08-01.webp",
+      "sha256": "1a33b3a0a81b5b17ea024b6bc3e42f78cb2e8664c9bbe817a65fd4af898f7448",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-unpreserved-flowers",
+      "page": "first-unpreserved-flowers-scene-2",
+      "file": "08-02.webp",
+      "sha256": "ad7cd7cad46133799fa80c2ba61c24650062da6ec1f8b788e43a5b3827334584",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-unpreserved-flowers",
+      "page": "first-unpreserved-flowers-scene-3",
+      "file": "08-03.webp",
+      "sha256": "5ba4d7e56d1ce1e04d95b8bcf2757cfadabf87f23c0f250a91a902af9a8eeb39",
+      "sheet": "story-thorn-abbey-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { CharacterCreatedResponse, CopyableCharactersResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useEffect, useId, useState } from 'react';
@@ -86,6 +87,7 @@ export function BringCharacter({
                 bring(one);
               }}
             >
+              <PlayerActionGlyph name="add-character" />
               {t('Bring {name}', { name: one.name })}
             </button>
           </li>

@@ -226,6 +226,26 @@ export const MOVED_TABLES: readonly MovedTable[] = [
     owner: byCampaign,
   },
   {
+    // Draft replies let the same player resume a request. Erasing drafts must survive a return.
+    name: 'ltw_hero_studio_requests',
+    kind: 'state',
+    where: campaign,
+    key: ['campaign_id', 'actor_id', 'request_id'],
+    order: 'actor_id, request_id',
+    batch: ROWS,
+    owner: byCampaign,
+  },
+  {
+    // Accepting a hero's first edition links its portrait in ltw_asset_contents, even after its drafts are erased.
+    name: 'ltw_hero_editions',
+    kind: 'state',
+    where: campaign,
+    key: ['campaign_id', 'character_id'],
+    order: 'character_id',
+    batch: ROWS,
+    owner: byCampaign,
+  },
+  {
     // A player's private notes (ADR 0073 §5): the person's, by their actor in the campaign.
     name: 'ltw_player_notes',
     kind: 'state',

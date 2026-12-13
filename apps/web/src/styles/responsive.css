@@ -86,6 +86,10 @@
     border-bottom: 1px solid var(--line);
     border-bottom-left-radius: var(--radius-panel);
   }
+  /* Let the open More menu rise above the drawer beside the stage. */
+  .world-main.has-details > .stage:has(.dock-more-list:not([hidden])) {
+    isolation: auto;
+  }
   /*
    * Stage 360: a conversation beside the open drawer keeps to the stage's free width (it ran under
    * the drawer, which hid its choices and its close button).

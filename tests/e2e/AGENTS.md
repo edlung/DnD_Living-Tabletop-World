@@ -1,5 +1,11 @@
 # Browser journeys
 
+The historical server client now uses physical-table play. The DM controls the television's
+illustrated location, and the TV follows combat and public dice. Invitations and the joining
+code are shared from the Players sheet. Agreements, recaps, break notices and private pause
+requests are read on the appropriate personal screens. Chat and voice routes are closed.
+The stage descriptions below document the earlier journeys and their fixture ownership.
+
 Start with `playwright.config.ts` and `support/session.ts`, then the one journey. The `ipad`
 project runs the specs in its `testMatch` with WebKit's landscape iPad Pro profile. Journeys
 shared with Chromium take their campaign by project name. The illustrated book has curated
@@ -326,9 +332,9 @@ It changes no world state; keep its window listener, since `pageerror` misses th
   on the DM's screen for the rest of it.
 - Client error reports (ADR 0073 §1, Stage 800): `client-errors.spec.ts` owns `ui-troubles`,
   `ui-troubles-ipad`, `ui-troubles-ru` and `ui-troubles-ipad-ru`. `client-errors-screens.spec.ts`
-  owns the `troubles` sign-in campaign with a paired TV. A screen is broken on purpose by a route
-  that hands back a body no component can draw (a chat message without fields, a null cast) — the
-  one route interception, and a real render error in the real boundary. An error thrown by `page.evaluate`
+  owns the `troubles` sign-in campaign with a paired TV. A screen is broken on purpose by a route that hands back a
+  body no component can draw (a malformed glossary entry, a null cast) — the one route
+  interception, and a real render error in the real boundary. An error thrown by `page.evaluate`
   would not be reported: it names no script of the application. What the DM has looked at is kept
   in `localStorage` (`ltw.troubles-seen:<campaign>`).
 - Small comforts (ADR 0072 §3, Stage 790): `comforts.spec.ts` owns `ui-comforts` (and

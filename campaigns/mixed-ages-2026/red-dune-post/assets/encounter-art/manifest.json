@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "red-dune-post": {
+      "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Почта Красной Дюны\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Тележка-сортировщик». Фантастический почтовый автомат с мягкими бортами и огромным бумажным бантом.\nMIDDLE ROW: 4 different individuals of type «Лепестковый билетёр». Выставочный автомат с бумажным воротником и округлыми фантастическими манипуляторами.\nBOTTOM ROW: 4 different individuals of type «Флажковый бегун». Низкая платформа с нарисованными кроссовками и ворохом цветных флажков.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Тележка-сортировщик",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "parcel-parade-foe-1"
+        ],
+        "4-players": [
+          "parcel-parade-foe-1"
+        ],
+        "5-players": [
+          "parcel-parade-foe-1"
+        ],
+        "6-players": [
+          "parcel-parade-foe-1"
+        ],
+        "7-players": [
+          "parcel-parade-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-5137c30bb7.webp",
+        "figure": "foe-5137c30bb7--figure.webp"
+      }
+    },
+    {
+      "role": "Тележка-сортировщик",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "parcel-parade-foe-2"
+        ],
+        "4-players": [
+          "parcel-parade-foe-2"
+        ],
+        "5-players": [
+          "parcel-parade-foe-2"
+        ],
+        "6-players": [
+          "parcel-parade-foe-2"
+        ],
+        "7-players": [
+          "parcel-parade-foe-2"
+        ]
+      },
+      "sha256": "0c0276a9222da089c9348fe264c512aecd5c0dd66b442b0681c37e157636f5c4",
+      "cell": 1,
+      "rect": {
+        "left": 57,
+        "top": 7,
+        "width": 249,
+        "height": 337
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Тележка-сортировщик",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "parcel-parade-foe-3"
+        ],
+        "5-players": [
+          "parcel-parade-foe-3"
+        ],
+        "6-players": [
+          "parcel-parade-foe-3"
+        ],
+        "7-players": [
+          "parcel-parade-foe-3"
+        ]
+      },
+      "sha256": "286da8f7cbf7bbf6c9371f06884308e11f2468b10709207d2288a270a0890589",
+      "cell": 2,
+      "rect": {
+        "left": 401,
+        "top": 59,
+        "width": 289,
+        "height": 284
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Тележка-сортировщик",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "parcel-parade-foe-4"
+        ],
+        "7-players": [
+          "parcel-parade-foe-4"
+        ]
+      },
+      "sha256": "905284787bb62653bd8bc8c4df8f91603e5a87b9044177daf36c2146be851ab7",
+      "cell": 3,
+      "rect": {
+        "left": 756,
+        "top": 94,
+        "width": 307,
+        "height": 246
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Тележка-сортировщик",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "parcel-parade-foe-5"
+        ]
+      },
+      "sha256": "4afb0a626557c9ab21cb4a700bc1ec5ee1567e894c560b396ea5e78ef82b9dc6",
+      "cell": 4,
+      "rect": {
+        "left": 1148,
+        "top": 12,
+        "width": 253,
+        "height": 331
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Лепестковый билетёр",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "petal-ushers-foe-1"
+        ],
+        "4-players": [
+          "petal-ushers-foe-1"
+        ],
+        "5-players": [
+          "petal-ushers-foe-1"
+        ],
+        "6-players": [
+          "petal-ushers-foe-1"
+        ],
+        "7-players": [
+          "petal-ushers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-1d90e79079.webp",
+        "figure": "foe-1d90e79079--figure.webp"
+      }
+    },
+    {
+      "role": "Лепестковый билетёр",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "petal-ushers-foe-2"
+        ],
+        "4-players": [
+          "petal-ushers-foe-2"
+        ],
+        "5-players": [
+          "petal-ushers-foe-2"
+        ],
+        "6-players": [
+          "petal-ushers-foe-2"
+        ],
+        "7-players": [
+          "petal-ushers-foe-2"
+        ]
+      },
+      "sha256": "0c7d8d10034d00352ba7a9a87cded49dc7db2e85ac72e8ccb5d4bdc8ae026acf",
+      "cell": 5,
+      "rect": {
+        "left": 55,
+        "top": 375,
+        "width": 282,
+        "height": 334
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Лепестковый билетёр",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "petal-ushers-foe-3"
+        ],
+        "5-players": [
+          "petal-ushers-foe-3"
+        ],
+        "6-players": [
+          "petal-ushers-foe-3"
+        ],
+        "7-players": [
+          "petal-ushers-foe-3"
+        ]
+      },
+      "sha256": "e377d0d3fd717734fc2f64b5d2be25ecb13eadb0387cf858178eddca6c21550c",
+      "cell": 6,
+      "rect": {
+        "left": 390,
+        "top": 402,
+        "width": 324,
+        "height": 302
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Лепестковый билетёр",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "petal-ushers-foe-4"
+        ],
+        "7-players": [
+          "petal-ushers-foe-4"
+        ]
+      },
+      "sha256": "9ea0a78f9433db9a1e963cb3a4dd446c496d4be14d453f2cdda36f551cef8a54",
+      "cell": 7,
+      "rect": {
+        "left": 755,
+        "top": 425,
+        "width": 308,
+        "height": 275
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Лепестковый билетёр",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "petal-ushers-foe-5"
+        ]
+      },
+      "sha256": "4148874ffc44892913b452f659ccb041f628aac449194801ec8f6a08be157ce0",
+      "cell": 8,
+      "rect": {
+        "left": 1148,
+        "top": 375,
+        "width": 277,
+        "height": 330
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Флажковый бегун",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "banner-runners-foe-1"
+        ],
+        "4-players": [
+          "banner-runners-foe-1"
+        ],
+        "5-players": [
+          "banner-runners-foe-1"
+        ],
+        "6-players": [
+          "banner-runners-foe-1"
+        ],
+        "7-players": [
+          "banner-runners-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-badea26f19.webp",
+        "figure": "foe-badea26f19--figure.webp"
+      }
+    },
+    {
+      "role": "Флажковый бегун",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "banner-runners-foe-2"
+        ],
+        "4-players": [
+          "banner-runners-foe-2"
+        ],
+        "5-players": [
+          "banner-runners-foe-2"
+        ],
+        "6-players": [
+          "banner-runners-foe-2"
+        ],
+        "7-players": [
+          "banner-runners-foe-2"
+        ]
+      },
+      "sha256": "f3b97c5b2812550e44da6fe3ef7264f6f763e07bf7745578e3daa870e7671bb4",
+      "cell": 9,
+      "rect": {
+        "left": 31,
+        "top": 739,
+        "width": 295,
+        "height": 327
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Флажковый бегун",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "banner-runners-foe-3"
+        ],
+        "5-players": [
+          "banner-runners-foe-3"
+        ],
+        "6-players": [
+          "banner-runners-foe-3"
+        ],
+        "7-players": [
+          "banner-runners-foe-3"
+        ]
+      },
+      "sha256": "6af0355ad198751e9065fa67a95658dedbc99eba96fc02e20bad5dbd30a2133c",
+      "cell": 10,
+      "rect": {
+        "left": 380,
+        "top": 776,
+        "width": 327,
+        "height": 279
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Флажковый бегун",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "banner-runners-foe-4"
+        ],
+        "7-players": [
+          "banner-runners-foe-4"
+        ]
+      },
+      "sha256": "b4fc71d0bd85a3933872a2d653defc9aa38038b18b6f3a93eaf281a5b516247a",
+      "cell": 11,
+      "rect": {
+        "left": 755,
+        "top": 816,
+        "width": 297,
+        "height": 246
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Флажковый бегун",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "banner-runners-foe-5"
+        ]
+      },
+      "sha256": "cbc65da9c3b4cfa9731ea9cc6f420dc18c62fb4aa8ee6939900ff05d76ee479a",
+      "cell": 12,
+      "rect": {
+        "left": 1120,
+        "top": 739,
+        "width": 271,
+        "height": 324
+      },
+      "sheet": "red-dune-post",
+      "file": "actor-15.webp"
+    }
+  ]
+}

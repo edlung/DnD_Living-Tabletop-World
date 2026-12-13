@@ -49,9 +49,7 @@ test('the table’s screen breaks: it says so, and the DM reads that it was the 
     return route.fulfill({ response, json: { cast: null, revision: 999 } });
   });
   // The DM casts something else: the TV reads its cast again.
-  const form = screen.getByRole('region', { name: 'What the screens show' });
-  await form.getByRole('radio', { name: 'The table’s rolls', exact: true }).check();
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
+  await screen.getByLabel('Illustrated location', { exact: true }).selectOption('golden-stag-inn');
 
   // A plain screen in place of a blank one.
   const broken = tv.locator('.broken-page');

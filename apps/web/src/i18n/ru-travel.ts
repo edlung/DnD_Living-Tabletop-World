@@ -5,6 +5,13 @@ import { registerRussian } from '@ltw/ui';
  * map in the Places sheet, the DM's map editor and routes, a journey's pace, terrain and hours.
  */
 registerRussian({
+  'World map': 'Карта мира',
+  'This region has not been revealed to the party yet.': 'Отряд ещё не открыл этот регион.',
+  'Map scale': 'Масштаб карты',
+  'Places and routes': 'Места и маршруты',
+  'Show map on TV': 'Карту на телевизор',
+  'Map sent to the table screen.': 'Карта отправлена на экран стола.',
+  'Could not send the map. Try again.': 'Не удалось отправить карту. Попробуйте ещё раз.',
   'Loading the map…': 'Загружаем карту…',
   'Map of {region}': 'Карта: {region}',
   Map: 'Карта',

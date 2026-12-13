@@ -1,3 +1,4 @@
+import type { StudioStore } from '../characters/studio-store.ts';
 import { randomBytes } from 'node:crypto';
 
 import type {
@@ -40,6 +41,7 @@ export interface PrivacyDependencies {
   readonly ending?: EndingStore;
   /** Backstories and private notes (ADR 0073 §5); a composition without them copies none. */
   readonly notes?: NoteStore;
+  readonly studio?: Pick<StudioStore, 'forgetOwner'>;
 }
 
 /** How much of a campaign's chat and rolls a copy reads: the newest, when there are more. */
@@ -190,7 +192,7 @@ export async function accountData(
  * written then).
  */
 export async function forgetAccount(
-  deps: Pick<PrivacyDependencies, 'accounts' | 'credentials' | 'notes'>,
+  deps: Pick<PrivacyDependencies, 'accounts' | 'credentials' | 'notes' | 'studio'>,
   accountId: string,
   now: string,
 ): Promise<boolean> {
@@ -211,6 +213,7 @@ export async function forgetAccount(
     await deps.credentials.revokeActorSessions(seat.campaignId, seat.actorId, now);
     // The person's private notes go with them (ADR 0073 §5): nobody else could ever read them.
     await deps.notes?.forgetOwner(seat.campaignId, seat.actorId);
+    await deps.studio?.forgetOwner(seat.campaignId, seat.actorId);
   }
   return true;
 }

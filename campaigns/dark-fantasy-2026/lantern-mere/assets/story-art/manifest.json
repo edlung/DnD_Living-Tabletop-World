@@ -1,0 +1,435 @@
+{
+  "title": "Фонари утонувшего города",
+  "sheets": {
+    "story-lantern-mere-1": {
+      "originalSha256": "20c2c60fb2b43adcea0be2be8b5b81545a692914493c1e3c00eeb7642889dee2",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Фонари утонувшего города. Девятнадцать лет назад Велинь затопила большая вода. Над ней остались готические крыши; рядом вырос плавучий Новый Плёс. Одни жители мечтают восстановить прежний город, другие дорожат нынешним,… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Колокольный причал · Вечер на Колокольном причале пахнет мокрым камнем, смолой и чаем из общего медного чайника. В нишах… | Вопрос из синего окна | Слишком удобный ответ | Два листа вместо одного вывода\nRow 2, from left to right: Wide view. Косая палата · Дорога в Косую палату начинается с лестницы, которая идёт не вверх, а вдоль стены: ступени сухие,… | Стена становится подоконником | То, что сохранилось после круга | Ошибку можно оставить видимой\nRow 3, from left to right: Wide view. Висячий сад · Висячий сад держится на каменных арках над бывшей Цветочной улицей; под террасами, где когда-то… | Лист, которого вчера не было | Отказ от любимого цветка | Не улучшать новый рост\nRow 4, from left to right: Wide view. Паромный хор · Паромный хор прячется под арками бывшей часовни: крыша давно провалилась, и вместо неё над водой… | Беседа без платы | Следующий вопрос принадлежит ей | Право не быть наставником\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-lantern-mere-5": {
+      "originalSha256": "4334e5687b7d086ba82396a3857f93376995aa4f6876f8564f2e4b032c8fed78",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Фонари утонувшего города. Девятнадцать лет назад Велинь затопила большая вода. Над ней остались готические крыши; рядом вырос плавучий Новый Плёс. Одни жители мечтают восстановить прежний город, другие дорожат нынешним,… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом незакрытых дверей · Дом незакрытых дверей стоит в отражённом квартале, и в нём действительно ничего не заперто: двери… | До красивой подписи | Вопрос без правильного ответа | Чужое нет в чистовой строке\nRow 2, from left to right: Wide view. Галерея косого дождя · Галерею косого дождя когда-то построили между домами двух гильдий, суконщиков и стекольщиков, чтобы… | Подготовить возможность, не исход | Поступок, которого раньше не было | После очередного зонта\nRow 3, from left to right: Wide view. Площадь ненаписанных теней · Площадь ненаписанных теней блестит после дождя. Скамьи стоят кругом у каменной статуи без лица; имя… | Два рассказа об одном вечере | Память не нужно ломать | Чего мы не обещаем\nRow 4, from left to right: Wide view. Дом незакрытых дверей · Лунный прилив идёт на убыль. Вода в световом колодце Дома незакрытых дверей стоит так ровно, что в… | Перед четвёртым движением | Продолжить себя | То, что не обещает открытка\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "lamp-that-answered",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "1ae20c5354c965531e16b1d25da82a27a5f1f87c5c5fb0c20c4ca78ea11cbb84",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "lamp-that-answered",
+      "page": "lamp-that-answered-scene-1",
+      "file": "01-01.webp",
+      "sha256": "bf3f20b719ece18adeb42f593fdbc1b025c68ff79ad25ecfdc8984f9881aa52a",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "lamp-that-answered",
+      "page": "lamp-that-answered-scene-2",
+      "file": "01-02.webp",
+      "sha256": "6bebff725e83b4b65bc62ff12564bc9231fd9b1c2d5fdb82fad29d53c57b14f6",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "lamp-that-answered",
+      "page": "lamp-that-answered-scene-3",
+      "file": "01-03.webp",
+      "sha256": "229dcd1770afdc7752b6fea60ff16a6304b705b134fb03e776ee05a078afd289",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "pause-in-another-shadow",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "b317cf991b9fd00796215607e8b0198edd7400661ebfb55c4fd751d4424092d5",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "pause-in-another-shadow",
+      "page": "pause-in-another-shadow-scene-1",
+      "file": "02-01.webp",
+      "sha256": "f9a44c1ff67a65016cf2cd0751a9d86e2aa95ef9bf83ca43dfae31b62cbe5705",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "pause-in-another-shadow",
+      "page": "pause-in-another-shadow-scene-2",
+      "file": "02-02.webp",
+      "sha256": "da33dca1caca9b797d7b44894d4c11eb38feec9a39e6e54cf6d5cd972a4d67b0",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "pause-in-another-shadow",
+      "page": "pause-in-another-shadow-scene-3",
+      "file": "02-03.webp",
+      "sha256": "03a3275c1c009ef654699a4b2b9737ca51452c52908c08475531f69900112268",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flower-of-wrong-color",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "3a7aa525da64ab7f08b3679f782b5ce18ac01cfbbe3a82901292336e73cea5cd",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flower-of-wrong-color",
+      "page": "flower-of-wrong-color-scene-1",
+      "file": "03-01.webp",
+      "sha256": "5f04cd0ea1080b496dd9f19fb3679e4dd5c22ad6182871d68522f3e741ab8ed1",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flower-of-wrong-color",
+      "page": "flower-of-wrong-color-scene-2",
+      "file": "03-02.webp",
+      "sha256": "fc66c260d372d79c118627bd13e2b75221a1803aad57f9f3baa44f8fc65f9625",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flower-of-wrong-color",
+      "page": "flower-of-wrong-color-scene-3",
+      "file": "03-03.webp",
+      "sha256": "c2018e976edf975cc14da7449a557af6eb1f5c5bfd48032819c9c80d51c9bb31",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ferrymans-second-question",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "7a59b37ca2795eddd746f0a8c1bb77ded1c6eb903b3071d9aa14302d37e3ee74",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ferrymans-second-question",
+      "page": "ferrymans-second-question-scene-1",
+      "file": "04-01.webp",
+      "sha256": "08eb038cb1e364b456326e7e776363a5c44b1c81b7b709d55006753355c2ecfe",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ferrymans-second-question",
+      "page": "ferrymans-second-question-scene-2",
+      "file": "04-02.webp",
+      "sha256": "b39eed6e763a87c70428e01555cd08433bc90515d69e6ba3f6b777104d41d4cf",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ferrymans-second-question",
+      "page": "ferrymans-second-question-scene-3",
+      "file": "04-03.webp",
+      "sha256": "7b451e39766a74f59fa00029a899152c857f6040461e18487711b22c552960bd",
+      "sheet": "story-lantern-mere-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "nothing-needed",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "0ec9535c00a7d017762327a2efb5dbf911a93893cd2a3d57942b2c30b675aef4",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "nothing-needed",
+      "page": "nothing-needed-scene-1",
+      "file": "05-01.webp",
+      "sha256": "fd0255e8ce7190166431b19c605419358c4a3caf192c6db047f6b3d19f397638",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "nothing-needed",
+      "page": "nothing-needed-scene-2",
+      "file": "05-02.webp",
+      "sha256": "c16f02f4dad6b19f78ae34cde9bac2814fd34a4fea4ae55967f91c09244c4e07",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "nothing-needed",
+      "page": "nothing-needed-scene-3",
+      "file": "05-03.webp",
+      "sha256": "d35a76b151f5cc3b47ecd9b6e51ae3ada74120b47b4d41ee6e9f40171be16dd3",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "rain-under-closed-umbrella",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "6532c41619dc31aa35b89041fb416b84814d7561d0ec55377f871badf1fd4a3e",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rain-under-closed-umbrella",
+      "page": "rain-under-closed-umbrella-scene-1",
+      "file": "06-01.webp",
+      "sha256": "8c4e39ec658d8a0ae3075f8cd903220e96f9947472371be555bf75fdf3a8e881",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rain-under-closed-umbrella",
+      "page": "rain-under-closed-umbrella-scene-2",
+      "file": "06-02.webp",
+      "sha256": "7b0240cff64c3e35e8b1025fe9813f21404b220f46299d1b298adcde3ca58bb2",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rain-under-closed-umbrella",
+      "page": "rain-under-closed-umbrella-scene-3",
+      "file": "06-03.webp",
+      "sha256": "634a15bbcdeb86d34e2dc10dd603c1b5158738c51074a2e634cbf427f70efa41",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "right-to-be-unfamiliar",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "70d3a745cedc3babae33a04a02ea95d9b8609bd171a898ca1ea54468acebdfad",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "right-to-be-unfamiliar",
+      "page": "right-to-be-unfamiliar-scene-1",
+      "file": "07-01.webp",
+      "sha256": "f3a98bf8dcb7b84644e71246c9dc78a0e0855f24d067700fc44d3f5afa04bf43",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "right-to-be-unfamiliar",
+      "page": "right-to-be-unfamiliar-scene-2",
+      "file": "07-02.webp",
+      "sha256": "2c923259acde03f6c0843e7f0f92c17355bbbad72817a1dbcf8e89d55d39bf87",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "right-to-be-unfamiliar",
+      "page": "right-to-be-unfamiliar-scene-3",
+      "file": "07-03.webp",
+      "sha256": "c1bb5523f9c1fbc88706d9988896ef1806dfa0ceddef4152adfeb8e48f60a222",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "minute-after-the-last",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "3b4045231548078e9d26cae6f9e59a6c306484c6323bccce4096bbe4717bd482",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "minute-after-the-last",
+      "page": "minute-after-the-last-scene-1",
+      "file": "08-01.webp",
+      "sha256": "20f76f8a1d4afbdb69146c1e487f3b27610ea88c529de535d32c9b14956b1e41",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "minute-after-the-last",
+      "page": "minute-after-the-last-scene-2",
+      "file": "08-02.webp",
+      "sha256": "1528cd9d52d3134b659641907b011c0f124e8396460364d0bdc2f628f3fea11a",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "minute-after-the-last",
+      "page": "minute-after-the-last-scene-3",
+      "file": "08-03.webp",
+      "sha256": "08edce58d2f1d7517d8ce93e4fd35ee1d18b4c91979693614fd586b17d286c6b",
+      "sheet": "story-lantern-mere-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

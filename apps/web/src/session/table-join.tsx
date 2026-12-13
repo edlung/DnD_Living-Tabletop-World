@@ -3,7 +3,7 @@ import { LanguageProvider, StatusPanel, useT } from '@ltw/ui';
 import { useEffect, useId, useState, type SubmitEvent } from 'react';
 
 import { campaignTheme } from '../visual/campaign-themes/index.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { Field } from './account-forms.tsx';
 import type { TableRefusal } from './table-flow.ts';
 
@@ -131,6 +131,7 @@ export function TableJoin({
             if (linked) void read(null);
           }}
         >
+          <PlayerActionGlyph name="refresh" />
           {t('Try again')}
         </button>
       </div>

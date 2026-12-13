@@ -1,6 +1,9 @@
 // Start the real web client and an isolated, in-memory campaign. Both listeners are loopback only.
 import { fork, spawn } from 'node:child_process';
 import { randomBytes } from 'node:crypto';
+import { mkdtemp, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { setTimeout as delay } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
 
@@ -50,7 +53,7 @@ for (const child of [api, web])
     stop();
     process.exitCode = code ?? 0;
   });
-async function showLinks(player: string, dm: string) {
+async function showLinks(player: string, dm: string, dmLogin: string, dmPassword: string) {
   for (let tries = 0; tries < 120; tries++) {
     if (
       await fetch(origin).then(
@@ -58,7 +61,16 @@ async function showLinks(player: string, dm: string) {
         () => false,
       )
     ) {
-      process.stdout.write(`\nИгрок: ${player}\nМастер (в другом профиле браузера): ${dm}\n\n`);
+      const directory = await mkdtemp(join(tmpdir(), 'ltw-lighthouse-'));
+      const file = join(directory, 'master.txt');
+      await writeFile(file, `${origin}/\nЛогин: ${dmLogin}\nПароль: ${dmPassword}\n`, {
+        flag: 'wx',
+        mode: 0o600,
+      });
+      process.stdout.write(
+        `\nВход мастера: ${origin}/\nДанные для входа: ${file}\n` +
+          `Игрок: ${player}\nМастер (в другом профиле браузера): ${dm}\nТелевизор: ${origin}/display\n\n`,
+      );
       return;
     }
     await delay(250);
@@ -73,12 +85,17 @@ api.once('message', (message: unknown) => {
     !('player' in message) ||
     typeof message.player !== 'string' ||
     !('dm' in message) ||
-    typeof message.dm !== 'string'
+    typeof message.dm !== 'string' ||
+    !('dmLogin' in message) ||
+    typeof message.dmLogin !== 'string' ||
+    !('dmPassword' in message) ||
+    typeof message.dmPassword !== 'string'
   ) {
     stop();
     return;
   }
-  void showLinks(message.player, message.dm).catch(() => {
+  void showLinks(message.player, message.dm, message.dmLogin, message.dmPassword).catch(() => {
+    stop();
     process.stderr.write('Не удалось открыть локальный стол.\n');
     process.exitCode = 1;
   });

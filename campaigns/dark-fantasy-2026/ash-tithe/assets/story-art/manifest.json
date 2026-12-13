@@ -1,0 +1,435 @@
+{
+  "title": "Десятина пепельных рыцарей",
+  "sheets": {
+    "story-ash-tithe-1": {
+      "originalSha256": "0c4f44c3b2df13b0fb8df8cdde5e4ce499ad168e74355f964a66a062dc2bfb37",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Десятина пепельных рыцарей. Низина трёх меж — три деревни среди известковых полей, терновника и остывших обжиговых ям. После завоевания рыцари привязали домашний огонь к своим пустым доспехам. Они забирают хлеб, работу и… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Лисий Брод · Над Лисьим Бродом стоит ранний зимний вечер. Дым из труб не поднимается к небу: от каждой печи… | Принятая доля | Хозяин у порога | Гость в расколотой часовне\nRow 2, from left to right: Wide view. Белая печь · У Белой печи нет ограды, и она ей не нужна. Обжиговая яма с низкой каменной кромкой дышит ровным… | Работа пустой формы | Кольца не держат жизнь | После открытой двери\nRow 3, from left to right: Wide view. Меновая мельница · Меновая мельница стоит над замёрзшим ручьём, и её колесо не поворачивалось с первой оккупационной… | Без места для обвиняемого | Место рядом с мешком | Обещание размером с дом\nRow 4, from left to right: Wide view. Меловицы · Меловицы белы даже ночью. Дома здесь мажут известью каждую осень — старый обычай обжигальщиков:… | Три согласия | Пустой дом, полный жара | Огонь умеет переезжать\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-ash-tithe-5": {
+      "originalSha256": "88bc88e2dfb859e7ed9abb991ea6773af2c558c0fd305aa918a29d8bd9b803db",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Десятина пепельных рыцарей. Низина трёх меж — три деревни среди известковых полей, терновника и остывших обжиговых ям. После завоевания рыцари привязали домашний огонь к своим пустым доспехам. Они забирают хлеб, работу и… Aesthetic: eerie quiet dark fairy tale, elegant chiaroscuro, copper, night blue and weathered cloth. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Обугленный перелаз · Обугленный перелаз — старая деревянная лестница через межевой вал, почерневшая ещё с давнего… | Чей жар ищут | Чаша или открытый голос | Перекличка у пустого места\nRow 2, from left to right: Wide view. Пепельный двор · Пепельный двор когда-то был общей конюшней трёх меж: здесь перед ярмаркой ковали лошадей, меняли… | Условия без прощения | Поле видно с края | Кому возвращаться с ответом\nRow 3, from left to right: Wide view. Чёрная борозда · Над Чёрной бороздой висит низкое небо цвета остывшей золы. Длинное поле лежит между известковыми… | Сначала — те, кто выходит | Три действия в одну паузу | Что вы унесёте с поля\nRow 4, from left to right: Wide view. Терновый затвор · Терновый затвор просыпается раньше солнца. Колючие стены в два человеческих роста смыкаются над… | Двери после белой минуты | Пища, которую можно обещать | Один день, который будет нашим\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "bread-and-ash",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "d16281fd26efe9efc76a274cf0fb7af4829b0d5f85084ccd242254acd3b89e33",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "bread-and-ash",
+      "page": "bread-and-ash-scene-1",
+      "file": "01-01.webp",
+      "sha256": "bb0acf1823efe7dcbac170d9441f57a34ac010bac1595030f4b2e363d11bc348",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "bread-and-ash",
+      "page": "bread-and-ash-scene-2",
+      "file": "01-02.webp",
+      "sha256": "bfac12811b1b0a0c6d6c453e3d6ee14088e45a16bfa86613e476952bf699e5ec",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "bread-and-ash",
+      "page": "bread-and-ash-scene-3",
+      "file": "01-03.webp",
+      "sha256": "7d968fb7a14b07ff23eeca59dba29a753e4ed2fc10fbc95e0c50436e484983b8",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hands-at-the-kiln",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "48d6080f6603c3f8eb78f667eb7cccc24b8bae0576aa0bc4df33474a339da571",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hands-at-the-kiln",
+      "page": "hands-at-the-kiln-scene-1",
+      "file": "02-01.webp",
+      "sha256": "a86c5c6f1222ff25a59e26c5304d644fbe6fb9d2cd787af38dbecb1142e6b723",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hands-at-the-kiln",
+      "page": "hands-at-the-kiln-scene-2",
+      "file": "02-02.webp",
+      "sha256": "c3c0edfe7b9a3919a05e227a160a2ba6c1f07278bdcad152474dc914645019c6",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hands-at-the-kiln",
+      "page": "hands-at-the-kiln-scene-3",
+      "file": "02-03.webp",
+      "sha256": "72c006ac68d56a097a4f69e509188df49614decd203e33e1c38fc6151d5ac813",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-measures-of-trust",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "fed33c8bd2f3cb86282a78f2f561fe0663a90b2e059552fc8d06ed78e743e8b6",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "two-measures-of-trust",
+      "page": "two-measures-of-trust-scene-1",
+      "file": "03-01.webp",
+      "sha256": "e19472a9863816202f288ef20c69c5a136652e744fc5df6f04ef604593e968f6",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "two-measures-of-trust",
+      "page": "two-measures-of-trust-scene-2",
+      "file": "03-02.webp",
+      "sha256": "945bbd2b39ef5ba0512020c3ef4efe89c7818340d55f0f5960ee5e75146f14d0",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "two-measures-of-trust",
+      "page": "two-measures-of-trust-scene-3",
+      "file": "03-03.webp",
+      "sha256": "6ba8e7cde96e320e55df3cabba1421cae48d935717acd4446c4dc50de9371e32",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "borrowed-hearths",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "8a56ecb34b874c3438e7c7a8e9fc1dc0e12f9f616b6d76b35b858875cd84bc18",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "borrowed-hearths",
+      "page": "borrowed-hearths-scene-1",
+      "file": "04-01.webp",
+      "sha256": "777aa0aa6eea55e061376e0fb93ecafd249837cc8794d129fbd24b626f443352",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "borrowed-hearths",
+      "page": "borrowed-hearths-scene-2",
+      "file": "04-02.webp",
+      "sha256": "6b1ea39e2bca9364e26035b399ebc1a50ffca3ce02918788f19d6576ce01c0f7",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "borrowed-hearths",
+      "page": "borrowed-hearths-scene-3",
+      "file": "04-03.webp",
+      "sha256": "979da71f848d734b37c27415fe2786281c4546feb269dbdd4db430538728bf8f",
+      "sheet": "story-ash-tithe-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "hunt-for-borrowed-warmth",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "f1929ae598d202d45530e4a05d2efcf36f77cf003ddd5f6a465e69030cec245e",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hunt-for-borrowed-warmth",
+      "page": "hunt-for-borrowed-warmth-scene-1",
+      "file": "05-01.webp",
+      "sha256": "7ffb52b0300f0eb3f4cafe6bab1150ac5e8b131c7edcaff7bc85d595b9001413",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hunt-for-borrowed-warmth",
+      "page": "hunt-for-borrowed-warmth-scene-2",
+      "file": "05-02.webp",
+      "sha256": "b5b5f28982331e99edca90b6eee2a75c3a1ae03a80e5f990c65c3dd95f68a1ba",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "hunt-for-borrowed-warmth",
+      "page": "hunt-for-borrowed-warmth-scene-3",
+      "file": "05-03.webp",
+      "sha256": "4480e0e1f11ab36581fa3c8ef9fdce6ae1ecc65a80fa54c6b7c091765f367325",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 1158,
+        "top": 7,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-price-of-one-winter",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "7cdef454b8ba275970999fb44f804ad819689b44100862ebc94fdf29c69dcd2c",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-price-of-one-winter",
+      "page": "the-price-of-one-winter-scene-1",
+      "file": "06-01.webp",
+      "sha256": "0abad7ebe8405806eddf1e771f32700a537ab3e7fa7d1e300e938f7fdb3c5fd0",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-price-of-one-winter",
+      "page": "the-price-of-one-winter-scene-2",
+      "file": "06-02.webp",
+      "sha256": "00bbe8c9f8d6edf36e642384597abdb6bc17614ff271cb7f6e9952c01253060a",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-price-of-one-winter",
+      "page": "the-price-of-one-winter-scene-3",
+      "file": "06-03.webp",
+      "sha256": "4b7d5f279efc5e6068b77168226620c9dae4bb585f90d82e236e98d70745ff57",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 1158,
+        "top": 263,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-white-pause",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "a806876a4c122fa63f07b7c84fe0dc2091cc9d2fa7c5dd48fae471501fb49d2f",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-white-pause",
+      "page": "the-white-pause-scene-1",
+      "file": "07-01.webp",
+      "sha256": "7b85c8a70b59d0879416fb58a1fbc7db3d4efb96083f213ffe11a0556a4d0491",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-white-pause",
+      "page": "the-white-pause-scene-2",
+      "file": "07-02.webp",
+      "sha256": "fb939992ab849488917a91435184bec22441dd1cc8b0ed7d46161e8e2a2447fe",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-white-pause",
+      "page": "the-white-pause-scene-3",
+      "file": "07-03.webp",
+      "sha256": "a31c81c13d494db9006d7b4f04d4b8c1df2b4582ff9236fcd5910dc3443c0340",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 1158,
+        "top": 518,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-winter-without-promises",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "a98b792ff93de8512ed5608d1a319b92a0a08ce845cc043df6e000c16d5da921",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 7,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "a-winter-without-promises",
+      "page": "a-winter-without-promises-scene-1",
+      "file": "08-01.webp",
+      "sha256": "211b664355fc27867317066e727f8244a5402751dace2a01943c9a19e9c3b5f0",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 391,
+        "top": 773,
+        "width": 370,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "a-winter-without-promises",
+      "page": "a-winter-without-promises-scene-2",
+      "file": "08-02.webp",
+      "sha256": "2f713484f2b0d232469e7c9451acefe011d81bb90ba6a21dc3089473032b510b",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 775,
+        "top": 773,
+        "width": 369,
+        "height": 244
+      }
+    },
+    {
+      "chapter": "a-winter-without-promises",
+      "page": "a-winter-without-promises-scene-3",
+      "file": "08-03.webp",
+      "sha256": "37186c13a87ced9426fa509f53defe93f57f8ba923c066029c67fe6cdf851d42",
+      "sheet": "story-ash-tithe-5",
+      "rect": {
+        "left": 1158,
+        "top": 773,
+        "width": 371,
+        "height": 244
+      }
+    }
+  ]
+}

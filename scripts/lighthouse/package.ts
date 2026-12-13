@@ -247,12 +247,7 @@ export function buildLighthousePackage(party: readonly HeroKey[] = DEFAULT_PARTY
       description: `${chapter.goal} ${chapter.readAloud}`,
       hooks: [chapter.goal],
       participants: chapter.participants,
-      clueKeys:
-        chapter.number === 9
-          ? []
-          : chapter.number === 10
-            ? [...chapter.clues, 'captain-addendum']
-            : chapter.clues,
+      clueKeys: chapter.number === 9 ? [] : chapter.clues,
       approaches: chapter.scenes.flatMap((scene) => scene.choices),
       developments: chapter.consequences,
     })),

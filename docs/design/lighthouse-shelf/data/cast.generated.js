@@ -286,6 +286,7 @@ Object.assign(window.Lighthouse, {
       actors: [
         {
           id: 'finn',
+          name: 'Финн Меднолист',
           x: 1,
           y: 2,
           hp: 31,
@@ -293,6 +294,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'tess',
+          name: 'Тэс Быстрый Стежок',
           x: 1,
           y: 3,
           hp: 24,
@@ -300,6 +302,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'asya',
+          name: 'Ася Вереск',
           x: 1,
           y: 4,
           hp: 24,
@@ -307,18 +310,32 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'dock-keeper-a',
+          name: 'Смотритель причала',
           x: 8,
           y: 2,
           hp: 10,
           ac: 11,
+          damage: {
+            count: 1,
+            sides: 4,
+            bonus: 1,
+            type: 'bludgeoning',
+          },
           action: 'Мягкий упор · +2 к попаданию · 1d4 + 1 дробящего урона',
         },
         {
           id: 'dock-keeper-b',
+          name: 'Помощник смотрителя',
           x: 8,
           y: 5,
           hp: 10,
           ac: 11,
+          damage: {
+            count: 1,
+            sides: 4,
+            bonus: 1,
+            type: 'bludgeoning',
+          },
           action: 'Мягкий упор · +2 к попаданию · 1d4 + 1 дробящего урона',
         },
       ],
@@ -331,6 +348,7 @@ Object.assign(window.Lighthouse, {
       actors: [
         {
           id: 'finn',
+          name: 'Финн Меднолист',
           x: 1,
           y: 2,
           hp: 31,
@@ -338,6 +356,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'tess',
+          name: 'Тэс Быстрый Стежок',
           x: 1,
           y: 3,
           hp: 24,
@@ -345,6 +364,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'asya',
+          name: 'Ася Вереск',
           x: 1,
           y: 4,
           hp: 24,
@@ -352,10 +372,17 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'repairer',
+          name: 'Латунный ремонтник',
           x: 8,
           y: 2,
           hp: 22,
           ac: 12,
+          damage: {
+            count: 1,
+            sides: 4,
+            bonus: 1,
+            type: 'bludgeoning',
+          },
           action: 'Мягкий упор · +3 к попаданию · 1d4 + 1 дробящего урона',
         },
       ],
@@ -368,6 +395,7 @@ Object.assign(window.Lighthouse, {
       actors: [
         {
           id: 'finn',
+          name: 'Финн Меднолист',
           x: 1,
           y: 2,
           hp: 31,
@@ -375,6 +403,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'tess',
+          name: 'Тэс Быстрый Стежок',
           x: 1,
           y: 3,
           hp: 24,
@@ -382,6 +411,7 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'asya',
+          name: 'Ася Вереск',
           x: 1,
           y: 4,
           hp: 24,
@@ -389,10 +419,17 @@ Object.assign(window.Lighthouse, {
         },
         {
           id: 'repeat-guardian',
+          name: 'Страж повторения',
           x: 8,
           y: 2,
           hp: 32,
           ac: 13,
+          damage: {
+            count: 1,
+            sides: 4,
+            bonus: 1,
+            type: 'bludgeoning',
+          },
           action: 'Мягкий упор · +3 к попаданию · 1d4 + 1 дробящего урона',
         },
       ],

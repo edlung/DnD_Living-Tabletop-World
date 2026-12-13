@@ -1,70 +1,11 @@
 // The TV receives one already-revealed frame and never loads the campaign book.
 (() => {
   const { esc, icon } = window.AtTable;
-  const places = [
-    'harbor',
-    'ship',
-    'orchard',
-    'library',
-    'market',
-    'forge',
-    'observatory',
-    'bells',
-    'winter',
-    'lighthouse',
-  ];
-  const portraits = [
-    'runa',
-    'spool',
-    'pom',
-    'saffra',
-    'vey',
-    'ilyr',
-    'omb',
-    'kanto',
-    'severin',
-    'automaton',
-    'asya',
-    'finn',
-    'tess',
-    'mika',
-  ];
-  const short = (value, max = 100) =>
-    typeof value === 'string' && value.length > 0 && value.length <= max;
-  const inRange = (n, max) => Number.isInteger(n) && n >= 0 && n < max;
-  function valid(f) {
-    if (!f) return false;
-    if (f.kind === 'idle') return true;
-    if (!short(f.title)) return false;
-    if (f.kind === 'map') return true;
-    if (f.kind === 'place') return places.includes(f.art);
-    if (f.kind === 'portrait') return portraits.includes(f.art);
-    if (f.kind === 'illustration')
-      return ['notebook', 'seed', 'mirror', 'bridge', 'tuning', 'dawn'].includes(f.art);
-    if (f.kind === 'event')
-      return (places.includes(f.art) || f.art === 'moment') && short(f.text, 4000);
-    return (
-      f.kind === 'battle' &&
-      ['harbor', 'forge', 'lighthouse'].includes(f.art) &&
-      Array.isArray(f.pieces) &&
-      f.pieces.length > 0 &&
-      f.pieces.length <= 10 &&
-      f.pieces.every(
-        (p) =>
-          p &&
-          short(p.name) &&
-          portraits.includes(p.portrait) &&
-          inRange(p.x, 10) &&
-          inRange(p.y, 8),
-      ) &&
-      inRange(f.turn, f.pieces.length) &&
-      Number.isSafeInteger(f.round) &&
-      f.round > 0
-    );
-  }
+  const valid = window.TableData.frame;
   const asset = (f) =>
     'art/' +
     {
+      interlude: window.TableData.interludes.find((c) => c.id === f.art)?.image,
       map: 'archipelago',
       battle: 'map-' + f.art,
       portrait: 'portrait-' + f.art,
@@ -73,9 +14,13 @@
       event: f.art === 'moment' ? 'moment' : 'place-' + f.art,
     }[f.kind] +
     '.webp';
-  function markup(f) {
+  function markup(f, connected = true) {
     if (!valid(f) || f.kind === 'idle')
-      return `<div class="frame-idle"><span class="idle-seal">${icon('compass')}</span><h1>Экран стола</h1><p>Мастер выбирает, что показать.</p></div>`;
+      return `<div class="frame-idle"><span class="idle-seal">${icon('compass')}</span><h1>Экран стола</h1><p>${connected ? 'Подключено · Мастер выбирает кадр' : 'Ожидание подключения · Откройте ТВ из книги или листа'}</p></div>`;
+    if (f.kind === 'interlude') {
+      const card = window.TableData.interludes.find((c) => c.id === f.art);
+      return `<div class="public-frame frame-interlude card-${card.id}"><img class="frame-art" src="${asset(f)}" alt=""><div class="interval-title">${icon('compass')}<h1>${esc(card.title)}</h1><p>${esc(card.line)}</p></div></div>`;
+    }
     if (f.kind === 'battle') {
       const tokens = f.pieces
         .map(
@@ -92,7 +37,7 @@
       event: 'За игровым столом',
       illustration: 'Событие',
     }[f.kind];
-    return `<div class="public-frame frame-${f.kind}"><img class="frame-art" src="${asset(f)}" alt="${esc(f.title)}"><div class="frame-caption"><span class="fine pale">${type}</span><h1>${esc(f.title)}</h1>${f.kind === 'event' ? `<p>${esc(f.text)}</p>` : ''}</div></div>`;
+    return `<div class="public-frame frame-${f.kind}"><img class="frame-art" src="${asset(f)}" alt="${esc(f.title)}"><div class="frame-caption" ${f.kind === 'event' ? 'tabindex="0" aria-label="Текст события"' : ''}><span class="fine pale">${type}</span><h1>${esc(f.title)}</h1>${f.kind === 'event' ? `<p>${esc(f.text)}</p>` : ''}</div></div>`;
   }
   window.PublicFrames = { valid, markup, asset };
 })();

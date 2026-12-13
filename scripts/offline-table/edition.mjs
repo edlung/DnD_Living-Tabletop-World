@@ -1,4 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { manualCheckDifficulties } from '../../packages/contracts/src/campaign/manual-check.ts';
+import { addIllustrations } from './illustrations.mjs';
 
 const root = new URL('../../', import.meta.url);
 const pilot = new URL('docs/design/lighthouse-shelf/', root);
@@ -42,9 +45,44 @@ export async function edition() {
     (await readdir(new URL('fonts/', pilot))).filter((name) => /\.(woff2|txt)$/.test(name)),
     'fonts/',
   );
+  await copy(
+    new URL('apps/web/src/dice/samples/', root),
+    ['1d4.wav', '1d6.wav', '1d8.wav', '1d20.wav', '2d6.wav', 'CREDITS.md'],
+    'sounds/',
+  );
   const book = JSON.parse(await read(root, 'fixtures/campaign-library/lighthouse/book.json'));
+  for (const chapter of book.chapters) {
+    // The physical demo uses the same three sheets at every island.
+    chapter.level = 3;
+    chapter.guide = chapter.guide.filter((entry) => !entry.title.startsWith('Мика Переплёт'));
+    if ([6, 9].includes(chapter.number))
+      chapter.rest =
+        'Герои отдыхают. В этом издании вся команда остаётся на 3-м уровне до конца приключения.';
+    for (const page of chapter.pages) {
+      page.manualDcs = manualCheckDifficulties(page.check);
+      if (page.key === 'homecoming-scene-2')
+        page.text = page.text.replace('; Мика — оставить чистые страницы', '');
+    }
+  }
   const artRoot = new URL('campaigns/lighthouse/assets/', root);
+  const opponents = await addIllustrations(artRoot, files, book);
   const manifest = JSON.parse(await read(artRoot, 'manifest.json'));
+  // The first and last scene use the campaign plate. Keep the earlier painting
+  // for the middle scene, without changing the public location identifier.
+  for (const place of new Set(book.chapters.map((chapter) => chapter.place))) {
+    const plate = manifest.assets.find((asset) => asset.id === place);
+    const image = await read(artRoot, 'runtime/' + place + '.webp');
+    const original = files.get('art/place-' + place + '.webp');
+    if (
+      !original ||
+      !plate ||
+      createHash('sha256').update(image).digest('hex') !== plate.runtimeSha256 ||
+      book.chapters.some((c) => c.place === place && c.number < plate.revealFromEvening)
+    )
+      throw new Error('Plate provenance or timing mismatch: ' + place);
+    files.set('art/alternate-' + place + '.webp', original);
+    files.set('art/place-' + place + '.webp', image);
+  }
   const plateIds = ['notebook', 'seed', 'mirror', 'bridge', 'tuning', 'dawn'];
   const plates = manifest.assets
     .filter((p) => plateIds.includes(p.id))
@@ -61,7 +99,7 @@ export async function edition() {
   files.set(
     'data/dm-book.js',
     Buffer.from(
-      `window.DMBook = ${JSON.stringify(book)};\nwindow.Lighthouse = ${JSON.stringify({ plates })};\n`,
+      `window.DMBook = ${JSON.stringify(book)};\nwindow.Lighthouse = ${JSON.stringify({ plates, opponents })};\n`,
     ),
   );
   return files;

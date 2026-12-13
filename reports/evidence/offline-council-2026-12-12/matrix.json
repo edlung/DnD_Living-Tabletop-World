@@ -1,0 +1,24 @@
+[
+  {
+    "name": "chromium",
+    "outcomes": 49,
+    "conflicts": 49,
+    "malformed": 392,
+    "priorEndingKept": true,
+    "olderVersion4Restored": true,
+    "witnessPresent": true,
+    "staleSaveBlocked": true,
+    "errors": []
+  },
+  {
+    "name": "webkit",
+    "outcomes": 49,
+    "conflicts": 49,
+    "malformed": 392,
+    "priorEndingKept": true,
+    "olderVersion4Restored": true,
+    "witnessPresent": true,
+    "staleSaveBlocked": true,
+    "errors": []
+  }
+]

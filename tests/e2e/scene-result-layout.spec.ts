@@ -9,7 +9,7 @@ import {
 import { settled } from './support/axe.ts';
 import { test } from './support/journey.ts';
 import { enterWorld, TOKENS } from './support/session.ts';
-import { closeSheet } from './support/shell.ts';
+import { closeSheet, dockButton, dockMore, expectOnTop } from './support/shell.ts';
 
 /**
  * Gate 06: a result with nothing to anchor it to (inspecting the place itself) sat bottom
@@ -147,9 +147,18 @@ for (const width of [768, 1024]) {
     await enterWorld(dm, TOKENS.dm);
     await dm.getByRole('button', { name: 'Mira Vale', exact: true }).click();
     await expect(dm.getByRole('complementary', { name: 'Entity details' })).toBeVisible();
-    // Fourteen tools, and the Rules everyone has (docs/adr/0055-rules-reference-and-toolbox.md §2).
-    await expect(dm.locator('nav.dock button:not(#dock-more)')).toHaveCount(15);
+    await expect(dockButton(dm, 'Scene')).toBeVisible();
+    await expect(dockButton(dm, 'History')).toBeAttached();
     await expect.poll(() => coveredDockButtons(dm)).toEqual([]);
+    const more = dockMore(dm);
+    if (await more.isVisible()) {
+      await more.click();
+      const list = dm.locator('#dock-more-list');
+      await expect(list).toBeVisible();
+      for (const item of await list.getByRole('button').all()) await expectOnTop(item);
+      await dm.keyboard.press('Escape');
+      await expect(list).toBeHidden();
+    }
 
     // A player's result at the drawer's foot keeps clear of the dock too (read-only: talking with
     // no dialogue provider records nothing).

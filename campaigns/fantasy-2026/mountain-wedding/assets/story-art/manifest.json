@@ -1,0 +1,331 @@
+{
+  "title": "Свадьба двух гор",
+  "sheets": {
+    "story-mountain-wedding-1": {
+      "originalSha256": "1bfd1a84bd187cf8f3db1527e81205db6b2af383210b37f4287aae093369cc3c",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 3 EQUAL COLUMNS × 4 EQUAL ROWS = 12 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Свадьба двух гор. В Медном Венце некоторые горы умеют ходить на каменных корнях и разговаривать лицами на собственных склонах. Их движения медленны, осмысленны и доступны остановке; они не видят обратную сторону… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Пяточная терраса · Рассвет на Пяточной террасе. Вы пришли ходоками на свадьбу двух гор и стоите на широких плоских… | Пятка поднимается | Третий след\nRow 2, from left to right: Wide view. Дом ходоков · За ночь горы встали по обе стороны неподвижной скалы, и маленький Дом ходоков оказался между их… | Дом на неподвижной скале | Стопа в Сухом зеве\nRow 3, from left to right: Wide view. Серебряное ребро · Тропа ходоков ведёт с ноги Торвена на его ребро. Грань длинная, серебристая, разрезанная… | Кварцевая полоса | Ребро опускается\nRow 4, from left to right: Wide view. Коленный амфитеатр · Стопа Аремы висит над Коленным амфитеатром, огромная, как крыша мельницы, и её тень медленно ползёт… | Чаша Ломана | Шаг в чашу\nCheck layout: 3 across, 4 down, all 12 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 3
+    },
+    "story-mountain-wedding-5": {
+      "originalSha256": "dbd2a95395ba5e790efc6c51b3d973c98b0ad196a8c04a79176efe4daf9f33e9",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 3 EQUAL COLUMNS × 4 EQUAL ROWS = 12 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Свадьба двух гор. В Медном Венце некоторые горы умеют ходить на каменных корнях и разговаривать лицами на собственных склонах. Их движения медленны, осмысленны и доступны остановке; они не видят обратную сторону… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Косой мост · Рассвет. Над Коленным амфитеатром, где все эти дни торчала высокая тонкая верхушка и кто-то кричал… | Пустой горизонт | Стопа над Косым мостом\nRow 2, from left to right: Wide view. Разомкнутое кольцо · Кольцо почти круглое, и два выхода смотрят друг на друга через россыпь плит. Ветер ходит по краю,… | Век и Руна | Две двери\nRow 3, from left to right: Wide view. Красное плечо · Ноги гор стоят у самой кромки Высокого разлома, и ветер на Красном плече сбивает с ног: он рвёт… | Камни наверх | Плечо поворачивается\nRow 4, from left to right: Wide view. Высокий разлом · Вершины нависают над Высоким разломом, между ними щель шириной в шаг. Внизу, в тени разлома, лежит… | Последние места | Касание\nCheck layout: 3 across, 4 down, all 12 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 3
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-step",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "fbe92d3568b4968aa8a7e0d7679ba9f7f66d0be70bba4b685a24d0b46051956c",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-step",
+      "page": "first-step-scene-1",
+      "file": "01-01.webp",
+      "sha256": "f526aa70b8c56c45fc80c090d4ca9cee11c914967613c8bc3f3144be803727aa",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 519,
+        "top": 7,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-step",
+      "page": "first-step-scene-2",
+      "file": "01-02.webp",
+      "sha256": "6a79e096a36dd658722c5213de154e70451093fe3cd9b551e8c72df114dc0011",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 1031,
+        "top": 7,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-ribbons",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "c4ab12ea8dbae4f39ea96e0755ff68170ce810d02ada7a1376a361b7277d0415",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 498,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-ribbons",
+      "page": "three-ribbons-scene-1",
+      "file": "02-01.webp",
+      "sha256": "5de628918c212cc9104ae4b308da3272876641d5a5bbe3161d20d2bd8d38e7cf",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 519,
+        "top": 263,
+        "width": 498,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-ribbons",
+      "page": "three-ribbons-scene-2",
+      "file": "02-02.webp",
+      "sha256": "2b0004041c4fb5c94e6d60c3b5ccae4dd14b2882fbaa3fcd225556230e639e19",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 1031,
+        "top": 263,
+        "width": 498,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "blind-rib",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "3480983e5d00becba256163f25585909aff5913a115d35db9968b936935dd9b1",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 498,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "blind-rib",
+      "page": "blind-rib-scene-1",
+      "file": "03-01.webp",
+      "sha256": "c6b5c7f4a6a10389fcd162d31234dfad5b019c8f8cd2a5ed0ee6a0e948a1c59c",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 519,
+        "top": 518,
+        "width": 498,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "blind-rib",
+      "page": "blind-rib-scene-2",
+      "file": "03-02.webp",
+      "sha256": "fe3edc7fd7594c1861d41e5d27efb4804b609dcea0d44e8ddb09e85f5c179af7",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 1031,
+        "top": 518,
+        "width": 498,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "knee-of-the-giant",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "9329cce6d2ad3cdf8e3a68e3391fd10298eb03d6302e9a0b031367376de392e9",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "knee-of-the-giant",
+      "page": "knee-of-the-giant-scene-1",
+      "file": "04-01.webp",
+      "sha256": "ead7a30c70d59dcc9e10554a42bc4c2842874e4a07908b15b39995e45ac8d398",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 519,
+        "top": 775,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "knee-of-the-giant",
+      "page": "knee-of-the-giant-scene-2",
+      "file": "04-02.webp",
+      "sha256": "385b5f2a2ad47dc8a318c1264210343d651a1ccfa32c7f126ad96d9e8818ca33",
+      "sheet": "story-mountain-wedding-1",
+      "rect": {
+        "left": 1031,
+        "top": 775,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "loman-walks",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "e2ae1cd06ef0c8d427273a28bcf0534036e0d0c2470d7e353c128075d815ff05",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 498,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "loman-walks",
+      "page": "loman-walks-scene-1",
+      "file": "05-01.webp",
+      "sha256": "4d097a4f0f0a89abb3181ee4ed25ea79a4cd88f3f7b02296803ffc0a45f25a7b",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 519,
+        "top": 7,
+        "width": 497,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "loman-walks",
+      "page": "loman-walks-scene-2",
+      "file": "05-02.webp",
+      "sha256": "42273039acddfa2813a9832705ee23c816b3af09637b04e4a9878c935c0a7bec",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 1030,
+        "top": 7,
+        "width": 499,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ring-two-landings",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "1fb8efbae49bc64186291f0a1737c547fffc6f37b643b9d63bdc42f6c4abe099",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ring-two-landings",
+      "page": "ring-two-landings-scene-1",
+      "file": "06-01.webp",
+      "sha256": "e4757a41b20fe488490055d495c6fa4dde7892e47145b985d0b997f99b156e98",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 519,
+        "top": 262,
+        "width": 497,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ring-two-landings",
+      "page": "ring-two-landings-scene-2",
+      "file": "06-02.webp",
+      "sha256": "541f878fae04089152ae9d3272c7737148c00138c4e665e59020677568786527",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 1030,
+        "top": 262,
+        "width": 499,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-on-shoulder",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "2407ad9a563ad554af88de2c61b86ed0f5d722b07f1dd6ce4ac50273002542d5",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 498,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-on-shoulder",
+      "page": "wind-on-shoulder-scene-1",
+      "file": "07-01.webp",
+      "sha256": "a7615b867b42d644dbf3f1e7b48adb0466e04f549888ba58065b137c5e440333",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 519,
+        "top": 518,
+        "width": 497,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-on-shoulder",
+      "page": "wind-on-shoulder-scene-2",
+      "file": "07-02.webp",
+      "sha256": "24207ecf270d04b177796f2f1f9d2c78ff49547ba08bdd7107f929f38ad3ceb8",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 1030,
+        "top": 518,
+        "width": 499,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "touch-over-cleft",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "5ef3dca6a01021f6f293227a98e10483fc9741e4dfac94eb5f2b82811b50ab3f",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 498,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "touch-over-cleft",
+      "page": "touch-over-cleft-scene-1",
+      "file": "08-01.webp",
+      "sha256": "679e2be6c81e793b092f11c3168f9d7226115b1190198a7550908b806b7648dc",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 519,
+        "top": 774,
+        "width": 497,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "touch-over-cleft",
+      "page": "touch-over-cleft-scene-2",
+      "file": "08-02.webp",
+      "sha256": "6094c3717b127818ade82a5d8f7c4e2185362d80dde645cff64c847f75cd268d",
+      "sheet": "story-mountain-wedding-5",
+      "rect": {
+        "left": 1030,
+        "top": 774,
+        "width": 499,
+        "height": 243
+      }
+    }
+  ]
+}

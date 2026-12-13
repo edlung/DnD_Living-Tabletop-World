@@ -2,7 +2,7 @@ import type { ReactionChoice } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId } from 'react';
 
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { ignoreReaction } from './combat-bindings.ts';
 import { useCombatantLabels } from './labels.ts';
 import type { ReactionPromptProps } from './reaction-card.ts';
@@ -141,11 +141,13 @@ export function AttackPrompt({
                 use(choice);
               }}
             >
+              <PlayerActionGlyph name="reaction" />
               {button[choice] ?? choice}
             </button>
           ))}
         {choices.includes('ignore') && (
           <button type="button" disabled={!canAct || locked} onClick={decline}>
+            <PlayerActionGlyph name="confirm" />
             {keep}
           </button>
         )}

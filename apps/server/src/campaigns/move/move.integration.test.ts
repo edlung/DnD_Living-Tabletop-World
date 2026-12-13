@@ -5,9 +5,12 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 import { hashPassword, verifyPassword } from '../../accounts/passwords.ts';
 import { PostgresAccountStore } from '../../accounts/postgres-account-store.ts';
+import { PostgresAssetContentStore } from '../../assets/postgres-content-store.ts';
 import { PostgresCredentialStore } from '../../auth/postgres-credential-store.ts';
+import { PostgresStudio } from '../../characters/studio-store.ts';
 import { PostgresChatStore } from '../../chat/postgres-chat-store.ts';
 import { PostgresDmNoteStore } from '../../dm/postgres-note-store.ts';
+import { PostgresNoteStore } from '../../notes/postgres-note-store.ts';
 import { PostgresTrackStore } from '../../music/postgres-track-store.ts';
 import {
   createThrowawayDatabase,
@@ -154,6 +157,60 @@ const tally = async (pool: pg.Pool, table: string) =>
   );
 
 describe('a campaign’s move', () => {
+  it('carries studio results and the chosen portrait, and honors a player deleting their drafts on the other server', async () => {
+    const source = new PostgresStudio(vpsPool);
+    const target = new PostgresStudio(laptopPool);
+    const key = { campaign: CAMPAIGN, actor: 'player-masha', id: randomUUID() };
+    const request = {
+      ...key,
+      kind: 'portrait' as const,
+      draft: randomUUID(),
+      digest: 'portrait-input',
+      result: null,
+      hash: null,
+      created: Date.now(),
+    };
+    const picture = { mediaType: 'image/webp' as const, bytes: Uint8Array.of(10, 20, 30) };
+    const hash = await new PostgresAssetContentStore(vpsPool).put(CAMPAIGN, picture);
+    const reply = { status: 'portrait' as const, portraitId: key.id };
+    await source.claim(request);
+    await source.finish(key, reply, hash);
+    await source.claim({ ...request, campaign: 'elsewhere' });
+    const hero = {
+      campaignId: CAMPAIGN,
+      characterId: 'pc-elowen',
+      writtenBy: 'player' as const,
+      body: 'At the pier.',
+      updatedAt: NOW,
+    };
+    await source.accept(hero, hash);
+
+    await bring(laptopPool, await pack(vpsPool, { move: { destination: 'laptop' } }));
+    expect(await target.claim(request)).toBe(false);
+    expect(await target.get(key)).toMatchObject({
+      draft: request.draft,
+      digest: request.digest,
+      result: reply,
+      hash,
+    });
+    expect(await target.get({ ...key, actor: 'dm-ravenford' })).toBeNull();
+    expect(await target.get({ ...key, campaign: 'elsewhere' })).toBeNull();
+    expect(await target.portrait(CAMPAIGN, hero.characterId)).toBe(hash);
+    expect(await new PostgresAssetContentStore(laptopPool).get(CAMPAIGN, hash)).toEqual(picture);
+
+    const edited = { ...hero, body: 'Sailed with the next boat.', updatedAt: LATER };
+    await new PostgresNoteStore(laptopPool).writeBackstory(edited);
+    await target.accept(hero, null);
+    await target.forgetOwner(CAMPAIGN, key.actor);
+    await bring(vpsPool, await pack(laptopPool, { move: { destination: 'source' } }));
+    expect(await source.get(key)).toBeNull();
+    expect(await source.get({ ...key, campaign: 'elsewhere' })).not.toBeNull();
+    expect(await source.portrait(CAMPAIGN, hero.characterId)).toBe(hash);
+    expect((await new PostgresNoteStore(vpsPool).backstory(CAMPAIGN, hero.characterId))?.body).toBe(
+      edited.body,
+    );
+  });
+
   it('goes to the laptop with its history and accounts, is played there and comes back', async () => {
     const away = await pack(vpsPool, { move: { destination: 'MacBook' } });
     expect(await openMove(vpsPool, CAMPAIGN)).toEqual({

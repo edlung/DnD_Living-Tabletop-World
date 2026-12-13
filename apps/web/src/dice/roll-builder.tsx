@@ -1,7 +1,11 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { DIE_SIDES, type DieSides, type EntityRef } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
 
+import type { WorldApi } from '../api/client.ts';
+import { AudienceSelect } from './audience-select.tsx';
+import { DiceNumberStepper } from './number-stepper.tsx';
 import { FaceFields, facesOf, useOwnDice } from './own-dice.tsx';
 import { useDiceTable } from './table.tsx';
 
@@ -27,11 +31,15 @@ export function poolWords(pool: ReadonlyMap<DieSides, number>, modifier: number)
  * one's own dice may be used, their faces are entered and the server adds them up.
  */
 export function RollBuilder({
+  api,
   characters,
   readyD20 = false,
+  bookStyle = false,
 }: {
+  readonly api: WorldApi;
   readonly characters: readonly EntityRef[];
   readonly readyD20?: boolean;
+  readonly bookStyle?: boolean;
 }) {
   const t = useT();
   const table = useDiceTable();
@@ -39,10 +47,12 @@ export function RollBuilder({
   const ids = useId();
   const [pool, setPool] = useState<ReadonlyMap<DieSides, number>>(new Map());
   const [modifier, setModifier] = useState(0);
-  const [audience, setAudience] = useState('table');
+  const [localAudience, setLocalAudience] = useState('table');
   const [entering, setEntering] = useState(false);
   const [entered, setEntered] = useState<string[]>([]);
   if (!table) return null;
+  const fromBook = readyD20 && !table.isDm;
+  const audience = fromBook ? table.playerAudience : localAudience;
   const kinds = [...pool.values()].filter((count) => count > 0).length;
   const change = (sides: DieSides, by: number) => {
     const next = new Map(pool);
@@ -86,30 +96,34 @@ export function RollBuilder({
     }
   };
   const audienceField = (
-    <label className="dice-audience" htmlFor={`${ids}-audience`}>
-      <span>{t('Who sees it')}</span>
-      <select
-        id={`${ids}-audience`}
-        value={audience}
-        onChange={(event) => {
-          setAudience(event.target.value);
-        }}
-      >
-        <option value="table">{t('Everyone at the table')}</option>
-        {table.isDm ? (
-          <>
-            <option value="hidden">{t('Only me')}</option>
-            {characters.map((character) => (
-              <option key={character.entityId} value={`to:${character.entityId}`}>
-                {t('{name} and me', { name: character.name })}
-              </option>
-            ))}
-          </>
-        ) : (
-          <option value="dm">{t('Only the DM and me')}</option>
-        )}
-      </select>
-    </label>
+    <AudienceSelect
+      api={api}
+      characters={characters}
+      isDm={table.isDm}
+      illustrated={bookStyle}
+      id={`${ids}-audience`}
+      value={audience}
+      onChange={(value) => {
+        if (fromBook) table.setPlayerAudience(value === 'dm' ? 'dm' : 'table');
+        else setLocalAudience(value);
+      }}
+    />
+  );
+  const updateModifier = (value: number) => {
+    setModifier(Number.isNaN(value) ? 0 : Math.max(-30, Math.min(30, value)));
+  };
+  const modifierField = (
+    <input
+      id={`${ids}-modifier`}
+      type="number"
+      inputMode="numeric"
+      min={-30}
+      max={30}
+      value={modifier}
+      onChange={(event) => {
+        updateModifier(Number.parseInt(event.target.value, 10));
+      }}
+    />
   );
   const ownFields = (
     <>
@@ -144,6 +158,7 @@ export function RollBuilder({
           disabled={words === '' || table.busy || (entering && faces === null)}
           onClick={() => void roll()}
         >
+          <PlayerActionGlyph name={entering ? 'confirm' : 'roll'} />
           {entering ? t('Enter the roll') : t(quick ? 'Roll d20' : 'Roll')}
         </button>
         {(!quick || modifier !== 0) && (
@@ -155,6 +170,7 @@ export function RollBuilder({
               setModifier(0);
             }}
           >
+            <PlayerActionGlyph name="clear" />
             {t('Clear the dice')}
           </button>
         )}
@@ -207,21 +223,31 @@ export function RollBuilder({
         })}
       </ul>
       <div className="dice-builder-row">
-        <label className="dice-modifier" htmlFor={`${ids}-modifier`}>
-          <span>{t('Modifier')}</span>
-          <input
-            id={`${ids}-modifier`}
-            type="number"
-            inputMode="numeric"
-            min={-30}
-            max={30}
-            value={modifier}
-            onChange={(event) => {
-              const value = Number.parseInt(event.target.value, 10);
-              setModifier(Number.isNaN(value) ? 0 : Math.max(-30, Math.min(30, value)));
-            }}
-          />
-        </label>
+        <div className="dice-modifier">
+          <label htmlFor={`${ids}-modifier`}>{t('Modifier')}</label>
+          {bookStyle ? (
+            <DiceNumberStepper
+              decrease={{
+                label: t('Decrease modifier'),
+                disabled: modifier <= -30,
+                onClick: () => {
+                  updateModifier(modifier - 1);
+                },
+              }}
+              increase={{
+                label: t('Increase modifier'),
+                disabled: modifier >= 30,
+                onClick: () => {
+                  updateModifier(modifier + 1);
+                },
+              }}
+            >
+              {modifierField}
+            </DiceNumberStepper>
+          ) : (
+            modifierField
+          )}
+        </div>
         {!readyD20 && audienceField}
       </div>
       {!readyD20 && ownFields}

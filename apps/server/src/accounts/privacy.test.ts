@@ -2,6 +2,8 @@ import type { AccountDataResponse, AccountResponse } from '@ltw/contracts';
 import type { LightMyRequestResponse } from 'fastify';
 import { describe, expect, it } from 'vitest';
 
+import type { ChatStore } from '../chat/chat-store.ts';
+import { memoryChat } from '../http/app.ts';
 import { SEREN, signInTable, type SignInTable } from '../testing/sign-in.ts';
 
 /**
@@ -23,10 +25,12 @@ function cookieOf(response: LightMyRequestResponse, name: string): string | null
 /** The DM with an account, and Seren joining with one; Seren and the DM have each said a line. */
 async function table(): Promise<{
   table: SignInTable;
+  history: ChatStore;
   dm: { account: string; session: string };
   seren: { account: string; session: string };
 }> {
-  const table = await signInTable();
+  const chat = memoryChat();
+  const table = await signInTable({ chat });
   const dmJoined = await table.redeem(
     await table.dmInvitation(),
     {},
@@ -52,19 +56,26 @@ async function table(): Promise<{
     session: cookieOf(joined, 'ltw_session'),
   };
   if (!seren.account || !seren.session) throw new Error('no player cookies');
-  const say = (cookie: string, perspective: string, text: string) =>
-    table.send(
-      'POST',
-      `/campaigns/ravenford/chat?perspective=${perspective}`,
-      { cookie },
-      {
-        channel: 'table',
-        voice: 'out-of-character',
-        text,
-      },
-    );
-  expect((await say(seren.session, 'PLAYER', 'Seren looks for tracks.')).statusCode).toBe(201);
-  expect((await say(dm.session, 'DM', 'The rain washed them away.')).statusCode).toBe(201);
+  // Archives made before in-person play still belong in each person's data export.
+  const record = {
+    campaignId: 'ravenford',
+    channel: 'table' as const,
+    voice: 'out-of-character' as const,
+    recipientId: null,
+    at: new Date(table.clock.now()).toISOString(),
+  };
+  await chat.store.add({
+    ...record,
+    messageId: 'historical-player',
+    speakerId: SEREN,
+    text: 'Seren looks for tracks.',
+  });
+  await chat.store.add({
+    ...record,
+    messageId: 'historical-dm',
+    speakerId: null,
+    text: 'The rain washed them away.',
+  });
   // The evening ends: Seren's star and wish, and the DM's own (ADR 0071 §2).
   const ended = await table.send(
     'POST',
@@ -86,6 +97,7 @@ async function table(): Promise<{
   expect((await reflect(dm.session, 'DM', null, 'You all listened')).statusCode).toBe(204);
   return {
     table,
+    history: chat.store,
     dm: { account: dm.account, session: dm.session },
     seren: { account: seren.account, session: seren.session },
   };
@@ -159,7 +171,7 @@ describe('a person’s data', () => {
   });
 
   it('deletes a player’s account with its password and login, and leaves nothing of them', async () => {
-    const { table: t, dm, seren } = await table();
+    const { table: t, history, seren } = await table();
     const remove = (body: unknown) =>
       t.send('POST', '/account/delete', { cookie: seren.account }, body);
     expect((await remove({ login: 'seren', password: 'not the password' })).statusCode).toBe(403);
@@ -183,11 +195,10 @@ describe('a person’s data', () => {
         .statusCode,
     ).toBe(401);
     expect(await t.accounts.findByLogin('seren')).toBeNull();
-    // The story stays: the DM still reads the line Seren said.
-    const chat = await t.send('GET', '/campaigns/ravenford/chat?perspective=DM', {
-      cookie: dm.session,
-    });
-    expect(chat.body).toContain('Seren looks for tracks.');
+    // Public history from older campaigns stays in the archive after the author leaves.
+    expect((await history.recent('ravenford', 20)).map((entry) => entry.text)).toContain(
+      'Seren looks for tracks.',
+    );
   });
 
   it('leaves a DM’s account to the operator', async () => {

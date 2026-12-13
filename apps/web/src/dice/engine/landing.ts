@@ -38,12 +38,30 @@ export function topSlot(solid: Solid, rotation: Quat): number {
 }
 
 /**
- * The die's labels with `value` moved to the slot that lands on top: it trades places with the
- * label that was there. One swap is invisible at a glance and keeps every number on the die once.
+ * Move the required value to the slot that lands on top, keeping every label once.
+ * A d6 uses a rigid turn of its markings, so its opposite faces still sum to seven.
  */
 export function landOn(labels: readonly number[], top: number, value: number): number[] {
   const from = labels.indexOf(value);
   if (from < 0) throw new Error(`no face shows ${String(value)}`);
+  const before = labels[top];
+  if (labels.length === 6 && before !== undefined && before !== value) {
+    if (before + value === 7) {
+      // A half turn exchanges two opposite pairs and leaves the rotation axis fixed.
+      const side = before === 1 || before === 6 ? 2 : 1;
+      return labels.map((n) =>
+        n === before || n === value || n === side || n === 7 - side ? 7 - n : n,
+      );
+    }
+    // A quarter turn cycles the four faces perpendicular to the rotation axis.
+    const around = new Map([
+      [before, value],
+      [value, 7 - before],
+      [7 - before, 7 - value],
+      [7 - value, before],
+    ]);
+    return labels.map((n) => around.get(n) ?? n);
+  }
   const next = [...labels];
   next[from] = labels[top] ?? value;
   next[top] = value;

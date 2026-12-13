@@ -8,6 +8,8 @@ const mime = {
   '.css': 'text/css; charset=utf-8',
   '.webp': 'image/webp',
   '.woff2': 'font/woff2',
+  '.wav': 'audio/wav',
+  '.md': 'text/markdown; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8',
 };
 export default defineConfig(async ({ mode }) => {

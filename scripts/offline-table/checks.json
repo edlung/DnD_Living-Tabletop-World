@@ -1,0 +1,23 @@
+[
+  "verify-assembly.mjs",
+  "verify-backup.mjs",
+  "verify-campaign.mjs",
+  "verify-council.mjs",
+  "verify-depth.mjs",
+  "verify-evening.mjs",
+  "verify-health.mjs",
+  "verify-heroes.mjs",
+  "verify-interface.mjs",
+  "verify-layout.mjs",
+  "verify-mechanics.mjs",
+  "verify-mobile.mjs",
+  "verify-public-rolls.mjs",
+  "verify-reader.mjs",
+  "verify-repairs.mjs",
+  "verify-route.mjs",
+  "verify-server.mjs",
+  "verify-session.mjs",
+  "verify-stage.mjs",
+  "verify-views.mjs",
+  "verify.mjs"
+]

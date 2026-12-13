@@ -1,0 +1,435 @@
+{
+  "title": "Касса забастовки",
+  "sheets": {
+    "story-strike-fund-1": {
+      "originalSha256": "7206efb64fc5ff167cd787504371458ae23e3315027b44a1924a1ebb9d5c132b",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Касса забастовки. Речной Клин — вымышленный промышленный город трамваев, ручных печатных станков и дождевых навесов. Забастовка канатной фабрики держится на добровольных взносах взрослых работников. Канонические… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом артели · Дождь шьёт стекло косыми стежками, и лампа над общим столом покачивается от сквозняка всякий раз,… | Считать при открытой двери | Кому ждать дольше | Адреса вместо слухов\nRow 2, from left to right: Wide view. Проходная канатной фабрики · Утром вторника дождь не кончается, а только мельчает. Под навесом проходной канатной фабрики на… | Кадр, который можно показать | Пять пачек остаются у хозяйки | Заказ, обещанный за других\nRow 3, from left to right: Wide view. Мастерская Ремеза · К полудню вторника дождь стихает, и над Речным Клином впервые видно низкое белое небо; с карнизов… | Работа мастера и чужое разрешение | Пустые строки согласия | Десять за сеткой\nRow 4, from left to right: Wide view. Столовая «Третий гудок» · Вечером вторника в столовой Третий гудок гасят половину ламп — так экономят керосин, — и длинные… | Расписка без фамилий | На лестнице над булочной | Два поступка на одном столе\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-strike-fund-5": {
+      "originalSha256": "612882f6a430543be8db34917b956fcf742a82ababe91741457f9de31bc156fb",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Касса забастовки. Речной Клин — вымышленный промышленный город трамваев, ручных печатных станков и дождевых навесов. Забастовка канатной фабрики держится на добровольных взносах взрослых работников. Канонические… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом артели · В среду утром над рекой висит туман, и трамвай, выходя из него у моста, звенит раньше, чем его… | Помощь с правом отказа | Работа, которую уже приготовили | Исправление на обычной улице\nRow 2, from left to right: Wide view. Столовая «Третий гудок» · Во второй половине среды в Третьем гудке затихает обеденная толпа: последние посетители сами уносят… | Не обещание за другого | Пройти путь с пустым вкладышем | Что будет при отказе\nRow 3, from left to right: Wide view. Тележный двор · Четверг, задолго до шести вечера. Дождь перешёл в мелкую морось, и Речной Клин блестит, как… | Пять и три в разных руках | Десять у открытых ворот | Последний конверт не обязателен\nRow 4, from left to right: Wide view. Дом артели · В четверг вечером Дом артели освещён так, как не бывал с начала забастовки: кто-то принёс вторую… | Выдать то, что действительно есть | Что не погасилось возвратом | Свой вечер после чужих денег\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "twelve-bundles",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "ef0af69fea4788d59e83b0ef97e72e11a8e733eba23091028516fcebe88dc19e",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twelve-bundles",
+      "page": "twelve-bundles-scene-1",
+      "file": "01-01.webp",
+      "sha256": "b27a67784a2859640dbd6194a12bdb0b18cfebf3dad4fe04e923ef194c2c7d01",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twelve-bundles",
+      "page": "twelve-bundles-scene-2",
+      "file": "01-02.webp",
+      "sha256": "474fd880571d80becc8199dd02ac4496a106d62e080ea5973bc212bef401db2a",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "twelve-bundles",
+      "page": "twelve-bundles-scene-3",
+      "file": "01-03.webp",
+      "sha256": "b7542a9cd5a47fe2bdb45a68d3d1799badb170f34603a4b9cf9acd052cee2e70",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "cart-in-rain",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "a1d9d30df13e77f2e46a6a08d367527be2f227b81fc2c1cd7e5a86ecb211216b",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cart-in-rain",
+      "page": "cart-in-rain-scene-1",
+      "file": "02-01.webp",
+      "sha256": "677ca72534347a8889326ba7fafce85cb212387a3f5adc50ce4ed74627ff1fc5",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cart-in-rain",
+      "page": "cart-in-rain-scene-2",
+      "file": "02-02.webp",
+      "sha256": "0e374da15cf2f981a57de2085371336338ae84553821645e3a9b335744ea0757",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cart-in-rain",
+      "page": "cart-in-rain-scene-3",
+      "file": "02-03.webp",
+      "sha256": "e5b1858001d10e99f155a7e2e0ef3f5f73ba921907b319e012aad8d7661500b4",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "borrowed-authority",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "600e7ca4b1557079e5cb64674cfba2633bfb8af66e0d85fa48bbd0cd4a8af110",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "borrowed-authority",
+      "page": "borrowed-authority-scene-1",
+      "file": "03-01.webp",
+      "sha256": "85f294e99dfb28512f9f888d5fb62cce312f7b4038d4f4cb69742e48969b143d",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "borrowed-authority",
+      "page": "borrowed-authority-scene-2",
+      "file": "03-02.webp",
+      "sha256": "71c5092a697f6ebcecf6311a17386120448734d3a3e410391690473db5a2f57c",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "borrowed-authority",
+      "page": "borrowed-authority-scene-3",
+      "file": "03-03.webp",
+      "sha256": "0564eeb2b49979d627b04af57a10cf86a3d3ea276aea32667b5048a95c99147a",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "six-before-theft",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "0fc0f131b894dbfc4b717c4cdd1baba7e09c114dbe7b9b00fd3fd0382ef815a0",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "six-before-theft",
+      "page": "six-before-theft-scene-1",
+      "file": "04-01.webp",
+      "sha256": "ffbb2e20fbbbc176a769a8965038fa01cee0edea6e78c1e4e5236ade7ee41c03",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "six-before-theft",
+      "page": "six-before-theft-scene-2",
+      "file": "04-02.webp",
+      "sha256": "5e78a654e7963b5adb1ccb972d477140228e8da726b95d48420237181ba8fd34",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "six-before-theft",
+      "page": "six-before-theft-scene-3",
+      "file": "04-03.webp",
+      "sha256": "07329b2550fa3a1025f085f65d1d77efe93e412f9956ed8e225d904e5a7bbe22",
+      "sheet": "story-strike-fund-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "price-of-promise",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "87247689b174c3c271c428ffe0eef06748dc68f5200ddbab4cda83c877170198",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-promise",
+      "page": "price-of-promise-scene-1",
+      "file": "05-01.webp",
+      "sha256": "b96886cb3328154600c9542adf3a71784cdcbb501fff86958ee2840447729cc3",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-promise",
+      "page": "price-of-promise-scene-2",
+      "file": "05-02.webp",
+      "sha256": "da723d2e2910a8cb088cd995657ca1db7a25e5765d6f4623a9150bf3c79f62af",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-promise",
+      "page": "price-of-promise-scene-3",
+      "file": "05-03.webp",
+      "sha256": "5014ff34fd21fb1dc4da9b1905da89a56cd15c3adfa2f1c2a5c2b9895c0eb326",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-consents",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "6d1266d67fe94ce49ccf1b0cd056eb9c0909ab7c69a62195c5717f901fab7f00",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-consents",
+      "page": "three-consents-scene-1",
+      "file": "06-01.webp",
+      "sha256": "c64f9c8610e5903b00388be921e7a2ce65b2e6ededa70a562b73e5649234d6a5",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-consents",
+      "page": "three-consents-scene-2",
+      "file": "06-02.webp",
+      "sha256": "6490dfba498ae31739152e4f885a64e20795ef4c8f2d2151a2b7f67ba26580f1",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-consents",
+      "page": "three-consents-scene-3",
+      "file": "06-03.webp",
+      "sha256": "61057ecfc9fede68071e82f16cefc1e180d5f8c66295f164e34ab8d4e67a4b09",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ten-five-three",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "059f56534ea92cabdc12d415b6355de30fce732d0bfa973cc69b1d09499aa623",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ten-five-three",
+      "page": "ten-five-three-scene-1",
+      "file": "07-01.webp",
+      "sha256": "c4f276d84306152d8adcf99f019a7d68bec619ec6d09c74e425ffcea0312632d",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ten-five-three",
+      "page": "ten-five-three-scene-2",
+      "file": "07-02.webp",
+      "sha256": "839c2ccd153b0061fe4e2b77bf0415b5dc10d3743a22fa6e031a32db35a0a959",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ten-five-three",
+      "page": "ten-five-three-scene-3",
+      "file": "07-03.webp",
+      "sha256": "13416f0b93412ba6604a19b30b8f5d38ced93f852dd2644400a4599cef9e8223",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "names-on-envelopes",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "02b07308086e1a2048d8bd80f39911b9fbe56d1e90ab04d74a9e0d64c9526f19",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "names-on-envelopes",
+      "page": "names-on-envelopes-scene-1",
+      "file": "08-01.webp",
+      "sha256": "85539b2c243187ca3496fde8e29bfc806829033cc53e889b15bb42ec0e91f935",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "names-on-envelopes",
+      "page": "names-on-envelopes-scene-2",
+      "file": "08-02.webp",
+      "sha256": "16bf03ec90fc5dc98fd981e3423a2042748493c0ed0c353fd7ec6802f7e0e5a2",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "names-on-envelopes",
+      "page": "names-on-envelopes-scene-3",
+      "file": "08-03.webp",
+      "sha256": "64cef33d7ab2cdea88d2742392a89e3c10d73d4aaa661661b596c33416acd944",
+      "sheet": "story-strike-fund-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

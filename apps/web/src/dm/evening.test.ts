@@ -215,19 +215,12 @@ describe('closing an evening', () => {
     expect(calls.map((call) => call.path)).toEqual(['chronicle']);
   });
 
-  it('shows “Stars and wishes” on the screens after the end, unless they are unpaired', async () => {
-    const shown = server([[/^chronicle/, written]]);
-    await closeEvening(shown.api, plan({ stars: true }), () => 'prose');
-    const paths = shown.calls.map((call) => call.path);
-    expect(shown.calls.find((call) => call.path === 'display/cast')?.body).toEqual({
-      cast: { kind: 'stars' },
-    });
-    expect(paths.indexOf('display/cast')).toBeGreaterThan(paths.lastIndexOf('commands'));
-    const unpaired = server([[/^chronicle/, written]]);
-    await closeEvening(unpaired.api, plan({ stars: true, unpair: true }), () => 'prose');
-    expect(unpaired.calls.map((call) => call.path)).not.toContain('display/cast');
+  it('keeps the shared scene when closing an evening, even with an older stars preference', async () => {
+    const { api, calls } = server([[/^chronicle/, written]]);
+    const result = await closeEvening(api, plan({ stars: true }), () => 'prose');
+    expect(result.stopped).toBeNull();
+    expect(calls.map((call) => call.path)).not.toContain('display/cast');
   });
-
   it('reads a moment’s words from its draft', () => {
     expect(momentWords(suggestion('s1', 'A fight.'))).toBe('A fight.');
     expect(momentWords({ ...suggestion('s1', ''), command: { type: 'RecordMemory' } })).toBe('');

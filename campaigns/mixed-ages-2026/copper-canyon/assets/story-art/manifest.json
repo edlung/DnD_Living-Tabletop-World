@@ -1,0 +1,435 @@
+{
+  "title": "Пансион Медного Каньона",
+  "sheets": {
+    "story-copper-canyon-1": {
+      "originalSha256": "e44d8cf3308f2615acd6951c41095be5047fea46d33a6896c539a558bf3ae323",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Пансион Медного Каньона. Солнечное курортное фэнтези: фуникулёр ходит над медными скалами, заколдованный реквизит годится для добровольных игр, а отпуск длится восемь дней. Канонические воин, плут, жрец и волшебник 3-го… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Вестибюль с каруселью · Вестибюль залит предвечерним солнцем, и медный поворотный круг под высокими окнами светится, как… | Рукав для каждого | Шесть карточек, три имени | Нынешний гость за старым столом\nRow 2, from left to right: Wide view. Широкая прогулочная лестница · Утро в каньоне пахнет нагретым камнем и свежим хлебом из кухни пансиона. Широкая прогулочная… | Карта для фишки, путь для человека | Покорители соседнего стула | Книга о походе, которого не было\nRow 3, from left to right: Wide view. Балкон второго окна · Балкон второго окна полон утреннего света: застеклённые створки нагрелись, и в воздухе пахнет… | Кто именно кого ждал | Эхо для совершенно другой Совы | Четыре кресла и один настоящий вопрос\nRow 4, from left to right: Wide view. Бархатная гостиная · Бархатная гостиная встречает тёплым полумраком: шторы цвета спелой вишни задёрнуты наполовину, и… | Обруч с пятью швами | Рука великана или пять отдельных дел | Шарф без встречного условия\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-copper-canyon-5": {
+      "originalSha256": "cd7abd3916ea24fa7e6eba0df9986a6380988de9ce4bdde6ebb8c56d2577effb",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Пансион Медного Каньона. Солнечное курортное фэнтези: фуникулёр ходит над медными скалами, заколдованный реквизит годится для добровольных игр, а отпуск длится восемь дней. Канонические воин, плут, жрец и волшебник 3-го… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Чердак дорожных ролей · На чердаке дорожных ролей пахнет деревом, лавандой от моли и утюгом, который остывает на столе для… | Бюро вымышленных резюме | Футляр для пустой книги | Роль можно сложить отдельно\nRow 2, from left to right: Wide view. Комната дорожных макетов · В комнате дорожных макетов пахнет столярным клеем, свежей краской и липовой стружкой. На большом… | Миниатюрный багаж, настоящие признаки | Подарок не входит в стоимость билета | Пустой круг можно остановить\nRow 3, from left to right: Wide view. Двор плюшевых гусей · Вечер опускается на двор плюшевых гусей тёплым медовым светом: рыжая плитка ещё хранит дневное… | Гуси знают цену пустой короне | Фотография с удобным пустым местом | Место для ещё одного вопроса\nRow 4, from left to right: Wide view. Вестибюль с каруселью · Последний вечер в пансионе пахнет дорогой: кожей ремней, сложенными рубашками и горьковатым кофе,… | Шесть ручек и ни одной судьбы на бирке | Кабинка не назначает пару | Что едет дальше вместе с вами\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "two-captains-one-cape",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "614e2668a3e1ffb181cd8677ee7e01c3eff69b003763ff690f9cbaebe40509d3",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-captains-one-cape",
+      "page": "two-captains-one-cape-scene-1",
+      "file": "01-01.webp",
+      "sha256": "f63472f6bca11ce19219a7c1d0f220968e032b4fc1e7057329daeb552c296e89",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-captains-one-cape",
+      "page": "two-captains-one-cape-scene-2",
+      "file": "01-02.webp",
+      "sha256": "abedf5d3cc6de186ad3b7b6dd7c4e7ac0a803611f7bbb207e61e472bc779c5fe",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-captains-one-cape",
+      "page": "two-captains-one-cape-scene-3",
+      "file": "01-03.webp",
+      "sha256": "571895e91846faf5c37997ca49be332ec7cd020f3e831881a9cc3da318eb83d8",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "staircase-expedition",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "151795d7dfc335a66993703510ae63c3bad524fa2cd4ff8fc3bc71746cccc7d7",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "staircase-expedition",
+      "page": "staircase-expedition-scene-1",
+      "file": "02-01.webp",
+      "sha256": "fb49e1c23d35eb30b8a5244c4e095c53ddac4a512eecb9d8a1ba0ee898e3483c",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "staircase-expedition",
+      "page": "staircase-expedition-scene-2",
+      "file": "02-02.webp",
+      "sha256": "89b2188d4b29e2e47824cb5c017f348a21488a24c7e07da838e9b9cc060e5a19",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "staircase-expedition",
+      "page": "staircase-expedition-scene-3",
+      "file": "02-03.webp",
+      "sha256": "a1d6b976ba026538d0aee1b8422d544a6e6f6a10b890b4d42993ecdfbe9d61e2",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "four-balcony-arrivals",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "dc1610eb5a7347f2359329e319c830b9d3639761062b9b0643fcd55b015bb5f2",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-balcony-arrivals",
+      "page": "four-balcony-arrivals-scene-1",
+      "file": "03-01.webp",
+      "sha256": "8038f40e0fe0593da1030abe4e22e22279ac1e2bd851fba7f05888d2e16f52d9",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-balcony-arrivals",
+      "page": "four-balcony-arrivals-scene-2",
+      "file": "03-02.webp",
+      "sha256": "0f82b5e485e05bafb7ef2eb6cd9a3279ddc504036aad0290c737c441c1b63a33",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-balcony-arrivals",
+      "page": "four-balcony-arrivals-scene-3",
+      "file": "03-03.webp",
+      "sha256": "1e02bce16fa706de61b937152a5d2e2b53eeeeb82fe94a1b065b18d2e3a7a7ee",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ring-too-large",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "4000c0f4b9166baf1c43072699753d88c473fceb40a1c766faa9ec286a3ce2bd",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ring-too-large",
+      "page": "ring-too-large-scene-1",
+      "file": "04-01.webp",
+      "sha256": "73ebe14c25b9c12903b9498821d329a63e0ace5bfa2d1ab15dc1d5b6bffd3226",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ring-too-large",
+      "page": "ring-too-large-scene-2",
+      "file": "04-02.webp",
+      "sha256": "861fcae192ed4a2a952ada464bd5e4fd628402b3d81b0debb0f5e936df6163db",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ring-too-large",
+      "page": "ring-too-large-scene-3",
+      "file": "04-03.webp",
+      "sha256": "f3387473d03632991b397d8d86f9cbd680345757d1a59e228fe3264939f25adb",
+      "sheet": "story-copper-canyon-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "suitcases-of-invented-jobs",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "b3793a229924216f14fe530fc21f3a5ff6a6428a30e20617ee7224275beb2afa",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "suitcases-of-invented-jobs",
+      "page": "suitcases-of-invented-jobs-scene-1",
+      "file": "05-01.webp",
+      "sha256": "c865efa5f1a0ba862493df9c797a37d7fd1a1d9668ea66213eaf93d63a103311",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "suitcases-of-invented-jobs",
+      "page": "suitcases-of-invented-jobs-scene-2",
+      "file": "05-02.webp",
+      "sha256": "8a03fa016d7f07a0cfa536a6761c6ce562efd51397d153c1fe34d69986298759",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "suitcases-of-invented-jobs",
+      "page": "suitcases-of-invented-jobs-scene-3",
+      "file": "05-03.webp",
+      "sha256": "f81e5b2d91c061efb9a85d42f125e8cc0016e80a8fd3ae7b20f78cbd0179bc9d",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "departure-rehearsal",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "7f994e7950b6ef46d56b7176bbca7837cb96441b080723f57e317c8715cfa37c",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "departure-rehearsal",
+      "page": "departure-rehearsal-scene-1",
+      "file": "06-01.webp",
+      "sha256": "ee17b13087f23106f0490f016312150de349f8507b88400529d069f0b4b18716",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "departure-rehearsal",
+      "page": "departure-rehearsal-scene-2",
+      "file": "06-02.webp",
+      "sha256": "132e2b66a36bb1d701ef105dfaaf26167bf40ba618ad69b3265db2ce35ac1af2",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "departure-rehearsal",
+      "page": "departure-rehearsal-scene-3",
+      "file": "06-03.webp",
+      "sha256": "0c41158ec1a08f628250ded559a18ce7cafbc27a9074a7660b0f885e2a8cc2f0",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-unclaimed-props",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "4b0ee801553c25fe053b3f00ff09d941fe604434e88875173aaebff2c2512c13",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-unclaimed-props",
+      "page": "night-of-unclaimed-props-scene-1",
+      "file": "07-01.webp",
+      "sha256": "b214236963d6b70764a9bf3372245b08f48c831f83721f6aa897976b0aa1dfd9",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-unclaimed-props",
+      "page": "night-of-unclaimed-props-scene-2",
+      "file": "07-02.webp",
+      "sha256": "27d94bf6d5f422cb7108824e2953eb9bb584d6c0ca2f68eaf09c3b0727281adc",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "night-of-unclaimed-props",
+      "page": "night-of-unclaimed-props-scene-3",
+      "file": "07-03.webp",
+      "sha256": "e19747533afe9514535eb2c60348f5c6bf3eb479e0f12a957596d7715b38a685",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-carousel-turn",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "20b5a854a3c945b5e0a2909ec1e5d5809bb82e285c2f597ea3a3c98fb5e18707",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-carousel-turn",
+      "page": "last-carousel-turn-scene-1",
+      "file": "08-01.webp",
+      "sha256": "4a7589f9cc6cc9988e47bba48c75b6dabe69a58e09e1bf2c340f8fa89bd2b732",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-carousel-turn",
+      "page": "last-carousel-turn-scene-2",
+      "file": "08-02.webp",
+      "sha256": "c51008c997caac1438220744a01584621aaf899e619f24efdd2debfe1714e167",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-carousel-turn",
+      "page": "last-carousel-turn-scene-3",
+      "file": "08-03.webp",
+      "sha256": "e9cf6ea5d54f28901021f3940ea57d47143062fe8b733df71db74c784582916b",
+      "sheet": "story-copper-canyon-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

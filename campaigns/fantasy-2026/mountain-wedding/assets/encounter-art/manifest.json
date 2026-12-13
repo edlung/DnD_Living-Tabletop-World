@@ -1,0 +1,360 @@
+{
+  "sheets": {},
+  "actors": [
+    {
+      "role": "Сколыш",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "bridge-chips-foe-1"
+        ],
+        "4-players": [
+          "bridge-chips-foe-1"
+        ],
+        "5-players": [
+          "bridge-chips-foe-1"
+        ],
+        "6-players": [
+          "bridge-chips-foe-1"
+        ],
+        "7-players": [
+          "bridge-chips-foe-1"
+        ],
+        "8-players": [
+          "bridge-chips-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "token-chip.webp",
+        "figure": "token-chip--figure.webp"
+      }
+    },
+    {
+      "role": "Сколыш",
+      "ordinal": 2,
+      "subjects": {
+        "6-players": [
+          "bridge-chips-foe-2"
+        ],
+        "7-players": [
+          "bridge-chips-foe-2"
+        ],
+        "8-players": [
+          "bridge-chips-foe-2"
+        ]
+      },
+      "sha256": "50815997084ac2c59d571813c475cc21dab18610ea1a9c931b7bb5c984e01cf5",
+      "originalSha256": "0ecac51030b3d7a45101009d90a01964c5807b42800ef2082bb9b1a28ae6e160",
+      "prompt": "Generate one image and save it as bridge-chips-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сколыш 2: Живая каменная плита размером с барана, одна из тех, что Ломан украл: ползёт на коротких каменных култышках, крыльев нет. Один бок красный или серебряный — от той горы, у которой её взяли. Неподвижная, она не отличается от выступа скалы. На нуле хитов распадается в простую плиту, и та сползает к своей горе. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/bridge-chips-foe-2.webp"
+      },
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Крылатый сколыш",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "shoulder-wind-foe-1"
+        ],
+        "4-players": [
+          "shoulder-wind-foe-1"
+        ],
+        "5-players": [
+          "shoulder-wind-foe-1"
+        ],
+        "6-players": [
+          "shoulder-wind-foe-1"
+        ],
+        "7-players": [
+          "shoulder-wind-foe-1"
+        ],
+        "8-players": [
+          "shoulder-wind-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "token-winged-chip.webp",
+        "figure": "token-winged-chip--figure.webp"
+      }
+    },
+    {
+      "role": "Крылатый сколыш",
+      "ordinal": 2,
+      "subjects": {
+        "6-players": [
+          "shoulder-wind-foe-2"
+        ],
+        "7-players": [
+          "shoulder-wind-foe-2"
+        ],
+        "8-players": [
+          "shoulder-wind-foe-2"
+        ]
+      },
+      "sha256": "05d7ffcd2855552928c8a28c8b3199eac1eadc0c76c762c6c04740ff541d983d",
+      "originalSha256": "72503a8309dd654feb47caab9848a83e2ad36d68ebe9c2c2fb91f637aecbb916",
+      "prompt": "Generate one image and save it as shoulder-wind-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Крылатый сколыш 2: Каменная тварь размером с барана из украденной плиты; один бок красный, другой серебряный, крылья — расколотые пластины, которые гудят на ветру. Сидит на зубе гребня, как выступ, и срывается в полёт, когда к нему подходит несущий камень. На нуле хитов рассыпается в плиту, и та сползает к своей горе. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/shoulder-wind-foe-2.webp"
+      },
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "throat-dust-foe-1"
+        ],
+        "4-players": [
+          "throat-dust-foe-1"
+        ],
+        "5-players": [
+          "throat-dust-foe-1"
+        ],
+        "6-players": [
+          "throat-dust-foe-1"
+        ],
+        "7-players": [
+          "throat-dust-foe-1"
+        ],
+        "8-players": [
+          "throat-dust-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "token-dust.webp",
+        "figure": "token-dust--figure.webp"
+      }
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "throat-dust-foe-2"
+        ],
+        "4-players": [
+          "throat-dust-foe-2"
+        ],
+        "5-players": [
+          "throat-dust-foe-2"
+        ],
+        "6-players": [
+          "throat-dust-foe-2"
+        ],
+        "7-players": [
+          "throat-dust-foe-2"
+        ],
+        "8-players": [
+          "throat-dust-foe-2"
+        ]
+      },
+      "sha256": "b524fafbe0c613c9d042e620a5bc65c301e6e4228a6b48f3c03e5ffa074cca13",
+      "originalSha256": "1208a39b4db97aea825f806f108c2b86af77c79358420dce3ca768cae3d7c827",
+      "prompt": "Generate one image and save it as throat-dust-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 2: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-2.webp"
+      },
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 3,
+      "subjects": {
+        "3-players": [
+          "throat-dust-foe-3"
+        ],
+        "4-players": [
+          "throat-dust-foe-3"
+        ],
+        "5-players": [
+          "throat-dust-foe-3"
+        ],
+        "6-players": [
+          "throat-dust-foe-3"
+        ],
+        "7-players": [
+          "throat-dust-foe-3"
+        ],
+        "8-players": [
+          "throat-dust-foe-3"
+        ]
+      },
+      "sha256": "4810121d36f303b039abf6cfbd59c01641465dbef6adcd1cfdffb8310946b045",
+      "originalSha256": "071aec40d1592a1a99f03780bf137cb1b67a4a8039916518a5851fe3838bfc6d",
+      "prompt": "Generate one image and save it as throat-dust-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 3: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-3.webp"
+      },
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 4,
+      "subjects": {
+        "4-players": [
+          "throat-dust-foe-4"
+        ],
+        "5-players": [
+          "throat-dust-foe-4"
+        ],
+        "6-players": [
+          "throat-dust-foe-4"
+        ],
+        "7-players": [
+          "throat-dust-foe-4"
+        ],
+        "8-players": [
+          "throat-dust-foe-4"
+        ]
+      },
+      "sha256": "7ce09c8be39d19752fb69e29e4e523472ba47ae3b83452a41e37be466a11eb75",
+      "originalSha256": "bfb380d9b2bd7b595bc5879ed3ba44e77bfe39b7e519cea809102eb674dd9b55",
+      "prompt": "Generate one image and save it as throat-dust-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 4: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-4.webp"
+      },
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 5,
+      "subjects": {
+        "5-players": [
+          "throat-dust-foe-5"
+        ],
+        "6-players": [
+          "throat-dust-foe-5"
+        ],
+        "7-players": [
+          "throat-dust-foe-5"
+        ],
+        "8-players": [
+          "throat-dust-foe-5"
+        ]
+      },
+      "sha256": "d9d0ca7f948126ab638c8027df72bb29cdd2daf154012d6188611c4868f244dd",
+      "originalSha256": "3a54f73eabcd797f6db6f441f381267cc75d611222978203153b3d1703a1a71e",
+      "prompt": "Generate one image and save it as throat-dust-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 5: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-5.webp"
+      },
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 6,
+      "subjects": {
+        "6-players": [
+          "throat-dust-foe-6"
+        ],
+        "7-players": [
+          "throat-dust-foe-6"
+        ],
+        "8-players": [
+          "throat-dust-foe-6"
+        ]
+      },
+      "sha256": "debcd78a70655aa8c43a5b8ce01d6b0d591eff93a76fea4a33b87121b0b52758",
+      "originalSha256": "b95454eaad92c66cb939ca5c94614a5e5f62345ccfc56eeeb01ef33cff051861",
+      "prompt": "Generate one image and save it as throat-dust-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 6: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-6.webp"
+      },
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 7,
+      "subjects": {
+        "7-players": [
+          "throat-dust-foe-7"
+        ],
+        "8-players": [
+          "throat-dust-foe-7"
+        ]
+      },
+      "sha256": "cbbce9513bca4b22c05db78e48c10035f2e625b5ecbcd054264806000707ed5e",
+      "originalSha256": "d6c20b4d6ffa2d568fb33de373ec50cd5e0b303910e9e939ac431a094c7b4ac6",
+      "prompt": "Generate one image and save it as throat-dust-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 7: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-7.webp"
+      },
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Пыльник",
+      "ordinal": 8,
+      "subjects": {
+        "8-players": [
+          "throat-dust-foe-8"
+        ]
+      },
+      "sha256": "e387f1dc014955aa29be60548209efb6363e76c5deb8d7dbdb966985b19e5999",
+      "originalSha256": "a4c3ad719255b648f55dc377ce20e0e4e7d53e10df49c9283dab6deb9a958f89",
+      "prompt": "Generate one image and save it as throat-dust-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пыльник 8: Крылатый вихорёк из пыли краденого размаха, красной и серебряной вперемешку; вместо глаз два камешка, шуршит, как песок в сите. Тянется к движению и лентам. На нуле хитов осыпается щепоткой песка. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated mythic fantasy for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, vast sense of scale where living mountains dwarf tiny people, strong wind and motion; palette of warm red sandstone and rust, cool silver granite and quartz white, high-altitude sky blue and pale gold sunlight, with deep violet-grey shadows. Awe, tenderness and courage; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "generated": "2026-12-01",
+      "references": [],
+      "origin": {
+        "revision": "d68f22fef77b835a7bbba7acb0ed383bda017894",
+        "file": "campaigns/fantasy-2026/mountain-wedding/assets/runtime/throat-dust-foe-8.webp"
+      },
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Верхушка Ломана",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "last-touch-boss"
+        ],
+        "4-players": [
+          "last-touch-boss"
+        ],
+        "5-players": [
+          "last-touch-boss"
+        ],
+        "6-players": [
+          "last-touch-boss"
+        ],
+        "7-players": [
+          "last-touch-boss"
+        ],
+        "8-players": [
+          "last-touch-boss"
+        ]
+      },
+      "reuse": {
+        "portrait": "token-loman-top.webp",
+        "figure": "token-loman-top--figure.webp"
+      }
+    }
+  ]
+}

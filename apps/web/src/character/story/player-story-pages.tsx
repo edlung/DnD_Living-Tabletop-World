@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import { useT } from '@ltw/ui';
 import { useState } from 'react';
 import type { WorldApi } from '../../api/client.ts';
@@ -26,6 +27,7 @@ export function PlayerStoryPages({
             setLeaf('notes');
           }}
         >
+          <PlayerActionGlyph name="bookmark" />
           {t('My notes')}
         </button>
         <button
@@ -35,6 +37,7 @@ export function PlayerStoryPages({
             setLeaf('backstory');
           }}
         >
+          <PlayerActionGlyph name="history" />
           {t('Backstory')}
         </button>
       </div>

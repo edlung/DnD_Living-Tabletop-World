@@ -1,0 +1,435 @@
+{
+  "title": "Шестьсот восьмая комната",
+  "sheets": {
+    "story-room-608-1": {
+      "originalSha256": "744cd6d3af3187c7eda974534edb5bec29dcccb842c084f7bebf78af0891b1a7",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Шестьсот восьмая комната. Вымышленный портовый город Нареченск, эпоха механических ключей, проводных звонков и бумажных квитанций. Герои — независимые специалисты, которых инспектор допускает к совместному осмотру по… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Вестибюль «Контура» · Вестибюль понемногу пустеет: постояльцев попросили разойтись по номерам, и только двое мужчин из… | Приписка чужой рукой | Одна комната, несколько порогов | Место человека на стуле\nRow 2, from left to right: Wide view. Восточный служебный коридор · Утром восточный служебный коридор шестого этажа живёт своей жизнью: здесь начинают раньше гостей и… | Маршрут чистых чашек | Подпись поперёк клапана | Чужие шкафы\nRow 3, from left to right: Wide view. Номер 608 · Вечером в гостиной 608-го горит только верхний свет. Кресло у низкого стола пусто, на его спинке… | Опровергаемый маршрут | Нельзя услышать лицо | Не только возможность\nRow 4, from left to right: Wide view. Бельевая и площадка лестницы · В бельевой пятого этажа тепло, как в пекарне: сушильные шкафы гудят ровно, на верёвках под потолком… | Согласие на одну вещь | Пустое кресло достаточно | Письмо не оправдывает удар\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-room-608-5": {
+      "originalSha256": "439f63fe9d420cb686904da409b041e759914fba956a8a26d5b26dd5dde923c3",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Шестьсот восьмая комната. Вымышленный портовый город Нареченск, эпоха механических ключей, проводных звонков и бумажных квитанций. Герои — независимые специалисты, которых инспектор допускает к совместному осмотру по… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Кабинет управляющей · Кабинет управляющей на пятом этаже выглядит так, будто его приготовили к ревизии: стол пуст, книга… | Право открыть конкретную сумку | Кто видел ручки сумки | Возражение подозреваемой\nRow 2, from left to right: Wide view. Редакционная комната юбилейного вечера · В редакционной комнате юбилейного вечера пахнет типографской краской и холодным чаем. На портьере… | Две несовместимые строки | Кого заденет исправление | Обещание с адресатом\nRow 3, from left to right: Wide view. Малый зал отеля · Малый зал отеля к полудню проветрили: высокие окна приоткрыты на набережную, и с реки тянет… | Список присутствующих | Что именно показано | Передать дело, остановить травлю\nRow 4, from left to right: Wide view. Вестибюль «Контура» · Через несколько дней вестибюль Контура снова принимает постояльцев: с парохода сошла группа… | Что принято в дело | Квитанция за обещание | Чьими словами останется история\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "the-watched-door",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "9fd2546ed1507da71fcda19cb6baa57e93371c0432fba0f48fe235641421612a",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-watched-door",
+      "page": "the-watched-door-scene-1",
+      "file": "01-01.webp",
+      "sha256": "cbaa6042eaf88d966b1578c7dd2ded11b1bb9f18635ae68e28f91cc4c7a00509",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-watched-door",
+      "page": "the-watched-door-scene-2",
+      "file": "01-02.webp",
+      "sha256": "a10e1343b888592f1e8d6804b3381b0f3671d4345d44d4f33c33a097ef592ff9",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-watched-door",
+      "page": "the-watched-door-scene-3",
+      "file": "01-03.webp",
+      "sha256": "54a70b70fe932c125c0ddf8eb42a30b16277a9f2200709e62bd415cc089896c6",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-working-side",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "45d4e4460e7c7c81130cc9f0105a32b860f2f55fec7d14dfd7cdeebe3a9b7d71",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-working-side",
+      "page": "the-working-side-scene-1",
+      "file": "02-01.webp",
+      "sha256": "0d1ab3a1abef5d31bd8efbbb4b3d38d2d1cab7124fe496898108648349eb2eaa",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-working-side",
+      "page": "the-working-side-scene-2",
+      "file": "02-02.webp",
+      "sha256": "960fdec6cb82198da94b364e0e6bd17aadf2f81175a46f75df83e32f0548dec0",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-working-side",
+      "page": "the-working-side-scene-3",
+      "file": "02-03.webp",
+      "sha256": "37359d346b48f8f64e3751f80c21f4fa3c8ce4931776bdb4cbff7bc40b0774b9",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-physical-models",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "f89c97b118ded8756e5520c6b6c70ce916846b79663bdde9a7b02769c1b1daab",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-physical-models",
+      "page": "three-physical-models-scene-1",
+      "file": "03-01.webp",
+      "sha256": "fff6adb1eb8f9e97e8eb30c2dd957c8ac5209e70c81976444a011d506bd1e378",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-physical-models",
+      "page": "three-physical-models-scene-2",
+      "file": "03-02.webp",
+      "sha256": "439a6f069185111f5ba6f181fa61e264352e742db65cc629d045c124be607c5f",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-physical-models",
+      "page": "three-physical-models-scene-3",
+      "file": "03-03.webp",
+      "sha256": "b74be207a57ca924bb32b047c5a88bfa703a5eda79bb5157834b037f13529d26",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "permission-to-reenact",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "460d47038cf9c6ce42966754b770653fbe442528e0086eeefcff0e245be7cfad",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "permission-to-reenact",
+      "page": "permission-to-reenact-scene-1",
+      "file": "04-01.webp",
+      "sha256": "efb06eae18e9ec1a09a286dbd55c773f821e3c29b9d851f8abe0e4006df15645",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "permission-to-reenact",
+      "page": "permission-to-reenact-scene-2",
+      "file": "04-02.webp",
+      "sha256": "59f8f65b1e4512566d064d13a935959f25e7887d9ac3abd8339d502440b68770",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "permission-to-reenact",
+      "page": "permission-to-reenact-scene-3",
+      "file": "04-03.webp",
+      "sha256": "5c50ff2bb50642ecf62a8d7f52650207ff157d3426f9f33c21ece0b096ac79c4",
+      "sheet": "story-room-608-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-preserved-object",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "4f5a9d900e8cf68a8417b4b29f994fc5191d5b8b7417543db101e27503b640ea",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-preserved-object",
+      "page": "the-preserved-object-scene-1",
+      "file": "05-01.webp",
+      "sha256": "c0dd97c98e89e13a3662e37f92f7d30902dfb6fb8277ac3898cd881756d5a9c4",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-preserved-object",
+      "page": "the-preserved-object-scene-2",
+      "file": "05-02.webp",
+      "sha256": "cc985a5d287d4508a98db7fc0ed6df3eea8747ef84ac9ee74176bfc9ecb49dc5",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-preserved-object",
+      "page": "the-preserved-object-scene-3",
+      "file": "05-03.webp",
+      "sha256": "33416015acb2d697611d46daff6fe3f5f6609f8988c847b72fff8b280812941f",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-published-past",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "6a05a0f5094197ea139a0e718ca69d5a783053ad2913d73893f4183f95434294",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-published-past",
+      "page": "the-published-past-scene-1",
+      "file": "06-01.webp",
+      "sha256": "4775f5741b5869beb76819641169e4fb6997167a13dffbf2189eac6b2762cc34",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-published-past",
+      "page": "the-published-past-scene-2",
+      "file": "06-02.webp",
+      "sha256": "c3fdeb7d1eb052137bfe5b9a6d8b1979a6ac491a9f762243d6fe6c659958b0a5",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-published-past",
+      "page": "the-published-past-scene-3",
+      "file": "06-03.webp",
+      "sha256": "197dca5da2d619595f82e63939ae0db5ee9d1a30845ff3b9f5c0dc52e5fec95e",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-bounded-demonstration",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "97094609a1c49e6824f6a6bfe71a747cb413d8bcdab5c96cfbdcc18b766b6d32",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bounded-demonstration",
+      "page": "a-bounded-demonstration-scene-1",
+      "file": "07-01.webp",
+      "sha256": "6d141ebdefd3f2dbccf7447f6e2e772cec2b2a919f9649676fbf6b30463e980c",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bounded-demonstration",
+      "page": "a-bounded-demonstration-scene-2",
+      "file": "07-02.webp",
+      "sha256": "56d05addd3cb3e9e8ab71a72e884e5ce7a65ac0be28949f27e962f89631a022b",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bounded-demonstration",
+      "page": "a-bounded-demonstration-scene-3",
+      "file": "07-03.webp",
+      "sha256": "70f8c74d137739aaf800413b8c15658d9600d36123b1fb53e8f6f6e6c7e5fdbc",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-people-who-remain",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "53aa68cb3bfabb7ff3c8fd4913f4b5f7c7dcf0a1eedf9c81cf465ac7b1f012d2",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-people-who-remain",
+      "page": "the-people-who-remain-scene-1",
+      "file": "08-01.webp",
+      "sha256": "31c5109470e564551ee6d9ab2960d00fa2eee3847197857e393afeb41cdd1124",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-people-who-remain",
+      "page": "the-people-who-remain-scene-2",
+      "file": "08-02.webp",
+      "sha256": "ef6c377e541edd7c77eab0a0eccf65b664b5605bd774f626e1a1d4cd416eaf83",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-people-who-remain",
+      "page": "the-people-who-remain-scene-3",
+      "file": "08-03.webp",
+      "sha256": "8ce89f1aaee4947736e4338bd959d242484e64c294180d5e9363907440ff8011",
+      "sheet": "story-room-608-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

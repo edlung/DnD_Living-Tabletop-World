@@ -2,6 +2,7 @@ import { expect as baseExpect, test } from '@playwright/test';
 
 import { expectAccessible } from './support/axe.ts';
 import { COMBAT_CAMPAIGNS, enterCombat } from './support/combat.ts';
+import { expectServedArt } from './support/served-art.ts';
 import { enterWorld, TOKENS } from './support/session.ts';
 import { openCharacter, openSheet } from './support/shell.ts';
 
@@ -51,10 +52,13 @@ test('the bestiary shows a stat block’s own portrait, else its creature type, 
   // Its own GPT portrait (2026-11-15).
   await find.fill('swarm of rats');
   await creature.selectOption('swarm-of-rats');
-  await expect(form.locator('.bestiary-type-art')).toHaveAttribute(
-    'src',
-    /monsters\/swarm-of-rats/,
-  );
+  // Production URLs carry a content hash. Compare the served portrait with the
+  // picture from the catalog, since the source directory is absent from the URL.
+  const portrait = form.locator('.bestiary-type-art');
+  await expect(portrait).toHaveAttribute('src', /^\/assets\/swarm-of-rats-[\w-]+\.webp$/);
+  const src = await portrait.getAttribute('src');
+  if (!src) throw new Error('Missing bestiary portrait');
+  await expectServedArt(page, src, 'catalog/monsters/swarm-of-rats.webp');
   // No portrait of its own: its members' type.
   await find.fill('swarm of insects');
   await creature.selectOption('swarm-of-insects');

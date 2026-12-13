@@ -77,6 +77,15 @@ export interface DisplayStore {
   readCast(campaignId: string): Promise<StoredCast | null>;
   /** Replaces the campaign's cast; its new revision. */
   writeCast(campaignId: string, cast: unknown, now: string): Promise<number>;
+  /** A director switch only applies to the revision the DM is looking at. */
+  switchCast(campaignId: string, revision: number, cast: unknown, now: string): Promise<boolean>;
+  /** Update or retire a live projection only while the director revision and frame still match. */
+  updateCastFrame(
+    campaignId: string,
+    revision: number,
+    version: number,
+    value: unknown,
+  ): Promise<boolean>;
 
   createTableLink(link: Omit<TableLinkRecord, 'closedAt'>): Promise<void>;
   findTableLink(
@@ -206,6 +215,30 @@ export class InMemoryDisplayStore implements DisplayStore {
     const revision = (this.#casts.get(campaignId)?.revision ?? 0) + 1;
     this.#casts.set(campaignId, { cast: structuredClone(cast), revision, updatedAt: now });
     return Promise.resolve(revision);
+  }
+
+  switchCast(campaignId: string, revision: number, cast: unknown, now: string): Promise<boolean> {
+    if ((this.#casts.get(campaignId)?.revision ?? 0) !== revision) return Promise.resolve(false);
+    return this.writeCast(campaignId, cast, now).then(() => true);
+  }
+
+  updateCastFrame(
+    campaignId: string,
+    revision: number,
+    version: number,
+    value: unknown,
+  ): Promise<boolean> {
+    const stored = this.#casts.get(campaignId);
+    if (
+      stored?.revision !== revision ||
+      !stored.cast ||
+      typeof stored.cast !== 'object' ||
+      !('version' in stored.cast) ||
+      stored.cast.version !== version
+    )
+      return Promise.resolve(false);
+    this.#casts.set(campaignId, { ...stored, cast: structuredClone(value) });
+    return Promise.resolve(true);
   }
 
   createTableLink(link: Omit<TableLinkRecord, 'closedAt'>): Promise<void> {

@@ -14,26 +14,27 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "14977bf709b2403f22b270e7244d18a341b2858b6cb991c47d51b9f0834fa97d"
+   "digest": "9406d6534a2f87ffec51fba327d78de94fe0d38c109264e84e9d7622ed3e3521"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "fcfbaef6b6ff5f637a431ed429ff525f2cc264eea0b57eecf72a40ab77ad3943"
+   "digest": "818a9ea1f5fc1e6eb9889cff217f9d64be846e51c985f2c46b241dcc24e47579"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "fb20b52626e38a26a3898906e04322b8b79ca0f002980333f2e88b8ecd6383cd"
+   "digest": "08a02c3b7923b0012d45d27bb411fad7cbfd4c7f4f3f4b713927eda8fc8cd184"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "ccea7f93629342db3356a8e4d231c6ee929ed344125d34972fa219fe7264021b"
+  "sha256": "19d33aea4ad65515d4a6bb67823892a2399f0bcc1fdd3b370ba14df9be3b775e",
+  "illustrations": "campaigns/collection-2026/sky-archipelago/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1178,292 +1179,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-raider.webp",
-   "sha256": "71f63f06a385956ac346540578d336475cc61b3ab479d5f1b581b56c49c746bb",
-   "originalSha256": "4ead099f863102f22a985ab8c457be2941b2b9ec3ce6531519b33ce0c6b13583",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-pirate.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a cloud raider deckhand: a wiry sky pirate in a patched leather vest and sailcloth bandana, a cutlass in hand and a coil of rope on the shoulder, ready stance; adventurous, not gory.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3"
-    ],
-    "7-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3",
-     "barge-boarding-foe-4"
-    ],
-    "8-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "white-gyrfalcon-boarding-foe-8",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3",
-     "barge-boarding-foe-4"
-    ]
-   },
-   "file": "token-raider.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-raider.webp",
-   "sha256": "71f63f06a385956ac346540578d336475cc61b3ab479d5f1b581b56c49c746bb",
-   "originalSha256": "4ead099f863102f22a985ab8c457be2941b2b9ec3ce6531519b33ce0c6b13583",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-pirate.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a cloud raider deckhand: a wiry sky pirate in a patched leather vest and sailcloth bandana, a cutlass in hand and a coil of rope on the shoulder, ready stance; adventurous, not gory.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3"
-    ],
-    "7-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3",
-     "barge-boarding-foe-4"
-    ],
-    "8-players": [
-     "white-gyrfalcon-boarding-foe-3",
-     "white-gyrfalcon-boarding-foe-4",
-     "white-gyrfalcon-boarding-foe-5",
-     "white-gyrfalcon-boarding-foe-6",
-     "white-gyrfalcon-boarding-foe-7",
-     "white-gyrfalcon-boarding-foe-8",
-     "barge-boarding-foe-1",
-     "barge-boarding-foe-2",
-     "barge-boarding-foe-3",
-     "barge-boarding-foe-4"
-    ]
-   },
-   "file": "token-raider--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-raider.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-lookout.webp",
-   "sha256": "8e381bac824e068798b4859253ea0084b15ccaf46f105c5577b85a3c1e68b274",
-   "originalSha256": "25f5ea7bfc653bc1b2a188850b433f26469820225b15fc19211d0c3937703b4c",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-lookout.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a lookout of the cloud raiders: a lean sky pirate archer in a patched hooded sailcloth jacket and goggles pushed up on the forehead, a long bow drawn, a quiver of arrows with coral fletching, one foot on a coil of rope as if balancing on a yard; adventurous, not gory.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ],
-    "7-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ],
-    "8-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ]
-   },
-   "file": "token-lookout.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-lookout.webp",
-   "sha256": "8e381bac824e068798b4859253ea0084b15ccaf46f105c5577b85a3c1e68b274",
-   "originalSha256": "25f5ea7bfc653bc1b2a188850b433f26469820225b15fc19211d0c3937703b4c",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-lookout.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a lookout of the cloud raiders: a lean sky pirate archer in a patched hooded sailcloth jacket and goggles pushed up on the forehead, a long bow drawn, a quiver of arrows with coral fletching, one foot on a coil of rope as if balancing on a yard; adventurous, not gory.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ],
-    "7-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ],
-    "8-players": [
-     "white-gyrfalcon-boarding-foe-1",
-     "white-gyrfalcon-boarding-foe-2"
-    ]
-   },
-   "file": "token-lookout--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-lookout.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-giant-eagle.webp",
-   "sha256": "e53bff5fa3dba94ee80f8d7672a2cb64a798e6ca6fbbfbe2f27098be5a2d3936",
-   "originalSha256": "09f8dd7d9a26f39acf4030ba1ee549fd0f5d45edfce6682dca1f4d3a1c028d14",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-giant-eagle.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a giant eagle of the sky islands, wings spread wide in a diving pose, golden-brown plumage with pale cream underwings, fierce but noble.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3"
-    ],
-    "7-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3",
-     "eagle-aerie-foe-4"
-    ],
-    "8-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3",
-     "eagle-aerie-foe-4"
-    ]
-   },
-   "file": "token-giant-eagle.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-giant-eagle.webp",
-   "sha256": "e53bff5fa3dba94ee80f8d7672a2cb64a798e6ca6fbbfbe2f27098be5a2d3936",
-   "originalSha256": "09f8dd7d9a26f39acf4030ba1ee549fd0f5d45edfce6682dca1f4d3a1c028d14",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-giant-eagle.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a giant eagle of the sky islands, wings spread wide in a diving pose, golden-brown plumage with pale cream underwings, fierce but noble.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3"
-    ],
-    "7-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3",
-     "eagle-aerie-foe-4"
-    ],
-    "8-players": [
-     "eagle-aerie-foe-1",
-     "eagle-aerie-foe-2",
-     "eagle-aerie-foe-3",
-     "eagle-aerie-foe-4"
-    ]
-   },
-   "file": "token-giant-eagle--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-giant-eagle.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-bandit-captain.webp",
-   "sha256": "feafa2a99efdff17f8b775e459e823e55e319836cacd3f3245a0bb362293370e",
-   "originalSha256": "31ed06e6b57d8138b38d5ab5a80be5054e493095911128e6410d1b1efafbfca5",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-bandit-captain.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: Горран Таль, captain of the cloud raiders: a rugged raider captain in a leather coat patched with pieces of sails, a boarding hook in one hand and a cutlass in the other, a silver whistle on a chain; adventurous, not gory.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "barge-boarding-boss"
-    ],
-    "7-players": [
-     "barge-boarding-boss"
-    ],
-    "8-players": [
-     "barge-boarding-boss"
-    ]
-   },
-   "file": "token-bandit-captain.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-bandit-captain.webp",
-   "sha256": "feafa2a99efdff17f8b775e459e823e55e319836cacd3f3245a0bb362293370e",
-   "originalSha256": "31ed06e6b57d8138b38d5ab5a80be5054e493095911128e6410d1b1efafbfca5",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-bandit-captain.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: Горран Таль, captain of the cloud raiders: a rugged raider captain in a leather coat patched with pieces of sails, a boarding hook in one hand and a cutlass in the other, a silver whistle on a chain; adventurous, not gory.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "port-helium.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "barge-boarding-boss"
-    ],
-    "7-players": [
-     "barge-boarding-boss"
-    ],
-    "8-players": [
-     "barge-boarding-boss"
-    ]
-   },
-   "file": "token-bandit-captain--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-bandit-captain.webp"
-  },
-  {
    "source": "campaigns/collection-2026/sky-archipelago/illustrations/cards/travel-kit.webp",
    "sha256": "6ea0ee2e2f641d6c6f6f8e502cff2f0d2becd26e034df8583b939bfe564b1b42",
    "originalSha256": "eb231fa9c8f34cc403865c66150b5c5a66166881be2d002f97b1102d5f7d6a21",
@@ -2083,6 +1798,813 @@
      "judges-terrace"
     ]
    }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "7291b290d28bd22aebf92b2ae19b1fae205b9f9f87ee87dec5e83c170e14772c",
+   "originalSha256": "edf9d1a2d348217587915056cb8a805d541b6d08bc50115a4812e2732a13e38d",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "7291b290d28bd22aebf92b2ae19b1fae205b9f9f87ee87dec5e83c170e14772c",
+   "originalSha256": "edf9d1a2d348217587915056cb8a805d541b6d08bc50115a4812e2732a13e38d",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "f6f6c7565ee772ea597b93ed7c57dc1e1c85e04782c74a65c6bce8cafc1c9be9",
+   "originalSha256": "c5cdee0c00c7a36d218379d294fdcd8d1ed7444d0055ae30eda85fbcec9d748b",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "f6f6c7565ee772ea597b93ed7c57dc1e1c85e04782c74a65c6bce8cafc1c9be9",
+   "originalSha256": "c5cdee0c00c7a36d218379d294fdcd8d1ed7444d0055ae30eda85fbcec9d748b",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "fa1aac5831d7ea91f6cbb451edb477b5441dceedb47561d5a17cfe9e1ebfbd6a",
+   "originalSha256": "c57e46b102c99f031daf1fb40e6103c396655fbed3f0ad78d8e7f97325cd8bbd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "fa1aac5831d7ea91f6cbb451edb477b5441dceedb47561d5a17cfe9e1ebfbd6a",
+   "originalSha256": "c57e46b102c99f031daf1fb40e6103c396655fbed3f0ad78d8e7f97325cd8bbd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as barge-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "f6facdf91845be963e7be1d126200cc0ee33ac928d7db162d73849e64b830862",
+   "originalSha256": "8bf44ff8baeabb3b5dcdac47f606b070e5a71842848ae136415a6b6416d3c8d9",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "f6facdf91845be963e7be1d126200cc0ee33ac928d7db162d73849e64b830862",
+   "originalSha256": "8bf44ff8baeabb3b5dcdac47f606b070e5a71842848ae136415a6b6416d3c8d9",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "e5459d7c0a9ab88c70047579ac1245fca0d392b8afb9a4281d589a66686dc630",
+   "originalSha256": "bcffeaab0d2c3ddb0c31df8fcb51e118efe95c725b72c0ada48d07e55c1dfc38",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "e5459d7c0a9ab88c70047579ac1245fca0d392b8afb9a4281d589a66686dc630",
+   "originalSha256": "bcffeaab0d2c3ddb0c31df8fcb51e118efe95c725b72c0ada48d07e55c1dfc38",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-7"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "ec6da50f920b782e72280c564dff7ba85d440430c040460a13c2f8beeb65d08a",
+   "originalSha256": "f6bc257a856d02c6316c46c38e4f87a70ee052446cffe404fd638e18ae0722b2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-8"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "ec6da50f920b782e72280c564dff7ba85d440430c040460a13c2f8beeb65d08a",
+   "originalSha256": "f6bc257a856d02c6316c46c38e4f87a70ee052446cffe404fd638e18ae0722b2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-8"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "7e8a5fb6bd2f5682b956ed67f8598697fee0bdfb768d1b53bfd62c0b3783eae4",
+   "originalSha256": "37cab743a48ac96d9d3c7ae32f807dd8e5dd9605eb56b250fb0de2a67898b84c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 5: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-1"
+    ],
+    "7-players": [
+     "barge-boarding-foe-1"
+    ],
+    "8-players": [
+     "barge-boarding-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "7e8a5fb6bd2f5682b956ed67f8598697fee0bdfb768d1b53bfd62c0b3783eae4",
+   "originalSha256": "37cab743a48ac96d9d3c7ae32f807dd8e5dd9605eb56b250fb0de2a67898b84c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 5: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-1"
+    ],
+    "7-players": [
+     "barge-boarding-foe-1"
+    ],
+    "8-players": [
+     "barge-boarding-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "6b6fa75a67ba015023b8e829a21d5d78fbe800a20dc56d2d57a109c213dba676",
+   "originalSha256": "744ebe429cfcd71dc1af1ed2c62e6c16a8813e62630cff43c78f8781c3f6771c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 6: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-2"
+    ],
+    "7-players": [
+     "barge-boarding-foe-2"
+    ],
+    "8-players": [
+     "barge-boarding-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "6b6fa75a67ba015023b8e829a21d5d78fbe800a20dc56d2d57a109c213dba676",
+   "originalSha256": "744ebe429cfcd71dc1af1ed2c62e6c16a8813e62630cff43c78f8781c3f6771c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 6: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-2"
+    ],
+    "7-players": [
+     "barge-boarding-foe-2"
+    ],
+    "8-players": [
+     "barge-boarding-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "66dfcd6d252a20a393fb5c9a4b2c7f3e62284cad8a14cd1f8d0bd96719b75bd4",
+   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-1, cell 1. Облачный налётчик с «Сороки»",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-3"
+    ],
+    "7-players": [
+     "barge-boarding-foe-3"
+    ],
+    "8-players": [
+     "barge-boarding-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "66dfcd6d252a20a393fb5c9a4b2c7f3e62284cad8a14cd1f8d0bd96719b75bd4",
+   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-1, cell 1. Облачный налётчик с «Сороки»",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "barge-boarding-foe-3"
+    ],
+    "7-players": [
+     "barge-boarding-foe-3"
+    ],
+    "8-players": [
+     "barge-boarding-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "ed36b509bffb78aa08f53fe0257448d4699de6cdbc80eb39830cc9f769c18268",
+   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-1, cell 2. Облачный налётчик с «Сороки»",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "barge-boarding-foe-4"
+    ],
+    "8-players": [
+     "barge-boarding-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "ed36b509bffb78aa08f53fe0257448d4699de6cdbc80eb39830cc9f769c18268",
+   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-1, cell 2. Облачный налётчик с «Сороки»",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "barge-boarding-foe-4"
+    ],
+    "8-players": [
+     "barge-boarding-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-giant-eagle.webp",
+   "sha256": "e53bff5fa3dba94ee80f8d7672a2cb64a798e6ca6fbbfbe2f27098be5a2d3936",
+   "originalSha256": "09f8dd7d9a26f39acf4030ba1ee549fd0f5d45edfce6682dca1f4d3a1c028d14",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-giant-eagle.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a giant eagle of the sky islands, wings spread wide in a diving pose, golden-brown plumage with pale cream underwings, fierce but noble.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "port-helium.png"
+   ],
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-1"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-1"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-giant-eagle.webp",
+   "sha256": "e53bff5fa3dba94ee80f8d7672a2cb64a798e6ca6fbbfbe2f27098be5a2d3936",
+   "originalSha256": "09f8dd7d9a26f39acf4030ba1ee549fd0f5d45edfce6682dca1f4d3a1c028d14",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-giant-eagle.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a giant eagle of the sky islands, wings spread wide in a diving pose, golden-brown plumage with pale cream underwings, fierce but noble.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "port-helium.png"
+   ],
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-1"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-1"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "6e5b068dc516037158fb77b790f5c482020e3bbf09da04c3b1db34a171bb593e",
+   "originalSha256": "b82e340e0569b84e398e642b2c83e4a0877849bc229bcf1b24b483b7f2fd8f07",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 2: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-2"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-2"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "6e5b068dc516037158fb77b790f5c482020e3bbf09da04c3b1db34a171bb593e",
+   "originalSha256": "b82e340e0569b84e398e642b2c83e4a0877849bc229bcf1b24b483b7f2fd8f07",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 2: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-2"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-2"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "1a069b4d6e0a8b5afe8009597fc8958fb89abc5264c492e38ae5b2b002dd8b19",
+   "originalSha256": "b02e53541569eaf308702de6f603bd136d5051beb88cdc2543a36f713d69ddfc",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 3: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-3"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-3"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "1a069b4d6e0a8b5afe8009597fc8958fb89abc5264c492e38ae5b2b002dd8b19",
+   "originalSha256": "b02e53541569eaf308702de6f603bd136d5051beb88cdc2543a36f713d69ddfc",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 3: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "6-players": [
+     "eagle-aerie-foe-3"
+    ],
+    "7-players": [
+     "eagle-aerie-foe-3"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "c3d3cee252c307de40864fe6b13fe12c216659fa1d24026dd51ba040a9c886b1",
+   "originalSha256": "da6def618a62be3d18e8a01060552d649556667982e4783c6f39a8ea81338124",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 4: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "eagle-aerie-foe-4"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "c3d3cee252c307de40864fe6b13fe12c216659fa1d24026dd51ba040a9c886b1",
+   "originalSha256": "da6def618a62be3d18e8a01060552d649556667982e4783c6f39a8ea81338124",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as eagle-aerie-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 4: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "7-players": [
+     "eagle-aerie-foe-4"
+    ],
+    "8-players": [
+     "eagle-aerie-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-lookout.webp",
+   "sha256": "8e381bac824e068798b4859253ea0084b15ccaf46f105c5577b85a3c1e68b274",
+   "originalSha256": "25f5ea7bfc653bc1b2a188850b433f26469820225b15fc19211d0c3937703b4c",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-lookout.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a lookout of the cloud raiders: a lean sky pirate archer in a patched hooded sailcloth jacket and goggles pushed up on the forehead, a long bow drawn, a quiver of arrows with coral fletching, one foot on a coil of rope as if balancing on a yard; adventurous, not gory.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "port-helium.png"
+   ],
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ]
+   },
+   "file": "encounter-actor-15.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/token-lookout.webp",
+   "sha256": "8e381bac824e068798b4859253ea0084b15ccaf46f105c5577b85a3c1e68b274",
+   "originalSha256": "25f5ea7bfc653bc1b2a188850b433f26469820225b15fc19211d0c3937703b4c",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-lookout.png in the current directory.\nUse case: illustration-story. Asset: standalone game figure, square 1:1 (1024 by 1024), the whole figure isolated on a fully transparent background (PNG with alpha), no ground, no shadow, no backdrop, full body readable at small size. Match the attached reference pictures exactly in medium, palette and brushwork. Figure: a lookout of the cloud raiders: a lean sky pirate archer in a patched hooded sailcloth jacket and goggles pushed up on the forehead, a long bow drawn, a quiver of arrows with coral fletching, one foot on a coil of rope as if balancing on a yard; adventurous, not gory.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "port-helium.png"
+   ],
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-1"
+    ]
+   },
+   "file": "encounter-actor-15--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "5f80ad4a0454cb61b4426a3ccbd5aef7724c9561f88402ced99345df1aa99cf0",
+   "originalSha256": "56b259c561aa75dc18b34bd32403d6e3b375ddb40eaf1bbb23e81c0b6a729bd2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный «Сороки» 2: Худой налётчик с длинным луком на рее ялика; первым видит, кто идёт к кошкам. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "5f80ad4a0454cb61b4426a3ccbd5aef7724c9561f88402ced99345df1aa99cf0",
+   "originalSha256": "56b259c561aa75dc18b34bd32403d6e3b375ddb40eaf1bbb23e81c0b6a729bd2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный «Сороки» 2: Худой налётчик с длинным луком на рее ялика; первым видит, кто идёт к кошкам. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ],
+    "7-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ],
+    "8-players": [
+     "white-gyrfalcon-boarding-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/runtime/gorran-tal.webp",
+   "sha256": "96442974b3cfed4fbdba49dcc7879bb8f51b42f5f02e7a4de288b9cfaa4c97ae",
+   "originalSha256": "866005e7566048da8c6d765762d63f4c0ae801de2d0243dbeab4cf22a84e597b",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as gorran-tal.png in the current directory.\nUse case: illustration-story. Asset: vertical 2:3 (1024 by 1536) character portrait, entire head and hands within generous frame, distinctive silhouette, quiet atmospheric background of the sky regatta. Show only public appearance, no hidden motives or evidence. Match the attached reference pictures exactly in medium, palette, brushwork and portrait framing. Character: Горран Таль, 44, captain of the cloud raiders of the brig Magpie: a rugged grinning raider in a leather coat patched with pieces of other ships' sails, a boarding hook over his shoulder, a silver whistle on a chain, wind-blown hair; a dark-sailed brig in the clouds behind him. Adventurous rogue, not gory.\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "hero-sev.png"
+   ],
+   "subjects": {
+    "6-players": [
+     "barge-boarding-boss"
+    ],
+    "7-players": [
+     "barge-boarding-boss"
+    ],
+    "8-players": [
+     "barge-boarding-boss"
+    ]
+   },
+   "file": "encounter-actor-17.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/sky-archipelago/assets/table/npcs-gorran-tal.webp",
+   "sha256": "98be2bd4e17fd625827f42c9d71aab5815f880a99549e434f117728c3565cc56",
+   "originalSha256": "84fbb4aee62cdc432577b1f0a9c63e9ea4d526bd50026f3fa73ec539f0218225",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Горран Таль",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "barge-boarding-boss"
+    ],
+    "7-players": [
+     "barge-boarding-boss"
+    ],
+    "8-players": [
+     "barge-boarding-boss"
+    ]
+   },
+   "file": "encounter-actor-17--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp"
   },
   {
    "file": "world-map.webp",

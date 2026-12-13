@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { LanguageProvider, useT, type Language } from '@ltw/ui';
 import { useState } from 'react';
 
@@ -88,6 +89,7 @@ function PrivacyNotice({
                 onLanguage(choice);
               }}
             >
+              <PlayerActionGlyph name="language" />
               {choice === 'ru' ? 'Русский' : 'English'}
             </button>
           ))}

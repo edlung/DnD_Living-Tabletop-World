@@ -1,11 +1,13 @@
+import { needsPageTurn, turnFolio } from '../book/volume-turn.tsx';
 import { PlayerCheckCall } from '../dice/player-check-call.tsx';
 import type { ChronicleEntryView, ChronicleListResponse, EntityRef } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useContext, useEffect, useMemo, useState } from 'react';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { textureUrl } from '../visual/ui-kit.ts';
 import { useRereadOn } from '../world/use-world-data.ts';
 import { PARTY, bookChapters } from './book-chapters.ts';
@@ -65,6 +67,7 @@ export function ChronicleBook({
   readonly onWhole: (whole: boolean) => void;
 }) {
   const t = useT();
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
   const load = useCallback(
     (signal: AbortSignal) => api.get<ChronicleListResponse>('chronicle', signal),
     [api],
@@ -104,6 +107,7 @@ export function ChronicleBook({
   const [opened, setOpened] = useState<Opened | null>(null);
   // The party's encyclopedia in place of the chapters and the whole book (ADR 0073 §4).
   const [known, setKnown] = useState(false);
+  const reading = known ? 'known' : whole ? 'whole' : 'chapters';
   useEffect(() => {
     setKnown(false);
   }, [wanted, whole]);
@@ -138,13 +142,22 @@ export function ChronicleBook({
   const names = new Map(directory.map((entity) => [entity.entityId, entity.name]));
   const close = () => {
     const back = opened?.opener;
-    setOpened(null);
-    requestAnimationFrame(() => {
-      if (back?.isConnected) back.focus({ preventScroll: true });
-    });
+    turnFolio(() => {
+      setOpened(null);
+      requestAnimationFrame(() => {
+        if (back?.isConnected) back.focus({ preventScroll: true });
+      });
+    }, 'back');
   };
   return (
-    <section className="chronicle-book" aria-label={t('Chronicle')}>
+    <section
+      className="chronicle-book"
+      data-page-turn={[
+        known ? 2 : Number(whole),
+        chapters.findIndex((entry) => entry.chronicleId === shownId),
+      ].join('|')}
+      aria-label={t('Chronicle')}
+    >
       <header className="book-header">
         <h2>
           <Glyph name="chronicle" />
@@ -157,10 +170,17 @@ export function ChronicleBook({
               type="button"
               aria-pressed={!known && whole === choice}
               onClick={() => {
-                setKnown(false);
-                onWhole(choice);
+                if (!needsPageTurn(reading, choice ? 'whole' : 'chapters')) return;
+                turnFolio(
+                  () => {
+                    setKnown(false);
+                    onWhole(choice);
+                  },
+                  !choice || known ? 'back' : 'forward',
+                );
               }}
             >
+              <PlayerActionGlyph name={choice ? 'volume' : 'chapter'} />
               {choice ? t('The whole book') : t('By chapter')}
             </button>
           ))}
@@ -168,9 +188,13 @@ export function ChronicleBook({
             type="button"
             aria-pressed={known}
             onClick={() => {
-              setKnown(true);
+              if (!needsPageTurn(reading, 'known')) return;
+              turnFolio(() => {
+                setKnown(true);
+              });
             }}
           >
+            <PlayerActionGlyph name="known-lore" />
             {t('What we know')}
           </button>
         </div>
@@ -193,16 +217,17 @@ export function ChronicleBook({
         shown={open && known}
         revision={revision}
         onChapter={(chronicleId) => {
-          setKnown(false);
-          onWhole(false);
-          setChosen(chronicleId);
-          setOpened(null);
-          // The button pressed goes with its page: the chapter's own ribbon takes the focus.
-          requestAnimationFrame(() => {
-            document
-              .querySelector<HTMLElement>('.chronicle-dialog .book-ribbon[aria-pressed="true"]')
-              ?.focus({ preventScroll: true });
-          });
+          turnFolio(() => {
+            setKnown(false);
+            onWhole(false);
+            setChosen(chronicleId);
+            setOpened(null);
+            requestAnimationFrame(() => {
+              document
+                .querySelector<HTMLElement>('.chronicle-dialog .book-ribbon[aria-pressed="true"]')
+                ?.focus({ preventScroll: true });
+            });
+          }, 'back');
         }}
       />
       {chapters.length > 0 && !whole && !known && (
@@ -215,8 +240,15 @@ export function ChronicleBook({
                 className="book-ribbon"
                 aria-pressed={entry.chronicleId === chapter?.chronicleId}
                 onClick={() => {
-                  setChosen(entry.chronicleId);
-                  setOpened(null);
+                  turnFolio(
+                    () => {
+                      setChosen(entry.chronicleId);
+                      setOpened(null);
+                    },
+                    chapters.indexOf(entry) < chapters.findIndex((c) => c.chronicleId === shownId)
+                      ? 'back'
+                      : 'forward',
+                  );
                 }}
               >
                 <Glyph name="bookmark" />
@@ -274,16 +306,20 @@ export function ChronicleBook({
                 key={chapter.chronicleId}
                 api={readsAsParty(chapter.chronicleId) ? partyApi : api}
                 chapter={chapter}
+                chapterNumber={lighthouse ? chapters.indexOf(chapter) + 1 : undefined}
                 isDm={isDm}
                 teller={isDm || readsAsParty(chapter.chronicleId)}
                 names={names}
                 onFlashback={(entry: ChronicleEntryView, opener) => {
-                  if (entry.memoryId)
-                    setOpened({
-                      memoryId: entry.memoryId,
-                      placeName: entry.location?.name ?? null,
-                      party: readsAsParty(chapter.chronicleId),
-                      opener,
+                  const memoryId = entry.memoryId;
+                  if (memoryId)
+                    turnFolio(() => {
+                      setOpened({
+                        memoryId,
+                        placeName: entry.location?.name ?? null,
+                        party: readsAsParty(chapter.chronicleId),
+                        opener,
+                      });
                     });
                 }}
               />

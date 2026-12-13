@@ -1,0 +1,489 @@
+{
+  "sheets": {
+    "small-banner": {
+      "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Знамя размером с ладонь\". LANDSCAPE. It is mandatory that it be exactly 5 columns by 3 rows with exactly 15 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nImaginative, original humorous folklore fantasy. Playful craft details in amber, russet, cobalt, emerald and cream. Family friendly.\nTOP ROW: 5 different individuals of type «Ленточный сторож». Маленькое зачарованное пугало артели из мягких лоскутов.\nMIDDLE ROW: 5 different individuals of type «Тележечный спорщик». Ладонный сборщик материалов с крышкой вместо щита и тупой деревянной рейкой.\nBOTTOM ROW: 5 different individuals of type «Бумажный щипач». Зачарованный уборщик из сложенной бумаги, похожий на смешного краба с тупыми краями.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design; much older and angular. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "ribbon-holders-foe-1"
+        ],
+        "4-players": [
+          "ribbon-holders-foe-1"
+        ],
+        "5-players": [
+          "ribbon-holders-foe-1"
+        ],
+        "6-players": [
+          "ribbon-holders-foe-1"
+        ],
+        "7-players": [
+          "ribbon-holders-foe-1"
+        ],
+        "8-players": [
+          "ribbon-holders-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-1db18a0b74.webp",
+        "figure": "foe-1db18a0b74--figure.webp"
+      }
+    },
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "ribbon-holders-foe-2"
+        ],
+        "4-players": [
+          "ribbon-holders-foe-2"
+        ],
+        "5-players": [
+          "ribbon-holders-foe-2"
+        ],
+        "6-players": [
+          "ribbon-holders-foe-2"
+        ],
+        "7-players": [
+          "ribbon-holders-foe-2"
+        ],
+        "8-players": [
+          "ribbon-holders-foe-2"
+        ]
+      },
+      "sha256": "d0fc5ed245adf7d18696d90806413e32d686b92d0aa034830fe935cea772c3a7",
+      "cell": 1,
+      "rect": {
+        "left": 23,
+        "top": 14,
+        "width": 267,
+        "height": 296
+      },
+      "sheet": "small-banner",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "ribbon-holders-foe-3"
+        ],
+        "5-players": [
+          "ribbon-holders-foe-3"
+        ],
+        "6-players": [
+          "ribbon-holders-foe-3"
+        ],
+        "7-players": [
+          "ribbon-holders-foe-3"
+        ],
+        "8-players": [
+          "ribbon-holders-foe-3"
+        ]
+      },
+      "sha256": "54201738dad39a6a389481022b5e93801f7064d701fff125435d106b2b695bf6",
+      "cell": 2,
+      "rect": {
+        "left": 347,
+        "top": 42,
+        "width": 302,
+        "height": 267
+      },
+      "sheet": "small-banner",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "ribbon-holders-foe-4"
+        ],
+        "7-players": [
+          "ribbon-holders-foe-4"
+        ],
+        "8-players": [
+          "ribbon-holders-foe-4"
+        ]
+      },
+      "sha256": "47beca7eff4361f148466edc0d32e5f8c1838cfac54915a4cce4327fe2fdb298",
+      "cell": 3,
+      "rect": {
+        "left": 669,
+        "top": 80,
+        "width": 283,
+        "height": 229
+      },
+      "sheet": "small-banner",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "ribbon-holders-foe-5"
+        ],
+        "8-players": [
+          "ribbon-holders-foe-5"
+        ]
+      },
+      "sha256": "ca6ed8cb2d9324515a734f3abe26d24ce0191a5e087ff404c105b6080fdd3ca6",
+      "cell": 4,
+      "rect": {
+        "left": 994,
+        "top": 14,
+        "width": 269,
+        "height": 296
+      },
+      "sheet": "small-banner",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Ленточный сторож",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "ribbon-holders-foe-6"
+        ]
+      },
+      "sha256": "98d486e68a6bfad586ed9e7b271bf8ae2e34c7baa241bd621fbb0a2090638044",
+      "cell": 5,
+      "rect": {
+        "left": 1305,
+        "top": 31,
+        "width": 282,
+        "height": 279
+      },
+      "sheet": "small-banner",
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "lid-dispute-foe-1"
+        ],
+        "4-players": [
+          "lid-dispute-foe-1"
+        ],
+        "5-players": [
+          "lid-dispute-foe-1"
+        ],
+        "6-players": [
+          "lid-dispute-foe-1"
+        ],
+        "7-players": [
+          "lid-dispute-foe-1"
+        ],
+        "8-players": [
+          "lid-dispute-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-ffb6c053fc.webp",
+        "figure": "foe-ffb6c053fc--figure.webp"
+      }
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "lid-dispute-foe-2"
+        ],
+        "4-players": [
+          "lid-dispute-foe-2"
+        ],
+        "5-players": [
+          "lid-dispute-foe-2"
+        ],
+        "6-players": [
+          "lid-dispute-foe-2"
+        ],
+        "7-players": [
+          "lid-dispute-foe-2"
+        ],
+        "8-players": [
+          "lid-dispute-foe-2"
+        ]
+      },
+      "sha256": "e8e8ef631a9915cff953f94187fd93df51c580ad4f9d069e1515e679778442e3",
+      "cell": 6,
+      "rect": {
+        "left": 21,
+        "top": 332,
+        "width": 272,
+        "height": 308
+      },
+      "sheet": "small-banner",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "lid-dispute-foe-3"
+        ],
+        "5-players": [
+          "lid-dispute-foe-3"
+        ],
+        "6-players": [
+          "lid-dispute-foe-3"
+        ],
+        "7-players": [
+          "lid-dispute-foe-3"
+        ],
+        "8-players": [
+          "lid-dispute-foe-3"
+        ]
+      },
+      "sha256": "78781eac503f8911f2d2a8bd1ade54d920b01f918b509a9ff84361fe5a66b075",
+      "cell": 7,
+      "rect": {
+        "left": 319,
+        "top": 378,
+        "width": 316,
+        "height": 259
+      },
+      "sheet": "small-banner",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "lid-dispute-foe-4"
+        ],
+        "7-players": [
+          "lid-dispute-foe-4"
+        ],
+        "8-players": [
+          "lid-dispute-foe-4"
+        ]
+      },
+      "sha256": "1a48a4191aa400a6c9763897defff9dd30289b507c05c6566378c30c8c6d6807",
+      "cell": 8,
+      "rect": {
+        "left": 653,
+        "top": 391,
+        "width": 309,
+        "height": 248
+      },
+      "sheet": "small-banner",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "lid-dispute-foe-5"
+        ],
+        "8-players": [
+          "lid-dispute-foe-5"
+        ]
+      },
+      "sha256": "0bcaa91f56cb0a8353256e4fcd75b4dbdb4f8965fe1ad34d45ea0adf7c8f7e6d",
+      "cell": 9,
+      "rect": {
+        "left": 974,
+        "top": 340,
+        "width": 302,
+        "height": 295
+      },
+      "sheet": "small-banner",
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Тележечный спорщик",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "lid-dispute-foe-6"
+        ]
+      },
+      "sha256": "126656bcf6e0413c37afc1db1d80089698e26c072cf30e454ea87f56609dc36e",
+      "cell": 10,
+      "rect": {
+        "left": 1298,
+        "top": 340,
+        "width": 283,
+        "height": 297
+      },
+      "sheet": "small-banner",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "paper-crabs-foe-1"
+        ],
+        "4-players": [
+          "paper-crabs-foe-1"
+        ],
+        "5-players": [
+          "paper-crabs-foe-1"
+        ],
+        "6-players": [
+          "paper-crabs-foe-1"
+        ],
+        "7-players": [
+          "paper-crabs-foe-1"
+        ],
+        "8-players": [
+          "paper-crabs-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-69fb7800f2.webp",
+        "figure": "foe-69fb7800f2--figure.webp"
+      }
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "paper-crabs-foe-2"
+        ],
+        "4-players": [
+          "paper-crabs-foe-2"
+        ],
+        "5-players": [
+          "paper-crabs-foe-2"
+        ],
+        "6-players": [
+          "paper-crabs-foe-2"
+        ],
+        "7-players": [
+          "paper-crabs-foe-2"
+        ],
+        "8-players": [
+          "paper-crabs-foe-2"
+        ]
+      },
+      "sha256": "9985a171d85ab1eb368c52cc0bafccf04cf4ef14eda6cca29431c52261a01cb5",
+      "cell": 11,
+      "rect": {
+        "left": 23,
+        "top": 656,
+        "width": 275,
+        "height": 292
+      },
+      "sheet": "small-banner",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "paper-crabs-foe-3"
+        ],
+        "5-players": [
+          "paper-crabs-foe-3"
+        ],
+        "6-players": [
+          "paper-crabs-foe-3"
+        ],
+        "7-players": [
+          "paper-crabs-foe-3"
+        ],
+        "8-players": [
+          "paper-crabs-foe-3"
+        ]
+      },
+      "sha256": "9a6b9725c12239f259fd47c14355676bc49a87a6b27b6fecf522e584771bd843",
+      "cell": 12,
+      "rect": {
+        "left": 322,
+        "top": 708,
+        "width": 309,
+        "height": 239
+      },
+      "sheet": "small-banner",
+      "file": "actor-15.webp"
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "paper-crabs-foe-4"
+        ],
+        "7-players": [
+          "paper-crabs-foe-4"
+        ],
+        "8-players": [
+          "paper-crabs-foe-4"
+        ]
+      },
+      "sha256": "881a840b38f9e261a8e5fbdcaaa7b4a02af8fe6cdaf7d7af992460ce11011d21",
+      "cell": 13,
+      "rect": {
+        "left": 658,
+        "top": 759,
+        "width": 302,
+        "height": 187
+      },
+      "sheet": "small-banner",
+      "file": "actor-16.webp"
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "paper-crabs-foe-5"
+        ],
+        "8-players": [
+          "paper-crabs-foe-5"
+        ]
+      },
+      "sha256": "f3be25ad458a59ca907b18e452ea31d557a4315d957dab3376fd6997695f81f5",
+      "cell": 14,
+      "rect": {
+        "left": 991,
+        "top": 662,
+        "width": 268,
+        "height": 285
+      },
+      "sheet": "small-banner",
+      "file": "actor-17.webp"
+    },
+    {
+      "role": "Бумажный щипач",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "paper-crabs-foe-6"
+        ]
+      },
+      "sha256": "c36fecf1932823ba6ad206ed5752c7623da73d3a4811134eb062d43ad7bee7eb",
+      "cell": 15,
+      "rect": {
+        "left": 1302,
+        "top": 703,
+        "width": 295,
+        "height": 242
+      },
+      "sheet": "small-banner",
+      "file": "actor-18.webp"
+    }
+  ]
+}

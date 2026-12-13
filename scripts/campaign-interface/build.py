@@ -1,5 +1,6 @@
 """Rebuild local, Russian-language GM reference and its public theme usage examples."""
 from table_art import table_art
+from story_art import story_pages
 from portable import build_portable
 from collections import Counter
 from html import escape
@@ -81,7 +82,8 @@ def card(data, entity):
     key = entity["key"]
     note = data["notes"].get(key, {})
     name = entity["name"]
-    pic = data["art"].get(note.get("art")) or data["art"].get(key)
+    pic = data["references"].get(key) if entity["kind"] == "creature" else None
+    pic = pic or data["art"].get(note.get("art")) or data["art"].get(key)
     kind = entity["kind"]
     initials = "".join(w[0] for w in name.split()[:2] if w and w[0].isalpha())
     visual = (f'<img loading="lazy" src="{url(pic)}" alt="">' if pic else
@@ -127,6 +129,15 @@ def build_detail(theme, data):
     if edition_links:
         assets += '<details><summary>Пакеты для импорта по составу группы</summary><p>' + edition_links + '</p></details>'
     sections['table-maps'] = ('Карты для стола', section('table-maps', 'Карты для стола', assets, len(rows) + 1))
+    story = []
+    for chapter, pictures in data['story']:
+        cards = ''.join(f'<a class="entry" href="{url(path)}"><img loading="lazy" src="{url(path)}" '
+                        f'alt=""><span>{escape(title)}</span></a>' for title, path in pictures)
+        story.append(f'<h3>{escape(chapter)}</h3><div class="cards">{cards}</div>')
+    if story:
+        count = sum(len(pictures) for _, pictures in data['story'])
+        title = 'Иллюстрации ведущего'
+        sections['story'] = (title, section('story', title, ''.join(story), count))
     for kind in kinds:
         entries = [e for e in entities if e["kind"] == kind]
         if entries:
@@ -184,6 +195,7 @@ def main():
         group = (pack.parent.name if pack.parent != CAMPAIGNS else "family") if pack else "builtin"
         data = authored(pack) if pack else builtin(slug)
         data.update(table_art(slug))
+        data['story'] = story_pages(slug)
         if pack:
             build_portable(pack, theme, data)
         for key, image in data["references"].items():

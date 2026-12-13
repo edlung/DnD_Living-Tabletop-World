@@ -3,7 +3,7 @@ import { useRef, type ReactNode } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useHeldImage } from '../visual/approved-images.ts';
-import { usePortrait } from '../world/use-portrait.ts';
+import { usePortraitRead } from '../world/use-portrait.ts';
 import type { Plate } from './model.ts';
 
 /**
@@ -32,16 +32,18 @@ function Tried({
   const dialog = useRef<HTMLDialogElement>(null);
   const [first, ...rest] = candidates;
   // The hooks below need an entity: the caller renders this only with at least one candidate.
-  const held = useHeldImage(usePortrait(api, first?.entityId ?? ''));
+  const { resource } = usePortraitRead(api, first?.entityId ?? '');
+  const held = useHeldImage(resource.status === 'ready' ? resource.value.presentation.image : null);
   if (!first) return null;
   if (held.url === null) {
     // Known to be missing: the next, less exact picture is tried.
-    if (!held.held && rest.length > 0)
+    const waiting = resource.status === 'loading' || held.held;
+    if (!waiting && rest.length > 0)
       return <Tried api={api} candidates={rest} open={open} under={under} />;
     return (
       <div className="dmb-plate" data-open={open}>
         <p className="dmb-plate-none">
-          {held.held ? t('The picture is loading…') : t('No picture for this page yet')}
+          {waiting ? t('The picture is loading…') : t('No picture for this page yet')}
         </p>
       </div>
     );

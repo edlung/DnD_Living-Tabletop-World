@@ -23,8 +23,15 @@ interface Measured extends DockFit {
  */
 function overflows(dock: HTMLElement): boolean {
   if (dock.scrollWidth > dock.clientWidth + 1) return true;
+  // End alignment can push the first group past the left edge without growing scrollWidth.
+  const room = dock.getBoundingClientRect();
+  for (const group of dock.children) {
+    if (!group.getClientRects().length) continue;
+    const box = group.getBoundingClientRect();
+    if (box.left < room.left - 1 || box.right > room.right + 1) return true;
+  }
   const spills = (box: HTMLElement) =>
-    box.scrollWidth > box.clientWidth + 1 && box.checkVisibility();
+    box.scrollWidth > box.clientWidth + 1 && box.getClientRects().length > 0;
   return [
     ...dock.querySelectorAll<HTMLElement>(
       '.dock-items .dock-label, .dock-items .dock-short, .dock-items .dock-button',
@@ -39,6 +46,7 @@ export function useDockFit(
   words: string,
   /** Told the fit each time the dock is found to fit. */
   onFits?: (fit: DockFit) => void,
+  container?: HTMLElement | null,
 ): DockFit {
   // The stage's width, and whether the fonts have arrived: either measures again.
   const [room, setRoom] = useState('');
@@ -57,7 +65,7 @@ export function useDockFit(
     }
   });
   useEffect(() => {
-    const stage = dock.current?.parentElement;
+    const stage = container ?? dock.current?.parentElement;
     if (!stage) return;
     let fonts = 'loading';
     let width = 0;
@@ -81,6 +89,6 @@ export function useDockFit(
       live = false;
       observer.disconnect();
     };
-  }, [dock]);
+  }, [dock, container]);
   return current;
 }

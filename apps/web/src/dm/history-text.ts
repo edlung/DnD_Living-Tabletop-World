@@ -140,6 +140,7 @@ export const STEP_TEXT: Readonly<Record<KernelCommandType, string>> = {
   InfectWithContagion: 'infect with a contagion',
   ContagionCourse: 'a contagion’s course',
   CreateCharacter: 'make a character',
+  RollCharacterAbility: 'roll ability scores',
   UseCreatureAction: 'use a creature’s action',
 };
 

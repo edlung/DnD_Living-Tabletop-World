@@ -1,14 +1,20 @@
+import { useHeroStudio } from './use-hero-studio.ts';
+import { HeroStudio } from './hero-studio.tsx';
+import { className } from '../character/words.ts';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { CharacterOptionsResponse } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
-import { useId, useLayoutEffect, useRef, useState } from 'react';
+import { useContext, useId, useLayoutEffect, useRef, useState } from 'react';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
+import { needsPageTurn, turnFolio } from '../book/volume-turn.tsx';
 
 import type { WorldApi } from '../api/client.ts';
-import { ABILITY_NAMES, ABILITY_ORDER, signed, skillName } from '../character/words.ts';
 import { IconButton } from '../visual/icon-button.tsx';
 import { EquipmentStep, SkillsStep } from './builder-choices.tsx';
 import { SpellsStep } from './builder-spells.tsx';
 import { AbilitiesStep } from './builder-abilities.tsx';
-import { Field, Problems } from './builder-fields.tsx';
+import { BuilderReview } from './builder-review.tsx';
+import { BuilderRetry } from './builder-fields.tsx';
 import { ClassStep, OriginStep } from './builder-steps.tsx';
 import { useBuilder, type Builder } from './use-builder.ts';
 
@@ -19,9 +25,10 @@ import { useBuilder, type Builder } from './use-builder.ts';
  * for the player of a character; a player makes their own.
  */
 const STEPS = [
-  { title: 'Class', fields: ['classId'] },
+  { title: 'Class', glyph: 'character', fields: ['classId'] },
   {
     title: 'Origin',
+    glyph: 'history',
     fields: [
       'speciesId',
       'speciesOption',
@@ -33,9 +40,10 @@ const STEPS = [
       'languages',
     ],
   },
-  { title: 'Abilities', fields: ['abilities'] },
+  { title: 'Abilities', glyph: 'roll', fields: ['abilities'] },
   {
     title: 'Skills',
+    glyph: 'study',
     fields: [
       'skills',
       'moreSkills',
@@ -47,9 +55,9 @@ const STEPS = [
       'weaponMasteries',
     ],
   },
-  { title: 'Equipment', fields: ['equipment'] },
-  { title: 'Spells', fields: ['cantrips', 'spells', 'spellbook', 'magicInitiate'] },
-  { title: 'Name and make', fields: ['sheet'] },
+  { title: 'Equipment', glyph: 'pack', fields: ['equipment'] },
+  { title: 'Spells', glyph: 'cast', fields: ['cantrips', 'spells', 'spellbook', 'magicInitiate'] },
+  { title: 'Name and make', glyph: 'add-character', fields: ['sheet'] },
 ] as const;
 
 export interface BuilderPlayer {
@@ -58,12 +66,14 @@ export interface BuilderPlayer {
 }
 
 export function BuilderDialog({
+  bookNavigation = false,
   api,
   open,
   onClose,
   onMade,
   players = [],
 }: {
+  readonly bookNavigation?: boolean;
   readonly api: WorldApi;
   readonly open: boolean;
   readonly onClose: () => void;
@@ -75,93 +85,225 @@ export function BuilderDialog({
   const ids = useId();
   const ref = useRef<HTMLDialogElement>(null);
   const builder = useBuilder(api, open);
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
   const [step, setStep] = useState(0);
+  // The native picker follows the user's choice immediately, while the old leaf is photographed.
+  const [pickedStep, setPickedStep] = useState(0);
+  const goToStep = (next: number) => {
+    if (!needsPageTurn(pickedStep, next)) return;
+    setPickedStep(next);
+    turnFolio(
+      () => {
+        setStep(next);
+      },
+      next < pickedStep ? 'back' : 'forward',
+    );
+  };
+  const studio = useHeroStudio(api, open && lighthouse && step === STEPS.length - 1);
+  const [name, setName] = useState('');
+  const [forPlayerOf, setPlayer] = useState('');
+  const body = useRef<HTMLElement>(null);
+  useLayoutEffect(() => {
+    if (body.current) body.current.scrollTop = 0;
+  }, [step]);
+  const [footer, setFooter] = useState<HTMLDivElement | null>(null);
   useLayoutEffect(() => {
     const dialog = ref.current;
     if (!dialog) return;
     if (open && !dialog.open) dialog.showModal();
     if (!open && dialog.open) dialog.close();
   }, [open]);
-  const marked = (index: number) =>
-    STEPS[index]?.fields.some((field) => builder.problemsOf(field).length > 0) ?? false;
+  const unfinished = STEPS.flatMap(({ title, fields, glyph }, index) => {
+    const missing =
+      (index === 0 && !builder.draft.classId) ||
+      (index === 1 && (!builder.draft.speciesId || !builder.draft.backgroundId));
+    return missing || fields.some((field) => builder.problemsOf(field).length)
+      ? [{ index, title, glyph }]
+      : [];
+  });
   const options = builder.options;
+  const currentStep = STEPS[step] ?? STEPS[0];
+  const abilities = builder.draft.abilities;
+  const assigningRolls =
+    step === 2 &&
+    abilities.method === 'rolled' &&
+    !abilities.allocation?.slots.every((slot) => slot !== null);
   return (
     <dialog
       ref={ref}
       className="guide-dialog builder-dialog"
+      data-page-turn={step}
+      data-edition={lighthouse ? 'lighthouse' : undefined}
       aria-labelledby={`${ids}-title`}
+      onCancel={(event) => {
+        event.stopPropagation();
+        event.preventDefault();
+        if (!builder.making) onClose();
+      }}
       onClose={(event) => {
         // React carries a dialog's close up its tree: the character dialog around it stays open.
         event.stopPropagation();
-        onClose();
+        if (open && event.target === event.currentTarget && !event.currentTarget.open) onClose();
       }}
     >
       <header className="guide-header">
-        <h2 id={`${ids}-title`}>{t('Make a character')}</h2>
-        <IconButton glyph="close" label={t('Close')} onClick={onClose} />
+        <h2 id={`${ids}-title`}>
+          {lighthouse && <Glyph name="add-character" />}
+          {t('Make a character')}
+        </h2>
+        <IconButton glyph="close" label={t('Close')} disabled={builder.making} onClick={onClose} />
       </header>
       <nav className="builder-nav" aria-label={t('Steps')}>
+        <div className="builder-step-picker">
+          <Glyph name={currentStep.glyph} />
+          <select
+            aria-label={t('Go to step')}
+            value={pickedStep}
+            disabled={builder.making || builder.uncertain}
+            onChange={(event) => {
+              goToStep(Number(event.target.value));
+            }}
+          >
+            {STEPS.map((one, index) => (
+              <option key={one.title} value={index}>
+                {index + 1}. {t(one.title)}
+                {index !== step && unfinished.some((item) => item.index === index)
+                  ? ' ' + t('(to finish)')
+                  : ''}
+              </option>
+            ))}
+          </select>
+        </div>
         <ol>
           {STEPS.map((one, index) => (
             <li key={one.title}>
               <button
                 type="button"
+                disabled={builder.making || builder.uncertain}
                 aria-current={index === step ? 'step' : undefined}
-                className={marked(index) ? 'builder-nav-step builder-nav-open' : 'builder-nav-step'}
+                className={
+                  unfinished.some((item) => item.index === index)
+                    ? 'builder-nav-step builder-nav-open'
+                    : 'builder-nav-step'
+                }
                 onClick={() => {
-                  setStep(index);
+                  goToStep(index);
                 }}
               >
+                <PlayerActionGlyph name={one.glyph} />
                 <span className="builder-nav-number">{index + 1}</span>
                 <span className="builder-nav-title">{t(one.title)}</span>
-                {marked(index) && <span className="visually-hidden">{t('(to finish)')}</span>}
+                {unfinished.some((item) => item.index === index) && (
+                  <span className="visually-hidden">{t('(to finish)')}</span>
+                )}
               </button>
             </li>
           ))}
         </ol>
       </nav>
-      <section className="builder-body" aria-labelledby={`${ids}-step`}>
-        <h3 id={`${ids}-step`} className="builder-step-title">
-          {t(STEPS[step]?.title ?? '')}
+      <section ref={body} className="builder-body" aria-labelledby={`${ids}-step`}>
+        <h3
+          key={step}
+          id={`${ids}-step`}
+          className={lighthouse ? 'creation-leaf-title' : 'visually-hidden'}
+        >
+          {lighthouse && (
+            <span aria-hidden="true">{['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'][step]}</span>
+          )}
+          {t(currentStep.title)}
         </h3>
         {!options ? (
-          <StatusPanel
-            state={builder.failed ? 'error' : 'loading'}
-            label={t(builder.failed ? 'The choices could not be read.' : 'Reading the choices…')}
-          />
-        ) : (
-          <Step
-            index={step}
+          builder.failed ? (
+            <BuilderRetry label={t('The choices could not be read.')} onRetry={builder.retry} />
+          ) : (
+            <StatusPanel state="loading" label={t('Reading the choices…')} />
+          )
+        ) : step === STEPS.length - 1 ? (
+          <BuilderReview
+            edition={
+              lighthouse &&
+              (studio.edition.portraitId ||
+                studio.edition.description.trim() ||
+                studio.edition.backstory.trim())
+                ? studio.edition
+                : undefined
+            }
+            studio={
+              lighthouse && (
+                <HeroStudio
+                  api={api}
+                  studio={studio}
+                  disabled={builder.making || builder.uncertain}
+                  identity={{
+                    name,
+                    species:
+                      options.species.find((s) => s.speciesId === builder.draft.speciesId)?.name ??
+                      '',
+                    vocation: builder.draft.classId ? className(t, builder.draft.classId) : '',
+                    origin:
+                      options.backgrounds.find((b) => b.backgroundId === builder.draft.backgroundId)
+                        ?.name ?? '',
+                  }}
+                />
+              )
+            }
             options={options}
             builder={builder}
             players={players}
-            onMade={onMade}
+            name={name}
+            onName={setName}
+            forPlayerOf={forPlayerOf}
+            onPlayer={setPlayer}
+            unfinished={unfinished.filter((item) => item.index !== step)}
+            onStep={goToStep}
+            finishSlot={bookNavigation ? footer : null}
+            onMade={(id, madeName) => {
+              studio.reset();
+              setName('');
+              setPlayer('');
+              setPickedStep(0);
+              setStep(0);
+              onMade(id, madeName);
+            }}
           />
+        ) : (
+          <>
+            {open && <Step index={step} options={options} builder={builder} api={api} />}
+            {builder.previewState === 'error' && (
+              <BuilderRetry
+                label={t('Your choices could not be checked.')}
+                onRetry={builder.retry}
+              />
+            )}
+          </>
         )}
       </section>
       <footer className="guide-footer">
         <span className="guide-step">
           {t('Step {step} of {steps}', { step: step + 1, steps: STEPS.length })}
         </span>
-        <div className="builder-footer-actions">
+        <div className="builder-footer-actions" ref={bookNavigation ? setFooter : undefined}>
           <button
             type="button"
             className="secondary"
-            disabled={step === 0}
+            disabled={step === 0 || builder.making || builder.uncertain}
             onClick={() => {
-              setStep(step - 1);
+              goToStep(step - 1);
             }}
           >
+            <PlayerActionGlyph name="chevron-left" />
             {t('Back')}
           </button>
           {step < STEPS.length - 1 && (
             <button
               type="button"
+              disabled={builder.making || assigningRolls}
               onClick={() => {
-                setStep(step + 1);
+                goToStep(step + 1);
               }}
             >
               {t('Next')}
+              <PlayerActionGlyph name="chevron-right" />
             </button>
           )}
         </div>
@@ -174,14 +316,12 @@ function Step({
   index,
   options,
   builder,
-  players,
-  onMade,
+  api,
 }: {
   readonly index: number;
+  readonly api: WorldApi;
   readonly options: CharacterOptionsResponse;
   readonly builder: Builder;
-  readonly players: readonly BuilderPlayer[];
-  readonly onMade: (characterId: string, name: string) => void;
 }) {
   switch (index) {
     case 0:
@@ -189,154 +329,12 @@ function Step({
     case 1:
       return <OriginStep options={options} builder={builder} />;
     case 2:
-      return <AbilitiesStep builder={builder} />;
+      return <AbilitiesStep builder={builder} api={api} />;
     case 3:
       return <SkillsStep options={options} builder={builder} />;
     case 4:
       return <EquipmentStep options={options} builder={builder} />;
-    case 5:
-      return <SpellsStep options={options} builder={builder} />;
     default:
-      return <Review options={options} builder={builder} players={players} onMade={onMade} />;
+      return <SpellsStep options={options} builder={builder} />;
   }
-}
-
-/** SRD 5.2.1's Starting Equipment at Higher Levels, a guide for the DM. */
-const higherLevelGear = (level: number): string =>
-  level <= 4
-    ? 'one Common magic item'
-    : level <= 10
-      ? '500 GP plus 1d10 × 25 GP, one Common and one Uncommon magic item'
-      : level <= 16
-        ? '5,000 GP plus 1d10 × 250 GP, two Common, three Uncommon and one Rare magic item'
-        : '20,000 GP plus 1d10 × 250 GP, two Common, four Uncommon, three Rare and one Very Rare magic item';
-
-/** The last step: what the choices make, a name, and the character made. */
-function Review({
-  options,
-  builder,
-  players,
-  onMade,
-}: {
-  readonly options: CharacterOptionsResponse;
-  readonly builder: Builder;
-  readonly players: readonly BuilderPlayer[];
-  readonly onMade: (characterId: string, name: string) => void;
-}) {
-  const t = useT();
-  const [name, setName] = useState('');
-  const [forPlayerOf, setForPlayerOf] = useState('');
-  const sheet = builder.preview?.sheet ?? null;
-  const problems = builder.preview?.problems ?? [];
-  const refused = builder.refused;
-  const spellName = (spellId: string) =>
-    options.spells.find((spell) => spell.spellId === spellId)?.name ?? spellId;
-  return (
-    <div className="builder-step">
-      <Field label={t('Name')}>
-        {(id) => (
-          <input
-            id={id}
-            value={name}
-            maxLength={120}
-            required
-            onChange={(event) => {
-              setName(event.target.value);
-            }}
-          />
-        )}
-      </Field>
-      {players.length > 0 && (
-        <Field label={t('Whose character')}>
-          {(id) => (
-            <select
-              id={id}
-              value={forPlayerOf}
-              onChange={(event) => {
-                setForPlayerOf(event.target.value);
-              }}
-            >
-              <option value="">{t('Nobody’s yet: invite a player to it')}</option>
-              {players.map((player) => (
-                <option key={player.characterId} value={player.characterId}>
-                  {t('The player of {name}', { name: player.name })}
-                </option>
-              ))}
-            </select>
-          )}
-        </Field>
-      )}
-      {sheet ? (
-        <dl className="builder-facts builder-summary">
-          <dt>{t('Hit points')}</dt>
-          <dd>{sheet.hitPoints.max}</dd>
-          <dt>{t('Armor Class')}</dt>
-          <dd>{t('{ac} before armor is worn', { ac: sheet.armorClass })}</dd>
-          <dt>{t('Speed')}</dt>
-          <dd>{t('{speed} ft', { speed: sheet.speedFt })}</dd>
-          <dt>{t('Abilities')}</dt>
-          <dd>
-            {builder.draft.abilities.method === 'rolled'
-              ? t('Rolled when the character is made')
-              : ABILITY_ORDER.map(
-                  (ability) =>
-                    `${t(ABILITY_NAMES[ability])} ${String(sheet.abilities[ability])} (${signed(Math.floor((sheet.abilities[ability] - 10) / 2))})`,
-                ).join(', ')}
-          </dd>
-          <dt>{t('Skills')}</dt>
-          <dd>{sheet.skills.proficient.map((skill) => skillName(t, skill)).join(', ')}</dd>
-          {sheet.spellcasting.length > 0 && (
-            <>
-              <dt>{t('Spells')}</dt>
-              <dd>
-                {sheet.spellcasting.flatMap((source) => source.spells.map(spellName)).join(', ')}
-              </dd>
-            </>
-          )}
-          <dt>{t('Equipment')}</dt>
-          <dd>
-            {builder.preview?.items
-              .map((item) =>
-                item.quantity > 1 ? `${String(item.quantity)} × ${item.name}` : item.name,
-              )
-              .join(', ')}
-          </dd>
-        </dl>
-      ) : (
-        <p className="muted">{t('Finish the marked steps to see the character.')}</p>
-      )}
-      {options.startingLevel > 1 && (
-        <p className="muted builder-note">
-          {t(
-            'Characters here start at level {level}: once made, take the levels one by one on the sheet.',
-            { level: options.startingLevel },
-          )}{' '}
-          {t('More equipment is the DM’s to give; the SRD suggests {gear}.', {
-            gear: t(higherLevelGear(options.startingLevel)),
-          })}
-        </p>
-      )}
-      <Problems problems={problems} />
-      {refused !== null && (
-        <p className="builder-over" role="alert">
-          {typeof refused === 'string'
-            ? t(refused)
-            : refused.map((one) => t(one.message, one.params)).join(' ')}
-        </p>
-      )}
-      <button
-        type="button"
-        disabled={sheet === null || name.trim() === '' || builder.making}
-        onClick={() => {
-          void builder
-            .make(name.trim(), forPlayerOf === '' ? null : forPlayerOf)
-            .then((characterId) => {
-              if (characterId) onMade(characterId, name.trim());
-            });
-        }}
-      >
-        {t(builder.making ? 'Making…' : 'Make the character')}
-      </button>
-    </div>
-  );
 }

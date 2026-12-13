@@ -14,6 +14,7 @@ import { d20Modes } from '@ltw/rules';
 import type { FastifyInstance } from 'fastify';
 import { z } from 'zod';
 
+import { tableThrows } from '../display/table-throws.ts';
 import { sendError } from '../http/errors.ts';
 import { withBody, withPerspective, type RouteDependencies } from '../http/request-context.ts';
 import {
@@ -49,7 +50,7 @@ function requestView(record: CheckRequestRecord, dm: boolean): CheckRequestView 
     status: record.status,
     ...(record.total !== null ? { total: record.total } : {}),
     ...(dm && record.dc !== null && record.total !== null
-      ? { success: record.total >= record.dc }
+      ? { success: !record.autoFail && record.total >= record.dc }
       : {}),
     at: record.at,
   };
@@ -80,7 +81,7 @@ export function registerRollRoutes(
     const table = recent
       .filter(sees.table)
       .map((roll) => tableEntry(roll, sees.roller(roll.rollerId), replaced.has(roll.rollId)));
-    const rolls = [...world, ...table]
+    const rolls = [...world, ...tableThrows(context, scanned), ...table]
       .sort((a, b) => a.at.localeCompare(b.at) || a.rollId.localeCompare(b.rollId))
       .slice(-ROLL_FEED_SIZE);
     // The viewer's check its Heroic Inspiration may roll again (ADR 0046 §6).
@@ -137,6 +138,7 @@ export function registerRollRoutes(
         rollId,
         campaignId: path.campaignId,
         rollerId,
+        ...(player ? { playerActorId: context.actor.actorId } : {}),
         subject: { kind: 'dice' },
         groups: [group],
         hidden: !player && (body.hidden ?? false),
@@ -172,6 +174,7 @@ export function registerRollRoutes(
       rollId,
       campaignId: path.campaignId,
       rollerId: body.characterId,
+      ...(perspective.kind === 'CHARACTER' ? { playerActorId: context.actor.actorId } : {}),
       subject:
         check.kind === 'skill'
           ? { kind: 'skill', skill: check.skill }

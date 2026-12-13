@@ -124,6 +124,7 @@ test('LTW DM offers the workshop and the workshop the way back; the join page sp
   await expect(player.getByRole('heading', { name: words.none })).toBeVisible(LIVE);
   await expect(player.getByRole('link', { name: 'Campaign workshop' })).toHaveCount(0);
   // The signed-out page speaks of the app too, never of a browser.
+  await player.getByText('Joining for the first time?', { exact: true }).click();
   await expect(player.getByText('stays in this app on this device')).toBeVisible();
   await expect(player.getByText('browser')).toHaveCount(0);
 
@@ -148,5 +149,6 @@ test('LTW DM offers the workshop and the workshop the way back; the join page sp
   );
   await expect(plain.getByRole('link', { name: 'To the game' })).toHaveCount(0);
   await plain.goto(START);
+  await plain.getByText('Joining for the first time?', { exact: true }).click();
   await expect(plain.getByText('stays in that browser')).toBeVisible(LIVE);
 });

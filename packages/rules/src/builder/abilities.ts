@@ -3,6 +3,8 @@ import {
   POINT_BUY_BUDGET,
   POINT_BUY_COST,
   STANDARD_ARRAY,
+  countAbilityDice,
+  type CharacterAbilityRolls,
   type Ability,
   type CharacterChoices,
   type ChoiceProblem,
@@ -12,16 +14,15 @@ import {
 /**
  * A new character's ability scores (SRD 5.2.1, Character Creation step 3; docs/adr/0056-characters-
  * from-the-srd.md §2): the standard array, point buy, or the World Engine's rolls — 4d6 with the
- * lowest dropped, six times, the highest to the ability the player ranked first — then the
- * background's +2 and +1, or +1 to each of its three, never above 20.
+ * lowest dropped, six times, assigned to abilities by the player. Older ranked choices use their
+ * original order. Background increases are applied afterwards, never above 20.
  */
 export type Scores = Record<Ability, number>;
 
 /** Six scores from 24 d6: each four with the lowest dropped. */
 export function rolledScores(d6: () => number): number[] {
   return Array.from({ length: 6 }, () => {
-    const dice = [d6(), d6(), d6(), d6()].sort((a, b) => b - a);
-    return (dice[0] ?? 0) + (dice[1] ?? 0) + (dice[2] ?? 0);
+    return countAbilityDice([d6(), d6(), d6(), d6()]).total;
   });
 }
 
@@ -29,9 +30,29 @@ export function baseScores(
   choices: CharacterChoices['abilities'],
   d6: () => number,
   problems: ChoiceProblem[],
+  recorded?: CharacterAbilityRolls,
 ): Scores {
   const problem = (message: string) => problems.push({ field: 'abilities', message });
   if (choices.method === 'rolled') {
+    if (choices.allocation || !choices.priority) {
+      const allocation = choices.allocation;
+      const rows = allocation && recorded?.set === allocation.set ? recorded.rolls : [];
+      const slots = allocation?.slots ?? [];
+      if (rows.length !== 6) problem('Roll all six ability scores');
+      else if (
+        slots.length !== 6 ||
+        new Set(slots).size !== 6 ||
+        slots.some((slot) => slot === null || !rows[slot])
+      )
+        problem('Assign each roll to one ability');
+      return Object.fromEntries(
+        ABILITIES.map((ability, i) => {
+          const index = slots[i];
+          const dice = typeof index === 'number' ? rows[index] : undefined;
+          return [ability, dice ? countAbilityDice(dice).total : 8];
+        }),
+      ) as Scores;
+    }
     const priority = choices.priority ?? [];
     if (new Set(priority).size !== 6) problem('Rank the six abilities, each once');
     const rolled = rolledScores(d6).sort((a, b) => b - a);

@@ -108,7 +108,7 @@ export function PlaceSoundField({
         {t(
           'When you show this place, the table’s sound changes to what is kept here; music starts from its beginning, on repeat. “Leave as it is” changes nothing; “No sound” silences the ambience. You can change it afterwards in Session.',
         )}{' '}
-        {t('It plays on the table’s screen and, online, on every screen.')}
+        {t('The table’s screen plays it.')}
       </p>
       <div className="screen-cast-row">
         <div className="field">

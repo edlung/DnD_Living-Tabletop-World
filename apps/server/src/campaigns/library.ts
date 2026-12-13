@@ -76,7 +76,14 @@ const libraryFileSchema = z
       .min(1),
     /** The DM's book (ADR 0074 §2); absent from a library built before Stage 910. */
     book: z
-      .object({ file: z.literal('book.json'), sha256 })
+      .object({
+        file: z.literal('book.json'),
+        sha256,
+        illustrations: z
+          .string()
+          .regex(/^campaigns\/(?:[a-z0-9-]+\/){1,2}assets\/story-art\/$/)
+          .exactOptional(),
+      })
       .strict()
       .exactOptional(),
     generator: z.string().min(1).max(100),
@@ -102,6 +109,8 @@ export interface CampaignLibrary {
   readonly entries: readonly CampaignLibraryEntry[];
   /** A campaign's cover picture (WebP), or null. */
   cover(campaignId: string): Uint8Array | null;
+  /** Private art for the opened book. Never a world image or a workshop preview. */
+  illustrationDirectory?(campaignId: string): string | undefined;
   /** A variant's package as compact JSON, exactly as the library ships it, or null. */
   packageJson(campaignId: string, variantId: string): string | null;
   /**
@@ -135,6 +144,7 @@ async function readChecked(root: string, path: string, expected: string): Promis
 export async function loadCampaignLibrary(
   directory: string = CAMPAIGN_LIBRARY_DIR,
   root: string = REPOSITORY_ROOT,
+  onlyCampaign?: string,
 ): Promise<CampaignLibrary> {
   const index = z
     .object({ campaigns: z.array(id) })
@@ -143,6 +153,7 @@ export async function loadCampaignLibrary(
   const campaigns = new Map<string, LoadedCampaign>();
   const byDigest = new Map<string, { campaign: string; variant: string }>();
   for (const campaignId of index.campaigns) {
+    if (onlyCampaign !== undefined && campaignId !== onlyCampaign) continue;
     const file = libraryFileSchema.parse(
       JSON.parse(await readFile(join(directory, campaignId, 'library.json'), 'utf8')),
     );
@@ -195,6 +206,11 @@ export async function loadCampaignLibrary(
   }));
   return {
     entries,
+    illustrationDirectory: (campaignId) => {
+      const path = campaigns.get(campaignId)?.file.book?.illustrations;
+      if (!path?.endsWith('/' + campaignId + '/assets/story-art/')) return undefined;
+      return join(root, path);
+    },
     cover: (campaignId) => campaigns.get(campaignId)?.cover.slice() ?? null,
     packageJson: (campaignId, variantId) =>
       campaigns.get(campaignId)?.packages.get(variantId) ?? null,

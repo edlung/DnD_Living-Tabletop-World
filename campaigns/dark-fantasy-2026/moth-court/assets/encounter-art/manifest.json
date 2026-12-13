@@ -1,0 +1,393 @@
+{
+  "sheets": {
+    "moth-court": {
+      "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Двор мотыльковых масок\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nDark folkloric fantasy, weathered textures of wood, tarnished bronze, verdigris, ash and velvet. Atmospheric and uncanny.\nTOP ROW: 4 different individuals of type «Взрослый дворцовый сторож». Совершеннолетние наёмные сторожа в белых рабочих перчатках и одинаковых коротких плащах.\nMIDDLE ROW: 4 different individuals of type «Взрослый хранитель прохода». Совершеннолетние служащие внутренней охраны с простыми масками и короткими охранными жезлами.\nBOTTOM ROW: 4 different individuals of type «Взрослый сторож каретного двора». Совершеннолетние дворцовые наёмники в дождевых плащах, с фонарями и короткими дубинками.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    },
+    "singles-2": {
+      "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+      "prompt": "Draw ONE high-quality fantasy tabletop game sprite sheet, authentic transparent alpha background. Exactly twelve meticulously painted cutout characters arranged on a regular 4 COLUMN by 3 ROW grid. All in one original premium narrative game illustration style, fine gouache texture, semi-realistic anatomy, warm raking golden rim light from upper left, detailed cloth, readable faces, confident expressive gestures, earthy luminous colours. Entire bodies, shoes visible. Each figure stands alone as a single connected sprite, occupying about 80% of its cell height. Strictly center every figure in its own grid cell, with generous transparent margins between figures on all sides. All adults. No weapons, ground shadow, scenery, speech, words, names, numbers, ground, bases, cell lines, labels, floating items, checkerboards or borders. TOP ROW left to right: stocky bulky 1930s man with red beard, rain-soaked flat cap, ocher oilskin overcoat and tall leather gaiters, low crouch peering left, one hand touching cobblestones but no ground depicted; athletic brown skinned female film studio guard with cropped curly hair in soaked blue-black uniform jacket trimmed with bright gold braid, one hand raised high directing traffic, sturdy shoes; lean elderly tracker with flat cap and olive green souwester wrapped around his shoulders, pale handlebar moustache, a coil of heavy rope over his arm, stepping forward holding magnifier to eye; small severe woman in unmarked tan uniform rain jacket, black fingerless leather gloves, blunt silver bob, dark purple scarf, blowing a whistle. MIDDLE ROW left to right: burly jolly adult porter in rolled up cream shirt, red garters, ink-stained dark patterned waistcoat, suspenders and dark trousers struggling to carry a large hatbox; strong 35 year old security man with short dark beard, ordinary steel blue 1930s factory watch coat and headphones, holding brass torch down by side leaning forward suspiciously; extrovert gossip, elegantly dressed middle-aged man in white dinner jacket with maroon bow tie, ebony mustache, bowing deep in extravagant greeting, cane under one arm; small stout self-important 1930s clerk with blue luminous reading lenses on nose, russet suit, bow tie, carrying huge stack of ledger files up to his chin, belly sticking out. BOTTOM ROW left to right: adult 35 year old stout female factory guard in a bottle green work overcoat, little flower-print kerchief, steel lunch pail hooked on one arm, keys on belt, gesturing out right; fantasy coachyard night watchman in a sweeping dark bronze rain cloak and deep green hood, crouched forward to examine a muddy trail with a bright amber lantern close to his feet; mature 1930s gentleman movie usher with bright burgundy duty armband on a sky blue dress shirt, slicked dark hair, hand shading his eyes from the projector, dark blue trousers; solemn fantasy marshal’s guard in a dark metal cuirass and black hood with silver cross insignia, kneeling on one knee with his head bowed, rich copper-red velvet cape.",
+      "generated": "2026-12-13",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Взрослый дворцовый сторож",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "wash-wardens-foe-1"
+        ],
+        "4-players": [
+          "wash-wardens-foe-1"
+        ],
+        "5-players": [
+          "wash-wardens-foe-1"
+        ],
+        "6-players": [
+          "wash-wardens-foe-1"
+        ],
+        "7-players": [
+          "wash-wardens-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-a27249a2a2.webp",
+        "figure": "foe-a27249a2a2--figure.webp"
+      }
+    },
+    {
+      "role": "Взрослый дворцовый сторож",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "wash-wardens-foe-2"
+        ],
+        "4-players": [
+          "wash-wardens-foe-2"
+        ],
+        "5-players": [
+          "wash-wardens-foe-2"
+        ],
+        "6-players": [
+          "wash-wardens-foe-2"
+        ],
+        "7-players": [
+          "wash-wardens-foe-2"
+        ]
+      },
+      "sha256": "48d45a993f1c83030b1cf68e863798e87f912ea62ab66b25a1041c8cc5bb9a5a",
+      "cell": 1,
+      "rect": {
+        "left": 103,
+        "top": 9,
+        "width": 175,
+        "height": 346
+      },
+      "sheet": "moth-court",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Взрослый дворцовый сторож",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "wash-wardens-foe-3"
+        ],
+        "5-players": [
+          "wash-wardens-foe-3"
+        ],
+        "6-players": [
+          "wash-wardens-foe-3"
+        ],
+        "7-players": [
+          "wash-wardens-foe-3"
+        ]
+      },
+      "sha256": "3fa3b56c9c44973fa4eb64bd5021eaf7317ab598fb14b98599450d02779ecb04",
+      "cell": 2,
+      "rect": {
+        "left": 431,
+        "top": 41,
+        "width": 245,
+        "height": 311
+      },
+      "sheet": "moth-court",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Взрослый дворцовый сторож",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "wash-wardens-foe-4"
+        ],
+        "7-players": [
+          "wash-wardens-foe-4"
+        ]
+      },
+      "sha256": "8da9d0e1d350af12e6cce0e9daa4ef2cb4cefb0f8fb0a36fc98d8fe953cde22f",
+      "cell": 3,
+      "rect": {
+        "left": 798,
+        "top": 70,
+        "width": 236,
+        "height": 284
+      },
+      "sheet": "moth-court",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Взрослый дворцовый сторож",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "wash-wardens-foe-5"
+        ]
+      },
+      "sha256": "410efdc2ee54eeab78890a83381c38d48e479e5ebdc3532fe09eb76e9e13e622",
+      "cell": 4,
+      "rect": {
+        "left": 1165,
+        "top": 13,
+        "width": 177,
+        "height": 338
+      },
+      "sheet": "moth-court",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Взрослый хранитель прохода",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "cabinet-guard-foe-1"
+        ],
+        "4-players": [
+          "cabinet-guard-foe-1"
+        ],
+        "5-players": [
+          "cabinet-guard-foe-1"
+        ],
+        "6-players": [
+          "cabinet-guard-foe-1"
+        ],
+        "7-players": [
+          "cabinet-guard-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-b6fd8deda8.webp",
+        "figure": "foe-b6fd8deda8--figure.webp"
+      }
+    },
+    {
+      "role": "Взрослый хранитель прохода",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "cabinet-guard-foe-2"
+        ],
+        "4-players": [
+          "cabinet-guard-foe-2"
+        ],
+        "5-players": [
+          "cabinet-guard-foe-2"
+        ],
+        "6-players": [
+          "cabinet-guard-foe-2"
+        ],
+        "7-players": [
+          "cabinet-guard-foe-2"
+        ]
+      },
+      "sha256": "7c77a7c0422811f1a17e55e4d05999711e3b29864e1639bd4f3c445d093c28ac",
+      "cell": 5,
+      "rect": {
+        "left": 111,
+        "top": 367,
+        "width": 171,
+        "height": 348
+      },
+      "sheet": "moth-court",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Взрослый хранитель прохода",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "cabinet-guard-foe-3"
+        ],
+        "5-players": [
+          "cabinet-guard-foe-3"
+        ],
+        "6-players": [
+          "cabinet-guard-foe-3"
+        ],
+        "7-players": [
+          "cabinet-guard-foe-3"
+        ]
+      },
+      "sha256": "14c9af092a481640479a40649cb2642b981579299393fbac589a1d7df23255ac",
+      "cell": 6,
+      "rect": {
+        "left": 436,
+        "top": 401,
+        "width": 228,
+        "height": 315
+      },
+      "sheet": "moth-court",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Взрослый хранитель прохода",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "cabinet-guard-foe-4"
+        ],
+        "7-players": [
+          "cabinet-guard-foe-4"
+        ]
+      },
+      "sha256": "589609c9c09b06e904cb2b13a55732a5f5f5c4d04be6c6af539a4d5b75095549",
+      "cell": 7,
+      "rect": {
+        "left": 789,
+        "top": 424,
+        "width": 243,
+        "height": 292
+      },
+      "sheet": "moth-court",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Взрослый хранитель прохода",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "cabinet-guard-foe-5"
+        ]
+      },
+      "sha256": "8369681a10be72242db2701fff64c33281886bd58f9d478432eb5145ae8bcee7",
+      "cell": 8,
+      "rect": {
+        "left": 1176,
+        "top": 368,
+        "width": 183,
+        "height": 348
+      },
+      "sheet": "moth-court",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Взрослый сторож каретного двора",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "yard-interception-foe-1"
+        ],
+        "4-players": [
+          "yard-interception-foe-1"
+        ],
+        "5-players": [
+          "yard-interception-foe-1"
+        ],
+        "6-players": [
+          "yard-interception-foe-1"
+        ],
+        "7-players": [
+          "yard-interception-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-4d5a4cb442.webp",
+        "figure": "foe-4d5a4cb442--figure.webp"
+      }
+    },
+    {
+      "role": "Взрослый сторож каретного двора",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "yard-interception-foe-2"
+        ],
+        "4-players": [
+          "yard-interception-foe-2"
+        ],
+        "5-players": [
+          "yard-interception-foe-2"
+        ],
+        "6-players": [
+          "yard-interception-foe-2"
+        ],
+        "7-players": [
+          "yard-interception-foe-2"
+        ]
+      },
+      "sha256": "5e45414e9661a1c8ebaa6f5307a7d771509d9d8ada1453e96709b8bbf7f41104",
+      "cell": 9,
+      "rect": {
+        "left": 100,
+        "top": 725,
+        "width": 185,
+        "height": 352
+      },
+      "sheet": "moth-court",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Взрослый сторож каретного двора",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "yard-interception-foe-3"
+        ],
+        "5-players": [
+          "yard-interception-foe-3"
+        ],
+        "6-players": [
+          "yard-interception-foe-3"
+        ],
+        "7-players": [
+          "yard-interception-foe-3"
+        ]
+      },
+      "sha256": "57da7bee8db0c8c8342a9c1b8b66d0a6a6f366fbfdb9142a6bb0f1f28f2fb92b",
+      "cell": 10,
+      "rect": {
+        "left": 423,
+        "top": 772,
+        "width": 260,
+        "height": 304
+      },
+      "sheet": "moth-court",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Взрослый сторож каретного двора",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "yard-interception-foe-4"
+        ],
+        "7-players": [
+          "yard-interception-foe-4"
+        ]
+      },
+      "sha256": "253388af30c83e90110a9d8fcdb1316bd79822b540c888e512a8cc18d12c3330",
+      "cell": 11,
+      "rect": {
+        "left": 781,
+        "top": 788,
+        "width": 243,
+        "height": 288
+      },
+      "sheet": "moth-court",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Взрослый сторож каретного двора",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "yard-interception-foe-5"
+        ]
+      },
+      "sha256": "a11722b432a87194a5f1613182c46bd1fa939810cfa5092272320f10baef6b7a",
+      "cell": 10,
+      "rect": {
+        "left": 374,
+        "top": 757,
+        "width": 310,
+        "height": 316
+      },
+      "sheet": "singles-2",
+      "file": "actor-15.webp"
+    }
+  ]
+}

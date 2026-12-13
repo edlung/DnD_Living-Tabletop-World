@@ -230,6 +230,7 @@ export function registerRestRoutes(
       rollId: randomUUID(),
       campaignId,
       rollerId: characterId,
+      ...(own ? { playerActorId: ready.context.actor.actorId } : {}),
       subject: { kind: 'hit-die' },
       groups: [
         {

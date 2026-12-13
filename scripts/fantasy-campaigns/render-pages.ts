@@ -1,3 +1,4 @@
+import { opponentFigures } from '../campaign-shared/printable-figures.ts';
 import { castCards } from '../campaign-shared/cast-cards.ts';
 import { openingPicture, tableGuide } from '../campaign-shared/table-guide.ts';
 import { artOf, figure } from '../campaign-shared/campaign-art.ts';
@@ -91,10 +92,7 @@ export function renderDm(s: Source): string {
       (art.size
         ? box(
             'Фигуры противников',
-            `<div class="tokens">${[...art.values()]
-              .filter((a) => a.kind === 'token')
-              .map((a) => figure(art, a.id))
-              .join('')}</div>`,
+            `<div class="tokens">${opponentFigures(s.world.slug, esc)}</div>`,
           )
         : '') +
       `<div class="grid">${npcs}</div>` +

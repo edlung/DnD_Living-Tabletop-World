@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { InventoryItem } from '@ltw/contracts';
 import { useT, type Translate } from '@ltw/ui';
 
@@ -57,6 +58,7 @@ export function AttuneButton({
           onAttune(false, true);
         }}
       >
+        <PlayerActionGlyph name="blessing" />
         {t('Lift the curse')}
       </button>
     );
@@ -67,6 +69,7 @@ export function AttuneButton({
         onAttune(!attuned);
       }}
     >
+      <PlayerActionGlyph name="concentration" />
       {attuned
         ? t('End attunement')
         : attuning === 'rest'

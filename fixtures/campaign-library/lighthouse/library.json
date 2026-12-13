@@ -14,40 +14,41 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "d04e480689357a044fca3764857ead46bf174b6897be01041bbbc1c14fdf221e"
+   "digest": "7f87ccffa29c7f9f7441b01aa57ede60c00d3833d574a72ac32bbe9ba97dfe65"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "94b1e4e625ec8b559d5a34900b7f2011f879a25c6f07c785fc11854bdea84de6"
+   "digest": "2a7a412ef6a48d379c2eb157078dd7bf68f25f8bce90048c39ad20649baca9d0"
   },
   {
    "id": "without-finn",
    "players": 3,
    "label": "3 игрока, без героя «Финн Меднолист»",
    "file": "packages/without-finn.json",
-   "digest": "f30311f61d758c9ae429ae1f257dd9d8c7b913ac64ffe94dff1f7faaacb8014e"
+   "digest": "5501ea7de1686efc5db9f54886070b2cb0851c287c977f25af5314e127e3cb7f"
   },
   {
    "id": "without-tess",
    "players": 3,
    "label": "3 игрока, без героя «Тэс Быстрый Стежок»",
    "file": "packages/without-tess.json",
-   "digest": "9e2d48faa9d09eab82d5155e1c29991e3b942dc4c190a44dfb51cf9e58b27027"
+   "digest": "0ee3599355e917ce4341d72a13fff01bb42b3cb9093e54386a8083bb3c31c176"
   },
   {
    "id": "without-asya",
    "players": 3,
    "label": "3 игрока, без героя «Ася Вереск»",
    "file": "packages/without-asya.json",
-   "digest": "74d625fea02af537a6e7a04894303bb38ed83f3e388ff631260d02d172102af7"
+   "digest": "1c8d32d5ab6564eebec5998ea022e2ca389085401d59b9e9afc8e97e4ed9e284"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "657fd0dfe926a1d530fdbc9a6476a869764a077b6193d9456a7d0acda09dbead"
+  "sha256": "d74f8dac476030e58d227a6d31e2ae0c125e4afa62fe6a9381036e97ed255624",
+  "illustrations": "campaigns/lighthouse/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -914,96 +915,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/lighthouse/assets/runtime/automaton.webp",
-   "sha256": "b634eb67c9343109fdfba800bfdac310149fb772d66869d922b7901c99f68e60",
-   "originalSha256": "02ccacb9650790360d1be5154eabc5d0b66ea59ff281bf2f302cead3c751ea85",
-   "generated": "2026-11-08",
-   "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "original-party": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-finn": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-tess": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-asya": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ]
-   },
-   "file": "automaton.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/lighthouse/assets/runtime/automaton.webp",
-   "sha256": "b634eb67c9343109fdfba800bfdac310149fb772d66869d922b7901c99f68e60",
-   "originalSha256": "02ccacb9650790360d1be5154eabc5d0b66ea59ff281bf2f302cead3c751ea85",
-   "generated": "2026-11-08",
-   "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "original-party": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-finn": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-tess": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ],
-    "without-asya": [
-     "dock-keeper-a",
-     "dock-keeper-b",
-     "repairer",
-     "repeat-guardian"
-    ]
-   },
-   "file": "automaton--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "automaton.webp"
-  },
-  {
    "source": "campaigns/lighthouse/assets/player-book/mini-finn.webp",
    "sha256": "0b6f8071d05cb79a6bfe7e59988fad9de2c9ce159b05e85dccbe5f3015071ea7",
    "originalSha256": "df54ca28a67f5e17696e427bf99963c058541aa248c252a63c35bc0cdd5dd4a2",
@@ -1474,6 +1385,258 @@
      "lighthouse"
     ]
    }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "6ea45e7a7c988afcb970521d046982e21546ac56ddc7499035baf803e60022b8",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 1. Смотритель причала",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "dock-keeper-a"
+    ],
+    "original-party": [
+     "dock-keeper-a"
+    ],
+    "without-finn": [
+     "dock-keeper-a"
+    ],
+    "without-tess": [
+     "dock-keeper-a"
+    ],
+    "without-asya": [
+     "dock-keeper-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "6ea45e7a7c988afcb970521d046982e21546ac56ddc7499035baf803e60022b8",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 1. Смотритель причала",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "four-players": [
+     "dock-keeper-a"
+    ],
+    "original-party": [
+     "dock-keeper-a"
+    ],
+    "without-finn": [
+     "dock-keeper-a"
+    ],
+    "without-tess": [
+     "dock-keeper-a"
+    ],
+    "without-asya": [
+     "dock-keeper-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "214aa194dc4655e1f2b7b7cbf29295231e56f5b45da04e7118bb87d8eb986258",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 2. Помощник смотрителя",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "dock-keeper-b"
+    ],
+    "original-party": [
+     "dock-keeper-b"
+    ],
+    "without-finn": [
+     "dock-keeper-b"
+    ],
+    "without-tess": [
+     "dock-keeper-b"
+    ],
+    "without-asya": [
+     "dock-keeper-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "214aa194dc4655e1f2b7b7cbf29295231e56f5b45da04e7118bb87d8eb986258",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 2. Помощник смотрителя",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "four-players": [
+     "dock-keeper-b"
+    ],
+    "original-party": [
+     "dock-keeper-b"
+    ],
+    "without-finn": [
+     "dock-keeper-b"
+    ],
+    "without-tess": [
+     "dock-keeper-b"
+    ],
+    "without-asya": [
+     "dock-keeper-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "bfc43db3318dc1af05cfe9307f15cdf4df3b9944ab10db7071e04798e7579e7d",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 3. Страж повторения",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "repeat-guardian"
+    ],
+    "original-party": [
+     "repeat-guardian"
+    ],
+    "without-finn": [
+     "repeat-guardian"
+    ],
+    "without-tess": [
+     "repeat-guardian"
+    ],
+    "without-asya": [
+     "repeat-guardian"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "bfc43db3318dc1af05cfe9307f15cdf4df3b9944ab10db7071e04798e7579e7d",
+   "originalSha256": "44dde296c8b7a067f71e8a6e7541accf9e3639a11d081c5736acca20b6de4c99",
+   "generated": "2026-12-12",
+   "prompt": "Sheet lighthouse, cell 3. Страж повторения",
+   "references": [
+    "campaigns/lighthouse/assets/runtime/automaton.webp"
+   ],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "four-players": [
+     "repeat-guardian"
+    ],
+    "original-party": [
+     "repeat-guardian"
+    ],
+    "without-finn": [
+     "repeat-guardian"
+    ],
+    "without-tess": [
+     "repeat-guardian"
+    ],
+    "without-asya": [
+     "repeat-guardian"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/lighthouse/assets/runtime/automaton.webp",
+   "sha256": "b634eb67c9343109fdfba800bfdac310149fb772d66869d922b7901c99f68e60",
+   "originalSha256": "02ccacb9650790360d1be5154eabc5d0b66ea59ff281bf2f302cead3c751ea85",
+   "generated": "2026-11-08",
+   "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency.",
+   "references": [],
+   "subjects": {
+    "four-players": [
+     "repairer"
+    ],
+    "original-party": [
+     "repairer"
+    ],
+    "without-finn": [
+     "repairer"
+    ],
+    "without-tess": [
+     "repairer"
+    ],
+    "without-asya": [
+     "repairer"
+    ]
+   },
+   "file": "encounter-actor-4.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/lighthouse/assets/runtime/automaton.webp",
+   "sha256": "b634eb67c9343109fdfba800bfdac310149fb772d66869d922b7901c99f68e60",
+   "originalSha256": "02ccacb9650790360d1be5154eabc5d0b66ea59ff281bf2f302cead3c751ea85",
+   "generated": "2026-11-08",
+   "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency.",
+   "references": [],
+   "subjects": {
+    "four-players": [
+     "repairer"
+    ],
+    "original-party": [
+     "repairer"
+    ],
+    "without-finn": [
+     "repairer"
+    ],
+    "without-tess": [
+     "repairer"
+    ],
+    "without-asya": [
+     "repairer"
+    ]
+   },
+   "file": "encounter-actor-4--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp"
   },
   {
    "file": "world-map.webp",

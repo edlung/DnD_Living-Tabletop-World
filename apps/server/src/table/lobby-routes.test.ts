@@ -55,15 +55,18 @@ describe('the lobby', () => {
       (await post(app, `${BASE}/lobby?perspective=PLAYER`, { paused: true }, TOKENS.player))
         .statusCode,
     ).toBe(403);
+    expect(
+      (await post(app, `${BASE}/lobby?perspective=DM`, { mode: 'online' }, TOKENS.dm)).statusCode,
+    ).toBe(400);
     const absent = await post(
       app,
       `${BASE}/lobby?perspective=DM`,
-      { mode: 'online', absent: { characterId: 'brann-ironvale', absent: true } },
+      { mode: 'table', absent: { characterId: 'brann-ironvale', absent: true } },
       TOKENS.dm,
     );
     expect(absent.statusCode).toBe(204);
     const seen = await lobby('DM', TOKENS.dm);
-    expect(seen.mode).toBe('online');
+    expect(seen.mode).toBe('table');
     const of = (id: string) => seen.characters.find((entry) => entry.character.entityId === id);
     expect(of(ELOWEN)?.ready).toBe(true);
     expect(of('brann-ironvale')?.absent).toBe(true);

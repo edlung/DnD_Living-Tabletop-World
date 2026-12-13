@@ -1,6 +1,6 @@
 # Web client (`@ltw/web`)
 
-The current entry is the offline DM book in `index.html`. Read `offline/AGENTS.md` for the book, player, TV and dice. `vite.config.mjs` serves and builds the portable edition. The server-client sources below remain the subject of historical regressions using `vite.historical.config.ts`.
+The current entry is the offline DM book in `index.html`. Read `offline/AGENTS.md` for the book, player, TV and dice. `vite.config.mjs` serves and builds the portable edition. The network client uses `vite.historical.config.ts` and `historical-index.html`. Use `build-server.mjs` through the package script so the network build uses production React even when the test API uses `NODE_ENV=test`. Its production bundle is checked by `scripts/offline-table/verify-server.mjs` before the proxy or browser tests use it.
 
 Stage 200 is the shared Player/DM foundation (ADR 0026); Stage 210 adds
 object-first exploration (ADR 0027). Stage 220 adds combat UX (ADR 0028); Stage 230 adds DM authoring UX (ADR 0029).
@@ -101,7 +101,8 @@ domain, rules, or providers.
 - Live session (ADR 0033): the session screen owns the one live connection, read with
   `fetch` (never `EventSource`; the credential stays in the header, or the session cookie). `useResource` re-reads
   in the background on its signals, and once more `TRAILING_REREAD_MS` after every read
-  completed (`GenerationReads`; that trailing read schedules none): never remount, clear, or
+  completed (`GenerationReads`). A player showing a pause or an open check request also rechecks
+  that projection while waiting, stopping when it clears or the read fails. Never remount, clear, or
   flash a shown view for a signal, and keep drafts, selections and unsubmitted intent. Announce turn changes in the
   turn banner's live region only, never on every refresh.
 - DM table tools (ADR 0033 §6–8): "Skip the turn" and "Act as <name>" render only in the DM
@@ -213,5 +214,4 @@ domain, rules, or providers.
 - After the viewer's own action the world screen's views re-read in the background
   (`use-world-data.ts`): nothing empties or flashes; perspective changes and "Refresh world"
   still remount and read afresh.
-- Root `pnpm build` compiles libraries/server and bundles the web client into
-  `apps/web/build`. Vite proxies `/api` to the local server in development.
+- Root `pnpm build` compiles libraries/server and produces the portable edition at `apps/web/build`. Run `pnpm run build:server` for `apps/web/build-server` before `pnpm test:e2e`. Vite preview proxies `/api` to the isolated test servers.

@@ -11,7 +11,7 @@ export function PlayerCheckCall() {
     return null;
   return (
     <div className="player-check-call" aria-live="polite">
-      <Requests characters={[]} />
+      <Requests />
     </div>
   );
 }

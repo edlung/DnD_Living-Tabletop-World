@@ -5,7 +5,7 @@ import { UI_PARTY_CAMPAIGNS } from '../../apps/server/src/testing/ui-party-campa
 import { expectAccessible } from './support/axe.ts';
 import { closePages, freshPage } from './support/pages.ts';
 import { enterWorld, TOKENS } from './support/session.ts';
-import { openSheet } from './support/shell.ts';
+import { openSheet, revealDockButton } from './support/shell.ts';
 
 // Every page of the journey closes with it (`support/pages.ts` says why).
 test.afterEach(closePages);
@@ -37,14 +37,18 @@ const FIELDS = [
   'system',
 ];
 
-/** The chat's next read comes back with a message no screen can draw. */
-async function breakChat(page: Page): Promise<void> {
-  await page.route('**/api/campaigns/*/chat?*', async (route) => {
-    if (route.request().method() !== 'GET') return route.fallback();
+/** A malformed glossary entry reaches the real render boundary when the player opens Rules. */
+const rulesPath = '**/api/campaigns/*/rules';
+async function openBrokenRules(page: Page, label: string): Promise<void> {
+  await page.route(rulesPath, async (route) => {
     const response = await route.fetch();
     const body = (await response.json()) as Record<string, unknown>;
-    return route.fulfill({ response, json: { ...body, messages: [{ broken: true }] } });
+    return route.fulfill({
+      response,
+      json: { ...body, entries: [{ name: { broken: 'Roll for initiative' } }] },
+    });
   });
+  await (await revealDockButton(page, label)).click();
 }
 
 const reportOf = (request: Request) => request.postDataJSON() as Record<string, unknown>;
@@ -61,19 +65,11 @@ test('a player’s screen breaks: they load the game again, and the DM alone rea
   await expect(dm.locator('nav.dock')).toBeVisible(WAIT);
   await expect(dm.locator('.trouble-notice')).toHaveCount(0);
 
-  // The player opens Chat; then the chat comes back broken.
-  await openSheet(player, 'Chat');
   const sent = player.waitForRequest(
     (request) => request.url().endsWith('/api/client-errors') && request.method() === 'POST',
     WAIT,
   );
-  await breakChat(player);
-  await openSheet(dm, 'Chat');
-  await dm
-    .locator('#sheet-chat')
-    .getByLabel('Message', { exact: true })
-    .fill('Roll for initiative');
-  await dm.locator('#sheet-chat').getByRole('button', { name: 'Send', exact: true }).click();
+  await openBrokenRules(player, 'Rules');
 
   // A plain screen in place of a blank one, with the one thing that helps.
   await expect(player.getByRole('alert')).toContainText(
@@ -96,7 +92,7 @@ test('a player’s screen breaks: they load the game again, and the DM alone rea
   expect(report).toMatchObject({
     kind: 'render',
     page: 'game',
-    part: 'chat',
+    part: 'rules',
     shell: 'none',
     campaignId: campaign,
   });
@@ -128,7 +124,7 @@ test('a player’s screen breaks: they load the game again, and the DM alone rea
   const entry = list.locator('.trouble-list li');
   await expect(entry).toHaveCount(1);
   await expect(entry.locator('strong')).toHaveText('A player’s screen');
-  await expect(entry).toContainText('Where: Chat');
+  await expect(entry).toContainText('Where: Rules');
   await expect(entry).toContainText('The screen could not be shown');
   await expect(entry).toContainText('Times: 1');
   // The line for whoever looks after the server is put away until asked for.
@@ -138,7 +134,7 @@ test('a player’s screen breaks: they load the game again, and the DM alone rea
   await expectAccessible(dm, 'the Session sheet with the list of what broke');
 
   // Loading again brings the player back to the door; the game goes on behind it.
-  await player.unroute('**/api/campaigns/*/chat?*');
+  await player.unroute(rulesPath);
   await again.click();
   // The press loads the page again, and it stands at the door. (No second navigation here: one
   // racing the page's own reload left WebKit's page without the door.)
@@ -173,11 +169,7 @@ test('по-русски: экран с ошибкой и карточка мас
   await enterWorld(dm, TOKENS.dm, campaign);
   await enterWorld(player, TOKENS.player, campaign);
   await expect(dm.locator('nav.dock')).toBeVisible(WAIT);
-  await openSheet(player, 'Чат');
-  await breakChat(player);
-  await openSheet(dm, 'Чат');
-  await dm.locator('#sheet-chat').getByLabel('Сообщение', { exact: true }).fill('Бросайте');
-  await dm.locator('#sheet-chat').getByRole('button', { name: 'Отправить', exact: true }).click();
+  await openBrokenRules(player, 'Правила');
   await expect(player.getByRole('alert')).toContainText(
     'На этом экране что-то пошло не так. С самой игрой всё в порядке.',
     WAIT,
@@ -197,7 +189,7 @@ test('по-русски: экран с ошибкой и карточка мас
   const list = dm.locator('#sheet-session').getByRole('region', { name: 'Экраны с ошибкой' });
   const entry = list.locator('.trouble-list li');
   await expect(entry.locator('strong')).toHaveText('Экран игрока', WAIT);
-  await expect(entry).toContainText('Где: Чат');
+  await expect(entry).toContainText('Где: Правила');
   await expect(entry).toContainText('Экран не удалось показать');
   await expectAccessible(dm, 'лист «Сессия» со списком ошибок');
 });

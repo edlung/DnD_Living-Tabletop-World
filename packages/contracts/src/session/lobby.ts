@@ -96,7 +96,7 @@ export const lobbyComingRequestSchema = z
 /** `POST …/lobby` (DM): the table's mode, a pause, a player absent or back. */
 export const lobbyChangeRequestSchema = z
   .object({
-    mode: z.enum(TABLE_MODES).optional(),
+    mode: z.literal('table').optional(),
     paused: z.boolean().optional(),
     dice: z.enum(TABLE_DICE).optional(),
     absent: z.object({ characterId: entityIdSchema, absent: z.boolean() }).strict().optional(),

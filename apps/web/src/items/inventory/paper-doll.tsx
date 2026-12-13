@@ -7,12 +7,25 @@ import { useT } from '@ltw/ui';
 import { useState, type DragEvent } from 'react';
 
 import { boardUrl } from '../../visual/ui-kit.ts';
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
+import type { GlyphName } from '../../visual/ui-kit-names.ts';
 import { slotName } from '../item-text.ts';
 import { DRAG_TYPE, draggedItem } from './drag.ts';
 
 /** The slots down each side of the figure, as an equipment screen lays them out. */
 const LEFT: readonly EquipSlot[] = ['head', 'neck', 'cloak', 'body'];
 const RIGHT: readonly EquipSlot[] = ['mainhand', 'offhand', 'hands', 'ring', 'feet'];
+const SLOT_GLYPHS: Readonly<Record<EquipSlot, GlyphName>> = {
+  head: 'character',
+  neck: 'blessing',
+  cloak: 'hidden',
+  body: 'armor-class',
+  mainhand: 'melee',
+  offhand: 'shield-spell',
+  hands: 'utilize',
+  ring: 'concentration',
+  feet: 'speed',
+};
 
 /**
  * The paper doll (Stage 520): what the character wears, slot by slot, around the GPT figure
@@ -95,7 +108,9 @@ export function PaperDoll({
           {item ? (
             <ItemPicture api={api} item={item} />
           ) : (
-            <span className="doll-empty" aria-hidden="true" />
+            <span className="doll-empty" aria-hidden="true">
+              <PlayerActionGlyph name={SLOT_GLYPHS[slot]} />
+            </span>
           )}
         </button>
         <span className="doll-label" aria-hidden="true">

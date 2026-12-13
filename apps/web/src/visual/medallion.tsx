@@ -1,6 +1,8 @@
 import type { EntityKind, PlayerAssetView } from '@ltw/contracts';
+import { useContext } from 'react';
 
 import { useApprovedImage } from './approved-images.ts';
+import { CampaignThemeContext } from './campaign-themes/index.ts';
 import { Glyph } from './glyph.tsx';
 import { isFigure, kindGlyph } from './glyph-map.ts';
 import { boardUrl, ornamentUrl, textureUrl } from './ui-kit.ts';
@@ -15,8 +17,8 @@ export type MedallionCondition = 'wounded' | 'unconscious' | 'dead';
  * when the projection carries one; otherwise a person or creature shows the neutral
  * silhouette and anything else the neutral mist with its kind's glyph, never a stand-in that
  * claims what the subject looks like. Given an approved figure (the flat battlefield, ADR 0035
- * §4), the figure stands inside the ring instead, seen to the knees, and the portrait remains
- * its fallback.
+ * §4), the figure can stand inside the ring. The Lighthouse uses the same approved face in its
+ * flat tokens and turn order, with the figure as a fallback while that face is unavailable.
  * Selection lights the ring teal. Decorative: the control around it carries the name.
  */
 export function Medallion({
@@ -26,8 +28,10 @@ export function Medallion({
   tone = 'gold',
   selected = false,
   condition = null,
+  personal = null,
   figure = null,
 }: {
+  readonly personal?: string | null;
   readonly image: PlayerAssetView | null;
   readonly kind: EntityKind;
   readonly size?: MedallionSize;
@@ -38,8 +42,10 @@ export function Medallion({
   /** The approved tabletop figure, shown inside the ring when it is available. */
   readonly figure?: PlayerAssetView | null;
 }) {
-  const url = useApprovedImage(image);
+  const approved = useApprovedImage(image);
+  const url = personal ?? approved;
   const standing = useApprovedImage(figure);
+  const portraitToken = useContext(CampaignThemeContext) === 'lighthouse' && url !== null;
   const classes = [
     'medallion',
     `medallion--${size}`,
@@ -50,10 +56,10 @@ export function Medallion({
   return (
     <span className={classes.filter(Boolean).join(' ')} aria-hidden="true">
       <span className="medallion-face">
-        {standing ? (
+        {standing && !portraitToken ? (
           <img className="medallion-figure" src={standing} alt="" draggable={false} />
         ) : url ? (
-          <img src={url} alt="" />
+          <img className="medallion-portrait" src={url} alt="" />
         ) : isFigure(kind) ? (
           <img className="medallion-silhouette" src={boardUrl('figure-silhouette')} alt="" />
         ) : (

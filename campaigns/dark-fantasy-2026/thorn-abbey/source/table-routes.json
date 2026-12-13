@@ -26,7 +26,7 @@
     "encounter": "root-waterbearers",
     "followup": {
       "location": "pilgrim-yard",
-      "choice": "Даём выходящим сухое место и воду."
+      "choice": "Предлагаем выходящим укрытие. Если осталась своя вода, решаем, сколько можем отдать."
     },
     "stakes": "wound"
   },

@@ -18,6 +18,47 @@ describe('the books of the built-in adventures', () => {
     expect(readFileSync(builtInBookFile(adventure), 'utf8')).toBe(builtInBookJson(adventure));
   });
 
+  it.each(adventures)('%s: prompts and private follow-ups stay on the DM side', (adventure) => {
+    const { chapters } = builtInBook(adventure);
+    const spoken = chapters
+      .flatMap((chapter) => [
+        chapter.readAloud,
+        ...chapter.pages.map((page) => page.text),
+        chapter.ending,
+      ])
+      .join('\n');
+    for (const chapter of chapters) {
+      expect(chapter.spotlight.length, chapter.key).toBeGreaterThan(0);
+      const privateText = [
+        ...chapter.spotlight,
+        ...chapter.guide.map(({ text }) => text),
+        ...chapter.pages.flatMap(({ note }) => note?.split(/\n\n/u) ?? []),
+      ];
+      for (const prompt of privateText) {
+        expect(prompt.trim()).not.toBe('');
+        expect(spoken).not.toContain(prompt);
+      }
+    }
+  });
+
+  it.each(adventures)('%s: every hero gets an opening and a closing question', (adventure) => {
+    const { chapters } = builtInBook(adventure);
+    const party = {
+      ravenford: ['Эловен', 'Бранн', 'Тамсин', 'Марен'],
+      hollowmere: ['Брин', 'Хеск', 'Рен', 'Лира'],
+    };
+    const opening = chapters[0]?.spotlight ?? [];
+    // The caravan's whole evening fits in one chapter. Its closing questions are in the guide.
+    const closing =
+      adventure === 'ravenford'
+        ? chapters[0]?.guide.map(({ text }) => text)
+        : chapters.at(-1)?.spotlight;
+    for (const name of party[adventure]) {
+      expect(opening.join(' ')).toContain(name);
+      expect(closing?.join(' ')).toContain(name);
+    }
+  });
+
   it.each(adventures)(
     '%s: closed until the owner has read it, every page written for the book',
     (adventure) => {

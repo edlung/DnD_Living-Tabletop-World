@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import {
   ACTION_SKILLS,
   type CombatAction,
@@ -132,9 +133,11 @@ export function ActionChoice({
             className="primary-button"
             disabled={locked || (ready && (attackId === '' || trigger.trim() === ''))}
           >
+            <PlayerActionGlyph name="ready" />
             {ready ? t('Ready the attack') : t(ACTION_TITLES[action])}
           </button>
           <button type="button" onClick={onCancel}>
+            <PlayerActionGlyph name="cancel" />
             {t('Cancel')}
           </button>
         </div>

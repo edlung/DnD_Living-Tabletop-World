@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "dream-orchestra": {
+      "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Оркестр невозможного сна\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Звучащий осколок». Неживая округлая пластина из материального эха, которая толкается как непослушная декорация.\nMIDDLE ROW: 4 different individuals of type «Выпуклая брызга». Прозрачная округлая форма с серебряной кромкой, неживой кусок звучащей воды.\nBOTTOM ROW: 4 different individuals of type «Упрямая дуга». Неживой блестящий полукруг материального эха, который мешает проходу лёгкими толчками.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Звучащий осколок",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "quarry-echoes-foe-1"
+        ],
+        "4-players": [
+          "quarry-echoes-foe-1"
+        ],
+        "5-players": [
+          "quarry-echoes-foe-1"
+        ],
+        "6-players": [
+          "quarry-echoes-foe-1"
+        ],
+        "7-players": [
+          "quarry-echoes-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-cd85772e81.webp",
+        "figure": "foe-cd85772e81--figure.webp"
+      }
+    },
+    {
+      "role": "Звучащий осколок",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "quarry-echoes-foe-2"
+        ],
+        "4-players": [
+          "quarry-echoes-foe-2"
+        ],
+        "5-players": [
+          "quarry-echoes-foe-2"
+        ],
+        "6-players": [
+          "quarry-echoes-foe-2"
+        ],
+        "7-players": [
+          "quarry-echoes-foe-2"
+        ]
+      },
+      "sha256": "ba187f1a774cc1e257a5f24f33b4a799b15dc80b435e6a405f8a7f9ea01fecad",
+      "cell": 1,
+      "rect": {
+        "left": 48,
+        "top": 14,
+        "width": 277,
+        "height": 329
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Звучащий осколок",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "quarry-echoes-foe-3"
+        ],
+        "5-players": [
+          "quarry-echoes-foe-3"
+        ],
+        "6-players": [
+          "quarry-echoes-foe-3"
+        ],
+        "7-players": [
+          "quarry-echoes-foe-3"
+        ]
+      },
+      "sha256": "3f3900908030c4717dd03b54990d6f9a1b790f96197dc99073e2c97a4f2d1e06",
+      "cell": 2,
+      "rect": {
+        "left": 392,
+        "top": 57,
+        "width": 311,
+        "height": 286
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Звучащий осколок",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "quarry-echoes-foe-4"
+        ],
+        "7-players": [
+          "quarry-echoes-foe-4"
+        ]
+      },
+      "sha256": "d6b701f08a1e4392fb4ebaecbed29712765acc61cfddef02debcd3716f91e6c7",
+      "cell": 3,
+      "rect": {
+        "left": 762,
+        "top": 94,
+        "width": 289,
+        "height": 248
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Звучащий осколок",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "quarry-echoes-foe-5"
+        ]
+      },
+      "sha256": "f945f6b5647c4daf39a26aa5aeffc4362acd3e931cdf4b7c07963f2b83370b22",
+      "cell": 4,
+      "rect": {
+        "left": 1138,
+        "top": 13,
+        "width": 275,
+        "height": 329
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Выпуклая брызга",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "tide-splashes-foe-1"
+        ],
+        "4-players": [
+          "tide-splashes-foe-1"
+        ],
+        "5-players": [
+          "tide-splashes-foe-1"
+        ],
+        "6-players": [
+          "tide-splashes-foe-1"
+        ],
+        "7-players": [
+          "tide-splashes-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-676c5659b7.webp",
+        "figure": "foe-676c5659b7--figure.webp"
+      }
+    },
+    {
+      "role": "Выпуклая брызга",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "tide-splashes-foe-2"
+        ],
+        "4-players": [
+          "tide-splashes-foe-2"
+        ],
+        "5-players": [
+          "tide-splashes-foe-2"
+        ],
+        "6-players": [
+          "tide-splashes-foe-2"
+        ],
+        "7-players": [
+          "tide-splashes-foe-2"
+        ]
+      },
+      "sha256": "be1080b5cff813cc9e6fdc2258d0921bf3c217311201672cd1b5389b74e19537",
+      "cell": 5,
+      "rect": {
+        "left": 51,
+        "top": 363,
+        "width": 263,
+        "height": 337
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Выпуклая брызга",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "tide-splashes-foe-3"
+        ],
+        "5-players": [
+          "tide-splashes-foe-3"
+        ],
+        "6-players": [
+          "tide-splashes-foe-3"
+        ],
+        "7-players": [
+          "tide-splashes-foe-3"
+        ]
+      },
+      "sha256": "d6880844139d62f2462b2a32ce9ec846f0107d6b3eb295c0fd8ec65a0e3316b1",
+      "cell": 6,
+      "rect": {
+        "left": 392,
+        "top": 419,
+        "width": 293,
+        "height": 275
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Выпуклая брызга",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "tide-splashes-foe-4"
+        ],
+        "7-players": [
+          "tide-splashes-foe-4"
+        ]
+      },
+      "sha256": "765f2d8a0eb6001a1858cf84df7adb2aef400c725f4d29e80f4c15ef10a1e28d",
+      "cell": 7,
+      "rect": {
+        "left": 753,
+        "top": 464,
+        "width": 292,
+        "height": 232
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Выпуклая брызга",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "tide-splashes-foe-5"
+        ]
+      },
+      "sha256": "047c66409fa8f80aa20e9f1f99af9cd8545db189f2c526e027e57a31f6f24918",
+      "cell": 8,
+      "rect": {
+        "left": 1118,
+        "top": 376,
+        "width": 290,
+        "height": 321
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Упрямая дуга",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "reprise-arcs-foe-1"
+        ],
+        "4-players": [
+          "reprise-arcs-foe-1"
+        ],
+        "5-players": [
+          "reprise-arcs-foe-1"
+        ],
+        "6-players": [
+          "reprise-arcs-foe-1"
+        ],
+        "7-players": [
+          "reprise-arcs-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-8836f83178.webp",
+        "figure": "foe-8836f83178--figure.webp"
+      }
+    },
+    {
+      "role": "Упрямая дуга",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "reprise-arcs-foe-2"
+        ],
+        "4-players": [
+          "reprise-arcs-foe-2"
+        ],
+        "5-players": [
+          "reprise-arcs-foe-2"
+        ],
+        "6-players": [
+          "reprise-arcs-foe-2"
+        ],
+        "7-players": [
+          "reprise-arcs-foe-2"
+        ]
+      },
+      "sha256": "01a7b99187ec0d71eb76a0d026276bc6e8a76c72394a65458b07ec3fd266329a",
+      "cell": 9,
+      "rect": {
+        "left": 25,
+        "top": 726,
+        "width": 325,
+        "height": 345
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Упрямая дуга",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "reprise-arcs-foe-3"
+        ],
+        "5-players": [
+          "reprise-arcs-foe-3"
+        ],
+        "6-players": [
+          "reprise-arcs-foe-3"
+        ],
+        "7-players": [
+          "reprise-arcs-foe-3"
+        ]
+      },
+      "sha256": "fe4a046babb15e4e4114ebddd1480fe201bf08c8de622d7900b70e30c4f3dbf9",
+      "cell": 10,
+      "rect": {
+        "left": 379,
+        "top": 796,
+        "width": 334,
+        "height": 268
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Упрямая дуга",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "reprise-arcs-foe-4"
+        ],
+        "7-players": [
+          "reprise-arcs-foe-4"
+        ]
+      },
+      "sha256": "6aa902d7e15b92776e8466c037fa85d76af95875e9c93698d0ae7caa2412fff7",
+      "cell": 11,
+      "rect": {
+        "left": 749,
+        "top": 863,
+        "width": 325,
+        "height": 197
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Упрямая дуга",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "reprise-arcs-foe-5"
+        ]
+      },
+      "sha256": "6295dcdf657291e5ad00927f1bcdb57a4e208b19771db228a1eda3453da18961",
+      "cell": 12,
+      "rect": {
+        "left": 1109,
+        "top": 722,
+        "width": 309,
+        "height": 342
+      },
+      "sheet": "dream-orchestra",
+      "file": "actor-15.webp"
+    }
+  ]
+}

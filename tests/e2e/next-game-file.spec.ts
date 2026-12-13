@@ -20,10 +20,8 @@ import {
 test.afterEach(closePages);
 
 /**
- * The next game where it leaves the campaign's own screens (docs/adr/0071-memory-and-ritual.md §3,
- * Stage 730), on the invitation-mode servers: a player saves the date as a calendar file — the
- * campaign's name, the instant, the DM's line, nothing of the world; the TV's join screen and the
- * hub's card say when the table meets again. No trace or screenshot is kept: the pages show links.
+ * Players save the meeting as a calendar file and the DM sees it in the campaign hub. The
+ * television stays on the illustrated scene.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -57,7 +55,7 @@ async function endSession(sheet: ReturnType<typeof session>) {
   );
 }
 
-test('a player saves the calendar file; the hub’s card and the TV say when', async ({
+test('a player saves the calendar file; the hub shows the date and the TV keeps its place', async ({
   browser,
 }) => {
   test.setTimeout(180_000);
@@ -117,18 +115,10 @@ test('a player saves the calendar file; the hub’s card and the TV say when', a
   expect(file).toContain('TRIGGER:-P1D');
   expect(file).not.toMatch(/Elowen|Market Square/);
 
-  // The TV's join screen says when the table meets again.
-  await openSheet(dm, 'Table screen');
-  const form = screen.getByRole('region', { name: 'What the screens show' });
-  await form
-    .getByRole('radio', { name: 'The QR code to join, with “last time”', exact: true })
-    .check();
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  await expect(tv.locator('.display-join .next-game')).toContainText(
-    /Next game: .*(18:00|6:00\sPM) — in 6 days\s+Bring dice; snacks/,
-    WAIT,
-  );
-  await expectAccessible(tv, 'the join screen with the next game');
+  // The date is for the players and the hub; the paired TV keeps the illustrated scene.
+  await expect(tv.locator('.display-scene')).toBeVisible(WAIT);
+  await expect(tv.locator('main')).not.toContainText('Bring dice; snacks');
+  await expectAccessible(tv, 'the illustrated scene while the next meeting is planned');
 
   // The hub's card says it too, before the campaign is opened.
   await dm.getByRole('button', { name: 'My campaigns', exact: true }).click();

@@ -1,0 +1,459 @@
+/* The running head and both leaves share the warm white of an uncoated book.
+   The only dark field on these pages is the ink of the illustrations. */
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    --family-paper: #f5eedc;
+    --family-ink: #302d25;
+    --family-caption: #605443;
+    --family-wash: #eee5d1;
+    --family-rubric: #863e2c;
+    --family-green: #28473c;
+    --family-hairline: #a4865d59;
+    --press-paper:
+      linear-gradient(105deg, #faf6e9e8, #f6f1e3e8), url('./vellum.webp') center / cover no-repeat,
+      #f4eddb;
+    --press-ink: var(--family-ink);
+    --press-caption: var(--family-caption);
+    --press-green: var(--family-green);
+    --press-accent: var(--family-rubric);
+    --press-line: var(--family-hairline);
+
+    & .reading-bar {
+      color: var(--family-ink);
+      background: var(--family-paper);
+      border: 0;
+      box-shadow: inset 0 -1px var(--family-hairline);
+      &
+        :is(
+          .reading-home,
+          .reading-picker,
+          .folio-bookmarks button,
+          .player-settings > summary,
+          .dock .dock-button
+        ) {
+        border: 0;
+        border-radius: 0;
+        color: var(--family-ink);
+        background: transparent;
+        box-shadow: none;
+        text-shadow: none;
+      }
+      & .folio-bookmarks button:is([aria-current='page'], [aria-pressed='true']),
+      & .reading-dock .dock .dock-button[aria-expanded='true'] {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+        box-shadow: none;
+      }
+      &
+        :is(
+          .folio-bookmarks button,
+          .reading-picker,
+          .reading-home,
+          .dock .dock-button,
+          .player-settings > summary
+        ):is(:hover, [data-reading-hover]) {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+        opacity: 1;
+      }
+      & :is(button, summary):focus-visible {
+        outline: 2px solid var(--family-rubric);
+      }
+      & .reading-dock .dock .dock-button .glyph {
+        color: inherit;
+      }
+      & .reading-dock .dock #dock-encounter > .glyph {
+        color: var(--family-rubric);
+      }
+    }
+    & .sheet[data-full-book] {
+      --verso:
+        linear-gradient(90deg, transparent 92%, #836a4029 98%, #61482e5c), var(--press-paper);
+      --recto: linear-gradient(90deg, #76583737, transparent 7%), var(--press-paper);
+      & :is(.folio-portrait-page, .folio-index, .dmb-page)::before {
+        content: none;
+      }
+      & .family-running-title,
+      & .folio-frontispiece .family-running-title {
+        margin: 0;
+        color: var(--family-rubric);
+        font: 600 0.84rem/1.5 var(--font-display);
+        letter-spacing: 0.095em;
+        font-variant-caps: all-small-caps;
+      }
+      & .folio-frontispiece {
+        grid-column: 1 / -1;
+        border: 0;
+        padding: 0;
+      }
+      & .folio-frontispiece h2,
+      & .family-journal h2,
+      & .folio-index .folio-page-heading h3,
+      & .dmb-head .dmb-title {
+        color: var(--family-ink);
+        font-weight: 500;
+        line-height: 1.01;
+        letter-spacing: -0.036em;
+        text-wrap: balance;
+      }
+      & .folio-frontispiece h2 {
+        max-width: 16ch;
+        margin: 8px 0 0;
+      }
+      & .folio-nameplate {
+        align-self: center;
+      }
+      & .folio-place {
+        color: #51493b;
+      }
+      & .folio-vitals {
+        border-color: var(--family-hairline);
+      }
+      & .folio-index .folio-page-heading {
+        border: 0;
+        margin: 5px 0 12px;
+        padding: 0;
+      }
+      & .folio-index {
+        align-content: center;
+      }
+      & .folio-portrait-page:is(.family-place, .family-journal) {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        gap: clamp(10px, 2.2vh, 24px);
+      }
+      & .family-place .folio-scene-ribbon {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px;
+        min-height: 0;
+        height: auto;
+        padding: 0;
+        background: none;
+        color: var(--family-ink);
+        overflow: visible;
+        box-shadow: none;
+        border: 0;
+        text-align: start;
+      }
+      & .family-place .folio-scene-ribbon::before {
+        content: none;
+      }
+      & .family-place .folio-scene-ribbon img {
+        position: static;
+        grid-column: 1 / -1;
+        width: 100%;
+        height: clamp(150px, 36vh, 450px);
+        object-fit: cover;
+        border-radius: 2px;
+      }
+      & .family-place .folio-scene-ribbon :is(small, strong, .glyph) {
+        color: var(--family-ink);
+        text-shadow: none;
+      }
+      & .family-journal h2 {
+        font-size: clamp(2.4rem, 5vw, 5.2rem);
+        margin: 0;
+      }
+      & .family-byline {
+        font-style: italic;
+        color: #5c4d3d;
+        margin: 0;
+      }
+      & .folio-links {
+        margin-block: 5px;
+      }
+      & .folio-links li button[data-folio-tool] {
+        display: flex;
+        width: 100%;
+        min-height: 44px;
+        align-items: center;
+        justify-content: space-between;
+        padding: 7px 1px;
+        border: 0;
+        border-radius: 0;
+        background: none;
+        color: var(--family-ink);
+        box-shadow: none;
+        font: 500 clamp(1.12rem, 1.65vw, 1.6rem)/1.24 var(--font-display);
+        text-align: start;
+      }
+      & .folio-links li button[data-folio-tool]:hover {
+        color: var(--family-rubric);
+      }
+      & .folio-links li button[data-folio-tool] > .glyph:last-child {
+        color: var(--family-rubric);
+        width: 0.75em;
+      }
+      & .family-place-choice {
+        display: grid;
+        gap: 0.4em;
+      }
+      & .folio-index .quest-heading {
+        display: none;
+      }
+      & .folio-index .quest-card {
+        border: 0;
+        border-top: 1px solid var(--family-hairline);
+        background: none;
+        color: var(--family-ink);
+        box-shadow: none;
+      }
+      & .dmb-page .dmb-eyebrow,
+      & .dmb-page .dmb-voice {
+        color: var(--family-rubric);
+      }
+      & .dmb-page .dmb-text {
+        color: var(--family-ink);
+      }
+      & .dmb-plate figcaption {
+        font-style: italic;
+      }
+      & .dmb-side-head h3 {
+        font-weight: 500;
+      }
+    }
+  }
+}
+@media screen and (width < 60rem) {
+  .session-shell[data-campaign-theme='lighthouse'] .reading-bar .reading-bookmarks {
+    background: var(--family-paper);
+    color: var(--family-ink);
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .player-folio .reading-bar {
+    gap: 4px;
+    & .reading-pages {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    & .reading-picker {
+      display: none;
+    }
+    & .reading-pages .reading-bookmarks {
+      display: block;
+      position: static;
+      width: auto;
+      max-height: none;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      overflow: visible;
+      background: none;
+    }
+    & .reading-bookmarks .folio-bookmarks {
+      flex-direction: row;
+      gap: 1px;
+    }
+    & .reading-bookmarks button {
+      padding-inline: clamp(3px, 1.1vw, 10px);
+      gap: 4px;
+    }
+    & .reading-dock {
+      flex: none;
+    }
+  }
+}
+@media screen and (max-width: 900px) {
+  .session-shell[data-campaign-theme='lighthouse'] .sheet[data-full-book] {
+    & .reading-leaves {
+      background: var(--press-paper);
+    }
+    & .player-folio :is(.folio-portrait-page, .folio-index) {
+      background: transparent;
+    }
+    & .folio-index {
+      padding-top: 14px;
+    }
+    & .folio-index > .family-running-title {
+      display: none;
+    }
+    & .folio-portrait-page:is(.family-place, .family-journal) {
+      align-self: stretch;
+      padding-bottom: 4px;
+    }
+    & .family-place .folio-scene-ribbon img {
+      height: clamp(148px, 26dvh, 270px);
+    }
+    & .folio-frontispiece h2 {
+      font-size: clamp(2rem, 7vw, 3.6rem);
+    }
+    & .folio-portrait-page .folio-portrait {
+      max-width: 172px;
+    }
+  }
+}
+
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] .sheet[data-full-book] {
+    & .reading-bar .folio-bookmarks button:is([aria-current='page'], [aria-pressed='true']),
+    &
+      .reading-bar
+      .dock
+      .dock-button:is(.is-current, [aria-pressed='true'], [aria-expanded='true']) {
+      color: #813b2d;
+      background: var(--family-wash);
+      box-shadow: none;
+    }
+    & .folio-notices:not(:has(button, p, details, [role='alert'])) {
+      display: none;
+    }
+    & .folio-links {
+      list-style: none;
+      padding-inline-start: 0;
+    }
+    & .family-journal .folio-links li {
+      list-style: none;
+    }
+    & .family-journal .folio-links button[data-folio-tool] {
+      border: 0;
+    }
+    & .family-running-title.master-running {
+      margin: 0 0 12px;
+      letter-spacing: 0.14em;
+    }
+    & .dmb-page .dmb-text-frame blockquote {
+      padding-inline: 0;
+      border: 0;
+      margin-inline: 0;
+    }
+    & .dmb-text[data-opening] > blockquote:first-child > p:first-child::first-letter {
+      float: left;
+      font: 500 3.25em/0.85 var(--font-display);
+      color: var(--family-rubric);
+      padding: 0.06em 0.08em 0 0;
+    }
+    & .dmb-turn button.dmb-button {
+      color: var(--family-green);
+      border: 0;
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+    }
+    & .dmb-turn button.dmb-button--main {
+      color: var(--family-rubric);
+      font-weight: 700;
+    }
+    & .dmb-turn button.dmb-button:enabled:hover {
+      background: transparent;
+      color: var(--family-green);
+    }
+    & .dmb-turn button.dmb-button--main:enabled:hover {
+      color: #602c20;
+    }
+    & .dmb-turn .dmb-turn-arrow {
+      --glyph: url('../../../assets/ui-kit/campaigns/lighthouse/glyphs/folio-turn.png');
+      inline-size: 30px;
+      block-size: 30px;
+    }
+    & .dmb-turn-arrow--back {
+      scale: -1 1;
+    }
+    & .folio-portrait-page .folio-nameplate::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 60px;
+      margin-top: 12px;
+      background: url('../../../assets/ui-kit/ornaments/compass-rose.webp') center / contain
+        no-repeat;
+      filter: sepia(0.7);
+      mix-blend-mode: multiply;
+      opacity: 0.82;
+    }
+    & .folio-hero-tools {
+      text-align: start;
+    }
+  }
+}
+@media screen and (max-width: 900px) {
+  .session-shell[data-campaign-theme='lighthouse'] .sheet[data-full-book] {
+    & .player-folio[data-leaf='hero'] .folio-portrait-page {
+      grid-template-columns: minmax(84px, 0.88fr) minmax(0, 1fr);
+      gap: 10px clamp(14px, 4vw, 26px);
+      padding-block-start: 22px;
+    }
+    & .folio-frontispiece h2 {
+      font-size: clamp(2.5rem, 10.5vw, 4rem);
+    }
+    & .folio-portrait-page .folio-portrait {
+      width: 100%;
+      max-width: 195px;
+      aspect-ratio: 4/4.6;
+    }
+    & .folio-frontispiece {
+      margin-bottom: 3px;
+    }
+    & .folio-nameplate .folio-class {
+      font-size: 1.2em;
+    }
+    & .folio-portrait-page .folio-nameplate::after {
+      width: 48px;
+      height: 48px;
+    }
+    & .folio-index .folio-page-heading {
+      border-bottom: 0;
+    }
+  }
+}
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] .sheet[data-full-book] {
+    & :is(.reading-leaves, .dmb-spread) {
+      touch-action: pan-y pinch-zoom;
+    }
+    & .folio-companions .rail-member {
+      display: grid;
+      grid-template-columns: 48px minmax(0, 1fr);
+      gap: 12px;
+      min-height: 56px;
+      padding: 3px 0;
+      background: none;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      color: var(--family-ink);
+    }
+    & .folio-companions .rail-member:hover {
+      color: var(--family-rubric);
+      background: none;
+    }
+    & .folio-companions .rail-name {
+      font: 500 1.19rem/1.24 var(--font-display);
+    }
+    & .folio-companions .medallion {
+      width: 44px;
+      height: 44px;
+    }
+    & .family-journal::after {
+      content: '';
+      order: 2;
+      width: min(230px, 85%);
+      height: clamp(65px, 12vh, 130px);
+      align-self: center;
+      background: url('./plates/inkwell.webp') center 56% / cover;
+      mix-blend-mode: multiply;
+      mask-image: radial-gradient(ellipse at center, #000 28%, transparent 72%);
+    }
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .session-shell[data-campaign-theme='lighthouse'] .player-folio .reading-bar {
+    gap: 4px;
+    & .reading-bookmarks .folio-bookmarks {
+      display: grid;
+      grid-template-columns: minmax(44px, 1fr) minmax(44px, 1fr) minmax(68px, 1.2fr);
+      gap: 2px;
+    }
+    & .reading-bookmarks .folio-bookmarks button {
+      flex-direction: column;
+      justify-content: center;
+      gap: 1px;
+      padding: 2px;
+      min-width: 44px;
+      line-height: 1.08;
+    }
+  }
+}

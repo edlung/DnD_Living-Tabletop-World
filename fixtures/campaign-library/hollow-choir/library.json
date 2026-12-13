@@ -14,33 +14,34 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "0aa45e868e0484dc8cebc03c2127c832f63708b7dc1a821c7d617ccaaf31a1a8"
+   "digest": "d76b095d996797579867c3e7ababb886b7f91f1104a6d544e8634bc81d1fb881"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "df526ca0aa54cb0af2ac53d8846896cd174abf6864a586c99b490962d147d45a"
+   "digest": "add4778caf5970069d3dc1b010d25c07e2f8233f1559e680dc66950ce6085d71"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "034e8cdea8fd4227d01942a243578b9ce9fff077722b3abbfd89d71938bc04d8"
+   "digest": "adf32bd9a85597c09602be92014be0ce4736b0ddbb53709702a56481734b76c9"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "0fdb11405345c64e288b2b6774b2e27b049b6471f707d257b6650c7118fe604c"
+   "digest": "7e2ef6aee42c04fc0e707b14d1b2482d82566916c21c348b8f21be36c37a6f6c"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "0bf514d9d69214685987290fda1c9155a234fc3955d1ec60fd27c747ef1fdc7f"
+  "sha256": "c42bdcb253a328c7096e6bbe4414de5533817c3ab507fbad7fd9084884d58e5f",
+  "illustrations": "campaigns/collection-2026/hollow-choir/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1133,262 +1134,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghoul.webp",
-   "sha256": "72af5fa58a69ade19576d87d6b1b0e29bb089eeec65f0c0263bb1c6607348d80",
-   "originalSha256": "7b7c4129006f28b07855109c3b1cfe3c26b94724a11e744cd6a1e80ab20701ed",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-ghoul.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A silent servant of the house in a buttonless livery and white gloves, where the face should be only smooth pale cloth; it holds an empty silver tray before it like a shield; upright, patient, uncanny.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "first-supper-foe-3",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2"
-    ],
-    "6-players": [
-     "first-supper-foe-3",
-     "first-supper-foe-4",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2"
-    ],
-    "7-players": [
-     "first-supper-foe-4",
-     "first-supper-foe-5",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "garden-glass-foe-4",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2",
-     "six-strokes-foe-3"
-    ],
-    "8-players": [
-     "first-supper-foe-4",
-     "first-supper-foe-5",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "garden-glass-foe-4",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2",
-     "six-strokes-foe-3"
-    ]
-   },
-   "file": "token-ghoul.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghoul.webp",
-   "sha256": "72af5fa58a69ade19576d87d6b1b0e29bb089eeec65f0c0263bb1c6607348d80",
-   "originalSha256": "7b7c4129006f28b07855109c3b1cfe3c26b94724a11e744cd6a1e80ab20701ed",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-ghoul.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A silent servant of the house in a buttonless livery and white gloves, where the face should be only smooth pale cloth; it holds an empty silver tray before it like a shield; upright, patient, uncanny.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "first-supper-foe-3",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2"
-    ],
-    "6-players": [
-     "first-supper-foe-3",
-     "first-supper-foe-4",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2"
-    ],
-    "7-players": [
-     "first-supper-foe-4",
-     "first-supper-foe-5",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "garden-glass-foe-4",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2",
-     "six-strokes-foe-3"
-    ],
-    "8-players": [
-     "first-supper-foe-4",
-     "first-supper-foe-5",
-     "garden-glass-foe-1",
-     "garden-glass-foe-2",
-     "garden-glass-foe-3",
-     "garden-glass-foe-4",
-     "six-strokes-foe-1",
-     "six-strokes-foe-2",
-     "six-strokes-foe-3"
-    ]
-   },
-   "file": "token-ghoul--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-ghoul.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-specter.webp",
-   "sha256": "e8ea95e5c36b243b2d69b20cf14fda42615ecdf4b74097c89dabc4fa3aca0305",
-   "originalSha256": "a14b70325d7a5b95b563ffa94b9d7bd9b6160532d09dc6a533065477cc047f40",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-specter.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A pale, translucent figure in old-fashioned travelling clothes, its face like steam rising from a cup, mouth open on a single long note, both hands reaching toward a small candle flame; drifting, mournful.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3"
-    ],
-    "6-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3"
-    ],
-    "7-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "first-supper-foe-3",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3",
-     "niche-guards-foe-4"
-    ],
-    "8-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "first-supper-foe-3",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3",
-     "niche-guards-foe-4"
-    ]
-   },
-   "file": "token-specter.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-specter.webp",
-   "sha256": "e8ea95e5c36b243b2d69b20cf14fda42615ecdf4b74097c89dabc4fa3aca0305",
-   "originalSha256": "a14b70325d7a5b95b563ffa94b9d7bd9b6160532d09dc6a533065477cc047f40",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-specter.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A pale, translucent figure in old-fashioned travelling clothes, its face like steam rising from a cup, mouth open on a single long note, both hands reaching toward a small candle flame; drifting, mournful.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3"
-    ],
-    "6-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3"
-    ],
-    "7-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "first-supper-foe-3",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3",
-     "niche-guards-foe-4"
-    ],
-    "8-players": [
-     "first-supper-foe-1",
-     "first-supper-foe-2",
-     "first-supper-foe-3",
-     "niche-guards-foe-1",
-     "niche-guards-foe-2",
-     "niche-guards-foe-3",
-     "niche-guards-foe-4"
-    ]
-   },
-   "file": "token-specter--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-specter.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghast.webp",
-   "sha256": "0f6f9661ca1d2a39129729cb6b8a230a54a44e2c5c544a6d8e79246bb61cce47",
-   "originalSha256": "c381298bd1f5ef033dca9be2dbac4695d0e6172deefc72dbcd7836a4daf719ba",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-ghast.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A tall, gaunt gatekeeper with ash-grey skin and unnaturally long arms, dressed in the rags of a once-fine frock coat, an ageless face; one hand rests on the leaf of a low gate while the other sweeps through the air as if blowing out candles; courteous, terrible.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "six-strokes-boss"
-    ],
-    "6-players": [
-     "six-strokes-boss"
-    ],
-    "7-players": [
-     "six-strokes-boss"
-    ],
-    "8-players": [
-     "six-strokes-boss"
-    ]
-   },
-   "file": "token-ghast.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghast.webp",
-   "sha256": "0f6f9661ca1d2a39129729cb6b8a230a54a44e2c5c544a6d8e79246bb61cce47",
-   "originalSha256": "c381298bd1f5ef033dca9be2dbac4695d0e6172deefc72dbcd7836a4daf719ba",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-ghast.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A tall, gaunt gatekeeper with ash-grey skin and unnaturally long arms, dressed in the rags of a once-fine frock coat, an ageless face; one hand rests on the leaf of a low gate while the other sweeps through the air as if blowing out candles; courteous, terrible.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "six-strokes-boss"
-    ],
-    "6-players": [
-     "six-strokes-boss"
-    ],
-    "7-players": [
-     "six-strokes-boss"
-    ],
-    "8-players": [
-     "six-strokes-boss"
-    ]
-   },
-   "file": "token-ghast--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-ghast.webp"
-  },
-  {
    "source": "campaigns/collection-2026/hollow-choir/assets/runtime/vera-reed--figure.webp",
    "sha256": "36b67424f1a62af87b1b7a826abd6c9e520081b79e8a6bd336aee794b0f9d07d",
    "originalSha256": "511ad985991bf2623532c353ae189d0f8b45c0e1b4278fca1571548df2c18cf2",
@@ -1992,6 +1737,870 @@
      "counting-stair"
     ]
    }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-specter.webp",
+   "sha256": "e8ea95e5c36b243b2d69b20cf14fda42615ecdf4b74097c89dabc4fa3aca0305",
+   "originalSha256": "a14b70325d7a5b95b563ffa94b9d7bd9b6160532d09dc6a533065477cc047f40",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-specter.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A pale, translucent figure in old-fashioned travelling clothes, its face like steam rising from a cup, mouth open on a single long note, both hands reaching toward a small candle flame; drifting, mournful.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-1"
+    ],
+    "6-players": [
+     "first-supper-foe-1"
+    ],
+    "7-players": [
+     "first-supper-foe-1"
+    ],
+    "8-players": [
+     "first-supper-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-specter.webp",
+   "sha256": "e8ea95e5c36b243b2d69b20cf14fda42615ecdf4b74097c89dabc4fa3aca0305",
+   "originalSha256": "a14b70325d7a5b95b563ffa94b9d7bd9b6160532d09dc6a533065477cc047f40",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-specter.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A pale, translucent figure in old-fashioned travelling clothes, its face like steam rising from a cup, mouth open on a single long note, both hands reaching toward a small candle flame; drifting, mournful.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-1"
+    ],
+    "6-players": [
+     "first-supper-foe-1"
+    ],
+    "7-players": [
+     "first-supper-foe-1"
+    ],
+    "8-players": [
+     "first-supper-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "9a7f64ba182c84f10ede7345e689c4fc5f1502d084468a6cfcc926769451dd04",
+   "originalSha256": "2e110e28c31aa9d631928248316da29692f3434e23200181755e6fd2fa8907d5",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Голос из стены 2: Бледная фигура в дорожном плаще старого покроя, лицо как пар над чашкой. Поёт на одной ноте чужое имя и тянет руки к огню. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-2"
+    ],
+    "6-players": [
+     "first-supper-foe-2"
+    ],
+    "7-players": [
+     "first-supper-foe-2"
+    ],
+    "8-players": [
+     "first-supper-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "9a7f64ba182c84f10ede7345e689c4fc5f1502d084468a6cfcc926769451dd04",
+   "originalSha256": "2e110e28c31aa9d631928248316da29692f3434e23200181755e6fd2fa8907d5",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Голос из стены 2: Бледная фигура в дорожном плаще старого покроя, лицо как пар над чашкой. Поёт на одной ноте чужое имя и тянет руки к огню. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-2"
+    ],
+    "6-players": [
+     "first-supper-foe-2"
+    ],
+    "7-players": [
+     "first-supper-foe-2"
+    ],
+    "8-players": [
+     "first-supper-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "9a1f8b421525966b2f763d36cea42c35961de199e1c6a73f984065362b672d90",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 7. Голос из стены",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "first-supper-foe-3"
+    ],
+    "8-players": [
+     "first-supper-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "9a1f8b421525966b2f763d36cea42c35961de199e1c6a73f984065362b672d90",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 7. Голос из стены",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "7-players": [
+     "first-supper-foe-3"
+    ],
+    "8-players": [
+     "first-supper-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "5579974c72278c47b4a3ca99f2b9c6c29bed6cf6a385cf055702e130feafd80c",
+   "originalSha256": "908a234e8662df72119740ba5a68349d3fe27ca129210c151c512ee2307da8ea",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга с подносом 2: Ливрея без пуговиц, белые перчатки, вместо лица гладкая ткань. Пустой поднос держит перед собой, как щит. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-3"
+    ],
+    "6-players": [
+     "first-supper-foe-3"
+    ],
+    "7-players": [
+     "first-supper-foe-4"
+    ],
+    "8-players": [
+     "first-supper-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "5579974c72278c47b4a3ca99f2b9c6c29bed6cf6a385cf055702e130feafd80c",
+   "originalSha256": "908a234e8662df72119740ba5a68349d3fe27ca129210c151c512ee2307da8ea",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга с подносом 2: Ливрея без пуговиц, белые перчатки, вместо лица гладкая ткань. Пустой поднос держит перед собой, как щит. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "5-players": [
+     "first-supper-foe-3"
+    ],
+    "6-players": [
+     "first-supper-foe-3"
+    ],
+    "7-players": [
+     "first-supper-foe-4"
+    ],
+    "8-players": [
+     "first-supper-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "6c655a5cf92bd9a2265367088c43b2ad2d83e86b7a3ea52952d87f70dd75b675",
+   "originalSha256": "c08033e4f4f23aca82dffaf7343ca4c3b1d108ebb27fe456e267fe57f01c01a2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга с подносом 2: Ливрея без пуговиц, белые перчатки, вместо лица гладкая ткань. Пустой поднос держит перед собой, как щит. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "first-supper-foe-4"
+    ],
+    "7-players": [
+     "first-supper-foe-5"
+    ],
+    "8-players": [
+     "first-supper-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "6c655a5cf92bd9a2265367088c43b2ad2d83e86b7a3ea52952d87f70dd75b675",
+   "originalSha256": "c08033e4f4f23aca82dffaf7343ca4c3b1d108ebb27fe456e267fe57f01c01a2",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as first-supper-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга с подносом 2: Ливрея без пуговиц, белые перчатки, вместо лица гладкая ткань. Пустой поднос держит перед собой, как щит. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "6-players": [
+     "first-supper-foe-4"
+    ],
+    "7-players": [
+     "first-supper-foe-5"
+    ],
+    "8-players": [
+     "first-supper-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghoul.webp",
+   "sha256": "72af5fa58a69ade19576d87d6b1b0e29bb089eeec65f0c0263bb1c6607348d80",
+   "originalSha256": "7b7c4129006f28b07855109c3b1cfe3c26b94724a11e744cd6a1e80ab20701ed",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-ghoul.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A silent servant of the house in a buttonless livery and white gloves, where the face should be only smooth pale cloth; it holds an empty silver tray before it like a shield; upright, patient, uncanny.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-1"
+    ],
+    "6-players": [
+     "garden-glass-foe-1"
+    ],
+    "7-players": [
+     "garden-glass-foe-1"
+    ],
+    "8-players": [
+     "garden-glass-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghoul.webp",
+   "sha256": "72af5fa58a69ade19576d87d6b1b0e29bb089eeec65f0c0263bb1c6607348d80",
+   "originalSha256": "7b7c4129006f28b07855109c3b1cfe3c26b94724a11e744cd6a1e80ab20701ed",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-ghoul.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A silent servant of the house in a buttonless livery and white gloves, where the face should be only smooth pale cloth; it holds an empty silver tray before it like a shield; upright, patient, uncanny.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-1"
+    ],
+    "6-players": [
+     "garden-glass-foe-1"
+    ],
+    "7-players": [
+     "garden-glass-foe-1"
+    ],
+    "8-players": [
+     "garden-glass-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "abbed642a1d497743737df4704bc8b1473457e66d04ad4d409200fb334bb402c",
+   "originalSha256": "b8fbd54126e87bc27a4bd6e8d9c1fa79068ab0fd37e48d278d9cf33fe43cceee",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 2: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-2"
+    ],
+    "6-players": [
+     "garden-glass-foe-2"
+    ],
+    "7-players": [
+     "garden-glass-foe-2"
+    ],
+    "8-players": [
+     "garden-glass-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "abbed642a1d497743737df4704bc8b1473457e66d04ad4d409200fb334bb402c",
+   "originalSha256": "b8fbd54126e87bc27a4bd6e8d9c1fa79068ab0fd37e48d278d9cf33fe43cceee",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 2: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-2"
+    ],
+    "6-players": [
+     "garden-glass-foe-2"
+    ],
+    "7-players": [
+     "garden-glass-foe-2"
+    ],
+    "8-players": [
+     "garden-glass-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "f77aeacce3e3a6631b426f4a236738a53dbff4057291a9c67446abe9ac563a86",
+   "originalSha256": "6885afc9c659648d08a9d0532df2c7833fd9fc7cc98fff3ae1b0a6e25f37928a",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 3: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-3"
+    ],
+    "6-players": [
+     "garden-glass-foe-3"
+    ],
+    "7-players": [
+     "garden-glass-foe-3"
+    ],
+    "8-players": [
+     "garden-glass-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "f77aeacce3e3a6631b426f4a236738a53dbff4057291a9c67446abe9ac563a86",
+   "originalSha256": "6885afc9c659648d08a9d0532df2c7833fd9fc7cc98fff3ae1b0a6e25f37928a",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 3: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "5-players": [
+     "garden-glass-foe-3"
+    ],
+    "6-players": [
+     "garden-glass-foe-3"
+    ],
+    "7-players": [
+     "garden-glass-foe-3"
+    ],
+    "8-players": [
+     "garden-glass-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "a357d28c08d215491c104f0aa652eac31cf494f85bb78296d8d89c8d210cd2b5",
+   "originalSha256": "a2bdb84ba2010f4c09dedc406a60417408d1e0ee145b71a8d0b3e5f765fc2c05",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 4: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "garden-glass-foe-4"
+    ],
+    "8-players": [
+     "garden-glass-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "a357d28c08d215491c104f0aa652eac31cf494f85bb78296d8d89c8d210cd2b5",
+   "originalSha256": "a2bdb84ba2010f4c09dedc406a60417408d1e0ee145b71a8d0b3e5f765fc2c05",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as garden-glass-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Садовый слуга 4: Ливрея в земле и папоротниковой пыльце, без лица. В руке садовые ножницы, которыми он не режет, а держит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "7-players": [
+     "garden-glass-foe-4"
+    ],
+    "8-players": [
+     "garden-glass-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "18d06633e4c0bc39d600cd3056462b3cdc767ff70f3445daba5761120ef62626",
+   "originalSha256": "48021f1fe60f920c6429500d7c6f11765d5b6f612f40c8ca22b950205f454cfe",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 2: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-1"
+    ],
+    "6-players": [
+     "niche-guards-foe-1"
+    ],
+    "7-players": [
+     "niche-guards-foe-1"
+    ],
+    "8-players": [
+     "niche-guards-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "18d06633e4c0bc39d600cd3056462b3cdc767ff70f3445daba5761120ef62626",
+   "originalSha256": "48021f1fe60f920c6429500d7c6f11765d5b6f612f40c8ca22b950205f454cfe",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 2: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-1"
+    ],
+    "6-players": [
+     "niche-guards-foe-1"
+    ],
+    "7-players": [
+     "niche-guards-foe-1"
+    ],
+    "8-players": [
+     "niche-guards-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "3c853a00ba84c7e73f3744442f69c1c377a1f5416db56ef162530c631dc90d09",
+   "originalSha256": "5df1c24b10907115398f036f4f63829d7b06e6ba36d1c08be43a75ef6a4bf2fd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 3: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-2"
+    ],
+    "6-players": [
+     "niche-guards-foe-2"
+    ],
+    "7-players": [
+     "niche-guards-foe-2"
+    ],
+    "8-players": [
+     "niche-guards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "3c853a00ba84c7e73f3744442f69c1c377a1f5416db56ef162530c631dc90d09",
+   "originalSha256": "5df1c24b10907115398f036f4f63829d7b06e6ba36d1c08be43a75ef6a4bf2fd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 3: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-2"
+    ],
+    "6-players": [
+     "niche-guards-foe-2"
+    ],
+    "7-players": [
+     "niche-guards-foe-2"
+    ],
+    "8-players": [
+     "niche-guards-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "82478c7923d6ddb0882dd6b56f3b5355ce75095f740c87414e95f60b9f09bd65",
+   "originalSha256": "0f1183155759f96baf7dea051b314e04a01954a3094381d5856aa3305d85b123",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 4: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-3"
+    ],
+    "6-players": [
+     "niche-guards-foe-3"
+    ],
+    "7-players": [
+     "niche-guards-foe-3"
+    ],
+    "8-players": [
+     "niche-guards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "82478c7923d6ddb0882dd6b56f3b5355ce75095f740c87414e95f60b9f09bd65",
+   "originalSha256": "0f1183155759f96baf7dea051b314e04a01954a3094381d5856aa3305d85b123",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as niche-guards-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож ниши 4: Бледная фигура в платье или сюртуке столетней давности. Держит ладони над огарками ниш, как над огнём, и не сводит с них глаз. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "5-players": [
+     "niche-guards-foe-3"
+    ],
+    "6-players": [
+     "niche-guards-foe-3"
+    ],
+    "7-players": [
+     "niche-guards-foe-3"
+    ],
+    "8-players": [
+     "niche-guards-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "c2703e5eacf27429e0ecea8dc74995ee8cc895f170683b2fe6d995bab966dca4",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 8. Сторож ниши",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "niche-guards-foe-4"
+    ],
+    "8-players": [
+     "niche-guards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "c2703e5eacf27429e0ecea8dc74995ee8cc895f170683b2fe6d995bab966dca4",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 8. Сторож ниши",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "7-players": [
+     "niche-guards-foe-4"
+    ],
+    "8-players": [
+     "niche-guards-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "826172b377b5e3126085cecb62515bb8de9f6af662f889f55328679e81a6c158",
+   "originalSha256": "b851c3b6c422b5e89f221afa9aa53c0cdcd4fc0fa130ee711286181919b727dd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as six-strokes-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга порога 2: Ливрея без лица, белые перчатки по локоть. Ходит по ступеням бесшумно и считает их губами, которых нет. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "six-strokes-foe-1"
+    ],
+    "6-players": [
+     "six-strokes-foe-1"
+    ],
+    "7-players": [
+     "six-strokes-foe-1"
+    ],
+    "8-players": [
+     "six-strokes-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "826172b377b5e3126085cecb62515bb8de9f6af662f889f55328679e81a6c158",
+   "originalSha256": "b851c3b6c422b5e89f221afa9aa53c0cdcd4fc0fa130ee711286181919b727dd",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as six-strokes-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга порога 2: Ливрея без лица, белые перчатки по локоть. Ходит по ступеням бесшумно и считает их губами, которых нет. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "5-players": [
+     "six-strokes-foe-1"
+    ],
+    "6-players": [
+     "six-strokes-foe-1"
+    ],
+    "7-players": [
+     "six-strokes-foe-1"
+    ],
+    "8-players": [
+     "six-strokes-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "d4fbedbc722e6a640cdcd311ab004d54e11a32a70321187b4bc2c0f1a733bae0",
+   "originalSha256": "ff37755dc1e0763ba1754f04ffba0d367ecb1346216c7c576ca2c5ef48d89e8e",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as six-strokes-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга порога 3: Ливрея без лица, белые перчатки по локоть. Ходит по ступеням бесшумно и считает их губами, которых нет. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "six-strokes-foe-2"
+    ],
+    "6-players": [
+     "six-strokes-foe-2"
+    ],
+    "7-players": [
+     "six-strokes-foe-2"
+    ],
+    "8-players": [
+     "six-strokes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "d4fbedbc722e6a640cdcd311ab004d54e11a32a70321187b4bc2c0f1a733bae0",
+   "originalSha256": "ff37755dc1e0763ba1754f04ffba0d367ecb1346216c7c576ca2c5ef48d89e8e",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as six-strokes-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Слуга порога 3: Ливрея без лица, белые перчатки по локоть. Ходит по ступеням бесшумно и считает их губами, которых нет. This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "5-players": [
+     "six-strokes-foe-2"
+    ],
+    "6-players": [
+     "six-strokes-foe-2"
+    ],
+    "7-players": [
+     "six-strokes-foe-2"
+    ],
+    "8-players": [
+     "six-strokes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "338341f6f95c250a07a0ed3438b1c07bf66ac515828d21c01136d13069eb1b50",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 9. Слуга порога",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "six-strokes-foe-3"
+    ],
+    "8-players": [
+     "six-strokes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "338341f6f95c250a07a0ed3438b1c07bf66ac515828d21c01136d13069eb1b50",
+   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
+   "generated": "2026-12-12",
+   "prompt": "Sheet pass-1, cell 9. Слуга порога",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "7-players": [
+     "six-strokes-foe-3"
+    ],
+    "8-players": [
+     "six-strokes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghast.webp",
+   "sha256": "0f6f9661ca1d2a39129729cb6b8a230a54a44e2c5c544a6d8e79246bb61cce47",
+   "originalSha256": "c381298bd1f5ef033dca9be2dbac4695d0e6172deefc72dbcd7836a4daf719ba",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-ghast.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A tall, gaunt gatekeeper with ash-grey skin and unnaturally long arms, dressed in the rags of a once-fine frock coat, an ageless face; one hand rests on the leaf of a low gate while the other sweeps through the air as if blowing out candles; courteous, terrible.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "six-strokes-boss"
+    ],
+    "6-players": [
+     "six-strokes-boss"
+    ],
+    "7-players": [
+     "six-strokes-boss"
+    ],
+    "8-players": [
+     "six-strokes-boss"
+    ]
+   },
+   "file": "encounter-actor-17.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/hollow-choir/assets/runtime/token-ghast.webp",
+   "sha256": "0f6f9661ca1d2a39129729cb6b8a230a54a44e2c5c544a6d8e79246bb61cce47",
+   "originalSha256": "c381298bd1f5ef033dca9be2dbac4695d0e6172deefc72dbcd7836a4daf719ba",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-ghast.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A tall, gaunt gatekeeper with ash-grey skin and unnaturally long arms, dressed in the rags of a once-fine frock coat, an ageless face; one hand rests on the leaf of a low gate while the other sweeps through the air as if blowing out candles; courteous, terrible.\n\nMatch one consistent house style: original premium illustrated gothic psychological horror for adult players, painterly oil and gouache with soft glazed shadows, confident ink lines and crisp readable silhouettes; an old stone manor above a long-dry fortress moat in a damp autumn principality of coach roads and quiet household magic, its dampness felt only in wet wool, cold stone and mist; narrow stairs and worn steps, long corridors of doors, brass grilles and humming pipes that seem to carry many distant voices at once; warm candlelight as the only safe light, small flames holding back deep, patient shadow; palette of candle amber and honey gold, smoke umber and soot black, faded wallpaper green and dusty rose, cold stone grey, tarnished brass and a pale ash blue in the dark; dread through presence, absence and empty space rather than violence; every person shown is clearly an adult over 21. Papers, plaques, books and tags carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no exposed anatomy, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "six-strokes-boss"
+    ],
+    "6-players": [
+     "six-strokes-boss"
+    ],
+    "7-players": [
+     "six-strokes-boss"
+    ],
+    "8-players": [
+     "six-strokes-boss"
+    ]
+   },
+   "file": "encounter-actor-17--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp"
   },
   {
    "file": "world-map.webp",

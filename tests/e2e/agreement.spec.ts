@@ -102,8 +102,9 @@ test('the DM writes the agreement; a player reads it, agrees, and asks for a pau
   await expect(guide.getByRole('button', { name: 'For the DM', exact: true })).toHaveCount(0);
   await guide.getByRole('button', { name: 'Our table', exact: true }).click();
   await expect(guide).toContainText('Spooky: shivers and mysteries, nothing cruel');
-  await expect(guide).toContainText('Only the DM will see either of these.');
-  await guide.getByRole('button', { name: 'Ask for a pause', exact: true }).click();
+  const pause = guide.getByRole('button', { name: 'Ask for a pause', exact: true });
+  await expect(pause).toHaveAccessibleDescription('Only the DM will see your request for a pause.');
+  await pause.click();
   await expect(guide.getByRole('status')).toHaveText(
     'Only the DM was told that you would like a pause.',
   );
@@ -113,17 +114,15 @@ test('the DM writes the agreement; a player reads it, agrees, and asks for a pau
   const asked = dm.locator('.pause-card');
   await expect(asked).toHaveCount(1, WAIT);
   await expect(asked).toContainText('asks for a pause. Only you see this.');
-  await openSheet(dm, 'Chat');
-  await expect(dm.locator('#sheet-chat')).not.toContainText('pause');
+  await expect(dm.locator('#dock-chat, #sheet-chat')).toHaveCount(0);
   await asked.getByRole('button', { name: 'Not now', exact: true }).click();
   await expect(guide.getByRole('status')).toHaveText(
     'The DM has seen that you asked for a pause. You can ask again in a minute.',
     WAIT,
   );
-  // "Tell the DM privately" opens the chat with the DM chosen.
-  await guide.getByRole('button', { name: 'Tell the DM privately', exact: true }).click();
+  await expect(guide.getByRole('button', { name: 'Tell the DM privately' })).toHaveCount(0);
+  await guide.getByRole('button', { name: 'Start playing', exact: true }).click();
   await expect(guide).toBeHidden();
-  await expect(player.locator('#sheet-chat').getByLabel('To', { exact: true })).toHaveValue('dm');
 
   // The guide's pages for the DM are the DM's alone.
   await dm.getByRole('button', { name: 'How to play' }).first().click();
@@ -134,6 +133,10 @@ test('the DM writes the agreement; a player reads it, agrees, and asks for a pau
   );
   await expect(dmGuide).toContainText('Before the evening');
   await expectAccessible(dm, 'the DM’s guide');
+  await dmGuide.getByRole('button', { name: 'Next', exact: true }).click();
+  await expect(dmGuide).toContainText('Read the agreement aloud from Session.');
+  await dmGuide.getByRole('button', { name: 'Next', exact: true }).click();
+  await expect(dmGuide).toContainText('open “Previously…” in Session');
   await dmGuide.getByRole('button', { name: 'For players', exact: true }).click();
   await expect(dmGuide).toContainText('Your screens');
 

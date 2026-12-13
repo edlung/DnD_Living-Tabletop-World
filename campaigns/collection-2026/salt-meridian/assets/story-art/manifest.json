@@ -1,0 +1,435 @@
+{
+  "title": "Соляной Меридиан",
+  "sheets": {
+    "story-salt-meridian-1": {
+      "originalSha256": "42c3e88a3cf1931b26201e7635f96acd043f6a538e6a0c8ca7fcb61a2abfb160",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Соляной Меридиан. Китовая Дуга — фэнтезийный архипелаг парусных судов, двух лун и ремесленной магии. Соляным Меридианом моряки называют условную линию у внешнего рейда: за ней кончается внутренний патрульный… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Порт Узел · Полная вода стоит у самых свай Порта Узел, и сходня между Складнем и Полной Чашей почти не… | Свинец на швартовах | Сухой рукав | Рассветный дозор\nRow 2, from left to right: Wide view. Двойные Зубцы · Утро приходит без горизонта. Туман лежит на воде так плотно, что флаг на мачте Складня висит мокрой… | Колодец в тумане | Кошачий лаз | Огни над Зубцами\nRow 3, from left to right: Wide view. Плавучий Ряд · Четвёртый день Рыбного месяца. Полная Чаша с заделанной течью ждёт в Солёном Горле, а Складень идёт… | Один флаг | Караул на понтоне | Отлив уводит баржу\nRow 4, from left to right: Wide view. Остров Чаша · Шестой день Рыбного месяца, утро. Задняя бухта Чаши открыта только на полной воде, и Складень… | Белая черта | Ласка на грунте | Абордаж Ласки\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-salt-meridian-5": {
+      "originalSha256": "092b4829a0e0c732875143b9a97d5081029b9d8b5d06364ea649ea19ee0a3c1d",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Соляной Меридиан. Китовая Дуга — фэнтезийный архипелаг парусных судов, двух лун и ремесленной магии. Соляным Меридианом моряки называют условную линию у внешнего рейда: за ней кончается внутренний патрульный… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Промерное судно «Сверка» · Утро седьмого дня. Под килем Складня ещё глубоко, а впереди, на широкой каменной террасе, которую… | Сверка на террасе | Сто Вымпелов у борта | Журнал\nRow 2, from left to right: Wide view. Скамья Прилива · Девятый день. Скамья Прилива — высокая коса посреди внутреннего моря: три навеса из выцветшей… | Три ступени | Третья ступень | Боковой вход\nRow 3, from left to right: Wide view. Солёное Горло · Одиннадцатый день Рыбного месяца. Солёное Горло залито до самых скал: пять судов каравана стоят… | Ольгер в Горле | Камень на малой | Туман на Сборной воде\nRow 4, from left to right: Wide view. Три Устья · Двенадцатый день Рыбного месяца, сумерки. Старшая и Младшая луны встают над Устьями почти рядом —… | Последние огни | Цепной Камень | Коридор\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "sealed-in-knot",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "1085fd1896ca17292503cb00c25edad270b0463d84fe3e8cb2ff1c85c5386527",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "sealed-in-knot",
+      "page": "sealed-in-knot-scene-1",
+      "file": "01-01.webp",
+      "sha256": "e69938c573f8cac906750d51ff29170ed0696f86f098a4a5f89f3739b9e02bcb",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "sealed-in-knot",
+      "page": "sealed-in-knot-scene-2",
+      "file": "01-02.webp",
+      "sha256": "20a0323a8b2504c677a28053606e8da5791023cabcb95b41903e479fb74a3ecf",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "sealed-in-knot",
+      "page": "sealed-in-knot-scene-3",
+      "file": "01-03.webp",
+      "sha256": "6bee3d6e172e8d3480eb2222d88a38de66a06ab439997ebc18e1521c050bab55",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "reef-shadow",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "57a1cd25adc435ab179775a1dcfce51a6a8da259853c93fea856faeb5ddd8b30",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "reef-shadow",
+      "page": "reef-shadow-scene-1",
+      "file": "02-01.webp",
+      "sha256": "d03f79ee8866a55ffaa86de59c23a2ee1e613bb35dad8ba9aa2bf6d806327a22",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "reef-shadow",
+      "page": "reef-shadow-scene-2",
+      "file": "02-02.webp",
+      "sha256": "c260fba398fb1de9c9ed9abb428d2b47ca805ea4515a5beb35b2d804c3e61089",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "reef-shadow",
+      "page": "reef-shadow-scene-3",
+      "file": "02-03.webp",
+      "sha256": "7fc504521f32f91d4955155a9b078499aa2d52fb6e33767ed7094daff4475691",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "row-water",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "24e1681c618b2768012440c081576fe4617cdfdb65e00f863581a26745c85abe",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "row-water",
+      "page": "row-water-scene-1",
+      "file": "03-01.webp",
+      "sha256": "ff9536d90dfcfea74b991ade6cc427c0aad232f53577e705ca6184a6cb582014",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "row-water",
+      "page": "row-water-scene-2",
+      "file": "03-02.webp",
+      "sha256": "c8f3a40438a21c5854568e621f3efd2d53b36e296d32785f63d2c15b7e6a8960",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "row-water",
+      "page": "row-water-scene-3",
+      "file": "03-03.webp",
+      "sha256": "7804d927cccdd1d5bf7366660639b70ab5948d199e030ba9e18df184017628f0",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "bowl-boarding",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "483b7b85f492ab5205deab7c1c86e1dc0584a1337166b44d97101d5cb34ba88c",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "bowl-boarding",
+      "page": "bowl-boarding-scene-1",
+      "file": "04-01.webp",
+      "sha256": "fb4bff84e64562412fa33b1850365a5ed6f7cae06a0548695ec881088c5a3c39",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "bowl-boarding",
+      "page": "bowl-boarding-scene-2",
+      "file": "04-02.webp",
+      "sha256": "d2b4332b87c7312421cd677b08fbbf33e88adad3a550ef3106fb903551e78ae4",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "bowl-boarding",
+      "page": "bowl-boarding-scene-3",
+      "file": "04-03.webp",
+      "sha256": "2af801c3f0af20603f5ef5e5fca17b3ae983db282283417dc3312440b1c537c7",
+      "sheet": "story-salt-meridian-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "flagship-boards",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "dd26c13782116c6f7f12fb5990d396d8dc23f721439c2d66a6febbb9e8d5a9e6",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flagship-boards",
+      "page": "flagship-boards-scene-1",
+      "file": "05-01.webp",
+      "sha256": "f41a0abecd7bfb12299a4660139344e9c61b7523ad26406088e2413ba0f08172",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flagship-boards",
+      "page": "flagship-boards-scene-2",
+      "file": "05-02.webp",
+      "sha256": "9d28a1f4256026daf30a73702c97089324fcd4f6d1bb44f1357bbf6df5f9dcb1",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "flagship-boards",
+      "page": "flagship-boards-scene-3",
+      "file": "05-03.webp",
+      "sha256": "8cbacbcf14e2ea2ad0787dedae39425e03707cc16529f03b29685167fdf59d1b",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 1158,
+        "top": 7,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "truce-bench",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "b561286d15ba146b46c467fcc7dac9911bfa2aaf1be5808facfa7a6f67d87fe9",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "truce-bench",
+      "page": "truce-bench-scene-1",
+      "file": "06-01.webp",
+      "sha256": "0cf262ab10c8f8f5c95d1e738e2f685167de61a069cf843d24c0756400d63b8f",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "truce-bench",
+      "page": "truce-bench-scene-2",
+      "file": "06-02.webp",
+      "sha256": "2d5460a31761425db8ed3396ab9fbd4b28bc25f397c3adb8568d64ca35644abb",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "truce-bench",
+      "page": "truce-bench-scene-3",
+      "file": "06-03.webp",
+      "sha256": "d8e53d6c230a1333940241b3e224abeaf8f4870086a7b67023fb72967fb70d93",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 1158,
+        "top": 263,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "throat-lights",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "b81e3802f944d6c7b1414a342d83f7f6a869e1b92ad1bc8e1c6af6b9f0f2528e",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "throat-lights",
+      "page": "throat-lights-scene-1",
+      "file": "07-01.webp",
+      "sha256": "f90a6c31be7582d300460cec342dce245c7099e3370600edd83c7616d295a8a0",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "throat-lights",
+      "page": "throat-lights-scene-2",
+      "file": "07-02.webp",
+      "sha256": "5e74261c94ade333077576928855a6bec015c1d17d7d1b8e6ee5b5d379019dc7",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "throat-lights",
+      "page": "throat-lights-scene-3",
+      "file": "07-03.webp",
+      "sha256": "eab8f386ce681dad381e6565086eb313dbe2fba88327860c06075fbf8be24577",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 1158,
+        "top": 519,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "three-mouths-run",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "ecccb0262133f6588afc3dbddb2980bf278dc46e9ba1c94ed00aad77e44d39e8",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "three-mouths-run",
+      "page": "three-mouths-run-scene-1",
+      "file": "08-01.webp",
+      "sha256": "84a9d9af698b99b8b12dccc5224216e766f68846d19abd8b2625b1758c99cd98",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "three-mouths-run",
+      "page": "three-mouths-run-scene-2",
+      "file": "08-02.webp",
+      "sha256": "de5d3f8d9ff536fa48c0d20e2562c7c637566b6d973b6e166e08ae8ad25467c3",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 369,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "three-mouths-run",
+      "page": "three-mouths-run-scene-3",
+      "file": "08-03.webp",
+      "sha256": "d33ef5c853e8c75a19aba7b459e72cba69f1fe73038107259cc241160e7ca775",
+      "sheet": "story-salt-meridian-5",
+      "rect": {
+        "left": 1158,
+        "top": 774,
+        "width": 371,
+        "height": 243
+      }
+    }
+  ]
+}

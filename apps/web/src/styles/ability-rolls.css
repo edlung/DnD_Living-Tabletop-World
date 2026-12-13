@@ -1,0 +1,218 @@
+.ability-workbench {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 38rem);
+  min-width: 0;
+}
+.ability-method {
+  width: min(100%, 38rem);
+}
+.ability-method summary,
+.ability-history summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  font-weight: 600;
+}
+.ability-method summary .glyph:last-child {
+  margin-inline-start: auto;
+}
+.ability-method[open] summary .glyph:last-child {
+  transform: rotate(180deg);
+}
+.ability-method[open] .builder-inline {
+  margin-top: 8px;
+}
+.ability-roll-card {
+  display: grid;
+  min-width: 0;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff1d2;
+  background: #192c30;
+  border: 1px solid #aa8c55;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px #141e2429;
+}
+.ability-roll-card header,
+.ability-allocation-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 10px 16px;
+}
+.ability-roll-card header {
+  gap: 6px 8px;
+  padding-inline: 12px;
+  background: #14292b;
+  border-bottom: 1px solid #87724d;
+}
+.ability-workbench h4 {
+  font: 700 1.15rem/1.2 var(--font-display, Georgia, serif);
+  margin: 0;
+}
+.ability-roll-card header h4 {
+  color: #fff1d2;
+}
+.ability-bank {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ability-bank li {
+  display: grid;
+  place-items: center;
+  width: max(20px, 1.34rem);
+  height: max(24px, 1.55rem);
+  border: 1px solid #a68d5e;
+  border-radius: 3px;
+  background: #30504c;
+  color: #ffe3ab;
+  font-size: 0.86rem;
+  line-height: 1;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.ability-bank li[data-empty] {
+  border-style: dotted;
+  background: transparent;
+  color: #bda97f;
+}
+.ability-tray {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(128px, 22dvh, 212px);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse, #1f44454a, #071921ab),
+    var(--desk, linear-gradient(145deg, #214647, #172d30)) center / cover;
+  box-shadow: inset 0 0 20px #07151a99;
+}
+.ability-tray canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+.ability-tray canvas.is-visible {
+  opacity: 1;
+}
+.ability-tray-inscription {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  color: #f5dfaf;
+  text-shadow: 0 1px 4px #071418;
+}
+.ability-tray-inscription .glyph {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+.ability-drop-mark {
+  position: absolute;
+  transform: translate(18%, -126%);
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #64332e;
+  border: 1px solid #ffdbbe;
+  color: #fff7e6;
+  font: bold 16px/1 system-ui;
+}
+.ability-still-dice,
+.ability-equation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.ability-still-dice span,
+.ability-equation :is(span, del) {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid #c7ac78;
+  border-radius: 5px;
+  background: #214a46;
+  color: #fff0ce;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.ability-equation del,
+.ability-still-dice .is-discarded {
+  text-decoration: line-through 2px;
+  background: #493833;
+  border-style: dashed;
+  color: #f4cbb8;
+}
+.ability-equation strong {
+  font-size: 1.55rem;
+  line-height: 1;
+  color: #ffda91;
+}
+.ability-readout {
+  padding: 12px 16px;
+  border-top: 1px solid #88734d;
+  text-align: center;
+}
+.ability-result {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+.ability-workbench .ability-primary {
+  min-height: 48px;
+  padding: 8px 16px;
+  justify-content: center;
+  background-color: #24544f;
+  color: #fff5d9;
+  border: 1px solid #9d8050;
+  font-weight: 700;
+}
+.ability-workbench .ability-primary:enabled:hover {
+  background-color: #33665e;
+}
+.ability-allocation-head {
+  padding: 0 0 10px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.ability-allocation-head span {
+  color: var(--text-muted);
+}
+.ability-hint {
+  margin: 0;
+}
+.ability-assignments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.8rem), 1fr));
+  gap: 12px;
+}
+.ability-history ol {
+  padding-inline-start: 2rem;
+}
+.ability-history li {
+  padding-block: 8px;
+  border-bottom: 1px solid var(--line);
+}
+.ability-history .ability-result {
+  justify-items: start;
+}
+.ability-history .ability-equation strong {
+  color: var(--text);
+}

@@ -2,7 +2,9 @@ import { z } from 'zod';
 
 import { entityIdSchema } from '../kernel/identifiers.ts';
 import type { EntityRef } from '../knowledge/views.ts';
+import type { PlaySpotlight } from './spotlight.ts';
 import type { Language } from '../language/language.ts';
+import { creationCastSchema, type CreationCast, type CreationShow } from './creation.ts';
 
 /**
  * The table display and the table's join link (docs/adr/0042-table-display.md, Stage 610). A
@@ -79,20 +81,23 @@ export interface DisplayListResponse {
 /** The words a story cast holds at most: a few lines read aloud, not a page. */
 export const STORY_CAST_CHARS = 600;
 
-// A choice for this live scene or battlefield. Older casts keep their original result plate.
+/** Historic casts are still readable in saved campaigns. New table screens only take a place or a fight. */
 const playerDice3d = z.literal(true).optional();
+const sceneCast = z
+  .object({ kind: z.literal('scene'), locationId: entityIdSchema.nullable(), playerDice3d })
+  .strict();
+const battleCast = z
+  .object({
+    kind: z.literal('battlefield'),
+    zoom: z.number().min(0.5).max(2.5).default(1),
+    focus: entityIdSchema.nullable().default(null),
+    playerDice3d,
+  })
+  .strict();
+export const tableCastSchema = z.discriminatedUnion('kind', [sceneCast, battleCast]);
 export const castSchema = z.discriminatedUnion('kind', [
-  z
-    .object({ kind: z.literal('scene'), locationId: entityIdSchema.nullable(), playerDice3d })
-    .strict(),
-  z
-    .object({
-      kind: z.literal('battlefield'),
-      zoom: z.number().min(0.5).max(2.5).default(1),
-      focus: entityIdSchema.nullable().default(null),
-      playerDice3d,
-    })
-    .strict(),
+  sceneCast.extend({ creation: creationCastSchema.optional() }),
+  battleCast,
   z.object({ kind: z.literal('dice') }).strict(),
   z
     .object({
@@ -131,6 +136,13 @@ export const DEFAULT_CAST: Cast = { kind: 'scene', locationId: null };
 export interface CastResponse {
   readonly cast: Cast;
   readonly revision: number;
+  /** Only the selected seated player gets the publisher flag. Only the DM and paired TV get a show. */
+  readonly publishingCreation?: CreationCast['mode'];
+  readonly creationShow?: CreationShow;
+  /** The control on the DM’s desk and the short public projection on a paired display. */
+  readonly playSeatId?: string;
+  readonly publishingPlay?: true;
+  readonly playShow?: PlaySpotlight;
   /** A scene cast's place: its own, or where the party is; null for any other cast. */
   readonly place?: string | null;
   /**

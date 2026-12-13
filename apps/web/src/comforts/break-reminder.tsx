@@ -1,11 +1,11 @@
-import type { Cast, CastResponse, DisplayListResponse, LobbyResponse } from '@ltw/contracts';
+import type { LobbyResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { BREAK_AFTER, changeDiceSettings, useDiceSettings } from '../dice/settings.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import {
   advance,
   askLater,
@@ -19,7 +19,6 @@ import {
   type BreakState,
 } from './break-timer.ts';
 
-const SCENE: Cast = { kind: 'scene', locationId: null };
 const wait = () => AbortSignal.timeout(20_000);
 /** How long the card's last word stays once the card has gone. */
 const SAID_MS = 8_000;
@@ -57,7 +56,6 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
   const table = lobby.resource.status === 'ready' ? lobby.resource.value : null;
   const sessionId = table?.session?.sessionId ?? null;
   const paused = table?.paused ?? false;
-  const online = table?.mode === 'online';
   const known = table !== null;
   // The card's last word, said where the card was: it stays a moment and takes the focus the
   // card's button held.
@@ -73,21 +71,7 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
       window.clearTimeout(timer);
     };
   }, [said]);
-  const breakTitle = t('Break');
-  /** The screens go back to what they showed, if they still say "Break". */
-  const showAgain = useCallback(
-    async (resume: Cast | null) => {
-      if (resume === null) return;
-      const now = await api
-        .get<CastResponse>('display/cast', wait(), false)
-        .then((read) => read.cast)
-        .catch(() => null);
-      // Whatever the DM has cast since stays.
-      if (now?.kind !== 'title' || now.title !== breakTitle) return;
-      await api.post('display/cast', { cast: resume }, wait()).catch(() => undefined);
-    },
-    [api, breakTitle],
-  );
+
   const back = t('The game is on again.');
   // A break just kept still waits for its pause to be read back. That pause may have been read
   // already, while the screens were being told: look again at once, or a resume from the Session
@@ -101,7 +85,6 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
       keep(next);
       // Resumed from the Session sheet: the break is over all the same.
       if (before?.onBreak === true && next?.onBreak === false) {
-        void showAgain(before.resume);
         setSaid(back);
       }
     };
@@ -110,7 +93,7 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
     return () => {
       window.clearInterval(timer);
     };
-  }, [known, sessionId, paused, awaiting, keep, showAgain, back]);
+  }, [known, sessionId, paused, awaiting, keep, back]);
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
   const card = useRef<HTMLElement>(null);
@@ -160,11 +143,11 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
           onClick={() => {
             change(async () => {
               await api.post('lobby', { paused: false }, wait(), true);
-              await showAgain(state.resume);
               return breakOver(state, Date.now());
             }, back);
           }}
         >
+          <PlayerActionGlyph name="chevron-left" />
           {t('Back to the game')}
         </button>
         {failed && <Failed />}
@@ -194,46 +177,12 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
           disabled={busy}
           onClick={() => {
             change(async () => {
-              // What the screens show now comes back after the break.
-              const shown = await api
-                .get<CastResponse>('display/cast', wait(), false)
-                .then((read) => read.cast)
-                .catch(() => null);
               await api.post('lobby', { paused: true }, wait(), true);
-              // The pause is the break; the screens are told where there are any to tell.
-              const told = await api
-                .post(
-                  'display/cast',
-                  {
-                    cast: {
-                      kind: 'title',
-                      title: breakTitle,
-                      subtitle: t('We will be back at the table soon.'),
-                    },
-                  },
-                  wait(),
-                )
-                .then(
-                  () => true,
-                  () => false,
-                );
-              // A screen says so only where one is there: a paired TV, or every screen online.
-              const paired =
-                told &&
-                !online &&
-                (await api
-                  .get<DisplayListResponse>('displays', wait(), false)
-                  .then((read) => read.displays.length > 0)
-                  .catch(() => false));
-              const before = shown === null || shown.kind === 'title' ? SCENE : shown;
-              return breakBegun(
-                state,
-                { shown: told && (online || paired), resume: told ? before : null },
-                Date.now(),
-              );
+              return breakBegun(state, { shown: false, resume: null }, Date.now());
             });
           }}
         >
+          <PlayerActionGlyph name="time" />
           {t('Take a break')}
         </button>
         <button
@@ -244,6 +193,7 @@ export function BreakReminder({ api }: { readonly api: WorldApi }) {
             setSaid(t('I’ll ask again in 15 minutes.'));
           }}
         >
+          <PlayerActionGlyph name="time" />
           {t('Ask again in 15 minutes')}
         </button>
       </div>
@@ -290,9 +240,7 @@ export function BreakChoice({ id }: { readonly id: string }) {
         ))}
       </select>
       <p id={`${id}-how`} className="muted">
-        {t(
-          'When the time comes, a quiet card on this screen asks. If you take the break, the game is paused and the table’s screens show “Break”. Only this device remembers the choice.',
-        )}
+        {t('When the time comes, you can pause the game or keep playing.')}
       </p>
     </div>
   );

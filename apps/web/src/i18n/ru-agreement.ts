@@ -75,6 +75,7 @@ registerRussian({
     'Вы ещё не написали договор стола: он в «Сессии».',
   'The DM has not written the table’s agreement yet.': 'Мастер ещё не написал договор стола.',
   'Ask for a pause': 'Попросить паузу',
+  'Only the DM will see your request for a pause.': 'Вашу просьбу о паузе увидит только мастер.',
   'Tell the DM privately': 'Написать только мастеру',
   'Only the DM will see either of these.': 'И то и другое увидит только мастер.',
   'Pause asked': 'Просьба отправлена',
@@ -105,15 +106,15 @@ registerRussian({
   'The first meeting': 'Первая встреча',
   'Pair the TV in Table screen: the TV shows a code, you type it.':
     'Подключите телевизор в «Экране стола»: на телевизоре код, вы его вводите.',
-  'Show the agreement on the table’s screens and read it aloud. Everyone says “Understood” on their own screen; for a child without one, press “Said it aloud” in Session.':
-    'Покажите договор на экранах стола и прочитайте вслух. Каждый нажимает «Понятно» на своём экране; за ребёнка без экрана нажмите «Сказано вслух» в «Сессии».',
+  'Read the agreement aloud from Session. Players press “Understood” on their phones. For a player who answers aloud, press “Said it aloud”.':
+    'Прочитайте договор вслух из «Сессии». Игроки нажимают «Понятно» на своих телефонах. Если игрок ответил устно, нажмите «Сказано вслух».',
   'Let everyone open “How to play” once: a few short pages.':
     'Пусть каждый один раз откроет «Как играть»: несколько коротких страниц.',
   'Opening the evening': 'Начало вечера',
-  'In Session, choose where you play — at the table or online — and start the session.':
-    'В «Сессии» выберите, где играете — за столом или онлайн, — и начните сессию.',
-  'From the second evening, open with “Previously…”: the table’s screens show last time’s chapter, and you read it aloud.':
-    'Со второго вечера начинайте с «В прошлый раз…»: на экранах стола глава прошлой встречи, вы читаете её вслух.',
+  'Give the session a title and press “Start the session” in Session.':
+    'В «Сессии» введите название и нажмите «Начать сессию».',
+  'From the second evening, open “Previously…” in Session to read the last chapter aloud.':
+    'Со второго вечера откройте «В прошлый раз…» в «Сессии» и прочитайте прошлую главу вслух.',
   'During the game': 'Во время игры',
   'Players act from their phones and the world answers by the rules. What the rules do not decide is yours: ask for a check in Party, start a fight in Encounter.':
     'Игроки действуют с телефонов, мир отвечает по правилам. Что правила не решают — решаете вы: попросите проверку в «Отряде», начните бой в «Схватке».',
@@ -122,10 +123,10 @@ registerRussian({
   'A step went wrong? History shows what happened and undoes what the world allows.':
     'Что-то пошло не так? «История» покажет, что произошло, и отменит то, что мир позволяет отменить.',
   'The table’s screen': 'Экран стола',
-  'The TV shows only what the whole party knows: a scene, the battlefield, a picture, the Chronicle. Your secrets never go there.':
-    'Телевизор показывает только то, что знает весь отряд: сцену, поле боя, картинку, Хронику. Ваши секреты туда не попадают.',
-  'You choose what it shows in Table screen; online, every player sees the same.':
-    'Что показывать, вы выбираете в «Экране стола»; онлайн то же видит каждый игрок.',
+  'In Table screen, choose an illustrated location the party knows. The television shows the battlefield when the party fights.':
+    'В «Экране стола» выберите иллюстрацию знакомого отряду места. Когда отряд вступает в бой, на телевизоре появляется поле.',
+  'Public rolls appear over the scene or battlefield. Private rolls stay on the personal screens of the people who can see them.':
+    'Общие броски появляются поверх сцены или поля боя. Личные броски видны на устройствах тех, кому они предназначены.',
   'Closing the evening': 'Конец вечера',
   'End the session and keep “Write a chapter” ticked: the evening becomes a page of the Chronicle and next time’s “Previously…”.':
     'Завершите сессию и оставьте галочку «Написать главу»: вечер станет страницей Хроники и «В прошлый раз…» для следующей встречи.',

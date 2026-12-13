@@ -66,7 +66,12 @@ export interface ProviderPayload {
   readonly prompt: string;
   readonly output: StructuredOutputSpec;
   readonly task:
-    IntentTask | DialogueTask | RelevanceTask | ChronicleTask | CampaignPreparationTask;
+    | IntentTask
+    | DialogueTask
+    | RelevanceTask
+    | ChronicleTask
+    | CampaignPreparationTask
+    | { readonly kind: 'hero-manuscript'; readonly repair?: undefined };
 }
 
 /**

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import { COINAGES, coinsFor, splitWorth, type InventoryItem } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -97,6 +98,7 @@ export function ShareCoins({
           onShare(among);
         }}
       >
+        <PlayerActionGlyph name="give" />
         {t('Share them out')}
       </button>
     </details>

@@ -1,6 +1,6 @@
 import { HIDDEN_TURN, type EncounterView, type PlayerAssetView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useEffect, useRef, useState } from 'react';
+import { useContext, useEffect, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useBoardView } from '../combat/board/board-view.ts';
@@ -12,6 +12,9 @@ import { askedWindowOf, ReactionPrompt } from '../combat/reaction-prompt.tsx';
 import { ReadiedCard } from '../combat/readied-card.tsx';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { Glyph } from '../visual/glyph.tsx';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
+import { FieldFocus } from './field-focus.tsx';
+import type { Shell } from '../shell/use-shell.ts';
 import { FIGHT_QUIET_ID } from './fight-quiet.ts';
 
 /**
@@ -30,7 +33,9 @@ export function CombatStage({
   encounter,
   revision,
   battlefield,
-  playerField,
+  fieldName,
+  home,
+  openSheet,
   onView,
   actorId,
   canAct,
@@ -46,7 +51,9 @@ export function CombatStage({
   /** The screen's action count: the battlefield starts afresh after each own action. */
   readonly revision: number;
   readonly battlefield: boolean;
-  readonly playerField?: string | undefined;
+  readonly fieldName: string;
+  readonly home: 'book' | 'player-book' | null;
+  readonly openSheet: Shell['openSheet'];
   readonly onView: (view: 'scene' | 'battlefield') => void;
   readonly actorId: string | null;
   readonly canAct: boolean;
@@ -63,7 +70,9 @@ export function CombatStage({
 }) {
   const t = useT();
   const [panels, setPanels] = useState(false);
-  const wide = playerField !== undefined && !panels;
+  const panelsLabel = t(panels ? 'Expand the map' : 'Battle panels');
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
+  const wide = lighthouse && !panels;
   const view = useBoardView(wide ? 'flat' : undefined, wide);
   // The DM's brush outlasts the battlefield's fresh start after each stroke (ADR 0057 §2).
   const hand = useBrush();
@@ -120,24 +129,29 @@ export function CombatStage({
   );
   return (
     <>
-      {playerField !== undefined && battlefield ? (
+      {lighthouse && battlefield ? (
         <div className="field-switch-tools" data-panels={panels ? 'open' : 'closed'}>
           {switcher}
-          {!panels && <strong className="field-place">{playerField}</strong>}
+          {!panels && <strong className="field-place">{fieldName}</strong>}
           <button
             type="button"
             className="field-panels"
+            aria-label={panelsLabel}
+            title={panelsLabel}
             aria-expanded={panels}
             onClick={() => {
               setPanels(!panels);
             }}
           >
             <Glyph name="settings" />
-            {t(panels ? 'Expand the map' : 'Battle panels')}
+            <span className="field-panels-label">{panelsLabel}</span>
           </button>
         </div>
       ) : (
         switcher
+      )}
+      {wide && battlefield && (
+        <FieldFocus home={home} openSheet={openSheet} canDirect={api.perspective === 'DM'} />
       )}
       {/* A player's quiet row in a fight — "What can I do?" and the way to a pause — is put here
           (session/lobby-banner.tsx): in the fight's own layout, clear of the turn order. */}
@@ -164,7 +178,7 @@ export function CombatStage({
           actorId={actorId}
           canAct={canAct}
           locked={locked}
-          modal={playerField !== undefined}
+          modal={home === 'player-book'}
           blocked={blocked}
           onRun={onRun}
         />

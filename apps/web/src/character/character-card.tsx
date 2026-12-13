@@ -48,6 +48,7 @@ function Vital({
  * proficiency. Every number is the server's (sheet or `derived`).
  */
 export function CharacterCard({
+  personal,
   titleId,
   name,
   kind,
@@ -55,6 +56,7 @@ export function CharacterCard({
   sheet,
   derived,
 }: {
+  readonly personal?: string | null;
   readonly titleId: string;
   readonly name: string;
   readonly kind: EntityKind;
@@ -81,7 +83,13 @@ export function CharacterCard({
   return (
     <header className="hero-card">
       <div className="hero-portrait">
-        <Medallion image={image} kind={kind} size="xl" condition={condition} />
+        <Medallion
+          personal={personal ?? null}
+          image={image}
+          kind={kind}
+          size="xl"
+          condition={condition}
+        />
         {derived && (
           <span className="hero-level" aria-hidden="true">
             {derived.level}

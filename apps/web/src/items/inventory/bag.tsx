@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { WorldApi } from '../../api/client.ts';
 import { ItemPicture } from './item-picture.tsx';
 import type { InventoryItem, ItemCategory } from '@ltw/contracts';
@@ -6,6 +7,18 @@ import { useState } from 'react';
 
 import { categoryName, roundWeight } from '../item-text.ts';
 import { DRAG_TYPE, draggedItem } from './drag.ts';
+import type { GlyphName } from '../../visual/ui-kit-names.ts';
+
+const FILTER_GLYPHS: Readonly<Record<ItemCategory | 'all', GlyphName>> = {
+  all: 'use-item',
+  weapon: 'melee',
+  armor: 'armor-class',
+  shield: 'shield-spell',
+  consumable: 'blessing',
+  gear: 'use-item',
+  tool: 'utilize',
+  coins: 'trade',
+};
 
 const ORDER: readonly ItemCategory[] = [
   'weapon',
@@ -80,6 +93,7 @@ export function Bag({
                 setFilter(kind);
               }}
             >
+              <PlayerActionGlyph name={FILTER_GLYPHS[kind]} />
               {kind === 'all' ? t('Everything') : categoryName(t, kind)}
             </button>
           ))}

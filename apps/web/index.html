@@ -2,115 +2,98 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#112b2e" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a111f" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data:; font-src 'self' file: data:; media-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'"
     />
-    <title>Книга мастера · Маяк Между Ветрами</title>
+    <title>Маяк Между Ветрами · Стол мастера</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="common.css" />
     <link rel="stylesheet" href="book.css" />
     <link rel="stylesheet" href="projection.css" />
     <link rel="stylesheet" href="dice.css" />
+    <link rel="stylesheet" href="stage.css" />
+    <link rel="stylesheet" href="paper.css" />
+    <link rel="stylesheet" href="compact.css" />
+    <link rel="stylesheet" href="roll-link.css" />
+    <link rel="stylesheet" href="vitals.css" />
+    <link rel="stylesheet" href="session.css" />
+    <link rel="stylesheet" href="ledger.css" />
+    <link rel="stylesheet" href="desk.css" />
+    <link rel="stylesheet" href="adventure.css" />
+    <link rel="stylesheet" href="interludes.css" />
+    <link rel="stylesheet" href="council.css" />
+    <link rel="stylesheet" href="paths.css" />
     <script defer src="icons.js"></script>
+    <script defer src="slots.js"></script>
     <script defer src="common.js"></script>
+    <script defer src="table-data.js"></script>
+    <script defer src="preferences.js"></script>
     <script defer src="data/dm-book.js"></script>
+    <script defer src="data/player-heroes.generated.js"></script>
     <script defer src="data/cast.generated.js"></script>
     <script defer src="data/materials.generated.js"></script>
     <script defer src="scene-cues.js"></script>
     <script defer src="dice-assets.js"></script>
     <script defer src="rolls.js"></script>
+    <script defer src="vitals.js"></script>
+    <script defer src="scene-checks.js"></script>
     <script defer src="windows.js"></script>
+    <script defer src="roll-link.js"></script>
+    <script defer src="map-focus.js"></script>
     <script defer src="frames.js"></script>
+    <script defer src="encounter-health.js"></script>
+    <script defer src="battle.js"></script>
+    <script defer src="map-controls.js"></script>
     <script defer src="projector.js"></script>
     <script defer src="reading.js"></script>
+    <script defer src="paint.js"></script>
+    <script defer src="air.js"></script>
+    <script defer src="storyboard.js"></script>
+    <script defer src="navigation.js"></script>
+    <script defer src="stage.js"></script>
+    <script defer src="atlas.js"></script>
+    <script defer src="drafts.js"></script>
+    <script defer src="comparison.js"></script>
+    <script defer src="rehearsal.js"></script>
+    <script defer src="backup.js"></script>
+    <script defer src="vault.js"></script>
+    <script defer src="path-stories.js"></script>
+    <script defer src="hero-paths.js"></script>
+    <script defer src="path-view.js"></script>
+    <script defer src="trail.js"></script>
+    <script defer src="round-notes.js"></script>
+    <script defer src="initiative.js"></script>
+    <script defer src="echoes.js"></script>
+    <script defer src="world.js"></script>
+    <script defer src="hero-scenes.js"></script>
+    <script defer src="spotlight.js"></script>
+    <script defer src="living-scenes.js"></script>
+    <script defer src="council-stories.js"></script>
+    <script defer src="council.js"></script>
+    <script defer src="council-view.js"></script>
+    <script defer src="voyage.js"></script>
+    <script defer src="catalog.js"></script>
+    <script defer src="ambience.js"></script>
+    <script defer src="desk.js"></script>
+    <script defer src="book-backup.js"></script>
+    <script defer src="journal.js"></script>
+    <script defer src="reader.js"></script>
     <script defer src="book.js"></script>
   </head>
-  <body class="desk">
-    <header class="mast">
-      <div class="mast-inner">
-        <div class="imprint">
-          <span class="seal" data-glyph="compass"></span>
-          <div>
-            <span class="fine light">Книга мастера</span><strong>Маяк Между Ветрами</strong>
-          </div>
-        </div>
-        <nav aria-label="Экраны стола">
-          <button class="mast-link" id="player-open">
-            <span data-glyph="people"></span>Лист игрока
-          </button>
-          <button class="gold-button" id="tv-controls">
-            <span data-glyph="monitor"></span>Телевизор
-          </button>
-        </nav>
+  <body class="director">
+    <main id="stage" aria-label="Стол мастера">
+      <canvas id="view" aria-hidden="true"></canvas>
+      <div class="visually-hidden" aria-live="polite">
+        <h1 id="heading"></h1>
+        <p id="scene-line"></p>
       </div>
-    </header>
-    <main class="desk-width">
-      <div class="desk-tools">
-        <button class="on-dark" id="contents"><span data-glyph="list"></span>Оглавление</button>
-        <span class="toolbar-rule" aria-hidden="true"></span
-        ><span class="chapter-trail" id="trail"></span>
-        <button class="on-dark dice-tool" id="dice-open">
-          <span data-glyph="dice"></span>Кубики
-        </button>
-      </div>
-      <article id="spread" class="volume" aria-label="Разворот книги мастера">
-        <section class="art-leaf">
-          <div class="painted-plate">
-            <img id="place-art" alt="" />
-            <div class="plate-type">
-              <span class="fine pale">Место действия</span>
-              <h2 id="place-name"></h2>
-              <button id="cast-place" class="plate-button">
-                <span data-glyph="monitor"></span>Показать сцену на ТВ
-              </button>
-            </div>
-          </div>
-          <div class="plate-foot">
-            <span>Атлас архипелага</span><span aria-hidden="true">✦</span
-            ><span id="plate-folio"></span>
-          </div>
-        </section>
-        <section class="text-leaf">
-          <div class="running">
-            <span id="chapter-number"></span><span class="running-line"></span
-            ><span id="scene-number"></span>
-          </div>
-          <button
-            id="bookmark"
-            class="ribbon"
-            aria-label="Поставить закладку"
-            title="Поставить закладку"
-          >
-            <span data-glyph="bookmark"></span>
-          </button>
-          <h1 id="scene-title"></h1>
-          <nav class="paper-tabs" id="leaf-tabs" aria-label="Разделы сцены">
-            <button data-section="story" aria-pressed="true">Сцена</button>
-            <button data-section="guide" aria-pressed="false">За ширмой</button>
-            <button data-section="materials" aria-pressed="false">Материалы</button>
-          </nav>
-          <div class="page-body" id="page-body" tabindex="0" aria-label="Текст страницы"></div>
-          <footer class="leaf-footer">
-            <button id="prev" class="page-arrow" aria-label="Предыдущая сцена">
-              <span data-glyph="back"></span></button
-            ><span id="folio"></span
-            ><button id="next" class="page-arrow" aria-label="Следующая сцена">
-              <span data-glyph="arrow"></span>
-            </button>
-          </footer>
-        </section>
-      </article>
-      <footer class="desk-foot">
-        <span id="place-status"></span
-        ><button class="on-dark" id="return-mark" hidden>
-          <span data-glyph="bookmark"></span>К закладке</button
-        ><button class="on-dark foot-tv" id="show-status">
-          <span data-glyph="monitor"></span><span id="tv-status">ТВ закрыт</span>
-        </button>
-      </footer>
+      <div id="controls"><button id="player-open">Лист игрока</button></div>
+      <span id="tv-status" role="status" class="visually-hidden">ТВ закрыт</span>
+      <div id="hint" hidden></div>
+      <noscript>Для работы книги включите JavaScript в браузере.</noscript>
     </main>
     <dialog id="panel" aria-labelledby="panel-title"></dialog>
     <section id="throw" aria-label="Бросок кубиков" hidden></section>

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { RollEntry } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -45,6 +46,7 @@ export function RerollCheck({ entry }: { readonly entry: RollEntry }) {
             else if (faces) again({ faces });
           }}
         >
+          <PlayerActionGlyph name={entering ? 'confirm' : 'roll'} />
           {entering ? t('Enter the roll') : t('Roll again')}
         </button>
         {own && (
@@ -55,6 +57,7 @@ export function RerollCheck({ entry }: { readonly entry: RollEntry }) {
               setEntering(!entering);
             }}
           >
+            <PlayerActionGlyph name="roll" />
             {t('My own dice')}
           </button>
         )}

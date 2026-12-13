@@ -28,6 +28,7 @@ import { WorldHeroDialog } from './hero-dialog-slot.tsx';
  */
 export function WorldOverlays({
   meetingSlot,
+  sceneSlot,
   api,
   shell,
   revision,
@@ -46,6 +47,7 @@ export function WorldOverlays({
   outcome,
 }: {
   readonly meetingSlot: HTMLDivElement | null;
+  readonly sceneSlot: HTMLDivElement | null;
   readonly api: WorldApi;
   readonly shell: Shell;
   readonly revision: number;
@@ -74,7 +76,23 @@ export function WorldOverlays({
   return (
     <>
       <TableAsks
-        meetingSlot={playerBook ? meetingSlot : undefined}
+        promptsOnPage={
+          !playerBook
+            ? null
+            : shell.sheet === 'player-book'
+              ? 'book'
+              : shell.sheet === 'dice'
+                ? 'dice'
+                : null
+        }
+        tuckMeeting={!!playerBook && shell.sheet !== null}
+        meetingSlot={
+          playerBook
+            ? shell.sheet === 'player-book'
+              ? meetingSlot
+              : sceneSlot
+            : (sceneSlot ?? undefined)
+        }
         api={api}
         isDm={isDm}
         ready={ready}

@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "86e8fa8ede45cdf323633c8118f5af57683582d4f1aa48d7bbeb8f17da4d457d"
+   "digest": "68e1ea65ec0361e141a3cb9aca5ef3d277a06af7e783874460eb7fb1f8495ee0"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "aad7fffc955f90bb2ba7fbb89b45d63aa1da437abcef660a4f9eb9574e2b84cb"
+   "digest": "8b3c05939a9fcd12498d5b0db3ade4294cb96febecaf0c3cecfef39bbb2e075e"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "3fb29943eceddcf79e2bb1802c1a5f1b75a55ad4f28ba0924b31a3a863a70617"
+   "digest": "99d3102cd033f75dea8e0881e8ab33cb465a5eff65fdbcf5cf2edc3bb42d0217"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "2769575fba58d3dd1ebcddb418093b506522fc8fdd2843822b0daeeef8534c6d"
+   "digest": "c1ee74981430235b7fc883ac312cba63d69dd829b7a679b5f7ade0aa7375447a"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "3558f5f6f9e028fb54c7f0ac2fbe5e3c0a0fb0a7977cb3574bede7cee6184167"
+   "digest": "0285d6f21912d0028f4aebf25a9512c3988b4799aeb3bc86fb9b2b8dbf719f9d"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "03416482d0ade4b1103fe8c5a798c203e86315a75f6f4a726e4add13f5e9e15b"
+   "digest": "1ee0964b85bb087db0495e829459ef7fbd15d360d3a20d3b963a7f30a9caa61a"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "9bc0eb6b8fdfbbb02c7ea2f2ce1b36c98a22a332c06818dff08f65585e02bee5"
+  "sha256": "5b07b48a6f183ae23e5adb9829139557cb74e08545684b748aef36628e5fd110",
+  "illustrations": "campaigns/fantasy-2026/impossible-fair/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1214,306 +1215,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-1fe3438d9b.webp",
-   "sha256": "20da1acadf9b9b6b721fddfb4a6bd39dbe8bf294443bc62044c3edc5feaaa7c7",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ожившая учебная кисть",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2"
-    ],
-    "4-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3"
-    ],
-    "5-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3"
-    ],
-    "6-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4"
-    ],
-    "7-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4",
-     "unasked-brushes-foe-5"
-    ],
-    "8-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4",
-     "unasked-brushes-foe-5",
-     "unasked-brushes-foe-6"
-    ]
-   },
-   "file": "foe-1fe3438d9b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-1fe3438d9b.webp",
-   "sha256": "20da1acadf9b9b6b721fddfb4a6bd39dbe8bf294443bc62044c3edc5feaaa7c7",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ожившая учебная кисть",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2"
-    ],
-    "4-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3"
-    ],
-    "5-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3"
-    ],
-    "6-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4"
-    ],
-    "7-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4",
-     "unasked-brushes-foe-5"
-    ],
-    "8-players": [
-     "unasked-brushes-foe-1",
-     "unasked-brushes-foe-2",
-     "unasked-brushes-foe-3",
-     "unasked-brushes-foe-4",
-     "unasked-brushes-foe-5",
-     "unasked-brushes-foe-6"
-    ]
-   },
-   "file": "foe-1fe3438d9b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-1fe3438d9b.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-050a3d7d9b.webp",
-   "sha256": "4244b60f2e594abe05cd7efc0c25cae9acb5a5894c82aea589050d691248f3a0",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щёголь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2"
-    ],
-    "4-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3"
-    ],
-    "5-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3"
-    ],
-    "6-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4"
-    ],
-    "7-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4",
-     "paper-dandies-foe-5"
-    ],
-    "8-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4",
-     "paper-dandies-foe-5",
-     "paper-dandies-foe-6"
-    ]
-   },
-   "file": "foe-050a3d7d9b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-050a3d7d9b.webp",
-   "sha256": "4244b60f2e594abe05cd7efc0c25cae9acb5a5894c82aea589050d691248f3a0",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щёголь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2"
-    ],
-    "4-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3"
-    ],
-    "5-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3"
-    ],
-    "6-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4"
-    ],
-    "7-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4",
-     "paper-dandies-foe-5"
-    ],
-    "8-players": [
-     "paper-dandies-foe-1",
-     "paper-dandies-foe-2",
-     "paper-dandies-foe-3",
-     "paper-dandies-foe-4",
-     "paper-dandies-foe-5",
-     "paper-dandies-foe-6"
-    ]
-   },
-   "file": "foe-050a3d7d9b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-050a3d7d9b.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-682b78505e.webp",
-   "sha256": "fde61a46de259e81e0260474d3b530db6074c74ac098698dd5a83ae072a979a5",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Оживший бумажный завиток",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2"
-    ],
-    "4-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3"
-    ],
-    "5-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3"
-    ],
-    "6-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4"
-    ],
-    "7-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4",
-     "crosswind-curls-foe-5"
-    ],
-    "8-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4",
-     "crosswind-curls-foe-5",
-     "crosswind-curls-foe-6"
-    ]
-   },
-   "file": "foe-682b78505e.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-682b78505e.webp",
-   "sha256": "fde61a46de259e81e0260474d3b530db6074c74ac098698dd5a83ae072a979a5",
-   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Оживший бумажный завиток",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2"
-    ],
-    "4-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3"
-    ],
-    "5-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3"
-    ],
-    "6-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4"
-    ],
-    "7-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4",
-     "crosswind-curls-foe-5"
-    ],
-    "8-players": [
-     "crosswind-curls-foe-1",
-     "crosswind-curls-foe-2",
-     "crosswind-curls-foe-3",
-     "crosswind-curls-foe-4",
-     "crosswind-curls-foe-5",
-     "crosswind-curls-foe-6"
-    ]
-   },
-   "file": "foe-682b78505e--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-682b78505e.webp"
-  },
-  {
    "source": "campaigns/fantasy-2026/impossible-fair/assets/table/npcs-tovin-tailor.webp",
    "sha256": "56751789a2855231d072dbf539d1911cf148c03176923b0a6c5839d6787886e9",
    "originalSha256": "7e2f3cc06d6673e22f9796225dd7e89756ba07ac3fec4c4c9c9951924a1b726c",
@@ -1939,6 +1640,960 @@
     ],
     "8-players": [
      "gust-terrace"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-1fe3438d9b.webp",
+   "sha256": "20da1acadf9b9b6b721fddfb4a6bd39dbe8bf294443bc62044c3edc5feaaa7c7",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ожившая учебная кисть",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "4-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-1fe3438d9b.webp",
+   "sha256": "20da1acadf9b9b6b721fddfb4a6bd39dbe8bf294443bc62044c3edc5feaaa7c7",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ожившая учебная кисть",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "4-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-1"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "ddb1586a7de85e3406a5f253b4f14413ea3b19be549374a89e4d60078cb18e98",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 1. Ожившая учебная кисть",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "4-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "ddb1586a7de85e3406a5f253b4f14413ea3b19be549374a89e4d60078cb18e98",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 1. Ожившая учебная кисть",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "4-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-2"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "4243b7b30bb95d333b457642c3e2b66f9af5c9bbcff09f37d80a0bc3c8be306d",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 2. Ожившая учебная кисть",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "4243b7b30bb95d333b457642c3e2b66f9af5c9bbcff09f37d80a0bc3c8be306d",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 2. Ожившая учебная кисть",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "5-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "6-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-3"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "5b6d0585268f7adf4262b2c00fe0199230314d735b1d5afc85421d026abca2cc",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 3. Ожившая учебная кисть",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "unasked-brushes-foe-4"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-4"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "5b6d0585268f7adf4262b2c00fe0199230314d735b1d5afc85421d026abca2cc",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 3. Ожившая учебная кисть",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "unasked-brushes-foe-4"
+    ],
+    "7-players": [
+     "unasked-brushes-foe-4"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "62a42d6ef8db953b5c17722d90dd2fa369d5459881b8e48a26c59516660612ac",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 4. Ожившая учебная кисть",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "unasked-brushes-foe-5"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "62a42d6ef8db953b5c17722d90dd2fa369d5459881b8e48a26c59516660612ac",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 4. Ожившая учебная кисть",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "unasked-brushes-foe-5"
+    ],
+    "8-players": [
+     "unasked-brushes-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "5b97943ae691b13abb7da51b071df209f7e3400932362395ea46ded6225c019e",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 5. Ожившая учебная кисть",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "unasked-brushes-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "5b97943ae691b13abb7da51b071df209f7e3400932362395ea46ded6225c019e",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 5. Ожившая учебная кисть",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "unasked-brushes-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-050a3d7d9b.webp",
+   "sha256": "4244b60f2e594abe05cd7efc0c25cae9acb5a5894c82aea589050d691248f3a0",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щёголь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "paper-dandies-foe-1"
+    ],
+    "4-players": [
+     "paper-dandies-foe-1"
+    ],
+    "5-players": [
+     "paper-dandies-foe-1"
+    ],
+    "6-players": [
+     "paper-dandies-foe-1"
+    ],
+    "7-players": [
+     "paper-dandies-foe-1"
+    ],
+    "8-players": [
+     "paper-dandies-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-050a3d7d9b.webp",
+   "sha256": "4244b60f2e594abe05cd7efc0c25cae9acb5a5894c82aea589050d691248f3a0",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щёголь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "paper-dandies-foe-1"
+    ],
+    "4-players": [
+     "paper-dandies-foe-1"
+    ],
+    "5-players": [
+     "paper-dandies-foe-1"
+    ],
+    "6-players": [
+     "paper-dandies-foe-1"
+    ],
+    "7-players": [
+     "paper-dandies-foe-1"
+    ],
+    "8-players": [
+     "paper-dandies-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "8b220c6cd58ddbd7072c9200913f6b0c7aa5fb76f4f432be4697d42c59090106",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 6. Бумажный щёголь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "paper-dandies-foe-2"
+    ],
+    "4-players": [
+     "paper-dandies-foe-2"
+    ],
+    "5-players": [
+     "paper-dandies-foe-2"
+    ],
+    "6-players": [
+     "paper-dandies-foe-2"
+    ],
+    "7-players": [
+     "paper-dandies-foe-2"
+    ],
+    "8-players": [
+     "paper-dandies-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "8b220c6cd58ddbd7072c9200913f6b0c7aa5fb76f4f432be4697d42c59090106",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 6. Бумажный щёголь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "paper-dandies-foe-2"
+    ],
+    "4-players": [
+     "paper-dandies-foe-2"
+    ],
+    "5-players": [
+     "paper-dandies-foe-2"
+    ],
+    "6-players": [
+     "paper-dandies-foe-2"
+    ],
+    "7-players": [
+     "paper-dandies-foe-2"
+    ],
+    "8-players": [
+     "paper-dandies-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "580ca618deb88b67b9fb99f49007562953a59bf75f7476e7e7a21d6b302fc6f6",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 7. Бумажный щёголь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "paper-dandies-foe-3"
+    ],
+    "5-players": [
+     "paper-dandies-foe-3"
+    ],
+    "6-players": [
+     "paper-dandies-foe-3"
+    ],
+    "7-players": [
+     "paper-dandies-foe-3"
+    ],
+    "8-players": [
+     "paper-dandies-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "580ca618deb88b67b9fb99f49007562953a59bf75f7476e7e7a21d6b302fc6f6",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 7. Бумажный щёголь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "paper-dandies-foe-3"
+    ],
+    "5-players": [
+     "paper-dandies-foe-3"
+    ],
+    "6-players": [
+     "paper-dandies-foe-3"
+    ],
+    "7-players": [
+     "paper-dandies-foe-3"
+    ],
+    "8-players": [
+     "paper-dandies-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "5986de1173bd37ec94b113013349917551dc9ce88c57d40696cff9c29c780960",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 8. Бумажный щёголь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "paper-dandies-foe-4"
+    ],
+    "7-players": [
+     "paper-dandies-foe-4"
+    ],
+    "8-players": [
+     "paper-dandies-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "5986de1173bd37ec94b113013349917551dc9ce88c57d40696cff9c29c780960",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 8. Бумажный щёголь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "paper-dandies-foe-4"
+    ],
+    "7-players": [
+     "paper-dandies-foe-4"
+    ],
+    "8-players": [
+     "paper-dandies-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "37b1eeb5caf41445dbba5eea897d6926728d3d4de0fad621869cebc43b153526",
+   "originalSha256": "ecbf52ee530bd10a59a007eaba678c8dca327296973cc31566ef3e16adf714df",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-cast, cell 1. Бумажный щёголь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "paper-dandies-foe-5"
+    ],
+    "8-players": [
+     "paper-dandies-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "37b1eeb5caf41445dbba5eea897d6926728d3d4de0fad621869cebc43b153526",
+   "originalSha256": "ecbf52ee530bd10a59a007eaba678c8dca327296973cc31566ef3e16adf714df",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-cast, cell 1. Бумажный щёголь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "paper-dandies-foe-5"
+    ],
+    "8-players": [
+     "paper-dandies-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "34290ef69456bcf062cede8d5e07f1e2217ea2e5c1a7e65c061709ee507a3889",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 10. Бумажный щёголь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "paper-dandies-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "34290ef69456bcf062cede8d5e07f1e2217ea2e5c1a7e65c061709ee507a3889",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 10. Бумажный щёголь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "paper-dandies-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-682b78505e.webp",
+   "sha256": "fde61a46de259e81e0260474d3b530db6074c74ac098698dd5a83ae072a979a5",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Оживший бумажный завиток",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "4-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/table/foes-foe-682b78505e.webp",
+   "sha256": "fde61a46de259e81e0260474d3b530db6074c74ac098698dd5a83ae072a979a5",
+   "originalSha256": "9f8f8f2fd60b0fc31f2bb559db2fd41299491b8919d4c2d389c904c6b3efba65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Оживший бумажный завиток",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "4-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-1"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "2cb0fa9550be1d270f7826df53da9472802af9e2f98b83b09b48ff9a1138fdb5",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 11. Оживший бумажный завиток",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "4-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "2cb0fa9550be1d270f7826df53da9472802af9e2f98b83b09b48ff9a1138fdb5",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 11. Оживший бумажный завиток",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "4-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-2"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "f9f07085795556285346cbcdc77ddd80c9a76b631a9d66ac50621a169bbd6a8c",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 12. Оживший бумажный завиток",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "f9f07085795556285346cbcdc77ddd80c9a76b631a9d66ac50621a169bbd6a8c",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 12. Оживший бумажный завиток",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "5-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "6-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-3"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "57a57728d6f66852ec1e823c6c5ad46742de70180660ba633bb4daf6848c3141",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 13. Оживший бумажный завиток",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "crosswind-curls-foe-4"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-4"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "57a57728d6f66852ec1e823c6c5ad46742de70180660ba633bb4daf6848c3141",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 13. Оживший бумажный завиток",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "crosswind-curls-foe-4"
+    ],
+    "7-players": [
+     "crosswind-curls-foe-4"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "8a223d80659b9cadba37053c69b06ed53c5b6093b8a93181223a544f096eb769",
+   "originalSha256": "ecbf52ee530bd10a59a007eaba678c8dca327296973cc31566ef3e16adf714df",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-cast, cell 2. Оживший бумажный завиток",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "crosswind-curls-foe-5"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "8a223d80659b9cadba37053c69b06ed53c5b6093b8a93181223a544f096eb769",
+   "originalSha256": "ecbf52ee530bd10a59a007eaba678c8dca327296973cc31566ef3e16adf714df",
+   "generated": "2026-12-12",
+   "prompt": "Sheet last-cast, cell 2. Оживший бумажный завиток",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "crosswind-curls-foe-5"
+    ],
+    "8-players": [
+     "crosswind-curls-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "cb1b8be8b048a7ebfa6b19384d3dca188dcb1e4b8ee203630b297e60622d8831",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 15. Оживший бумажный завиток",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "crosswind-curls-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/impossible-fair/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "cb1b8be8b048a7ebfa6b19384d3dca188dcb1e4b8ee203630b297e60622d8831",
+   "originalSha256": "40a4c68a8cee462c2c7f1a9bad486778bf53ef34d900fd49118c8ac7bfc22ecb",
+   "generated": "2026-12-12",
+   "prompt": "Sheet impossible-fair, cell 15. Оживший бумажный завиток",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "crosswind-curls-foe-6"
     ]
    }
   },

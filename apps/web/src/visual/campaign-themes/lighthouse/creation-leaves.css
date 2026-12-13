@@ -1,0 +1,265 @@
+@media screen {
+  [data-campaign-theme='lighthouse'] {
+    --codex-ink: #233b34;
+    --codex-muted: #51432f;
+    --codex-brass: #9f8053;
+    --codex-cloth: #183638;
+    --codex-paper: #f1e4c8;
+    --codex-leaf:
+      linear-gradient(105deg, #fff5dd44, #eddfbf38 65%, #cab89233),
+      var(--codex-paper) url('./vellum.webp') center / cover no-repeat;
+    --codex-binding:
+      0 0 0 1px #ae9064, 0 3px #e4d3af, 0 5px #9a8666, 0 7px #dec9a3, 0 10px #233e3f,
+      0 11px #967c55, 0 20px 42px -10px #071719b3;
+  }
+  [data-campaign-theme='lighthouse'] .builder-dialog[data-edition='lighthouse'][open] {
+    --text: var(--codex-ink);
+    --text-muted: #534c3e;
+    --line: #b6a07a;
+    --line-strong: #89724e;
+    --teal: #24524f;
+    position: fixed;
+    display: grid;
+    grid-template:
+      'heading heading' auto 'index leaf' minmax(0, 1fr) 'foot foot' auto / minmax(12rem, 27%)
+      minmax(0, 1fr);
+    width: min(69rem, calc(100vw - 40px));
+    max-width: none;
+    height: min(50rem, calc(100dvh - 44px));
+    max-height: none;
+    gap: 0;
+    padding: 0;
+    color: var(--codex-ink);
+    background: var(--codex-leaf);
+    border: 5px solid #284446;
+    border-radius: 7px 11px 10px 7px;
+    box-shadow: var(--codex-binding);
+    & .guide-header {
+      grid-area: heading;
+      min-width: 0;
+      margin: 0;
+      padding: 10px clamp(14px, 2.5vw, 30px);
+      background: linear-gradient(105deg, #123336, #254746);
+      border-bottom: 2px solid #b69a68;
+    }
+    & .guide-header::before {
+      display: none;
+    }
+    & .guide-header h2 {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0;
+      font: 600 clamp(1.32rem, 2.1vw, 1.95rem)/1.12 var(--font-display);
+      color: #fff0cd;
+    }
+    & .guide-header h2 .glyph {
+      flex: none;
+      color: #dec18c;
+    }
+    & .guide-header .icon-button {
+      flex: none;
+      min-width: 44px;
+      min-height: 44px;
+      color: #ffe7b8;
+    }
+    & .builder-nav {
+      grid-area: index;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: clamp(13px, 1.5vw, 21px);
+      min-height: 0;
+      min-width: 0;
+      overflow-y: auto;
+      background: linear-gradient(90deg, transparent 92%, #745f4033 100%);
+      border: 0;
+      border-inline-end: 1px solid #a58e65;
+    }
+    & .builder-nav::before {
+      content: '';
+      display: block;
+      flex: 1 0 4.3rem;
+      min-height: 4.3rem;
+      max-height: 16rem;
+      background: #294444 url('./creation-plate.webp') 50% 43% / cover no-repeat;
+      border: 1px solid #6c583c;
+      outline: 1px solid #ac9262;
+      outline-offset: 3px;
+    }
+    & .builder-nav ol {
+      display: grid;
+      gap: 2px;
+      padding: 0;
+      margin: 0;
+    }
+    & .builder-nav-step {
+      display: grid;
+      grid-template-columns: 1.4rem minmax(0, 1fr) auto;
+      align-items: center;
+      text-align: start;
+      width: 100%;
+      min-height: 44px;
+      padding: 6px 9px;
+      border: 1px solid transparent;
+      border-bottom-color: #aa916555;
+      border-radius: 2px;
+      background: transparent;
+      box-shadow: none;
+      color: var(--codex-ink);
+    }
+    & .builder-nav-step > .glyph {
+      display: block;
+      width: 18px;
+      height: 18px;
+      color: #685132;
+    }
+    & .builder-nav-title {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    & .builder-nav-number {
+      grid-column: 3;
+      grid-row: 1;
+      width: auto;
+      height: auto;
+      background: transparent;
+      color: #61503b;
+      font-variant-numeric: tabular-nums;
+    }
+    & .builder-nav-step:is(:enabled:hover, [aria-current='step']) {
+      color: #fff2d7;
+      border-color: #9a8054;
+      background: #284b48;
+    }
+    & .builder-nav-step:is(:enabled:hover, [aria-current='step']) :is(.glyph, .builder-nav-number) {
+      color: #f1d49b;
+    }
+    & .builder-nav-open .builder-nav-title {
+      text-decoration: none;
+    }
+    & .builder-step-picker {
+      display: none;
+    }
+    & .builder-body {
+      grid-area: leaf;
+      min-width: 0;
+      margin: 0;
+      padding: clamp(16px, 2.3vw, 32px);
+      background: linear-gradient(90deg, #705a3730, transparent 18px);
+      scrollbar-width: thin;
+    }
+    & .creation-leaf-title {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 0 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #b19a71;
+      font: 600 clamp(1.6rem, 3.2vw, 2.7rem)/1.15 var(--font-display);
+      color: #233e37;
+    }
+    & .creation-leaf-title span {
+      color: #866a41;
+      font-size: 0.56em;
+    }
+    & .builder-cards {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+      gap: 10px;
+    }
+    & .builder-card {
+      color: var(--codex-ink);
+      background: #f8ecd4;
+      border: 1px solid #b49c72;
+      border-radius: 3px;
+      min-width: 0;
+      box-shadow: inset 0 1px #fffae8;
+    }
+    & .builder-card--art {
+      text-align: start;
+      grid-template-columns: 3.5rem minmax(0, 1fr);
+    }
+    & .builder-card-art {
+      height: 4rem;
+      border-color: #a88d5b;
+      object-position: center 30%;
+      border-radius: 45% 45% 2px 2px / 26% 26% 2px 2px;
+    }
+    & .builder-card-name {
+      font-size: 1.1rem;
+    }
+    & .builder-card-line {
+      color: #554a3a;
+    }
+    & .builder-card:enabled:hover {
+      background: #fff4de;
+      border-color: #6a7258;
+    }
+    & .builder-card[aria-checked='true'],
+    & .builder-card[aria-checked='true']:enabled:hover {
+      color: #fff4db;
+      background: #294e49;
+      border-color: #294e49;
+      box-shadow: inset 0 0 0 2px #bd9c63;
+    }
+    & .builder-card[aria-checked='true'] .builder-card-line {
+      color: #f3e9cd;
+    }
+    & .guide-footer {
+      grid-area: foot;
+      padding: 10px clamp(12px, 2.5vw, 28px);
+      margin: 0;
+      color: var(--codex-ink);
+      border-top: 1px solid #aa9068;
+      background: #eadbbc;
+    }
+    & .guide-step {
+      color: #5a4b36;
+    }
+  }
+  .builder-dialog[data-edition='lighthouse']::backdrop {
+    background: #10292dba;
+    backdrop-filter: blur(2px);
+  }
+}
+@media screen and (max-width: 719px), screen and (max-height: 540px) {
+  [data-campaign-theme='lighthouse'] .builder-dialog[data-edition='lighthouse'][open] {
+    grid-template: 'heading' auto 'index' auto 'leaf' minmax(0, 1fr) 'foot' auto / minmax(0, 1fr);
+    width: min(54rem, calc(100vw - 16px));
+    height: calc(100dvh - 22px);
+    border-width: 3px;
+    & .guide-header {
+      padding: 6px 12px;
+      background:
+        linear-gradient(90deg, #133638 22%, #193a3bd9 64%, #1733375e),
+        #1d3538 url('./creation-plate.webp') 90% 43% / cover no-repeat;
+    }
+    & .builder-nav {
+      padding: 9px 13px 0;
+      border: 0;
+      overflow: visible;
+      background: none;
+    }
+    & .builder-nav ol,
+    & .builder-nav::before {
+      display: none;
+    }
+    & .builder-step-picker {
+      display: grid;
+      max-width: none;
+    }
+    & .builder-step-picker select {
+      min-height: 44px;
+    }
+    & .builder-body {
+      padding: 10px 14px 16px;
+      background: none;
+    }
+    & .creation-leaf-title {
+      display: none;
+    }
+    & .guide-footer {
+      padding: 8px 12px;
+    }
+  }
+}

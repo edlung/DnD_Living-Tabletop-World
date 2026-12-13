@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ec17cd4ee1f19d699b0e72e57b350bb5be070e4f572402398109d0082be064c1"
+   "digest": "53d25c44e9bfca5e922afeb80e8f711aac937f52f2eb2862a5405be777f37aa1"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "1318c9f16e5d199e35167f0eb33d088e54a68c9475e8587c6c9190c3fba86384"
+   "digest": "9c3ff05345e0c41a2927876079f3061e5138efffc4e3ad74648ff2f2ed0d3e2c"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "11ebcdebfa7159982a78872caec8bc90dacda8c172d11613463cb06994410d5c"
+   "digest": "471a19162d3a0ddf6d100caf98848989f12990054ed5d58476d27c28b6f2d946"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "0cd20184a915d9482e2b4a271235abd1f41734086012a007f477a3b7f8b417c3"
+   "digest": "bb2cf50f48d8713b7a1e30204e588075e608270abe3ef0111f00497cd4cf4e59"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "40faea8c56afab4bd08c03db5ef4bedda435023f37e52e160dcc3358fc8b8741"
+   "digest": "bd52c224cfe8ef1d9f0bbf7f241cc01bd0600f85e30c613ae9d452b252e94f51"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "82ab891e538176f1e8622a1035d5075d82b438ce2bef5bb8d2906ba7afc450ec"
+   "digest": "238a58bc29c9a659adf38a5783a398a91e9b7533d70e000de9e92bfbd49d37af"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "5ced0aef5066f0ac3fa7c04144c9bd702af7fc3fa7fca8fc584022ae2eef59d7"
+  "sha256": "ed66a953278dae03c1106c0a536e3711363895ed84273f70802520f0fdd9ac44",
+  "illustrations": "campaigns/noir-2026/absent-voters/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1181,306 +1182,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-7cc7fdca2c.webp",
-   "sha256": "faa76e04f6eca18b6bae5d8e451b53f89854bb7402ac59078e89b14e60326521",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый распорядитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2"
-    ],
-    "4-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3"
-    ],
-    "5-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3"
-    ],
-    "6-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4"
-    ],
-    "7-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4",
-     "courtyard-obstruction-foe-5"
-    ],
-    "8-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4",
-     "courtyard-obstruction-foe-5",
-     "courtyard-obstruction-foe-6"
-    ]
-   },
-   "file": "foe-7cc7fdca2c.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-7cc7fdca2c.webp",
-   "sha256": "faa76e04f6eca18b6bae5d8e451b53f89854bb7402ac59078e89b14e60326521",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямый распорядитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2"
-    ],
-    "4-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3"
-    ],
-    "5-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3"
-    ],
-    "6-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4"
-    ],
-    "7-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4",
-     "courtyard-obstruction-foe-5"
-    ],
-    "8-players": [
-     "courtyard-obstruction-foe-1",
-     "courtyard-obstruction-foe-2",
-     "courtyard-obstruction-foe-3",
-     "courtyard-obstruction-foe-4",
-     "courtyard-obstruction-foe-5",
-     "courtyard-obstruction-foe-6"
-    ]
-   },
-   "file": "foe-7cc7fdca2c--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-7cc7fdca2c.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-b33b6f39f2.webp",
-   "sha256": "b24a161aa0365a189c3c190f179da4c384fbff701838d3f8cdfafefaf995a4ca",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сердитый устроитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2"
-    ],
-    "4-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3"
-    ],
-    "5-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3"
-    ],
-    "6-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4"
-    ],
-    "7-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4",
-     "hall-dispute-foe-5"
-    ],
-    "8-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4",
-     "hall-dispute-foe-5",
-     "hall-dispute-foe-6"
-    ]
-   },
-   "file": "foe-b33b6f39f2.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-b33b6f39f2.webp",
-   "sha256": "b24a161aa0365a189c3c190f179da4c384fbff701838d3f8cdfafefaf995a4ca",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сердитый устроитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2"
-    ],
-    "4-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3"
-    ],
-    "5-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3"
-    ],
-    "6-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4"
-    ],
-    "7-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4",
-     "hall-dispute-foe-5"
-    ],
-    "8-players": [
-     "hall-dispute-foe-1",
-     "hall-dispute-foe-2",
-     "hall-dispute-foe-3",
-     "hall-dispute-foe-4",
-     "hall-dispute-foe-5",
-     "hall-dispute-foe-6"
-    ]
-   },
-   "file": "foe-b33b6f39f2--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-b33b6f39f2.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-55cb9d192c.webp",
-   "sha256": "7d4899e40b74036c7ebc71f400622325b4e6275fe739c97f1f1d2b50700a9e9e",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Настойчивый спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2"
-    ],
-    "4-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3"
-    ],
-    "5-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3"
-    ],
-    "6-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4"
-    ],
-    "7-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4",
-     "crossing-crowd-foe-5"
-    ],
-    "8-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4",
-     "crossing-crowd-foe-5",
-     "crossing-crowd-foe-6"
-    ]
-   },
-   "file": "foe-55cb9d192c.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-55cb9d192c.webp",
-   "sha256": "7d4899e40b74036c7ebc71f400622325b4e6275fe739c97f1f1d2b50700a9e9e",
-   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Настойчивый спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2"
-    ],
-    "4-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3"
-    ],
-    "5-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3"
-    ],
-    "6-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4"
-    ],
-    "7-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4",
-     "crossing-crowd-foe-5"
-    ],
-    "8-players": [
-     "crossing-crowd-foe-1",
-     "crossing-crowd-foe-2",
-     "crossing-crowd-foe-3",
-     "crossing-crowd-foe-4",
-     "crossing-crowd-foe-5",
-     "crossing-crowd-foe-6"
-    ]
-   },
-   "file": "foe-55cb9d192c--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-55cb9d192c.webp"
-  },
-  {
    "source": "campaigns/noir-2026/absent-voters/assets/table/npcs-lea-moltz.webp",
    "sha256": "07734e2c528f7eff8a13dec20610c572bddf79f6c0907e481d36f3a98060831b",
    "originalSha256": "233b21da45c09499a7fe68dcd129a13b6d94d4598d303a8f1583fb18f334a7ad",
@@ -1939,6 +1640,960 @@
     ],
     "8-players": [
      "stone-crossing"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-7cc7fdca2c.webp",
+   "sha256": "faa76e04f6eca18b6bae5d8e451b53f89854bb7402ac59078e89b14e60326521",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый распорядитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "4-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-7cc7fdca2c.webp",
+   "sha256": "faa76e04f6eca18b6bae5d8e451b53f89854bb7402ac59078e89b14e60326521",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямый распорядитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "4-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-1"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "cc66fc4a924030a498f1077c69bc8378434faaf621eaaf42ea59c548abb302d2",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 1. Упрямый распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "4-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "cc66fc4a924030a498f1077c69bc8378434faaf621eaaf42ea59c548abb302d2",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 1. Упрямый распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "4-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-2"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "a0d2f2957e8d1ad298dc5ad4b37729ecf2569e5e02b6d82b644864cc4198a054",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 2. Упрямый распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "a0d2f2957e8d1ad298dc5ad4b37729ecf2569e5e02b6d82b644864cc4198a054",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 2. Упрямый распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "5-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "6-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-3"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "38028e93cb3a7a75bab2d6b2255bd955c48367cdadb1e30506a35942c98bf852",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 3. Упрямый распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "courtyard-obstruction-foe-4"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-4"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "38028e93cb3a7a75bab2d6b2255bd955c48367cdadb1e30506a35942c98bf852",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 3. Упрямый распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "courtyard-obstruction-foe-4"
+    ],
+    "7-players": [
+     "courtyard-obstruction-foe-4"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "3eb003b00f2154c539582f54dabd58948558e232d7c01a8d7f6b5e02f316a6e8",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 4. Упрямый распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "courtyard-obstruction-foe-5"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "3eb003b00f2154c539582f54dabd58948558e232d7c01a8d7f6b5e02f316a6e8",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 4. Упрямый распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "courtyard-obstruction-foe-5"
+    ],
+    "8-players": [
+     "courtyard-obstruction-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "b4383ec9dee52c8aabd426630538d1f25c3cfe3295552e18c27579acb8c92df7",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 5. Упрямый распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "courtyard-obstruction-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "b4383ec9dee52c8aabd426630538d1f25c3cfe3295552e18c27579acb8c92df7",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 5. Упрямый распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "courtyard-obstruction-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-b33b6f39f2.webp",
+   "sha256": "b24a161aa0365a189c3c190f179da4c384fbff701838d3f8cdfafefaf995a4ca",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сердитый устроитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "hall-dispute-foe-1"
+    ],
+    "4-players": [
+     "hall-dispute-foe-1"
+    ],
+    "5-players": [
+     "hall-dispute-foe-1"
+    ],
+    "6-players": [
+     "hall-dispute-foe-1"
+    ],
+    "7-players": [
+     "hall-dispute-foe-1"
+    ],
+    "8-players": [
+     "hall-dispute-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-b33b6f39f2.webp",
+   "sha256": "b24a161aa0365a189c3c190f179da4c384fbff701838d3f8cdfafefaf995a4ca",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сердитый устроитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "hall-dispute-foe-1"
+    ],
+    "4-players": [
+     "hall-dispute-foe-1"
+    ],
+    "5-players": [
+     "hall-dispute-foe-1"
+    ],
+    "6-players": [
+     "hall-dispute-foe-1"
+    ],
+    "7-players": [
+     "hall-dispute-foe-1"
+    ],
+    "8-players": [
+     "hall-dispute-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "3455fc95d58f7bbf616bc24ad15d4e44dbc8a996c7af4aa86623726d4c67fb2b",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 6. Сердитый устроитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "hall-dispute-foe-2"
+    ],
+    "4-players": [
+     "hall-dispute-foe-2"
+    ],
+    "5-players": [
+     "hall-dispute-foe-2"
+    ],
+    "6-players": [
+     "hall-dispute-foe-2"
+    ],
+    "7-players": [
+     "hall-dispute-foe-2"
+    ],
+    "8-players": [
+     "hall-dispute-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "3455fc95d58f7bbf616bc24ad15d4e44dbc8a996c7af4aa86623726d4c67fb2b",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 6. Сердитый устроитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "hall-dispute-foe-2"
+    ],
+    "4-players": [
+     "hall-dispute-foe-2"
+    ],
+    "5-players": [
+     "hall-dispute-foe-2"
+    ],
+    "6-players": [
+     "hall-dispute-foe-2"
+    ],
+    "7-players": [
+     "hall-dispute-foe-2"
+    ],
+    "8-players": [
+     "hall-dispute-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "9e8515023b282e30f8de4a02d153e5faa7e7943f0c20bc4db8c6983843824e3a",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 7. Сердитый устроитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "hall-dispute-foe-3"
+    ],
+    "5-players": [
+     "hall-dispute-foe-3"
+    ],
+    "6-players": [
+     "hall-dispute-foe-3"
+    ],
+    "7-players": [
+     "hall-dispute-foe-3"
+    ],
+    "8-players": [
+     "hall-dispute-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "9e8515023b282e30f8de4a02d153e5faa7e7943f0c20bc4db8c6983843824e3a",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 7. Сердитый устроитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "hall-dispute-foe-3"
+    ],
+    "5-players": [
+     "hall-dispute-foe-3"
+    ],
+    "6-players": [
+     "hall-dispute-foe-3"
+    ],
+    "7-players": [
+     "hall-dispute-foe-3"
+    ],
+    "8-players": [
+     "hall-dispute-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "09f6da8854346b4b39f8fb589725ca1a094a8e68f89942992c1ed0d78a39d09e",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 8. Сердитый устроитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "hall-dispute-foe-4"
+    ],
+    "7-players": [
+     "hall-dispute-foe-4"
+    ],
+    "8-players": [
+     "hall-dispute-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "09f6da8854346b4b39f8fb589725ca1a094a8e68f89942992c1ed0d78a39d09e",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 8. Сердитый устроитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "hall-dispute-foe-4"
+    ],
+    "7-players": [
+     "hall-dispute-foe-4"
+    ],
+    "8-players": [
+     "hall-dispute-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "f53fc6ea6e11a0d34f121e08374488f9e35848abcc3ebb30a0c296105d48515f",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 9. Сердитый устроитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "hall-dispute-foe-5"
+    ],
+    "8-players": [
+     "hall-dispute-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "f53fc6ea6e11a0d34f121e08374488f9e35848abcc3ebb30a0c296105d48515f",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 9. Сердитый устроитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "hall-dispute-foe-5"
+    ],
+    "8-players": [
+     "hall-dispute-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "6d9a8d675866384993af19240139b5dc8cb4719e4312e0a6f27535087b5fc6e5",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 10. Сердитый устроитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "hall-dispute-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "6d9a8d675866384993af19240139b5dc8cb4719e4312e0a6f27535087b5fc6e5",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 10. Сердитый устроитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "hall-dispute-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-55cb9d192c.webp",
+   "sha256": "7d4899e40b74036c7ebc71f400622325b4e6275fe739c97f1f1d2b50700a9e9e",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Настойчивый спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "4-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/table/foes-foe-55cb9d192c.webp",
+   "sha256": "7d4899e40b74036c7ebc71f400622325b4e6275fe739c97f1f1d2b50700a9e9e",
+   "originalSha256": "7220db2eeaa6eda3046a3110ed2b4cd283b84afde2ed31ff74cf5d31d039b411",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Настойчивый спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "4-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-1"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "3c69f39b7fabda56e4c10e138b39722bd5ddb23196082f24863488595cf098f0",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 11. Настойчивый спорщик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "4-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "3c69f39b7fabda56e4c10e138b39722bd5ddb23196082f24863488595cf098f0",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 11. Настойчивый спорщик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "4-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-2"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "55a82b731c660aacff45b289cc12893685b0f5b85cba10fc5aef26307040feb8",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 12. Настойчивый спорщик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "55a82b731c660aacff45b289cc12893685b0f5b85cba10fc5aef26307040feb8",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 12. Настойчивый спорщик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "5-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "6-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-3"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "21e944a69295412c984311bdbd9d322f79c3ed20d326af4cfd6a2e85122501bf",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 13. Настойчивый спорщик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "crossing-crowd-foe-4"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-4"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "21e944a69295412c984311bdbd9d322f79c3ed20d326af4cfd6a2e85122501bf",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 13. Настойчивый спорщик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "crossing-crowd-foe-4"
+    ],
+    "7-players": [
+     "crossing-crowd-foe-4"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "2e6810c396a1bf232bdd0b5b3f9d40d035d402df93eabd3ba7704193f1fd17a1",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 14. Настойчивый спорщик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "crossing-crowd-foe-5"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "2e6810c396a1bf232bdd0b5b3f9d40d035d402df93eabd3ba7704193f1fd17a1",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 14. Настойчивый спорщик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "crossing-crowd-foe-5"
+    ],
+    "8-players": [
+     "crossing-crowd-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "2b22b1c6649e56514621c7b37ad245df51ec0c10cc855cac1e1ad9bc3ccec7bf",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 15. Настойчивый спорщик",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "crossing-crowd-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/noir-2026/absent-voters/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "2b22b1c6649e56514621c7b37ad245df51ec0c10cc855cac1e1ad9bc3ccec7bf",
+   "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+   "generated": "2026-12-12",
+   "prompt": "Sheet absent-voters, cell 15. Настойчивый спорщик",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "crossing-crowd-foe-6"
     ]
    }
   },

@@ -1,6 +1,6 @@
-import type { EntityKind, EntityRef, PlayerOutcome, Weather } from '@ltw/contracts';
+import type { EntityRef, PlayerOutcome, Weather } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
 import { useLiveTarget } from '../api/live-context.ts';
@@ -18,7 +18,8 @@ import {
   type ExplorationIntent,
 } from '../exploration/use-action.ts';
 import { Dock } from '../shell/dock.tsx';
-import { focusOn, useEscape, useShell } from '../shell/use-shell.ts';
+import { useEscape, useShell } from '../shell/use-shell.ts';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { ApprovedImages } from '../visual/approved-images.ts';
 import { WIDE } from '../combat/board/board-view.ts';
 import { Backdrop } from './backdrop.tsx';
@@ -27,7 +28,7 @@ import { DetailPanel } from './detail-panel.tsx';
 import { EntityDetails } from './entity-details.tsx';
 import { recipientsOf } from '../items/recipients.ts';
 import { RulesSheet } from '../rules/rules-sheet.tsx';
-import { useFightTakesStage, useReactionStage } from './use-fight-takes-stage.ts';
+import { useEncounterView, useFightTakesStage, useReactionStage } from './use-fight-takes-stage.ts';
 import { WorldOverlays } from './world-overlays.tsx';
 import { DicePanel } from '../dice/dice-panel.tsx';
 import { DiceTableProvider, useDiceTableState } from '../dice/table.tsx';
@@ -38,22 +39,17 @@ import { PartyRail } from './party-rail.tsx';
 import { LighthouseFolio, type PlayerBookSeat } from './lighthouse-folio.tsx';
 import { PlacesSheet } from './places-sheet.tsx';
 import { Scene, SceneStatus } from './scene.tsx';
+import { gameSurface, VolumeNavigation } from '../book/game-volume.tsx';
 import { SessionTitle } from './session-title.tsx';
 import { UndoneNotice } from './undone-notice.tsx';
+import { useEntitySelection } from './use-entity-selection.ts';
 import { useScene, useWorldData } from './use-world-data.ts';
 
-interface Selected {
-  readonly entityId: string;
-  readonly kind: EntityKind;
-}
-
-/**
- * The scene, battlefield and reading desk share one perspective, selection and action in flight.
- * Changing perspective remounts the world.
- */
+/** The scene, battlefield and books remount together when the perspective changes. */
 export function World({
   api,
   effectivePerspective,
+  masterEdition,
   playerBook,
   canAct,
   standIn,
@@ -62,6 +58,7 @@ export function World({
 }: {
   readonly api: WorldApi;
   readonly effectivePerspective: string;
+  readonly masterEdition: boolean;
   readonly playerBook: PlayerBookSeat | null;
   readonly canAct: boolean;
   /** The DM acting as this perspective's character, after choosing to (ADR 0033 §6). */
@@ -72,26 +69,31 @@ export function World({
 }) {
   const t = useT();
   const [revision, setRevision] = useState(0);
+  const refresh = useCallback(() => {
+    setRevision((value) => value + 1);
+  }, []);
   // The DM's weather choice; null until chosen, so the choice shows the place's weather now.
   const [dmWeather, setDmWeather] = useState<Weather | null>(null);
   const [viewing, setViewing] = useState<string | null>(null);
-  const [selected, setSelected] = useState<Selected | null>(null);
-  // The last selection: its panel stays mounted while closed, so drafts in it survive.
-  const [shown, setShown] = useState<Selected | null>(null);
   const [conversation, setConversation] = useState<Conversation | null>(null);
-  const [sceneFor, setSceneFor] = useState<string | null>(null);
   const [meetingSlot, setMeetingSlot] = useState<HTMLDivElement | null>(null);
+  const [sceneSlot, setSceneSlot] = useState<HTMLDivElement | null>(null);
   const [dismissed, setDismissed] = useState<Notice | null>(null);
+  const inPersonBook = useContext(CampaignThemeContext) === 'lighthouse';
+  const firstSheet = playerBook ? 'player-book' : masterEdition ? 'book' : null;
   const shell = useShell(
-    playerBook ? `${playerBook.campaignId}:${effectivePerspective}` : effectivePerspective,
-    playerBook ? 'player-book' : null,
+    firstSheet ? `${api.campaignId}:${effectivePerspective}` : effectivePerspective,
+    firstSheet,
   );
-  const details = useRef<HTMLElement>(null);
-  const opener = useRef<HTMLElement | null>(null);
+  const { select, show, dismiss, closeDetails, details, shown, selected } = useEntitySelection(
+    inPersonBook,
+    shell.detailsOpened,
+  );
   const acting = effectivePerspective.startsWith('CHARACTER:');
   const isDm = effectivePerspective === 'DM';
   const world = useWorldData(api, acting, revision);
   const data = world.resource.status === 'ready' ? world.resource.value : null;
+  const actorId = data?.surroundings?.actingCharacterId ?? null;
   const images = useMemo(() => new ApprovedImages(api), [api]);
   useEffect(
     () => () => {
@@ -100,26 +102,22 @@ export function World({
     [images],
   );
   // The DM's image controls (Stage 330): the lineage, read in the DM perspective only.
-  const dmImages = useDmImagesState(api, isDm, revision, () => {
-    setRevision((value) => value + 1);
-  });
-  // The DM's authoring session: the Add sheet and an NPC card's edit share it (SI-D8), and it
-  // restores the DM's open draft on mount (SI-D1); a lower perspective reads nothing.
-  const authoring = useAuthoring(api, isDm, () => {
-    setRevision((value) => value + 1);
-  });
-  const onResolved = useCallback((outcome?: PlayerOutcome) => {
-    if (outcome?.kind === 'EnterLocation') {
-      // Arrival keeps the place itself as the object in context, so it can be examined.
-      setViewing(outcome.locationId);
-      setSelected({ entityId: outcome.locationId, kind: 'location' });
-      setShown({ entityId: outcome.locationId, kind: 'location' });
-      setConversation(null);
-    }
-    setRevision((value) => value + 1);
-  }, []);
-  // Players act as their character; the DM alone runs the existing encounter operations, and
-  // fights as a player's character only after choosing to, each command with its reason.
+  const dmImages = useDmImagesState(api, isDm, revision, refresh);
+  // The Add sheet and NPC cards share the DM's open authoring draft (SI-D1, SI-D8).
+  const authoring = useAuthoring(api, isDm, refresh);
+  const onResolved = useCallback(
+    (outcome?: PlayerOutcome) => {
+      if (outcome?.kind === 'EnterLocation') {
+        // Arrival keeps the place itself as the object in context, so it can be examined.
+        setViewing(outcome.locationId);
+        show(outcome.locationId, 'location');
+        setConversation(null);
+      }
+      setRevision((value) => value + 1);
+    },
+    [show],
+  );
+  // Players and explicitly chosen DM stand-ins act with this character's perspective.
   // Read when a question's answer arrives, from the records shown before it was asked.
   const knowledge = data?.knowledge.knowledge ?? [];
   const action = useAction(api, canAct || standIn !== null || isDm, onResolved, (npcId, topicId) =>
@@ -134,38 +132,23 @@ export function World({
     );
   };
   const explore = (intent: ExplorationIntent) => {
-    if (intent.kind === 'talk') setConversation({ npcId: intent.npcId, line: null });
-    action.run(intent);
-  };
-  const select = (entityId: string, kind: EntityKind) => {
-    if (selected === null) {
-      opener.current =
-        document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    if (intent.kind === 'talk') {
+      setConversation({ npcId: intent.npcId, line: null });
+      if (inPersonBook) showConversation();
     }
-    shell.detailsOpened();
-    setSelected({ entityId, kind });
-    setShown({ entityId, kind });
-  };
-  // Opening the selection's panel takes focus there; closing it returns focus where it was.
-  const panelOpen = selected !== null;
-  useEffect(() => {
-    if (panelOpen) details.current?.focus({ preventScroll: true });
-  }, [panelOpen]);
-  const closeDetails = () => {
-    if (!focusOn(opener.current)) document.getElementById('world-main')?.focus();
-    setSelected(null);
+    action.run(intent);
   };
   // The conversation holds what to say: on a screen where the selection's panel covers the
   // stage it steps aside (staying mounted), and focus goes to the conversation.
   const showConversation = () => {
-    if (!window.matchMedia(WIDE).matches) setSelected(null);
+    if (inPersonBook || !window.matchMedia(WIDE).matches) dismiss();
     requestAnimationFrame(() => {
       document.getElementById(CONVERSATION_PANEL_ID)?.focus();
     });
   };
   // An NPC card's edit opens under Add; a panel over the sheet steps aside, as for a conversation.
   const showAuthoring = () => {
-    if (!window.matchMedia(WIDE).matches) setSelected(null);
+    if (inPersonBook || !window.matchMedia(WIDE).matches) dismiss();
     shell.openSheet('add');
   };
   useEscape(() => {
@@ -212,26 +195,23 @@ export function World({
   const shownKnown = directory.find((entity) => entity.entityId === shown?.entityId);
   const openSession = data?.sessions.sessions.find((session) => session.endedAt === null);
   const encounter = data?.encounter.encounter ?? null;
-  const actorId = data?.surroundings?.actingCharacterId ?? null;
   const heroName = directory.find((entry) => entry.entityId === actorId)?.name ?? t('Character');
   useReactionStage(encounter, actorId, shell, playerBook !== null);
   useFightTakesStage(encounter?.encounterId ?? null, details, () => {
-    setSelected(null);
-    if (shell.sheet === 'player-book') shell.dismissSheet();
+    dismiss();
+    const homeOpen = firstSheet !== null && shell.sheet === firstSheet;
+    if (homeOpen || (masterEdition && shell.sheet === 'encounter')) shell.dismissSheet();
   });
-  const battlefield = encounter !== null && sceneFor !== encounter.encounterId;
+  const { battlefield, chooseView } = useEncounterView(encounter);
+  const surface = gameSurface(inPersonBook, shell.sheet, battlefield);
+  const illustratedScene = !!((playerBook || masterEdition) && !battlefield && data && location);
   const view = scene.resource.status === 'ready' ? scene.resource.value : null;
   const presentIds = useMemo(() => new Set(view?.present.map((entity) => entity.entityId)), [view]);
   const presentOne = (entityId: string) => view?.present.find((one) => one.entityId === entityId);
   const presentImage = (entityId: string) => presentOne(entityId)?.image ?? null;
   const presentFigure = (entityId: string) => presentOne(entityId)?.figure ?? null;
-  const fought =
-    encounter !== null &&
-    view !== null &&
-    view.present.some((entity) =>
-      encounter.combatants.some((entry) => entry.entity.entityId === entity.entityId),
-    );
-  const battleMap = fought ? view.location.battleMap : null;
+  const fought = encounter?.combatants.some(({ entity }) => presentIds.has(entity.entityId));
+  const battleMap = fought ? (view?.location.battleMap ?? null) : null;
   const discovered = revealedIds(action.notice?.outcome);
   const notice = action.notice === dismissed ? null : action.notice;
   const speaking = conversation !== null && canAct && encounter === null;
@@ -243,16 +223,18 @@ export function World({
       : null;
 
   // The table's dice (Stage 510): the feed, the DM's requests, the rolls this perspective makes.
-  const dice = useDiceTableState(api, revision, effectivePerspective, acting ? actorId : null);
+  const dice = useDiceTableState(
+    api,
+    revision,
+    effectivePerspective,
+    acting ? actorId : null,
+    false,
+  );
   const outcome = (
     <ActionNotice
       notice={notice}
       status={action.status}
-      discovered={
-        data
-          ? data.knowledge.knowledge.filter((record) => discovered.includes(record.knowledgeId))
-          : []
-      }
+      discovered={knowledge.filter((record) => discovered.includes(record.knowledgeId))}
       quoteElsewhere={speaking && notice?.speakerId === conversation.npcId}
       onRetry={action.retry}
       onDismiss={() => {
@@ -266,14 +248,18 @@ export function World({
       <WorldPictures images={images} dm={isDm ? dmImages : null}>
         <main
           id="world-main"
-          className={`world-main${selected ? ' has-details' : ''}${battlefield ? ' has-battle' : ''}`}
+          className={`world-main${selected && !inPersonBook ? ' has-details' : ''}${battlefield ? ' has-battle' : ''}`}
           tabIndex={-1}
+          data-volume={surface}
         >
+          {surface === 'book' && <VolumeNavigation home={firstSheet} shell={shell} />}
           <SessionTitle slot={data ? sessionSlot : null} title={openSession?.title} />
           <div
             className={`stage${battlefield ? ' stage--battle' : ''}${speaking ? ' stage--talking' : ''}`}
           >
-            <Backdrop image={view?.location.image ?? null} settled={view !== null} />
+            {!illustratedScene && (
+              <Backdrop image={view?.location.image ?? null} settled={view !== null} />
+            )}
             {data && location ? (
               <Scene
                 location={location}
@@ -282,8 +268,14 @@ export function World({
                 directory={directory}
                 nearby={data.surroundings?.nearby ?? []}
                 selectedId={focus}
-                onSelect={select}
+                onSelect={(id, kind) => {
+                  select(id, kind);
+                }}
                 battlefield={battlefield}
+                onSceneTools={illustratedScene ? setSceneSlot : undefined}
+                masterAtTable={masterEdition}
+                inert={inPersonBook && shell.sheet !== null}
+                actorId={actorId}
                 rail={
                   <PartyRail api={api} encounter={encounter} selectedId={focus} onSelect={select} />
                 }
@@ -310,6 +302,10 @@ export function World({
                   )
                 }
               />
+            ) : playerBook && shell.sheet === 'player-book' && !actorId ? (
+              <div className="book-opening">
+                <SceneStatus resource={world.resource} settled={false} onRetry={world.retry} />
+              </div>
             ) : (
               <SceneStatus
                 resource={world.resource}
@@ -319,14 +315,14 @@ export function World({
             )}
             {data && encounter && (
               <CombatStage
-                playerField={playerBook ? (location?.name ?? t('Battlefield')) : undefined}
+                fieldName={location?.name ?? t('Battlefield')}
+                home={firstSheet}
+                openSheet={shell.openSheet}
                 api={api}
                 encounter={encounter}
                 revision={revision}
                 battlefield={battlefield}
-                onView={(chosen) => {
-                  setSceneFor(chosen === 'scene' ? encounter.encounterId : null);
-                }}
+                onView={chooseView}
                 actorId={actorId}
                 canAct={canAct || standIn !== null}
                 locked={action.locked}
@@ -339,6 +335,7 @@ export function World({
             )}
             {playerBook && actorId && (
               <LighthouseFolio
+                seat={playerBook}
                 api={api}
                 shell={shell}
                 actorId={actorId}
@@ -352,12 +349,11 @@ export function World({
                 onMeetingSlot={setMeetingSlot}
                 onSelect={select}
                 onReturn={() => {
-                  setSceneFor(null);
-                  setSelected(null);
+                  chooseView('battlefield');
+                  dismiss();
                   if (encounter) setViewing(null);
                   shell.dismissSheet();
                 }}
-                onCreated={playerBook.onCreated}
               />
             )}
             <PlacesSheet
@@ -367,7 +363,7 @@ export function World({
               locations={data ? locations : null}
               onView={(id) => {
                 setViewing(id);
-                setSelected(null);
+                dismiss();
                 setConversation(null);
               }}
               onExplore={(place) => {
@@ -412,9 +408,7 @@ export function World({
                 onWeather={setDmWeather}
                 onRun={action.run}
                 onActAs={onActAs}
-                onWorldChanged={() => {
-                  setRevision((value) => value + 1);
-                }}
+                onWorldChanged={refresh}
                 onShowEntity={(entityId, kind) => {
                   shell.dismissSheet();
                   select(entityId, kind);
@@ -424,6 +418,7 @@ export function World({
             {(!playerBook || !actorId) && (
               <Dock
                 isDm={isDm}
+                battlefield={battlefield}
                 shell={shell}
                 drafts={isDm ? authoring.drafts.length : 0}
                 characterId={acting ? actorId : null}
@@ -431,6 +426,7 @@ export function World({
             )}
           </div>
           <WorldOverlays
+            sceneSlot={shell.sheet === null ? sceneSlot : null}
             meetingSlot={meetingSlot}
             playerBook={playerBook}
             api={api}
@@ -450,8 +446,12 @@ export function World({
             outcome={outcome}
           />
           <DetailPanel
+            bookCard={inPersonBook}
+            onClose={closeDetails}
+            name={shownKnown?.name}
             panelRef={details}
             hidden={!selected}
+            entityId={shown?.entityId}
             contentKey={`${shown?.entityId ?? ''}|${String(revision)}`}
           >
             {shown && data && (

@@ -3,7 +3,7 @@ import { useT } from '@ltw/ui';
 import { useEffect, useId, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { keptWords } from './ending.ts';
 import { KeepsakeForm } from './keepsake-form.tsx';
 
@@ -134,6 +134,7 @@ export function FinishedCard({
                   setOpen(true);
                 }}
               >
+                <PlayerActionGlyph name="bookmark" />
                 {mine ? t('Change the keepsake') : t('Choose a keepsake')}
               </button>
             )}
@@ -142,6 +143,7 @@ export function FinishedCard({
               className={hero === null || mine ? 'primary-button' : undefined}
               onClick={onOpenBook}
             >
+              <PlayerActionGlyph name="chapter" />
               {t('Open the book')}
             </button>
           </div>

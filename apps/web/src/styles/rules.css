@@ -250,19 +250,14 @@
   padding: 0;
   border: 0;
   background: none;
-  color: inherit;
-  font: inherit;
-  text-decoration: underline dotted;
-  text-underline-offset: 3px;
-  cursor: pointer;
-}
-.srd-link {
   color: var(--teal);
-  text-decoration-style: solid;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
 }
 .srd-link:hover,
 .rule-term:hover {
-  color: var(--teal);
+  background: color-mix(in srgb, currentColor 12%, transparent);
 }
 .srd-table {
   margin: 0 0 12px;

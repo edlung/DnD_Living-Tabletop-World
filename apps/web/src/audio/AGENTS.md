@@ -1,6 +1,6 @@
 # The table's sound in the client (`src/audio/`, Stage 690)
 
-ADR 0059; work order `work-orders/STAGE_690.md`. Every sound is synthesized here, never recorded; what
+ADR 0059 and work order `work-orders/STAGE_690.md` cover synthesized ambience and cues. The Lighthouse dice use the microphone recordings documented in `../dice/samples/CREDITS.md`. What
 the table hears is the DM's choice from the table's state (`GET lobby` → `sound`), played on the table's
 screen and, online, on every member's screen.
 

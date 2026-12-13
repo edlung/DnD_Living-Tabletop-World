@@ -17,8 +17,13 @@ export function Glyph({
   readonly name: GlyphName;
   readonly className?: string;
 }) {
-  const style: GlyphStyle = { '--glyph': `url("${glyphUrl(name)}")` };
+  const style: GlyphStyle = { '--glyph': `var(--glyph-${name}, url("${glyphUrl(name)}"))` };
   return (
     <span className={className ? `glyph ${className}` : 'glyph'} style={style} aria-hidden="true" />
   );
+}
+
+/** The engraved mark shown beside a shared action in the Lighthouse book. */
+export function PlayerActionGlyph({ name }: { readonly name: GlyphName }) {
+  return <Glyph name={name} className="player-action-glyph" />;
 }

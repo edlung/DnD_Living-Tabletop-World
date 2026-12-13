@@ -5,6 +5,7 @@ import { Glyph } from '../visual/glyph.tsx';
 /** The table's occasional controls share one place, leaving the stage and its actions in view. */
 export function PlayerSettings({ children }: { readonly children: ReactNode }) {
   const t = useT();
+  const label = t('Table settings');
   const menu = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     const box = menu.current;
@@ -39,9 +40,9 @@ export function PlayerSettings({ children }: { readonly children: ReactNode }) {
   }, []);
   return (
     <details className="player-settings" ref={menu}>
-      <summary>
+      <summary title={label} aria-label={label}>
         <Glyph name="settings" />
-        <span>{t('Table settings')}</span>
+        <span>{label}</span>
       </summary>
       {children}
     </details>

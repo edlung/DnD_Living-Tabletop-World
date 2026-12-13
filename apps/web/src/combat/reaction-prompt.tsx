@@ -3,7 +3,7 @@ import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useId } from 'react';
 
 import { useResource } from '../api/resource.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { catalogUrl } from '../visual/ui-kit.ts';
 import { combatCommandFor, ignoreReaction } from './combat-bindings.ts';
 import { useCombatantLabels } from './labels.ts';
@@ -158,6 +158,7 @@ function SpellPrompt({
               onRun({ kind: 'command', command: ignoreReaction(actorId, window.windowId) });
             }}
           >
+            <PlayerActionGlyph name="cancel" />
             {t('Don’t interfere')}
           </button>
         )}

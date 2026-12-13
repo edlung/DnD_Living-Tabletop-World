@@ -28,7 +28,7 @@ export function dmPagesOf(t: Translate): readonly GuidePage[] {
       lines: [
         t('Pair the TV in Table screen: the TV shows a code, you type it.'),
         t(
-          'Show the agreement on the table’s screens and read it aloud. Everyone says “Understood” on their own screen; for a child without one, press “Said it aloud” in Session.',
+          'Read the agreement aloud from Session. Players press “Understood” on their phones. For a player who answers aloud, press “Said it aloud”.',
         ),
         t('Let everyone open “How to play” once: a few short pages.'),
       ],
@@ -37,10 +37,8 @@ export function dmPagesOf(t: Translate): readonly GuidePage[] {
       glyph: 'live',
       title: t('Opening the evening'),
       lines: [
-        t('In Session, choose where you play — at the table or online — and start the session.'),
-        t(
-          'From the second evening, open with “Previously…”: the table’s screens show last time’s chapter, and you read it aloud.',
-        ),
+        t('Give the session a title and press “Start the session” in Session.'),
+        t('From the second evening, open “Previously…” in Session to read the last chapter aloud.'),
       ],
     },
     {
@@ -61,9 +59,11 @@ export function dmPagesOf(t: Translate): readonly GuidePage[] {
       title: t('The table’s screen'),
       lines: [
         t(
-          'The TV shows only what the whole party knows: a scene, the battlefield, a picture, the Chronicle. Your secrets never go there.',
+          'In Table screen, choose an illustrated location the party knows. The television shows the battlefield when the party fights.',
         ),
-        t('You choose what it shows in Table screen; online, every player sees the same.'),
+        t(
+          'Public rolls appear over the scene or battlefield. Private rolls stay on the personal screens of the people who can see them.',
+        ),
       ],
     },
     {

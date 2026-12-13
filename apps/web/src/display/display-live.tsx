@@ -30,9 +30,12 @@ export function useFollowedCast(
   );
   const fight = useResource(`display-fight:${String(follows)}`, load);
   useRereadOn(refresh, fight.reread);
-  const fighting =
-    fight.resource.status === 'ready' && (fight.resource.value?.encounter ?? null) !== null;
-  return cast === null ? null : followedCast(cast, fighting);
+  if (!cast) return null;
+  const active = fight.resource.status === 'ready' ? fight.resource.value?.encounter : null;
+  const shown = followedCast(cast, !!active);
+  return active && shown.cast.kind === 'battlefield'
+    ? { ...shown, place: active.locationId }
+    : shown;
 }
 
 /**

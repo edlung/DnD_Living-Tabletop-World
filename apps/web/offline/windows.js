@@ -12,7 +12,7 @@
   const invitation = new URLSearchParams(location.hash.slice(1)).get('desk');
   const linked = Boolean(window.opener && /^[a-f0-9]{32}$/.test(invitation ?? ''));
   function ticket(role) {
-    const key = 'ltw:offline:window:' + role;
+    const key = window.TableSlots.scope('ltw:offline:window:' + role);
     try {
       const saved = sessionStorage.getItem(key);
       if (/^[a-f0-9]{32}$/.test(saved ?? '')) return saved;
@@ -23,7 +23,7 @@
       return nonce();
     }
   }
-  function host(allowed, { ready, message, changed }) {
+  function host(allowed, { ready, message, changed, closed, opening }) {
     const peers = new Map(allowed.map((role) => [role, { ticket: ticket(role) }]));
     const active = (role) => {
       const p = peers.get(role);
@@ -41,8 +41,9 @@
       const p = peers.get(role);
       p.port?.close();
       p.port = null;
+      opening?.(role);
       p.win = window.open(
-        `${role}.html#desk=${p.ticket}`,
+        `${role}.html#desk=${p.ticket}${role === 'player' && window.TableSlots.id ? '&slot=' + window.TableSlots.id : ''}`,
         `ltw-${role}-${p.ticket}`,
         'popup,width=1120,height=780',
       );
@@ -57,23 +58,28 @@
       const m = e.data;
       if (!localOrigin(e.origin) || !e.source || m?.type !== 'table-ready') return;
       const p = peers.get(m.role);
-      if (!p || m.ticket !== p.ticket || (active(m.role) && p.win !== e.source)) return;
+      if (!p || e.source.closed || m.ticket !== p.ticket || (active(m.role) && p.win !== e.source))
+        return;
       if (p.port && p.instance === m.instance && p.win === e.source) return;
+      const rebound = Boolean(p.port);
       p.port?.close();
       const channel = new MessageChannel();
       p.win = e.source;
       p.instance = m.instance;
       p.port = channel.port1;
-      p.port.onmessage = ({ data }) => message?.(m.role, data);
+      p.port.onmessage = ({ data }) => {
+        if (p.port === channel.port1 && active(m.role)) message?.(m.role, data);
+      };
       e.source.postMessage({ type: 'table-bind', ticket: p.ticket }, origin, [channel.port2]);
-      ready?.(m.role);
+      ready?.(m.role, rebound);
       changed?.();
     });
     setInterval(() => {
-      for (const p of peers.values())
+      for (const [role, p] of peers)
         if (p.win?.closed) {
           p.port?.close();
           p.win = p.port = null;
+          closed?.(role);
           changed?.();
         }
     }, 700);
@@ -86,12 +92,28 @@
       },
     };
   }
-  function join(role, receive) {
+  function join(role, receive, disconnected) {
     if (!linked || !roles.includes(role)) return { send: () => false };
+    // Linked receivers need neither the opener's invitations nor the
+    // per-encounter layouts a browser may have cloned into the child.
+    try {
+      for (const key of Object.keys(sessionStorage)) {
+        if (/^ltw:offline:(?:battle:|window:|projected(?:$|:))/.test(key))
+          sessionStorage.removeItem(key);
+      }
+    } catch {
+      // The live connection also works without session storage.
+    }
     let port;
     const instance = nonce();
+    function detach() {
+      if (!port) return;
+      port.close();
+      port = null;
+      disconnected?.();
+    }
     function knock() {
-      if (!window.opener || window.opener.closed) return;
+      if (!window.opener || window.opener.closed) return detach();
       window.opener.postMessage(
         { type: 'table-ready', role, ticket: invitation, instance },
         origin,
@@ -106,9 +128,12 @@
         !e.ports[0]
       )
         return;
-      port?.close();
-      port = e.ports[0];
-      port.onmessage = ({ data }) => receive(data);
+      detach();
+      const receiver = e.ports[0];
+      port = receiver;
+      receiver.onmessage = ({ data }) => {
+        if (port === receiver) receive(data);
+      };
     });
     knock();
     // Rebind if the master reloads while the TV is still displaying a frame.
@@ -122,5 +147,5 @@
       },
     };
   }
-  window.TableWindows = { host, join, linked };
+  window.TableWindows = { host, join, linked, nonce };
 })();

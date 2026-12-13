@@ -1,0 +1,435 @@
+{
+  "title": "Ярмарка невозможных ремёсел",
+  "sheets": {
+    "story-impossible-fair-1": {
+      "originalSha256": "3ddace69209ea0f99e4aa2ef0010c59f296b3654e0c42e8619f0e6b1888a83de",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Ярмарка невозможных ремёсел. Ярмарка Складок занимает ровную площадь между разноцветными дверями в волшебные земли. Здесь встречаются люди, гномы, саламандры и стеклянные жители обычного человеческого роста. Площадь… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Прилавок с пустой вывеской · Над Ярмаркой Складок звонит первый вечерний колокол, и двери по краю площади открываются одна за… | Покупатель раньше названия | Третий подход | Шарф в настоящем разговоре\nRow 2, from left to right: Wide view. Переулок примерок · Второй ярмарочный вечер начинается с ветра из каменной двери: он пахнет мелом и гонит по мостовой… | Показать вместо придумать за другого | Шарф видит двоих | Ткань, которая любит забывать рисунок\nRow 3, from left to right: Wide view. Мастерская Севры Четверть · Третий вечер приходит с тёплым ветром из пламенной двери, и белые шарфы над мастерской Севры… | Сегодня танцует, завтра чисто | Неподвижная проба из нижнего ящика | Кайма вокруг дела\nRow 4, from left to right: Wide view. Открытый верстак · Четвёртый вечер пахнет воском и мокрой бумагой: над лавкой выворачиваемых сумок сушатся выкройки,… | Не туда напечатанная польза | Три двери к одному объяснению | Из украшения в рабочую вещь\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-impossible-fair-5": {
+      "originalSha256": "acf3e658c0d2709fda6f334e0af063a74c62324b81fc4a2f2e931ac6832b1d49",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Ярмарка невозможных ремёсел. Ярмарка Складок занимает ровную площадь между разноцветными дверями в волшебные земли. Здесь встречаются люди, гномы, саламандры и стеклянные жители обычного человеческого роста. Площадь… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Прилавок с пустой вывеской · Пятый вечер — середина ярмарочной недели, и на Складках это заметно: торговцы уже зовут друг друга… | Посмотреть последнюю неудобную работу | Обещание, которое можно показать | Материал имеет своё назначение\nRow 2, from left to right: Wide view. Терраса косых порывов · Шестой вечер выдаётся ветреным. Терраса косых порывов скрипит под ногами, как палуба: на верёвках… | Соблазн большого обещания | Порыв между сухими полотнами | Покупатель моет по-своему\nRow 3, from left to right: Wide view. Прилавок с пустой вывеской · Седьмой вечер — предпоследний, и Ярмарка Складок заметно стихает: у дверей по краю площади уже… | Одинаково понятно, по-разному сделано | Молчание изготовителя | Что завтра действительно уходит с прилавка\nRow 4, from left to right: Wide view. Стол первой работы · Восьмой вечер — последний. Двери по краю Ярмарки Складок открыты настежь: торговцы уносят тюки в… | Рабочее место покупателя | Сумка или две половины застёжки | Клеймо и следующий вопрос\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-useful-thing",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "fc1d319022119b75bbaa15fd059ee5fe5cf77c3cd8a0b686a681dd095d0b9602",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-useful-thing",
+      "page": "first-useful-thing-scene-1",
+      "file": "01-01.webp",
+      "sha256": "bf92ea753a586dd20db4cadefb55b7a1d68de135feefd222ca1e0ded2e47242e",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-useful-thing",
+      "page": "first-useful-thing-scene-2",
+      "file": "01-02.webp",
+      "sha256": "f8e6bf561b57d7bed3ffc45c1a441b2e7f376f31e0b88ac67dfb19aa9d1ace29",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-useful-thing",
+      "page": "first-useful-thing-scene-3",
+      "file": "01-03.webp",
+      "sha256": "fdd9ec7cab3c322f9e5461977231a8bcb72d957d59bac0ddd967963db9193e0d",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "customers-have-directions",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "e78b0144816d244bbecf2d64168d9983df7a0c0e1355e804df1e2f8384f83f6d",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "customers-have-directions",
+      "page": "customers-have-directions-scene-1",
+      "file": "02-01.webp",
+      "sha256": "205d4c4f7e2aa1a5fbedc50a0062f7448e63176180097047407c88529785baf7",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "customers-have-directions",
+      "page": "customers-have-directions-scene-2",
+      "file": "02-02.webp",
+      "sha256": "9fd3ab8d7c172d267cb56ac640f26d092af29b2207d34cdfaffd571299e66df9",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "customers-have-directions",
+      "page": "customers-have-directions-scene-3",
+      "file": "02-03.webp",
+      "sha256": "a46e1f884d4394db16855aaf681467ecc034fca1bed70eb9707afa352a2a5fd5",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-good-rival",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "b1d4268dfca136740eb1f8b6c60b8a404cd356f2a2883e2a38b8dd582c0e3178",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-good-rival",
+      "page": "a-good-rival-scene-1",
+      "file": "03-01.webp",
+      "sha256": "ce2bf2d760e1160a2536faa4be8c249ca45479534dc9d1068bc71c366245b5c3",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-good-rival",
+      "page": "a-good-rival-scene-2",
+      "file": "03-02.webp",
+      "sha256": "46b967f3414031c4205f1707ebd7c872116a98b3703990c9ce223f4198a8ad4c",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "a-good-rival",
+      "page": "a-good-rival-scene-3",
+      "file": "03-03.webp",
+      "sha256": "9d430ef0aaa9086de233ee595726e1d3e62e98e66be16bd08c2b4eece8118b14",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "useful-mistake",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "ef399ceaf84e0f5c9ef44468e8db53c2d7f2c3ee37a233cb6822a340f6d71162",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "useful-mistake",
+      "page": "useful-mistake-scene-1",
+      "file": "04-01.webp",
+      "sha256": "ad3e11abd07aefaffba08d0a0020ee50e824a524b67a7c070deb4ca7f136c572",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "useful-mistake",
+      "page": "useful-mistake-scene-2",
+      "file": "04-02.webp",
+      "sha256": "3e8b49fbda9e0cc7e80caa371be9d131bbee8491f0c66f1ffde2508e4ac76135",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "useful-mistake",
+      "page": "useful-mistake-scene-3",
+      "file": "04-03.webp",
+      "sha256": "9b502c91e3fc0f93f72f769eb1d948225909289d1591266eef1b7896a98a0f28",
+      "sheet": "story-impossible-fair-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "one-clear-order",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "fbf7df0f06b4d3b963f3cdb617e4580f2e6340c76ec588e90af1fc311893f254",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-clear-order",
+      "page": "one-clear-order-scene-1",
+      "file": "05-01.webp",
+      "sha256": "b2e1483f3484006ff97e524969a500c401e908461851a324e2baa29c1a3d22c1",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-clear-order",
+      "page": "one-clear-order-scene-2",
+      "file": "05-02.webp",
+      "sha256": "a56a6885c255d6357917f83510e2dd9515c74e7e01d4220524b3464511d73fcc",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-clear-order",
+      "page": "one-clear-order-scene-3",
+      "file": "05-03.webp",
+      "sha256": "a935b153c4106281a532b17d0df747883f73390dac25878c23aef9c12ddb1538",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "what-the-pattern-cannot-do",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "13bec3a7fac1c406ee065ee942fec2e100afc1cafd6dc289b0ff338c74868caf",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "what-the-pattern-cannot-do",
+      "page": "what-the-pattern-cannot-do-scene-1",
+      "file": "06-01.webp",
+      "sha256": "dae5024eb338b9eabe322e0f019ce0fbd18b82d2d90fc92648be051dc7c6b51d",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "what-the-pattern-cannot-do",
+      "page": "what-the-pattern-cannot-do-scene-2",
+      "file": "06-02.webp",
+      "sha256": "145da7fece1701740efddcb8cac2d668bbc552608116233463f9fff9cbb52cb0",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "what-the-pattern-cannot-do",
+      "page": "what-the-pattern-cannot-do-scene-3",
+      "file": "06-03.webp",
+      "sha256": "34175ebc687f1916e15985c72d1585b391cfd38b5408223b379625d29af84a55",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "make-it-repeatable",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "0fb4d68d0de16e0e4424049383324c0c5256670ca06dd0518b112fb833c17cea",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "make-it-repeatable",
+      "page": "make-it-repeatable-scene-1",
+      "file": "07-01.webp",
+      "sha256": "570722e6a4a2d05709256414b643cddd35fa43019b9107c2e03216e1bcc51b36",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "make-it-repeatable",
+      "page": "make-it-repeatable-scene-2",
+      "file": "07-02.webp",
+      "sha256": "362e47bbe925fa15216a26f073b107ca451586fac7533ffdf68c45294e2e7bed",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "make-it-repeatable",
+      "page": "make-it-repeatable-scene-3",
+      "file": "07-03.webp",
+      "sha256": "d2d8acd0903126260745477b32a2567bb62c4f859af6a8db3e62fa16bb6cab2b",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-thing-leaves-your-hands",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "16cdc1c4bc5af41c94726ad140e09341ce383c6cfb74bc3571d6940823787b19",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-thing-leaves-your-hands",
+      "page": "the-thing-leaves-your-hands-scene-1",
+      "file": "08-01.webp",
+      "sha256": "90c96ab4c82d6e1574cfd3fe8a8b58cfdc24b5c207864c6ed33560928a668a47",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-thing-leaves-your-hands",
+      "page": "the-thing-leaves-your-hands-scene-2",
+      "file": "08-02.webp",
+      "sha256": "104302a63ae3b4744423dcf70ad392cd24ad19dc9481f24684fe85ecb5e4b7f6",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-thing-leaves-your-hands",
+      "page": "the-thing-leaves-your-hands-scene-3",
+      "file": "08-03.webp",
+      "sha256": "52eddaf297de1f856be172297cfab4d1351e2dff11a22c20ea9b53e137c81913",
+      "sheet": "story-impossible-fair-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { KEEPSAKE_LINE_CHARS, type KeepsakeView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useEffect, useId, useRef, useState } from 'react';
@@ -74,6 +75,7 @@ export function KeepsakeForm({
         </p>
         <div className="action-row">
           <button type="button" onClick={onCancel}>
+            <PlayerActionGlyph name="time" />
             {t('Not now')}
           </button>
         </div>
@@ -154,14 +156,17 @@ export function KeepsakeForm({
       )}
       <div className="action-row">
         <button type="submit" className="primary-button" aria-disabled={busy}>
+          <PlayerActionGlyph name="bookmark" />
           {t('Keep this')}
         </button>
         {kept !== null && (
           <button type="button" aria-disabled={busy} onClick={() => void send(null)}>
+            <PlayerActionGlyph name="discard" />
             {t('Keep nothing')}
           </button>
         )}
         <button type="button" aria-disabled={busy} onClick={onCancel}>
+          <PlayerActionGlyph name="time" />
           {t('Not now')}
         </button>
       </div>

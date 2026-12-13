@@ -6,8 +6,40 @@ import { registerRussian } from '@ltw/ui';
  * ribbon «закладка».
  */
 registerRussian({
+  'When the time comes, you can pause the game or keep playing.':
+    'В назначенное время можно будет взять перерыв или продолжить игру.',
+  'The table’s screen plays it.': 'Звук играет на телевизоре.',
+  'The television shows the location, combat and public dice throws.':
+    'На телевизоре видны локация, бой и общие броски кубиков.',
+  'On the television': 'На телевизоре',
+  'Illustrated location': 'Иллюстрация места',
+  'Combat opens with initiative. Each public throw plays over the table, then the illustration or the fight returns.':
+    'С началом боя появится поле и очередь ходов. Открытый бросок виден всем. Когда кубики остановятся, вернётся локация или бой.',
+  'Show these throws to the table': 'Показывать эти броски за столом',
+  'Ability throw {n}': 'Бросок характеристик · {n}',
+  'Player at the table': 'Игрок за столом',
+
+  'Joining for the first time?': 'Впервые за столом?',
+  'In this section': 'На этих страницах',
+  'Go to: {title}': 'Перейти к разделу «{title}»',
+  Illustrations: 'Иллюстрации',
+  'At the DM’s table': 'На столе мастера',
+  'Back to the story': 'К тексту сцены',
   // The dock, the bookmarks
   Book: 'Книга',
+  'Behind the screen': 'За ширмой',
+  'DM’s book': 'Книга мастера',
+  'Table {number}': 'Стол {number}',
+  'Open the DM’s book': 'Открыть книгу мастера',
+  'Open the DM’s book: {campaign}': 'Открыть книгу мастера «{campaign}»',
+  'Chapters in the Chronicle: {count}': 'Глав в хронике: {count}',
+  'No chapters in the Chronicle yet': 'В хронике пока нет глав',
+  'Opening the campaign book…': 'Открываем книгу кампании…',
+  'Could not open the campaign book.': 'Не удалось открыть книгу кампании.',
+  Pack: 'Рюкзак',
+  'Create a hero': 'Создать героя',
+  'Earlier in the turn order': 'Предыдущие участники очереди',
+  'Later in the turn order': 'Следующие участники очереди',
   'Battle panels': 'Панели боя',
   'Expand the map': 'Развернуть карту',
   'After the session, the DM chooses the moments your party will remember. Its chapter will appear here.':
@@ -16,11 +48,14 @@ registerRussian({
   'My hero': 'Герой',
   'All player actions': 'Все действия',
   'Back to book': 'В книгу',
+  'Dice table': 'Стол бросков',
+  'Close dice table': 'Закрыть стол бросков',
   'Roll d20': 'Бросить d20',
   'Your turn · open battlefield': 'Ваш ход · На поле боя',
   Battle: 'Бой',
   'Player’s book': 'Книга игрока',
   'Pages of your book': 'Закладки книги игрока',
+  'Book sections: {page}': 'Закладки книги · {page}',
   Adventure: 'Приключение',
   'Field journal': 'Дневник',
   'Table gathering': 'Встреча',
@@ -76,6 +111,7 @@ registerRussian({
   'No picture for this page yet': 'Для этой страницы пока нет иллюстрации',
   'The picture is loading…': 'Иллюстрация загружается…',
   'This moment': 'На картинке',
+  'Book illustration': 'Иллюстрация книги',
   'This place': 'Это место',
   'The chapter’s place': 'Место главы',
   'Enlarge the picture: {name}': 'Увеличить иллюстрацию: {name}',
@@ -87,6 +123,9 @@ registerRussian({
   '{count} pages, about {minutes} minutes': '{count} стр., около {minutes} мин',
   'Heroes’ level': 'Уровень героев',
   'The campaign’s note for the DM': 'Совет автора',
+  'A turn for everyone': 'Место для каждого',
+  'Use prompts for the heroes at the table. Anyone can pass or answer in private.':
+    'Выберите вопросы для тех, кто за столом. Каждый может пропустить свой ход в разговоре или ответить наедине.',
   'If the party changed the plan': 'Если отряд свернул с плана',
   'Ask the table': 'Спросите игроков',
   'The roll': 'Бросок',

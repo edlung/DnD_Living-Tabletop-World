@@ -18,6 +18,7 @@ import {
   SRD_SPECIES,
   SRD_SPELLS,
   backgroundIn,
+  backgroundSpellList,
   classCasting,
   classIn,
   featIn,
@@ -142,6 +143,7 @@ function optionsIn(language: ReferenceLanguage): Omit<CharacterOptionsResponse, 
     }),
     backgrounds: SRD_BACKGROUNDS.map((background) => {
       const shown = backgroundIn(background, language);
+      const list = backgroundSpellList(background.feat);
       return {
         backgroundId: background.backgroundId,
         language: shown.language,
@@ -149,6 +151,7 @@ function optionsIn(language: ReferenceLanguage): Omit<CharacterOptionsResponse, 
         abilityScores: background.abilityScores,
         feat: shown.value.feat,
         featId: background.featId,
+        ...(list ? { magicInitiateList: list } : {}),
         skills: background.skills,
         tools: tools(background.creation.tools),
         equipment: equipment(background.creation.equipment),

@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { describePlayerAction } from '../dm/history-text.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 
 /** What was told: the player's own command, put into words at each render (a language switch). */
 type Told = UndoneActionsResponse['actions'][number];
@@ -91,6 +91,7 @@ export function UndoneNotice({
                 setTold([]);
               }}
             >
+              <PlayerActionGlyph name="confirm" />
               {t('Understood')}
             </button>
           </div>

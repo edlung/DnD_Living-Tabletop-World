@@ -7,6 +7,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from sources import CAMPAIGNS, MATERIALS, OUT, ROOT, THEMES, authored, builtin, read
+from story_art import story_pages
 
 
 class References(HTMLParser):
@@ -48,7 +49,8 @@ def check_book(source, theme, counts):
     pack = source.parent
     shelf = ROOT / "fixtures/campaign-library" / pack.name
     offline = pack / "assets/table-editions"
-    for variant in read(shelf / "library.json")["variants"]:
+    library = read(shelf / "library.json")
+    for variant in library["variants"]:
         edition = shelf / variant["file"]
         assert (offline / edition.name).read_bytes() == edition.read_bytes(), (pack, edition)
     portable = References()
@@ -59,6 +61,27 @@ def check_book(source, theme, counts):
     assert title in theme["names"], pack
     dm = unescape((pack / ("guide.html" if (pack / "guide.html").is_file() else "index.html")).read_text())
     public = unescape((pack / "players.html").read_text())
+    assert 'story-art/' not in public, pack
+    figures = [p for p in library["pictures"] if p['purpose'] == 'figure']
+    printed = pack / 'tokens.html'
+    if printed.is_file():
+        sheet = References()
+        sheet.feed(printed.read_text())
+        paths = [pack / url for url in sheet.urls if url.endswith('.webp')]
+        assert len(paths) == len(figures), printed
+        expected = {r['sha256'] for r in figures}
+        assert len(expected) == len(paths), printed
+        assert {sha256(path.read_bytes()).hexdigest() for path in paths} == expected, printed
+        counts['printed_figures'] += len(paths)
+    if 'Фигуры противников' in dm:
+        for row in figures:
+            if row['file'].startswith('encounter-actor-'):
+                assert str((ROOT/row['source']).relative_to(pack)) in dm, (pack,row['file'])
+    story = story_pages(pack.name)
+    gallery = (offline / 'gallery.html').read_text()
+    for _, pictures in story:
+        for _, path in pictures:
+            assert '../story-art/' + path.name in gallery, path
     world, cast = read(source / "world.json"), read(source / "cast.json")
     secrets = world["truth"] + [c["secret"] for c in cast["npcs"]]
     assert all(s not in public for s in secrets if len(s) > 18), pack
@@ -75,6 +98,12 @@ def check_book(source, theme, counts):
         number = s["number"]
         file = pack / (f"sessions/{number:02}.html" if (pack / "guide.html").exists() else f"session-{number}.html")
         content = " ".join(unescape(file.read_text()).split())
+        pictures = story[number - 1][1]
+        assert len(pictures) == len(s["scenes"]) + 1, file
+        assert content.count('data-book-plate') == len(pictures), file
+        for _, path in pictures:
+            assert 'assets/story-art/' + path.name in content, (file, path)
+        counts['illustrations'] += len(pictures)
         assert all(s[k] for k in ("goal", "location", "readAloud", "dmNote", "consequences", "spotlight")), file
         assert len(s["consequences"]) >= 2 and set(s["clues"]) <= clues, file
         for note in notes:

@@ -1,3 +1,5 @@
+import { PostgresStudio } from './characters/studio-store.ts';
+import type { PortraitArtist } from './images/hero-portrait.ts';
 import { loadBuiltInBooks } from './book/book-source.ts';
 import { PostgresBookPlaceStore } from './book/postgres-book-place-store.ts';
 import { join } from 'node:path';
@@ -171,8 +173,13 @@ async function main(): Promise<void> {
   const initialContent = new PostgresCampaignInitialContentStore(pool);
   // Before the server listens: a generator that cannot be built stops the start (ADR 0035 §1).
   let generator: ImageGenerator;
+  let portraitArtist: PortraitArtist | undefined;
   try {
     generator = await imageGenerator(config, pool, logger);
+    if (config.assets.heroPortraitKey) {
+      const { openAiPortrait } = await import('./images/hero-portrait.ts');
+      portraitArtist = openAiPortrait(config.assets.heroPortraitKey, new PostgresImageLedger(pool));
+    }
   } catch (error) {
     logger.error('image generator unavailable; not starting');
     await ai.accounting.shutdown();
@@ -278,6 +285,10 @@ async function main(): Promise<void> {
       now: () => new Date().toISOString(),
     },
     assets: { contents },
+    studio: {
+      store: new PostgresStudio(pool),
+      ...(portraitArtist ? { artist: portraitArtist } : {}),
+    },
     quests,
     questsByLanguage,
     preparedEncounters,

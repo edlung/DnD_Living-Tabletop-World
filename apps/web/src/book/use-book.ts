@@ -12,6 +12,7 @@ import type { WorldApi } from '../api/client.ts';
 export interface DmBook {
   /** Null while it loads, when the campaign has no book, and for anyone but the DM. */
   readonly opened: OpenedBook | null;
+  readonly status: 'loading' | 'ready' | 'error';
   readonly place: BookPlace;
   readonly setPlace: (change: (place: BookPlace) => BookPlace) => void;
   /** The last write of the place did not reach the server. */
@@ -23,16 +24,27 @@ export interface DmBook {
 const EMPTY: BookPlace = { ribbon: null, played: [], notes: {} };
 const WRITE_AFTER_MS = 600;
 
+interface HeldBook {
+  readonly api: WorldApi;
+  readonly opened: OpenedBook | null;
+  readonly status: DmBook['status'];
+  readonly place: BookPlace;
+  /** A re-read must preserve the DM's edits. */
+  readonly touched: boolean;
+}
+
+const newRead = (api: WorldApi): HeldBook => ({
+  api,
+  opened: null,
+  status: 'loading',
+  place: EMPTY,
+  touched: false,
+});
+
 export function useDmBook(api: WorldApi, isDm: boolean): DmBook {
   // Everything is held for one campaign's API: another campaign in the same tab starts empty.
-  const [held, setHeld] = useState<{
-    readonly api: WorldApi;
-    readonly opened: OpenedBook | null;
-    readonly place: BookPlace;
-    /** The DM changed the place here: a re-read never takes that back. */
-    readonly touched: boolean;
-  }>({ api, opened: null, place: EMPTY, touched: false });
-  const current = held.api === api ? held : { api, opened: null, place: EMPTY, touched: false };
+  const [held, setHeld] = useState(() => newRead(api));
+  const current = held.api === api ? held : newRead(api);
   const [unsaved, setUnsaved] = useState(false);
   const [round, setRound] = useState(0);
   useEffect(() => {
@@ -41,13 +53,24 @@ export function useDmBook(api: WorldApi, isDm: boolean): DmBook {
     api
       .get<CampaignBookResponse>('dm/book', abort.signal, false)
       .then(({ book }) => {
+        if (abort.signal.aborted) return;
         setHeld((before) => {
-          const mine =
-            before.api === api ? before : { api, opened: null, place: EMPTY, touched: false };
-          return { ...mine, opened: book, place: book && !mine.touched ? book.place : mine.place };
+          const mine = before.api === api ? before : newRead(api);
+          return {
+            ...mine,
+            status: 'ready',
+            opened: book,
+            place: book && !mine.touched ? book.place : mine.place,
+          };
         });
       })
-      .catch(() => undefined);
+      .catch(() => {
+        if (!abort.signal.aborted)
+          setHeld((before) => ({
+            ...(before.api === api ? before : newRead(api)),
+            status: 'error',
+          }));
+      });
     return () => {
       abort.abort();
     };
@@ -80,8 +103,7 @@ export function useDmBook(api: WorldApi, isDm: boolean): DmBook {
   const setPlace = useCallback(
     (change: (place: BookPlace) => BookPlace) => {
       setHeld((before) => {
-        const mine =
-          before.api === api ? before : { api, opened: null, place: EMPTY, touched: false };
+        const mine = before.api === api ? before : newRead(api);
         const next = change(mine.place);
         if (next === mine.place) return before;
         if (pending.current) clearTimeout(pending.current.timer);
@@ -96,6 +118,7 @@ export function useDmBook(api: WorldApi, isDm: boolean): DmBook {
   }, []);
   return {
     opened: isDm ? current.opened : null,
+    status: current.status,
     place: current.place,
     setPlace,
     unsaved,

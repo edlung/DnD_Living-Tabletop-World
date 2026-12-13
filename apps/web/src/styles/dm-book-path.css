@@ -20,6 +20,9 @@
   align-items: baseline;
   gap: 0.3rem 1rem;
 }
+.dmb-path-front {
+  display: contents;
+}
 .dmb-path .dmb-path-head > h3 {
   margin: 0;
   color: var(--rubric);
@@ -122,10 +125,11 @@
 .dmb-select {
   min-block-size: 44px;
   max-inline-size: 100%;
-  padding: 0 0.6rem;
+  padding-block: 0;
+  padding-inline-start: 0.6rem;
   border: 1px solid color-mix(in srgb, var(--page-ink) 68%, transparent);
   border-radius: 6px;
-  background: color-mix(in srgb, var(--page) 70%, white);
+  background-color: color-mix(in srgb, var(--page) 70%, white);
   color: var(--page-ink);
   font: inherit;
 }

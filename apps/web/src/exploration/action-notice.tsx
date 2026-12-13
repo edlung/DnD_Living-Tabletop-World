@@ -2,7 +2,7 @@ import type { KnowledgeView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 
 import { useReservedHeight } from '../shell/reserved-height.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 import { KnowledgeCards } from '../visual/knowledge-cards.tsx';
 import type { ActionNotice as Notice } from './use-action.ts';
@@ -55,7 +55,12 @@ export function ActionNotice({
           </p>
         )}
         {notice.speech && !quoteElsewhere && <blockquote>{notice.speech}</blockquote>}
-        {status === 'uncertain' && <button onClick={onRetry}>{t('Retry action')}</button>}
+        {status === 'uncertain' && (
+          <button onClick={onRetry}>
+            <PlayerActionGlyph name="refresh" />
+            {t('Retry action')}
+          </button>
+        )}
       </section>
       {discovered.length > 0 && (
         <section className="discovered-knowledge" aria-label={t('New knowledge')}>

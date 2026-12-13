@@ -66,7 +66,10 @@ test('a late accepted action cannot restore a previously selected object', async
     .getByRole('button', { name: 'Ask about Merchant Guild caravan', exact: true })
     .click();
   await pending.requested;
-  await page.getByRole('button', { name: 'Elowen Starwhisper', exact: true }).click();
+  await page
+    .getByRole('list', { name: 'Visible world objects' })
+    .getByRole('button', { name: 'Elowen Starwhisper', exact: true })
+    .click();
   await expect(
     entityDetails(page).getByRole('heading', { name: 'Elowen Starwhisper', exact: true }),
   ).toBeVisible();
@@ -91,7 +94,10 @@ test('late recalled memories cannot replace the current object context', async (
   );
   await entityDetails(page).getByRole('button', { name: 'Recall memories', exact: true }).click();
   await pending.requested;
-  await page.getByRole('button', { name: 'Elowen Starwhisper', exact: true }).click();
+  await page
+    .getByRole('list', { name: 'Visible world objects' })
+    .getByRole('button', { name: 'Elowen Starwhisper', exact: true })
+    .click();
   await expect(
     entityDetails(page).getByRole('heading', { name: 'Elowen Starwhisper', exact: true }),
   ).toBeVisible();

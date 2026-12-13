@@ -85,7 +85,10 @@ test('explicit activation opens the stored world, prepared party, normal player 
   const context = await browser.newContext(),
     player = await context.newPage();
   await openInvitation(player, playerLink);
-  await player.getByRole('button', { name: 'Alena', exact: true }).click();
+  await player
+    .getByRole('region', { name: 'At the table', exact: true })
+    .getByRole('button', { name: 'Alena', exact: true })
+    .click();
   await player.getByRole('button', { name: 'Full character sheet', exact: true }).click();
   await expect(
     player.getByRole('complementary', { name: 'Entity details', exact: true }),

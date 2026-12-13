@@ -1,5 +1,5 @@
 (() => {
-  const { el, esc, icon, panel, signed, tell } = window.AtTable;
+  const { el, esc, icon, panel, signed } = window.AtTable;
   const dice = window.LighthouseDiceAssets;
   const actors = {
     dm: 'Мастер',
@@ -15,20 +15,45 @@
     wis: 'Мудрость',
     cha: 'Харизма',
   };
+  const skills = {
+    perception: 'Внимательность',
+    investigation: 'Анализ',
+    insight: 'Проницательность',
+    survival: 'Выживание',
+    arcana: 'Магия',
+    stealth: 'Скрытность',
+    athletics: 'Атлетика',
+    acrobatics: 'Акробатика',
+    'sleight-of-hand': 'Ловкость рук',
+    history: 'История',
+    nature: 'Природа',
+    religion: 'Религия',
+    'animal-handling': 'Уход за животными',
+    medicine: 'Медицина',
+    deception: 'Обман',
+    intimidation: 'Запугивание',
+    performance: 'Выступление',
+    persuasion: 'Убеждение',
+  };
+  const checks = { ...abilities, ...skills };
   let generation = 0,
     stages = [],
-    timer,
     restore,
     inert = [];
   function valid(r) {
     return (
       r &&
+      Object.keys(r).length === 6 &&
+      ['actor', 'sides', 'modifier', 'check', 'faces', 'seed'].every((k) => Object.hasOwn(r, k)) &&
+      typeof r.actor === 'string' &&
+      typeof r.check === 'string' &&
       Object.hasOwn(actors, r.actor) &&
-      (r.check === '' || Object.hasOwn(abilities, r.check)) &&
-      [6, 20].includes(r.sides) &&
+      (r.check === '' || (r.sides === 20 && Object.hasOwn(checks, r.check))) &&
+      [4, 6, 8, 20].includes(r.sides) &&
       Array.isArray(r.faces) &&
       (r.faces.length === 1 || (r.faces.length === 2 && r.sides === 6)) &&
-      r.faces.every((v) => Number.isInteger(v) && v >= 1 && v <= r.sides) &&
+      Object.keys(r.faces).length === r.faces.length &&
+      Array.from(r.faces).every((v) => Number.isInteger(v) && v >= 1 && v <= r.sides) &&
       Number.isInteger(r.modifier) &&
       Math.abs(r.modifier) <= 20 &&
       Number.isInteger(r.seed) &&
@@ -48,10 +73,11 @@
   }
   function clear() {
     generation++;
-    clearTimeout(timer);
+    window.RollLink.stop();
     stages.forEach((s) => s.dispose());
     stages = [];
     const host = el('throw');
+    const wasOpen = !host.hidden;
     host.hidden = true;
     host.replaceChildren();
     inert.forEach((e) => {
@@ -60,8 +86,9 @@
     inert = [];
     restore?.focus();
     restore = null;
+    if (wasOpen) host.dispatchEvent(new Event('throw-end'));
   }
-  async function play(r, { tv = false, done } = {}) {
+  async function play(r, { tv = false, dc, route = 'Только я', ticket } = {}) {
     if (!valid(r)) return;
     clear();
     const run = generation,
@@ -73,11 +100,12 @@
       r.sides +
       (r.modifier ? ' ' + signed(r.modifier) : '');
     host.hidden = false;
-    host.innerHTML = `<div class="throw-caption"><span class="fine pale">${esc(actors[r.actor])}</span><h2>${esc(abilities[r.check] ?? 'Бросок кубиков')}</h2></div>
+    host.innerHTML = `<div class="throw-caption"><span class="fine pale">${esc(actors[r.actor])}</span>${tv ? '' : `<span role="status" data-roll-route>${esc(route)}</span>`}<h2>${esc(checks[r.check] ?? 'Бросок кубиков')}</h2></div>
       <div class="throw-field" data-count="${r.faces.length}">${r.faces.map(() => dice.surface(r.sides)).join('')}</div>
-      <div class="throw-receipt" role="status"><span class="fine pale">${formula}</span><strong data-roll-result>…</strong><span class="arithmetic"></span></div>
+      <div class="throw-receipt" role="status"><span class="fine pale">${formula}</span><strong data-roll-result>…</strong><span class="arithmetic"></span>${!tv && Number.isInteger(dc) ? '<span data-verdict></span>' : ''}</div>
       ${tv ? '' : `<button class="plate-button end-throw" aria-label="Закрыть результат">${icon('close')}Закрыть</button>`}`;
     if (!tv) {
+      if (ticket) window.RollLink.watch(host.querySelector('[data-roll-route]'), ticket, route);
       restore = document.activeElement;
       inert = [...host.parentElement.children].filter(
         (e) => e !== host && e.id !== 'notice' && !e.inert,
@@ -89,8 +117,20 @@
       host.setAttribute('aria-modal', 'true');
       host.querySelector('button').onclick = clear;
       host.querySelector('button').focus();
+      if (window.TableProjector?.active()) {
+        const hide = document.createElement('button');
+        hide.className = 'plate-button stop-tv';
+        hide.dataset.stopTv = '';
+        hide.textContent = 'Скрыть показ';
+        hide.onclick = () => {
+          window.TableProjector.hide();
+          hide.hidden = true;
+          host.querySelector('.end-throw').focus();
+        };
+        host.append(hide);
+      }
     }
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduced = window.Lantern.quiet();
     async function toss(surface, index) {
       try {
         const engine = await dice.load();
@@ -119,54 +159,143 @@
       r.faces.length > 1 || r.modifier
         ? r.faces.join(' + ') + (r.modifier ? ' ' + signed(r.modifier) : '') + ' = ' + total
         : 'Выпало на кубике';
-    if (tv)
-      timer = setTimeout(() => {
-        clear();
-        done?.();
-      }, 3100);
+    const verdict = host.querySelector('[data-verdict]');
+    if (verdict) verdict.textContent = `Сл ${dc} · ${total >= dc ? 'Успех' : 'Неудача'}`;
+    return true;
+  }
+  function audience(publicAvailable = true, why = '') {
+    return `<fieldset><legend>Кто видит бросок</legend><div class="audience"><label><input type="radio" name="audience" value="self" checked> Только я</label><label><input type="radio" name="audience" value="table" ${publicAvailable ? '' : 'disabled'}> Всем на ТВ</label></div>
+      <label class="public-time">Итог на ТВ<select name="duration">
+      <option value="3100">3,1 с</option><option value="7000">7 с</option><option value="15000">15 с</option>
+      </select></label>${why ? `<p class="form-note" role="status">${esc(why)}</p>` : ''}</fieldset>`;
+  }
+  function submit(dialog, receipt, publish, dc) {
+    if (!valid(receipt)) return;
+    const form = dialog.querySelector('form');
+    const shared = form.elements.audience.value === 'table';
+    const packet = shared ? window.RollLink.packet(receipt, form.elements.duration.value) : null;
+    const route = shared ? publish(packet) : 'Только я';
+    if (!route) {
+      // The window manager knows why the attempt failed. Keep its explanation
+      // beside the audience, even after the transient status has expired.
+      let retry = form.querySelector('[data-roll-error]');
+      if (!retry) {
+        retry = document.createElement('p');
+        retry.dataset.rollError = '';
+        retry.setAttribute('role', 'alert');
+        form.querySelector('[type="submit"]').before(retry);
+      }
+      const notice = dialog.querySelector('.panel-feedback');
+      retry.textContent =
+        (notice.textContent || 'Показ недоступен.') + ' Можно выбрать «Только я».';
+      notice.textContent = '';
+      form.elements.audience.forEach((input) =>
+        input.addEventListener('change', () => retry.remove(), { once: true }),
+      );
+      form.querySelector('[type="submit"]').focus();
+      return;
+    }
+    dialog.close();
+    void play(receipt, { dc, route, ticket: packet?.id });
+    return true;
+  }
+  function dieArt(sides, count) {
+    if (sides === 20 || sides === 6)
+      return `<i class="die-art" aria-hidden="true">${`<img src="art/item-d${sides}.webp" alt="">`.repeat(count)}</i>`;
+    const facets =
+      sides === 4
+        ? '<path d="M24 4 45 38 18 45 3 35Z" fill="#9c6630"/><path d="M24 4 18 45 3 35Z" fill="#e2b670"/><path d="M24 4 45 38 18 45Z" fill="#926238"/>'
+        : '<path d="M24 2 44 16 41 34 24 46 7 34 4 16Z" fill="#675133"/><path d="M24 2 44 16 4 16Z" fill="#e9c687"/><path d="M24 46 44 16 4 16Z" fill="#997046"/>';
+    return `<i class="die-art"><svg aria-hidden="true" viewBox="0 0 48 48" stroke="#f4d8a2" stroke-linejoin="round">${facets}</svg></i>`;
+  }
+  function bonus(hero, key) {
+    return hero.skills[key] ?? hero.abilities.find((v) => v.key === key)?.modifier;
+  }
+  function sheetChecks(hero) {
+    const group = (title, names) =>
+      `<optgroup label="${title}">${Object.entries(names)
+        .map(([key, name]) => `<option value="${key}">${name} ${signed(bonus(hero, key))}</option>`)
+        .join('')}</optgroup>`;
+    return `<label class="check-choice sheet-check">Бросок героя<select name="skill">
+      <option value="">Свободный бросок</option>${group('Характеристики', abilities)}${group('Навыки', skills)}
+    </select></label>`;
   }
   function composer({
     actor,
+    hero,
     publicAvailable = true,
     why = '',
     publish,
-    check = '',
+    sides = 20,
+    count = 1,
     modifier = 0,
   }) {
     const dialog = panel(
       'Кубики',
-      `<form id="roll-form"><fieldset><legend>Набор кубиков</legend><div class="die-choices">${[
-        ['d20', '20', 1],
-        ['d6', '6', 1],
-        ['2d6', '6', 2],
+      `<form id="roll-form">${hero ? sheetChecks(hero) : ''}<fieldset><legend>Набор кубиков</legend><div class="die-choices">${[
+        ['d20', 20, 1],
+        ['d4', 4, 1],
+        ['d6', 6, 1],
+        ['d8', 8, 1],
+        ['2d6', 6, 2],
       ]
         .map(
           ([name, s, n]) =>
-            `<label><input type="radio" name="die" value="${name}" data-sides="${s}" data-count="${n}" ${s === '20' ? 'checked' : ''}><span><img src="art/item-d${s}.webp" alt=""><b>${name}</b></span></label>`,
+            `<label><input type="radio" name="die" value="${name}" data-sides="${s}" data-count="${n}" ${s === sides && n === count ? 'checked' : ''}><span>${dieArt(s, n)}<b>${name}</b></span></label>`,
         )
         .join('')}</div></fieldset>
-      <label class="mod-label">Модификатор<input type="number" name="modifier" value="${modifier}" step="1" min="-20" max="20" required></label>
-      <fieldset><legend>Кто видит бросок</legend><div class="audience"><label><input type="radio" name="audience" value="self" checked> Только я</label><label><input type="radio" name="audience" value="table" ${publicAvailable ? '' : 'disabled'}> Всем на ТВ</label></div>${why ? `<p class="form-note">${esc(why)}</p>` : ''}</fieldset>
+      <div class="mod-box"><label class="mod-label">Модификатор<input aria-describedby="die-range" type="number" name="modifier" value="${modifier}" step="1" min="-20" max="20" required></label><output id="die-range" aria-live="polite"></output></div>
+      ${audience(publicAvailable, why)}
       <button class="solid" type="submit">${icon('dice')}Бросить</button></form>`,
     );
     const form = dialog.querySelector('form');
+    const skill = form.elements.skill;
+    const amount = form.elements.modifier;
+    const dieGroup = form.querySelector('fieldset');
+    const output = form.querySelector('output');
+    function preview() {
+      const key = skill?.value;
+      dieGroup.hidden = amount.disabled = amount.closest('label').hidden = !!key;
+      if (key) {
+        const mod = bonus(hero, key);
+        output.textContent = `${hero.name} · d20 ${signed(mod)} · Итог от ${1 + mod} до ${20 + mod}`;
+        return;
+      }
+      const die = form.querySelector('[name="die"]:checked');
+      const value = amount.valueAsNumber;
+      const count = Number(die.dataset.count);
+      const faces = Number(die.dataset.sides);
+      output.textContent = amount.validity.valid
+        ? die.value +
+          (value ? ' ' + signed(value) : '') +
+          ' · Итог от ' +
+          (count + value) +
+          ' до ' +
+          (count * faces + value)
+        : 'Введите целое число от −20 до +20';
+    }
+    form.oninput = preview;
+    if (skill)
+      skill.onchange = () => {
+        form.elements.audience.value = 'self';
+        preview();
+      };
+    preview();
     form.onsubmit = (e) => {
       e.preventDefault();
+      if (skill?.value) {
+        const check = skill.value;
+        submit(dialog, create(actor, 20, 1, bonus(hero, check), check), publish);
+        return;
+      }
       const die = form.querySelector('[name="die"]:checked');
       const receipt = create(
         actor,
         Number(die.dataset.sides),
         Number(die.dataset.count),
         Number(form.elements.modifier.value),
-        check,
       );
-      if (!valid(receipt)) return;
-      if (form.elements.audience.value === 'table' && !publish(receipt)) {
-        tell('Для общего броска откройте окно телевизора и повторите.');
-        return;
-      }
-      dialog.close();
-      void play(receipt);
+      submit(dialog, receipt, publish);
     };
   }
   document.addEventListener('keydown', (e) => {
@@ -175,5 +304,17 @@
       clear();
     }
   });
-  window.TableRolls = { abilities, valid, create, composer, play, clear };
+  window.TableRolls = {
+    abilities,
+    bonus,
+    skills,
+    checks,
+    valid,
+    create,
+    audience,
+    submit,
+    composer,
+    play,
+    clear,
+  };
 })();

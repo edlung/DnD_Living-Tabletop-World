@@ -4,13 +4,14 @@ import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
 
 import { sendError } from '../http/errors.ts';
 import { parseInput } from '../http/request-context.ts';
+import { bookIllustration } from './book-illustration.ts';
 import type { BookPlaceStore } from './book-place-store.ts';
 import type { BookSource } from './book-source.ts';
 
 /**
  * The DM's book (docs/adr/0074-dm-book.md §3): the campaign's book with what its keys are in this
- * world, and the DM's place in it. Both routes are the DM's alone — anyone else gets the DM
- * routes' 404, which tells nothing about a book. Neither route changes the
+ * world, its illustrations and the DM's place. All routes are the DM's alone. Other
+ * viewers receive a 404, which tells nothing about a book. None changes the
  * world: the place is the DM's data beside it.
  */
 export interface BookDependencies {
@@ -73,6 +74,19 @@ export function registerBookRoutes(
     };
     return reply.send(body);
   });
+
+  app.get<{ Params: { campaignId: string; leaf: string } }>(
+    '/campaigns/:campaignId/dm/book/illustration/:leaf',
+    async (request, reply) => {
+      const dm = await asDm(request, reply, () => true);
+      if (!dm) return reply;
+      const result = await opened(dm.snapshot);
+      const { leaf } = request.params;
+      if (!result?.leaves.has(leaf)) return sendError(reply, request, 'NOT_FOUND');
+      const image = await bookIllustration(result, leaf);
+      return reply.header('Cache-Control', 'private, no-store').send({ image });
+    },
+  );
 
   app.post('/campaigns/:campaignId/dm/book/place', async (request, reply) => {
     const dm = await asDm(request, reply, (req, rep) =>

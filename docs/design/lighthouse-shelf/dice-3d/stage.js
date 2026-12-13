@@ -7,7 +7,7 @@ import { faceBasis, planThrow } from './geometry.js';
 import { createView } from './view.js';
 
 export async function createStage(surface, sides, initialValue) {
-  const solid = solidOf(sides === 6 ? 'd6' : 'd20');
+  const solid = solidOf('d' + sides);
   const aspect = surface.clientWidth / Math.max(surface.clientHeight, 1);
   const bounds = { width: Math.max(11, Math.min(24, aspect * 10.5)), depth: 9.4, radius: 1.4 };
   const { geometry, cornerUvs } = dieMesh(solid, bounds.radius);
@@ -39,11 +39,8 @@ export async function createStage(surface, sides, initialValue) {
     mesh.quaternion.premultiply(
       new Quaternion().setFromAxisAngle(new Vector3(0, 1, 0), Math.PI / 2),
     );
-  const vertex = solid.vertices[solid.faces[top][0]],
-    n = solid.normals[top];
-  const support =
-    (bounds.radius * (vertex[0] * n[0] + vertex[1] * n[1] + vertex[2] * n[2])) /
-    Math.hypot(...vertex);
+  localUp.set(0, 1, 0).applyQuaternion(inverse.copy(mesh.quaternion).invert());
+  const support = Math.max(...corners.map((corner) => -corner.dot(localUp)));
   mesh.position.set(-bounds.width * 0.24, support, 0.5);
   surface.dataset.state = 'ready';
   surface.dataset.face = String(initialValue);

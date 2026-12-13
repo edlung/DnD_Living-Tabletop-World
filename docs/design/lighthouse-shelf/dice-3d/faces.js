@@ -112,8 +112,19 @@ export async function faceCanvases(solid, cornerUvs) {
     }
     ctx.fillStyle = '#f1d38e';
     for (const [x, y] of corners) star(ctx, x * 0.76, y * 0.76, d20 ? 6 : 5);
-    if (d20) {
-      ctx.rotate(Math.PI / 2);
+    if (solid.vertexLabels) {
+      ctx.font = 'bold 44px Georgia, serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      for (const [i, [x, y]] of corners.entries()) {
+        ctx.save();
+        ctx.translate(x * 0.55, y * 0.55);
+        ctx.rotate(Math.atan2(x, -y));
+        ctx.fillText(String(solid.labels[solid.faces[index][i]]), 0, 0);
+        ctx.restore();
+      }
+    } else if (solid.kind !== 'd6') {
+      if (d20) ctx.rotate(Math.PI / 2);
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.font = 'bold 78px Georgia, serif';

@@ -37,6 +37,8 @@ export interface Simulation {
     readonly rotations: Float32Array;
   }[];
   readonly hits: readonly Hit[];
+  /** Fastest moving die in contact with the table, sampled ten times per second. */
+  readonly rolling: readonly { time: number; speed: number; x: number }[];
   readonly finalRotations: readonly Quat[];
 }
 
@@ -73,6 +75,7 @@ export function simulate(
     readonly z: number;
     readonly towardX: number;
     readonly towardZ: number;
+    readonly columns?: number;
   },
   random: () => number,
 ): Simulation {
@@ -116,11 +119,15 @@ export function simulate(
       sleepSpeedLimit: 0.3,
       sleepTimeLimit: 0.25,
     });
-    const spread = (index - (dice.length - 1) / 2) * spec.size * 2.3;
+    const columns = start.columns ?? dice.length;
+    const spacing = spec.size * 2.3;
+    const spread = ((index % columns) - (columns - 1) / 2) * spacing;
+    const forward =
+      (Math.floor(index / columns) - (Math.ceil(dice.length / columns) - 1) / 2) * spacing;
     body.position.set(
-      start.x - (dz / distance) * spread + (random() - 0.5),
+      start.x + (dx * forward - dz * spread) / distance + (random() - 0.5),
       3 + random() * 2 + index * 0.4,
-      start.z + (dx / distance) * spread + (random() - 0.5),
+      start.z + (dz * forward + dx * spread) / distance + (random() - 0.5),
     );
     body.quaternion.setFromEuler(random() * 6.3, random() * 6.3, random() * 6.3);
     // Fast enough to tumble across a good part of the screen, slow enough to stop near its middle.
@@ -152,6 +159,7 @@ export function simulate(
   }
 
   const frames: Simulation['frames'][number][] = [];
+  const rolling: Simulation['rolling'][number][] = [];
   const record = () => {
     const positions = new Float32Array(bodies.length * 3);
     const rotations = new Float32Array(bodies.length * 4);
@@ -169,6 +177,22 @@ export function simulate(
   for (let step = 1; now < MAX_SECONDS; step += 1) {
     world.step(STEP);
     now = step * STEP;
+    if (step % 12 === 0) {
+      let speed = 0;
+      let x = 0;
+      for (const contact of world.contacts) {
+        const die = contact.bi === floor ? contact.bj : contact.bj === floor ? contact.bi : null;
+        if (!die || die.material !== dieMaterial) continue;
+        const movement =
+          Math.hypot(die.velocity.x, die.velocity.z) +
+          die.angularVelocity.length() * die.boundingRadius * 0.45;
+        if (movement > speed) {
+          speed = movement;
+          x = die.position.x;
+        }
+      }
+      if (speed > 0.5) rolling.push({ time: now, speed, x });
+    }
     if (step % FRAME_EVERY === 0) record();
     const still = bodies.every(
       (body) =>
@@ -183,6 +207,7 @@ export function simulate(
     frameRate: 1 / (STEP * FRAME_EVERY),
     frames,
     hits,
+    rolling,
     finalRotations: bodies.map((body): Quat => [
       body.quaternion.x,
       body.quaternion.y,

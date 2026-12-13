@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type {
   CharacterOptionsResponse,
   CharacterSheet,
@@ -94,6 +95,7 @@ export function LevelSection({
       <div className="action-row">
         {levels.ready && (
           <button type="button" onClick={openDialog}>
+            <PlayerActionGlyph name="blessing" />
             {t('Take level {level}', { level: next })}
           </button>
         )}

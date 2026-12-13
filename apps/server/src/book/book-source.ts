@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 
 import {
   campaignBookSchema,
@@ -19,6 +19,8 @@ import { REPOSITORY_ROOT, type CampaignLibrary } from '../campaigns/library.ts';
  */
 export interface CampaignBookFound {
   readonly book: CampaignBook;
+  /** Internal path, never included in the book's HTTP response. */
+  readonly illustrationDirectory?: string | undefined;
   /** What the book's keys are in this campaign's world. */
   readonly ids: BookIds;
 }
@@ -107,11 +109,12 @@ export function createBookSource(options: {
         const record = await options.published?.get({ ownerId, draftId });
         const found = record && options.library?.bookFor(record.frozen.revision);
         const book = open(found?.book);
-        if (!record || !book) return null;
+        if (!record || !book || !found) return null;
         const { identities } = record.frozen.revision;
         const keys = keysOf(book);
         return {
           book,
+          illustrationDirectory: options.library?.illustrationDirectory?.(found.campaign),
           ids: {
             entities: pick(keys.entities, (key) => identities.entities[key]),
             clues: pick(keys.clues, (key) => identities.clues[key]),
@@ -121,12 +124,17 @@ export function createBookSource(options: {
       }
       // A built-in adventure's seed IDs are its book's keys. Russian only (ADR 0074 §2.8).
       if (state.campaign.language !== 'ru') return null;
-      const book = open(options.builtIn[state.campaign.adventure ?? 'ravenford']);
+      const adventure = state.campaign.adventure ?? 'ravenford';
+      const book = open(options.builtIn[adventure]);
       if (!book) return null;
+      const source = BUILT_IN_FILES[adventure];
       const keys = keysOf(book);
       const same = (key: string) => key;
       return {
         book,
+        illustrationDirectory: source
+          ? join(REPOSITORY_ROOT, dirname(source), 'story-art')
+          : undefined,
         ids: {
           entities: pick(keys.entities, (key) => (state.entities.has(key) ? key : undefined)),
           clues: pick(keys.clues, (key) => (state.investigation.clues.has(key) ? key : undefined)),

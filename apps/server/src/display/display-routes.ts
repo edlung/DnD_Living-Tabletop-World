@@ -8,7 +8,7 @@ import {
   MAX_DISPLAYS,
   PAIRING_MINUTES,
   campaignIdSchema,
-  castSchema,
+  tableCastSchema,
   entityIdSchema,
   pairDisplayRequestSchema,
   renameDisplayRequestSchema,
@@ -26,6 +26,7 @@ import {
   partyMemberIds,
   resolvePerspective,
   type Actor,
+  type CampaignSnapshot,
   type WorldState,
 } from '@ltw/domain';
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
@@ -44,7 +45,8 @@ import {
 import { sendError } from '../http/errors.ts';
 import { authenticate, parseInput, type RouteDependencies } from '../http/request-context.ts';
 import { clientGroup } from '../platform/net/addresses.ts';
-import { DISPLAY_COOKIE } from './display-authenticator.ts';
+import { DISPLAY_COOKIE, displayAuthenticator } from './display-authenticator.ts';
+import type { TableStore } from '../dice/table-store.ts';
 import { applyPlaceSound, type PlaceSoundDependencies } from './place-sound.ts';
 import type { DisplayLimits } from './display-limits.ts';
 import type { DisplayRecord, DisplayStore } from './display-store.ts';
@@ -60,6 +62,7 @@ export interface DisplayRouteDependencies extends RouteDependencies {
   readonly signIn: SignInDependencies;
   readonly displays: DisplayStore;
   readonly displayLimits: DisplayLimits;
+  readonly rolls: TableStore;
   readonly openLinks: OpenTableLinks;
   /** Places' own sounds (ADR 0073 §6): applied when the DM shows a place; none when absent. */
   readonly placeSounds?: PlaceSoundDependencies;
@@ -69,7 +72,7 @@ const DAY_MS = 24 * 60 * 60_000;
 const params = z.object({ campaignId: campaignIdSchema }).strict();
 const displayParams = z.object({ campaignId: campaignIdSchema, displayId: z.uuid() }).strict();
 const emptyBody = z.object({}).strict().optional();
-const castBody = z.object({ cast: castSchema }).strict();
+const castBody = z.object({ cast: tableCastSchema }).strict();
 
 /** A code to read aloud and type: eight symbols without look-alikes. */
 export const newCode = (): string =>
@@ -119,7 +122,11 @@ export function castForParty(
   switch (cast.kind) {
     case 'scene':
       return {
-        cast: { ...cast, locationId: seen(cast.locationId) ? cast.locationId : null },
+        cast: {
+          kind: 'scene',
+          ...(cast.playerDice3d && { playerDice3d: true }),
+          locationId: seen(cast.locationId) ? cast.locationId : null,
+        },
         place: shown,
       };
     case 'picture':
@@ -142,6 +149,7 @@ export function castForParty(
 export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDependencies): void {
   const { displays, displayLimits, signIn } = deps;
   const secure = secureCookies(signIn.publicOrigin);
+  const receiver = { ...deps, authenticator: displayAuthenticator(displays, signIn.clock) };
   const now = () => iso(signIn.clock.now());
 
   /** The campaign as one of its members holds it; `dm` asks for its DM. Null once answered. */
@@ -151,10 +159,10 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
     actor: Actor,
     campaignId: string,
     dm: boolean,
-  ): Promise<WorldState | null> => {
-    const state = (await deps.engine.load(campaignId))?.state ?? null;
-    const role = campaignRole(state, actor);
-    if (state === null || role === null || role === 'SYSTEM') {
+  ): Promise<CampaignSnapshot | null> => {
+    const snapshot = await deps.engine.load(campaignId);
+    const role = campaignRole(snapshot?.state ?? null, actor);
+    if (!snapshot || role === null || role === 'SYSTEM') {
       await sendError(reply, request, 'NOT_FOUND');
       return null;
     }
@@ -162,7 +170,7 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
       await sendError(reply, request, 'FORBIDDEN');
       return null;
     }
-    return state;
+    return snapshot;
   };
 
   app.post('/display/pair', async (request, reply) => {
@@ -241,8 +249,9 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
     if (!path) return reply;
     const body = parseInput(pairDisplayRequestSchema, request.body, request, reply);
     if (!body) return reply;
-    const state = await member(request, reply, actor, path.campaignId, true);
-    if (!state) return reply;
+    const snapshot = await member(request, reply, actor, path.campaignId, true);
+    if (!snapshot) return reply;
+    const { state } = snapshot;
     if (!displayLimits.dmCode(`${path.campaignId}\n${actor.actorId}`)) {
       return sendError(reply, request, 'RATE_LIMITED');
     }
@@ -313,34 +322,52 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
   app.post('/campaigns/:campaignId/displays/revoke', revoke(false));
   app.post('/campaigns/:campaignId/displays/:displayId/revoke', revoke(true));
 
-  app.get('/campaigns/:campaignId/display/cast', async (request, reply) => {
-    const actor = await authenticate(request, reply, deps);
-    if (!actor) return reply;
-    const path = parseInput(params, request.params, request, reply);
-    if (!path) return reply;
-    const state = await member(request, reply, actor, path.campaignId, false);
-    if (!state) return reply;
-    const stored = await displays.readCast(path.campaignId);
-    const parsed = stored ? castSchema.safeParse(stored.cast) : null;
-    const cast: Cast = parsed?.success ? parsed.data : DEFAULT_CAST;
-    // A scene cast without its own place shows where the party is; the battlefield, where the
-    // fight is (its approved pictures and battle map).
-    const place =
-      cast.kind === 'scene'
-        ? (cast.locationId ?? partyPlace(state))
-        : cast.kind === 'battlefield'
-          ? (state.encounter?.locationId ?? null)
+  app.get<{ Querystring: { receiver?: string } }>(
+    '/campaigns/:campaignId/display/cast',
+    async (request, reply) => {
+      // A projected window on the same laptop can hold both cookies. Read its cast through the paired device.
+      const actor = await authenticate(
+        request,
+        reply,
+        request.query.receiver === 'screen' ? receiver : deps,
+      );
+      if (!actor) return reply;
+      const path = parseInput(params, request.params, request, reply);
+      if (!path) return reply;
+      const snapshot = await member(request, reply, actor, path.campaignId, false);
+      if (!snapshot) return reply;
+      const { state } = snapshot;
+      const stored = await displays.readCast(path.campaignId);
+      const parsed = tableCastSchema.safeParse(stored?.cast);
+      const saved = parsed.success ? parsed.data : DEFAULT_CAST;
+      const placeKind =
+        saved.kind === 'scene' && saved.locationId
+          ? state.entities.get(entityIdSchema.parse(saved.locationId))?.kind
           : null;
-    const shown =
-      campaignRole(state, actor) === 'DM'
-        ? { cast, place }
-        : castForParty(state, actor, cast, place);
-    const response: CastResponse & { readonly place: string | null } = {
-      ...shown,
-      revision: stored?.revision ?? 0,
-    };
-    return reply.send(response);
-  });
+      const cast =
+        (saved.kind === 'battlefield' && !state.encounter) ||
+        (placeKind && placeKind !== 'location')
+          ? DEFAULT_CAST
+          : saved;
+      // A scene cast without its own place shows where the party is; the battlefield, where the
+      // fight is (its approved pictures and battle map).
+      const place =
+        cast.kind === 'scene'
+          ? (cast.locationId ?? partyPlace(state))
+          : cast.kind === 'battlefield'
+            ? (state.encounter?.locationId ?? null)
+            : null;
+      const shown =
+        campaignRole(state, actor) === 'DM'
+          ? { cast, place }
+          : castForParty(state, actor, cast, place);
+      const response: CastResponse & { readonly place: string | null } = {
+        ...shown,
+        revision: stored?.revision ?? 0,
+      };
+      return reply.header('Cache-Control', 'no-store').send(response);
+    },
+  );
 
   app.post('/campaigns/:campaignId/display/cast', async (request, reply) => {
     const actor = await authenticate(request, reply, deps);
@@ -349,18 +376,16 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
     if (!path) return reply;
     const body = parseInput(castBody, request.body, request, reply);
     if (!body) return reply;
-    const state = await member(request, reply, actor, path.campaignId, true);
-    if (!state) return reply;
-    const named =
-      body.cast.kind === 'scene'
-        ? body.cast.locationId
-        : body.cast.kind === 'picture' || body.cast.kind === 'story'
-          ? body.cast.entityId
-          : body.cast.kind === 'battlefield'
-            ? body.cast.focus
-            : null;
-    if (named !== null && !state.entities.has(entityIdSchema.parse(named))) {
-      return sendError(reply, request, 'NOT_FOUND');
+    const snapshot = await member(request, reply, actor, path.campaignId, true);
+    if (!snapshot) return reply;
+    const { state } = snapshot;
+    const named = body.cast.kind === 'scene' ? body.cast.locationId : body.cast.focus;
+    if (named !== null) {
+      const entity = state.entities.get(entityIdSchema.parse(named));
+      if (!entity || (body.cast.kind === 'scene' && entity.kind !== 'location'))
+        return sendError(reply, request, 'NOT_FOUND');
+      const projection = castForParty(state, actor, body.cast, named);
+      if (!projection.place) return sendError(reply, request, 'NOT_FOUND');
     }
     const revision = await displays.writeCast(path.campaignId, body.cast, now());
     // A place shown brings its sound (ADR 0073 §6): the place named, or where the party is now.
@@ -379,11 +404,11 @@ export function registerDisplayRoutes(app: FastifyInstance, deps: DisplayRouteDe
     if (!actor) return reply;
     const path = parseInput(params, request.params, request, reply);
     if (!path) return reply;
-    const state = await member(request, reply, actor, path.campaignId, false);
-    if (!state) return reply;
-    // The DM and the table's display show the code; a player has no use for it here.
-    const role = campaignRole(state, actor);
-    if (role !== 'DM' && role !== 'DISPLAY') return sendError(reply, request, 'FORBIDDEN');
+    const snapshot = await member(request, reply, actor, path.campaignId, false);
+    if (!snapshot) return reply;
+    const { state } = snapshot;
+    // Seat invitations belong to the master's book. A paired screen only receives the public game.
+    if (campaignRole(state, actor) !== 'DM') return sendError(reply, request, 'FORBIDDEN');
     const open = await deps.openLinks.current(path.campaignId, displays, now());
     const response: DisplayJoinResponse = open
       ? { link: open.link, code: open.code, expiresAt: open.expiresAt }

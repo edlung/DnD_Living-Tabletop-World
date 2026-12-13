@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { useState } from 'react';
 
 import type { ExplorationIntent } from './use-action.ts';
@@ -19,7 +20,10 @@ export function Hypothesis({
   const [scope, setScope] = useState<'PARTY' | 'CHARACTER'>('PARTY');
   return (
     <details className="disclosure hypothesis-form">
-      <summary>{t('Form a hypothesis')}</summary>
+      <summary>
+        <PlayerActionGlyph name="hypothesis" />
+        {t('Form a hypothesis')}
+      </summary>
       <p className="muted">
         {t('Record your interpretation. A hypothesis does not establish a fact.')}
       </p>
@@ -63,6 +67,7 @@ export function Hypothesis({
           <option value="CHARACTER">{t('Only my character')}</option>
         </select>
         <button type="submit" disabled={locked || !statement.trim()}>
+          <PlayerActionGlyph name="confirm" />
           {t('Record hypothesis')}
         </button>
       </form>

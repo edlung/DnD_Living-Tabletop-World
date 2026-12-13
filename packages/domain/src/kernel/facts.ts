@@ -1,4 +1,5 @@
 import { assetFootprint, assetRestoredFacts } from '../assets/footprints.ts';
+import { abilityRollFootprint } from '../character/ability-rolls.ts';
 import { combatFootprint } from '../combat/footprints.ts';
 import { isItemEvent } from '../items/evolve.ts';
 import { itemFootprint } from '../items/footprints.ts';
@@ -39,6 +40,7 @@ export function footprintOf(event: KernelEvent): Footprint {
   const clock = facts.clock();
   if (isItemEvent(event)) return itemFootprint(event);
   if (isContentEvent(event)) return contentFootprint(event);
+  if (event.type === 'CharacterAbilityRolled') return abilityRollFootprint(event.payload);
   switch (event.type) {
     case 'PreparedPartyEstablished':
       return {

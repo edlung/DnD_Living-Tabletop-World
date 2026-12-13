@@ -1,10 +1,13 @@
 import type { AmmunitionKind, CharacterDerived, CharacterSheet } from '@ltw/contracts';
 import { readableLabel, useT, type Translate } from '@ltw/ui';
-import type { ReactNode } from 'react';
+import { useContext, type ReactNode } from 'react';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
+import { useDiceTable } from '../dice/table.tsx';
 
 import { masteryName } from '../combat/weapon-words.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { weaponArtUrl } from '../visual/ui-kit.ts';
+import { LighthouseAbilities } from './lighthouse-abilities.tsx';
 import { RollButton, useRollFor } from './roll-buttons.tsx';
 import { ABILITY_NAMES, ABILITY_ORDER, ABILITY_SHORT, diceWords, signed } from './words.ts';
 
@@ -237,12 +240,20 @@ export function OverviewTab({
   readonly derived: CharacterDerived;
   readonly table?: ReactNode;
 }) {
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
+  const dice = useDiceTable();
+  const playerPage = lighthouse && dice?.isDm === false;
   return (
     <div className="hero-overview">
       {sheet.deathSaves && <DeathSaves saves={sheet.deathSaves} />}
-      {table}
-      <Abilities entityId={entityId} derived={derived} />
+      {!playerPage && table}
+      {playerPage ? (
+        <LighthouseAbilities key={entityId} entityId={entityId} derived={derived} />
+      ) : (
+        <Abilities entityId={entityId} derived={derived} />
+      )}
       <Combat sheet={sheet} derived={derived} />
+      {playerPage && table}
     </div>
   );
 }

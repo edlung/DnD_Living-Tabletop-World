@@ -23,7 +23,7 @@ import {
   athleticsAdvantage,
   d20Test,
   rageAdvantage,
-  reliableTalent,
+  skillCheckMinimum,
   skillModifier,
 } from '@ltw/rules';
 
@@ -208,18 +208,11 @@ export function rollSkill(dice: Dice, vitals: Vitals, skill: Skill, dc = HIDE_DC
   const roll = d20Test(dice, {
     modifier,
     target: dc,
+    minimum: vitals.kind === 'character' ? skillCheckMinimum(vitals.sheet, skill) : 1,
     advantage: effects.advantage || raging,
     disadvantage: effects.disadvantage || rustles,
   });
-  // Reliable Talent: a d20 under 10 counts as 10 for a skill it is proficient in (§4).
-  const reliable =
-    vitals.kind === 'character' &&
-    reliableTalent(vitals.sheet) &&
-    vitals.sheet.skills.proficient.includes(skill) &&
-    roll.natural < 10;
-  return reliable
-    ? { ...roll, natural: 10, total: 10 + modifier, success: 10 + modifier >= dc, modifier }
-    : { ...roll, modifier };
+  return { ...roll, modifier };
 }
 
 export function decideTakeAction(

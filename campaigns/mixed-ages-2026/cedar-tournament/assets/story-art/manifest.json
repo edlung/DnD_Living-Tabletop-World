@@ -1,0 +1,435 @@
+{
+  "title": "Турнир под Кедровой Луной",
+  "sheets": {
+    "story-cedar-tournament-1": {
+      "originalSha256": "5ea6529d24701e04702b8088dac22f64866686efd16100f1e3fd6467ffbfe48a",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Турнир под Кедровой Луной. В долине Лунного Кедра школы мастерства открыты людям разного возраста. Ленты могут зависать над ладонью, а поклон оставляет светлый след на песке, но чудо не заменяет упражнений и заботы о… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Мостовой Двор · Вечер в Мостовом Дворе пахнет мокрым деревом и мятным чаем. Ручей под настилом шумит громче… | Название, в котором есть место | Вопросы у ворот | Первый общий рисунок\nRow 2, from left to right: Wide view. Двор Тихого Камня · Двор Тихого Камня встречает тишиной, какой в долине больше нигде не бывает: даже ветер здесь будто… | Круг не означает неподвижность | Учебный вызов и чашка чая | Две скамьи Уны\nRow 3, from left to right: Wide view. Галерея Летящей Ленты · Галерея Летящей Ленты гудит, как улей. Ветер со склона гуляет между столбами, и длинные тканевые… | Путь с белыми промежутками | Передать незавершённый рисунок | Ответ и первые цифры\nRow 4, from left to right: Wide view. Ступени Тренировки · Утро свободного дня начинается в Мостовом Дворе с запаха поджаренного хлеба и с птиц, которые… | Час, который нельзя удвоить | Чужой рисунок с подписью | Четыре будущих поездки\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-cedar-tournament-5": {
+      "originalSha256": "47d8ed3d85e3386109f0826ec3ede6b99fdf6a9e3ff6ad0c4992968ff6b3f1bc",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Турнир под Кедровой Луной. В долине Лунного Кедра школы мастерства открыты людям разного возраста. Ленты могут зависать над ладонью, а поклон оставляет светлый след на песке, но чудо не заменяет упражнений и заботы о… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Двор Тихого Камня · Во Дворе Тихого Камня снова тихо, но это уже другая тишина — внимательная, ожидающая. На скамьях… | Вернуться другим | Вторая встреча: ясность под давлением | Урок после результата\nRow 2, from left to right: Wide view. Двор Пустой Чаши · Двор Пустой Чаши круглый, как сама чаша, и звук в нём ходит по кругу: шаги у стенки слышны с другой… | Услышать не значит согласиться | Третья встреча: общий ответ | Три капитана без тайного совета\nRow 3, from left to right: Wide view. Комната Фонарей · Комната Фонарей набита до отказа, но в ней непривычно тихо: под низким потолком висят бумажные… | Счёт, который можно проверить | Программа, за которую отвечают все | То, чего кубок не подпишет\nRow 4, from left to right: Wide view. Лунный Круг · Луна поднимается над кедром — огромная, медовая — и встаёт точно над его кроной, как обещали все… | Первый рисунок: выйти своей командой | Второй рисунок: увидеть цену | Третий рисунок и настоящее имя победителя\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "four-empty-circles",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "ab9b550c9f51975334721faa27b143f56dc32dda796ba4a05af111c78b29326f",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-empty-circles",
+      "page": "four-empty-circles-scene-1",
+      "file": "01-01.webp",
+      "sha256": "43b63cdb4bec1e92dfa89269be87ad5b5831c71b8f137a6c8972609add8bace0",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-empty-circles",
+      "page": "four-empty-circles-scene-2",
+      "file": "01-02.webp",
+      "sha256": "06c8f17e688b290b08399681f31143f67366e94c9a322804c56f7a52091bb909",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "four-empty-circles",
+      "page": "four-empty-circles-scene-3",
+      "file": "01-03.webp",
+      "sha256": "81e4cb3fe76f6a8da5492e9979b83dcf9b19a2af775879569fa9ab79f0b3d086",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "weight-of-a-pause",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "f0d33d02e7fcc59cab6b936aad16baf8db98c7a81c434e0ef57199a15e4aeca5",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "weight-of-a-pause",
+      "page": "weight-of-a-pause-scene-1",
+      "file": "02-01.webp",
+      "sha256": "256a8d5a49651837528eb4ee6faeec8a359864a568dfc0029f419706273327c0",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "weight-of-a-pause",
+      "page": "weight-of-a-pause-scene-2",
+      "file": "02-02.webp",
+      "sha256": "7a007f94a54c89915323190b242272c825ee5372b1230998d295e14446c2d7ab",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "weight-of-a-pause",
+      "page": "weight-of-a-pause-scene-3",
+      "file": "02-03.webp",
+      "sha256": "99150c316f0bfd29770a73f1325c3e6bddf3b0e61ae1b5ed46f6776a198a901b",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ribbon-meeting",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "294e0c50be54af9d8fe596c03fec3cdbce428d91b6e42ea708376e9c946c5550",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ribbon-meeting",
+      "page": "ribbon-meeting-scene-1",
+      "file": "03-01.webp",
+      "sha256": "b71b8d588f40f4f0b762af19c439b12d9e749c1bc7c82ece93bd39680e2bb323",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ribbon-meeting",
+      "page": "ribbon-meeting-scene-2",
+      "file": "03-02.webp",
+      "sha256": "8581e758b7db89ac969b03ef9435a8d6c78577d41b1ddff85c9e387f8179f95e",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ribbon-meeting",
+      "page": "ribbon-meeting-scene-3",
+      "file": "03-03.webp",
+      "sha256": "70f8faeca283ef4480e9e61710b2f5ed6d38a40f285d79d3ca8217003cf33d33",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "open-afternoon",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "95f6e1b078be909c6f2dcd4d8e49d18e41d59c5f631dc657635d13b94c39abb2",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "open-afternoon",
+      "page": "open-afternoon-scene-1",
+      "file": "04-01.webp",
+      "sha256": "32aad9a69d5a468f9e04c64824970245d96ebc971f57896ddeb7f9ca765d3449",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "open-afternoon",
+      "page": "open-afternoon-scene-2",
+      "file": "04-02.webp",
+      "sha256": "f0adeac1ea0eb5bd005b36d7d21726a683c62e9b40af2b9a729276548fe22c38",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "open-afternoon",
+      "page": "open-afternoon-scene-3",
+      "file": "04-03.webp",
+      "sha256": "4672c58c101b2d8b6e13aafe97302d981c1b5a92ae29f0c1842e580b449b607c",
+      "sheet": "story-cedar-tournament-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "stone-can-change",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "92561b17627679ff57f8a313dfa4171de149ab94922a75fbb2712e2a98225be7",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "stone-can-change",
+      "page": "stone-can-change-scene-1",
+      "file": "05-01.webp",
+      "sha256": "6f82d6e0c7f9819966c7772866626ce61634555d4f37f0e6267f6d9a7209d3ab",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "stone-can-change",
+      "page": "stone-can-change-scene-2",
+      "file": "05-02.webp",
+      "sha256": "f69c03832f04373c100b9c611c6d1cf05e0dc78627af30eecef6d094e4eefcb1",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "stone-can-change",
+      "page": "stone-can-change-scene-3",
+      "file": "05-03.webp",
+      "sha256": "1f6f13dd2d4e5f0eceae3f9cae402f4863ba3c7dae741e5824c706b7bed1ecfe",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "friend-wants-cup",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "689377c64588e2f2ce97551202f5b3bff54bc679baf300b493cb13a264ee56ec",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "friend-wants-cup",
+      "page": "friend-wants-cup-scene-1",
+      "file": "06-01.webp",
+      "sha256": "6e02a69060752cc03ada338b75efc97301f6553e6b2942213c844fcc8a5f8951",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "friend-wants-cup",
+      "page": "friend-wants-cup-scene-2",
+      "file": "06-02.webp",
+      "sha256": "9d8aaa24bc6af1b250fbcda49178971a61d99f805a8e0b454415a9b99df57aa1",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "friend-wants-cup",
+      "page": "friend-wants-cup-scene-3",
+      "file": "06-03.webp",
+      "sha256": "240aad7bba59ed8917a3136831df526c52e9449f4964394c99b3a80304584d25",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "choose-your-price",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "5e496d6e1c2bfbe3a6b716bdb7babe5c0a6551e3f7116d5f599e1c8af3be19ef",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "choose-your-price",
+      "page": "choose-your-price-scene-1",
+      "file": "07-01.webp",
+      "sha256": "ba6d4e63ce3a26dcbcdb0944ff44f86cc2a3d477a3a387d7695f8851d6743cc7",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "choose-your-price",
+      "page": "choose-your-price-scene-2",
+      "file": "07-02.webp",
+      "sha256": "1994e6a652b3a797399b9d2bd22b9d87c8acf19df294b7ab08597799a96c5e9e",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "choose-your-price",
+      "page": "choose-your-price-scene-3",
+      "file": "07-03.webp",
+      "sha256": "34bc27fc396c2d5f3bc1efcde1748e2158d5ac2f077c4d5a20a8ba02700e51f6",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cedar-moon-final",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "1c5ed18ea1f3c8f05d2af36a7f09277775f143666f6cca9f98b60710d965e90a",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "cedar-moon-final",
+      "page": "cedar-moon-final-scene-1",
+      "file": "08-01.webp",
+      "sha256": "70298d97620fdf823c93ace6f1448188132bbfcbf7c63e4307afc916c7c410dc",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "cedar-moon-final",
+      "page": "cedar-moon-final-scene-2",
+      "file": "08-02.webp",
+      "sha256": "b69c0e7fe37061375fd01464ca80e35e23783d175af97d0d204d5e9111ca8a7d",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "cedar-moon-final",
+      "page": "cedar-moon-final-scene-3",
+      "file": "08-03.webp",
+      "sha256": "46a0785f33c68aa28c2e1c7c56197916a8712248e9cd19584a43f51c6251f2df",
+      "sheet": "story-cedar-tournament-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

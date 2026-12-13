@@ -10,6 +10,8 @@ export interface TableRollRecord {
   readonly campaignId: string;
   /** The rolling character; null is the DM. */
   readonly rollerId: string | null;
+  /** The authenticated player, absent for earlier throws and for the DM rolling as a hero. */
+  readonly playerActorId?: string;
   readonly subject: RollSubject;
   readonly groups: readonly RollGroup[];
   /** A DM roll the players do not see. */
@@ -42,6 +44,8 @@ export interface CheckRequestRecord {
   readonly status: 'open' | 'rolled' | 'cancelled';
   readonly rollId: string | null;
   readonly total: number | null;
+  /** A condition on the character at the time of the linked roll. */
+  readonly autoFail?: boolean;
   readonly at: string;
 }
 
@@ -49,6 +53,13 @@ export interface TableStore {
   addRoll(record: TableRollRecord): Promise<void>;
   /** The latest rolls of a campaign, oldest first. */
   recentRolls(campaignId: string, limit: number): Promise<readonly TableRollRecord[]>;
+  rollCursor(campaignId: string): Promise<string>;
+  publicPlayerRolls(
+    campaignId: string,
+    actorId: string,
+    after: string,
+    limit: number,
+  ): Promise<readonly TableRollRecord[]>;
   addRequest(record: CheckRequestRecord): Promise<void>;
   /** The latest requests of a campaign, newest first. */
   recentRequests(campaignId: string, limit: number): Promise<readonly CheckRequestRecord[]>;
@@ -94,6 +105,28 @@ export class InMemoryTableStore implements TableStore {
     );
   }
 
+  rollCursor(campaignId: string): Promise<string> {
+    return Promise.resolve(
+      String(this.#rolls.findLastIndex((roll) => roll.campaignId === campaignId) + 1),
+    );
+  }
+
+  publicPlayerRolls(campaignId: string, actorId: string, after: string, limit: number) {
+    return Promise.resolve(
+      this.#rolls
+        .slice(Number(after))
+        .filter(
+          (roll) =>
+            roll.campaignId === campaignId &&
+            roll.playerActorId === actorId &&
+            !roll.hidden &&
+            roll.audienceId === null,
+        )
+        .slice(-limit)
+        .map((roll) => this.#withConfirmed(roll)),
+    );
+  }
+
   findRoll(campaignId: string, rollId: string): Promise<TableRollRecord | null> {
     const roll = this.#rolls.find((one) => one.campaignId === campaignId && one.rollId === rollId);
     return Promise.resolve(roll ? this.#withConfirmed(roll) : null);
@@ -114,7 +147,12 @@ export class InMemoryTableStore implements TableStore {
       const asked = this.#requests.get(key);
       if (asked?.status !== 'rolled' || asked.rollId !== roll.rerollOf)
         return Promise.resolve(false);
-      this.#requests.set(key, { ...asked, rollId: roll.rollId, total });
+      this.#requests.set(key, {
+        ...asked,
+        rollId: roll.rollId,
+        total,
+        autoFail: roll.groups[0]?.autoFail === true,
+      });
     }
     this.#rolls.push(roll);
     return Promise.resolve(true);
@@ -142,7 +180,13 @@ export class InMemoryTableStore implements TableStore {
     const key = `${roll.campaignId}\n${roll.requestId ?? ''}`;
     const request = this.#requests.get(key);
     if (request?.status !== 'open') return Promise.resolve(false);
-    this.#requests.set(key, { ...request, status: 'rolled', rollId: roll.rollId, total });
+    this.#requests.set(key, {
+      ...request,
+      status: 'rolled',
+      rollId: roll.rollId,
+      total,
+      autoFail: roll.groups[0]?.autoFail === true,
+    });
     this.#rolls.push(roll);
     return Promise.resolve(true);
   }

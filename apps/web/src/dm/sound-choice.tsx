@@ -68,7 +68,7 @@ export function SoundChoice({
           ? now === null
             ? t('By the scene, the table is quiet until a scene is played.')
             : t('Now by the scene: {sound}.', { sound: t(AMBIENCE_WORDS[now]) })
-          : t('It plays on the table’s screen and, online, on every screen.')}
+          : t('The table’s screen plays it.')}
       </p>
     </div>
   );

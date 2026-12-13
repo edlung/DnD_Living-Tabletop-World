@@ -15,7 +15,6 @@ export const OPEN_WHEN_FINISHED: ReadonlySet<string> = new Set([
   '/campaigns/:campaignId/ending',
   '/campaigns/:campaignId/keepsakes',
   '/campaigns/:campaignId/reflections',
-  '/campaigns/:campaignId/chat',
   // Applause for the last page (ADR 0072 §3): table talk without words; nothing is stored.
   '/campaigns/:campaignId/cheers',
   // A player's own notebook (ADR 0073 §5) is theirs to write in and to tidy, adventure over or not.

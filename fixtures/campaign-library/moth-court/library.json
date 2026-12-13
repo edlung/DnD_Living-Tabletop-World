@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "d23aba81bfee40380167a47efab50428fcf5c772ffbf2148d057bd536d6dc51b"
+   "digest": "6bbfa85a1916f30289d7c694a3146e494d3585d9f0f76c1add640bc2fffc17d1"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "2dea619d612be2a1520ac02a1bf76fa49521c3ac10c11b98babf19fd9fb8828e"
+   "digest": "8ea225285b6501b0b36fa00351686d50705f2b03e03661169a72ad0579dad16d"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "cd0294912d4491cc0424cc9ed539bdcd891d737ef303b4d8232675deee0d369d"
+   "digest": "223172f54efea47898c1371c8f2c763ff7dac9a5c3e199184f287c7fed3e16b9"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "2a79a6967bd867870c6e670a98b9c41fd5eb9cec525121657189f1d9113f2931"
+   "digest": "353dcfa9b6c7dd63041ee2864900981806340eab7fb487c5eed45aad1a8c4c60"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "5499f8219b30e9d1eceac9b3d4602342b4197c8a57caf91766dbb5431fd65256"
+   "digest": "dbda04bdb23de8a321559369a21c749338c31e2bb7431fef63abf66b2bf7d751"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "ae0239d110f6d77eb07e9eaf24b069ee9f10a1a3715e4264995bb6dfa52fe05b"
+  "sha256": "1d12ca62fb55652639e474b9fe8459081a7596aa2d9233ac39adaf40513ed8b7",
+  "illustrations": "campaigns/dark-fantasy-2026/moth-court/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1082,258 +1083,6 @@
    "derivedFrom": "yust-vern.webp"
   },
   {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-a27249a2a2.webp",
-   "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2"
-    ],
-    "4-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3"
-    ],
-    "5-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3"
-    ],
-    "6-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3",
-     "wash-wardens-foe-4"
-    ],
-    "7-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3",
-     "wash-wardens-foe-4",
-     "wash-wardens-foe-5"
-    ]
-   },
-   "file": "foe-a27249a2a2.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-a27249a2a2.webp",
-   "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2"
-    ],
-    "4-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3"
-    ],
-    "5-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3"
-    ],
-    "6-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3",
-     "wash-wardens-foe-4"
-    ],
-    "7-players": [
-     "wash-wardens-foe-1",
-     "wash-wardens-foe-2",
-     "wash-wardens-foe-3",
-     "wash-wardens-foe-4",
-     "wash-wardens-foe-5"
-    ]
-   },
-   "file": "foe-a27249a2a2--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-a27249a2a2.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-b6fd8deda8.webp",
-   "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый хранитель прохода",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2"
-    ],
-    "4-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3"
-    ],
-    "5-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3"
-    ],
-    "6-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3",
-     "cabinet-guard-foe-4"
-    ],
-    "7-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3",
-     "cabinet-guard-foe-4",
-     "cabinet-guard-foe-5"
-    ]
-   },
-   "file": "foe-b6fd8deda8.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-b6fd8deda8.webp",
-   "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый хранитель прохода",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2"
-    ],
-    "4-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3"
-    ],
-    "5-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3"
-    ],
-    "6-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3",
-     "cabinet-guard-foe-4"
-    ],
-    "7-players": [
-     "cabinet-guard-foe-1",
-     "cabinet-guard-foe-2",
-     "cabinet-guard-foe-3",
-     "cabinet-guard-foe-4",
-     "cabinet-guard-foe-5"
-    ]
-   },
-   "file": "foe-b6fd8deda8--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-b6fd8deda8.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-4d5a4cb442.webp",
-   "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2"
-    ],
-    "4-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3"
-    ],
-    "5-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3"
-    ],
-    "6-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3",
-     "yard-interception-foe-4"
-    ],
-    "7-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3",
-     "yard-interception-foe-4",
-     "yard-interception-foe-5"
-    ]
-   },
-   "file": "foe-4d5a4cb442.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-4d5a4cb442.webp",
-   "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
-   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2"
-    ],
-    "4-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3"
-    ],
-    "5-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3"
-    ],
-    "6-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3",
-     "yard-interception-foe-4"
-    ],
-    "7-players": [
-     "yard-interception-foe-1",
-     "yard-interception-foe-2",
-     "yard-interception-foe-3",
-     "yard-interception-foe-4",
-     "yard-interception-foe-5"
-    ]
-   },
-   "file": "foe-4d5a4cb442--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-4d5a4cb442.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/npcs-eda-ruk.webp",
    "sha256": "648f4143fca0b971159260a00e7bf6f7732ef4821f46d584208ca2bfeff1624b",
    "originalSha256": "a6b5ef5fd254fd4c5ad43eae67938ff420d40ec00beb11b5e626a94020f4d9cc",
@@ -1750,6 +1499,762 @@
     ],
     "7-players": [
      "coach-yard"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-a27249a2a2.webp",
+   "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "wash-wardens-foe-1"
+    ],
+    "4-players": [
+     "wash-wardens-foe-1"
+    ],
+    "5-players": [
+     "wash-wardens-foe-1"
+    ],
+    "6-players": [
+     "wash-wardens-foe-1"
+    ],
+    "7-players": [
+     "wash-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-a27249a2a2.webp",
+   "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "wash-wardens-foe-1"
+    ],
+    "4-players": [
+     "wash-wardens-foe-1"
+    ],
+    "5-players": [
+     "wash-wardens-foe-1"
+    ],
+    "6-players": [
+     "wash-wardens-foe-1"
+    ],
+    "7-players": [
+     "wash-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "48d45a993f1c83030b1cf68e863798e87f912ea62ab66b25a1041c8cc5bb9a5a",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 1. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "wash-wardens-foe-2"
+    ],
+    "4-players": [
+     "wash-wardens-foe-2"
+    ],
+    "5-players": [
+     "wash-wardens-foe-2"
+    ],
+    "6-players": [
+     "wash-wardens-foe-2"
+    ],
+    "7-players": [
+     "wash-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "48d45a993f1c83030b1cf68e863798e87f912ea62ab66b25a1041c8cc5bb9a5a",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 1. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "wash-wardens-foe-2"
+    ],
+    "4-players": [
+     "wash-wardens-foe-2"
+    ],
+    "5-players": [
+     "wash-wardens-foe-2"
+    ],
+    "6-players": [
+     "wash-wardens-foe-2"
+    ],
+    "7-players": [
+     "wash-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "3fa3b56c9c44973fa4eb64bd5021eaf7317ab598fb14b98599450d02779ecb04",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 2. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "wash-wardens-foe-3"
+    ],
+    "5-players": [
+     "wash-wardens-foe-3"
+    ],
+    "6-players": [
+     "wash-wardens-foe-3"
+    ],
+    "7-players": [
+     "wash-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "3fa3b56c9c44973fa4eb64bd5021eaf7317ab598fb14b98599450d02779ecb04",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 2. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "wash-wardens-foe-3"
+    ],
+    "5-players": [
+     "wash-wardens-foe-3"
+    ],
+    "6-players": [
+     "wash-wardens-foe-3"
+    ],
+    "7-players": [
+     "wash-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "8da9d0e1d350af12e6cce0e9daa4ef2cb4cefb0f8fb0a36fc98d8fe953cde22f",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 3. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "wash-wardens-foe-4"
+    ],
+    "7-players": [
+     "wash-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "8da9d0e1d350af12e6cce0e9daa4ef2cb4cefb0f8fb0a36fc98d8fe953cde22f",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 3. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "wash-wardens-foe-4"
+    ],
+    "7-players": [
+     "wash-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "410efdc2ee54eeab78890a83381c38d48e479e5ebdc3532fe09eb76e9e13e622",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 4. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "wash-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "410efdc2ee54eeab78890a83381c38d48e479e5ebdc3532fe09eb76e9e13e622",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 4. Взрослый дворцовый сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "wash-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-b6fd8deda8.webp",
+   "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый хранитель прохода",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "4-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-b6fd8deda8.webp",
+   "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый хранитель прохода",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "4-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-1"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "7c77a7c0422811f1a17e55e4d05999711e3b29864e1639bd4f3c445d093c28ac",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 5. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "4-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "7c77a7c0422811f1a17e55e4d05999711e3b29864e1639bd4f3c445d093c28ac",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 5. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "4-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-2"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "14c9af092a481640479a40649cb2642b981579299393fbac589a1d7df23255ac",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 6. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "14c9af092a481640479a40649cb2642b981579299393fbac589a1d7df23255ac",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 6. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "5-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "6-players": [
+     "cabinet-guard-foe-3"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "589609c9c09b06e904cb2b13a55732a5f5f5c4d04be6c6af539a4d5b75095549",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 7. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "cabinet-guard-foe-4"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "589609c9c09b06e904cb2b13a55732a5f5f5c4d04be6c6af539a4d5b75095549",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 7. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "cabinet-guard-foe-4"
+    ],
+    "7-players": [
+     "cabinet-guard-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "8369681a10be72242db2701fff64c33281886bd58f9d478432eb5145ae8bcee7",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 8. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "cabinet-guard-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "8369681a10be72242db2701fff64c33281886bd58f9d478432eb5145ae8bcee7",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 8. Взрослый хранитель прохода",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "cabinet-guard-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-4d5a4cb442.webp",
+   "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-interception-foe-1"
+    ],
+    "4-players": [
+     "yard-interception-foe-1"
+    ],
+    "5-players": [
+     "yard-interception-foe-1"
+    ],
+    "6-players": [
+     "yard-interception-foe-1"
+    ],
+    "7-players": [
+     "yard-interception-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/table/foes-foe-4d5a4cb442.webp",
+   "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
+   "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-interception-foe-1"
+    ],
+    "4-players": [
+     "yard-interception-foe-1"
+    ],
+    "5-players": [
+     "yard-interception-foe-1"
+    ],
+    "6-players": [
+     "yard-interception-foe-1"
+    ],
+    "7-players": [
+     "yard-interception-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "5e45414e9661a1c8ebaa6f5307a7d771509d9d8ada1453e96709b8bbf7f41104",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 9. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "yard-interception-foe-2"
+    ],
+    "4-players": [
+     "yard-interception-foe-2"
+    ],
+    "5-players": [
+     "yard-interception-foe-2"
+    ],
+    "6-players": [
+     "yard-interception-foe-2"
+    ],
+    "7-players": [
+     "yard-interception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "5e45414e9661a1c8ebaa6f5307a7d771509d9d8ada1453e96709b8bbf7f41104",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 9. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "yard-interception-foe-2"
+    ],
+    "4-players": [
+     "yard-interception-foe-2"
+    ],
+    "5-players": [
+     "yard-interception-foe-2"
+    ],
+    "6-players": [
+     "yard-interception-foe-2"
+    ],
+    "7-players": [
+     "yard-interception-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "57da7bee8db0c8c8342a9c1b8b66d0a6a6f366fbfdb9142a6bb0f1f28f2fb92b",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 10. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "yard-interception-foe-3"
+    ],
+    "5-players": [
+     "yard-interception-foe-3"
+    ],
+    "6-players": [
+     "yard-interception-foe-3"
+    ],
+    "7-players": [
+     "yard-interception-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "57da7bee8db0c8c8342a9c1b8b66d0a6a6f366fbfdb9142a6bb0f1f28f2fb92b",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 10. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "yard-interception-foe-3"
+    ],
+    "5-players": [
+     "yard-interception-foe-3"
+    ],
+    "6-players": [
+     "yard-interception-foe-3"
+    ],
+    "7-players": [
+     "yard-interception-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "253388af30c83e90110a9d8fcdb1316bd79822b540c888e512a8cc18d12c3330",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 11. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "yard-interception-foe-4"
+    ],
+    "7-players": [
+     "yard-interception-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "253388af30c83e90110a9d8fcdb1316bd79822b540c888e512a8cc18d12c3330",
+   "originalSha256": "e6aae7881d2e12db84e5fa02ecb5115bc53b20090566734f849a99aeb6d3d5c5",
+   "generated": "2026-12-12",
+   "prompt": "Sheet moth-court, cell 11. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "yard-interception-foe-4"
+    ],
+    "7-players": [
+     "yard-interception-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "a11722b432a87194a5f1613182c46bd1fa939810cfa5092272320f10baef6b7a",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 10. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "yard-interception-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/moth-court/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "a11722b432a87194a5f1613182c46bd1fa939810cfa5092272320f10baef6b7a",
+   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
+   "generated": "2026-12-13",
+   "prompt": "Sheet singles-2, cell 10. Взрослый сторож каретного двора",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "yard-interception-foe-5"
     ]
    }
   },

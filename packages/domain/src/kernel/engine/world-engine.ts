@@ -287,11 +287,16 @@ export class WorldEngine {
       // The DM's commands that roll (`drawn-ids.ts`): their dice drawn here and recorded.
       return { ...command, resolution: { ids: [], d20: null, entropy: this.#entropyPool() } };
     }
+    if (command.type === 'RollCharacterAbility')
+      return { ...command, resolution: { ids: [], d20: null, entropy: this.#entropyPool(4) } };
     if (command.type === 'CreateCharacter' || command.type === 'WorkDowntime') {
       // A character's records and rolled scores (ADR 0056 §2); what downtime makes (0057 §9).
       const count = command.type === 'CreateCharacter' ? CREATE_CHARACTER_IDS : DOWNTIME_IDS;
       const ids = Array.from({ length: count }, () => this.#ids.next());
-      const entropy = command.type === 'CreateCharacter' ? this.#entropyPool() : [];
+      const entropy =
+        command.type === 'CreateCharacter' && !command.choices.abilities.allocation
+          ? this.#entropyPool()
+          : [];
       return { ...command, resolution: { ids, d20: null, entropy } };
     }
     if (command.type === 'CloseReactionWindow') {
@@ -338,9 +343,9 @@ export class WorldEngine {
   }
 
   /** The recorded randomness of a combat command (ADR 0015, technical notes). */
-  #entropyPool(): number[] {
+  #entropyPool(count = ENTROPY_POOL): number[] {
     if (!this.#entropy) throw new Error('WorldEngine needs an EntropySource to resolve combat');
-    return Array.from({ length: ENTROPY_POOL }, () => {
+    return Array.from({ length: count }, () => {
       const value = this.#entropy?.next() ?? 0;
       if (!Number.isInteger(value) || value < 0 || value >= 2 ** 32) {
         throw new Error(`invalid entropy ${String(value)}`);

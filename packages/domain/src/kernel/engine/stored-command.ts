@@ -55,6 +55,7 @@ const RESOLVED_TYPES: ReadonlySet<string> = new Set([
   'DawnRecharge',
   // A new character's rolled scores and its records' IDs (docs/adr/0056-…md §2).
   'CreateCharacter',
+  'RollCharacterAbility',
 ]);
 
 /**

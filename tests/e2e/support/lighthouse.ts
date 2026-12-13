@@ -34,7 +34,7 @@ export async function makeLighthouseTable(dm: Page, invitationCampaign: string) 
   });
   expect(offer.ok()).toBe(true);
   await dm.goto('/');
-  await expect(dm.locator('#dock-book')).toBeAttached();
+  await expect(dm.locator('#sheet-book .reading-bar')).toBeVisible();
   return { campaignId, link: ((await offer.json()) as { link: string }).link };
 }
 

@@ -1,4 +1,4 @@
-import { campaignAppearance } from '../visual/campaign-themes/index.ts';
+import { campaignAppearance, campaignTheme } from '../visual/campaign-themes/index.ts';
 import type { AccountCampaign } from '@ltw/contracts';
 import { useLanguage, useT } from '@ltw/ui';
 import { useId } from 'react';
@@ -8,6 +8,7 @@ import { keptWords } from '../ritual/ending.ts';
 import { readerLocale } from '../ritual/next-game-words.ts';
 import { calendarHref, NextGameLine } from '../ritual/next-game.tsx';
 import { Glyph } from '../visual/glyph.tsx';
+import { enterMasterBook } from '../shell/use-shell.ts';
 
 /**
  * The account's campaigns as its hub lists them (docs/adr/0041-accounts.md): those being played,
@@ -32,10 +33,17 @@ export function CampaignLists({
   const over = (campaign: AccountCampaign) => (campaign.finished ?? null) !== null;
   const played = campaigns.filter((campaign) => !over(campaign));
   const finished = campaigns.filter(over);
+  const volumes = played.filter(
+    (campaign) => campaign.role === 'dm' && campaignTheme(campaign.name)?.id === 'lighthouse',
+  );
   const card = (campaign: AccountCampaign) => (
     <CampaignCard
       key={campaign.campaignId}
       campaign={campaign}
+      volume={volumes.includes(campaign)}
+      tableNumber={
+        volumes.length > 1 && volumes.includes(campaign) ? volumes.indexOf(campaign) + 1 : null
+      }
       busy={busy !== null}
       opening={
         busy === campaign.campaignId
@@ -73,12 +81,16 @@ export function CampaignLists({
 
 function CampaignCard({
   campaign,
+  volume,
+  tableNumber,
   busy,
   opening,
   onOpen,
   onBook,
 }: {
   readonly campaign: AccountCampaign;
+  readonly volume: boolean;
+  readonly tableNumber: number | null;
   readonly busy: boolean;
   /** Which of the card's two doors was pressed and is opening. */
   readonly opening: 'world' | 'book' | null;
@@ -95,6 +107,7 @@ function CampaignCard({
   const day = new Intl.DateTimeFormat(readerLocale(language), { dateStyle: 'long' });
   // A server from before moves sends none.
   const away = campaign.away ?? null;
+  const tableName = tableNumber === null ? null : t('Table {number}', { number: tableNumber });
   const who =
     campaign.role === 'dm'
       ? t('You are the DM')
@@ -106,14 +119,25 @@ function CampaignCard({
     <li
       className={`hub-campaign${finished !== null ? ' hub-campaign--finished' : ''}`}
       {...campaignAppearance(campaign.name)}
+      data-master-volume={volume || undefined}
+      data-shelf-copy={tableNumber ?? undefined}
       aria-labelledby={titleId}
     >
       <Glyph name={campaign.role === 'dm' ? 'game-master' : 'character'} />
       <div className="hub-campaign-text">
+        {tableName && <p className="hub-volume-table">{tableName}</p>}
         <Name id={titleId}>{campaign.name}</Name>
         <p className="muted">
           {who} · {campaign.language === 'ru' ? t('Russian') : t('English')}
         </p>
+        {volume && (
+          <p className="hub-volume-progress">
+            <Glyph name="chronicle" />
+            {campaign.chapters > 0
+              ? t('Chapters in the Chronicle: {count}', { count: campaign.chapters })
+              : t('No chapters in the Chronicle yet')}
+          </p>
+        )}
         {finished !== null && (
           <>
             {finished.played !== null && (
@@ -178,10 +202,26 @@ function CampaignCard({
           type="button"
           className={finished !== null && campaign.chapters > 0 ? undefined : 'primary-button'}
           disabled={busy}
-          aria-label={t('Open {campaign}: {who}', { campaign: campaign.name, who })}
-          onClick={onOpen}
+          aria-label={
+            volume
+              ? [t('Open the DM’s book: {campaign}', { campaign: campaign.name }), tableName]
+                  .filter(Boolean)
+                  .join(' · ')
+              : t('Open {campaign}: {who}', { campaign: campaign.name, who })
+          }
+          onClick={() => {
+            if (volume) enterMasterBook(campaign.campaignId);
+            onOpen();
+          }}
         >
-          {opening === 'world' ? t('Opening…') : finished !== null ? t('Look inside') : t('Open')}
+          {volume && <Glyph name="chapter" />}
+          {opening === 'world'
+            ? t('Opening…')
+            : finished !== null
+              ? t('Look inside')
+              : volume
+                ? t('Open the DM’s book')
+                : t('Open')}
         </button>
       </div>
     </li>

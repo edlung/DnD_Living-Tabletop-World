@@ -28,6 +28,8 @@ export function subjectWords(t: Translate, subject: RollSubject): string {
       return t('Death saving throw');
     case 'initiative':
       return t('Initiative');
+    case 'creation-ability':
+      return t('Ability throw {n}', { n: subject.number });
     case 'hit-die':
       return t('Hit Point Die');
     case 'dice':
@@ -41,8 +43,14 @@ export function subjectWords(t: Translate, subject: RollSubject): string {
 export const tableResult = (entry: RollEntry): string | null =>
   entry.subject.kind === 'table' ? entry.subject.result : null;
 
-export const rollerWords = (t: Translate, roller: RollEntry['roller']): string =>
-  roller === null ? t('DM') : (roller.name ?? t('Someone at the table'));
+export const rollerWords = (
+  t: Translate,
+  roller: RollEntry['roller'],
+  subject?: RollSubject,
+): string =>
+  roller === null
+    ? t(subject?.kind === 'creation-ability' ? 'Character creation' : 'DM')
+    : (roller.name ?? t('Someone at the table'));
 
 const PURPOSE: Readonly<Record<RollGroup['purpose'], string>> = {
   attack: 'Attack roll',
@@ -61,14 +69,25 @@ export const purposeWords = (t: Translate, group: RollGroup): string => t(PURPOS
 
 /** "15 + 11 = 26": the counted dice, the modifier and the total (a lone die is just its total). */
 export function sumWords(group: RollGroup): string {
-  const counted = group.dice.filter((die) => !die.dropped).map((die) => String(die.value));
+  const counted = group.dice.filter((die) => !die.dropped);
+  if (counted.length === 0) return String(group.total);
+  let faces = counted.map((die) => die.value).join(' + ');
+  const effective = group.total - group.modifier;
+  // Combat history records the raw d20s and the authoritative total, including older throws.
+  const adjusted =
+    group.purpose === 'check' &&
+    counted.every((die) => die.sides === 20) &&
+    (counted.length > 1 || counted[0]?.value !== effective);
+  if (adjusted) {
+    if (counted.length > 1) faces = `(${counted.map((die) => die.value).join(', ')})`;
+    faces += ` → ${String(effective)}`;
+  }
   const modifier =
     group.modifier === 0
       ? []
       : [group.modifier > 0 ? `+ ${String(group.modifier)}` : `− ${String(-group.modifier)}`];
-  if (counted.length === 0) return String(group.total);
-  const parts = [counted.join(' + '), ...modifier];
-  return counted.length === 1 && modifier.length === 0
+  const parts = [faces, ...modifier];
+  return counted.length === 1 && modifier.length === 0 && !adjusted
     ? String(group.total)
     : `${parts.join(' ')} = ${String(group.total)}`;
 }
@@ -100,7 +119,7 @@ export function rollSentence(t: Translate, entry: RollEntry): string {
     entry.rerollOf === undefined ? subject : `${subject}, ${t('Heroic Inspiration reroll')}`;
   const result = tableResult(entry);
   const told = result === null ? lines : [...lines, result];
-  return `${rollerWords(t, entry.roller)} · ${what}. ${told.join('. ')}`;
+  return `${rollerWords(t, entry.roller, entry.subject)} · ${what}. ${told.join('. ')}`;
 }
 
 /**

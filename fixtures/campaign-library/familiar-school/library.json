@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "366ee73bad9e0005af0055b857e693aeb7785912043b47d9af92bb417604eb6d"
+   "digest": "2f0a004300655b348422cd7e3a07151d8a1c929c816ff36c9e5b7713bdccaa89"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3e3d25be8332cf5bc50fa935cd8a4ca523a65effcb604af66c0ce4aab956be39"
+   "digest": "ccfbe4229a60b728d0743b7fcea687d1c972b68769733f514b8d571234c66ac8"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "594f94eebb7ef66df848a27783408fb5ad110b64cfab66fcf1555d92d566a908"
+   "digest": "1d0762e38e0660e6751bcd5e0b4bbabc827ae4b95b1c6db95f09ce48afc33310"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "ce115f6a5e0fe609143fb1358693ac14a4114ccc7a6e035d43a78a7d640ae2ce"
+   "digest": "e7740f93d44d3c6232d414444a9d277ff1dbeb84c8982a5b64c2fdbfa6bb709b"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "7c57026cdd18e0e70827df83ac841e2f68872050e76c45e69a0e5c27aac7267c"
+   "digest": "315eea26f383a5b85a2082d4583e95ca0ccd8eb4a5599968210e586be59edc51"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "f0718cc80ad2f8bc07c14128a3b9f5466bd5625c8737fc7ed94842a86bb31d9a"
+   "digest": "a08335ee0f61f4635603498f5395c65e2a2619f127c8133187fa4be16e18296b"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "e374494fbe0702a96b4ed498ce6156b1e27a3cf1934809d114fba059326fa58a"
+  "sha256": "f9621d534c2c103b9565ef753f064059f1ccd75444c43bdc5ad65dd39d38a78d",
+  "illustrations": "campaigns/fantasy-2026/familiar-school/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1247,306 +1248,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-f1ea64334d.webp",
-   "sha256": "adb5d83464d924728049a04786d17cf6eb76397dfd34c682b533841508c36b90",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Холщовая учебная стойка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2"
-    ],
-    "4-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3"
-    ],
-    "5-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3"
-    ],
-    "6-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4"
-    ],
-    "7-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4",
-     "yard-wardens-foe-5"
-    ],
-    "8-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4",
-     "yard-wardens-foe-5",
-     "yard-wardens-foe-6"
-    ]
-   },
-   "file": "foe-f1ea64334d.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-f1ea64334d.webp",
-   "sha256": "adb5d83464d924728049a04786d17cf6eb76397dfd34c682b533841508c36b90",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Холщовая учебная стойка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2"
-    ],
-    "4-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3"
-    ],
-    "5-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3"
-    ],
-    "6-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4"
-    ],
-    "7-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4",
-     "yard-wardens-foe-5"
-    ],
-    "8-players": [
-     "yard-wardens-foe-1",
-     "yard-wardens-foe-2",
-     "yard-wardens-foe-3",
-     "yard-wardens-foe-4",
-     "yard-wardens-foe-5",
-     "yard-wardens-foe-6"
-    ]
-   },
-   "file": "foe-f1ea64334d--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-f1ea64334d.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-69beabb91a.webp",
-   "sha256": "7676b5734a69c6176f890bd313f9a5a5ba1383ca5bad717c61c20e7e1e69b43c",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чучело в полосатом чехле",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2"
-    ],
-    "4-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3"
-    ],
-    "5-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3"
-    ],
-    "6-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4"
-    ],
-    "7-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4",
-     "canvas-wardens-foe-5"
-    ],
-    "8-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4",
-     "canvas-wardens-foe-5",
-     "canvas-wardens-foe-6"
-    ]
-   },
-   "file": "foe-69beabb91a.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-69beabb91a.webp",
-   "sha256": "7676b5734a69c6176f890bd313f9a5a5ba1383ca5bad717c61c20e7e1e69b43c",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чучело в полосатом чехле",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2"
-    ],
-    "4-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3"
-    ],
-    "5-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3"
-    ],
-    "6-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4"
-    ],
-    "7-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4",
-     "canvas-wardens-foe-5"
-    ],
-    "8-players": [
-     "canvas-wardens-foe-1",
-     "canvas-wardens-foe-2",
-     "canvas-wardens-foe-3",
-     "canvas-wardens-foe-4",
-     "canvas-wardens-foe-5",
-     "canvas-wardens-foe-6"
-    ]
-   },
-   "file": "foe-69beabb91a--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-69beabb91a.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-82ecafa721.webp",
-   "sha256": "44bce04fe160ddbd8f600072ad2b43016513b129142b7710091c30a1be2c6790",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чучело с красной лентой",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2"
-    ],
-    "4-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3"
-    ],
-    "5-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3"
-    ],
-    "6-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4"
-    ],
-    "7-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4",
-     "gate-wardens-foe-5"
-    ],
-    "8-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4",
-     "gate-wardens-foe-5",
-     "gate-wardens-foe-6"
-    ]
-   },
-   "file": "foe-82ecafa721.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-82ecafa721.webp",
-   "sha256": "44bce04fe160ddbd8f600072ad2b43016513b129142b7710091c30a1be2c6790",
-   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чучело с красной лентой",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2"
-    ],
-    "4-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3"
-    ],
-    "5-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3"
-    ],
-    "6-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4"
-    ],
-    "7-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4",
-     "gate-wardens-foe-5"
-    ],
-    "8-players": [
-     "gate-wardens-foe-1",
-     "gate-wardens-foe-2",
-     "gate-wardens-foe-3",
-     "gate-wardens-foe-4",
-     "gate-wardens-foe-5",
-     "gate-wardens-foe-6"
-    ]
-   },
-   "file": "foe-82ecafa721--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-82ecafa721.webp"
-  },
-  {
    "source": "campaigns/fantasy-2026/familiar-school/assets/table/npcs-mara.webp",
    "sha256": "7cb85105a2611184804e415a7d1f36fdf6e434676fc8ca1e5a7740f3466b1391",
    "originalSha256": "bac3ea2b61b9f389da2b9b15e682c1c38cc006c84d11c6ebd5039f5537184476",
@@ -2038,6 +1739,960 @@
     ],
     "8-players": [
      "split-rock"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-f1ea64334d.webp",
+   "sha256": "adb5d83464d924728049a04786d17cf6eb76397dfd34c682b533841508c36b90",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Холщовая учебная стойка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-wardens-foe-1"
+    ],
+    "4-players": [
+     "yard-wardens-foe-1"
+    ],
+    "5-players": [
+     "yard-wardens-foe-1"
+    ],
+    "6-players": [
+     "yard-wardens-foe-1"
+    ],
+    "7-players": [
+     "yard-wardens-foe-1"
+    ],
+    "8-players": [
+     "yard-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-f1ea64334d.webp",
+   "sha256": "adb5d83464d924728049a04786d17cf6eb76397dfd34c682b533841508c36b90",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Холщовая учебная стойка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-wardens-foe-1"
+    ],
+    "4-players": [
+     "yard-wardens-foe-1"
+    ],
+    "5-players": [
+     "yard-wardens-foe-1"
+    ],
+    "6-players": [
+     "yard-wardens-foe-1"
+    ],
+    "7-players": [
+     "yard-wardens-foe-1"
+    ],
+    "8-players": [
+     "yard-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "1134b4dcdccf4a3d975a144be503ce7d975da73f99d67dfd6c2580b17e3b3dd9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 1. Холщовая учебная стойка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "yard-wardens-foe-2"
+    ],
+    "4-players": [
+     "yard-wardens-foe-2"
+    ],
+    "5-players": [
+     "yard-wardens-foe-2"
+    ],
+    "6-players": [
+     "yard-wardens-foe-2"
+    ],
+    "7-players": [
+     "yard-wardens-foe-2"
+    ],
+    "8-players": [
+     "yard-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "1134b4dcdccf4a3d975a144be503ce7d975da73f99d67dfd6c2580b17e3b3dd9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 1. Холщовая учебная стойка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "yard-wardens-foe-2"
+    ],
+    "4-players": [
+     "yard-wardens-foe-2"
+    ],
+    "5-players": [
+     "yard-wardens-foe-2"
+    ],
+    "6-players": [
+     "yard-wardens-foe-2"
+    ],
+    "7-players": [
+     "yard-wardens-foe-2"
+    ],
+    "8-players": [
+     "yard-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "b5c6ac4d5dce39aa506cfc0ca01cb06cdf83ac2e6ceebc2c9d8fe51c226d32f0",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 2. Холщовая учебная стойка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "yard-wardens-foe-3"
+    ],
+    "5-players": [
+     "yard-wardens-foe-3"
+    ],
+    "6-players": [
+     "yard-wardens-foe-3"
+    ],
+    "7-players": [
+     "yard-wardens-foe-3"
+    ],
+    "8-players": [
+     "yard-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "b5c6ac4d5dce39aa506cfc0ca01cb06cdf83ac2e6ceebc2c9d8fe51c226d32f0",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 2. Холщовая учебная стойка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "yard-wardens-foe-3"
+    ],
+    "5-players": [
+     "yard-wardens-foe-3"
+    ],
+    "6-players": [
+     "yard-wardens-foe-3"
+    ],
+    "7-players": [
+     "yard-wardens-foe-3"
+    ],
+    "8-players": [
+     "yard-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "438c71a72db1f72417c9815076f37118ea7b3bcb9ad360fe71552174fbb2cba8",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 3. Холщовая учебная стойка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "yard-wardens-foe-4"
+    ],
+    "7-players": [
+     "yard-wardens-foe-4"
+    ],
+    "8-players": [
+     "yard-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "438c71a72db1f72417c9815076f37118ea7b3bcb9ad360fe71552174fbb2cba8",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 3. Холщовая учебная стойка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "yard-wardens-foe-4"
+    ],
+    "7-players": [
+     "yard-wardens-foe-4"
+    ],
+    "8-players": [
+     "yard-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "161340b9911bae5c8ead8ec296b1716540524f28a4be50510e324e7bed5bb6b9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 4. Холщовая учебная стойка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "yard-wardens-foe-5"
+    ],
+    "8-players": [
+     "yard-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "161340b9911bae5c8ead8ec296b1716540524f28a4be50510e324e7bed5bb6b9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 4. Холщовая учебная стойка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "yard-wardens-foe-5"
+    ],
+    "8-players": [
+     "yard-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "6a4687d2104604a30ac0f554bf3acb950e8e9e11eef5805e40d3f8ac7e6f17b0",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 5. Холщовая учебная стойка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "yard-wardens-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "6a4687d2104604a30ac0f554bf3acb950e8e9e11eef5805e40d3f8ac7e6f17b0",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 5. Холщовая учебная стойка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "yard-wardens-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-69beabb91a.webp",
+   "sha256": "7676b5734a69c6176f890bd313f9a5a5ba1383ca5bad717c61c20e7e1e69b43c",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чучело в полосатом чехле",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "4-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-69beabb91a.webp",
+   "sha256": "7676b5734a69c6176f890bd313f9a5a5ba1383ca5bad717c61c20e7e1e69b43c",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чучело в полосатом чехле",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "4-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-1"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "59c436b2a86b976327f090e55f3abab4e3282000c738cee0b7e3a650cffe8b2c",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 6. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "4-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "59c436b2a86b976327f090e55f3abab4e3282000c738cee0b7e3a650cffe8b2c",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 6. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "4-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-2"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "2f44418be4b6ce9c26882c19158fa54a33632a4c94ed704fcf9d1a79d1d7d899",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 7. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "2f44418be4b6ce9c26882c19158fa54a33632a4c94ed704fcf9d1a79d1d7d899",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 7. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "5-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "6-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-3"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "c89bdc0cf7f9b16618e535bb42bf19d07e1379ea46c966f0f8559668974c164a",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 8. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "canvas-wardens-foe-4"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-4"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "c89bdc0cf7f9b16618e535bb42bf19d07e1379ea46c966f0f8559668974c164a",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 8. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "canvas-wardens-foe-4"
+    ],
+    "7-players": [
+     "canvas-wardens-foe-4"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "f6ca275f3dc0ce4fc5914d6b1067734f517a8d9019e805669e09b51b81012d83",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 9. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "canvas-wardens-foe-5"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "f6ca275f3dc0ce4fc5914d6b1067734f517a8d9019e805669e09b51b81012d83",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 9. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "canvas-wardens-foe-5"
+    ],
+    "8-players": [
+     "canvas-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "ac210a48e977ecb20d6ba7369b4c69394e052de61b76c2c3dbbd428fb5fcd01c",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 10. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "canvas-wardens-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "ac210a48e977ecb20d6ba7369b4c69394e052de61b76c2c3dbbd428fb5fcd01c",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 10. Чучело в полосатом чехле",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "canvas-wardens-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-82ecafa721.webp",
+   "sha256": "44bce04fe160ddbd8f600072ad2b43016513b129142b7710091c30a1be2c6790",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чучело с красной лентой",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gate-wardens-foe-1"
+    ],
+    "4-players": [
+     "gate-wardens-foe-1"
+    ],
+    "5-players": [
+     "gate-wardens-foe-1"
+    ],
+    "6-players": [
+     "gate-wardens-foe-1"
+    ],
+    "7-players": [
+     "gate-wardens-foe-1"
+    ],
+    "8-players": [
+     "gate-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/table/foes-foe-82ecafa721.webp",
+   "sha256": "44bce04fe160ddbd8f600072ad2b43016513b129142b7710091c30a1be2c6790",
+   "originalSha256": "5ab5521d3416886354955d21af447debf6c155d758fba20a4d86f8f5cbe4f423",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чучело с красной лентой",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gate-wardens-foe-1"
+    ],
+    "4-players": [
+     "gate-wardens-foe-1"
+    ],
+    "5-players": [
+     "gate-wardens-foe-1"
+    ],
+    "6-players": [
+     "gate-wardens-foe-1"
+    ],
+    "7-players": [
+     "gate-wardens-foe-1"
+    ],
+    "8-players": [
+     "gate-wardens-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "79f6553f970ca1693d24639a4d19b0bd113168357e186cc58caea3da5f9cbed3",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 11. Чучело с красной лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "gate-wardens-foe-2"
+    ],
+    "4-players": [
+     "gate-wardens-foe-2"
+    ],
+    "5-players": [
+     "gate-wardens-foe-2"
+    ],
+    "6-players": [
+     "gate-wardens-foe-2"
+    ],
+    "7-players": [
+     "gate-wardens-foe-2"
+    ],
+    "8-players": [
+     "gate-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "79f6553f970ca1693d24639a4d19b0bd113168357e186cc58caea3da5f9cbed3",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 11. Чучело с красной лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "gate-wardens-foe-2"
+    ],
+    "4-players": [
+     "gate-wardens-foe-2"
+    ],
+    "5-players": [
+     "gate-wardens-foe-2"
+    ],
+    "6-players": [
+     "gate-wardens-foe-2"
+    ],
+    "7-players": [
+     "gate-wardens-foe-2"
+    ],
+    "8-players": [
+     "gate-wardens-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "7d4bb199c11e573bea34574f7281cf309abce45e47832285be723151094770e9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 12. Чучело с красной лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "gate-wardens-foe-3"
+    ],
+    "5-players": [
+     "gate-wardens-foe-3"
+    ],
+    "6-players": [
+     "gate-wardens-foe-3"
+    ],
+    "7-players": [
+     "gate-wardens-foe-3"
+    ],
+    "8-players": [
+     "gate-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "7d4bb199c11e573bea34574f7281cf309abce45e47832285be723151094770e9",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 12. Чучело с красной лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "gate-wardens-foe-3"
+    ],
+    "5-players": [
+     "gate-wardens-foe-3"
+    ],
+    "6-players": [
+     "gate-wardens-foe-3"
+    ],
+    "7-players": [
+     "gate-wardens-foe-3"
+    ],
+    "8-players": [
+     "gate-wardens-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "d7964549111be52521f6d11b0ed4a1c9894dcc9065f1ebcaa54a813369bab9af",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 13. Чучело с красной лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "gate-wardens-foe-4"
+    ],
+    "7-players": [
+     "gate-wardens-foe-4"
+    ],
+    "8-players": [
+     "gate-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "d7964549111be52521f6d11b0ed4a1c9894dcc9065f1ebcaa54a813369bab9af",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 13. Чучело с красной лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "gate-wardens-foe-4"
+    ],
+    "7-players": [
+     "gate-wardens-foe-4"
+    ],
+    "8-players": [
+     "gate-wardens-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "21b6bad039d5b6daeb7542f8f426a706fb88a6ecafa99c095753021a62c40173",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 14. Чучело с красной лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "gate-wardens-foe-5"
+    ],
+    "8-players": [
+     "gate-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "21b6bad039d5b6daeb7542f8f426a706fb88a6ecafa99c095753021a62c40173",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 14. Чучело с красной лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "gate-wardens-foe-5"
+    ],
+    "8-players": [
+     "gate-wardens-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "82566da6bf99f8970773b4692b4e546138d0f0169a1a6689a14b92a955afac02",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 15. Чучело с красной лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "gate-wardens-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/familiar-school/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "82566da6bf99f8970773b4692b4e546138d0f0169a1a6689a14b92a955afac02",
+   "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+   "generated": "2026-12-12",
+   "prompt": "Sheet familiar-school, cell 15. Чучело с красной лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "gate-wardens-foe-6"
     ]
    }
   },

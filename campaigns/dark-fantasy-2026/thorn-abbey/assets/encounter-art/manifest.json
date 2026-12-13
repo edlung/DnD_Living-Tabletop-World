@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "thorn-abbey": {
+      "originalSha256": "dec99e4962876f6fa1f7bcedca9f98bbe82a6e9218f5e56730d2496593b8e7f5",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Аббатство спящих шипов\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nDark folkloric fantasy, weathered textures of wood, tarnished bronze, verdigris, ash and velvet. Atmospheric and uncanny.\nTOP ROW: 4 different individuals of type «Плетёный водонос». Пустая корзина на тонких ветвях, несущая воду к стене.\nMIDDLE ROW: 4 different individuals of type «Пустой дорожный плащ». Старая ткань на гибком каркасе из лозы.\nBOTTOM ROW: 4 different individuals of type «Терновый щитоносец». Плетёный щит на двух корневых опорах.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Плетёный водонос",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "root-waterbearers-foe-1"
+        ],
+        "4-players": [
+          "root-waterbearers-foe-1"
+        ],
+        "5-players": [
+          "root-waterbearers-foe-1"
+        ],
+        "6-players": [
+          "root-waterbearers-foe-1"
+        ],
+        "7-players": [
+          "root-waterbearers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-9e7bd4c840.webp",
+        "figure": "foe-9e7bd4c840--figure.webp"
+      }
+    },
+    {
+      "role": "Плетёный водонос",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "root-waterbearers-foe-2"
+        ],
+        "4-players": [
+          "root-waterbearers-foe-2"
+        ],
+        "5-players": [
+          "root-waterbearers-foe-2"
+        ],
+        "6-players": [
+          "root-waterbearers-foe-2"
+        ],
+        "7-players": [
+          "root-waterbearers-foe-2"
+        ]
+      },
+      "sha256": "f2177aa1d2286adebf0c04a1883d205b7e5e19aea5fc7222a94964e8ffa26557",
+      "cell": 1,
+      "rect": {
+        "left": 47,
+        "top": 11,
+        "width": 292,
+        "height": 341
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Плетёный водонос",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "root-waterbearers-foe-3"
+        ],
+        "5-players": [
+          "root-waterbearers-foe-3"
+        ],
+        "6-players": [
+          "root-waterbearers-foe-3"
+        ],
+        "7-players": [
+          "root-waterbearers-foe-3"
+        ]
+      },
+      "sha256": "97df3492b5cf453eb09bb257d5db60be8dba4a3cff506987857e925cce519c34",
+      "cell": 2,
+      "rect": {
+        "left": 393,
+        "top": 48,
+        "width": 319,
+        "height": 301
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Плетёный водонос",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "root-waterbearers-foe-4"
+        ],
+        "7-players": [
+          "root-waterbearers-foe-4"
+        ]
+      },
+      "sha256": "6a249fb01e5d756cc4dadd5423c690f3494f0391aeb10b15c2dc1cfdebb8f162",
+      "cell": 3,
+      "rect": {
+        "left": 747,
+        "top": 62,
+        "width": 319,
+        "height": 286
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Плетёный водонос",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "root-waterbearers-foe-5"
+        ]
+      },
+      "sha256": "6a92c8dca57a3a0b5b9f61b6aed6a6a94abb2fca378f679e560538761db02683",
+      "cell": 4,
+      "rect": {
+        "left": 1127,
+        "top": 8,
+        "width": 286,
+        "height": 346
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Пустой дорожный плащ",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "empty-cloaks-foe-1"
+        ],
+        "4-players": [
+          "empty-cloaks-foe-1"
+        ],
+        "5-players": [
+          "empty-cloaks-foe-1"
+        ],
+        "6-players": [
+          "empty-cloaks-foe-1"
+        ],
+        "7-players": [
+          "empty-cloaks-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-dc61f733cb.webp",
+        "figure": "foe-dc61f733cb--figure.webp"
+      }
+    },
+    {
+      "role": "Пустой дорожный плащ",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "empty-cloaks-foe-2"
+        ],
+        "4-players": [
+          "empty-cloaks-foe-2"
+        ],
+        "5-players": [
+          "empty-cloaks-foe-2"
+        ],
+        "6-players": [
+          "empty-cloaks-foe-2"
+        ],
+        "7-players": [
+          "empty-cloaks-foe-2"
+        ]
+      },
+      "sha256": "b667b69b087671836bab25230d2a822056a7f8f0a3bd7480a38f1eebc0ed135b",
+      "cell": 5,
+      "rect": {
+        "left": 36,
+        "top": 369,
+        "width": 276,
+        "height": 343
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Пустой дорожный плащ",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "empty-cloaks-foe-3"
+        ],
+        "5-players": [
+          "empty-cloaks-foe-3"
+        ],
+        "6-players": [
+          "empty-cloaks-foe-3"
+        ],
+        "7-players": [
+          "empty-cloaks-foe-3"
+        ]
+      },
+      "sha256": "5277f6c48d7d4eb5ad1da32a2126e6cbeeeb13df99c39d817ce88b3ce8392c0d",
+      "cell": 6,
+      "rect": {
+        "left": 395,
+        "top": 408,
+        "width": 288,
+        "height": 306
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Пустой дорожный плащ",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "empty-cloaks-foe-4"
+        ],
+        "7-players": [
+          "empty-cloaks-foe-4"
+        ]
+      },
+      "sha256": "952f83aa9bb01be1c39c18f128f0440d8e6494ac65c95a3ae318d640326655cf",
+      "cell": 7,
+      "rect": {
+        "left": 748,
+        "top": 429,
+        "width": 296,
+        "height": 274
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Пустой дорожный плащ",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "empty-cloaks-foe-5"
+        ]
+      },
+      "sha256": "96bb0fb20a503caddc3d2c37542518d85c785bd3367efa532f62ce86459176a9",
+      "cell": 8,
+      "rect": {
+        "left": 1121,
+        "top": 369,
+        "width": 263,
+        "height": 344
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Терновый щитоносец",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "briar-shields-foe-1"
+        ],
+        "4-players": [
+          "briar-shields-foe-1"
+        ],
+        "5-players": [
+          "briar-shields-foe-1"
+        ],
+        "6-players": [
+          "briar-shields-foe-1"
+        ],
+        "7-players": [
+          "briar-shields-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-73dd84cc7c.webp",
+        "figure": "foe-73dd84cc7c--figure.webp"
+      }
+    },
+    {
+      "role": "Терновый щитоносец",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "briar-shields-foe-2"
+        ],
+        "4-players": [
+          "briar-shields-foe-2"
+        ],
+        "5-players": [
+          "briar-shields-foe-2"
+        ],
+        "6-players": [
+          "briar-shields-foe-2"
+        ],
+        "7-players": [
+          "briar-shields-foe-2"
+        ]
+      },
+      "sha256": "60adc1a2e6e974a558f08aeba347ef5840d83c789de0deed6f3f81b418de41db",
+      "cell": 9,
+      "rect": {
+        "left": 38,
+        "top": 730,
+        "width": 251,
+        "height": 343
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Терновый щитоносец",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "briar-shields-foe-3"
+        ],
+        "5-players": [
+          "briar-shields-foe-3"
+        ],
+        "6-players": [
+          "briar-shields-foe-3"
+        ],
+        "7-players": [
+          "briar-shields-foe-3"
+        ]
+      },
+      "sha256": "aa77253c18459456fee3f92c2220fc3c65ec99a36076f5f302775a802f990281",
+      "cell": 10,
+      "rect": {
+        "left": 401,
+        "top": 769,
+        "width": 271,
+        "height": 300
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Терновый щитоносец",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "briar-shields-foe-4"
+        ],
+        "7-players": [
+          "briar-shields-foe-4"
+        ]
+      },
+      "sha256": "c71c2681e63baa8d775a4245dec203c1c2a4f1b409d2750c4a782c64d8da3e59",
+      "cell": 11,
+      "rect": {
+        "left": 743,
+        "top": 782,
+        "width": 310,
+        "height": 289
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Терновый щитоносец",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "briar-shields-foe-5"
+        ]
+      },
+      "sha256": "bff63f4dd4352f2f915921d5cb9de4d8accde780e13f24f17220cf47a3d86e75",
+      "cell": 12,
+      "rect": {
+        "left": 1124,
+        "top": 728,
+        "width": 256,
+        "height": 344
+      },
+      "sheet": "thorn-abbey",
+      "file": "actor-15.webp"
+    }
+  ]
+}

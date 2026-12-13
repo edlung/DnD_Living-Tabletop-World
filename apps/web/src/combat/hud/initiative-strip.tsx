@@ -1,8 +1,9 @@
 import { HIDDEN_TURN, type EncounterView, type PlayerAssetView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useRef } from 'react';
+import { useId, useLayoutEffect, useRef } from 'react';
 
 import { Medallion } from '../../visual/medallion.tsx';
+import { IconButton } from '../../visual/icon-button.tsx';
 import { useScrollEdges } from '../../visual/scroll-edges.ts';
 import { HpBar } from '../board/token.tsx';
 import { temporaryWords } from '../hit-point-words.ts';
@@ -18,10 +19,12 @@ export function InitiativeStrip({
   encounter,
   actorId,
   imageOf,
+  followTurn = false,
 }: {
   readonly encounter: EncounterView;
   readonly actorId: string | null;
   readonly imageOf: (entityId: string) => PlayerAssetView | null;
+  readonly followTurn?: boolean;
 }) {
   const t = useT();
   const self = encounter.combatants.find((entry) => entry.entity.entityId === actorId);
@@ -34,12 +37,47 @@ export function InitiativeStrip({
       : labelOf(encounter.currentCombatantId);
   // A long order scrolls inside the band; its edges fade where more of it hides (Stage 605).
   const list = useRef<HTMLOListElement>(null);
-  const edges = useScrollEdges(list, encounter.order.join(' '));
+  const listId = useId();
+  const orderKey = encounter.order.join(' ');
+  const edges = useScrollEdges(list, orderKey);
+  useLayoutEffect(() => {
+    const strip = list.current;
+    const active = strip?.querySelector<HTMLElement>('[aria-current="step"]');
+    if (!followTurn || !strip || !active) return;
+    const reveal = () => {
+      if (!strip.clientWidth) return;
+      const bounds = strip.getBoundingClientRect();
+      const card = active.getBoundingClientRect();
+      if (card.left < bounds.left + 8) strip.scrollLeft += card.left - bounds.left - 8;
+      else if (card.right > bounds.right - 8) strip.scrollLeft += card.right - bounds.right + 8;
+    };
+    reveal();
+    const observer = new ResizeObserver(reveal);
+    observer.observe(strip);
+    observer.observe(active);
+    return () => {
+      observer.disconnect();
+    };
+  }, [followTurn, encounter.currentCombatantId, orderKey]);
   // A creature the viewer's character commands (ADR 0044 §7): its turn is the viewer's to run.
   const commanded =
     actorId !== null &&
     encounter.combatants.find((c) => c.entity.entityId === encounter.currentCombatantId)
       ?.commandedBy?.entityId === actorId;
+  const round = <p className="round-mark">{t('Round {round}', { round: encounter.round })}</p>;
+  const turnPage = (forward: boolean) => {
+    const strip = list.current;
+    if (!strip) return;
+    const bounds = strip.getBoundingClientRect();
+    const cards = Array.from(strip.children);
+    const next = forward
+      ? cards.find((card) => card.getBoundingClientRect().right > bounds.right + 1)
+      : cards.reverse().find((card) => card.getBoundingClientRect().left < bounds.left - 1);
+    const card = next?.getBoundingClientRect();
+    if (card)
+      strip.scrollLeft += forward ? card.left - bounds.left - 8 : card.right - bounds.right + 8;
+    else strip.scrollLeft = forward ? strip.scrollWidth : 0;
+  };
   return (
     <div
       className="encounter-anchor"
@@ -51,6 +89,7 @@ export function InitiativeStrip({
         {/* Focusable, so a keyboard can scroll a long order on a narrow screen. */}
         <ol
           ref={list}
+          id={listId}
           className="initiative"
           aria-label={t('Turn order')}
           tabIndex={0}
@@ -116,7 +155,35 @@ export function InitiativeStrip({
             );
           })}
         </ol>
-        <p className="round-mark">{t('Round {round}', { round: encounter.round })}</p>
+        {followTurn ? (
+          <div className="initiative-pages">
+            {round}
+            {(edges.before || edges.after) && (
+              <div className="initiative-arrows">
+                <IconButton
+                  glyph="chevron-left"
+                  label={t('Earlier in the turn order')}
+                  aria-controls={listId}
+                  disabled={!edges.before}
+                  onClick={() => {
+                    turnPage(false);
+                  }}
+                />
+                <IconButton
+                  glyph="chevron-right"
+                  label={t('Later in the turn order')}
+                  aria-controls={listId}
+                  disabled={!edges.after}
+                  onClick={() => {
+                    turnPage(true);
+                  }}
+                />
+              </div>
+            )}
+          </div>
+        ) : (
+          round
+        )}
       </div>
       <p className="anchor-caption">
         <span>{t('Turn: {name}', { name: currentName })}</span>
@@ -130,7 +197,7 @@ export function InitiativeStrip({
           </span>
         )}
         {self && !myTurn && !window && (
-          <span className="muted">
+          <span className={commanded ? 'muted' : 'muted anchor-wait'}>
             {commanded
               ? t('{name} is yours to run this turn.', { name: currentName })
               : t('Waiting for {name}; the DM runs creature turns.', { name: currentName })}

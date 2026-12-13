@@ -189,6 +189,20 @@ export class WorldApi {
    * An image's bytes. A picture chosen for a past time (`at`, a Chronicle page or a flashback) is
    * fetched for that time: the server serves only what presentation could choose then (Gate 06).
    */
+  async studioPortrait(id: string, kind: 'draft' | 'hero', signal: AbortSignal): Promise<Blob> {
+    const key = encodeURIComponent(id);
+    const response = await this.response(
+      kind === 'draft'
+        ? 'characters/studio/portraits/' + key
+        : 'entities/' + key + '/studio-portrait',
+      signal,
+      kind === 'hero',
+    );
+    const blob = await response.blob();
+    if (blob.type !== 'image/webp') throw this.failure(0);
+    return blob;
+  }
+
   async image(contentHash: string, signal: AbortSignal, at: number | null = null): Promise<Blob> {
     const response = await this.response(
       `assets/content/${encodeURIComponent(contentHash)}`,

@@ -34,16 +34,33 @@ test('the signed-out screen credits the SRD on its About page', async ({ page })
   await expect(about).toBeFocused();
 });
 
-test('in Russian, the page speaks Russian and quotes the attribution as given', async ({
+test('on a narrow Russian screen the attribution and its links fit and keep their names', async ({
   browser,
 }) => {
-  const page = await (await browser.newContext({ locale: 'ru-RU' })).newPage();
+  const context = await browser.newContext({
+    locale: 'ru-RU',
+    viewport: { width: 320, height: 640 },
+  });
+  const page = await context.newPage();
   await page.goto('/');
   await page.getByRole('button', { name: 'Об игре', exact: true }).click();
   const dialog = page.getByRole('dialog', { name: 'Об игре' });
   await expect(dialog.getByRole('heading', { name: 'Правила' })).toBeVisible();
-  await expect(dialog.locator('blockquote')).toHaveText(ATTRIBUTION);
-  await expect(dialog.locator('blockquote')).toHaveAttribute('lang', 'en');
+  const credit = dialog.locator('blockquote');
+  await expect(credit).toHaveText(ATTRIBUTION);
+  await expect(credit).toHaveAttribute('lang', 'en');
+  for (const address of [
+    'https://www.dndbeyond.com/srd',
+    'https://creativecommons.org/licenses/by/4.0/legalcode',
+  ]) {
+    await expect(credit.getByRole('link', { name: address, exact: true })).toHaveAttribute(
+      'href',
+      address,
+    );
+  }
+  expect(
+    await credit.evaluate((element) => element.scrollWidth - element.clientWidth),
+  ).toBeLessThanOrEqual(1);
   await dialog.getByRole('button', { name: 'Готово', exact: true }).click();
   await expect(dialog).toBeHidden();
 });

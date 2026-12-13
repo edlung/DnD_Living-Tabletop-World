@@ -1,0 +1,186 @@
+@media screen {
+  [data-campaign-theme='lighthouse'] .sheet--book {
+    --page: var(--codex-paper);
+    --page-ink: var(--codex-ink);
+    --dmb-ink: #263830;
+    --dmb-muted: #564631;
+    --rubric: #754a30;
+    background: #173337;
+
+    & > .sheet-body {
+      background:
+        linear-gradient(#10202588, #102127b8),
+        #263530 url('./desk.webp') center / cover;
+      padding: 12px clamp(12px, 3vw, 40px) 24px;
+    }
+    & .dmb {
+      width: min(100%, 70rem);
+      min-height: min(34rem, 70vh);
+      margin: 0 auto;
+      gap: 0;
+      isolation: isolate;
+      background: var(--codex-leaf);
+    }
+    & .dmb-marks {
+      flex: none;
+      gap: 4px;
+      padding: 6px 8px;
+      border-bottom: 1px solid #a38d66;
+      background: #1b373a;
+    }
+    & .dmb-mark {
+      min-height: 44px;
+      padding: 8px 16px;
+      gap: 8px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      color: #f6e8cc;
+      background: transparent;
+    }
+    & .dmb-mark:enabled:hover,
+    & .dmb-mark[aria-pressed='true'] {
+      color: #fff3d5;
+      background: #345351;
+      border-color: #ae9264;
+    }
+    & .dmb-mark[aria-pressed='true'] {
+      box-shadow: inset 0 -3px #d4b37d;
+    }
+    & .master-leaf-tab {
+      display: none;
+    }
+    & .dmb-spread {
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    & .dmb-page {
+      gap: 12px;
+      padding: clamp(16px, 2.4vw, 36px);
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
+    & .dmb-left {
+      background: linear-gradient(90deg, transparent 90%, #9d85583b 99%, #967a5266);
+    }
+    & .dmb-right {
+      background: linear-gradient(90deg, #ad967033, transparent 5%);
+    }
+    & .dmb-eyebrow {
+      font: 700 0.8em/1.4 var(--font-body);
+      letter-spacing: 0.06em;
+    }
+    & .dmb-head {
+      align-items: end;
+      min-height: clamp(112px, 15vh, 170px);
+      padding: clamp(12px, 1.6vw, 24px);
+      gap: 12px;
+      background:
+        linear-gradient(0deg, #10272df7, #163337b8 46%, #16333744),
+        #1a3839 url('./frontispiece.webp') 55% 34% / cover;
+      outline: 1px solid #a68c5d;
+      outline-offset: 2px;
+    }
+    & .dmb-title {
+      color: #fff2d2;
+      font: 600 clamp(1.7rem, 2.6vw, 2.7rem)/1.04 var(--font-display);
+      text-wrap: balance;
+    }
+    & .dmb-size {
+      align-self: start;
+      flex: none;
+    }
+    & .dmb-voice {
+      color: #63472c;
+      font-weight: 700;
+    }
+    & .dmb-text {
+      line-height: 1.52;
+    }
+    & .dmb-text blockquote {
+      border-inline-start: 2px solid #9a7d52;
+    }
+    & .dmb-button,
+    & .dmb-moment {
+      min-height: 44px;
+      color: #304137;
+      border-color: #a58d65;
+      background: #f6ecd7;
+    }
+    & .dmb-button:enabled:hover,
+    & .dmb-moment:enabled:hover {
+      background: #fff6df;
+      border-color: #735e40;
+    }
+    & .dmb-button--main,
+    & .dmb-button--main:enabled:hover {
+      background: #254d48;
+      color: #fff1cf;
+    }
+    & .dmb-ribbon-here {
+      background: #754532;
+      color: #fff1d5;
+    }
+    & .dmb-path {
+      background: var(--codex-leaf);
+      border: 0;
+      padding: clamp(16px, 2.4vw, 32px);
+    }
+    & .dmb-stop[data-state='here'] {
+      background: #fff1d0;
+    }
+    & .dmb-side h3 {
+      color: #28453a;
+      font-size: 1.5em;
+    }
+    & .dmb-plate-frame {
+      border: 1px solid #8f7854;
+      outline: 1px solid #b59a6b;
+      outline-offset: 2px;
+      border-radius: 2px;
+    }
+  }
+}
+@media screen and (max-width: 900px) {
+  [data-campaign-theme='lighthouse'] .sheet--book {
+    & > .sheet-body {
+      padding: 8px 8px 20px;
+    }
+    & .dmb-spread {
+      display: block;
+    }
+    & .dmb-marks {
+      flex-wrap: nowrap;
+      gap: 4px;
+    }
+    & .dmb-mark {
+      flex: 1;
+      justify-content: center;
+      padding: 4px;
+      gap: 5px;
+    }
+    & .master-spread-tab {
+      display: none;
+    }
+    & .master-leaf-tab {
+      display: inline-flex;
+    }
+    & [data-leaf='guide'] .dmb-left,
+    & [data-leaf='story'] .dmb-right {
+      display: none;
+    }
+    & .dmb-page {
+      padding: 16px;
+      background: transparent;
+    }
+    & .dmb-head {
+      min-height: 120px;
+    }
+    & .dmb-side-body {
+      overflow: visible;
+    }
+  }
+}

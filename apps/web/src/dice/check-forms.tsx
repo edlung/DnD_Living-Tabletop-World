@@ -1,42 +1,16 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { ROLL_MODES, type EntityRef, type RollMode } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
 
-import { checkGroups, checkOf, MODE_WORDS } from './checks.ts';
+import type { WorldApi } from '../api/client.ts';
+import { CheckRecipients } from './check-recipients.tsx';
+import { CheckSelect } from './check-select.tsx';
+import { checkOf, MODE_WORDS } from './checks.ts';
 import { d20sFor, rolledMode } from './modes.ts';
+import { DiceNumberStepper } from './number-stepper.tsx';
 import { ConditionsNote, FaceFields, facesOf, useOwnDice } from './own-dice.tsx';
 import { useDiceTable } from './table.tsx';
-
-function CheckSelect({
-  id,
-  value,
-  onChange,
-}: {
-  readonly id: string;
-  readonly value: string;
-  readonly onChange: (value: string) => void;
-}) {
-  const t = useT();
-  return (
-    <select
-      id={id}
-      value={value}
-      onChange={(event) => {
-        onChange(event.target.value);
-      }}
-    >
-      {checkGroups(t).map((group) => (
-        <optgroup key={group.label} label={group.label}>
-          {group.options.map((option) => (
-            <option key={option.value} value={option.value}>
-              {option.label}
-            </option>
-          ))}
-        </optgroup>
-      ))}
-    </select>
-  );
-}
 
 function ModeChoice({
   name,
@@ -92,7 +66,9 @@ export function CheckRoller() {
   return (
     <section className="sheet-section dice-check" aria-labelledby={`${ids}-title`}>
       <h3 id={`${ids}-title`}>{t('Roll a check')}</h3>
-      <label htmlFor={`${ids}-check`}>{t('Check')}</label>
+      <label id={`${ids}-check-label`} htmlFor={`${ids}-check`}>
+        {t('Check')}
+      </label>
       <CheckSelect id={`${ids}-check`} value={value} onChange={setValue} />
       <ModeChoice name={`${ids}-mode`} mode={mode} onChange={setMode} />
       {check && <ConditionsNote check={check} asked={mode} />}
@@ -139,6 +115,7 @@ export function CheckRoller() {
             });
         }}
       >
+        <PlayerActionGlyph name={entering ? 'confirm' : 'roll'} />
         {entering ? t('Enter the roll') : t('Roll the check')}
       </button>
     </section>
@@ -152,7 +129,13 @@ const EVERYONE = '*';
  * The DM asks a character — or everyone at the table, as one group — for a check, with an
  * optional DC the players never see.
  */
-export function AskForCheck({ characters }: { readonly characters: readonly EntityRef[] }) {
+export function AskForCheck({
+  characters,
+  portraitApi,
+}: {
+  readonly characters: readonly EntityRef[];
+  readonly portraitApi?: WorldApi | undefined;
+}) {
   const t = useT();
   const table = useDiceTable();
   const ids = useId();
@@ -175,47 +158,84 @@ export function AskForCheck({ characters }: { readonly characters: readonly Enti
         : (characters[0]?.entityId ?? '');
   const difficulty = Number.parseInt(dc, 10);
   const valid = Number.isNaN(difficulty) || (difficulty >= 1 && difficulty <= 40);
+  const difficultyField = (
+    <input
+      id={`${ids}-dc`}
+      type="number"
+      inputMode="numeric"
+      min={1}
+      max={40}
+      value={dc}
+      aria-invalid={!valid}
+      onChange={(event) => {
+        setDc(event.target.value);
+      }}
+    />
+  );
   return (
     <section className="sheet-section dice-check" aria-labelledby={`${ids}-title`}>
       <h3 id={`${ids}-title`}>{t('Ask for a check')}</h3>
-      {/* Who and what, side by side where the card is wide enough. */}
-      <div className="dice-check-pair">
+      {portraitApi && (
+        <CheckRecipients
+          api={portraitApi}
+          characters={characters}
+          everyone={EVERYONE}
+          name={`${ids}-who`}
+          chosen={chosen}
+          onChoose={setCharacterId}
+        />
+      )}
+      <div className={portraitApi ? undefined : 'dice-check-pair'}>
+        {!portraitApi && (
+          <div>
+            <label htmlFor={`${ids}-who`}>{t('Character')}</label>
+            <select
+              id={`${ids}-who`}
+              value={chosen}
+              onChange={(event) => {
+                setCharacterId(event.target.value);
+              }}
+            >
+              {group && <option value={EVERYONE}>{t('Everyone at the table')}</option>}
+              {characters.map((entry) => (
+                <option key={entry.entityId} value={entry.entityId}>
+                  {entry.name}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
         <div>
-          <label htmlFor={`${ids}-who`}>{t('Character')}</label>
-          <select
-            id={`${ids}-who`}
-            value={chosen}
-            onChange={(event) => {
-              setCharacterId(event.target.value);
-            }}
-          >
-            {group && <option value={EVERYONE}>{t('Everyone at the table')}</option>}
-            {characters.map((entry) => (
-              <option key={entry.entityId} value={entry.entityId}>
-                {entry.name}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div>
-          <label htmlFor={`${ids}-check`}>{t('Check')}</label>
+          <label id={`${ids}-check-label`} htmlFor={`${ids}-check`}>
+            {t('Check')}
+          </label>
           <CheckSelect id={`${ids}-check`} value={value} onChange={setValue} />
         </div>
       </div>
       <ModeChoice name={`${ids}-mode`} mode={mode} onChange={setMode} />
       <label htmlFor={`${ids}-dc`}>{t('Difficulty (DC), seen only by you')}</label>
-      <input
-        id={`${ids}-dc`}
-        type="number"
-        inputMode="numeric"
-        min={1}
-        max={40}
-        value={dc}
-        aria-invalid={!valid}
-        onChange={(event) => {
-          setDc(event.target.value);
-        }}
-      />
+      {portraitApi ? (
+        <DiceNumberStepper
+          decrease={{
+            label: t('Decrease difficulty'),
+            disabled: Number.isNaN(difficulty) || difficulty <= 1,
+            onClick: () => {
+              setDc(String(Math.min(40, difficulty - 1)));
+            },
+          }}
+          increase={{
+            label: t('Increase difficulty'),
+            disabled: difficulty >= 40,
+            onClick: () => {
+              setDc(String(Number.isNaN(difficulty) ? 1 : Math.max(1, difficulty + 1)));
+            },
+          }}
+        >
+          {difficultyField}
+        </DiceNumberStepper>
+      ) : (
+        difficultyField
+      )}
       <label className="dice-own">
         <input
           type="checkbox"

@@ -1,3 +1,4 @@
+import { fitCloth, tableSurface } from './table-surface.ts';
 import type { DieSides } from '@ltw/contracts';
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
@@ -27,6 +28,8 @@ export interface DieRequest {
 
 /** Where thrown dice came to rest on the screen: their centre and the box around them. */
 export interface Landing {
+  /** Individual die centres as fractions of the canvas, for marking a discarded die in a tray. */
+  readonly centers: readonly { x: number; y: number }[];
   readonly x: number;
   readonly y: number;
   readonly top: number;
@@ -37,6 +40,9 @@ export interface Throw {
   /** Every bounce, for the sound, in seconds from the start. */
   readonly hits: readonly (Hit & { readonly pan: number })[];
   readonly duration: number;
+  readonly rolling: readonly { time: number; speed: number; pan: number }[];
+  /** The playhead after each frame actually drawn, also on a slow TV. */
+  readonly onFrame: (listen: (elapsed: number) => void) => void;
   /** Settles when the dice are at rest: where they lie on the screen (CSS pixels). */
   readonly landed: Promise<Landing>;
 }
@@ -84,6 +90,7 @@ function physicalDice(requests: readonly DieRequest[]): Physical[] {
 export class DiceEngine {
   readonly #canvas: HTMLCanvasElement;
   readonly #renderer: THREE.WebGLRenderer;
+  readonly #tray: boolean;
   readonly #scene = new THREE.Scene();
   readonly #camera = new THREE.PerspectiveCamera(32, 1, 1, 200);
   readonly #gold = new THREE.MeshStandardMaterial({
@@ -95,10 +102,20 @@ export class DiceEngine {
   readonly #materials = new Map<string, THREE.MeshStandardMaterial>();
   readonly #arts: Readonly<Record<DiceSet, FaceArt>>;
   readonly #light: THREE.DirectionalLight;
+  readonly #reflections: THREE.WebGLRenderTarget;
+  readonly #clothTable: boolean;
+  readonly #catcher: ReturnType<typeof tableSurface>;
   #dice: THREE.Mesh[] = [];
   #frame = 0;
 
-  constructor(canvas: HTMLCanvasElement, arts: Readonly<Record<DiceSet, FaceArt>>) {
+  constructor(
+    canvas: HTMLCanvasElement,
+    arts: Readonly<Record<DiceSet, FaceArt>>,
+    layout: 'screen' | 'tray' = 'screen',
+    cloth?: HTMLImageElement | null,
+  ) {
+    this.#tray = layout === 'tray';
+    this.#clothTable = cloth !== undefined;
     this.#canvas = canvas;
     this.#arts = arts;
     this.#renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
@@ -109,42 +126,61 @@ export class DiceEngine {
     this.#renderer.shadowMap.enabled = true;
     this.#renderer.shadowMap.type = THREE.PCFShadowMap;
     const environment = new THREE.PMREMGenerator(this.#renderer);
-    this.#scene.environment = environment.fromScene(new RoomEnvironment(), 0.04).texture;
+    const room = new RoomEnvironment();
+    this.#reflections = environment.fromScene(room, 0.04);
+    this.#scene.environment = this.#reflections.texture;
+    room.dispose();
     // Reflections for the gold; the stone faces take little of them.
     this.#scene.environmentIntensity = 0.75;
     environment.dispose();
-    this.#scene.add(new THREE.HemisphereLight('#9fd6e6', '#2a1c0c', 0.5));
+    this.#scene.add(
+      new THREE.HemisphereLight(cloth === undefined ? '#9fd6e6' : '#fff6e6', '#2a1c0c', 0.5),
+    );
     this.#light = new THREE.DirectionalLight('#ffd8a0', 2.6);
     this.#light.position.set(-8, 24, 10);
     this.#light.castShadow = true;
-    this.#light.shadow.mapSize.set(2048, 2048);
+    const shadowSize = this.#tray ? 768 : 2048;
+    this.#light.shadow.mapSize.set(shadowSize, shadowSize);
     this.#light.shadow.radius = 6;
     this.#light.shadow.bias = -0.0004;
     this.#scene.add(this.#light, this.#light.target);
-    const rim = new THREE.DirectionalLight('#46c0dc', 0.9);
+    const rim = new THREE.DirectionalLight(cloth === undefined ? '#46c0dc' : '#eee0c7', 0.9);
     rim.position.set(10, 6, -12);
     this.#scene.add(rim);
-    const catcher = new THREE.Mesh(
-      new THREE.PlaneGeometry(400, 400),
-      new THREE.ShadowMaterial({ color: '#05090e', opacity: 0.42 }),
-    );
-    catcher.rotation.x = -Math.PI / 2;
-    catcher.receiveShadow = true;
-    this.#scene.add(catcher);
+    this.#catcher = tableSurface(cloth);
+    this.#scene.add(this.#catcher);
     this.#camera.position.set(0, 30, 13);
     this.#camera.lookAt(0, 0, 0);
+    // The first throw projects the table's walls before the renderer has drawn a frame.
+    this.#camera.updateMatrixWorld();
     this.resize();
+    if (this.#tray) {
+      // Upload the six enamel faces and compile the shadows before the first visible bounce.
+      const die: Physical = { kind: 'd6', label: 1, tens: false, dropped: false };
+      const mesh = this.#mesh('d6', 1);
+      const sample = new THREE.Mesh(
+        mesh.geometry,
+        this.#materialsFor(die, solidOf('d6').labels, mesh, 'obsidian', true),
+      );
+      sample.castShadow = true;
+      this.#scene.add(sample);
+      this.#renderer.render(this.#scene, this.#camera);
+      this.#scene.remove(sample);
+    }
   }
 
   /** Fits the canvas and the camera to the screen. */
   resize(): void {
     const width = this.#canvas.clientWidth || window.innerWidth;
     const height = this.#canvas.clientHeight || window.innerHeight;
-    this.#renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    this.#renderer.setPixelRatio(
+      Math.min(window.devicePixelRatio, this.#tray ? Math.min(2, 1440 / width) : 2),
+    );
     this.#renderer.setSize(width, height, false);
     this.#camera.aspect = width / height;
     this.#camera.fov = 32;
     this.#camera.updateProjectionMatrix();
+    fitCloth(this.#catcher, (x, y) => this.#onTable(x, y));
   }
 
   /** Where screen points (NDC) meet the table. */
@@ -222,6 +258,7 @@ export class DiceEngine {
     labels: readonly number[],
     mesh: DieMesh,
     set: DiceSet,
+    pipped: boolean,
   ): THREE.Material[] {
     const solid = solidOf(physical.kind);
     const art = this.#arts[set];
@@ -240,14 +277,16 @@ export class DiceEngine {
       }
       const label = labels[index] ?? 0;
       const text = physical.tens ? `${String(label)}0`.padStart(2, '0') : String(label);
-      return this.#faceMaterial(`${set}:${physical.kind}:${text}`, () =>
-        faceTextures(physical.kind, text, art),
+      return this.#faceMaterial(
+        `${set}:${physical.kind}:${text}:${pipped ? 'pips' : 'numeral'}`,
+        () => faceTextures(physical.kind, text, art, pipped),
       );
     });
-    const all: THREE.Material[] = [...faces, this.#gold];
-    if (!physical.dropped) return all;
-    // A die rolled but not counted rests dimmed.
-    return all.map((material) => {
+    return [...faces, this.#gold];
+  }
+
+  #dimAtRest(die: THREE.Mesh): void {
+    die.material = (die.material as THREE.Material[]).map((material) => {
       const dim = (material as THREE.MeshStandardMaterial).clone();
       dim.color.multiplyScalar(0.35);
       dim.emissiveIntensity = 0.1;
@@ -256,9 +295,8 @@ export class DiceEngine {
   }
 
   /** The same tray and walls on a phone and a TV. Only the spectator's framing changes. */
-  #sharedTable() {
+  #sharedTable(trayAspect = 1.2) {
     const viewportAspect = this.#camera.aspect;
-    const trayAspect = 1.2;
     this.#camera.aspect = trayAspect;
     this.#camera.updateProjectionMatrix();
     const table = this.#table();
@@ -268,25 +306,40 @@ export class DiceEngine {
       2 * Math.atan(Math.tan(halfFov) * Math.max(1, trayAspect / viewportAspect)),
     );
     this.#camera.updateProjectionMatrix();
+    fitCloth(this.#catcher, (x, y) => this.#onTable(x, y));
     return table;
   }
 
   /** A shared roll key reproduces the physical throw. The given faces determine its outcome. */
-  throw(requests: readonly DieRequest[], set: DiceSet, rollKey?: string): Throw {
-    this.clear();
+  throw(
+    requests: readonly DieRequest[],
+    set: DiceSet,
+    rollKey?: string,
+    layout: 'screen' | 'tray' = 'screen',
+  ): Throw {
+    this.clear(false);
     this.resize();
     const dice = physicalDice(requests);
-    const { corners, walls, center, span } = rollKey ? this.#sharedTable() : this.#table();
-    const size = Math.max(0.8, Math.min(1.8, span * (rollKey && dice.length < 3 ? 0.095 : 0.07)));
+    const { corners, walls, center, span } = rollKey
+      ? this.#sharedTable(layout === 'tray' ? 1.6 : 1.2)
+      : this.#table();
+    const size =
+      layout === 'tray'
+        ? Math.max(1, Math.min(4.2, span * 0.18))
+        : this.#clothTable && dice.length < 3
+          ? THREE.MathUtils.clamp(span * 0.16, 1.2, 3.2)
+          : Math.max(0.8, Math.min(1.8, span * (rollKey && dice.length < 3 ? 0.095 : 0.07)));
     const from = corners[1] ?? center;
+    const launch = layout === 'tray' ? 0.4 : 0.75;
     const simulation = simulate(
       dice.map((die) => ({ kind: die.kind, size })),
       walls,
       {
-        x: center.x + (from.x - center.x) * 0.75,
-        z: center.z + (from.z - center.z) * 0.75,
-        towardX: center.x - span * 0.12,
+        x: center.x + (from.x - center.x) * launch,
+        z: center.z + (from.z - center.z) * launch,
+        towardX: center.x - span * (layout === 'tray' ? 0.4 : 0.12),
         towardZ: center.z + span * 0.05,
+        columns: layout === 'tray' ? 2 : dice.length,
       },
       rollKey ? throwRandom(rollKey) : Math.random,
     );
@@ -295,19 +348,29 @@ export class DiceEngine {
       const rest = simulation.finalRotations[index] ?? ([0, 0, 0, 1] as Quat);
       const labels = landOn(solid.labels, topSlot(solid, rest), physical.label);
       const mesh = this.#mesh(physical.kind, size);
-      const die = new THREE.Mesh(mesh.geometry, this.#materialsFor(physical, labels, mesh, set));
+      const die = new THREE.Mesh(
+        mesh.geometry,
+        this.#materialsFor(
+          physical,
+          labels,
+          mesh,
+          set,
+          layout === 'tray' && physical.kind === 'd6',
+        ),
+      );
       die.castShadow = true;
       this.#scene.add(die);
       return die;
     });
     const duration = (simulation.frames.length - 1) / simulation.frameRate;
     const width = Math.max(1, (corners[1]?.x ?? 1) - (corners[0]?.x ?? 0));
-    const hits = simulation.hits.map((hit) => ({
-      ...hit,
-      pan: Math.max(-1, Math.min(1, ((hit.x - center.x) / width) * 2)),
-    }));
+    const pan = (x: number) => Math.max(-1, Math.min(1, ((x - center.x) / width) * 2));
+    const hits = simulation.hits.map((hit) => ({ ...hit, pan: pan(hit.x) }));
+    const rolling = simulation.rolling.map((m) => ({ ...m, pan: pan(m.x) }));
+    let notify: ((elapsed: number) => void) | undefined;
     const landed = new Promise<Landing>((resolve) => {
-      let started = 0;
+      let previousPaint: number | null = null;
+      let elapsed = 0;
       const pose = (frame: number, die: THREE.Mesh, index: number, mix: number) => {
         const a = simulation.frames[frame];
         const b = simulation.frames[Math.min(frame + 1, simulation.frames.length - 1)];
@@ -334,13 +397,24 @@ export class DiceEngine {
         die.quaternion.copy(qa.slerp(qb, mix));
       };
       const tick = () => {
-        const elapsed = started === 0 ? 0 : (performance.now() - started) / 1000;
+        const now = performance.now();
+        if (previousPaint !== null) {
+          // A late GPU frame must still show the intervening bounces, especially on a TV.
+          const delta = (now - previousPaint) / 1000;
+          elapsed += this.#tray ? Math.min(delta, 1 / 12) : delta;
+        }
+        previousPaint = now;
         const exact = Math.min(elapsed * simulation.frameRate, simulation.frames.length - 1);
         const frame = Math.floor(exact);
         for (const [index, die] of this.#dice.entries()) pose(frame, die, index, exact - frame);
+        if (elapsed >= duration)
+          this.#dice.forEach((die, i) => {
+            if (dice[i]?.dropped) this.#dimAtRest(die);
+          });
         this.#renderer.render(this.#scene, this.#camera);
+        notify?.(Math.min(elapsed, duration));
         // Compiling the first die's face shaders can take a frame. Give both screens the full throw.
-        if (started === 0) started = performance.now();
+        if (elapsed === 0) previousPaint = performance.now();
         if (elapsed < duration) {
           this.#frame = requestAnimationFrame(tick);
           return;
@@ -361,6 +435,10 @@ export class DiceEngine {
         const xs = points.map((point) => point.x);
         const ys = points.map((point) => point.y);
         resolve({
+          centers: this.#dice.map((die) => {
+            const point = die.position.clone().project(this.#camera);
+            return { x: (point.x + 1) / 2, y: (1 - point.y) / 2 };
+          }),
           x: (Math.min(...xs) + Math.max(...xs)) / 2,
           y: (Math.min(...ys) + Math.max(...ys)) / 2,
           top: Math.min(...ys),
@@ -369,11 +447,19 @@ export class DiceEngine {
       };
       this.#frame = requestAnimationFrame(tick);
     });
-    return { hits, duration, landed };
+    return {
+      hits,
+      rolling,
+      duration,
+      landed,
+      onFrame: (listen) => {
+        notify = listen;
+      },
+    };
   }
 
   /** Takes the dice away (the overlay fades them first). */
-  clear(): void {
+  clear(drawEmpty = true): void {
     cancelAnimationFrame(this.#frame);
     for (const die of this.#dice) {
       this.#scene.remove(die);
@@ -383,7 +469,7 @@ export class DiceEngine {
       }
     }
     this.#dice = [];
-    this.#renderer.render(this.#scene, this.#camera);
+    if (drawEmpty) this.#renderer.render(this.#scene, this.#camera);
   }
 
   #shared(material: THREE.Material): boolean {
@@ -392,7 +478,7 @@ export class DiceEngine {
   }
 
   dispose(): void {
-    this.clear();
+    this.clear(false);
     for (const material of this.#materials.values()) {
       material.map?.dispose();
       material.emissiveMap?.dispose();
@@ -400,6 +486,13 @@ export class DiceEngine {
     }
     for (const mesh of this.#meshes.values()) mesh.geometry.dispose();
     this.#gold.dispose();
+    this.#catcher.geometry.dispose();
+    if (this.#catcher.material instanceof THREE.MeshStandardMaterial)
+      this.#catcher.material.map?.dispose();
+    this.#catcher.material.dispose();
+    this.#reflections.dispose();
+    this.#light.shadow.dispose();
     this.#renderer.dispose();
+    if (!this.#canvas.isConnected) this.#renderer.forceContextLoss();
   }
 }

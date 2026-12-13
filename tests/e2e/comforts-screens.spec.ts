@@ -15,11 +15,7 @@ import {
 test.afterEach(closePages);
 
 /**
- * Small comforts on the table's screen (docs/adr/0072-keepsakes.md §3, Stage 790), on the
- * invitation-mode servers, where the table's screen lives: a player's cheer and the DM's show on
- * the TV for a moment, over whatever is cast; the DM's break shows "Break" there, and coming back
- * shows the scene again. The TV gives no cheer and has no text size of its own. No trace or
- * screenshot is kept: the pages show links.
+ * The DM pauses and resumes a break while a player waits and the paired TV shows its scene.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -27,7 +23,7 @@ const LIVE = { timeout: 15_000 };
 const SPACED_CODE = /^[A-HJKMNP-Z2-9]{4} [A-HJKMNP-Z2-9]{4}$/;
 const ELOWEN = 'Elowen Starwhisper';
 
-test('the TV shows the table’s cheers and the DM’s break', async ({ browser }) => {
+test('the players see the break while the TV keeps the selected location', async ({ browser }) => {
   test.setTimeout(180_000);
   const campaign = SIGN_IN_CAMPAIGNS.comforts;
 
@@ -47,24 +43,18 @@ test('the TV shows the table’s cheers and the DM’s break', async ({ browser 
   );
   await expect(tv.locator('.display-cast')).toBeVisible(LIVE);
 
-  // A player takes Elowen's seat and applauds: the TV shows it, with her name, and it goes.
+  await screen
+    .getByLabel('Illustrated location', { exact: true })
+    .selectOption({ label: 'North Gate' });
+  const place = tv.getByRole('heading', { level: 1, name: 'North Gate', exact: true });
+  await expect(place).toBeVisible(LIVE);
   const link = await invite(dm, ELOWEN);
   const player = await freshPage(browser);
   await openInvitation(player, link);
   await expect(player.locator('nav.dock')).toBeVisible(LIVE);
   await openSheet(player, 'Dice');
-  await player
-    .getByRole('group', { name: 'Without words', exact: true })
-    .getByRole('button', { name: 'Applause', exact: true })
-    .click();
-  const cheers = tv.locator('.cheer-layer--display');
-  await expect(cheers.locator('.cheer-by')).toHaveText(ELOWEN, LIVE);
-  await expect(cheers.locator('.cheer-sign')).toHaveText('👏');
-  await expect(cheers.locator('.cheer-said')).toHaveText(`${ELOWEN}: Applause`);
-  await expectAccessible(tv, 'the table’s screen with a cheer');
-  await expect(cheers.locator('.cheer')).toHaveCount(0, LIVE);
-  // The TV cheers as nobody: it has no row of marks.
-  await expect(tv.getByRole('group', { name: 'Without words', exact: true })).toHaveCount(0);
+  await expect(player.getByRole('group', { name: 'Without words' })).toHaveCount(0);
+  await expect(tv.locator('.cheer-layer')).toHaveCount(0);
   await expect(tv.locator('html')).not.toHaveAttribute('data-text-size');
 
   // The DM's count stands a few seconds short of an hour (the count itself is
@@ -96,12 +86,6 @@ test('the TV shows the table’s cheers and the DM’s break', async ({ browser 
   await dm.reload();
   await expect(dm.locator('nav.dock')).toBeVisible(LIVE);
   await openSheet(dm, 'Session');
-  // The TV is told slowly, so the pause is read back before the break is kept: a resume from the
-  // Session sheet ends that break all the same, at once.
-  await dm.route('**/display/cast', async (route) => {
-    if (route.request().method() === 'POST') await new Promise((done) => setTimeout(done, 2_500));
-    await route.continue();
-  });
   await dm
     .locator('#sheet-session')
     .getByLabel('Remind me to take a break', { exact: true })
@@ -110,33 +94,28 @@ test('the TV shows the table’s cheers and the DM’s break', async ({ browser 
   await expect(ask).toBeVisible(LIVE);
   await ask.getByRole('button', { name: 'Take a break', exact: true }).click();
   await expect(dm.getByRole('region', { name: 'Break', exact: true })).toContainText(
-    'A break. The game is paused, and the table’s screens say “Break”.',
+    'A break. The game is paused.',
     LIVE,
   );
 
-  // The TV says so, large; the player's screen waits.
-  const title = tv.locator('.display-title');
-  await expect(title.getByRole('heading', { level: 1, name: 'Break', exact: true })).toBeVisible(
-    LIVE,
-  );
-  await expect(title).toContainText('We will be back at the table soon.');
-  await expectAccessible(tv, 'the break on the table’s screen');
+  await expect(place).toBeVisible();
+  await expectAccessible(tv, 'the paused table’s television');
   await expect(player.getByText('The DM paused the game. It waits until they resume.')).toBeVisible(
     LIVE,
   );
 
   // The DM resumes from the Session sheet, not from the card: the break is over all the same,
-  // the card says so, and the scene is on the TV again.
+  // the card clears, and the scene stays on the TV.
   await dm
     .locator('#sheet-session')
     .getByRole('button', { name: 'Resume the game', exact: true })
     .click();
+  await expect(
+    dm.locator('#sheet-session').getByRole('button', { name: 'Pause the game', exact: true }),
+  ).toBeVisible(LIVE);
   await expect(dm.getByRole('region', { name: 'Break', exact: true })).toHaveCount(0, LIVE);
   await expect(dm.locator('.break-said')).toHaveText('The game is on again.');
-  await expect(tv.getByRole('heading', { level: 1, name: 'Break', exact: true })).toHaveCount(
-    0,
-    LIVE,
-  );
+  await expect(place).toBeVisible();
   await expect(player.getByText('The DM paused the game. It waits until they resume.')).toBeHidden(
     LIVE,
   );

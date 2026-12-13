@@ -1,0 +1,489 @@
+{
+  "sheets": {
+    "three-magicless-days": {
+      "originalSha256": "6f9abd80fcd3cb17133670523fddf7408c4750ca11781e76e956cb7b21c369a7",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Выходные у заклинаний\". LANDSCAPE. It is mandatory that it be exactly 5 columns by 3 rows with exactly 15 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nImaginative, original humorous folklore fantasy. Playful craft details in amber, russet, cobalt, emerald and cream. Family friendly.\nTOP ROW: 5 different individuals of type «Любопытная дворовая коза». Обычная ухоженная коза с мягкой лентой у ошейника.\nMIDDLE ROW: 5 different individuals of type «Ленточный ветрошмыг». Небольшое природное существо, похожее на прозрачный клубочек с глазами и хвостом из завитого воздуха.\nBOTTOM ROW: 5 different individuals of type «Картонный рыцарь любительской сцены». Взрослый горожанин в смешном картонном нагруднике поверх обычной одежды.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design; much older and angular. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "ribbon-goats-foe-1"
+        ],
+        "4-players": [
+          "ribbon-goats-foe-1"
+        ],
+        "5-players": [
+          "ribbon-goats-foe-1"
+        ],
+        "6-players": [
+          "ribbon-goats-foe-1"
+        ],
+        "7-players": [
+          "ribbon-goats-foe-1"
+        ],
+        "8-players": [
+          "ribbon-goats-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-38890e33cc.webp",
+        "figure": "foe-38890e33cc--figure.webp"
+      }
+    },
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "ribbon-goats-foe-2"
+        ],
+        "4-players": [
+          "ribbon-goats-foe-2"
+        ],
+        "5-players": [
+          "ribbon-goats-foe-2"
+        ],
+        "6-players": [
+          "ribbon-goats-foe-2"
+        ],
+        "7-players": [
+          "ribbon-goats-foe-2"
+        ],
+        "8-players": [
+          "ribbon-goats-foe-2"
+        ]
+      },
+      "sha256": "50f43312b500d0d9deae69272dabc342518242acd2b1ade072e16b39be8cdd28",
+      "cell": 1,
+      "rect": {
+        "left": 63,
+        "top": 9,
+        "width": 218,
+        "height": 293
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "ribbon-goats-foe-3"
+        ],
+        "5-players": [
+          "ribbon-goats-foe-3"
+        ],
+        "6-players": [
+          "ribbon-goats-foe-3"
+        ],
+        "7-players": [
+          "ribbon-goats-foe-3"
+        ],
+        "8-players": [
+          "ribbon-goats-foe-3"
+        ]
+      },
+      "sha256": "07b80c5d5824190eb12c2ef7b3818137333904fba1a70724c47fc38e9597b948",
+      "cell": 2,
+      "rect": {
+        "left": 366,
+        "top": 54,
+        "width": 273,
+        "height": 249
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "ribbon-goats-foe-4"
+        ],
+        "7-players": [
+          "ribbon-goats-foe-4"
+        ],
+        "8-players": [
+          "ribbon-goats-foe-4"
+        ]
+      },
+      "sha256": "c89604366ad6ae9923e84d9f600d69f75def55003725003291c1e1c5d7012692",
+      "cell": 3,
+      "rect": {
+        "left": 671,
+        "top": 92,
+        "width": 290,
+        "height": 212
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "ribbon-goats-foe-5"
+        ],
+        "8-players": [
+          "ribbon-goats-foe-5"
+        ]
+      },
+      "sha256": "114156b343d1e8c94c6ea61b890198bca40b442bfdc94767c5397aac525b3d02",
+      "cell": 4,
+      "rect": {
+        "left": 1012,
+        "top": 13,
+        "width": 241,
+        "height": 288
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Любопытная дворовая коза",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "ribbon-goats-foe-6"
+        ]
+      },
+      "sha256": "3b501e48b2cf4c463be9b0ec7ca5eaddc1983793ea9ca09d85b794494eb0c695",
+      "cell": 5,
+      "rect": {
+        "left": 1334,
+        "top": 10,
+        "width": 259,
+        "height": 293
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "ribbon-whirlers-foe-1"
+        ],
+        "4-players": [
+          "ribbon-whirlers-foe-1"
+        ],
+        "5-players": [
+          "ribbon-whirlers-foe-1"
+        ],
+        "6-players": [
+          "ribbon-whirlers-foe-1"
+        ],
+        "7-players": [
+          "ribbon-whirlers-foe-1"
+        ],
+        "8-players": [
+          "ribbon-whirlers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-872e1eb50d.webp",
+        "figure": "foe-872e1eb50d--figure.webp"
+      }
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "ribbon-whirlers-foe-2"
+        ],
+        "4-players": [
+          "ribbon-whirlers-foe-2"
+        ],
+        "5-players": [
+          "ribbon-whirlers-foe-2"
+        ],
+        "6-players": [
+          "ribbon-whirlers-foe-2"
+        ],
+        "7-players": [
+          "ribbon-whirlers-foe-2"
+        ],
+        "8-players": [
+          "ribbon-whirlers-foe-2"
+        ]
+      },
+      "sha256": "4a846c7b4e2125b9e6801160593c21aca6e73662675124f313f45c91f09486de",
+      "cell": 6,
+      "rect": {
+        "left": 35,
+        "top": 329,
+        "width": 256,
+        "height": 274
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "ribbon-whirlers-foe-3"
+        ],
+        "5-players": [
+          "ribbon-whirlers-foe-3"
+        ],
+        "6-players": [
+          "ribbon-whirlers-foe-3"
+        ],
+        "7-players": [
+          "ribbon-whirlers-foe-3"
+        ],
+        "8-players": [
+          "ribbon-whirlers-foe-3"
+        ]
+      },
+      "sha256": "a0b96bd66fbf5114cd62ba28c1c9f2777937e3f4700e5fd57aad9b66597effb9",
+      "cell": 7,
+      "rect": {
+        "left": 337,
+        "top": 382,
+        "width": 285,
+        "height": 218
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "ribbon-whirlers-foe-4"
+        ],
+        "7-players": [
+          "ribbon-whirlers-foe-4"
+        ],
+        "8-players": [
+          "ribbon-whirlers-foe-4"
+        ]
+      },
+      "sha256": "f4ee877d5e5f7ef3cc654e7d883033da3fe4f57ab81e95e12c9b5c2a67340036",
+      "cell": 8,
+      "rect": {
+        "left": 661,
+        "top": 396,
+        "width": 270,
+        "height": 206
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "ribbon-whirlers-foe-5"
+        ],
+        "8-players": [
+          "ribbon-whirlers-foe-5"
+        ]
+      },
+      "sha256": "4f656ff4d50f2bd71fe462f1d0f29bac63415f6b62cb98ebca3689181bd22dcb",
+      "cell": 9,
+      "rect": {
+        "left": 980,
+        "top": 329,
+        "width": 281,
+        "height": 273
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Ленточный ветрошмыг",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "ribbon-whirlers-foe-6"
+        ]
+      },
+      "sha256": "f8a93290dd3be6c91b638a235eed59cf625bf3642e0152685f8ed23a24c82fee",
+      "cell": 10,
+      "rect": {
+        "left": 1311,
+        "top": 348,
+        "width": 280,
+        "height": 238
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "cardboard-knights-foe-1"
+        ],
+        "4-players": [
+          "cardboard-knights-foe-1"
+        ],
+        "5-players": [
+          "cardboard-knights-foe-1"
+        ],
+        "6-players": [
+          "cardboard-knights-foe-1"
+        ],
+        "7-players": [
+          "cardboard-knights-foe-1"
+        ],
+        "8-players": [
+          "cardboard-knights-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-c419e75bca.webp",
+        "figure": "foe-c419e75bca--figure.webp"
+      }
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "cardboard-knights-foe-2"
+        ],
+        "4-players": [
+          "cardboard-knights-foe-2"
+        ],
+        "5-players": [
+          "cardboard-knights-foe-2"
+        ],
+        "6-players": [
+          "cardboard-knights-foe-2"
+        ],
+        "7-players": [
+          "cardboard-knights-foe-2"
+        ],
+        "8-players": [
+          "cardboard-knights-foe-2"
+        ]
+      },
+      "sha256": "6b530c8031a29e4fedaf6e6941f17d8c8416a860a3e9afaf4847fca87a21059a",
+      "cell": 11,
+      "rect": {
+        "left": 70,
+        "top": 616,
+        "width": 240,
+        "height": 347
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "cardboard-knights-foe-3"
+        ],
+        "5-players": [
+          "cardboard-knights-foe-3"
+        ],
+        "6-players": [
+          "cardboard-knights-foe-3"
+        ],
+        "7-players": [
+          "cardboard-knights-foe-3"
+        ],
+        "8-players": [
+          "cardboard-knights-foe-3"
+        ]
+      },
+      "sha256": "73baab72282037336668ec6dff24ac5c33dfa66d01487dc2c0780efed9c7da8f",
+      "cell": 12,
+      "rect": {
+        "left": 352,
+        "top": 643,
+        "width": 265,
+        "height": 320
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-15.webp"
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "cardboard-knights-foe-4"
+        ],
+        "7-players": [
+          "cardboard-knights-foe-4"
+        ],
+        "8-players": [
+          "cardboard-knights-foe-4"
+        ]
+      },
+      "sha256": "a2a1f23f0586cded9471789f8f629cee5924b98015a390945c59c26b09950e16",
+      "cell": 13,
+      "rect": {
+        "left": 661,
+        "top": 659,
+        "width": 243,
+        "height": 305
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-16.webp"
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "cardboard-knights-foe-5"
+        ],
+        "8-players": [
+          "cardboard-knights-foe-5"
+        ]
+      },
+      "sha256": "35fd2f5a2b4b573e07b1f33e9d13f2658bfd8fff5944831cede1091f1eba5965",
+      "cell": 14,
+      "rect": {
+        "left": 994,
+        "top": 626,
+        "width": 255,
+        "height": 338
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-17.webp"
+    },
+    {
+      "role": "Картонный рыцарь любительской сцены",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "cardboard-knights-foe-6"
+        ]
+      },
+      "sha256": "93d3d0b311df848e5d4a25ed2f7da01590227b7d20783612793e05a27b09fc56",
+      "cell": 15,
+      "rect": {
+        "left": 1332,
+        "top": 622,
+        "width": 251,
+        "height": 342
+      },
+      "sheet": "three-magicless-days",
+      "file": "actor-18.webp"
+    }
+  ]
+}

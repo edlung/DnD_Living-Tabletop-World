@@ -1,7 +1,10 @@
 import type { Ability, CharacterDerived, Skill } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
+import { useContext } from 'react';
 
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { RollButton, useRollFor } from './roll-buttons.tsx';
+import { SkillEngraving } from './skill-engraving.tsx';
 import { ABILITY_NAMES, ABILITY_ORDER, signed, skillName } from './words.ts';
 
 const PROFICIENCY_WORDS = {
@@ -23,6 +26,7 @@ export function SkillsTab({
   readonly derived: CharacterDerived;
 }) {
   const t = useT();
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
   const roll = useRollFor(entityId);
   const entries = Object.entries(derived.skills) as [Skill, CharacterDerived['skills'][Skill]][];
   const byAbility = (ability: Ability) =>
@@ -33,23 +37,34 @@ export function SkillsTab({
     <div className="hero-skills">
       <dl className="passive-row" aria-label={t('Passive scores')}>
         <div className="passive-score">
-          <dt>{t('Passive Perception')}</dt>
+          <dt>
+            <SkillEngraving skill="perception" />
+            {t('Passive Perception')}
+          </dt>
           <dd>{derived.passive.perception}</dd>
         </div>
         <div className="passive-score">
-          <dt>{t('Passive Investigation')}</dt>
+          <dt>
+            <SkillEngraving skill="investigation" />
+            {t('Passive Investigation')}
+          </dt>
           <dd>{derived.passive.investigation}</dd>
         </div>
         <div className="passive-score">
-          <dt>{t('Passive Insight')}</dt>
+          <dt>
+            <SkillEngraving skill="insight" />
+            {t('Passive Insight')}
+          </dt>
           <dd>{derived.passive.insight}</dd>
         </div>
       </dl>
-      <p className="field-hint">
-        {t(
-          'A filled mark is proficiency, a double mark expertise; the number is your bonus to the roll.',
-        )}
-      </p>
+      {!lighthouse && (
+        <p className="field-hint">
+          {t(
+            'A filled mark is proficiency, a double mark expertise; the number is your bonus to the roll.',
+          )}
+        </p>
+      )}
       <div className="skill-groups">
         {ABILITY_ORDER.map((ability) => {
           const skills = byAbility(ability);
@@ -66,8 +81,18 @@ export function SkillsTab({
               <ul>
                 {skills.map(([skill, entry]) => (
                   <li key={skill} className={`skill-row is-${entry.proficiency}`}>
-                    <span className="proficiency-mark" aria-hidden="true" />
-                    <span className="skill-name">{skillName(t, skill)}</span>
+                    {!lighthouse && <span className="proficiency-mark" aria-hidden="true" />}
+                    <span className="skill-name">
+                      <SkillEngraving skill={skill} />
+                      <span className="skill-word">
+                        {skillName(t, skill)}
+                        {lighthouse && entry.proficiency !== 'none' && (
+                          <small className="skill-training">
+                            {t(PROFICIENCY_WORDS[entry.proficiency])}
+                          </small>
+                        )}
+                      </span>
+                    </span>
                     <span className="skill-total">{signed(entry.total)}</span>
                     {roll && (
                       <RollButton
@@ -80,9 +105,11 @@ export function SkillsTab({
                         }}
                       />
                     )}
-                    <span className="visually-hidden">
-                      {t(PROFICIENCY_WORDS[entry.proficiency])}
-                    </span>
+                    {(!lighthouse || entry.proficiency === 'none') && (
+                      <span className="visually-hidden">
+                        {t(PROFICIENCY_WORDS[entry.proficiency])}
+                      </span>
+                    )}
                   </li>
                 ))}
               </ul>

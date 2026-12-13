@@ -1,6 +1,7 @@
-import { campaignBookSchema, EMPTY_BOOK_PLACE, type CampaignBook } from '@ltw/contracts';
+import { campaignBookSchema, EMPTY_BOOK_PLACE } from '@ltw/contracts';
 import { describe, expect, it } from 'vitest';
 
+import { book, page } from './book.fixture.ts';
 import {
   leafAt,
   leavesOf,
@@ -13,76 +14,6 @@ import {
   runsOf,
 } from './model.ts';
 
-const page = (key: string, text = 'Текст.', extra: Record<string, unknown> = {}) => ({
-  key,
-  title: key,
-  text,
-  voice: 'dm',
-  layer: 1,
-  choices: [],
-  check: { line: '', roll: 'unread', options: [] },
-  failForward: '',
-  people: [],
-  ...extra,
-});
-const chapter = (
-  key: string,
-  number: number,
-  place: string,
-  pages: unknown[],
-  clues: string[] = [],
-) => ({
-  key,
-  number,
-  title: key,
-  place,
-  goal: 'Цель.',
-  readAloud: 'Слова вслух.',
-  dmNote: '',
-  people: [],
-  clues,
-  handouts: [],
-  encounters: [],
-  pages,
-  spotlight: [],
-  reward: [],
-  ending: '',
-  consequences: [],
-  guide: [],
-});
-const book: CampaignBook = campaignBookSchema.parse({
-  schemaVersion: 1,
-  title: 'Маяк',
-  chapters: [
-    chapter('home', 1, 'pier', [page('home-scene-1'), page('home-scene-2')], ['ticket']),
-    chapter('isle', 2, 'isle', [page('isle-scene-1')]),
-    chapter('reef', 3, 'reef', [page('reef-scene-1', 'Текст.', { place: 'cave' })]),
-    chapter('end', 4, 'pier', [page('end-scene-1')]),
-  ],
-  people: [],
-  clues: [
-    {
-      key: 'ticket',
-      name: 'Билет',
-      place: 'pier',
-      appearance: '',
-      statement: 'x',
-      subjects: ['reef', 'pier'],
-      discovery: '',
-    },
-    {
-      key: 'chart',
-      name: 'Карта рифа',
-      place: 'reef',
-      appearance: '',
-      statement: 'x',
-      subjects: [],
-      discovery: '',
-    },
-  ],
-  handouts: [],
-  looseEncounters: [],
-});
 const leaves = leavesOf(book);
 const at = (key: string) => {
   const leaf = leaves.find((l) => l.key === key);

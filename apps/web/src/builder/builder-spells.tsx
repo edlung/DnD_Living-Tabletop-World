@@ -3,6 +3,7 @@ import { readableLabel, useT } from '@ltw/ui';
 import { useId } from 'react';
 
 import { ABILITY_NAMES } from '../character/words.ts';
+import { initiateList } from './builder-draft.ts';
 import { Several } from './builder-choices.tsx';
 import { Field, Problems } from './builder-fields.tsx';
 import type { Builder } from './use-builder.ts';
@@ -29,9 +30,9 @@ export function SpellsStep({
   const nameOf = (spellId: string) =>
     options.spells.find((spell) => spell.spellId === spellId)?.name ?? spellId;
   const initiate = [background?.featId, draft.originFeat].includes('magic-initiate');
-  const fixedList = /\((Cleric|Druid|Wizard)\)/.exec(background?.feat ?? '')?.[1]?.toLowerCase();
+  const fixedList = initiateList(background);
   const magic = draft.magicInitiate ?? {
-    list: (fixedList ?? 'wizard') as 'cleric' | 'druid' | 'wizard',
+    list: fixedList ?? ('wizard' as const),
     ability: 'int' as const,
     cantrips: [],
     spell: '',

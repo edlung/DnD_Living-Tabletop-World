@@ -1,0 +1,60 @@
+[
+  {
+    "engine": "chromium",
+    "silentAtStart": true,
+    "place": [
+      ["sine", 293.7],
+      ["sine", 352.4],
+      ["sine", 440.5]
+    ],
+    "map": [
+      ["sine", 220],
+      ["sine", 330],
+      ["sine", 440],
+      ["sine", 660]
+    ],
+    "event": [
+      ["sine", 392],
+      ["sine", 490],
+      ["sine", 735]
+    ],
+    "fight": [
+      ["triangle", 164.8],
+      ["triangle", 123.6],
+      ["triangle", 82.4]
+    ],
+    "silentAfterMute": true,
+    "tvSilent": true,
+    "reducedMotion": true,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "silentAtStart": true,
+    "place": [
+      ["sine", 293.7],
+      ["sine", 352.4],
+      ["sine", 440.5]
+    ],
+    "map": [
+      ["sine", 220],
+      ["sine", 330],
+      ["sine", 440],
+      ["sine", 660]
+    ],
+    "event": [
+      ["sine", 392],
+      ["sine", 490],
+      ["sine", 735]
+    ],
+    "fight": [
+      ["triangle", 164.8],
+      ["triangle", 123.6],
+      ["triangle", 82.4]
+    ],
+    "silentAfterMute": true,
+    "tvSilent": true,
+    "reducedMotion": true,
+    "errors": []
+  }
+]

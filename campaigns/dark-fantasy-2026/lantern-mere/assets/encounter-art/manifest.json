@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "lantern-mere-b": {
+      "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
+      "prompt": "Create exactly 12 separately cuttable full-body game figures on a completely transparent background. Landscape, strict invisible regular 4 columns by THREE rows, equal occupied cells, one freestanding silhouette per cell with ample 12 percent empty margins, no touching, no cutoffs. Full miniature facing RIGHT in 3/4 view. All are magical natural forms. NO PEOPLE OR HUMANOIDS OR CLOAKS OR CLOTHING in the entire sheet. Detailed original professional gouache and oil fantasy artwork; dramatic glints, rich saturated hues, luminous edges, readable at small size. No ground, bases, cast shadows, letters, text, numbers, labels, borders or lines. Top row: FOUR freeform faceless living clusters of glowing broken porcelain pieces in the shape of a moving ghost, white shards with blue filigree. One flowing spiral, one stocky spiny pyramid, one curving low rushing wave, one tall ribbed twisting silhouette. Middle row: FOUR faceless translucent walking illusions entirely sculpted from bright cyan rain droplets in dim amber reflections: tall and graceful, floating spray like a running silhouette, coiled drizzling sheet, swirling water column with drops in suspended orbit. Bottom row: FOUR faceless eerie ink shadows like animated brushstrokes. An angular black fold with glowing copper edges, a curved smoke blue inkblot, a thick inky wave, a spray of liquid ebony in a whirling spiral. The supernatural shapes are the figures. No faces, no costumes, no clothes, no people, no bodies under the magic.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Фарфоровая помеха",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "porcelain-repeats-foe-1"
+        ],
+        "4-players": [
+          "porcelain-repeats-foe-1"
+        ],
+        "5-players": [
+          "porcelain-repeats-foe-1"
+        ],
+        "6-players": [
+          "porcelain-repeats-foe-1"
+        ],
+        "7-players": [
+          "porcelain-repeats-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-70e2a67737.webp",
+        "figure": "foe-70e2a67737--figure.webp"
+      }
+    },
+    {
+      "role": "Фарфоровая помеха",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "porcelain-repeats-foe-2"
+        ],
+        "4-players": [
+          "porcelain-repeats-foe-2"
+        ],
+        "5-players": [
+          "porcelain-repeats-foe-2"
+        ],
+        "6-players": [
+          "porcelain-repeats-foe-2"
+        ],
+        "7-players": [
+          "porcelain-repeats-foe-2"
+        ]
+      },
+      "sha256": "a85c2913297f7515844d8b5fe33c3e65ad95346218d9620f89ecc4029ad8a6cd",
+      "cell": 1,
+      "rect": {
+        "left": 34,
+        "top": 13,
+        "width": 268,
+        "height": 338
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Фарфоровая помеха",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "porcelain-repeats-foe-3"
+        ],
+        "5-players": [
+          "porcelain-repeats-foe-3"
+        ],
+        "6-players": [
+          "porcelain-repeats-foe-3"
+        ],
+        "7-players": [
+          "porcelain-repeats-foe-3"
+        ]
+      },
+      "sha256": "794c9f6cf1c122e944673c6b5e29bacb6fc8e8c8aaadd7d59afad1a6966c1202",
+      "cell": 2,
+      "rect": {
+        "left": 364,
+        "top": 13,
+        "width": 326,
+        "height": 332
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Фарфоровая помеха",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "porcelain-repeats-foe-4"
+        ],
+        "7-players": [
+          "porcelain-repeats-foe-4"
+        ]
+      },
+      "sha256": "5d6dcb45e4cd4cf5eb9374f5288c84497fe15a7a2150778b0a24120455e39bdc",
+      "cell": 3,
+      "rect": {
+        "left": 727,
+        "top": 94,
+        "width": 354,
+        "height": 230
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Фарфоровая помеха",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "porcelain-repeats-foe-5"
+        ]
+      },
+      "sha256": "984158e0b7fa6addd6e53abbc739df7eba9fd61e8be8334cb8deba412b54b7fa",
+      "cell": 4,
+      "rect": {
+        "left": 1122,
+        "top": 12,
+        "width": 281,
+        "height": 337
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Дождевой отблеск",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "rain-steps-foe-1"
+        ],
+        "4-players": [
+          "rain-steps-foe-1"
+        ],
+        "5-players": [
+          "rain-steps-foe-1"
+        ],
+        "6-players": [
+          "rain-steps-foe-1"
+        ],
+        "7-players": [
+          "rain-steps-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-f81e1979b0.webp",
+        "figure": "foe-f81e1979b0--figure.webp"
+      }
+    },
+    {
+      "role": "Дождевой отблеск",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "rain-steps-foe-2"
+        ],
+        "4-players": [
+          "rain-steps-foe-2"
+        ],
+        "5-players": [
+          "rain-steps-foe-2"
+        ],
+        "6-players": [
+          "rain-steps-foe-2"
+        ],
+        "7-players": [
+          "rain-steps-foe-2"
+        ]
+      },
+      "sha256": "01efd89dd0db37f30879d9ccaf5563967639c117d6b011de8cd200de406e1f67",
+      "cell": 5,
+      "rect": {
+        "left": 32,
+        "top": 369,
+        "width": 263,
+        "height": 339
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Дождевой отблеск",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "rain-steps-foe-3"
+        ],
+        "5-players": [
+          "rain-steps-foe-3"
+        ],
+        "6-players": [
+          "rain-steps-foe-3"
+        ],
+        "7-players": [
+          "rain-steps-foe-3"
+        ]
+      },
+      "sha256": "521b5f4ceb6bd431a3c9acde1bd5025823e427cd9802481220fc0e91fa6ffed4",
+      "cell": 6,
+      "rect": {
+        "left": 369,
+        "top": 380,
+        "width": 312,
+        "height": 315
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Дождевой отблеск",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "rain-steps-foe-4"
+        ],
+        "7-players": [
+          "rain-steps-foe-4"
+        ]
+      },
+      "sha256": "2f0928c8479e0cc8779edd00964cd35afd6e3d990a32a8f360bc7c1a5a2fd596",
+      "cell": 7,
+      "rect": {
+        "left": 748,
+        "top": 369,
+        "width": 306,
+        "height": 339
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Дождевой отблеск",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "rain-steps-foe-5"
+        ]
+      },
+      "sha256": "28709952b05a0987d24b4a9c43532f4a93ea11ddd2338cebd4e08e215293ae48",
+      "cell": 8,
+      "rect": {
+        "left": 1130,
+        "top": 370,
+        "width": 253,
+        "height": 334
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Чернильный контур",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "ink-shapes-foe-1"
+        ],
+        "4-players": [
+          "ink-shapes-foe-1"
+        ],
+        "5-players": [
+          "ink-shapes-foe-1"
+        ],
+        "6-players": [
+          "ink-shapes-foe-1"
+        ],
+        "7-players": [
+          "ink-shapes-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-0d27ec23ff.webp",
+        "figure": "foe-0d27ec23ff--figure.webp"
+      }
+    },
+    {
+      "role": "Чернильный контур",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "ink-shapes-foe-2"
+        ],
+        "4-players": [
+          "ink-shapes-foe-2"
+        ],
+        "5-players": [
+          "ink-shapes-foe-2"
+        ],
+        "6-players": [
+          "ink-shapes-foe-2"
+        ],
+        "7-players": [
+          "ink-shapes-foe-2"
+        ]
+      },
+      "sha256": "3e36e9d314bfa8fdbf48141dd6dc5b2848e620e7b3e254a7b14c2148a3467ecb",
+      "cell": 9,
+      "rect": {
+        "left": 16,
+        "top": 741,
+        "width": 307,
+        "height": 325
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Чернильный контур",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "ink-shapes-foe-3"
+        ],
+        "5-players": [
+          "ink-shapes-foe-3"
+        ],
+        "6-players": [
+          "ink-shapes-foe-3"
+        ],
+        "7-players": [
+          "ink-shapes-foe-3"
+        ]
+      },
+      "sha256": "856a4c0555b43a7c0d0ed44a97aa6183562c21e4aad4ab013ec8dd1f4e3f86b5",
+      "cell": 10,
+      "rect": {
+        "left": 362,
+        "top": 726,
+        "width": 307,
+        "height": 347
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Чернильный контур",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "ink-shapes-foe-4"
+        ],
+        "7-players": [
+          "ink-shapes-foe-4"
+        ]
+      },
+      "sha256": "a4779e3af71645cdcdd7fcb086672572b7d450ebb428549312a0797dfb7ed5ae",
+      "cell": 11,
+      "rect": {
+        "left": 682,
+        "top": 794,
+        "width": 383,
+        "height": 264
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Чернильный контур",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "ink-shapes-foe-5"
+        ]
+      },
+      "sha256": "1bb950309979ba0698104e480262682be9e1b90336623cd48e27b4f3d2fa95da",
+      "cell": 12,
+      "rect": {
+        "left": 1103,
+        "top": 728,
+        "width": 306,
+        "height": 344
+      },
+      "sheet": "lantern-mere-b",
+      "file": "actor-15.webp"
+    }
+  ]
+}

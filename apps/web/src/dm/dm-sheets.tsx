@@ -283,7 +283,7 @@ export function DmSheets({
           open={shell.sheet === 'screen'}
           onClose={shell.closeSheet}
         >
-          <ScreenSheet api={api} open={shell.sheet === 'screen'} directory={directory} />
+          <ScreenSheet api={api} open={shell.sheet === 'screen'} />
         </Sheet>
       )}
     </>

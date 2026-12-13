@@ -1,0 +1,435 @@
+{
+  "title": "Музей ненаступившего завтра",
+  "sheets": {
+    "story-museum-midnight-1": {
+      "originalSha256": "b32ec67c06c2d0259bfe2a6807394f8aa03f56ba68250ddf31a3dcd1b46eb5bc",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Музей ненаступившего завтра. В городе Ладомере часы показывают время и погоду, а музейные линзы открывают прогулки по возможным будущим. Это сказочная хронофантастика на обычных правилах фэнтези: заклинания выглядят как… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Атрий обратных билетов · Атрий пахнет воском и свежей краской. Медный трамвай под потолком проплывает над кассой и коротко… | Вопрос перед красивой картинкой | Последняя или первая чашка | Наш первый проверяемый прогноз\nRow 2, from left to right: Wide view. Галерея двух садов · Галерея двух садов встречает запахом сырой земли и яблочной кожуры. Две стеклянные арки стоят… | Та же дорога, другой результат | Строка за прозрачным слоем | Что именно мы ещё не знаем\nRow 3, from left to right: Wide view. Мастерская мягких часов · В Мастерской мягких часов тепло, как в хлебной лавке. Под скошенной крышей депо гудят световые… | Не трогая прежнюю карточку | Полный лист вместо красивого итога | Цена нового вопроса\nRow 4, from left to right: Wide view. Набережная позднего рейса · За музейным окном пахнет рекой. Настоящий причал стоит прямо под стеной депо: доски влажные и… | Пассажир хочет не туда, куда прежде | Меняется источник ответа | Конверт за пределами знакомого\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-museum-midnight-5": {
+      "originalSha256": "abb719cd14b288e04c427ddb76952fc36f687bdbdd23d250332df770f26b0abf",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Музей ненаступившего завтра. В городе Ладомере часы показывают время и погоду, а музейные линзы открывают прогулки по возможным будущим. Это сказочная хронофантастика на обычных правилах фэнтези: заклинания выглядят как… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Зал неотправленных писем · В Зале неотправленных писем пахнет бумагой и сургучом. Шторы личных кабинок задёрнуты, лишь у одной… | Два письма из одного начала | Будущая профессия отвечает на наш вопрос | Пустая рамка не означает прежнюю жизнь\nRow 2, from left to right: Wide view. Двор равных стульев · Двор равных стульев лежит между музеем и читальным двором, под старым каштаном. Стулья одинаковой… | Два прогноза для одной проверки | Одна меняемая строка | Какой вывод стоит обещания\nRow 3, from left to right: Wide view. Площадка первого шага · Площадка первого шага прячется под стеклянным навесом, по которому скользят отблески городских… | Ответ, который нельзя выбрать голосованием | Четвёртый знак за пределом обещания | Независимое повторение и новая афиша\nRow 4, from left to right: Wide view. Круглая площадка премьеры · Полночь звучит одним мягким ударом — это разом откликаются все медные часы Ладомера, будто город… | Почему два завтра разошлись | Обещание, которое можно проверить | Что осталось за белой страницей\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "ticket-to-maybe",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "524d1c2de5fe5a5344db02e542414ea2286d2e4ff1b4b39ef8717f4f84c276b1",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ticket-to-maybe",
+      "page": "ticket-to-maybe-scene-1",
+      "file": "01-01.webp",
+      "sha256": "47e52edafe134a6b052725850ef78e04f76b57a5cc6ffa7bf0f72e3a5e5e87c3",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ticket-to-maybe",
+      "page": "ticket-to-maybe-scene-2",
+      "file": "01-02.webp",
+      "sha256": "4d23686961a3e80d65c2e59beeeccf88c9e2a7d188fd753b900942ce12713700",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ticket-to-maybe",
+      "page": "ticket-to-maybe-scene-3",
+      "file": "01-03.webp",
+      "sha256": "53bac2dd0af7eb77c079c81150d9557acee10869ca4cd94405c2a4af187abdbe",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-useful-gardens",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "f18d81e33c0ad22f8dc5d274b6829d890c85540aa8019a5b892a891978f513b9",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-useful-gardens",
+      "page": "two-useful-gardens-scene-1",
+      "file": "02-01.webp",
+      "sha256": "2df73dd196b7e1557e0d5100c9525fbba9dc80bedd67f3ebba3bb5807ad44e30",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-useful-gardens",
+      "page": "two-useful-gardens-scene-2",
+      "file": "02-02.webp",
+      "sha256": "b8d14117f467f704bd9efb2fb96d760f3b6d126e4a8e6eed5835810a75771400",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-useful-gardens",
+      "page": "two-useful-gardens-scene-3",
+      "file": "02-03.webp",
+      "sha256": "0c93af37494239266545fb277efbba64445230908137a0233493d679bbde0420",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-person-two-roles",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "b3e79512d3cce43b803eedd8c12b940387bc8fb9e7cccd8522b1cc9cc1c19a17",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-person-two-roles",
+      "page": "one-person-two-roles-scene-1",
+      "file": "03-01.webp",
+      "sha256": "73e3997a5ed49b221faeda353810156b2bcba3a53e36ba61ec630b88d2c03b55",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-person-two-roles",
+      "page": "one-person-two-roles-scene-2",
+      "file": "03-02.webp",
+      "sha256": "bc5febfffb5fe2d880bce0829381e615b3d748017658eb135d6df2ad0d228b8c",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-person-two-roles",
+      "page": "one-person-two-roles-scene-3",
+      "file": "03-03.webp",
+      "sha256": "bbba143a1237728f1d35738aaa0222810c7abb3d5b38d237150044912b27e788",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-willing-ferry",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "89606e44690b3a8be4ef87c57919d5ed699b9cc74d90a7a724cdeba73c290f44",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-willing-ferry",
+      "page": "last-willing-ferry-scene-1",
+      "file": "04-01.webp",
+      "sha256": "c4d6fd79bfa27fc274be4f7ea3e2ae458cb25da0ecf5299cff36d00e302c9d05",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-willing-ferry",
+      "page": "last-willing-ferry-scene-2",
+      "file": "04-02.webp",
+      "sha256": "891952ee367927f9cd821c9b4f6d09374839fb91aeeb192c715961070570b66c",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-willing-ferry",
+      "page": "last-willing-ferry-scene-3",
+      "file": "04-03.webp",
+      "sha256": "1cd7f4362bb1eb98880bf804001482fda720722d3e8f8dbf3df8ed72d2c42248",
+      "sheet": "story-museum-midnight-1",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "profession-in-pencil",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "92e3b86f6399ea7209b02cd4908f76239ee6d0a4e7b56953140f5cc28c21ecde",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "profession-in-pencil",
+      "page": "profession-in-pencil-scene-1",
+      "file": "05-01.webp",
+      "sha256": "3b0988393cae3a749fb0357c93662133a07278593e8ed04741c8cd05ba9026b7",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "profession-in-pencil",
+      "page": "profession-in-pencil-scene-2",
+      "file": "05-02.webp",
+      "sha256": "77bc9b8ea96ccf7027f073f3310acf3dbb9c683f3803278ea948022dc104577c",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "profession-in-pencil",
+      "page": "profession-in-pencil-scene-3",
+      "file": "05-03.webp",
+      "sha256": "260283241d2f1807025aa1f84cd75434c915862e84e7227d5187e6286ab2ae45",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "equal-author-chairs",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "01aafeecf8f8aad4804eb8728271d6a054df1d3f0a7b721ba52ecd66fff6025a",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "equal-author-chairs",
+      "page": "equal-author-chairs-scene-1",
+      "file": "06-01.webp",
+      "sha256": "8effd40687549cbb97cc19c61af69fa1d62dd9815ae34a7488ce5a541826bda7",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "equal-author-chairs",
+      "page": "equal-author-chairs-scene-2",
+      "file": "06-02.webp",
+      "sha256": "65ccc4cdcbedda4fdd96dc5a0402c12ebac0b3d28cd0af844fe08fcc53fa4e80",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "equal-author-chairs",
+      "page": "equal-author-chairs-scene-3",
+      "file": "06-03.webp",
+      "sha256": "855abb44f2351ab0fe11d2da736953d6465fb07ec455be4bdaafb5cb44b3e9fd",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "rehearsal-with-exits",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "3bcac2089867bf5f8ab89017b22272f52c9e942cd8db23941cdd1e807fa437a6",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "rehearsal-with-exits",
+      "page": "rehearsal-with-exits-scene-1",
+      "file": "07-01.webp",
+      "sha256": "166686621b94825abfe529bd86db5e48d05ffcebf789b33ff790a0ba312b61a5",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "rehearsal-with-exits",
+      "page": "rehearsal-with-exits-scene-2",
+      "file": "07-02.webp",
+      "sha256": "a4277af75e901e90a3cbc1b64a11ac0effac24eb908bfbf8b9a5574499b21d87",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "rehearsal-with-exits",
+      "page": "rehearsal-with-exits-scene-3",
+      "file": "07-03.webp",
+      "sha256": "b30e4e39146a6aea046791e226b3f7a90e9d4b5d7d0424cd43e4f1ef771802be",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "midnight-leaves-space",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "0e5101c111bedab51569387018110a26fa29225052e29b77cecd8f6da5473da7",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "midnight-leaves-space",
+      "page": "midnight-leaves-space-scene-1",
+      "file": "08-01.webp",
+      "sha256": "83cc16e9d7fb9bb7a527c39bc335623a64e71f163bdd24a05c738cad3c91a490",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "midnight-leaves-space",
+      "page": "midnight-leaves-space-scene-2",
+      "file": "08-02.webp",
+      "sha256": "b11738155504a203856c43e0799a7d8580f7825b31b45b7e84ddb419954520b2",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "midnight-leaves-space",
+      "page": "midnight-leaves-space-scene-3",
+      "file": "08-03.webp",
+      "sha256": "90c7c9287541d2b90adb66ab132c9b8b5440712e653bce71c6d5ad103ea791ae",
+      "sheet": "story-museum-midnight-5",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    }
+  ]
+}

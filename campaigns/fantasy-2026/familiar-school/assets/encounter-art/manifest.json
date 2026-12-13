@@ -1,0 +1,489 @@
+{
+  "sheets": {
+    "familiar-school": {
+      "originalSha256": "5f5854fa99571ae32a1f59e54e8041941812656073baa8c8365801386a7dffcf",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Школа перепутанных фамильяров\". LANDSCAPE. It is mandatory that it be exactly 5 columns by 3 rows with exactly 15 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nImaginative, original humorous folklore fantasy. Playful craft details in amber, russet, cobalt, emerald and cream. Family friendly.\nTOP ROW: 5 different individuals of type «Холщовая учебная стойка». Оживлённый школьный манекен на коротких деревянных ногах, с мягкими тренировочными лапами.\nMIDDLE ROW: 5 different individuals of type «Чучело в полосатом чехле». Заранее выставленный учебный манекен с мягкой набивкой и полосатой тканью.\nBOTTOM ROW: 5 different individuals of type «Чучело с красной лентой». Полевой манекен, стоящий на виду у опоры.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design; much older and angular. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "yard-wardens-foe-1"
+        ],
+        "4-players": [
+          "yard-wardens-foe-1"
+        ],
+        "5-players": [
+          "yard-wardens-foe-1"
+        ],
+        "6-players": [
+          "yard-wardens-foe-1"
+        ],
+        "7-players": [
+          "yard-wardens-foe-1"
+        ],
+        "8-players": [
+          "yard-wardens-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-f1ea64334d.webp",
+        "figure": "foe-f1ea64334d--figure.webp"
+      }
+    },
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "yard-wardens-foe-2"
+        ],
+        "4-players": [
+          "yard-wardens-foe-2"
+        ],
+        "5-players": [
+          "yard-wardens-foe-2"
+        ],
+        "6-players": [
+          "yard-wardens-foe-2"
+        ],
+        "7-players": [
+          "yard-wardens-foe-2"
+        ],
+        "8-players": [
+          "yard-wardens-foe-2"
+        ]
+      },
+      "sha256": "1134b4dcdccf4a3d975a144be503ce7d975da73f99d67dfd6c2580b17e3b3dd9",
+      "cell": 1,
+      "rect": {
+        "left": 78,
+        "top": 13,
+        "width": 229,
+        "height": 307
+      },
+      "sheet": "familiar-school",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "yard-wardens-foe-3"
+        ],
+        "5-players": [
+          "yard-wardens-foe-3"
+        ],
+        "6-players": [
+          "yard-wardens-foe-3"
+        ],
+        "7-players": [
+          "yard-wardens-foe-3"
+        ],
+        "8-players": [
+          "yard-wardens-foe-3"
+        ]
+      },
+      "sha256": "b5c6ac4d5dce39aa506cfc0ca01cb06cdf83ac2e6ceebc2c9d8fe51c226d32f0",
+      "cell": 2,
+      "rect": {
+        "left": 357,
+        "top": 22,
+        "width": 281,
+        "height": 287
+      },
+      "sheet": "familiar-school",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "yard-wardens-foe-4"
+        ],
+        "7-players": [
+          "yard-wardens-foe-4"
+        ],
+        "8-players": [
+          "yard-wardens-foe-4"
+        ]
+      },
+      "sha256": "438c71a72db1f72417c9815076f37118ea7b3bcb9ad360fe71552174fbb2cba8",
+      "cell": 3,
+      "rect": {
+        "left": 673,
+        "top": 53,
+        "width": 264,
+        "height": 253
+      },
+      "sheet": "familiar-school",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "yard-wardens-foe-5"
+        ],
+        "8-players": [
+          "yard-wardens-foe-5"
+        ]
+      },
+      "sha256": "161340b9911bae5c8ead8ec296b1716540524f28a4be50510e324e7bed5bb6b9",
+      "cell": 4,
+      "rect": {
+        "left": 1003,
+        "top": 7,
+        "width": 249,
+        "height": 309
+      },
+      "sheet": "familiar-school",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Холщовая учебная стойка",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "yard-wardens-foe-6"
+        ]
+      },
+      "sha256": "6a4687d2104604a30ac0f554bf3acb950e8e9e11eef5805e40d3f8ac7e6f17b0",
+      "cell": 5,
+      "rect": {
+        "left": 1325,
+        "top": 13,
+        "width": 254,
+        "height": 303
+      },
+      "sheet": "familiar-school",
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "canvas-wardens-foe-1"
+        ],
+        "4-players": [
+          "canvas-wardens-foe-1"
+        ],
+        "5-players": [
+          "canvas-wardens-foe-1"
+        ],
+        "6-players": [
+          "canvas-wardens-foe-1"
+        ],
+        "7-players": [
+          "canvas-wardens-foe-1"
+        ],
+        "8-players": [
+          "canvas-wardens-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-69beabb91a.webp",
+        "figure": "foe-69beabb91a--figure.webp"
+      }
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "canvas-wardens-foe-2"
+        ],
+        "4-players": [
+          "canvas-wardens-foe-2"
+        ],
+        "5-players": [
+          "canvas-wardens-foe-2"
+        ],
+        "6-players": [
+          "canvas-wardens-foe-2"
+        ],
+        "7-players": [
+          "canvas-wardens-foe-2"
+        ],
+        "8-players": [
+          "canvas-wardens-foe-2"
+        ]
+      },
+      "sha256": "59c436b2a86b976327f090e55f3abab4e3282000c738cee0b7e3a650cffe8b2c",
+      "cell": 6,
+      "rect": {
+        "left": 32,
+        "top": 329,
+        "width": 282,
+        "height": 314
+      },
+      "sheet": "familiar-school",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "canvas-wardens-foe-3"
+        ],
+        "5-players": [
+          "canvas-wardens-foe-3"
+        ],
+        "6-players": [
+          "canvas-wardens-foe-3"
+        ],
+        "7-players": [
+          "canvas-wardens-foe-3"
+        ],
+        "8-players": [
+          "canvas-wardens-foe-3"
+        ]
+      },
+      "sha256": "2f44418be4b6ce9c26882c19158fa54a33632a4c94ed704fcf9d1a79d1d7d899",
+      "cell": 7,
+      "rect": {
+        "left": 353,
+        "top": 354,
+        "width": 290,
+        "height": 287
+      },
+      "sheet": "familiar-school",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "canvas-wardens-foe-4"
+        ],
+        "7-players": [
+          "canvas-wardens-foe-4"
+        ],
+        "8-players": [
+          "canvas-wardens-foe-4"
+        ]
+      },
+      "sha256": "c89bdc0cf7f9b16618e535bb42bf19d07e1379ea46c966f0f8559668974c164a",
+      "cell": 8,
+      "rect": {
+        "left": 674,
+        "top": 383,
+        "width": 263,
+        "height": 252
+      },
+      "sheet": "familiar-school",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "canvas-wardens-foe-5"
+        ],
+        "8-players": [
+          "canvas-wardens-foe-5"
+        ]
+      },
+      "sha256": "f6ca275f3dc0ce4fc5914d6b1067734f517a8d9019e805669e09b51b81012d83",
+      "cell": 9,
+      "rect": {
+        "left": 995,
+        "top": 329,
+        "width": 267,
+        "height": 313
+      },
+      "sheet": "familiar-school",
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Чучело в полосатом чехле",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "canvas-wardens-foe-6"
+        ]
+      },
+      "sha256": "ac210a48e977ecb20d6ba7369b4c69394e052de61b76c2c3dbbd428fb5fcd01c",
+      "cell": 10,
+      "rect": {
+        "left": 1328,
+        "top": 336,
+        "width": 254,
+        "height": 305
+      },
+      "sheet": "familiar-school",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "gate-wardens-foe-1"
+        ],
+        "4-players": [
+          "gate-wardens-foe-1"
+        ],
+        "5-players": [
+          "gate-wardens-foe-1"
+        ],
+        "6-players": [
+          "gate-wardens-foe-1"
+        ],
+        "7-players": [
+          "gate-wardens-foe-1"
+        ],
+        "8-players": [
+          "gate-wardens-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-82ecafa721.webp",
+        "figure": "foe-82ecafa721--figure.webp"
+      }
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "gate-wardens-foe-2"
+        ],
+        "4-players": [
+          "gate-wardens-foe-2"
+        ],
+        "5-players": [
+          "gate-wardens-foe-2"
+        ],
+        "6-players": [
+          "gate-wardens-foe-2"
+        ],
+        "7-players": [
+          "gate-wardens-foe-2"
+        ],
+        "8-players": [
+          "gate-wardens-foe-2"
+        ]
+      },
+      "sha256": "79f6553f970ca1693d24639a4d19b0bd113168357e186cc58caea3da5f9cbed3",
+      "cell": 11,
+      "rect": {
+        "left": 30,
+        "top": 649,
+        "width": 290,
+        "height": 315
+      },
+      "sheet": "familiar-school",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "gate-wardens-foe-3"
+        ],
+        "5-players": [
+          "gate-wardens-foe-3"
+        ],
+        "6-players": [
+          "gate-wardens-foe-3"
+        ],
+        "7-players": [
+          "gate-wardens-foe-3"
+        ],
+        "8-players": [
+          "gate-wardens-foe-3"
+        ]
+      },
+      "sha256": "7d4bb199c11e573bea34574f7281cf309abce45e47832285be723151094770e9",
+      "cell": 12,
+      "rect": {
+        "left": 354,
+        "top": 662,
+        "width": 274,
+        "height": 300
+      },
+      "sheet": "familiar-school",
+      "file": "actor-15.webp"
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "gate-wardens-foe-4"
+        ],
+        "7-players": [
+          "gate-wardens-foe-4"
+        ],
+        "8-players": [
+          "gate-wardens-foe-4"
+        ]
+      },
+      "sha256": "d7964549111be52521f6d11b0ed4a1c9894dcc9065f1ebcaa54a813369bab9af",
+      "cell": 13,
+      "rect": {
+        "left": 666,
+        "top": 699,
+        "width": 268,
+        "height": 259
+      },
+      "sheet": "familiar-school",
+      "file": "actor-16.webp"
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "gate-wardens-foe-5"
+        ],
+        "8-players": [
+          "gate-wardens-foe-5"
+        ]
+      },
+      "sha256": "21b6bad039d5b6daeb7542f8f426a706fb88a6ecafa99c095753021a62c40173",
+      "cell": 14,
+      "rect": {
+        "left": 996,
+        "top": 646,
+        "width": 257,
+        "height": 314
+      },
+      "sheet": "familiar-school",
+      "file": "actor-17.webp"
+    },
+    {
+      "role": "Чучело с красной лентой",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "gate-wardens-foe-6"
+        ]
+      },
+      "sha256": "82566da6bf99f8970773b4692b4e546138d0f0169a1a6689a14b92a955afac02",
+      "cell": 15,
+      "rect": {
+        "left": 1309,
+        "top": 654,
+        "width": 277,
+        "height": 307
+      },
+      "sheet": "familiar-school",
+      "file": "actor-18.webp"
+    }
+  ]
+}

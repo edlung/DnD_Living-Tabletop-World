@@ -23,13 +23,15 @@ export function MapCanvas({
   hereId,
   onPlace,
   onPin,
+  exactArt = false,
 }: {
   readonly api: WorldApi;
   readonly regionId: string;
   readonly pins: readonly MapPinView[];
   readonly routes: readonly RouteView[];
   readonly hereId: string | null;
-  readonly onPlace: (placeId: string) => void;
+  readonly onPlace?: ((placeId: string) => void) | undefined;
+  readonly exactArt?: boolean;
   /** While the DM places a pin: where the map was clicked, as fractions. */
   readonly onPin?: (x: number, y: number) => void;
 }) {
@@ -44,6 +46,8 @@ export function MapCanvas({
   );
   const { resource } = useResource(`region-map:${regionId}`, load);
   const url = useApprovedImage(resource.status === 'ready' ? resource.value.location.image : null);
+  const [artRatio, setArtRatio] = useState(4 / 3);
+  const Pin = onPlace ? 'button' : 'span';
   const canvas = useRef<HTMLDivElement>(null);
   const sides = usePinSides(canvas, pins, hereId);
   const at = new Map(pins.map((pin) => [pin.place.entityId, pin]));
@@ -62,8 +66,29 @@ export function MapCanvas({
     );
   };
   return (
-    <div ref={canvas} className={`map-canvas${onPin ? ' map-canvas--pinning' : ''}`}>
-      <img className="map-art" src={url ?? textureUrl('parchment')} alt="" aria-hidden="true" />
+    <div
+      ref={canvas}
+      style={
+        exactArt
+          ? {
+              aspectRatio: artRatio,
+              width: `calc(min(100cqw, 100cqh * ${artRatio}) * var(--map-zoom, 1))`,
+            }
+          : undefined
+      }
+      className={`map-canvas${onPin ? ' map-canvas--pinning' : ''}`}
+    >
+      <img
+        className="map-art"
+        onLoad={(e) => {
+          const image = e.currentTarget;
+          if (exactArt && url && image.naturalHeight)
+            setArtRatio(image.naturalWidth / image.naturalHeight);
+        }}
+        src={url ?? textureUrl('parchment')}
+        alt=""
+        aria-hidden="true"
+      />
       <svg
         className="map-routes"
         viewBox="0 0 100 100"
@@ -98,9 +123,9 @@ export function MapCanvas({
             quiet: false,
           };
           return (
-            <button
+            <Pin
               key={pin.place.entityId}
-              type="button"
+              type={onPlace ? 'button' : undefined}
               data-place={pin.place.entityId}
               className={`map-pin${here ? ' map-pin--here' : ''}${label.side === 'left' ? ' map-pin--left' : ''}${label.quiet ? ' map-pin--quiet' : ''}`}
               style={{ left: `${String(pin.x * 100)}%`, top: `${String(pin.y * 100)}%` }}
@@ -108,12 +133,12 @@ export function MapCanvas({
                 here ? t('{place}, where you are', { place: pin.place.name }) : pin.place.name
               }
               onClick={() => {
-                onPlace(pin.place.entityId);
+                onPlace?.(pin.place.entityId);
               }}
             >
               <span className="map-pin-dot" aria-hidden="true" />
               <span className="map-pin-name">{pin.place.name}</span>
-            </button>
+            </Pin>
           );
         })}
       </div>
@@ -162,6 +187,7 @@ function usePinSides(
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(box);
+    for (const name of box.querySelectorAll('.map-pin-name')) observer.observe(name);
     return () => {
       observer.disconnect();
     };

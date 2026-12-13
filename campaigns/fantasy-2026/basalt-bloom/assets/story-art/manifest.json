@@ -1,0 +1,435 @@
+{
+  "title": "Цветение базальта",
+  "sheets": {
+    "story-basalt-bloom-1": {
+      "originalSha256": "4fa3418b619bfec6bb6fcb416a7943f0b85e70690a3f8dc67e830821a9097651",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Цветение базальта. Чёрная складка — вымышленная область волшебного мира, где камень изредка расцветает тонкими полупрозрачными краями. О происхождении явления спорят полевые наблюдатели. Это природное чудо, а не… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом над трещиной · Утро в Доме над трещиной начинается раньше, чем рассветает. Сава Линов разливает по разноцветным… | Что помещается в один мешок | Красивый прямоугольник темноты | Три входа и один широкий край\nRow 2, from left to right: Wide view. Чёрные ступени · Чёрные ступени утром кажутся шире, чем вечером: фонари выхватывают из темноты уступ за уступом, и… | Не самый короткий подход | Отпустить один край | Вернуться с несовпадением\nRow 3, from left to right: Wide view. Сухая горловина · У первой же щели в лицо тянет сухим теплом. Пахнет нагретой пылью и кремнём, как от огнива. Поток… | За водой, звуком или воздухом | Островки среди тонкого света | Ящик, которому не нужен подвиг\nRow 4, from left to right: Wide view. Чёрные ступени · На широкой Чёрной ступени, прямо на камне, разложены листы, придавленные фонарями и кружками:… | Два честных черновика | Одна переменная | Карта того, чего нет\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-basalt-bloom-5": {
+      "originalSha256": "f821fd36bab589bcb0d7b6edd084b368786e8ac269c3120bfdfb0e07a24db3b3",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Цветение базальта. Чёрная складка — вымышленная область волшебного мира, где камень изредка расцветает тонкими полупрозрачными краями. О происхождении явления спорят полевые наблюдатели. Это природное чудо, а не… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Островки покоя · Островки покоя тянутся вглубь, как вереница чёрных спин, и между ними поблёскивают тонкие кромки,… | Сесть на чужое место | На что хватает настоящего склада | Проверка чужими руками\nRow 2, from left to right: Wide view. Возвратный балкон · Возвратный балкон встречает отряд ровным полом и простором после тесных проходов: отсюда, как из… | Дуга, которой ещё не было на карте | Цена точного края | Одна отметка, разные картины\nRow 3, from left to right: Wide view. Полый венец · Тишина в Полом венце такая плотная, что слышно, как потрескивает фитиль в фонаре и как кто-то рядом… | Место, которое вы подготовили | Красота между двумя листами | Оставшаяся дуга\nRow 4, from left to right: Wide view. Полый венец · Последнее утро цветения начинается без ветра. В Полом венце холодно и тихо, фонари горят ровно, и… | Шаг, оттиск или целый круг | Последний свет между слоями | Лист с настоящим пробелом\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-dark-line",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "6e68b904b00d778e43b3119b3c233e2ffe9b0b4ec395c35683e939684d4b5628",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-dark-line",
+      "page": "first-dark-line-scene-1",
+      "file": "01-01.webp",
+      "sha256": "493b542d9e004fb2cbbc73410edcb42869f2b18ee182ce07a65d144945c07309",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-dark-line",
+      "page": "first-dark-line-scene-2",
+      "file": "01-02.webp",
+      "sha256": "67eeeeffd71a0d79e31456693e901df152ba0a083cb8d06bfa29fd54b215a350",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-dark-line",
+      "page": "first-dark-line-scene-3",
+      "file": "01-03.webp",
+      "sha256": "c9058207c9db944d09ac110b54f7265f3340a1aa9db9f7fa249bade786192e97",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 1158,
+        "top": 7,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-ways-to-see",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "31a8be646517f1346f9a0ee90adc8482962a8b56843ab1489a7abb3b56e30c25",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-ways-to-see",
+      "page": "three-ways-to-see-scene-1",
+      "file": "02-01.webp",
+      "sha256": "ba1c814d627c09a83e642149be5881826de29c2e78ac300e634354f1209c3656",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-ways-to-see",
+      "page": "three-ways-to-see-scene-2",
+      "file": "02-02.webp",
+      "sha256": "3ff7408c4735b1b0bb60778c54a4bac8f5e64e6fb6813e3aa5f17b0ef629de62",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "three-ways-to-see",
+      "page": "three-ways-to-see-scene-3",
+      "file": "02-03.webp",
+      "sha256": "28238b43dabd94e4d495244a251e91354687a81b36bcbea6dd3180d0f1e57a06",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 1158,
+        "top": 263,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-without-a-map",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "bd0e54ef718f2541356dc1cca76df77acd8af896e1e02679d269aa478767df9a",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-without-a-map",
+      "page": "wind-without-a-map-scene-1",
+      "file": "03-01.webp",
+      "sha256": "59f929e8c330dc01134a79033d355bdfecc86212b8b43f0687577d53c0513b25",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-without-a-map",
+      "page": "wind-without-a-map-scene-2",
+      "file": "03-02.webp",
+      "sha256": "32fd3ff741e9e3ad96e0e654a2fc409797baa9d1f7603fe7e3d81732087b8ea1",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wind-without-a-map",
+      "page": "wind-without-a-map-scene-3",
+      "file": "03-03.webp",
+      "sha256": "0271b23bdcbd0c58f817f38e83cdd1b092cb66c925b660e4d85f8d0b61e52f78",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 1158,
+        "top": 519,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "measure-changes-the-view",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "56c9da07c5970106c3ae0cf8910956ef240d79006873fbedefc66324b66af77a",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "measure-changes-the-view",
+      "page": "measure-changes-the-view-scene-1",
+      "file": "04-01.webp",
+      "sha256": "d31c0f3ecb60891b727ead02792b54e82095368570d8d5df9568f03c978537b9",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "measure-changes-the-view",
+      "page": "measure-changes-the-view-scene-2",
+      "file": "04-02.webp",
+      "sha256": "d11e8eabc56cdbdf5f1cf614a1b3af2c6475d95886c24e738edda8659d49eecb",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "measure-changes-the-view",
+      "page": "measure-changes-the-view-scene-3",
+      "file": "04-03.webp",
+      "sha256": "9224f016b81b5460c2a3e513299cbd684ac2f089e11b165a0edea2b2f768ddce",
+      "sheet": "story-basalt-bloom-1",
+      "rect": {
+        "left": 1158,
+        "top": 775,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "places-for-witnesses",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "4ca04b718155e81a7cf5ddb3cc6a3d04999efd74d8c2a45415e43a9676999717",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "places-for-witnesses",
+      "page": "places-for-witnesses-scene-1",
+      "file": "05-01.webp",
+      "sha256": "00234d1453ec49a5d68ec7c79f8ebb07adadf3514ea2411db03733f2f0434977",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "places-for-witnesses",
+      "page": "places-for-witnesses-scene-2",
+      "file": "05-02.webp",
+      "sha256": "ff52a0f6acee8b4ef7d1a3e8c3a3f4c6084881528531877460322fcf9869d92b",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "places-for-witnesses",
+      "page": "places-for-witnesses-scene-3",
+      "file": "05-03.webp",
+      "sha256": "1a1e00244b4597d1e697e556ea0d9553e73d44f7ea399e0a5a2ddb0a960751d5",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rehearsal-of-return",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "ea58c6f6d6d728c1ce54f5993c61493710fe97af93c6edd29b2f28b83c1c88c9",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rehearsal-of-return",
+      "page": "rehearsal-of-return-scene-1",
+      "file": "06-01.webp",
+      "sha256": "b54bf318638ac285e0ff26098b9671a2de84e3921aaec0ddfa2475f09f980fff",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rehearsal-of-return",
+      "page": "rehearsal-of-return-scene-2",
+      "file": "06-02.webp",
+      "sha256": "104df699981f1b3fbfc9f6841185fe757f6cad094a4f98465210b7bd9ca8e927",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "rehearsal-of-return",
+      "page": "rehearsal-of-return-scene-3",
+      "file": "06-03.webp",
+      "sha256": "b3de8adf5f3825c4d63a31a9b8af75fd2a20a19f7abcaa79fb74e1eec2f7c439",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-first-wide-fan",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "d5d4a51292d69fc825d87aa3dec70d83c54bf7270ed96642bb47de1e56eb121f",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-first-wide-fan",
+      "page": "the-first-wide-fan-scene-1",
+      "file": "07-01.webp",
+      "sha256": "752fc0c9756eb25fc249f29afab650e78d7f384a6185c761234c0d710cc493d0",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-first-wide-fan",
+      "page": "the-first-wide-fan-scene-2",
+      "file": "07-02.webp",
+      "sha256": "c81bea44b948994997754a409dace15b04d0c5bce5eebf9f181d352b0ee92658",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-first-wide-fan",
+      "page": "the-first-wide-fan-scene-3",
+      "file": "07-03.webp",
+      "sha256": "ff1964dbe237882cd0ad43c32f844ff29fd800b560ffd03144d541194d780d92",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bloom-left-in-the-mountain",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "0cac4cc85dd636834dfa1390e377b513f10c46c71e657997e15aacfcbfdca09f",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bloom-left-in-the-mountain",
+      "page": "a-bloom-left-in-the-mountain-scene-1",
+      "file": "08-01.webp",
+      "sha256": "5e8c915ae43bbecd611af0043e65ff9aad82168f86aeef0a9669ae4dc673f93b",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bloom-left-in-the-mountain",
+      "page": "a-bloom-left-in-the-mountain-scene-2",
+      "file": "08-02.webp",
+      "sha256": "29c9de13c2cd80be927cee46dd1ee87f490d003dba377c8a857e11e629220ee3",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "a-bloom-left-in-the-mountain",
+      "page": "a-bloom-left-in-the-mountain-scene-3",
+      "file": "08-03.webp",
+      "sha256": "f108ba374c35275ecf606672296e30aaf60c81a0380ed0cae624f0bb65e2c93f",
+      "sheet": "story-basalt-bloom-5",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    }
+  ]
+}

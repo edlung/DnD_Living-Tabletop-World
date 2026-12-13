@@ -45,6 +45,7 @@ export {
   type CampaignBookPage,
   type CampaignBookCheck,
 } from './book.ts';
+export { manualCheckDifficulties } from './manual-check.ts';
 export {
   BOOK_NOTE_CHARS,
   MAX_BOOK_NOTES,

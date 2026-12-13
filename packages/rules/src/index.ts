@@ -114,6 +114,7 @@ export {
   rageAdvantage,
   rageDamage,
   reliableTalent,
+  skillCheckMinimum,
   resistancesOf,
   sneakAttackDice,
   usesStrength,
@@ -156,6 +157,7 @@ export {
 export {
   attackRoll,
   d20Test,
+  scoreD20,
   rollDamage,
   type AttackRollResult,
   type D20Result,
@@ -299,7 +301,7 @@ export {
   srdFeat,
   srdSpecies,
 } from './srd/origins.ts';
-export { buildCharacter, type BuildResult } from './builder/build.ts';
+export { backgroundSpellList, buildCharacter, type BuildResult } from './builder/build.ts';
 export { rolledScores } from './builder/abilities.ts';
 export {
   speciesGains,

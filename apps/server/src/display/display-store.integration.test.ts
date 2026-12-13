@@ -143,6 +143,32 @@ describe('PostgresDisplayStore', () => {
     });
   });
 
+  it('accepts one director switch at a revision even for two first-time remotes', async () => {
+    const store = new PostgresDisplayStore(pool);
+    for (const revision of [0, 1]) {
+      const results = await Promise.all(
+        ['one', 'two'].map((who) => store.switchCast('ravenford', revision, { who }, at(1))),
+      );
+      expect(results.filter(Boolean)).toHaveLength(1);
+      expect((await store.readCast('ravenford'))?.revision).toBe(revision + 1);
+    }
+  });
+
+  it('updates only the current creation broadcast and the newest frame within it', async () => {
+    const store = new PostgresDisplayStore(pool);
+    const revision = await store.writeCast('ravenford', { version: 0 }, at(1));
+    const competing = await Promise.all(
+      ['first', 'other tab'].map((name) =>
+        store.updateCastFrame('ravenford', revision, 0, { version: 1, name }),
+      ),
+    );
+    expect(competing.filter(Boolean)).toHaveLength(1);
+    const scene = { kind: 'scene', locationId: null };
+    await store.writeCast('ravenford', scene, at(2));
+    expect(await store.updateCastFrame('ravenford', revision, 1, { version: 2 })).toBe(false);
+    expect((await store.readCast('ravenford'))?.cast).toEqual(scene);
+  });
+
   it('opens, finds, closes and seats a table link through real invitations', async () => {
     const store = new PostgresDisplayStore(pool);
     const credentials = new PostgresCredentialStore(pool);

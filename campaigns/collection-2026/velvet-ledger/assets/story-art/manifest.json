@@ -1,0 +1,435 @@
+{
+  "title": "Бархатный Реестр",
+  "sheets": {
+    "story-velvet-ledger-1": {
+      "originalSha256": "8811b5659d3f71c14891814db1f9f5cb56a4a2272ab44964fa76f8d0800a6804",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Бархатный Реестр. Вельтень стоит вокруг печей, питаемых добровольными магическими поручительствами. Трамваи тянут зачарованные цепи, нотариусы взвешивают оттиски, биржа торгует обязательствами. Долг вписан в… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом Отека · Рассвет на Шнуровом ряду пахнет мокрой пенькой и чернилами. Дом номер семь — узкий, над бывшей… | Бархатные шнуры | Первый утренний колокол | Вечерний колокол\nRow 2, from left to right: Wide view. Шнуровой ряд · Второй торговый день. На полу Бархатной биржи пахнет воском и мокрым бархатом; табло с медными… | Строки Ткацкой улицы | Типография Зола | Хранение описи\nRow 3, from left to right: Wide view. Бархатная биржа · Третий торговый день. Над Шнуровым рядом ещё серо, а на табло Бархатной биржи уже блестит мокрый… | Бумага судьи | Противовес | Держать или отпустить\nRow 4, from left to right: Wide view. Бархатный зал · Четвёртый торговый день. С утра по полу биржи ходят конверты с бархатным кантом: Бархатный дом даёт… | Приглашения | Вальс раздела | После бала\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-velvet-ledger-5": {
+      "originalSha256": "31481863fe604d064da171ba5fc66d872fc0ec1781138e0eae21be2465d37b03",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Бархатный Реестр. Вельтень стоит вокруг печей, питаемых добровольными магическими поручительствами. Трамваи тянут зачарованные цепи, нотариусы взвешивают оттиски, биржа торгует обязательствами. Долг вписан в… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Кабинет Книги · Сегодня утренний колокол бьёт иначе: один долгий удар, и после него на полу тихо, как в… | Три двери | Строка двести сорок первая | Что теперь знает Дом\nRow 2, from left to right: Wide view. Контора банка Бархатного дома · К рассвету у конторы банка Бархатного дома уже стоит очередь: кухарки, возчики, шнурницы со… | Утренний лист | Двери банка | Дом выстоял\nRow 3, from left to right: Wide view. Бархатная биржа · Седьмое утро. Пол биржи пахнет вчерашней паникой: на бархатных перегородках следы ладоней, у… | Пай в долг | Инга продаёт | Ночь на Шнуровом ряду\nRow 4, from left to right: Wide view. Бархатная биржа · Последнее утро квартала. Четверо писарей выносят из погреба Книгу в вишнёвом бархате и кладут на… | Последнее утро | Удары с первого по шестой | Удары с седьмого по двенадцатый\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "session-inventory",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "430f027a8819e418d79ed2036292c57b1028174eba7b14ecb38f9ad7c892f9a4",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-inventory",
+      "page": "session-inventory-scene-1",
+      "file": "01-01.webp",
+      "sha256": "be3ac5603fbe84b3452fe20ec58811cf2c2ea03bbb25b03a3330dca68d4849a2",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-inventory",
+      "page": "session-inventory-scene-2",
+      "file": "01-02.webp",
+      "sha256": "64e2c135137a8160bd7d41a5d9bef0d6aa1e649c99c74ea0225129e54cc815fb",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-inventory",
+      "page": "session-inventory-scene-3",
+      "file": "01-03.webp",
+      "sha256": "9c4a0678c3c56e4c497b798733a153d0076b28cf9c08b5e4abda78992b057589",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 1158,
+        "top": 7,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-artel",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "078ca7e5d8ec7ae462087154702e1eea3b69eef15e7dc5a44846ae982108147c",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-artel",
+      "page": "session-artel-scene-1",
+      "file": "02-01.webp",
+      "sha256": "c0f272dc1c4479837c98ef9a96413aaee16d8255cc79caaac71273529ce21a74",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-artel",
+      "page": "session-artel-scene-2",
+      "file": "02-02.webp",
+      "sha256": "d8c6e6c4357a5fff4c6c835dc34b032e812d6e24aa3c21ec78b0fff8040c82f0",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-artel",
+      "page": "session-artel-scene-3",
+      "file": "02-03.webp",
+      "sha256": "9d523bc8016719410f613d6001bf16136ab64e0f2cbaba79523327a7fa7734f9",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 1158,
+        "top": 262,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-judges-debt",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "8734485d4199a38ee822fcbad6db59e2e2f3f085add57069fd9b6ee733bf65aa",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-judges-debt",
+      "page": "session-judges-debt-scene-1",
+      "file": "03-01.webp",
+      "sha256": "2c83745a37e16428842208651756477065c072d3c062735c6e08e12275aa3589",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-judges-debt",
+      "page": "session-judges-debt-scene-2",
+      "file": "03-02.webp",
+      "sha256": "7374d746f1bcc4935a5462147ef4243002ec7a2ec18b05175a1b669051d14ac7",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-judges-debt",
+      "page": "session-judges-debt-scene-3",
+      "file": "03-03.webp",
+      "sha256": "6a5fbab5891bc50b8cca85ee399b28b2e1a9c7766835c5b28289e6147040b7eb",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 1158,
+        "top": 518,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-ball-of-houses",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "d18d276ee794869884d1c5af68249d7005ead2c35e8fa6f4b1ac3cc4a2d1322c",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-ball-of-houses",
+      "page": "session-ball-of-houses-scene-1",
+      "file": "04-01.webp",
+      "sha256": "e8e4b5e30b082ee419fb7499723791b44ae4f45fbee8b94c8bf3765f71eca8ac",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-ball-of-houses",
+      "page": "session-ball-of-houses-scene-2",
+      "file": "04-02.webp",
+      "sha256": "26117ed0ea4681f79103f43fb06546f26916458e81af8da5dc57d33dcc2f2a0b",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 369,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-ball-of-houses",
+      "page": "session-ball-of-houses-scene-3",
+      "file": "04-03.webp",
+      "sha256": "22c2ffb9faeb13b29c9d8232c6d59a19c227b67e2de6fe35f43e159bdb3d2e11",
+      "sheet": "story-velvet-ledger-1",
+      "rect": {
+        "left": 1158,
+        "top": 774,
+        "width": 371,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-book-speaks",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "4ad4d79df951b67bb11d962d249e6394aaa50a4cf79c6fca3be53e8bbf01366b",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-book-speaks",
+      "page": "session-book-speaks-scene-1",
+      "file": "05-01.webp",
+      "sha256": "d54e252dccbb2afcae6993d4fe266e76e9310c1e0bb8e7928f60992b09f224f9",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-book-speaks",
+      "page": "session-book-speaks-scene-2",
+      "file": "05-02.webp",
+      "sha256": "4ed39ce93ecc0df07f0acc06f70f1bc259260f470d39d7b8fda27296df2b090f",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-book-speaks",
+      "page": "session-book-speaks-scene-3",
+      "file": "05-03.webp",
+      "sha256": "c5d3b106209af7400491e31683a2991d30ae61dc95247cd618d4db4b6bf19fde",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-run",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "f826464d138f8eb5121b7711d29d15488db9ed0624c1457f5581f78556a1c0ea",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-run",
+      "page": "session-the-run-scene-1",
+      "file": "06-01.webp",
+      "sha256": "cba5e3449e45a737aeeb5001adf8d01ab2e9694d23a53002a1dfa14d34cae120",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-run",
+      "page": "session-the-run-scene-2",
+      "file": "06-02.webp",
+      "sha256": "77910f581c1d38ca992ae67a2d50aa6d3a0e1be20d0b2608ca8adfc276258461",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-run",
+      "page": "session-the-run-scene-3",
+      "file": "06-03.webp",
+      "sha256": "ff4dd20df235f3ae639fc3f95a8385f777b614817aae860009720919fde58a94",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-short",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "c2986a6d0d08cc18614dcedadeb562770f7c58bf22735cdbb6ff8fd389d4356f",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-short",
+      "page": "session-the-short-scene-1",
+      "file": "07-01.webp",
+      "sha256": "f52109a67d146cf2f1429c64faea334eebfe0b92b87e6e40873b5b9a59d29506",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-short",
+      "page": "session-the-short-scene-2",
+      "file": "07-02.webp",
+      "sha256": "c9ba44664077c1e84fb9eb3bf91f6a08ad8fc8e2b476c2369220bf104a0c6e90",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-the-short",
+      "page": "session-the-short-scene-3",
+      "file": "07-03.webp",
+      "sha256": "c1605749e74c782fef4581bdfb646206c1743d6cb6d6ab228cc910f25242cc56",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-bell",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "2b93fd5e5af6fcc67819acd5f05b2d4755718bbec1c993f6fb7190f38b6c3cad",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-bell",
+      "page": "session-last-bell-scene-1",
+      "file": "08-01.webp",
+      "sha256": "9494aae26b681f031b52aff01180acfea43032da86abbfa51b0c11d916d21916",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-bell",
+      "page": "session-last-bell-scene-2",
+      "file": "08-02.webp",
+      "sha256": "6b6678a3aec650f1e9feadc019034a94d075d78ee4aaec9552fdebe0d862b4ad",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-bell",
+      "page": "session-last-bell-scene-3",
+      "file": "08-03.webp",
+      "sha256": "8133d12963fed21c9b23c58214c589f686f13f59a850d75bb9461e4dcec06f30",
+      "sheet": "story-velvet-ledger-5",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    }
+  ]
+}

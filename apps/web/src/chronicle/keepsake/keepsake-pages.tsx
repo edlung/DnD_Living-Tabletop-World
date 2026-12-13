@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { HandoutView, ReflectionView } from '@ltw/contracts';
 import { useLanguage, useT } from '@ltw/ui';
 import { useId } from 'react';
@@ -91,6 +92,7 @@ export function KeepsakePages({
                     go(`${ids}-evening-${String(index)}`);
                   }}
                 >
+                  <PlayerActionGlyph name="chapter" />
                   <span>{evening.chapter.title}</span>
                   {evening.playedOn !== null && (
                     <small>{shortDayWords(evening.playedOn, locale)}</small>
@@ -106,6 +108,7 @@ export function KeepsakePages({
                     go(`${ids}-gallery`);
                   }}
                 >
+                  <PlayerActionGlyph name="picture" />
                   <span>{t('Gallery')}</span>
                 </button>
               </li>

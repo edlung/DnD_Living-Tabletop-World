@@ -314,15 +314,39 @@ describe('a character’s conditions on the table’s rolls (docs/adr/0045-condi
     expect(dm.d20).toBeUndefined();
   });
 
-  it('fails a Paralyzed character’s Dexterity save outright, its die kept for the log', async () => {
+  it('reports a Paralyzed character’s high Dexterity save as a failure in both the log and the DM request', async () => {
     expect((await setCondition('paralyzed', true)).statusCode).toBe(200);
+    const save = { kind: 'save', ability: 'dex' };
+    const asked = await post(
+      app,
+      `${BASE}/check-requests?perspective=DM`,
+      {
+        characterId: ELOWEN,
+        check: save,
+        mode: 'normal',
+        dc: 15,
+        private: true,
+      },
+      TOKENS.dm,
+    );
+    expect(asked.statusCode).toBe(201);
+    const requestId = asked.json<{ request: { requestId: string } }>().request.requestId;
     queue.push(18);
-    const rolled = await check({ check: { kind: 'save', ability: 'dex' } });
+    const rolled = await check({ check: save, requestId });
     expect(rolled.json<{ roll: RollEntry }>().roll.groups[0]).toMatchObject({
       dice: [{ sides: 20, value: 18 }],
       result: 'failure',
       autoFail: true,
     });
     expect((await setCondition('paralyzed', false)).statusCode).toBe(200);
+    const log = (
+      await get(app, `${BASE}/check-requests?perspective=DM`, TOKENS.dm)
+    ).json<CheckRequestsResponse>();
+    expect(log.requests.find((r) => r.requestId === requestId)).toMatchObject({
+      status: 'rolled',
+      dc: 15,
+      total: 27,
+      success: false,
+    });
   });
 });

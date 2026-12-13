@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type {
   CharacterDerived,
   CharacterSheetResponse,
@@ -81,6 +82,7 @@ export function PrintSection({
               });
           }}
         >
+          <PlayerActionGlyph name="copy" />
           {t(pack === 'reading' ? 'Preparing the sheet…' : 'Print the sheet')}
         </button>
       </div>

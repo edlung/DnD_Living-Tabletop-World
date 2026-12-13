@@ -5,12 +5,10 @@ import { topSlot } from '../../../../apps/web/src/dice/engine/landing.ts';
 // Align an entire regular solid through one of its rotational symmetries. The
 // engraving is fixed before the first frame, including the opposite faces.
 export function faceBasis(solid, slot) {
-  const face = solid.faces[slot],
-    normal = new Vector3(...solid.normals[slot]);
-  const center = new Vector3();
-  for (const v of face) center.add(new Vector3(...solid.vertices[v]));
-  center.divideScalar(face.length);
-  const tangent = new Vector3(...solid.vertices[face[0]]).sub(center).normalize();
+  const directions = solid.vertexLabels ? solid.vertices : solid.normals;
+  const normal = new Vector3(...directions[slot]).normalize();
+  const corner = solid.vertexLabels ? (slot + 1) % solid.vertices.length : solid.faces[slot][0];
+  const tangent = new Vector3(...solid.vertices[corner]).projectOnPlane(normal).normalize();
   return new Quaternion().setFromRotationMatrix(
     new Matrix4().makeBasis(tangent, new Vector3().crossVectors(normal, tangent), normal),
   );
@@ -45,7 +43,10 @@ export function planThrow(solid, value, bounds, from, toward, random) {
     const trial = simulate([{ kind: solid.kind, size: radius * unit }], walls, start, random);
     const rotation = trial.finalRotations[0],
       top = topSlot(solid, rotation);
-    const up = new Vector3(...solid.normals[top]).applyQuaternion(new Quaternion(...rotation)).y;
+    const directions = solid.vertexLabels ? solid.vertices : solid.normals;
+    const up = new Vector3(...directions[top])
+      .normalize()
+      .applyQuaternion(new Quaternion(...rotation)).y;
     const origin = trial.frames[0].positions;
     const travel = Math.max(
       ...trial.frames.map(

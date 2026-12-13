@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { WeaponMastery } from '@ltw/contracts';
 import { useT, type Translate } from '@ltw/ui';
 import { useId } from 'react';
@@ -108,10 +109,12 @@ export function AttackChoice({
               onRun({ kind: 'command', command: { ...command, ...option.change } });
             }}
           >
+            <PlayerActionGlyph name="melee" />
             {option.label}
           </button>
         ))}
         <button type="button" onClick={onCancel}>
+          <PlayerActionGlyph name="cancel" />
           {t('Cancel')}
         </button>
       </div>

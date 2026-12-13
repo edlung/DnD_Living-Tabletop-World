@@ -7,7 +7,6 @@ import { NativeEntry } from '../native/native-entry.tsx';
 import { inApp } from '../native/shell.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import type { GlyphName } from '../visual/ui-kit-names.ts';
-import { ornamentUrl, textureUrl } from '../visual/ui-kit.ts';
 import type { SignInAnswer } from './account-flow.ts';
 import { AccountSignInForm, ResetForm } from './account-forms.tsx';
 import { useDeliberateChoice } from './deliberate-choice.ts';
@@ -17,43 +16,23 @@ import { TableJoin } from './table-join.tsx';
 import type { CurrentSignIn } from './sign-in-flow.ts';
 import type { SignInScreen } from './use-sign-in.ts';
 
-/**
- * Sign-in's frame (docs/STAGE_320_DESIGN.md §5.8): the GPT key art full-bleed behind a glass
- * panel with the emblem, wordmark and tagline; what the panel asks or says comes below.
- */
+/** The shared cover is shown before a campaign or perspective is known. */
 export function SignInLayout({ children }: { readonly children: ReactNode }) {
   const t = useT();
   return (
-    <main className="sign-in">
-      <img className="sign-in-art" src={textureUrl('brand-keyart')} alt="" />
-      <div className="sign-in-scrim" aria-hidden="true" />
-      <section className="sign-in-panel" aria-labelledby="entry-title">
-        <p className="sign-in-brand">
-          <img src={ornamentUrl('emblem')} alt="" />
-          <span>{t('Living Tabletop World')}</span>
-        </p>
-        <div className="sign-in-story">
-          <p className="eyebrow">{t('A world worth returning to')}</p>
-          <h1 id="entry-title">
-            {t('Every place')} <br />
-            {t('has a story.')}
-          </h1>
-          <p>
-            {t(
-              'Step into your shared world. See what your character knows, explore the details, and keep your story close.',
-            )}
-          </p>
-        </div>
-        <img className="sign-in-divider" src={ornamentUrl('divider')} alt="" />
-        {children}
-        <div className="sign-in-foot">
-          <p className="sign-in-footer">
-            {t('Your character. Your perspective. One living world.')}
-          </p>
-          <a className="text-link" href="/privacy">
-            {t('Privacy notice')}
-          </a>
-          <AboutButton />
+    <main className="sign-in entry-desk">
+      <section className="sign-in-panel entry-cover" aria-labelledby="entry-title">
+        <div className="entry-content">
+          <header className="entry-imprint">
+            <h1 id="entry-title">{t('Living Tabletop World')}</h1>
+          </header>
+          {children}
+          <footer className="sign-in-foot">
+            <a className="text-link" href="/privacy">
+              {t('Privacy notice')}
+            </a>
+            <AboutButton />
+          </footer>
         </div>
       </section>
     </main>
@@ -344,22 +323,28 @@ export function SignInScreens({
             )}
             <AccountSignInForm onSignIn={onSignInAccount} />
             <NativeEntry />
-            <p className="fine-print">
-              {t(
-                'New at the table? Open the invitation link your DM sent you: it seats you and makes your login.',
-              )}
-            </p>
-            <p className="fine-print">
-              {inApp()
-                ? t(
-                    'An invitation link works once. A seat taken without a login stays in this app on this device for up to {days} days.',
-                    { days: SESSION_DAYS },
-                  )
-                : t(
-                    'An invitation link works once. A seat taken without a login stays in that browser for up to {days} days.',
-                    { days: SESSION_DAYS },
-                  )}
-            </p>
+            <details className="entry-help">
+              <summary>
+                <Glyph name="invitation" />
+                {t('Joining for the first time?')}
+              </summary>
+              <p className="fine-print">
+                {t(
+                  'New at the table? Open the invitation link your DM sent you: it seats you and makes your login.',
+                )}
+              </p>
+              <p className="fine-print">
+                {inApp()
+                  ? t(
+                      'An invitation link works once. A seat taken without a login stays in this app on this device for up to {days} days.',
+                      { days: SESSION_DAYS },
+                    )
+                  : t(
+                      'An invitation link works once. A seat taken without a login stays in that browser for up to {days} days.',
+                      { days: SESSION_DAYS },
+                    )}
+              </p>
+            </details>
           </AccessState>
         ) : (
           <AccessState

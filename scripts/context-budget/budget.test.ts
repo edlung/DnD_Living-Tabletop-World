@@ -70,6 +70,17 @@ describe('checkContextBudget', () => {
     ]);
   });
 
+  it('distinguishes a running Playwright trace from the styles and tests it records', async () => {
+    await put('test-results/.playwright-artifacts-1/traces/resources/bundle.css', lines(5300));
+    await put('tests/e2e/active.spec.ts', lines(HARD_LIMIT + 1));
+    await put('apps/web/src/test-results/manual.css', lines(HARD_LIMIT + 1));
+    const report = await checkContextBudget(root);
+    expect(report.violations.map((file) => file.path)).toEqual([
+      'apps/web/src/test-results/manual.css',
+      'tests/e2e/active.spec.ts',
+    ]);
+  });
+
   it('warns above the target size without failing', async () => {
     await put('apps/server/src/target.ts', lines(TARGET_LIMIT));
     await put('apps/server/src/above-target.ts', lines(TARGET_LIMIT + 1));
@@ -99,6 +110,7 @@ describe('checkContextBudget', () => {
     'apps/server/node_modules/pkg/index.js',
     'apps/server/dist/main.js',
     'apps/web/build/bundle.js',
+    'apps/web/build-server/assets/ui.js',
     'coverage/lcov-report/index.js',
     'packages/contracts/src/generated/schema.ts',
     'packages/contracts/src/__generated__/schema.ts',

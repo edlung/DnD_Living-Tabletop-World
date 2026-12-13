@@ -8,7 +8,7 @@ import {
 import { useT } from '@ltw/ui';
 import { useId, type Ref } from 'react';
 
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 
 /**
@@ -191,10 +191,12 @@ export function ToolCard({
       <div className="action-row">
         {tool.kind === 'area' && onShare && covered > 0 && (
           <button type="button" onClick={onShare}>
+            <PlayerActionGlyph name="live" />
             {t('Show it to the table')}
           </button>
         )}
         <button type="button" className="primary-button" onClick={onClose}>
+          <PlayerActionGlyph name="confirm" />
           {t('Done')}
         </button>
       </div>

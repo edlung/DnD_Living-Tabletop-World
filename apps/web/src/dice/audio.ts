@@ -1,6 +1,6 @@
 /**
- * The dice's sound (Stage 510, docs/PRODUCT_COMPLETION_PLAN.md decision 3): synthesized, never a
- * recording. Each bounce the throw's simulation reports plays one impact — a resin die on a wooden
+ * The default dice sound (Stage 510, docs/PRODUCT_COMPLETION_PLAN.md decision 3).
+ * The Lighthouse uses recorded-playback.ts. Here each simulated bounce plays a resin die on a wooden
  * table (a sharp click, the die's ring, the table's knock) or two dice knocking together — at its
  * time, loudness from its speed, panned to where it happened. The browser lets sound start only
  * after a gesture, so the context is created on the first press or key.
@@ -151,8 +151,12 @@ export interface Impact {
 }
 
 /** Plays a throw's impacts at their times; `volume` is 0–1. Silent until unlocked. */
-export function playImpacts(impacts: readonly Impact[], volume: number): void {
-  if (!context || !master || context.state !== 'running' || volume <= 0) return;
+export function playImpacts(
+  impacts: readonly Impact[],
+  volume: number,
+  signal?: AbortSignal,
+): void {
+  if (!context || !master || context.state !== 'running' || volume <= 0 || signal?.aborted) return;
   master.gain.value = volume * 0.8;
   const start = context.currentTime + 0.02;
   for (const [index, hit] of impacts.entries()) {
@@ -170,6 +174,15 @@ export function playImpacts(impacts: readonly Impact[], volume: number): void {
     pan.pan.value = hit.pan * 0.7;
     source.connect(gain).connect(pan).connect(master);
     source.start(start + hit.time);
+    if (signal) {
+      const stop = () => {
+        source.stop();
+      };
+      signal.addEventListener('abort', stop, { once: true });
+      source.onended = () => {
+        signal.removeEventListener('abort', stop);
+      };
+    }
   }
 }
 

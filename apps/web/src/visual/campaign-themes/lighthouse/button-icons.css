@@ -1,0 +1,251 @@
+.glyph.player-action-glyph {
+  display: none;
+}
+.square-aim {
+  display: none;
+}
+
+@media screen {
+  :is(
+    [data-campaign-theme='lighthouse'][data-table-role='PLAYER'],
+    .sign-in:has([data-seat-edition='lighthouse'])
+  ) {
+    & .glyph.player-action-glyph {
+      display: inline-block;
+    }
+    & summary > .player-action-glyph,
+    & .rule-term > .player-action-glyph {
+      margin-inline-end: 0.35em;
+    }
+    & .hero-tab {
+      gap: 8px;
+    }
+    & .doll-empty {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+    }
+    & .builder-card-name:has(.player-action-glyph) {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    & .quest-heading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    & .builder-nav {
+      min-width: 0;
+    }
+    & .builder-cards {
+      container: builder-choices / inline-size;
+    }
+    & .builder-card--art {
+      min-width: 0;
+      grid-template-columns: clamp(40px, 12vw, 56px) minmax(0, 1fr);
+      overflow-wrap: anywhere;
+      & .builder-card-art {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+      }
+    }
+    & .builder-dialog .guide-header {
+      padding: 8px 12px;
+      gap: 12px;
+    }
+    & .builder-dialog .guide-header .icon-button {
+      width: 44px;
+      min-height: 44px;
+      flex: none;
+    }
+    & .builder-dialog .guide-footer {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 8px 16px;
+      padding-top: 12px;
+      border-top: 1px solid #aa8c5d;
+    }
+    & .builder-footer-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+    & .builder-footer-actions button {
+      min-width: 0;
+      min-height: 44px;
+      padding: 6px 12px;
+      gap: 8px;
+      justify-content: center;
+      text-align: center;
+      background: #f7ecd4;
+      color: #423221;
+      border-color: #917447;
+    }
+    & .builder-footer-actions button:enabled:hover {
+      background: #e9d7ae;
+      border-color: #765629;
+    }
+    & .builder-footer-actions button:nth-child(2) {
+      background: #284a47;
+      color: #fff3d6;
+      border-color: #344a3e;
+    }
+    & .builder-footer-actions button:nth-child(2):enabled:hover {
+      background: #365d55;
+    }
+    & .builder-footer-actions button:disabled {
+      opacity: 1;
+      background: #e2d6bd;
+      color: #695d49;
+      border-color: #bca98b;
+    }
+    & .sign-in-foot .about-button {
+      min-height: 44px;
+      padding: 8px 12px;
+      margin-inline-start: 0;
+      gap: 8px;
+    }
+    & .feature-words summary,
+    & .dice-settings > summary {
+      min-height: 44px;
+      padding: 8px 12px;
+    }
+    & .feature-words > summary {
+      display: grid;
+      grid-template-columns: auto auto minmax(0, 1fr);
+      align-items: center;
+      gap: 8px;
+    }
+    & .map-pin {
+      max-width: min(58%, 16rem);
+    }
+    & .map-pin-name {
+      width: max-content;
+      padding: 3px 6px;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      text-overflow: clip;
+    }
+    & .map-pin--quiet .map-pin-name {
+      max-width: 14ch;
+    }
+    & :is(.rules-index, .journal-find) input[type='search'] {
+      max-inline-size: 40rem;
+    }
+    & .board-square:is(:focus-visible, .is-selected, .is-pointed) > .square-aim {
+      display: block;
+      position: absolute;
+      inset: 22%;
+      z-index: 1;
+      pointer-events: none;
+      background: #fff2c4;
+      mask: var(--glyph-target) center/contain no-repeat;
+    }
+    & .status-panel > button::before {
+      content: '';
+      width: 1.2em;
+      height: 1.2em;
+      background: currentColor;
+      mask: url('../../../assets/ui-kit/glyphs/refresh.png') center/contain no-repeat;
+    }
+  }
+}
+@container builder-choices (max-width: 14.5rem) {
+  .builder-card--art {
+    & .builder-card-name {
+      grid-area: 1 / 1 / 2 / -1;
+      hyphens: auto;
+    }
+    & .builder-card-art {
+      grid-area: 2 / 1;
+      align-self: start;
+    }
+    & .builder-card-line {
+      grid-area: 2 / 2;
+    }
+  }
+}
+@container (max-width: 34rem) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .ability-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.75rem), 1fr));
+    & .roll-button {
+      min-height: 44px;
+    }
+  }
+}
+@media screen and (max-width: 650px), screen and (max-height: 500px) and (max-width: 1199px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .builder-dialog {
+    & .guide-footer {
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: stretch;
+      text-align: center;
+    }
+    & .builder-footer-actions button {
+      padding-inline: 6px;
+    }
+    & .builder-footer-actions .builder-make-label {
+      display: none;
+    }
+    & .builder-footer-actions .builder-make-short {
+      display: inline;
+    }
+  }
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .builder-step-picker {
+    & select {
+      color: #fff6dd;
+      background-color: #24544f;
+      border-color: #174845;
+    }
+    & .glyph {
+      color: #ffdf9c;
+    }
+    & select:focus-visible {
+      outline-color: #ffdf9c;
+    }
+  }
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .sheet-close:has(.sheet-close-word) {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    & .sheet-close-word {
+      display: none;
+    }
+  }
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .hero-tabs .hero-tab {
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 4px;
+  }
+}
+@media screen and (max-height: 500px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] .builder-dialog:has(.builder-nav) {
+    & .guide-header {
+      padding: 2px 8px;
+    }
+    & .guide-footer {
+      margin: 0;
+      padding-top: 4px;
+      gap: 4px 12px;
+    }
+    & .builder-nav {
+      margin: 0;
+    }
+    & .guide-step {
+      font-size: 0.85rem;
+    }
+  }
+}
+@media screen and (max-height: 500px) and (min-width: 500px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER']
+    .builder-dialog:has(.builder-nav)
+    .guide-footer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    text-align: start;
+  }
+}

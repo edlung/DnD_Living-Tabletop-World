@@ -1,0 +1,336 @@
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    --press-ink: #2e2921;
+    --press-caption: #59482f;
+    --press-accent: #733624;
+    --press-green: #254a43;
+    --press-line: #a08252;
+    --press-paper: #f3e5c6 url('./vellum.webp') center / cover;
+    --press-fold: linear-gradient(
+      90deg,
+      transparent 46%,
+      #9b7c4929 49.45%,
+      #5e492c69 49.95%,
+      #f7eacb8c 50.2%,
+      #ad8b5524 51.2%,
+      transparent 54%
+    );
+    & .world-main[data-volume='book'] .sheet[data-printed] {
+      --text: var(--press-ink);
+      --text-muted: var(--press-caption);
+      --gold: #78592e;
+      --teal: var(--press-green);
+      --line: #aa8f65;
+      background: var(--press-paper);
+      color: var(--press-ink);
+    }
+    & .world-main[data-volume='book'] .sheet[data-printed] > .edition-spread {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: minmax(0, 1fr);
+      flex: 1;
+      min-height: 0;
+      height: 100%;
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      overflow: hidden;
+      background: var(--press-fold), var(--press-paper);
+    }
+    & .edition-contents,
+    & .edition-manuscript {
+      min-width: 0;
+      min-height: 0;
+      overflow: auto;
+      overscroll-behavior: contain;
+    }
+    & .edition-contents {
+      --plate: url('./plates/compass.webp');
+      display: flex;
+      flex-direction: column;
+      padding: clamp(20px, 3.3vw, 58px);
+      gap: clamp(12px, 1.6vw, 24px);
+    }
+    & .sheet--notes .edition-contents,
+    & .sheet--journal .edition-contents,
+    & .sheet--history .edition-contents {
+      --plate: url('./plates/inkwell.webp');
+    }
+    & .sheet--rules .edition-contents,
+    & .sheet--add .edition-contents {
+      --plate: url('./plates/grimoire.webp');
+    }
+    & .sheet--players .edition-contents,
+    & .sheet--party .edition-contents,
+    & .sheet--encounter .edition-contents {
+      --plate: url('./plates/shield.webp');
+    }
+    & .sheet--screen .edition-contents,
+    & .sheet--session .edition-contents {
+      --plate: url('./plates/lantern.webp');
+    }
+    & .sheet--images .edition-contents {
+      --plate: url('./plates/chronicle.webp');
+    }
+    & .edition-illustration {
+      background: var(--plate) center / cover;
+      width: 100%;
+      aspect-ratio: 2.14;
+      flex: none;
+    }
+    & .edition-contents .sheet-header {
+      display: grid;
+      grid-template-columns: 1.3rem minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 12px;
+      padding: 0 0 14px;
+      margin: 0;
+      background: none;
+      color: var(--press-green);
+      border: 0;
+      border-bottom: 1px solid var(--press-line);
+    }
+    & .edition-contents .sheet-header h2 {
+      margin: 0;
+      font: 600 clamp(1.8rem, 3.8vw, 3.65rem)/1.03 var(--font-display);
+      letter-spacing: -0.025em;
+      color: var(--press-green);
+      text-wrap: balance;
+    }
+    & .edition-contents .sheet-header > .glyph {
+      color: var(--press-accent);
+    }
+    & .sheet[data-printed] .sheet-close {
+      background: transparent;
+      border: 0;
+      color: var(--press-green);
+      box-shadow: none;
+      min-width: 44px;
+      min-height: 44px;
+    }
+    & .edition-index ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    & .edition-index li {
+      border-bottom: 1px solid #9878495c;
+    }
+    & .edition-index button,
+    & .edition-index button:enabled:hover {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+      border-radius: 0;
+      color: var(--press-green);
+      width: 100%;
+      min-height: 44px;
+      padding: 7px 4px;
+      text-align: left;
+      font: 600 clamp(1.05rem, 1.5vw, 1.35rem)/1.2 var(--font-display);
+    }
+    & .edition-index button:enabled:hover {
+      color: var(--press-accent);
+    }
+    & .edition-index .edition-index-toggle {
+      display: none;
+    }
+    & .edition-manuscript {
+      padding: clamp(20px, 3.3vw, 58px);
+      container: manuscript / inline-size;
+    }
+    & .edition-manuscript :is(.session-sheet, .party-tools) {
+      columns: auto;
+    }
+    /* The index already occupies the facing page. Window-wide layouts would
+       put two or three independently scrolling panes inside the second leaf. */
+    & .edition-manuscript .journal,
+    & .edition-manuscript .dm-combat {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 1.2rem;
+    }
+    & .edition-manuscript .journal-pane {
+      max-height: none;
+      min-height: auto;
+      padding: 0;
+      overflow: visible;
+      border: 0;
+    }
+    & .edition-manuscript .journal-pane + .journal-pane {
+      padding-block-start: 1rem;
+      border-block-start: 1px solid var(--family-hairline);
+    }
+    & .edition-manuscript .encounter-tools {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.1rem;
+    }
+    & .edition-manuscript .encounter-tools > * {
+      grid-area: auto;
+      min-width: 0;
+    }
+    & .edition-manuscript .quest-step {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    & .edition-manuscript .quest-when {
+      font-variant-numeric: tabular-nums;
+    }
+    & .edition-manuscript .rules-reference {
+      min-height: 100%;
+    }
+    @container manuscript (max-width: 43rem) {
+      & .edition-manuscript :is(.rules-glossary, .rules-toolbox, .players-sheet) {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      & .edition-manuscript .has-entry > .rules-index,
+      & .edition-manuscript .rules-pick {
+        display: none;
+      }
+      & .edition-manuscript .rules-back {
+        display: inline-flex;
+        justify-self: start;
+      }
+    }
+    @container manuscript (min-width: 31rem) {
+      & .edition-manuscript .quest-step {
+        grid-template-columns: minmax(6.5rem, 0.32fr) minmax(0, 1fr);
+      }
+    }
+    & .edition-manuscript :is(h3, h4) {
+      text-wrap: balance;
+      scroll-margin-top: 16px;
+    }
+    & .edition-manuscript h3 {
+      font: 600 clamp(1.45rem, 2.2vw, 2.2rem)/1.09 var(--font-display);
+      color: var(--press-green);
+    }
+    &
+      .edition-manuscript
+      :is(
+        .party-layout,
+        .journal-panels,
+        .journal,
+        .toolbox-grid,
+        .session-layout,
+        .session-tools,
+        .screen-sheet,
+        .dm-world,
+        .players-sheet
+      ) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    & .edition-manuscript :is(.sheet-section, .tool-group) {
+      background: transparent;
+      color: var(--press-ink);
+      box-shadow: none;
+      border: 0;
+      padding: 0;
+      margin: 0;
+    }
+    & .edition-manuscript .sheet-section + .sheet-section,
+    & .edition-manuscript .tool-group + .tool-group {
+      margin-top: clamp(18px, 2.1vw, 32px);
+      padding-top: 16px;
+      border-top: 1px solid #a185595c;
+    }
+    & .edition-manuscript .make-by-hand {
+      margin-block-start: 1.25rem;
+    }
+    & .edition-manuscript :is(.tool-group h3, .tool-group label, .tool-group legend) {
+      color: var(--press-green);
+    }
+    & .edition-manuscript :is(.screen-pair-form, .screen-cast-form, .toolbox-form) {
+      max-width: 38rem;
+      gap: 12px;
+    }
+    & .edition-manuscript .field :is(input, textarea, select) {
+      width: 100%;
+    }
+    & .edition-manuscript .tool-group p {
+      line-height: 1.5;
+    }
+    & .edition-manuscript .creation-live-controls {
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+    & .edition-manuscript :is(.creation-cast-option, .join-modes .join-mode) {
+      min-height: 44px;
+      padding: 8px 4px;
+      border: 0;
+      border-bottom: 1px solid #a5875766;
+      border-radius: 0;
+      box-shadow: none;
+      background: none;
+    }
+    & .edition-manuscript :is(.creation-cast-option, .join-mode):has(input:checked) {
+      background: linear-gradient(90deg, #9cae8030, transparent);
+      box-shadow: inset 2px 0 #55714e;
+    }
+    & .edition-manuscript .creation-cast-option :is(strong, small) {
+      color: var(--press-ink);
+    }
+    & .edition-manuscript :is(p, li, dd) {
+      max-inline-size: 67ch;
+    }
+    & .edition-spread :is(a, button, summary):focus-visible {
+      outline: 2px solid var(--press-accent);
+      outline-offset: 2px;
+    }
+  }
+  @media (max-width: 900px) {
+    .session-shell[data-campaign-theme='lighthouse']
+      .world-main[data-volume='book']
+      .sheet[data-printed] {
+      & > .edition-spread {
+        display: flex;
+        flex-direction: column;
+        background: var(--press-paper);
+      }
+      & .edition-contents {
+        flex: none;
+        position: relative;
+        overflow: visible;
+        padding: 8px max(16px, env(safe-area-inset-left));
+        gap: 0;
+      }
+      & .edition-contents .sheet-header {
+        padding: 0;
+        gap: 8px;
+        border: 0;
+      }
+      & .edition-contents .sheet-header h2 {
+        font-size: clamp(1.55rem, 5.5vw, 2.2rem);
+      }
+      & .edition-illustration {
+        display: none;
+      }
+      & .edition-index .edition-index-toggle {
+        display: flex;
+        width: auto;
+        justify-content: start;
+        font-size: 1rem;
+      }
+      & .edition-index:not([data-expanded]) ol {
+        display: none;
+      }
+      & .edition-index[data-expanded] ol {
+        max-height: 30dvh;
+        overflow: auto;
+      }
+      & .edition-manuscript {
+        flex: 1;
+        padding: 12px 16px max(24px, env(safe-area-inset-bottom));
+        border-top: 1px solid #aa906944;
+      }
+    }
+  }
+}

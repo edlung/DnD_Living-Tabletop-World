@@ -1,0 +1,46 @@
+/* The duration applies only after all the dice on the TV have settled. */
+.public-time {
+  display: none;
+}
+#roll-form fieldset:has([name='audience'][value='table']:checked) .public-time {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 6px;
+  font: 600 14px var(--sans);
+}
+#roll-form .public-time select {
+  min-height: 40px;
+  width: auto;
+  min-width: 6em;
+  padding: 4px 8px;
+  border: 1px solid #ab9977;
+  border-radius: 4px;
+  background: #fff9eb;
+  color: inherit;
+  font: 16px var(--sans);
+}
+.throw-receipt strong {
+  font-variant-numeric: lining-nums tabular-nums;
+  margin-bottom: 0.14em;
+}
+[data-roll-route] {
+  text-wrap: balance;
+}
+[data-roll-route]:is([data-phase='visible'], [data-phase='done']) {
+  color: #c8f6db;
+}
+.advance-roll {
+  position: absolute;
+  z-index: 3;
+  right: max(15px, 3vw, env(safe-area-inset-right));
+  bottom: max(15px, 3vh, env(safe-area-inset-bottom));
+}
+@media (min-width: 480px) and (max-height: 559px) {
+  .advance-roll {
+    position: static;
+    grid-column: 2;
+    justify-self: center;
+    align-self: start;
+  }
+}

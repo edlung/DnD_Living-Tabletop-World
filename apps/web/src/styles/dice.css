@@ -265,12 +265,31 @@
 .dice-request.is-open {
   border-color: color-mix(in srgb, var(--teal) 55%, transparent);
 }
-.dice-request .glyph {
+.dice-request-check > .glyph {
   width: 20px;
   height: 20px;
   color: var(--teal);
 }
-.dice-request-what,
+.dice-request-recipient,
+.dice-request-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+}
+.dice-request-recipient {
+  flex: 1 1 13rem;
+  gap: 12px;
+}
+.dice-request-what {
+  display: grid;
+  gap: 2px;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+.dice-request-check {
+  overflow-wrap: anywhere;
+}
 .dice-request-state {
   display: flex;
   flex-wrap: wrap;
@@ -312,6 +331,8 @@
 .dice-settings input[type='range'] {
   width: 100%;
   max-width: 360px;
+  margin-inline: 0;
+  box-sizing: border-box;
 }
 
 /* One's own dice (dice/own-dice.tsx, ADR 0044 §4): a field per die, each its die's faces only. */

@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "paper-sea": {
+      "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Море бумажных островов\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Бумажный великан». Сложенная фигура с широкими тупыми ладонями и нарисованным торжественным подбородком.\nMIDDLE ROW: 4 different individuals of type «Надутое сравнение».\nBOTTOM ROW: 4 different individuals of type «Упрямая скобка».\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Бумажный великан",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "epic-folds-foe-1"
+        ],
+        "4-players": [
+          "epic-folds-foe-1"
+        ],
+        "5-players": [
+          "epic-folds-foe-1"
+        ],
+        "6-players": [
+          "epic-folds-foe-1"
+        ],
+        "7-players": [
+          "epic-folds-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-d40201b3e8.webp",
+        "figure": "foe-d40201b3e8--figure.webp"
+      }
+    },
+    {
+      "role": "Бумажный великан",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "epic-folds-foe-2"
+        ],
+        "4-players": [
+          "epic-folds-foe-2"
+        ],
+        "5-players": [
+          "epic-folds-foe-2"
+        ],
+        "6-players": [
+          "epic-folds-foe-2"
+        ],
+        "7-players": [
+          "epic-folds-foe-2"
+        ]
+      },
+      "sha256": "7ab8de682a865ae135e23aea3e7b79d9821e9c0e5301c075eb11952efbd689b1",
+      "cell": 1,
+      "rect": {
+        "left": 44,
+        "top": 7,
+        "width": 255,
+        "height": 347
+      },
+      "sheet": "paper-sea",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Бумажный великан",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "epic-folds-foe-3"
+        ],
+        "5-players": [
+          "epic-folds-foe-3"
+        ],
+        "6-players": [
+          "epic-folds-foe-3"
+        ],
+        "7-players": [
+          "epic-folds-foe-3"
+        ]
+      },
+      "sha256": "9ed11d83336a3847ea4d9a35d41203ca5c9334e183bcec807202a5723139f404",
+      "cell": 2,
+      "rect": {
+        "left": 374,
+        "top": 39,
+        "width": 337,
+        "height": 309
+      },
+      "sheet": "paper-sea",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Бумажный великан",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "epic-folds-foe-4"
+        ],
+        "7-players": [
+          "epic-folds-foe-4"
+        ]
+      },
+      "sha256": "590a3ccc4159b820c217baa3d6d5251c6fe12acdec3a14f827b277fe42e89420",
+      "cell": 3,
+      "rect": {
+        "left": 737,
+        "top": 61,
+        "width": 336,
+        "height": 293
+      },
+      "sheet": "paper-sea",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Бумажный великан",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "epic-folds-foe-5"
+        ]
+      },
+      "sha256": "4067e04090fe9a5747dfb321636a1a33170d610ac3c7f31be78cabce27fe6dcd",
+      "cell": 4,
+      "rect": {
+        "left": 1119,
+        "top": 11,
+        "width": 316,
+        "height": 346
+      },
+      "sheet": "paper-sea",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Надутое сравнение",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "comic-folds-foe-1"
+        ],
+        "4-players": [
+          "comic-folds-foe-1"
+        ],
+        "5-players": [
+          "comic-folds-foe-1"
+        ],
+        "6-players": [
+          "comic-folds-foe-1"
+        ],
+        "7-players": [
+          "comic-folds-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-28bbdf5a26.webp",
+        "figure": "foe-28bbdf5a26--figure.webp"
+      }
+    },
+    {
+      "role": "Надутое сравнение",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "comic-folds-foe-2"
+        ],
+        "4-players": [
+          "comic-folds-foe-2"
+        ],
+        "5-players": [
+          "comic-folds-foe-2"
+        ],
+        "6-players": [
+          "comic-folds-foe-2"
+        ],
+        "7-players": [
+          "comic-folds-foe-2"
+        ]
+      },
+      "sha256": "e7752baa6a543ee83fc86bdf8f4335729a585febefcdaea14bee48081085f659",
+      "cell": 5,
+      "rect": {
+        "left": 78,
+        "top": 367,
+        "width": 212,
+        "height": 345
+      },
+      "sheet": "paper-sea",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Надутое сравнение",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "comic-folds-foe-3"
+        ],
+        "5-players": [
+          "comic-folds-foe-3"
+        ],
+        "6-players": [
+          "comic-folds-foe-3"
+        ],
+        "7-players": [
+          "comic-folds-foe-3"
+        ]
+      },
+      "sha256": "2117e887fc7cc2c0d8ee5484f0ac197c52564e721c404e1663f7cc2740961e29",
+      "cell": 6,
+      "rect": {
+        "left": 378,
+        "top": 416,
+        "width": 319,
+        "height": 295
+      },
+      "sheet": "paper-sea",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Надутое сравнение",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "comic-folds-foe-4"
+        ],
+        "7-players": [
+          "comic-folds-foe-4"
+        ]
+      },
+      "sha256": "0c0b0ccc89dac04ee8bef26953a0be8d4784c253fe47941c135bac46d5e04360",
+      "cell": 7,
+      "rect": {
+        "left": 740,
+        "top": 437,
+        "width": 327,
+        "height": 271
+      },
+      "sheet": "paper-sea",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Надутое сравнение",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "comic-folds-foe-5"
+        ]
+      },
+      "sha256": "bb66275bbd64b3df90d2848bd079837d6451945af187b8519483c91abbc55983",
+      "cell": 8,
+      "rect": {
+        "left": 1096,
+        "top": 379,
+        "width": 338,
+        "height": 331
+      },
+      "sheet": "paper-sea",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Упрямая скобка",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "final-folds-foe-1"
+        ],
+        "4-players": [
+          "final-folds-foe-1"
+        ],
+        "5-players": [
+          "final-folds-foe-1"
+        ],
+        "6-players": [
+          "final-folds-foe-1"
+        ],
+        "7-players": [
+          "final-folds-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-562e7e04f1.webp",
+        "figure": "foe-562e7e04f1--figure.webp"
+      }
+    },
+    {
+      "role": "Упрямая скобка",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "final-folds-foe-2"
+        ],
+        "4-players": [
+          "final-folds-foe-2"
+        ],
+        "5-players": [
+          "final-folds-foe-2"
+        ],
+        "6-players": [
+          "final-folds-foe-2"
+        ],
+        "7-players": [
+          "final-folds-foe-2"
+        ]
+      },
+      "sha256": "1f6cd92aa74dddc3572d26055400376e3db055bef95a08bc811a7eb61a9a74a3",
+      "cell": 9,
+      "rect": {
+        "left": 80,
+        "top": 728,
+        "width": 167,
+        "height": 348
+      },
+      "sheet": "paper-sea",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Упрямая скобка",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "final-folds-foe-3"
+        ],
+        "5-players": [
+          "final-folds-foe-3"
+        ],
+        "6-players": [
+          "final-folds-foe-3"
+        ],
+        "7-players": [
+          "final-folds-foe-3"
+        ]
+      },
+      "sha256": "baf9549b7a44b69fe3f7bfe30d76f1e88209b9cb1fa2902fced774c0fa73c8d5",
+      "cell": 10,
+      "rect": {
+        "left": 396,
+        "top": 750,
+        "width": 251,
+        "height": 325
+      },
+      "sheet": "paper-sea",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Упрямая скобка",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "final-folds-foe-4"
+        ],
+        "7-players": [
+          "final-folds-foe-4"
+        ]
+      },
+      "sha256": "c3f29c69d009ba08e814747be63fb11dc7457cde8ac011bada17a006555dc408",
+      "cell": 11,
+      "rect": {
+        "left": 752,
+        "top": 792,
+        "width": 282,
+        "height": 278
+      },
+      "sheet": "paper-sea",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Упрямая скобка",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "final-folds-foe-5"
+        ]
+      },
+      "sha256": "0e86826a8a8a9a6e24d61a42f6a8f4b98bb720c06f7f92f8b36bd33b2fb55008",
+      "cell": 12,
+      "rect": {
+        "left": 1150,
+        "top": 726,
+        "width": 234,
+        "height": 349
+      },
+      "sheet": "paper-sea",
+      "file": "actor-15.webp"
+    }
+  ]
+}

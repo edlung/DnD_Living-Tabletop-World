@@ -10,7 +10,7 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { labelsOf } from '../combat/labels.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 import { useScrollEdges } from '../visual/scroll-edges.ts';
 import { fightHint, sceneHint, type HintLine, type HintPage, type HintWay } from './turn-hint.ts';
@@ -232,6 +232,7 @@ function HintBody({
                       if (way) onWay(way);
                     }}
                   >
+                    <PlayerActionGlyph name="help" />
                     {t(WAY_WORDS[line.way])}
                   </button>
                 )}
@@ -246,6 +247,7 @@ function HintBody({
         </span>
         <div className="action-row">
           <button type="button" className="primary-button" onClick={onClose}>
+            <PlayerActionGlyph name="confirm" />
             {t('Got it')}
           </button>
         </div>

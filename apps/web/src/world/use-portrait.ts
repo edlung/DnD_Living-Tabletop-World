@@ -15,6 +15,12 @@ export function usePortrait(
   entityId: string,
   purpose: 'image' | 'figure' = 'image',
 ): PlayerAssetView | null {
+  const { resource } = usePortraitRead(api, entityId);
+  return resource.status === 'ready' ? resource.value.presentation[purpose] : null;
+}
+
+/** The book distinguishes a missing illustration from a presentation still on its way. */
+export function usePortraitRead(api: WorldApi, entityId: string) {
   const load = useCallback(
     (signal: AbortSignal) =>
       api
@@ -26,6 +32,5 @@ export function usePortrait(
         .then(withPictureTimes),
     [api, entityId],
   );
-  const { resource } = useResource(`portrait:${entityId}`, load);
-  return resource.status === 'ready' ? resource.value.presentation[purpose] : null;
+  return useResource(`portrait:${entityId}`, load);
 }

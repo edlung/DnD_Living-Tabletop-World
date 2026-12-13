@@ -1,5 +1,6 @@
 import { expect, type Page, type Request } from '@playwright/test';
 
+import type { PresenceResponse } from '../../../packages/contracts/src/session/live.ts';
 import campaigns from '../fixtures/live-campaigns.json' with { type: 'json' };
 
 /** The live session in the browser (docs/adr/0033-live-session.md). */
@@ -26,6 +27,27 @@ export const turnAnnounced = (page: Page) => page.locator('.turn-banner [aria-li
 
 export const tablePresence = (page: Page) =>
   page.getByRole('region', { name: 'At the table', exact: true });
+
+/** The real presence update seen by this screen when the other seat connects. */
+export function waitForBothSeats(page: Page, campaign: string, characterId: string) {
+  return page.waitForResponse(async (response) => {
+    if (
+      !response.ok() ||
+      new URL(response.url()).pathname !== `/api/campaigns/${campaign}/presence`
+    )
+      return false;
+    // Navigation can discard an in-flight response before it reaches the new screen.
+    const body = await response.text().catch(() => null);
+    if (body === null) return false;
+    const party = JSON.parse(body) as PresenceResponse;
+    return (
+      party.dmConnected &&
+      party.characters.some(
+        ({ character, present }) => character.entityId === characterId && present,
+      )
+    );
+  });
+}
 
 /** Counts the views a page reads from now on: a page nobody signalled reads nothing. */
 export function countWorldReads(page: Page): { count(): number } {

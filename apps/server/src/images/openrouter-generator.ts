@@ -1,3 +1,4 @@
+import { readBoundedImageResponse as readBounded } from './read-response.ts';
 import { randomUUID } from 'node:crypto';
 
 import {
@@ -130,23 +131,6 @@ class Failure extends Error {
 }
 
 /** Reads at most `limit` bytes of a body; a longer one is cancelled and refused. */
-async function readBounded(response: Response, limit: number): Promise<Uint8Array> {
-  const reader = response.body?.getReader();
-  if (!reader) return new Uint8Array();
-  const chunks: Uint8Array[] = [];
-  let size = 0;
-  for (;;) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    size += value.byteLength;
-    if (size > limit) {
-      await reader.cancel().catch(() => undefined);
-      throw new Failure('PROVIDER_ERROR', 'failed');
-    }
-    chunks.push(value);
-  }
-  return new Uint8Array(Buffer.concat(chunks));
-}
 
 const parseJson = (bytes: Uint8Array): unknown => {
   try {

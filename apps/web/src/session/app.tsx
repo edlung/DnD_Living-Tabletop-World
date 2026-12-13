@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { campaignAppearance, CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import type { SessionResponse } from '@ltw/contracts';
 import { LanguageProvider, StatusPanel, useLanguage, useT, type Language } from '@ltw/ui';
@@ -21,6 +22,7 @@ import type { StandIn } from '../combat/stand-in.ts';
 import { TopBar } from '../shell/top-bar.tsx';
 import { ornamentUrl } from '../visual/ui-kit.ts';
 import { RulesApiContext } from '../rules/reference-data.ts';
+import { ReadingSlotsProvider } from '../book/reading-slots.tsx';
 import { World } from '../world/world.tsx';
 import { ActingBar } from './acting-bar.tsx';
 import { SessionAccountProvider } from './account-menu.tsx';
@@ -61,6 +63,7 @@ function LeaveButton({ onLeave }: { readonly onLeave: () => void }) {
   const t = useT();
   return (
     <button onClick={onLeave}>
+      <PlayerActionGlyph name="leave" />
       {useSignInKind() === 'session' ? t('Sign out') : t('Leave session')}
     </button>
   );
@@ -96,6 +99,7 @@ function BoundaryFallback({
             window.location.reload();
           }}
         >
+          <PlayerActionGlyph name="refresh" />
           {t('Load the game again')}
         </button>
         <LeaveButton onLeave={onLeave} />
@@ -406,50 +410,61 @@ function SessionShell({
       : null;
   const appearance = campaignAppearance(identity.campaign.name);
   const playerEdition = isLighthousePlayer(identity) && own.has(effective);
+  const masterEdition = effective === 'DM' && appearance['data-campaign-theme'] === 'lighthouse';
   return (
-    <div className="session-shell" data-table-role={identity.role} {...appearance}>
+    <div
+      className="session-shell"
+      data-table-role={identity.role}
+      data-master-desk={masterEdition || undefined}
+      {...appearance}
+    >
       <a className="skip-link" href="#world-main">
         {t('Skip to world')}
       </a>
       {/* The API for the rules' pages, and for the guide's "Our table" in the top bar. */}
       <CampaignThemeContext.Provider value={appearance['data-campaign-theme']}>
         <RulesApiContext.Provider value={api}>
-          <TopBar
-            playerEdition={playerEdition}
-            campaignName={identity.campaign.name}
-            status={status}
-            perspective={perspective}
-            choices={perspectiveChoices}
-            dmView={effective === 'DM'}
-            dm={identity.role === 'DM'}
-            onPerspective={onPerspective}
-            onRefresh={() => {
-              setRevision((value) => value + 1);
-            }}
-            onLeave={onLeave}
-            sessionSlot={setSessionSlot}
-          />
-          {actingAs && <ActingBar standIn={actingAs} onStop={onStopActing} />}
-          <World
-            key={`${perspective}:${String(revision)}`}
-            api={api}
-            effectivePerspective={effective}
-            playerBook={
-              playerEdition
-                ? {
-                    campaignId: identity.campaign.campaignId,
-                    onCreated: (id) => {
-                      setNewHero(id);
-                      refreshIdentity();
-                    },
-                  }
-                : null
-            }
-            canAct={identity.role === 'PLAYER' && own.has(effective)}
-            standIn={actingAs}
-            onActAs={onActAs}
-            sessionSlot={sessionSlot}
-          />
+          <ReadingSlotsProvider>
+            <TopBar
+              playerEdition={playerEdition}
+              masterEdition={masterEdition}
+              campaignName={identity.campaign.name}
+              status={status}
+              perspective={perspective}
+              choices={perspectiveChoices}
+              dmView={effective === 'DM'}
+              dm={identity.role === 'DM'}
+              onPerspective={onPerspective}
+              onRefresh={() => {
+                setRevision((value) => value + 1);
+              }}
+              onLeave={onLeave}
+              sessionSlot={setSessionSlot}
+            />
+            {actingAs && <ActingBar standIn={actingAs} onStop={onStopActing} />}
+            <World
+              key={`${perspective}:${effective}:${String(revision)}`}
+              api={api}
+              effectivePerspective={effective}
+              masterEdition={masterEdition}
+              playerBook={
+                playerEdition
+                  ? {
+                      campaignId: identity.campaign.campaignId,
+                      campaignName: identity.campaign.name,
+                      onCreated: (id) => {
+                        setNewHero(id);
+                        refreshIdentity();
+                      },
+                    }
+                  : null
+              }
+              canAct={identity.role === 'PLAYER' && own.has(effective)}
+              standIn={actingAs}
+              onActAs={onActAs}
+              sessionSlot={sessionSlot}
+            />
+          </ReadingSlotsProvider>
         </RulesApiContext.Provider>
       </CampaignThemeContext.Provider>
     </div>

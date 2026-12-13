@@ -1,6 +1,7 @@
-import { cast, DEFAULT_PARTY, world } from './data.ts';
+import { printableFigures } from '../campaign-shared/printable-figures.ts';
+import { DEFAULT_PARTY, world } from './data.ts';
 import { encounters, foeEntities } from './encounters.ts';
-import { artFile, esc, img, link, p, page, save } from './render-common.ts';
+import { artFile, esc, link, p, page, save } from './render-common.ts';
 
 const coordinate = (position: { x: number; y: number }) =>
   `${String.fromCharCode(65 + position.x)}${position.y + 1}`;
@@ -76,16 +77,12 @@ export async function renderMaps() {
       `<header class="chapter-head"><span class="eyebrow">Только ведущему</span><h1>Пути, станции и смелые идеи</h1>${p('Три короткие встречи рассчитаны на троих героев. Сначала предложите мирное решение. Тактические клетки точно совпадают с пакетом кампании; нарисованные декорации не создают скрытых препятствий.')}${link('tokens.html', 'Фигуры для печати', 'button')}</header>${battleCards}<section class="section"><h2>Станции</h2><img class="map" src="maps/railway.svg" alt="Схема связей станций Янтарного леса">${p(world.order)}<div class="reading stack">${world.routes.map(([from, to, travel]) => p(`${world.locations.find((l) => l.key === from)?.name} — ${world.locations.find((l) => l.key === to)?.name}: ${travel}`)).join('')}</div></section>`,
     ),
   );
-  const tokens = [
-    ...cast.heroes.map((h) => ({ art: h.art, name: h.name })),
-    ...cast.npcs.map((n) => ({ art: n.key === 'berest' ? 'valley' : n.key, name: n.name })),
-    ...foeEntities().map((f) => ({ art: 'gardener', name: f.name })),
-  ];
+  const tokens = printableFigures('acorn-express');
   await save(
     'tokens.html',
     page(
       'Фигуры для печати',
-      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Будущих персонажей показывайте после знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token">${img(token.art, token.name)}<figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
+      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Будущих персонажей показывайте после знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token"><img class="landscape" src="${esc(token.path)}" alt="${esc(token.name)}" loading="lazy" style="object-fit:contain"><figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
     ),
   );
 }

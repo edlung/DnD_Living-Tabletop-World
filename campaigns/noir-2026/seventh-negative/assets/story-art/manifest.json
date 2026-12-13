@@ -1,0 +1,435 @@
+{
+  "title": "Седьмой негатив",
+  "sheets": {
+    "story-seventh-negative-1": {
+      "originalSha256": "0054f509cb220da437c023c9f3b88a14cb869e9270b58f5d7e8ee4730021ac26",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Седьмой негатив. Вымышленный город Гранов живёт трамвайными сменами, телефонными коммутаторами и чёрно-белым кино. Студия занимает бывшую фабрику; здесь декорация улицы дороже настоящей квартиры. Классы воина,… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Комната артели · На доске дежурных мелом выведены имена завтрашней смены седьмого павильона, и имя Льва Ратина всё… | Поручение с пустыми строками | Окошко проходной | Откуда был виден силуэт\nRow 2, from left to right: Wide view. Осмотровая при артели · Осмотровая артели помещается на первом этаже, под той же крышей, что и комната с партами. Здесь всё… | Строка, которую можно получить без допроса | Коммутатор помнит поступление | От ранней смерти к правильному вопросу\nRow 3, from left to right: Wide view. Двор реквизита · Двор реквизита накрыт широким брезентом, и дождь барабанит по нему, как по натянутой коже. Под… | Тележка, которую всё ещё можно описать | Куртка для пустого дубля | Чьи руки подписывали\nRow 4, from left to right: Wide view. Седьмой павильон · Седьмой павильон стоит пустым впервые за всю картину. Рабочие лампы под потолком погашены, горит… | Верная память, неверный вывод | Три ответа без общей репетиции | Две ответственности на одной доске\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-seventh-negative-5": {
+      "originalSha256": "b714cf9fb2f5df81e244c3c00d25090221421eff004f2140929bad754bfc93ad",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Седьмой негатив. Вымышленный город Гранов живёт трамвайными сменами, телефонными коммутаторами и чёрно-белым кино. Студия занимает бывшую фабрику; здесь декорация улицы дороже настоящей квартиры. Классы воина,… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Монтажная с матовым окном · В монтажной темнее, чем во дворе: матовое окно пропускает только серый свет, и в нём видна пыль,… | Банка прежде изображения | То, что действительно попало в кадр | Возражение, которое можно проверить\nRow 2, from left to right: Wide view. Договорная контора · Договорная контора помещается в бывшей бухгалтерии фабрики, и сюда до сих пор ходят как к кассе —… | Выписка, которой не подписывали | Вещь на цепочке | Три места работы и одно обещание\nRow 3, from left to right: Wide view. Комната артели · Вечером комната артели кажется теснее: на партах лежат стопки копий, перевязанные бечёвкой, к доске… | Приглашение с правом отказа | Репетиция возражений, а не показаний | Дверь должна открываться в обе стороны\nRow 4, from left to right: Wide view. Седьмой павильон · Седьмой павильон снова освещён, но не так, как на съёмке: горят только дежурные лампы по углам, и… | Два рассказа на одном полу | После доказательства остаются люди | Лист, под которым можно подписаться\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "passes-for-the-shift",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "ce03866b50d70cd9011bb84da594f89c16fa76c351c13e9be86bdd5324ebb5ff",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "passes-for-the-shift",
+      "page": "passes-for-the-shift-scene-1",
+      "file": "01-01.webp",
+      "sha256": "44a47803a26b4edb20627c05f76b0b35609a41477a03b815bca6f9dc9609cb58",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "passes-for-the-shift",
+      "page": "passes-for-the-shift-scene-2",
+      "file": "01-02.webp",
+      "sha256": "07411744e53217f690bf8c7f7e1ae989f7b88e4fc76b4b154c118c9c65bb6503",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "passes-for-the-shift",
+      "page": "passes-for-the-shift-scene-3",
+      "file": "01-03.webp",
+      "sha256": "978f3e8da5a8b837a426fa2113d8e1d0c64aa45e8e7c53e8e3a8b37745055221",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "before-the-take",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "6e9fce341e39d9f5581cc9443db9ce0c3f82b7907567688dac2660f09fc998bd",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "before-the-take",
+      "page": "before-the-take-scene-1",
+      "file": "02-01.webp",
+      "sha256": "c8a21a8afbc43416f81b112a739da698f01a364b2447f7af8d293b224080b866",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "before-the-take",
+      "page": "before-the-take-scene-2",
+      "file": "02-02.webp",
+      "sha256": "20233a5f878752ea01ea40e27ef663a1ae1e80eaa17469a58994290b09b70eb4",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "before-the-take",
+      "page": "before-the-take-scene-3",
+      "file": "02-03.webp",
+      "sha256": "d7c9d69597ecd5730327ae7dcf1742e4adbd4f5da6e8d52b1c2f40c99f7b7d85",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-uncredited-performer",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "7ed6f86dfba2ab591b56ed3f9aa65aadfe752ddd48bf877b6c103c8794f1314d",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-uncredited-performer",
+      "page": "the-uncredited-performer-scene-1",
+      "file": "03-01.webp",
+      "sha256": "dc1251a1bd96704a48023fa4b76a2cc91866d6d9bc8a45392ce8ae0ec299bba6",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-uncredited-performer",
+      "page": "the-uncredited-performer-scene-2",
+      "file": "03-02.webp",
+      "sha256": "eddc20f3061b477af62616dc6d4d572b4010e421cfb33b275167b9c12faad457",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-uncredited-performer",
+      "page": "the-uncredited-performer-scene-3",
+      "file": "03-03.webp",
+      "sha256": "af71895cda8ed3d4a0c1effa63eb59b21f5f1242d4346b58cda8cc1cfb38e2e4",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "separate-signatures",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "c98f0b758a9294dfbd5b3456d3bc1e725bec8476408c185d17ebfe2ed78b5739",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "separate-signatures",
+      "page": "separate-signatures-scene-1",
+      "file": "04-01.webp",
+      "sha256": "36d2f7e619ba5df72b03ccf83374da5b4d2e218ec083e569074f651e159fe5f9",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "separate-signatures",
+      "page": "separate-signatures-scene-2",
+      "file": "04-02.webp",
+      "sha256": "6c4507308d8099a2984c3d61189e9b78a0af2f0b45d5efb59cd47092f5d06990",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "separate-signatures",
+      "page": "separate-signatures-scene-3",
+      "file": "04-03.webp",
+      "sha256": "bd569b43d6dcc8bde087be713dee795fa237a6dc6d7c4287c70d00c79a73208d",
+      "sheet": "story-seventh-negative-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "the-seventh-negative",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "4eabe318d8cd3eed205f9b03adc4e8243d263416facd3440326bd9563cfb1044",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-seventh-negative",
+      "page": "the-seventh-negative-scene-1",
+      "file": "05-01.webp",
+      "sha256": "98c5bcd2be35b89992761ad2a1188f9d0df0969d8ffb759a86bc37508dee353d",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-seventh-negative",
+      "page": "the-seventh-negative-scene-2",
+      "file": "05-02.webp",
+      "sha256": "9ffb0f07825cc577b08548672cec4419239dae38e3cb57b65fab609fead7b6e9",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-seventh-negative",
+      "page": "the-seventh-negative-scene-3",
+      "file": "05-03.webp",
+      "sha256": "bed5779167ee658ef517b7ae58888c6337ae554059b03f6a8c8544da65370ada",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "the-cost-of-renewal",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "f09b01256ce1433a29356a6a1e1e339cb8f762ac0b359c9339c3aa3a9ccd240c",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-cost-of-renewal",
+      "page": "the-cost-of-renewal-scene-1",
+      "file": "06-01.webp",
+      "sha256": "c35cd75c5da860ae1b96da350bbd7523473031e481aed294e8f71c564a9c47c2",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-cost-of-renewal",
+      "page": "the-cost-of-renewal-scene-2",
+      "file": "06-02.webp",
+      "sha256": "9e520437c164f9617dd653aac93f0df017405fcb441fffe0c9b4eefa3e4e809e",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "the-cost-of-renewal",
+      "page": "the-cost-of-renewal-scene-3",
+      "file": "06-03.webp",
+      "sha256": "580dee4c148b7cefb1c738a441c0ce4c96ecfe07a22d76571712de9f58fa16ad",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "who-enters-the-set",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "62a073540a8f7b331be3415194427c99fb340214ca91f3cb4b049eca158bf019",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-enters-the-set",
+      "page": "who-enters-the-set-scene-1",
+      "file": "07-01.webp",
+      "sha256": "b37cd544c78b5897048b28b38f176819f42fa6d25b89dc3b0f66c389f2e83fc3",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-enters-the-set",
+      "page": "who-enters-the-set-scene-2",
+      "file": "07-02.webp",
+      "sha256": "afa55dcafad92f465679dc1612b3d7eab52511b7e69029f36687a0bdc9807654",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-enters-the-set",
+      "page": "who-enters-the-set-scene-3",
+      "file": "07-03.webp",
+      "sha256": "9285e83dd05739843a3d7cbe0b048b336699169fe76661211b92f9b5b40a27b7",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "light-after-stop",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "e0acacf730651d96597cea2f9ec726e95d14f76d998ef70a7ddfb70d8b4f52b6",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "light-after-stop",
+      "page": "light-after-stop-scene-1",
+      "file": "08-01.webp",
+      "sha256": "c551c50ab90938b3e09d585801682d34f87a6f69a3625f4b22c9451f9dfc3596",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "light-after-stop",
+      "page": "light-after-stop-scene-2",
+      "file": "08-02.webp",
+      "sha256": "137c4d3b9d2903b21fb9e0001735ed3a845148ba2678b71159e4e58200f5e72f",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "light-after-stop",
+      "page": "light-after-stop-scene-3",
+      "file": "08-03.webp",
+      "sha256": "769c8f3dd2f15391a3f887188d0312aa4a6d407cd18bb0e3de6a192ad491ec08",
+      "sheet": "story-seventh-negative-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

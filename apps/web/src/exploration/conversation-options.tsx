@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { EntityRef, KnowledgeListResponse } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useState } from 'react';
@@ -67,6 +68,7 @@ export function ConversationOptions({
             });
           }}
         >
+          <PlayerActionGlyph name="ask" />
           {t('Ask selected subject')}
         </button>
         <button
@@ -78,6 +80,7 @@ export function ConversationOptions({
             });
           }}
         >
+          <PlayerActionGlyph name="thought" />
           {t('Read intentions')}
         </button>
       </div>
@@ -87,6 +90,7 @@ export function ConversationOptions({
         }}
         aria-expanded={showEvidence}
       >
+        <PlayerActionGlyph name="evidence" />
         {t('Show evidence')}
       </button>
       {showEvidence && (
@@ -151,6 +155,7 @@ function EvidencePicker({
         <p>{t('No evidence is known in this perspective.')}</p>
       )}
       <button disabled={locked || !evidence} onClick={onSubmit}>
+        <PlayerActionGlyph name="evidence" />
         {t('Show selected evidence')}
       </button>
     </div>

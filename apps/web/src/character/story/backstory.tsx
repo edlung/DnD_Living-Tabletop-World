@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import { BACKSTORY_CHARS, type BackstoryResponse } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
@@ -95,6 +96,7 @@ export function Backstory({
             {t('The backstory could not be read.')}
           </p>
           <button type="button" onClick={retry}>
+            <PlayerActionGlyph name="refresh" />
             {t('Try again')}
           </button>
         </div>
@@ -140,6 +142,7 @@ export function Backstory({
               className="primary-button"
               aria-disabled={state === 'busy' || !changed}
             >
+              <PlayerActionGlyph name="confirm" />
               {t('Save the backstory')}
             </button>
             <p role="status" className="story-status">

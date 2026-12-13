@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir, writeFile } from 'node:fs/promises';
+import { withBookTableLinks } from '../campaign-shared/book-table-links.ts';
 import { COLLECTION_ROOT, SLUGS, loadSource } from './source.ts';
 import { buildPackage } from './package.ts';
 import { renderCatalog, renderDm, renderPlayers, standalone } from './render-pages.ts';
@@ -14,6 +15,9 @@ const css = await readFile(new URL('./book.css', import.meta.url), 'utf8');
 const sha = (value: string) => createHash('sha256').update(value).digest('hex');
 let checked = 0;
 async function exact(file: string, expected: string) {
+  const [slug, leaf] = file.split('/');
+  if (slug && leaf && leaf.endsWith('.html'))
+    expected = withBookTableLinks(new URL(slug + '/', COLLECTION_ROOT), leaf, expected);
   assert((await readFile(new URL(file, COLLECTION_ROOT), 'utf8')) === expected, `Stale ${file}`);
   checked++;
 }

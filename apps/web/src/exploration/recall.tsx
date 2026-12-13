@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { MemoryRecallResponse } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useState } from 'react';
@@ -39,7 +40,10 @@ export function Recall({ api, entityId }: { readonly api: WorldApi; readonly ent
             setText(event.target.value);
           }}
         />
-        <button type="submit">{t('Search memories')}</button>
+        <button type="submit">
+          <PlayerActionGlyph name="recall" />
+          {t('Search memories')}
+        </button>
       </form>
       {resource.status !== 'ready' ? (
         <StatusPanel

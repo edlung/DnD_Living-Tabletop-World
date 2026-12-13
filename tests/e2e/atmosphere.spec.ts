@@ -14,13 +14,8 @@ import {
 } from './support/sign-in.ts';
 
 /**
- * The table's sound in the browser (docs/adr/0059-atmosphere.md §1, §6; Stage 690a): a paired TV
- * plays what the DM chooses — by the scene (the market square at ten in the morning: a town's
- * crowd; then, under rain, the rain), one soundscape, or none — once someone pressed its one
- * "Sound on"; its corner turns its own sound off and on. Online, a player's screen plays it too,
- * and the player's settings turn it off there alone. What plays is read from the screen's sound
- * element (`data-ambience`, `data-sound`): audio is checked by its graph in the unit tests, never
- * by ear.
+ * The table’s television plays ambience and music chosen by the DM. Players’ phones stay quiet.
+ * Music and ambience controls use the real invitation-mode servers.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -43,7 +38,7 @@ async function choose(dm: Page, label: string): Promise<void> {
     .selectOption({ label });
 }
 
-test('the table hears what the DM chooses, on the TV and online on every screen', async ({
+test('the table hears what the DM chooses, on the television while players’ phones stay quiet', async ({
   browser,
 }) => {
   test.setTimeout(150_000);
@@ -103,30 +98,8 @@ test('the table hears what the DM chooses, on the TV and online on every screen'
   await tv.getByRole('button', { name: 'Turn the sound on', exact: true }).click();
   await expect(sound(tv)).toHaveAttribute('data-ambience', 'night');
 
-  // Online, the player's screen plays the table's sound too.
-  const online = await dm.evaluate(
-    (path) =>
-      fetch(path, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ mode: 'online' }),
-      }).then((response) => response.status),
-    `/api/campaigns/${CAMPAIGN}/lobby?perspective=DM`,
-  );
-  expect(online).toBe(204);
-  await expect(sound(player)).toHaveAttribute('data-ambience', 'night');
-  await expect(soundOn(player)).toBeVisible();
-  await expectAccessible(player, 'a player’s screen waiting for a press to play');
-  await soundOn(player).click();
-  await expect(sound(player)).toHaveAttribute('data-sound', 'on');
-
-  // The player turns the table's sound off on their own screen: the TV plays on.
-  await openSheet(player, 'Dice');
-  const dice = player.locator('#sheet-dice');
-  await dice.getByText('This screen: sound, motion, text size', { exact: true }).click();
-  await dice.getByLabel('The table’s sound: ambience and music', { exact: true }).uncheck();
-  await expect(sound(player)).toHaveAttribute('data-ambience', 'none');
-  await expect(dice.getByLabel('Volume of the table’s sound', { exact: true })).toBeDisabled();
+  await expect(sound(player)).toHaveCount(0);
+  await expect(soundOn(player)).toHaveCount(0);
   await expect(sound(tv)).toHaveAttribute('data-ambience', 'night');
 });
 
@@ -200,21 +173,10 @@ test('the DM’s music plays on the TV from the moment the DM plays it', async (
   await expect(music).toHaveAttribute('data-music', 'paused');
   await panel.getByRole('button', { name: 'Resume', exact: true }).click();
   await expect(music).toHaveAttribute('data-music', 'playing');
-  // Online, it plays on the DM's own screen too.
-  const online = await dm.evaluate(
-    (path) =>
-      fetch(path, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ mode: 'online' }),
-      }).then((response) => response.status),
-    `/api/campaigns/${campaign}/lobby?perspective=DM`,
-  );
-  expect(online).toBe(204);
-  await expect(dm.locator('.table-music')).toHaveAttribute('data-music', 'playing');
+  await expect(dm.locator('.table-music')).toHaveCount(0);
   await panel.getByRole('button', { name: 'Stop', exact: true }).click();
   await expect(music).toHaveAttribute('data-music', 'none');
-  await expect(dm.locator('.table-music')).toHaveAttribute('data-music', 'none');
+  await expect(dm.locator('.table-music')).toHaveCount(0);
 
   // Deleting asks first; kept, it stays; deleted, it goes.
   await tracks.getByRole('button', { name: 'Delete: Tavern song', exact: true }).click();

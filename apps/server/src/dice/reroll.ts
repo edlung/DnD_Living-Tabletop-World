@@ -124,6 +124,7 @@ export function registerRerollRoute(
       rollId: randomUUID(),
       campaignId: roll.campaignId,
       rollerId,
+      ...(perspective.kind === 'CHARACTER' ? { playerActorId: context.actor.actorId } : {}),
       subject: roll.subject,
       groups: [group],
       hidden: roll.hidden,

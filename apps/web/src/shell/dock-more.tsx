@@ -1,12 +1,13 @@
 import { useT } from '@ltw/ui';
 import { useEffect, useRef, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 
 import { Glyph } from '../visual/glyph.tsx';
 import { DOCK_MORE_ID } from './use-shell.ts';
 
 /**
  * More (docs/adr/0043-dm-screen.md §3): the dock's items that do not fit its screen, in a list
- * that rises over the dock. Choosing one closes the list and leaves focus on More, so a sheet or
+ * above the dock or on the open book's actions page. Choosing one closes the list and leaves focus on More, so a sheet or
  * dialog it opens gives focus back there. More looks chosen while one of its sheets is open and
  * carries the marker of anything waiting under it.
  */
@@ -17,6 +18,7 @@ export function DockMore({
   waiting,
   label,
   compact,
+  page,
   children,
 }: {
   /** The list is open: the dock keeps it, so measuring the dock again keeps it open. */
@@ -28,12 +30,15 @@ export function DockMore({
   readonly waiting: string;
   readonly label?: string;
   readonly compact?: string;
+  /** A book can show these same actions on its page, below the bookmarks. */
+  readonly page?: HTMLElement | null;
   /** The items, each given `pick` to call before it acts. */
   readonly children: (pick: () => void) => ReactNode;
 }) {
   const t = useT();
   const box = useRef<HTMLDivElement>(null);
   const button = useRef<HTMLButtonElement>(null);
+  const list = useRef<HTMLUListElement>(null);
   const pick = () => {
     button.current?.focus({ preventScroll: true });
     onOpen(false);
@@ -44,7 +49,13 @@ export function DockMore({
   useEffect(() => {
     if (!open) return;
     const away = (event: PointerEvent) => {
-      if (event.target instanceof Node && box.current?.contains(event.target)) return;
+      if (
+        !(event.target instanceof Node) ||
+        box.current?.contains(event.target) ||
+        list.current?.contains(event.target) ||
+        page?.parentElement?.contains(event.target)
+      )
+        return;
       onOpen(false);
     };
     const escape = (event: KeyboardEvent) => {
@@ -59,7 +70,24 @@ export function DockMore({
       document.removeEventListener('pointerdown', away);
       document.removeEventListener('keydown', escape, true);
     };
-  }, [open, onOpen]);
+  }, [open, onOpen, page]);
+  useEffect(() => {
+    if (page && open) {
+      page.scrollTop = 0;
+      list.current?.querySelector('button')?.focus({ preventScroll: true });
+    }
+  }, [page, open]);
+  const items = (
+    <ul
+      ref={list}
+      id={`${DOCK_MORE_ID}-list`}
+      className="dock-more-list"
+      aria-label={label ?? t('More tools')}
+      hidden={!open}
+    >
+      {children(pick)}
+    </ul>
+  );
   return (
     <div ref={box} className="dock-more">
       <button
@@ -68,6 +96,7 @@ export function DockMore({
         type="button"
         className={`dock-button${current ? ' is-current' : ''}${waiting ? ' has-waiting' : ''}`}
         aria-label={label ?? t('More tools')}
+        title={label}
         aria-expanded={open}
         aria-controls={`${DOCK_MORE_ID}-list`}
         aria-describedby={waiting ? `${DOCK_MORE_ID}-waiting` : undefined}
@@ -89,14 +118,7 @@ export function DockMore({
           {waiting}
         </span>
       )}
-      <ul
-        id={`${DOCK_MORE_ID}-list`}
-        className="dock-more-list"
-        aria-label={label ?? t('More tools')}
-        hidden={!open}
-      >
-        {children(pick)}
-      </ul>
+      {page && open ? createPortal(items, page) : items}
     </div>
   );
 }

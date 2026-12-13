@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { ChatChannel, ChatMessageView, ChatVoice, EntityRef, RollEntry } from '@ltw/contracts';
 import { CHAT_TEXT_MAX } from '@ltw/contracts';
 import { StatusPanel, useLanguage, useT, type Translate } from '@ltw/ui';
@@ -268,6 +269,7 @@ export function ChatSheet({
             </p>
           )}
           <button type="submit" className="primary-button" disabled={busy}>
+            <PlayerActionGlyph name="give" />
             {t('Send')}
           </button>
         </form>

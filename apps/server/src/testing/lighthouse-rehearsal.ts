@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto';
+import { randomBytes, randomUUID } from 'node:crypto';
 import type { FastifyInstance } from 'fastify';
 import type {
   CreatedTableLinkResponse,
@@ -6,18 +6,19 @@ import type {
   SessionResponse,
 } from '@ltw/contracts';
 
-import campaigns from '../../../../tests/e2e/fixtures/sign-in-campaigns.json' with { type: 'json' };
+import type { AccountStore } from '../accounts/account-store.ts';
+import { newAccountRecord } from '../accounts/accounts.ts';
 import type { CredentialStore } from '../auth/credential-store.ts';
 import { HOUR_MS } from '../auth/sign-in.ts';
 import { hashToken, newToken } from '../auth/tokens.ts';
-import { dmInvitationToken, SIGN_IN_ORIGIN } from './ui-sign-in-links.ts';
+import { SIGN_IN_ORIGIN } from './ui-sign-in-links.ts';
 
 /** Prepare an isolated library copy using normal sign-in, library activation and table links.
- * The operator's two entry links go only to the local process that launched the rehearsal. */
+ * The generated DM login and invitations go only to the local launcher. */
 export async function prepareLighthouse(
   app: FastifyInstance,
   credentials: CredentialStore,
-  seed: string,
+  accounts: AccountStore,
 ) {
   const jar = new Map<string, string>();
   async function call(method: 'GET' | 'POST', url: string, payload?: Record<string, unknown>) {
@@ -32,14 +33,14 @@ export async function prepareLighthouse(
     for (const { name, value } of response.cookies) jar.set(name, value);
     return response;
   }
-  await call('POST', '/auth/redeem', {
-    token: dmInvitationToken(seed, campaigns.bookLibrary, 0),
-    newAccount: {
-      login: 'lighthouse-keeper',
-      password: newToken(),
-      displayName: 'Хранитель маяка',
-    },
-  });
+  const dmLogin = 'mayak-dm';
+  const dmPassword = randomBytes(12).toString('base64url');
+  const keeper = await newAccountRecord(
+    { login: dmLogin, password: dmPassword, displayName: 'Мастер Маяка' },
+    Date.now(),
+  );
+  if (!(await accounts.createAccount(keeper))) throw new Error('Rehearsal DM login is taken');
+  await call('POST', '/auth/sign-in', { login: dmLogin, password: dmPassword });
   const pick = { libraryId: 'lighthouse', variantId: 'original-party', requestId: randomUUID() };
   let created = await call('POST', '/account/library-campaigns', pick);
   while (created.statusCode === 202)
@@ -69,5 +70,5 @@ export async function prepareLighthouse(
     createdAt: new Date(now).toISOString(),
     expiresAt: new Date(now + 24 * HOUR_MS).toISOString(),
   });
-  return { player: table.link, dm: SIGN_IN_ORIGIN + '/join#' + dm };
+  return { player: table.link, dm: SIGN_IN_ORIGIN + '/join#' + dm, dmLogin, dmPassword };
 }

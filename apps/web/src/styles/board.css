@@ -461,6 +461,10 @@
   min-width: 34px;
   border-radius: var(--radius-pill);
 }
+.board-play-tools,
+.board-camera-tools {
+  display: contents;
+}
 .board-controls .icon-button[aria-pressed='true'] {
   border-color: var(--teal);
   background: var(--teal-fill);

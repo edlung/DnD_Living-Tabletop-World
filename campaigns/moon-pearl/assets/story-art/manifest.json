@@ -1,0 +1,649 @@
+{
+  "title": "Тайна Лунной Жемчужины",
+  "sheets": {
+    "story-moon-pearl-1": {
+      "originalSha256": "a3452a16801432abfe1509ccdbe00de38ef9308f3ea99c3882fb14b131fdf587",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Тайна Лунной Жемчужины. Оригинальный подводный город с сухими воздушными галереями, ремеслом, музыкальным архивом и морскими соседями. Aesthetic: luminous warm children’s adventure illustrated in gouache, rich blue-green skies, small intricate crafted details. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Музей Первого Голоса · Над белой лестницей Музея Первого Голоса проплывает скат величиной с парус, и по ступеням скользит… | Три гостя и слишком длинная гирлянда | Красивое не значит подлинное | Подпись под закрытым футляром\nRow 2, from left to right: Wide view. Причал Трёх Приливов · Причал Трёх Приливов прячется под стеклянной аркой, и вода в канале под ней спокойная, зелёная, с… | Лодка и календарь воды | Тот, кого никто не видел | Речь без оратора\nRow 3, from left to right: Wide view. Рынок Отлива · Рынок Отлива шумит, как прибой. Навесы из старых парусов хлопают над головой, в стеклянных фонарях… | Почта обходит лужу | След, который можно взвесить | Дверь, в которую можно постучать\nRow 4, from left to right: Wide view. Сад Слушающих Кораллов · Сад Слушающих Кораллов похож на оранжерею, только вместо неба у неё — море. За огромным рифовым… | Левый стук в правой чаше | Кашель, который повторился слишком точно | Большая вода в рифовом окне\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-moon-pearl-5": {
+      "originalSha256": "7a8b6e0c118c61a34e06cb8769db5d6f26b3c0a829f4149879d76f7f4ef8fcf4",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Тайна Лунной Жемчужины. Оригинальный подводный город с сухими воздушными галереями, ремеслом, музыкальным архивом и морскими соседями. Aesthetic: luminous warm children’s adventure illustrated in gouache, rich blue-green skies, small intricate crafted details. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Театр Восьми Занавесов · Театр Восьми Занавесов видно издалека: над входом висят восемь лент — красная, оранжевая, жёлтая,… | Где сидит невидимый зритель | У записи тоже есть прошлое | Проверка, которую сможет повторить другой\nRow 2, from left to right: Wide view. Стеклянный Двор · Стеклянный Двор — самая светлая мастерская Перламутра. На стенах бегают цветные круги от линз, и,… | Мастерская холодных чудес | Три луча, семь волн | Бумажные сторожа\nRow 3, from left to right: Wide view. Архив Неспешных Дел · Архив Неспешных Дел встречает тишиной, в которой слышно, как шуршит бумага. Полки поднимаются до… | Архив для тех, кто не любит архивы | Можно просить конкретное | Кто держал рожок\nRow 4, from left to right: Wide view. Первая Мастерская · Укреплённая лестница спускается всё ниже, ниже новых фонарей, туда, где свет становится зеленоватым… | Ниже современного города | Мозаика многих рук | Ложный след и пустая каюта\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-moon-pearl-9": {
+      "originalSha256": "35e466b3d392341d62ee582245ee3841a3f1ea28c1ad359045fed1c25736d14b",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Тайна Лунной Жемчужины. Оригинальный подводный город с сухими воздушными галереями, ремеслом, музыкальным архивом и морскими соседями. Aesthetic: luminous warm children’s adventure illustrated in gouache, rich blue-green skies, small intricate crafted details. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Причал Трёх Приливов · Утро дня торгов. Лодка Слушай море стоит у рыбного пирса рынка: Нора привела её сюда ночью, отсюда… | Пустая подкладка | Три пути к причалу | Решётка Южного шлюза\nRow 2, from left to right: Wide view. Галерея Большой Волны · Галерея Большой Волны полна людей: все, кто идёт на торги, идут здесь, потому что другие дороги… | Один путь к раковине | Три моря в одном окне | Обход и план трёх ролей\nRow 3, from left to right: Wide view. Зал Наутилуса · Стены Наутилуса закручиваются вверх огромной светлой спиралью, и по ней ярус за ярусом тянутся ложи… | Зал под раковиной | Раз, два, три | Голос города\nRow 4, from left to right: Wide view. Причал Трёх Приливов · Утро после большой воды. Галереи открыты все до одной, приливные тумбы показывают спокойные часы, и… | Новое место | Одна настоящая строка | Имя волны\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "silent-pearl",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "d397bcb19616df1453d6d69493a78f91e840e06bab487962618f5adc087941a8",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "silent-pearl",
+      "page": "silent-pearl-scene-1",
+      "file": "01-01.webp",
+      "sha256": "f6e72cb7bb32b52f2a2a329c05c15b2d28dc865b59426cbc692d8d38b5cd44cc",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "silent-pearl",
+      "page": "silent-pearl-scene-2",
+      "file": "01-02.webp",
+      "sha256": "5fcbdc1cf0e89bae57c6caf7dfbb27b6ff8bb75e76ab93181ec68d4ffabb2dc5",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "silent-pearl",
+      "page": "silent-pearl-scene-3",
+      "file": "01-03.webp",
+      "sha256": "9d2a807769d11398b23eb6d8c7e2e081ad9af2dc72f39ecf4f770a6e86957e1c",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "voice-behind-curtains",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "0ecdb2e9e666e2aa00e9b4adba4842ec155b1eeaf22a02afaac5cfb4b7466eda",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "voice-behind-curtains",
+      "page": "voice-behind-curtains-scene-1",
+      "file": "02-01.webp",
+      "sha256": "3677320194b87cf54e58c1c6291865f67650780b4714bfdf042b012127f83e73",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "voice-behind-curtains",
+      "page": "voice-behind-curtains-scene-2",
+      "file": "02-02.webp",
+      "sha256": "fa5e52dec2858b8aa9ec3ae68180fde60a0459a9569342e9873c31b4aa26d877",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "voice-behind-curtains",
+      "page": "voice-behind-curtains-scene-3",
+      "file": "02-03.webp",
+      "sha256": "58b5bfcbc8b1f092c1746f341ef79ffd802f3d7e5a2827eeed92774d210908e2",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "blue-crate",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "577cdc9d3565cbeae9c85e0129836cd68171203005f62f7b002c94706e2a5f0c",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "blue-crate",
+      "page": "blue-crate-scene-1",
+      "file": "03-01.webp",
+      "sha256": "edc20b8ff9ce985771f8108d11b36d74b0b0f9983980926d996e9527a33c9003",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "blue-crate",
+      "page": "blue-crate-scene-2",
+      "file": "03-02.webp",
+      "sha256": "b661e11aa4e8a7e605c0c7de3f6deffb9fec9a023353a791f26d60653a8209bb",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "blue-crate",
+      "page": "blue-crate-scene-3",
+      "file": "03-03.webp",
+      "sha256": "7246d4a5608f3573583c0ac3a264d52fe53918696bebc00793818a0225f7b17e",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "listening-garden",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "eb93c6f3a6e03d11bf92d492f4c8ad1ca066400ef9b9dc1a999eb317089b2fcc",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "listening-garden",
+      "page": "listening-garden-scene-1",
+      "file": "04-01.webp",
+      "sha256": "02c7718617c9c8a6ae4969140ff477517d2f764d7d82e292d86c65a25818cf87",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "listening-garden",
+      "page": "listening-garden-scene-2",
+      "file": "04-02.webp",
+      "sha256": "0bfe26dd2160a3a1e63e79510ae6802c1026ae31560067a559265fec79a9b854",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "listening-garden",
+      "page": "listening-garden-scene-3",
+      "file": "04-03.webp",
+      "sha256": "cb2ff06fe6c260f3f8be0d00fc55733a70bfe5b7dce6d077bdfc88d79077994d",
+      "sheet": "story-moon-pearl-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "eight-curtains",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "38f3826f5dedd5a8448321989720c0c860c80dae7060ea4c2a96c6d8a2b9afdf",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "eight-curtains",
+      "page": "eight-curtains-scene-1",
+      "file": "05-01.webp",
+      "sha256": "c67f5cae27a2492b0528b49b9979a7e9207c9f403a7b5e72b30ad1f2c3488a34",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "eight-curtains",
+      "page": "eight-curtains-scene-2",
+      "file": "05-02.webp",
+      "sha256": "65da6ec64fe8b12dfae60f9daa77efc39f8bed8943739cea3bd4eeeab8fb3b1c",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "eight-curtains",
+      "page": "eight-curtains-scene-3",
+      "file": "05-03.webp",
+      "sha256": "ed2f49aa5a0161f62e3dcaac13adb64b6afcbfd5550d837f764cd6d77fbda0bb",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "honest-copy",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "16d04e202d877c1a0d9e0155bf444b19ce2bb7db25eff95dafaa3abb68a60472",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "honest-copy",
+      "page": "honest-copy-scene-1",
+      "file": "06-01.webp",
+      "sha256": "e0896a18c03887398193a54b56a5f5991c85e38494cbf22be82adf48d7891506",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "honest-copy",
+      "page": "honest-copy-scene-2",
+      "file": "06-02.webp",
+      "sha256": "f726d0b6fd448c55aecad3f8c07dc9c9db4717f0a44ba8f7eb2e5d33f2b59d97",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "honest-copy",
+      "page": "honest-copy-scene-3",
+      "file": "06-03.webp",
+      "sha256": "f9a72c3522267d86d6c6d07d3506aed4b15a1823ddc7fadca62b47a7d76cd956",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "names-in-margin",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "7dc189b669d935aea43be1ed6e9f2ef03b26ef01f02b886fa4e3633f7e49bbae",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "names-in-margin",
+      "page": "names-in-margin-scene-1",
+      "file": "07-01.webp",
+      "sha256": "b8938227e98db551c20cc4bea6c33e9d8c42363d8daaa38bffb2b22d5e1d4991",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "names-in-margin",
+      "page": "names-in-margin-scene-2",
+      "file": "07-02.webp",
+      "sha256": "28b6ce93e79f6e57c12af32cf117e55e65439d9a6d95ff2b0c1031ee8b8e9bf9",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "names-in-margin",
+      "page": "names-in-margin-scene-3",
+      "file": "07-03.webp",
+      "sha256": "6257c31b4ac5fe55e5dedccde781ee6cb5124975a394ecaf64fc36b113761d73",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-workshop",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "486f188ac2cd273cd200d8d79bd81f402a90a125b1e28b6cdef91c344f4c0b5a",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-workshop",
+      "page": "first-workshop-scene-1",
+      "file": "08-01.webp",
+      "sha256": "658d27589815e6893aa5f7d25a8436d2398d0ae74d7ed0e751ab250894844dc5",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-workshop",
+      "page": "first-workshop-scene-2",
+      "file": "08-02.webp",
+      "sha256": "3dead86356ad2c9d02dd5f7eba3916fca2d8ee534f50bcd4c086311dc90d5928",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-workshop",
+      "page": "first-workshop-scene-3",
+      "file": "08-03.webp",
+      "sha256": "8fa834187c64f8e7e0ef91b7e73ca4612944431cf26ce94d832edf5f125ee25b",
+      "sheet": "story-moon-pearl-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "nautilus-operation",
+      "page": null,
+      "file": "09-00.webp",
+      "sha256": "9e82cd13048d06204eba00fdfe832ab716f394e1c6c5dd838e98bc94ee6ab3df",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "nautilus-operation",
+      "page": "nautilus-operation-scene-1",
+      "file": "09-01.webp",
+      "sha256": "8f1fc2ebe50eb4239edd966235a87298673c8ffa65b510832c131e68d9194654",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "nautilus-operation",
+      "page": "nautilus-operation-scene-2",
+      "file": "09-02.webp",
+      "sha256": "c0e9915842fe5e0059715508af5e2651df1f224ae2ee93b4b0dfa876beb77675",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "nautilus-operation",
+      "page": "nautilus-operation-scene-3",
+      "file": "09-03.webp",
+      "sha256": "38fb91cce7ed835bc2bc850a731b6434be76c2d314119a684e916ee1c9c18f74",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "great-wave",
+      "page": null,
+      "file": "10-00.webp",
+      "sha256": "61a393e614f57d3666da64187ee909f5776770cda4b4761f00e613b5131d4e91",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "great-wave",
+      "page": "great-wave-scene-1",
+      "file": "10-01.webp",
+      "sha256": "294fba9023467fcaa8a9eac4faba0dd242200ef8543742a0c79ba2eef3e5ebfd",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "great-wave",
+      "page": "great-wave-scene-2",
+      "file": "10-02.webp",
+      "sha256": "cfa2380ec4a719f46dede5f8777d04e68e15ef3d4cf33b0bd979119f1c190926",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "great-wave",
+      "page": "great-wave-scene-3",
+      "file": "10-03.webp",
+      "sha256": "42f7c55accf25d8bd30f7100398320ee2e86adda7174c975c5aa54e5d6cb8ffb",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "common-voice",
+      "page": null,
+      "file": "11-00.webp",
+      "sha256": "402031db7e7e3729156ffa63155415755a602c835a4753bfbdd6d2ae5137a90d",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "common-voice",
+      "page": "common-voice-scene-1",
+      "file": "11-01.webp",
+      "sha256": "71d0d27f5492218c7e7e4591b63ae4203ffaea8399c3bac0bafe6c893da7c009",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "common-voice",
+      "page": "common-voice-scene-2",
+      "file": "11-02.webp",
+      "sha256": "f852ead63e76a3e3f567e2ad6556f8a6d305d97910720e5bffa1cd82d0a7e7eb",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "common-voice",
+      "page": "common-voice-scene-3",
+      "file": "11-03.webp",
+      "sha256": "e995117a6d4a2aa2efdce13e7bcda2768fb4104e001d4bf88564c7280ce48c95",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "after-the-song",
+      "page": null,
+      "file": "12-00.webp",
+      "sha256": "e3b535ec49dfd218490a01f50776c9c98da7080beec97c709062b85cf31e2ba8",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-song",
+      "page": "after-the-song-scene-1",
+      "file": "12-01.webp",
+      "sha256": "5bfa1d5eb26ba8d2916614439b31b78ab3433026b0aef93d206b9d211ab41657",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-song",
+      "page": "after-the-song-scene-2",
+      "file": "12-02.webp",
+      "sha256": "658e5f62e145fae46845609fa48f9cdd7b5464bc92afb75cff2fb1148cf6c8c5",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "after-the-song",
+      "page": "after-the-song-scene-3",
+      "file": "12-03.webp",
+      "sha256": "7d3e35f083aca60d70e523ca98aa53d0121667669be408d152f88029ed8885b5",
+      "sheet": "story-moon-pearl-9",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -2,7 +2,6 @@ import type { CastResponse, RollEntry } from '@ltw/contracts';
 import { describe, expect, it } from 'vitest';
 
 import {
-  AT_ONCE,
   castKey,
   clatter,
   followedCast,
@@ -47,16 +46,14 @@ describe('the screen’s moments', () => {
     );
   });
 
-  it('show the rolls new to the screen, the latest few, never a hidden one', () => {
+  it('show the rolls new to the screen, including a burst, never a hidden one', () => {
     const seen = new Set(['a', 'b']);
     const privateRoll = { ...roll('e'), private: true as const };
     expect(
       freshRolls([roll('a'), roll('b'), roll('c'), roll('d', true), privateRoll], seen),
     ).toEqual([roll('c')]);
-    const many = Array.from({ length: AT_ONCE + 2 }, (_, index) => roll(`new-${String(index)}`));
-    expect(freshRolls(many, seen).map((one) => one.rollId)).toEqual(
-      many.slice(-AT_ONCE).map((one) => one.rollId),
-    );
+    const many = Array.from({ length: 8 }, (_, index) => roll(`new-${String(index)}`));
+    expect(freshRolls(many, seen).map((one) => one.rollId)).toEqual(many.map((one) => one.rollId));
   });
   it('show the battlefield while the party fights, only where the cast follows the party', () => {
     const party = cast({ kind: 'scene', locationId: null }, 'market-square');
@@ -68,15 +65,14 @@ describe('the screen’s moments', () => {
       kind: 'battlefield',
       zoom: 1,
       focus: null,
-      playerDice3d: true,
     });
     expect(followedCast(cinema, false)).toBe(cinema);
     // A place the DM picked, or any other cast, is the DM's word: it stays.
     const picked = cast({ kind: 'scene', locationId: 'golden-stag-inn' }, 'golden-stag-inn');
-    expect(followsFight(picked)).toBe(false);
-    expect(followedCast(picked, true)).toBe(picked);
+    expect(followsFight(picked)).toBe(true);
+    expect(followedCast(picked, true).cast.kind).toBe('battlefield');
     const title = cast({ kind: 'title', title: 'Chapter One', subtitle: '' });
-    expect(followedCast(title, true)).toBe(title);
+    expect(followedCast(title, false).cast.kind).toBe('scene');
   });
 
   it('gather whom the table waits for: the same ask once, a few lines, the rest counted', () => {

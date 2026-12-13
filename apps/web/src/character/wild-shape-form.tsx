@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { CharacterDerived, ResourceView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useState } from 'react';
@@ -58,6 +59,7 @@ export function WildShapeForm({
             use('wild-shape', { option: formId });
           }}
         >
+          <PlayerActionGlyph name="replace" />
           {t(ACT_WORDS['wild-shape'])}
         </button>
         {shape.current && (
@@ -68,6 +70,7 @@ export function WildShapeForm({
               use('end-wild-shape');
             }}
           >
+            <PlayerActionGlyph name="undo" />
             {t(ACT_WORDS['end-wild-shape'])}
           </button>
         )}

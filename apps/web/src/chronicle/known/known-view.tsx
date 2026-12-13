@@ -1,8 +1,9 @@
 import { StatusPanel, useT } from '@ltw/ui';
-import { useId, useState } from 'react';
+import { useContext, useId, useState } from 'react';
 
 import type { WorldApi } from '../../api/client.ts';
-import { Glyph } from '../../visual/glyph.tsx';
+import { CampaignThemeContext } from '../../visual/campaign-themes/index.ts';
+import { Glyph, PlayerActionGlyph } from '../../visual/glyph.tsx';
 import type { GlyphName } from '../../visual/ui-kit-names.ts';
 import { BookTile, useNear } from '../keepsake/book-pictures.tsx';
 import { matching, type KnownEntry, type KnownFact } from './known-model.ts';
@@ -44,7 +45,7 @@ function Entry({
   const ids = useId();
   const [ref, near] = useNear<HTMLLIElement>(false);
   return (
-    <li ref={ref} className="known-entry">
+    <li ref={ref} className="known-entry" data-kind={entry.entity.kind}>
       {/* The picture as the party sees it now; none where the party has none. */}
       <BookTile api={api} entity={entry.entity} at={null} wanted={near} caption={null} />
       <div className="known-entry-text">
@@ -71,6 +72,7 @@ function Entry({
                   onChapter(chapter.chronicleId);
                 }}
               >
+                <PlayerActionGlyph name="chapter" />
                 {chapter.title}
               </button>
             ))}
@@ -146,6 +148,7 @@ export function KnownView({
   const t = useT();
   const ids = useId();
   const { api: party, known: read, failed, retry } = useKnown(api, shown, revision);
+  const questGlyph = useContext(CampaignThemeContext) === 'lighthouse' ? 'quest' : 'journal';
   const [typed, setTyped] = useState('');
   if (read === null) {
     if (!shown) return null;
@@ -190,6 +193,7 @@ export function KnownView({
               <>
                 {t('Part of this page could not be read.')}{' '}
                 <button type="button" onClick={retry}>
+                  <PlayerActionGlyph name="refresh" />
                   {t('Try again')}
                 </button>
               </>
@@ -266,7 +270,7 @@ export function KnownView({
         {!searching && known.quests.length > 0 && (
           <section className="known-section" aria-labelledby={`${ids}-quests`}>
             <h3 id={`${ids}-quests`}>
-              <Glyph name="journal" />
+              <Glyph name={questGlyph} />
               {t('What we set out to do')}
             </h3>
             <ul className="known-quests">

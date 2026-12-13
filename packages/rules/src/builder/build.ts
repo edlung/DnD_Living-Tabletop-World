@@ -2,6 +2,7 @@ import {
   CLASS_ORDERS,
   characterSheetSchema,
   unarmoredArmorClass,
+  type CharacterAbilityRolls,
   type CharacterChoices,
   type CharacterSheet,
   type ChoiceProblem,
@@ -126,9 +127,14 @@ function featsOf(
 }
 
 /** The Magic Initiate list a background's feat names ("Magic Initiate (Cleric)"). */
-const listNamed = (feat: string) => /\((Cleric|Druid|Wizard)\)/.exec(feat)?.[1]?.toLowerCase();
+export const backgroundSpellList = (feat: string) =>
+  (['cleric', 'druid', 'wizard'] as const).find((list) => feat.toLowerCase().includes(`(${list})`));
 
-export function buildCharacter(choices: CharacterChoices, d6: () => number): BuildResult {
+export function buildCharacter(
+  choices: CharacterChoices,
+  d6: () => number,
+  rolls?: CharacterAbilityRolls,
+): BuildResult {
   const problems: ChoiceProblem[] = [];
   const problem = (
     field: string,
@@ -145,7 +151,7 @@ export function buildCharacter(choices: CharacterChoices, d6: () => number): Bui
     return { ok: false, problems };
   }
   const scores = withIncreases(
-    baseScores(choices.abilities, d6, problems),
+    baseScores(choices.abilities, d6, problems, rolls),
     choices.increases,
     background,
     problems,
@@ -181,7 +187,7 @@ export function buildCharacter(choices: CharacterChoices, d6: () => number): Bui
   const sources: SpellcastingSource[] = casting.source ? [casting.source] : [];
   if (feats.includes('magic-initiate')) {
     const initiate = choices.magicInitiate;
-    const list = listNamed(background.feat);
+    const list = backgroundSpellList(background.feat);
     if (!initiate) problem('magicInitiate', 'Choose Magic Initiate’s spells');
     else {
       if (list !== undefined && initiate.list !== list)

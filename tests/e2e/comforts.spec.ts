@@ -10,11 +10,8 @@ import { expectDockFits, openSheet } from './support/shell.ts';
 test.afterEach(closePages);
 
 /**
- * Small comforts (docs/adr/0072-keepsakes.md §3, Stage 790): a viewer makes this screen's text
- * larger and it stays; a cheer shows on every screen for a moment and is kept nowhere; the DM's
- * break reminder offers a break, which pauses the game, and brings the table back. Chromium on a
- * laptop and WebKit on an iPad, each on a campaign of its own. These servers have no table's
- * screen: the "Break" card and a cheer on the TV are in `comforts-screens.spec.ts`.
+ * Screen-local text size, public rolls and the DM’s break reminder in a physical session. A
+ * separate journey follows the paired television during a break.
  */
 const campaignOf = () =>
   test.info().project.name === 'ipad'
@@ -23,7 +20,6 @@ const campaignOf = () =>
 
 const API = 'http://127.0.0.1:4311';
 const WAIT = { timeout: 15_000 };
-const ELOWEN = 'Elowen Starwhisper';
 const PAUSED = 'The DM paused the game. It waits until they resume.';
 const SETTINGS = 'This screen: sound, motion, text size';
 
@@ -78,52 +74,33 @@ test('a viewer makes this screen’s text larger, and it stays', async ({ browse
   await expect(size).toHaveValue('normal');
 });
 
-test('a cheer shows on every screen for a moment and is kept nowhere', async ({
+test('a player silences their dice and the DM still receives the roll with their own sound setting', async ({
   browser,
-  request,
 }) => {
-  test.setTimeout(120_000);
   const campaign = campaignOf();
-  const dm = await freshPage(browser);
   const player = await freshPage(browser);
+  const dm = await freshPage(browser);
   await enterWorld(dm, TOKENS.dm, campaign);
   await enterWorld(player, TOKENS.player, campaign);
-
-  // The player applauds: their own screen shows it at once, the DM's a moment later.
-  await openSheet(player, 'Dice');
-  const row = player.getByRole('group', { name: 'Without words', exact: true });
-  await row.getByRole('button', { name: 'Applause', exact: true }).click();
-  const mine = player.locator('.cheer-layer');
-  await expect(mine.locator('.cheer-by')).toHaveText(ELOWEN);
-  await expect(mine.locator('.cheer-said')).toHaveText(`${ELOWEN}: Applause`);
-  const theirs = dm.locator('.cheer-layer');
-  await expect(theirs.locator('.cheer-by')).toHaveText(ELOWEN, WAIT);
-  await expect(theirs.locator('.cheer-sign')).toHaveText('👏');
-  await expectAccessible(player, 'the Dice sheet with the row of cheers and a cheer shown');
-  // It was one cheer, and it goes.
-  await expect(mine.locator('.cheer')).toHaveCount(0, WAIT);
-  await expect(theirs.locator('.cheer')).toHaveCount(0, WAIT);
-
-  // The DM laughs back, from the table's talk: the player reads whose it is.
-  await openSheet(dm, 'Chat');
-  await dm
-    .locator('#sheet-chat')
-    .getByRole('group', { name: 'Without words', exact: true })
-    .getByRole('button', { name: 'Laughter', exact: true })
-    .click();
-  await expect(mine.locator('.cheer-by')).toHaveText('The DM', WAIT);
-  await expect(mine.locator('.cheer-said')).toHaveText('The DM: Laughter');
-
-  // Kept nowhere: a few seconds on, the server holds none.
-  await expect
-    .poll(
-      async () =>
-        (
-          await request.get(`${API}/campaigns/${campaign}/cheers?perspective=DM`, { headers: asDm })
-        ).text(),
-      WAIT,
-    )
-    .toBe(JSON.stringify({ perspective: 'DM', cheers: [] }));
+  for (const page of [dm, player]) {
+    await openSheet(page, 'Dice');
+    await expect(page.getByRole('group', { name: 'Without words' })).toHaveCount(0);
+    await page.locator('#sheet-dice').getByText(SETTINGS, { exact: true }).click();
+  }
+  const dice = player.locator('#sheet-dice');
+  const sound = dice.getByRole('checkbox', { name: 'Sound of the dice', exact: true });
+  await sound.uncheck();
+  await expect(sound).not.toBeChecked();
+  await expect(
+    dm.locator('#sheet-dice').getByRole('checkbox', { name: 'Sound of the dice', exact: true }),
+  ).toBeChecked();
+  await dice.getByRole('button', { name: 'Add a d20', exact: true }).click();
+  await dice.getByRole('button', { name: 'Roll', exact: true }).click();
+  await expect(dm.locator('#sheet-dice .dice-log-entry').first()).toContainText(
+    'Elowen Starwhisper',
+    WAIT,
+  );
+  await expectAccessible(player, 'the player’s physical-table Dice sheet');
 });
 
 test('the DM is reminded of a break; the break pauses the game and the table comes back', async ({

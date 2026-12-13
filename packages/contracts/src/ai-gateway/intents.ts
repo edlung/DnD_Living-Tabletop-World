@@ -185,6 +185,10 @@ export interface ChronicleTraceView extends AiTraceBase {
 
 /** `GET /campaigns/:campaignId/ai/traces/:traceId` (DM only): why the system said, ranked, or proposed this. */
 export type AiTraceView =
+  | (AiTraceBase & {
+      readonly purpose: 'hero-manuscript';
+      readonly status: 'RENDERED' | 'INVALID_OUTPUT' | 'AI_UNAVAILABLE';
+    })
   | DmIntentTraceView
   | NpcDialogueTraceView
   | RelevanceTraceView

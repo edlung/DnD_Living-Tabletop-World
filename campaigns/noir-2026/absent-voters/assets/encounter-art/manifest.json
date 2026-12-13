@@ -1,0 +1,489 @@
+{
+  "sheets": {
+    "absent-voters": {
+      "originalSha256": "89001b246ce5f5844392db6f86c6f28e7c1e317f13bf20a0272956ea6084c30c",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Голоса отсутствующих\". LANDSCAPE. It is mandatory that it be exactly 5 columns by 3 rows with exactly 15 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nNoir investigation in the 1930s. Naturalistic adult anatomy, period work clothes, jackets, suspenders, waistcoats, hats. Amber, green, navy, oxblood, cream. Avoid caricature.\nTOP ROW: 5 different individuals of type «Упрямый распорядитель». Взрослые работники собраний, каждому не менее 24 лет.\nMIDDLE ROW: 5 different individuals of type «Сердитый устроитель». Взрослые организаторы от 26 лет, раздражённые сорванным порядком беседы.\nBOTTOM ROW: 5 different individuals of type «Настойчивый спорщик». Взрослые горожане от 23 лет, переоценившие своё право удерживать собеседника.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design; much older and angular. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "courtyard-obstruction-foe-1"
+        ],
+        "4-players": [
+          "courtyard-obstruction-foe-1"
+        ],
+        "5-players": [
+          "courtyard-obstruction-foe-1"
+        ],
+        "6-players": [
+          "courtyard-obstruction-foe-1"
+        ],
+        "7-players": [
+          "courtyard-obstruction-foe-1"
+        ],
+        "8-players": [
+          "courtyard-obstruction-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-7cc7fdca2c.webp",
+        "figure": "foe-7cc7fdca2c--figure.webp"
+      }
+    },
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "courtyard-obstruction-foe-2"
+        ],
+        "4-players": [
+          "courtyard-obstruction-foe-2"
+        ],
+        "5-players": [
+          "courtyard-obstruction-foe-2"
+        ],
+        "6-players": [
+          "courtyard-obstruction-foe-2"
+        ],
+        "7-players": [
+          "courtyard-obstruction-foe-2"
+        ],
+        "8-players": [
+          "courtyard-obstruction-foe-2"
+        ]
+      },
+      "sha256": "cc66fc4a924030a498f1077c69bc8378434faaf621eaaf42ea59c548abb302d2",
+      "cell": 1,
+      "rect": {
+        "left": 103,
+        "top": 9,
+        "width": 137,
+        "height": 323
+      },
+      "sheet": "absent-voters",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "courtyard-obstruction-foe-3"
+        ],
+        "5-players": [
+          "courtyard-obstruction-foe-3"
+        ],
+        "6-players": [
+          "courtyard-obstruction-foe-3"
+        ],
+        "7-players": [
+          "courtyard-obstruction-foe-3"
+        ],
+        "8-players": [
+          "courtyard-obstruction-foe-3"
+        ]
+      },
+      "sha256": "a0d2f2957e8d1ad298dc5ad4b37729ecf2569e5e02b6d82b644864cc4198a054",
+      "cell": 2,
+      "rect": {
+        "left": 357,
+        "top": 32,
+        "width": 212,
+        "height": 295
+      },
+      "sheet": "absent-voters",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "courtyard-obstruction-foe-4"
+        ],
+        "7-players": [
+          "courtyard-obstruction-foe-4"
+        ],
+        "8-players": [
+          "courtyard-obstruction-foe-4"
+        ]
+      },
+      "sha256": "38028e93cb3a7a75bab2d6b2255bd955c48367cdadb1e30506a35942c98bf852",
+      "cell": 3,
+      "rect": {
+        "left": 650,
+        "top": 33,
+        "width": 233,
+        "height": 294
+      },
+      "sheet": "absent-voters",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "courtyard-obstruction-foe-5"
+        ],
+        "8-players": [
+          "courtyard-obstruction-foe-5"
+        ]
+      },
+      "sha256": "3eb003b00f2154c539582f54dabd58948558e232d7c01a8d7f6b5e02f316a6e8",
+      "cell": 4,
+      "rect": {
+        "left": 958,
+        "top": 9,
+        "width": 176,
+        "height": 322
+      },
+      "sheet": "absent-voters",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Упрямый распорядитель",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "courtyard-obstruction-foe-6"
+        ]
+      },
+      "sha256": "b4383ec9dee52c8aabd426630538d1f25c3cfe3295552e18c27579acb8c92df7",
+      "cell": 5,
+      "rect": {
+        "left": 1269,
+        "top": 8,
+        "width": 166,
+        "height": 323
+      },
+      "sheet": "absent-voters",
+      "file": "actor-06.webp"
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "hall-dispute-foe-1"
+        ],
+        "4-players": [
+          "hall-dispute-foe-1"
+        ],
+        "5-players": [
+          "hall-dispute-foe-1"
+        ],
+        "6-players": [
+          "hall-dispute-foe-1"
+        ],
+        "7-players": [
+          "hall-dispute-foe-1"
+        ],
+        "8-players": [
+          "hall-dispute-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-b33b6f39f2.webp",
+        "figure": "foe-b33b6f39f2--figure.webp"
+      }
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "hall-dispute-foe-2"
+        ],
+        "4-players": [
+          "hall-dispute-foe-2"
+        ],
+        "5-players": [
+          "hall-dispute-foe-2"
+        ],
+        "6-players": [
+          "hall-dispute-foe-2"
+        ],
+        "7-players": [
+          "hall-dispute-foe-2"
+        ],
+        "8-players": [
+          "hall-dispute-foe-2"
+        ]
+      },
+      "sha256": "3455fc95d58f7bbf616bc24ad15d4e44dbc8a996c7af4aa86623726d4c67fb2b",
+      "cell": 6,
+      "rect": {
+        "left": 32,
+        "top": 345,
+        "width": 274,
+        "height": 329
+      },
+      "sheet": "absent-voters",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "hall-dispute-foe-3"
+        ],
+        "5-players": [
+          "hall-dispute-foe-3"
+        ],
+        "6-players": [
+          "hall-dispute-foe-3"
+        ],
+        "7-players": [
+          "hall-dispute-foe-3"
+        ],
+        "8-players": [
+          "hall-dispute-foe-3"
+        ]
+      },
+      "sha256": "9e8515023b282e30f8de4a02d153e5faa7e7943f0c20bc4db8c6983843824e3a",
+      "cell": 7,
+      "rect": {
+        "left": 361,
+        "top": 376,
+        "width": 215,
+        "height": 298
+      },
+      "sheet": "absent-voters",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "hall-dispute-foe-4"
+        ],
+        "7-players": [
+          "hall-dispute-foe-4"
+        ],
+        "8-players": [
+          "hall-dispute-foe-4"
+        ]
+      },
+      "sha256": "09f6da8854346b4b39f8fb589725ca1a094a8e68f89942992c1ed0d78a39d09e",
+      "cell": 8,
+      "rect": {
+        "left": 646,
+        "top": 363,
+        "width": 259,
+        "height": 311
+      },
+      "sheet": "absent-voters",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "hall-dispute-foe-5"
+        ],
+        "8-players": [
+          "hall-dispute-foe-5"
+        ]
+      },
+      "sha256": "f53fc6ea6e11a0d34f121e08374488f9e35848abcc3ebb30a0c296105d48515f",
+      "cell": 9,
+      "rect": {
+        "left": 977,
+        "top": 350,
+        "width": 144,
+        "height": 324
+      },
+      "sheet": "absent-voters",
+      "file": "actor-11.webp"
+    },
+    {
+      "role": "Сердитый устроитель",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "hall-dispute-foe-6"
+        ]
+      },
+      "sha256": "6d9a8d675866384993af19240139b5dc8cb4719e4312e0a6f27535087b5fc6e5",
+      "cell": 10,
+      "rect": {
+        "left": 1243,
+        "top": 366,
+        "width": 203,
+        "height": 307
+      },
+      "sheet": "absent-voters",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "crossing-crowd-foe-1"
+        ],
+        "4-players": [
+          "crossing-crowd-foe-1"
+        ],
+        "5-players": [
+          "crossing-crowd-foe-1"
+        ],
+        "6-players": [
+          "crossing-crowd-foe-1"
+        ],
+        "7-players": [
+          "crossing-crowd-foe-1"
+        ],
+        "8-players": [
+          "crossing-crowd-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-55cb9d192c.webp",
+        "figure": "foe-55cb9d192c--figure.webp"
+      }
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "crossing-crowd-foe-2"
+        ],
+        "4-players": [
+          "crossing-crowd-foe-2"
+        ],
+        "5-players": [
+          "crossing-crowd-foe-2"
+        ],
+        "6-players": [
+          "crossing-crowd-foe-2"
+        ],
+        "7-players": [
+          "crossing-crowd-foe-2"
+        ],
+        "8-players": [
+          "crossing-crowd-foe-2"
+        ]
+      },
+      "sha256": "3c69f39b7fabda56e4c10e138b39722bd5ddb23196082f24863488595cf098f0",
+      "cell": 11,
+      "rect": {
+        "left": 81,
+        "top": 689,
+        "width": 211,
+        "height": 326
+      },
+      "sheet": "absent-voters",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "crossing-crowd-foe-3"
+        ],
+        "5-players": [
+          "crossing-crowd-foe-3"
+        ],
+        "6-players": [
+          "crossing-crowd-foe-3"
+        ],
+        "7-players": [
+          "crossing-crowd-foe-3"
+        ],
+        "8-players": [
+          "crossing-crowd-foe-3"
+        ]
+      },
+      "sha256": "55a82b731c660aacff45b289cc12893685b0f5b85cba10fc5aef26307040feb8",
+      "cell": 12,
+      "rect": {
+        "left": 354,
+        "top": 711,
+        "width": 245,
+        "height": 303
+      },
+      "sheet": "absent-voters",
+      "file": "actor-15.webp"
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "crossing-crowd-foe-4"
+        ],
+        "7-players": [
+          "crossing-crowd-foe-4"
+        ],
+        "8-players": [
+          "crossing-crowd-foe-4"
+        ]
+      },
+      "sha256": "21e944a69295412c984311bdbd9d322f79c3ed20d326af4cfd6a2e85122501bf",
+      "cell": 13,
+      "rect": {
+        "left": 645,
+        "top": 706,
+        "width": 239,
+        "height": 308
+      },
+      "sheet": "absent-voters",
+      "file": "actor-16.webp"
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "crossing-crowd-foe-5"
+        ],
+        "8-players": [
+          "crossing-crowd-foe-5"
+        ]
+      },
+      "sha256": "2e6810c396a1bf232bdd0b5b3f9d40d035d402df93eabd3ba7704193f1fd17a1",
+      "cell": 14,
+      "rect": {
+        "left": 935,
+        "top": 700,
+        "width": 242,
+        "height": 314
+      },
+      "sheet": "absent-voters",
+      "file": "actor-17.webp"
+    },
+    {
+      "role": "Настойчивый спорщик",
+      "ordinal": 6,
+      "subjects": {
+        "8-players": [
+          "crossing-crowd-foe-6"
+        ]
+      },
+      "sha256": "2b22b1c6649e56514621c7b37ad245df51ec0c10cc855cac1e1ad9bc3ccec7bf",
+      "cell": 15,
+      "rect": {
+        "left": 1257,
+        "top": 711,
+        "width": 197,
+        "height": 304
+      },
+      "sheet": "absent-voters",
+      "file": "actor-18.webp"
+    }
+  ]
+}

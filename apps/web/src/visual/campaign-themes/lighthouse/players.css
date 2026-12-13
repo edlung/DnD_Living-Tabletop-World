@@ -1,20 +1,27 @@
 /* Public binding of the player's edition. Pictures of people and places come from the projection. */
 @media screen {
-  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'],
+  [data-campaign-theme='lighthouse'] .medallion-face .medallion-portrait {
+    object-position: center top;
+  }
+  [data-campaign-theme='lighthouse'] .medallion-face .medallion-figure {
+    padding-top: 8%;
+    object-position: center top;
+  }
+  [data-campaign-theme='lighthouse']:is([data-table-role='PLAYER'], [data-master-desk]),
   .display[data-campaign-theme='lighthouse'],
   .sign-in:has([data-seat-edition='lighthouse']) {
     --binding: #172831;
     --foil: #d9b875;
-    --vellum: url('./vellum.webp');
     --desk: url('./desk.webp');
-    --cloth: linear-gradient(105deg, #182433e8, #162d32ef), var(--desk) center / cover;
+    --cloth: linear-gradient(112deg, #132e34, #183c3d 58%, #11282e), #183638;
     --leaf:
-      linear-gradient(95deg, #ae80502b, #fff7dc44 12%, #fff3da28 90%, #99743e33),
-      var(--vellum) center / 410px, #eddfbf;
+      radial-gradient(ellipse at 28% 8%, #fff9e9 0, transparent 67%),
+      linear-gradient(115deg, #eee4ce, #f6eedc 58%, #ecdfc2), #f5ebd4;
     --gold: #d7b573;
     --gold-bright: #f5d794;
     --teal: #9bd9d2;
     --teal-fill: #1b4e50;
+    --control-hover-base: #20343a;
   }
 
   .sign-in:has([data-seat-edition='lighthouse']) {
@@ -79,9 +86,7 @@
       border-color: #937341;
     }
     & .topbar {
-      box-shadow:
-        inset 0 -2px #312d31,
-        inset 0 -3px #8d754a;
+      border-bottom: 3px double #967c50;
     }
     & .topbar-title h1,
     & .sheet-header h2 {
@@ -91,9 +96,6 @@
       box-shadow:
         0 -2px 14px #17121d99,
         inset 0 1px #b5995a;
-    }
-    & #dock-player-book {
-      color: #ffe0a2;
     }
     & .cartouche {
       border-color: #ac8e58;
@@ -120,6 +122,7 @@
     & .builder-dialog,
     & .detail-panel {
       color-scheme: light;
+      --control-hover-base: #f5e7c9;
       --text: #302b24;
       --text-muted: #5a4d3d;
       --ink-950: #f5ebd4;
@@ -228,9 +231,7 @@
     }
 
     & .sheet--player-book .sheet-body {
-      background:
-        linear-gradient(#14202c33, #14202c77),
-        var(--desk) center / cover;
+      background: radial-gradient(ellipse at 50% 5%, #345054, #142c30 70%), #102329;
     }
     & .player-folio {
       display: grid;

@@ -43,6 +43,7 @@ import type { WorldState } from '../state.ts';
 const NOT_UNDOABLE: ReadonlySet<KernelCommandType> = new Set([
   'CreateCampaign',
   'BootstrapCampaign',
+  'RollCharacterAbility', // An observed die face is a receipt, like a table roll.
   'UndoCommand',
   // What settles external asset work is final (ADR 0006 §9, ADR 0022).
   ...ASSET_SETTLING_COMMAND_TYPES,
@@ -469,6 +470,7 @@ function restoresFor(events: readonly RecordedEvent[], before: WorldState): Rest
       case 'CampaignBootstrapped':
       case 'AssetAdopted':
       case 'CampaignCreated':
+      case 'CharacterAbilityRolled':
       case 'CommandUndone':
         throw new Error(`${event.type} is not undoable`);
       default: {

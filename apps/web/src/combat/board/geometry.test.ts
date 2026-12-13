@@ -176,6 +176,19 @@ describe('name plates', () => {
     );
   });
 
+  it('places labels beside adjacent flat portraits on either edge of the Lighthouse map', () => {
+    const layout = boardLayout(grid, 40, null);
+    for (const x of [0, grid.width - 1]) {
+      const row = [1, 2, 3].map((y) => ({ square: { x, y }, span: 1 }));
+      for (const { square } of row) {
+        const anchor = plateAnchor(layout, square, 1, row, PLATE_SQUARES, true);
+        expect(anchor.edge).toBe(x === 0 ? 'left' : 'right');
+        expect(anchor.y).toBe((square.y + 0.5) * layout.cell);
+        expect(Math.abs(anchor.x - (x + 0.5) * layout.cell)).toBeGreaterThan(layout.cell / 2);
+      }
+    }
+  });
+
   it('are never wider than the room beside them in their row', () => {
     const ambush = [
       { x: 2, y: 6 },

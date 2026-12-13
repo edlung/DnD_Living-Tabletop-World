@@ -144,8 +144,6 @@
 .guide-parts button[aria-pressed='true'] {
   border-color: var(--gold);
   color: var(--gold-bright);
-  text-decoration: underline;
-  text-underline-offset: 4px;
 }
 /* "Our table": what was asked is said above the buttons, where a short screen still shows it. */
 .our-table-asked {

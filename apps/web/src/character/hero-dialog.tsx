@@ -1,3 +1,7 @@
+import { needsPageTurn, turnFolio } from '../book/volume-turn.tsx';
+import { usePersonalPortrait } from './use-personal-portrait.ts';
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
+import type { GlyphName } from '../visual/ui-kit-names.ts';
 import type { CharacterDerived, CharacterSheet, EntityKind } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import {
@@ -38,25 +42,29 @@ export type OverviewSections = (shown: {
 interface TabEntry {
   readonly id: HeroTab;
   readonly label: string;
+  readonly glyph: GlyphName;
+  readonly compact?: string;
 }
 
 const TABS: readonly TabEntry[] = [
-  { id: 'overview', label: 'Overview' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'spells', label: 'Spells' },
-  { id: 'inventory', label: 'Inventory' },
+  { id: 'overview', label: 'Overview', glyph: 'character' },
+  { id: 'skills', label: 'Skills', glyph: 'study' },
+  { id: 'spells', label: 'Spells', compact: 'Magic', glyph: 'cast' },
+  { id: 'inventory', label: 'Inventory', compact: 'Pack', glyph: 'pack' },
 ];
 /** A hero's backstory and its player's notes (docs/adr/0073-table-ideas.md §5): where there is one. */
-const STORY_TAB: TabEntry = { id: 'story', label: 'Story' };
+const STORY_TAB: TabEntry = { id: 'story', label: 'Story', glyph: 'history' };
 
 /** Tabs by the WAI-ARIA pattern: arrows, Home and End move and choose; one tab in the Tab order. */
 function Tabs({
   idBase,
+  playerEdition,
   tabs,
   tab,
   onTab,
 }: {
   readonly idBase: string;
+  readonly playerEdition: boolean;
   readonly tabs: readonly TabEntry[];
   readonly tab: HeroTab;
   readonly onTab: (tab: HeroTab) => void;
@@ -78,7 +86,12 @@ function Tabs({
     const chosen = next === null ? undefined : tabs[next];
     if (!chosen) return;
     event.preventDefault();
-    onTab(chosen.id);
+    turnFolio(
+      () => {
+        onTab(chosen.id);
+      },
+      next !== null && next < index ? 'back' : 'forward',
+    );
     refs.current.get(chosen.id)?.focus();
   };
   return (
@@ -97,10 +110,29 @@ function Tabs({
           tabIndex={tab === entry.id ? 0 : -1}
           className="hero-tab"
           onClick={() => {
-            onTab(entry.id);
+            if (needsPageTurn(entry.id, tab))
+              turnFolio(
+                () => {
+                  onTab(entry.id);
+                },
+                tabs.findIndex((t) => t.id === entry.id) < tabs.findIndex((t) => t.id === tab)
+                  ? 'back'
+                  : 'forward',
+              );
           }}
         >
-          {t(entry.label)}
+          <PlayerActionGlyph name={entry.glyph} />
+          {playerEdition && entry.compact ? (
+            <>
+              <span className="hero-tab-full">{t(entry.label)}</span>
+              <span className="hero-tab-compact">
+                {t(entry.compact)}
+                <span className="visually-hidden">{` (${t(entry.label)})`}</span>
+              </span>
+            </>
+          ) : (
+            t(entry.label)
+          )}
         </button>
       ))}
     </div>
@@ -183,16 +215,17 @@ export function HeroDialog({
     <dialog
       ref={ref}
       className="hero-dialog"
+      data-page-turn={tab}
       aria-label={t('Character: {name}', { name })}
       onCancel={(event) => {
-        if (dirty.current.size === 0) return;
         event.preventDefault();
-        setAsking(true);
+        close();
       }}
-      onClose={() => {
+      onClose={(event) => {
+        if (event.target !== event.currentTarget || event.currentTarget.open) return;
         dirty.current.clear();
         setAsking(false);
-        onClose();
+        if (open) onClose();
       }}
     >
       {asking && (
@@ -207,6 +240,7 @@ export function HeroDialog({
                 setAsking(false);
               }}
             >
+              <PlayerActionGlyph name="chronicle" />
               {t('Keep writing')}
             </button>
             <button
@@ -217,6 +251,7 @@ export function HeroDialog({
                 onClose();
               }}
             >
+              <PlayerActionGlyph name="discard" />
               {t('Close without saving')}
             </button>
           </div>
@@ -279,6 +314,7 @@ function HeroContent({
   const { resource, retry, reread } = useHeroSheet(api, entityId, revision);
   const image = usePortrait(api, entityId);
   const value = resource.status === 'ready' ? resource.value : null;
+  const personal = usePersonalPortrait(api, value?.hasPersonalPortrait ? entityId : null, 'hero');
   if (resource.status === 'ready' && value === null) {
     return (
       <div className="hero-frame" data-hero-tab={shownTab}>
@@ -321,11 +357,21 @@ function HeroContent({
             name={value.entity.name}
             kind={kind}
             image={image}
+            personal={personal}
             sheet={value.sheet}
             derived={value.derived}
           />
           <div className="hero-main">
-            <Tabs idBase={idBase} tabs={tabs} tab={shownTab} onTab={onTab} />
+            {value.description && tab === 'overview' && (
+              <p className="hero-visible-description">{value.description}</p>
+            )}
+            <Tabs
+              idBase={idBase}
+              playerEdition={playerEdition}
+              tabs={tabs}
+              tab={shownTab}
+              onTab={onTab}
+            />
             {playerEdition && <PlayerCheckCall />}
             <div
               data-hero-tab={shownTab}

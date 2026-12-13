@@ -36,7 +36,7 @@ export default defineConfig({
     // a different one each time waited fifteen or twenty seconds for a screen that had not caught
     // up (an evening closed, a card in the lobby); one at a time, none has waited so since. That
     // day's red runs had two more causes, answered elsewhere: journeys that left their pages open
-    // (tests/e2e/support/journey.ts) and the dev client reloading a page (LTW_VITE_NO_RELOAD below).
+    // (tests/e2e/support/journey.ts) and the old dev client reloading a page.
     // Same journeys, same assertions, one worker. What lost those pages their connection was the
     // browser: its network process died (reports/WEBKIT_NETWORK_CRASH_2026-11-16.md), and does
     // not in the WebKit of Playwright 1.65.1.
@@ -47,12 +47,12 @@ export default defineConfig({
       testMatch:
         /(dm-screen|evening-ritual|stars-and-wishes|next-game|agreement|ritual-checkpoint|campaign-book|campaign-end|comforts|keepsakes-checkpoint|client-errors|pause|turn-hint|party-known|hero-story|envelopes|coming|dm-book)\.spec\.ts$/,
     },
-    // Release 1.0's journeys in Safari's engine too (work-orders/STAGE_699.md, 699b).
+    // Release journeys and the Lighthouse book's painted page turns in desktop Safari's engine.
     {
       name: 'webkit',
       workers: 1,
       use: { ...devices['Desktop Safari'] },
-      testMatch: /release\.spec\.ts$/,
+      testMatch: /(?:release|lighthouse-page-turn)\.spec\.ts$/,
     },
   ],
   webServer: [
@@ -64,10 +64,9 @@ export default defineConfig({
     },
     {
       command:
-        'pnpm --filter @ltw/web exec vite --config vite.historical.config.ts --host 127.0.0.1 --port 4310',
-      // A page that lost its connection to the dev server is not reloaded under its journey:
-      // LTW_VITE_NO_RELOAD in apps/web/vite.historical.config.ts.
-      env: { LTW_API_TARGET: 'http://127.0.0.1:4311', LTW_VITE_NO_RELOAD: '1' },
+        'pnpm --filter @ltw/web exec vite preview --config vite.historical.config.ts --host 127.0.0.1 --port 4310',
+      // Serve the same production web files as the proxy image, with the isolated test API.
+      env: { LTW_API_TARGET: 'http://127.0.0.1:4311' },
       url: 'http://127.0.0.1:4310',
       reuseExistingServer: false,
       timeout: 30_000,
@@ -82,11 +81,9 @@ export default defineConfig({
     },
     {
       command:
-        'pnpm --filter @ltw/web exec vite --config vite.historical.config.ts --host 127.0.0.1 --port 4312',
+        'pnpm --filter @ltw/web exec vite preview --config vite.historical.config.ts --host 127.0.0.1 --port 4312',
       env: {
         LTW_API_TARGET: 'http://127.0.0.1:4313',
-        LTW_VITE_CACHE_DIR: 'node_modules/.vite-sign-in',
-        LTW_VITE_NO_RELOAD: '1',
       },
       url: 'http://127.0.0.1:4312',
       reuseExistingServer: false,

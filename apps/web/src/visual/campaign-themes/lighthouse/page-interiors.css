@@ -1,13 +1,22 @@
+.hero-tab-compact {
+  display: none;
+}
 @media screen {
-  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+  [data-campaign-theme='lighthouse']:is([data-table-role='PLAYER'], [data-master-desk]) {
     & .topbar[data-player-bar] {
+      --bar-start: max(var(--gutter), env(safe-area-inset-left));
+      --bar-end: max(var(--gutter), env(safe-area-inset-right));
       display: flex;
       align-items: center;
       flex-wrap: nowrap;
       justify-content: space-between;
       gap: 12px;
-      min-height: 54px;
-      padding: 4px clamp(12px, 2vw, 32px);
+      padding-block: max(8px, env(safe-area-inset-top)) 8px;
+      padding-inline: var(--bar-start) var(--bar-end);
+    }
+    & .topbar[data-player-bar]:has(.player-settings[open]) {
+      /* The open actions drawer is at 55. Its pages must yield taps to this menu. */
+      z-index: 56;
     }
     & .topbar[data-player-bar] .topbar-title {
       flex: 1;
@@ -18,7 +27,6 @@
       min-width: 0;
     }
     & .player-settings {
-      position: relative;
       flex: none;
     }
     & .player-settings > summary {
@@ -27,7 +35,7 @@
       justify-content: center;
       gap: 8px;
       min-height: 44px;
-      padding: 4px 10px;
+      padding: 8px 12px;
       list-style: none;
       border: 1px solid #a0885d;
       border-radius: 5px;
@@ -40,8 +48,8 @@
       display: none;
     }
     & .player-settings > summary .glyph {
-      width: 18px;
-      height: 18px;
+      width: 20px;
+      height: 20px;
     }
     & .player-settings > summary:focus-visible {
       outline: 2px solid #efd79b;
@@ -53,14 +61,14 @@
     & .player-settings .session-controls {
       position: absolute;
       z-index: 4;
-      top: calc(100% + 6px);
-      right: 0;
+      top: calc(100% + 8px);
+      right: var(--bar-end);
       display: grid;
       grid-template-columns: 1fr;
       gap: 8px;
-      width: min(20rem, calc(100vw - 20px));
+      width: min(20rem, 100% - var(--bar-start) - var(--bar-end));
       padding: 16px;
-      max-height: calc(100dvh - 68px);
+      max-height: calc(100dvh - 100% - 8px - max(8px, env(safe-area-inset-bottom)));
       overflow-y: auto;
       border: 3px double #a88a50;
       border-radius: 7px;
@@ -89,6 +97,7 @@
     & .player-settings .session-controls > button {
       display: flex;
       justify-content: flex-start;
+      width: 100%;
       min-height: 44px;
       padding: 6px 12px;
       gap: 10px;
@@ -97,6 +106,8 @@
     & .player-settings .guide-button-word {
       display: inline;
     }
+  }
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
     & .player-action-group h3 {
       position: relative;
       isolation: isolate;
@@ -104,18 +115,7 @@
       border-radius: 3px;
       overflow: hidden;
       color: #fff0cc;
-      background:
-        linear-gradient(90deg, #152c31 2%, #193135d9 50%, #182b311a),
-        #182d31 var(--plate) 82% 42% / cover;
-    }
-    & .player-action-group:nth-child(1) {
-      --plate: var(--plate-hero);
-    }
-    & .player-action-group:nth-child(2) {
-      --plate: var(--plate-compass);
-    }
-    & .player-action-group:nth-child(3) {
-      --plate: var(--plate-meeting);
+      background: var(--cloth);
     }
     & .player-roll-launch {
       display: grid;
@@ -142,9 +142,9 @@
     & .player-roll-launch select {
       max-width: 100%;
       min-height: 44px;
-      background: #f4e6c8;
+      background-color: #f4e6c8;
       color: #372f24;
-      padding-inline: 8px;
+      padding-inline-start: 8px;
     }
     & .player-roll-launch .dice-own {
       grid-column: 1/-1;
@@ -228,6 +228,7 @@
     }
     & .sheet--shared .shared-screen {
       color-scheme: dark;
+      --control-hover-base: #20343a;
       --ink-950: #101d24;
       --ink-900: #192b32;
       --glass: #1b2e35;
@@ -242,8 +243,8 @@
     & .story-leaves {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 12px;
+      gap: 8px;
+      margin-bottom: 16px;
     }
     & .story-leaves button {
       min-height: 44px;
@@ -257,6 +258,26 @@
       color: #ffedc4;
       background: #254249;
     }
+    & .hero-panel:has(.story-leaves) .story-section {
+      gap: 16px;
+      max-width: 64ch;
+    }
+    & .hero-panel:has(.story-leaves) .story-section > h3,
+    & .hero-panel .story-status:empty {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      min-height: 0;
+      margin: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    & .story-section > :is(.muted, .action-row) {
+      margin: 0;
+    }
+    & .story-section .story-who {
+      padding: 12px 16px;
+    }
     & .rules-pick,
     .player-folio .folio-index,
     .chat {
@@ -265,12 +286,7 @@
   }
 }
 @media screen and (max-width: 767px) {
-  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
-    & .topbar[data-player-bar] {
-      gap: 6px;
-      min-height: 52px;
-      padding: 3px 8px;
-    }
+  [data-campaign-theme='lighthouse']:is([data-table-role='PLAYER'], [data-master-desk]) {
     & .topbar[data-player-bar] .topbar-brand {
       display: none;
     }
@@ -292,13 +308,12 @@
     & .topbar[data-player-bar] .topbar-session:empty {
       display: none;
     }
-    & .topbar[data-player-bar] > .live-badge {
-      font-size: 0.75rem;
-      padding: 3px 6px;
-    }
     & .player-settings > summary {
-      min-width: 44px;
-      padding: 4px;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
     }
     & .player-settings > summary span:not(.glyph) {
       position: absolute;
@@ -309,6 +324,8 @@
       clip-path: inset(50%);
       white-space: nowrap;
     }
+  }
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
     & .player-roll-launch {
       align-items: center;
       margin-bottom: 12px;
@@ -331,8 +348,8 @@
 @media screen and (max-width: 599px) {
   [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
     & .hero-card {
-      gap: 6px 12px;
-      padding: 10px 12px;
+      gap: 8px 16px;
+      padding: 16px;
     }
     & .hero-portrait {
       grid-row: 1;
@@ -353,7 +370,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 32px;
+      min-height: 36px;
       gap: 4px;
       padding: 4px 6px;
     }
@@ -367,17 +384,97 @@
       flex-shrink: 0;
       font-size: 1.05rem;
     }
-  }
-}
-@media screen and (max-width: 419px) {
-  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+    & .hero-frame:has(.hero-main) {
+      display: flex;
+      flex-direction: column;
+    }
+    & .hero-main {
+      display: flex;
+      flex: 1 0 auto;
+    }
+    & .hero-panel {
+      flex: 1 0 auto;
+      padding: 16px;
+    }
+    & .hero-card,
     & .hero-tabs {
+      flex: none;
+    }
+    & .hero-tabs {
+      display: flex;
       flex-wrap: wrap;
+      gap: 4px;
+      padding: 4px 8px;
     }
     & .hero-tabs .hero-tab {
-      flex: 1 0 29%;
-      font-size: 1rem;
-      padding: 6px 4px;
+      flex: 1 0 auto;
+      min-width: 44px;
+      min-height: 44px;
+      font-size: 0.95rem;
+      padding: 8px 4px;
+    }
+    & .hero-tab-compact {
+      display: inline;
+    }
+    & .hero-tab-full {
+      display: none;
+    }
+  }
+}
+@media screen and (min-width: 500px) and (max-width: 1199px) and (max-height: 500px) {
+  [data-campaign-theme='lighthouse'][data-table-role='PLAYER'] {
+    & .hero-dialog {
+      width: 100%;
+      height: 100dvh;
+    }
+    & .hero-frame:has(.hero-main) {
+      display: grid;
+      grid-template: minmax(0, 1fr) / clamp(168px, 25vw, 232px) minmax(0, 1fr);
+      overflow: hidden;
+    }
+    & .hero-card {
+      display: flex;
+      gap: 8px;
+      padding: 12px 16px;
+      overflow-y: auto;
+      border-right: 1px solid #997a4b;
+    }
+    & .hero-portrait .medallion--xl {
+      --m: 60px;
+    }
+    & .hero-identity {
+      padding: 0;
+      text-align: center;
+    }
+    & .hero-vitals {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    & .hero-main {
+      display: flex;
+      min-height: 0;
+    }
+    & .hero-tabs {
+      flex-wrap: wrap;
+      flex: none;
+      gap: 4px;
+      padding: 4px 60px 4px 8px;
+    }
+    & .hero-tabs .hero-tab {
+      flex: 1 0 auto;
+      min-height: 44px;
+      padding: 8px 4px;
+      font-size: 0.95rem;
+    }
+    & .hero-tab-full {
+      display: none;
+    }
+    & .hero-tab-compact {
+      display: inline;
+    }
+    & .hero-panel {
+      flex: 1 1 0;
+      overflow-y: auto;
+      padding: 16px;
     }
   }
 }

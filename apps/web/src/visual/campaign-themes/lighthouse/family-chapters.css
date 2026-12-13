@@ -1,0 +1,234 @@
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    & .builder-dialog[data-edition='lighthouse'] {
+      color: var(--family-ink);
+      background: var(--press-paper);
+      &
+        :is(
+          .guide-header,
+          .guide-footer,
+          .builder-nav,
+          .builder-nav-step,
+          .builder-body,
+          .builder-step-picker
+        ) {
+        background: transparent;
+        color: var(--family-ink);
+        border: 0;
+        box-shadow: none;
+      }
+      & .guide-header {
+        border-bottom: 1px solid var(--family-hairline);
+      }
+      & .guide-header :is(h2, .glyph, .icon-button) {
+        color: var(--family-ink);
+      }
+      & .guide-header h2 .glyph {
+        color: var(--family-rubric);
+      }
+      & .builder-nav {
+        background: linear-gradient(90deg, transparent 94%, #82693d20);
+      }
+      & .builder-nav-open .builder-nav-title {
+        color: var(--family-rubric);
+      }
+      & .builder-nav .builder-nav-step:is([aria-current='step'], .is-current) {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+      }
+      & .builder-nav-number {
+        font-variant-numeric: oldstyle-nums;
+        background: none;
+        color: var(--family-rubric);
+      }
+      & .creation-leaf-title {
+        color: var(--family-ink);
+        font-weight: 500;
+        letter-spacing: -0.025em;
+      }
+      & .guide-footer {
+        border-top: 1px solid var(--family-hairline);
+      }
+      & .guide-footer :is(button, .guide-step) {
+        color: var(--family-ink);
+      }
+      & .guide-footer button {
+        background: none;
+        box-shadow: none;
+        border: 0;
+      }
+      & .guide-footer button:last-child {
+        color: var(--family-rubric);
+      }
+      & .ability-sharing {
+        display: flex;
+        align-items: center;
+        gap: 0.6em;
+        min-height: 44px;
+      }
+    }
+    & .chronicle-dialog .chronicle-frame {
+      background: var(--press-paper);
+      color: var(--family-ink);
+      & :is(.book-header, .book-spread, .book-views, .book-page, .book-paper, .book-stage) {
+        background-color: transparent;
+        border: 0;
+        box-shadow: none;
+      }
+      & .book-header {
+        background: var(--family-paper);
+        border-bottom: 1px solid var(--family-hairline);
+      }
+      & .book-header :is(h2, .glyph, .icon-button) {
+        color: var(--family-ink);
+      }
+      & .book-header h2 {
+        font-weight: 500;
+      }
+      & .book-views button {
+        color: var(--family-ink);
+        background: transparent;
+        box-shadow: none;
+        border: 0;
+      }
+      & .book-views button[aria-pressed='true'] {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+      }
+      & .book-views button:hover {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+      }
+    }
+    & .hero-dialog .hero-frame {
+      background: var(--press-paper);
+      color: var(--family-ink);
+      & .hero-tabs {
+        border: 0;
+        background: var(--family-paper);
+        box-shadow: inset 0 -1px var(--family-hairline);
+      }
+      & .hero-tabs .hero-tab {
+        color: var(--family-ink);
+        background: none;
+        box-shadow: none;
+        border: 0;
+      }
+      & .hero-tabs .hero-tab[aria-selected='true'] {
+        color: var(--family-rubric);
+        background: var(--family-wash);
+      }
+      & .hero-main {
+        background: transparent;
+        color: var(--family-ink);
+      }
+    }
+    &
+      :is(
+        .edition-manuscript,
+        .builder-dialog .builder-body,
+        .hero-panel,
+        .sheet--dice .dice-panel,
+        .dmb-side
+      ) {
+      & :is(.primary-button, .secondary-button, .quiet-button, .dmb-button, .ability-primary) {
+        background: none;
+        border: 0;
+        box-shadow: none;
+        color: var(--family-green);
+        font-family: var(--font-body);
+        font-weight: 650;
+      }
+      & :is(.primary-button, .ability-primary) {
+        color: var(--family-rubric);
+      }
+      &
+        :is(
+          .primary-button,
+          .secondary-button,
+          .quiet-button,
+          .dmb-button,
+          .ability-primary
+        ):enabled:hover {
+        color: #603022;
+        background: transparent;
+      }
+      &
+        :is(
+          input:not([type]),
+          input[type='text'],
+          input[type='number'],
+          input[type='search'],
+          textarea,
+          select
+        ):not([readonly]) {
+        background-color: transparent;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      & :is(input, textarea, select):focus-visible {
+        outline-offset: -2px;
+      }
+    }
+  }
+}
+
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] {
+    & .hero-dialog .hero-frame > .hero-close,
+    & .builder-dialog[data-edition='lighthouse'] .guide-header .icon-button,
+    & .chronicle-dialog .chronicle-frame > .chronicle-close {
+      min-width: 44px;
+      min-height: 44px;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      color: var(--family-rubric);
+      box-shadow: none;
+    }
+    & :is(.hero-close, .guide-header .icon-button, .chronicle-close) .glyph {
+      color: inherit;
+    }
+    & .builder-dialog[data-edition='lighthouse'] .builder-step-picker {
+      & select {
+        border: 0;
+        border-bottom: 1px solid var(--family-hairline);
+        border-radius: 0;
+        background-color: transparent;
+        box-shadow: none;
+        color: var(--family-green);
+      }
+      & .glyph {
+        color: var(--family-rubric);
+      }
+      & select:focus-visible {
+        outline-color: var(--family-green);
+      }
+    }
+    & .hero-dialog .hero-panel .passive-row {
+      gap: 0;
+      & .passive-score {
+        background: none;
+        border: 0;
+        border-bottom: 1px solid var(--family-hairline);
+        border-radius: 0;
+        box-shadow: none;
+        padding: 0.55rem 0.2rem;
+      }
+    }
+    & .hero-dialog .hero-panel .skill-row .roll-button {
+      min-width: 44px;
+      min-height: 44px;
+      color: var(--family-rubric);
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+    }
+    & .hero-dialog .hero-panel .skill-row .roll-button:hover {
+      color: var(--family-green);
+    }
+    & .chronicle-dialog .chronicle-frame .book-spread {
+      background: var(--press-paper);
+    }
+  }
+}

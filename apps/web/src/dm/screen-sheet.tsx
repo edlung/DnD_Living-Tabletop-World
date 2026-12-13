@@ -1,33 +1,25 @@
-import type { CastResponse, DisplayListResponse, DisplayView, EntityRef } from '@ltw/contracts';
+import type { CastResponse, DisplayListResponse, DisplayView } from '@ltw/contracts';
 import { StatusPanel, useLanguage, useT } from '@ltw/ui';
-import { useCallback, useId, useState, type SubmitEvent } from 'react';
+import { useContext, useCallback, useId, useState, type SubmitEvent } from 'react';
 
 import { ApiError, type WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { TvPanel } from '../native/tv-panel.tsx';
 import { useNativeTv } from '../native/tv.ts';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { useRereadOn } from '../world/use-world-data.ts';
 import { CastForm } from './cast-form.tsx';
 import { formatWhen } from './players.ts';
 
 /**
- * The DM's Table screen sheet (docs/adr/0042-table-display.md): pair a TV by the code it shows,
- * name and unpair screens, and choose what they show — a place's scene (or wherever the party
- * is), the battlefield, the table's rolls, a title card, the Chronicle, a picture, the join QR
- * code, or nothing. The screens read only what the party knows. Only with production sign-in.
+ * Pairs a shared screen and chooses its location illustration.
+ * Combat and public dice follow the physical table automatically in the party perspective.
  */
 
-export function ScreenSheet({
-  api,
-  open,
-  directory,
-}: {
-  readonly api: WorldApi;
-  readonly open: boolean;
-  readonly directory: readonly EntityRef[];
-}) {
+export function ScreenSheet({ api, open }: { readonly api: WorldApi; readonly open: boolean }) {
   const t = useT();
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
   const [round, setRound] = useState(0);
   // What the last cast did to the table's sound (ADR 0073 §6); said here, where it stays read.
   const [sounded, setSounded] = useState<CastResponse['sound']>(undefined);
@@ -47,9 +39,25 @@ export function ScreenSheet({
   const changed = () => {
     setRound((value) => value + 1);
   };
+  const controlsFirst =
+    lighthouse &&
+    displays.resource.status === 'ready' &&
+    displays.resource.value.displays.length > 0;
+  const controls = cast.resource.status === 'ready' && (
+    <CastForm
+      key={cast.resource.value.revision}
+      api={api}
+      current={cast.resource.value.cast}
+      onCast={(sound) => {
+        setSounded(sound);
+        changed();
+      }}
+    />
+  );
   return (
     <div className="screen-sheet">
       <TvPanel api={api} onPaired={changed} />
+      {controlsFirst && controls}
       <PairForm api={api} onPaired={changed} />
       {displays.resource.status === 'ready' ? (
         <ScreenList api={api} list={displays.resource.value} onChanged={changed} />
@@ -64,18 +72,7 @@ export function ScreenSheet({
           onRetry={displays.retry}
         />
       )}
-      {cast.resource.status === 'ready' && (
-        <CastForm
-          key={cast.resource.value.revision}
-          api={api}
-          current={cast.resource.value.cast}
-          directory={directory}
-          onCast={(sound) => {
-            setSounded(sound);
-            changed();
-          }}
-        />
-      )}
+      {!controlsFirst && controls}
       {/* A live line of its own, not the sheet's status: that one is the pairing's. */}
       <p aria-live="polite" className="place-sound-status screen-sounded">
         {sounded?.ambience && sounded.music
@@ -95,6 +92,7 @@ function PairForm({ api, onPaired }: { readonly api: WorldApi; readonly onPaired
   const id = useId();
   // LTW DM shows its own TV a window of its own, so mirroring is no longer the danger it is here.
   const ownTv = useNativeTv() !== null;
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
   const [code, setCode] = useState('');
   const [name, setName] = useState('');
   const [note, setNote] = useState<{ kind: 'error' | 'success'; text: string } | null>(null);
@@ -113,7 +111,11 @@ function PairForm({ api, onPaired }: { readonly api: WorldApi; readonly onPaired
       setName('');
       setNote({
         kind: 'success',
-        text: t('The screen is paired: it shows what you choose below.'),
+        text: t(
+          lighthouse
+            ? 'The screen is paired and follows your selection.'
+            : 'The screen is paired: it shows what you choose below.',
+        ),
       });
       onPaired();
     } catch (error) {

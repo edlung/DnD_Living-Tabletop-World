@@ -1,0 +1,435 @@
+{
+  "title": "Дракон уходит на покой",
+  "sheets": {
+    "story-dragon-retirement-1": {
+      "originalSha256": "90b72925647061f618d3a73729923d58320d82fd059ed252c5fc8207682340a2",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Дракон уходит на покой. Лоскутные кряжи — солнечная горная окраина с вересковыми склонами, упрямыми великанами и длинными драконьими тенями. Люди здесь пользуются обычной магией, а дороги знают лучше по местам давних… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Нижний зубец · Нижний зубец — короткий каменный язык над склоном, заросшим шиповником и можжевельником. На его… | Не ждать тени | Три голоса над кустами | Чужое имя на благодарности\nRow 2, from left to right: Wide view. Белая осыпь · Белая осыпь начинается внезапно: только что под ногами пружинил вереск, а теперь каждый шаг звенит,… | Расстояние в шагах | Картограф между строк | Груз, который решили не брать\nRow 3, from left to right: Wide view. Вересковый спуск · Вересковый спуск гудит пчёлами. Низкий лиловый вереск стелется по склону до самого горизонта,… | Кто обещал защиту | Великан за пределами песни | Прибыть первым или вместе\nRow 4, from left to right: Wide view. Голая Игла · Голая Игла торчит над долиной, как поднятый к небу палец, и на ней не растёт ни единой травинки:… | Обратная сторона билета | Когда зритель делает шаг вперёд | Отставка перестаёт быть исчезновением\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-dragon-retirement-5": {
+      "originalSha256": "8b118d1024e88c9f4a98482aa24bafcdb6d1147ecb6cd1854226af0db95e8017",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Дракон уходит на покой. Лоскутные кряжи — солнечная горная окраина с вересковыми склонами, упрямыми великанами и длинными драконьими тенями. Люди здесь пользуются обычной магией, а дороги знают лучше по местам давних… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Дом аплодисментов · Дом аплодисментов стоит на краю Полуденного двора под зелёной крышей, и на его веранде рядами… | То, что слышала Лисса | Вернуть плату или вернуть доверие | Афиша, которую больше не повторяют\nRow 2, from left to right: Wide view. Слепой уступ · Тропа к Слепому уступу поднимается всё круче, и вереск понемногу сдаётся камню: сначала редкие… | Рисунок не обещает погоду | Рюкзак без исчезновения | Маленький проход, большое решение\nRow 3, from left to right: Wide view. Раздвоенная седловина · Раздвоенная седловина свистит на два голоса: ветер протискивается между горбами хребта и спорит сам… | Сначала посчитать живые ответы | Работа размером с обещание | Первый проход принадлежит героям\nRow 4, from left to right: Wide view. Рваный Венец · На Рваном Венце пахнет холодным камнем и сухим лишайником. У скал каждый голос возвращается глухим… | Последний человек, а не последний поклон | Путь без обещанного чуда | Кого зовут, когда ничего не случилось\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "who-holds-rope",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "b3c6bd61c92013d7e620bfe7a00d539396abda73ffa33c186e341b2901dab3ec",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-holds-rope",
+      "page": "who-holds-rope-scene-1",
+      "file": "01-01.webp",
+      "sha256": "8df473133dadab9a4ab8bda0e01bfe6d95acf3a328457e906332e8b4c266b0a1",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-holds-rope",
+      "page": "who-holds-rope-scene-2",
+      "file": "01-02.webp",
+      "sha256": "b99d1aa6071a505d6172b06c1a6266401093f19c46feb33f09e1cea07935bfd0",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "who-holds-rope",
+      "page": "who-holds-rope-scene-3",
+      "file": "01-03.webp",
+      "sha256": "90a39a331dd2f0bb38a904cc6150fa514be2222518987ca49f3282640cd25843",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "oversized-companion",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "203f806351272e5a15d62a5a154319c7de6f9dbdc9933fba61c5dc0ef1dddacc",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "oversized-companion",
+      "page": "oversized-companion-scene-1",
+      "file": "02-01.webp",
+      "sha256": "7b2eaab06fe59e09693d8448d7daaa3fd7bfd220c3f20ede9921b5bc1a6ab92f",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "oversized-companion",
+      "page": "oversized-companion-scene-2",
+      "file": "02-02.webp",
+      "sha256": "a8dcb284fc69fa488d1674382f8d76ead51c60909454739a7d98f4d6b7a3bc7d",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "oversized-companion",
+      "page": "oversized-companion-scene-3",
+      "file": "02-03.webp",
+      "sha256": "749ce5b445b7882bf6fc2bb43936c5776cc263fefea298bf7fbc6f0c70e3e335",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "old-fear-price",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "90c71728b8b7d06bee688a16561dbb316142f53419a4933a20d80267fe734974",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "old-fear-price",
+      "page": "old-fear-price-scene-1",
+      "file": "03-01.webp",
+      "sha256": "dfe22be30eebc1f2e9413542b89c42a21ba42e6d0c708db729dbfde8532d1880",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "old-fear-price",
+      "page": "old-fear-price-scene-2",
+      "file": "03-02.webp",
+      "sha256": "a997f1758dfcd113262315a3ceaa107aa8f51b8debbed19d9625b769460a935a",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "old-fear-price",
+      "page": "old-fear-price-scene-3",
+      "file": "03-03.webp",
+      "sha256": "d2ee5945069c046cbae868abda1e11dd16604015e4a751c36526d7c1edbf12a4",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "last-grand-entrance",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "af3e33319b85e0e41ec97ed190f890f7b945cbbfa6a8b25b01b530d95af3f443",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-grand-entrance",
+      "page": "last-grand-entrance-scene-1",
+      "file": "04-01.webp",
+      "sha256": "7037fad3b80d5b3c21927dfee83f8e20affda1d6ffbdb114abced2606d3f2f54",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-grand-entrance",
+      "page": "last-grand-entrance-scene-2",
+      "file": "04-02.webp",
+      "sha256": "e50e9217f026242fde7d62fe42229a9df75eeab731007db82c0562f1f7849184",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "last-grand-entrance",
+      "page": "last-grand-entrance-scene-3",
+      "file": "04-03.webp",
+      "sha256": "ef1ae8531e3f083ce2cd73989ee508171b5bbb63ad104f3cbfa7a701c75b874d",
+      "sheet": "story-dragon-retirement-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "someone-elses-promise",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "618b8d112876de300c626e66e6cbafe0269d814e901c7e5b815fca26681cdc8b",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-promise",
+      "page": "someone-elses-promise-scene-1",
+      "file": "05-01.webp",
+      "sha256": "06198b00e040332a1b5e75d51c38130c2df02021afb10f9f44fdcfac706b0972",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-promise",
+      "page": "someone-elses-promise-scene-2",
+      "file": "05-02.webp",
+      "sha256": "c16718503d4aebd1c21aea838c0b554157a7580c50cfee02bd9d9f04a49e9e1a",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "someone-elses-promise",
+      "page": "someone-elses-promise-scene-3",
+      "file": "05-03.webp",
+      "sha256": "ebf11243770c8435e3d4ced5eb21ed9d23dfbabe1800ceb5d101b5f8042ff6e0",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "path-at-eye-level",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "ef930713adc15eaae70cebe9c62690cc7fd483aea18f8fa351b729cbfd3781ef",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "path-at-eye-level",
+      "page": "path-at-eye-level-scene-1",
+      "file": "06-01.webp",
+      "sha256": "23ea19493488998044f5aca3c45abcad1a24b570deb1524707a2d9ed7ec9792a",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "path-at-eye-level",
+      "page": "path-at-eye-level-scene-2",
+      "file": "06-02.webp",
+      "sha256": "c81867d510b1ba7f654634f24ad46c8a07b6eeb45a97bd48cfbe5ab30d345d18",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "path-at-eye-level",
+      "page": "path-at-eye-level-scene-3",
+      "file": "06-03.webp",
+      "sha256": "aa69d466100f2d0c6c25043b0e564ae5ef4d4eeb93d839aecd7919758bbd6b84",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "no-grand-guarantee",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "fc948ff4f222f556eb79340d69c93f4374d3dbce7f33abcb45706a3c1a48ee57",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "no-grand-guarantee",
+      "page": "no-grand-guarantee-scene-1",
+      "file": "07-01.webp",
+      "sha256": "fa05d2647beb0158c47a34ff2b557b424c7f63b43f25ef2676fbec3878b0ee45",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "no-grand-guarantee",
+      "page": "no-grand-guarantee-scene-2",
+      "file": "07-02.webp",
+      "sha256": "bb97facc558ddc82d86151c14a5630329d532ec5ec3e58bd2392844704991934",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "no-grand-guarantee",
+      "page": "no-grand-guarantee-scene-3",
+      "file": "07-03.webp",
+      "sha256": "5e9f3ef1e89b3c69442bcafc38834706f70164c187c2f46dcff861fb509ddce2",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ordinary-evening-earned",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "4a3bf305604f0a73ca10d852a7071464c9d288fbceb7ca24fe1082dc46b1a617",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ordinary-evening-earned",
+      "page": "ordinary-evening-earned-scene-1",
+      "file": "08-01.webp",
+      "sha256": "9a6350a7c45af30ca6001eb8f1a1436e1b8eba98c48cc4c96554f196f1da544a",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ordinary-evening-earned",
+      "page": "ordinary-evening-earned-scene-2",
+      "file": "08-02.webp",
+      "sha256": "a6d79e172fe20a7a7bb18cce96e4393f73df561904385197576283d17755a634",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "ordinary-evening-earned",
+      "page": "ordinary-evening-earned-scene-3",
+      "file": "08-03.webp",
+      "sha256": "67e041678f0abd6e32f9ca0a4e76d38af51fc2d3d11b53823de65ba3fc598105",
+      "sheet": "story-dragon-retirement-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import { useCallback, useId, useLayoutEffect, useRef, useState } from 'react';
 import { TextSizeChoice } from '../comforts/text-size.tsx';
 import { useRulesApi } from '../rules/reference-data.ts';
 import { useScreenRequest } from '../shell/requests.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { IconButton } from '../visual/icon-button.tsx';
 import { useScrollEdges } from '../visual/scroll-edges.ts';
 import type { GlyphName } from '../visual/ui-kit-names.ts';
@@ -34,9 +34,7 @@ function pagesOf(t: Translate): readonly GuidePage[] {
       title: t('Your screens'),
       lines: [
         t('The DM runs the game from a laptop or an iPad.'),
-        t(
-          'The table’s screen — a TV, or every screen when you play online — shows what the whole party sees.',
-        ),
+        t('The television shows the location, combat and public dice throws.'),
         t(
           'Your phone is your character: the sheet, your dice, the journal and the places you know.',
         ),
@@ -73,18 +71,6 @@ function pagesOf(t: Translate): readonly GuidePage[] {
         t('The app rolls for you when you act, and everyone sees the dice.'),
         t('When the DM asks for a check it waits in Dice: press Roll.'),
         t('If the DM lets the table use real dice, roll yours and enter what they show.'),
-      ],
-    },
-    {
-      glyph: 'ask',
-      title: t('Talking'),
-      lines: [
-        t('Talk to the table in Chat, as your character or out of character.'),
-        t(
-          'Or say it without words: Dice and Chat have a row of emoji — applause, a laugh — that the whole table sees for a moment.',
-        ),
-        t('Send the DM a word only they read. The DM can answer you alone.'),
-        t('Your phone tells you whenever the table waits for you.'),
       ],
     },
   ];
@@ -203,7 +189,7 @@ export function GuideDialog({
         </h3>
         {page
           ? page.lines.map((line) => <p key={line}>{line}</p>)
-          : api && open && <OurTable api={api} dm={dm} onLeave={onClose} />}
+          : api && open && <OurTable api={api} dm={dm} />}
         {page?.textSize && <TextSizeChoice id={`${ids}-text-size`} />}
       </section>
       <footer className="guide-footer">
@@ -218,6 +204,7 @@ export function GuideDialog({
                 setIndex(count - 1);
               }}
             >
+              <PlayerActionGlyph name="party" />
               {t('Our table')}
             </button>
           )}
@@ -241,7 +228,11 @@ export function GuideDialog({
             }}
           >
             {last ? (dm ? t('Close') : t('Start playing')) : t('Next')}
-            {!last && <Glyph name="chevron-right" />}
+            {last ? (
+              <PlayerActionGlyph name={dm ? 'close' : 'confirm'} />
+            ) : (
+              <Glyph name="chevron-right" />
+            )}
           </button>
         </div>
       </footer>

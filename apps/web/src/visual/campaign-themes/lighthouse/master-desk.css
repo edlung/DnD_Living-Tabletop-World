@@ -1,0 +1,175 @@
+@media screen {
+  .session-shell[data-master-desk] {
+    --leaf: var(--codex-leaf);
+    --dock-h: 64px;
+
+    & .topbar {
+      z-index: 46;
+      gap: 12px;
+      min-height: 56px;
+      border-bottom: 3px double #97805a;
+      color: #f7ecd0;
+      background: linear-gradient(105deg, #152827, #1d393a 55%, #14282c);
+    }
+    & .topbar-title {
+      border-left: 0;
+    }
+    & .topbar-title h1 {
+      overflow: visible;
+      color: #ffe6ad;
+      white-space: normal;
+      line-height: 1.15;
+    }
+    & .topbar-session {
+      flex: 0 1 auto;
+      max-width: 40ch;
+      overflow: visible;
+      color: #e5d6b1;
+      white-space: normal;
+    }
+    & .master-account > button {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 8px 12px;
+      color: #f4e4be;
+    }
+    & .sheet-header {
+      border-bottom: 1px solid #8e7953;
+      background: #1b3536;
+      color: #f9ebc9;
+    }
+    & .sheet--book > .sheet-header {
+      min-height: 48px;
+      padding: 4px clamp(12px, 3vw, 48px);
+    }
+    & .sheet--book .sheet-close {
+      min-width: 44px;
+      min-height: 40px;
+    }
+    & .dock[data-master-dock] {
+      align-items: stretch;
+      gap: 8px;
+      min-height: 56px;
+      padding: 4px 8px;
+      border: 1px solid #a88a52;
+      border-radius: 8px;
+      color: #f3e7ca;
+      background: #172f32;
+      box-shadow:
+        0 4px 16px #080e16ad,
+        inset 0 1px #c4a36555;
+    }
+    & .dock-items {
+      gap: 4px;
+    }
+    & .dock-button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      min-width: 76px;
+      min-height: 48px;
+      padding: 4px 12px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      background: transparent;
+      color: #f6e8c8;
+    }
+    & .dock-button:hover:enabled,
+    & .dock-more-item:hover:enabled {
+      background: #355250;
+      color: #fff2cf;
+    }
+    & .dock-button:is([aria-expanded='true'], [aria-pressed='true'], .is-current) {
+      border-color: #b6995d;
+      background: #304e4c;
+      box-shadow: inset 0 -2px #f1ce83;
+    }
+    & .dock-more {
+      border-inline-start: 1px solid #8e794b;
+      padding-inline-start: 8px;
+    }
+    & .dock-more-list:not([hidden]) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: min(26rem, calc(100vw - 24px));
+      padding: 8px;
+      gap: 4px;
+      border: 1px solid #b99b64;
+      background: #193236;
+    }
+    & .dock-more-item {
+      min-height: 44px;
+      gap: 8px;
+      padding: 8px;
+      color: #f5e9ca;
+    }
+    & .scene.lighthouse-scene {
+      background:
+        linear-gradient(#101e24a8, #0c1a21ba),
+        #1d3034 url('./desk.webp') center / cover;
+    }
+  }
+}
+@media screen and (max-width: 767px) {
+  .session-shell[data-master-desk] {
+    --dock-h: calc(64px + env(safe-area-inset-bottom));
+
+    & .topbar {
+      gap: 8px;
+    }
+    & .topbar-title {
+      border: 0;
+    }
+    & .master-account > button {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+    }
+    & .master-account .icon-button-label {
+      display: none;
+    }
+    & .sheet--book > .sheet-header {
+      padding-inline: 16px;
+    }
+    & .dock[data-master-dock] {
+      inset-inline: 0;
+      bottom: 0;
+      width: 100%;
+      max-width: none;
+      translate: none;
+      gap: 4px;
+      padding: 4px max(4px, env(safe-area-inset-right)) max(4px, env(safe-area-inset-bottom))
+        max(4px, env(safe-area-inset-left));
+      border-radius: 0;
+      border-width: 1px 0 0;
+    }
+    & .dock-items {
+      display: flex;
+      flex: 1;
+      gap: 0;
+      min-width: 0;
+    }
+    & .dock-items > li {
+      flex: 1;
+      min-width: 0;
+    }
+    & .dock-button {
+      width: 100%;
+      min-width: 0;
+      gap: 2px;
+      padding: 4px 2px;
+      font-size: 0.8rem;
+    }
+    & .dock-more {
+      flex: 0 0 auto;
+      min-width: 48px;
+      padding-inline-start: 4px;
+    }
+    & .dock-more-list {
+      inset-inline-end: 8px;
+    }
+  }
+}

@@ -14,7 +14,7 @@ import { campaignSessionSetter, registerAccountRoutes } from '../accounts/accoun
 import { registerAccountLibraryRoutes } from '../accounts/library-routes.ts';
 import type { LibraryCampaignDependencies } from '../accounts/library-campaigns.ts';
 import { registerPrivacyRoutes } from '../accounts/privacy-routes.ts';
-import { registerChatRoutes, type ChatDependencies } from '../chat/chat-routes.ts';
+import type { ChatDependencies } from '../chat/chat-routes.ts';
 import {
   memoryCheers,
   registerCheerRoutes,
@@ -63,7 +63,7 @@ import { shownNextGame } from '../table/next-game.ts';
 import { isAwayRefusal, registerMoveGuard } from '../campaigns/move/guard.ts';
 import { NOTHING_AWAY, type CampaignMoves } from '../campaigns/move/moves.ts';
 import { registerMusicRoutes } from '../music/music-routes.ts';
-import { registerVoiceRoutes, type VoiceRelay } from '../voice/voice-routes.ts';
+import type { VoiceRelay } from '../voice/voice-routes.ts';
 import { VoiceRooms } from '../voice/voice-rooms.ts';
 import { InMemoryTrackStore, type TrackStore } from '../music/track-store.ts';
 import { memoryLobby, type LobbyDependencies } from '../table/table-state.ts';
@@ -112,6 +112,8 @@ import { registerRulesReferenceRoutes } from '../rules/reference-routes.ts';
 import { registerAdvancementRoutes } from '../characters/advancement-routes.ts';
 import { registerCopyRoutes } from '../characters/copy-routes.ts';
 import { registerFeatureRoutes } from '../characters/feature-routes.ts';
+import { registerStudioRoutes, type HeroStudio } from '../characters/studio-routes.ts';
+import { MemoryStudio } from '../characters/studio-store.ts';
 import { registerCharacterCreationRoutes } from '../characters/creation-routes.ts';
 import { registerEncounterRoutes } from './routes/encounter-routes.ts';
 import { registerKnowledgeRoutes } from './routes/knowledge-routes.ts';
@@ -131,6 +133,7 @@ import { SECURITY_HEADERS, registerOriginCheck } from './security.ts';
  * responses are never cacheable, and errors never reveal internals.
  */
 export interface AppDependencies {
+  readonly studio?: HeroStudio;
   /** Independent workshop identity; its cookie never authenticates campaign requests. */
   readonly workshop?: WorkshopDependencies;
   /** Tests only: how long a hub library request waits for the activation worker. */
@@ -328,7 +331,10 @@ export function buildApp(input: AppDependencies): FastifyInstance {
   registerReadinessRoute(app, deps.readiness ?? processReadiness);
   registerKnowledgeRoutes(app, deps);
   registerSessionRoutes(app, deps);
-  registerCharacterRoutes(app, deps);
+  const notes = deps.notes ?? memoryNotes();
+  const studio = deps.studio ?? { store: new MemoryStudio(notes.store) };
+  registerCharacterRoutes(app, { ...deps, studio });
+  registerStudioRoutes(app, { ...deps, studio });
   registerMemoryRoutes(app, deps);
   registerContextRoutes(app, deps);
   registerSurroundingsRoutes(app, deps);
@@ -343,7 +349,7 @@ export function buildApp(input: AppDependencies): FastifyInstance {
   registerStatBlockRoutes(app, deps);
   registerObjectRoutes(app, deps);
   registerRulesReferenceRoutes(app, deps);
-  registerCharacterCreationRoutes(app, deps);
+  registerCharacterCreationRoutes(app, { ...deps, studio });
   // One lobby for the routes that read it: the pause holds players' commands.
   const lobby = deps.lobby ?? memoryLobby();
   registerCommandRoutes(app, { ...deps, lobby });
@@ -389,16 +395,8 @@ export function buildApp(input: AppDependencies): FastifyInstance {
     music,
   };
   registerPlaceSoundRoutes(app, { ...deps, placeSounds });
-  registerVoiceRoutes(app, {
-    ...deps,
-    lobby,
-    voice: voice.rooms,
-    relay: voice.relay,
-    credentialHeader: vary,
-  });
-  // One chat for its routes and a person's copy of their data (ADR 0062 §2).
+  // Keep historical correspondence available in personal data exports.
   const chat = deps.chat ?? memoryChat();
-  registerChatRoutes(app, { ...deps, chat });
   // One set of stars and wishes for their routes and a person's copy of their data.
   const reflections = deps.reflections ?? memoryReflections();
   registerReflectionRoutes(app, { ...deps, reflections });
@@ -407,7 +405,7 @@ export function buildApp(input: AppDependencies): FastifyInstance {
   registerCheerRoutes(app, { ...deps, cheers: deps.cheers ?? memoryCheers() });
   registerPauseRoutes(app, { ...deps, lobby, pauses: deps.pauses ?? memoryPauses() });
   // One set of backstories and notes for their routes and a person's copy of their data.
-  const notes = deps.notes ?? memoryNotes();
+
   registerNoteRoutes(app, { ...deps, notes });
   registerClientErrorRoutes(app, {
     ...deps,
@@ -467,12 +465,20 @@ export function buildApp(input: AppDependencies): FastifyInstance {
         reflections: reflections.store,
         ending: ending.store,
         notes: notes.store,
+        studio: studio.store,
       });
     }
     // The table's displays and join links (ADR 0042): pairing, the cast, the table's QR code.
     const { displays, displayLimits, openLinks } = deps.signIn;
     if (displays && displayLimits && openLinks) {
-      const display = { ...signIn, displays, displayLimits, openLinks, placeSounds };
+      const display = {
+        ...signIn,
+        displays,
+        displayLimits,
+        openLinks,
+        placeSounds,
+        rolls: table.store,
+      };
       registerDisplayRoutes(app, display);
       registerTableLinkRoutes(app, display);
     }

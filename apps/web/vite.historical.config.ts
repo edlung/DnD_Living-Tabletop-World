@@ -122,7 +122,8 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: 'build',
+    outDir: 'build-server',
+    rolldownOptions: { input: 'historical-index.html' },
     emptyOutDir: true,
     sourcemap: false,
     // UI-kit pictures stay files (cached once, referenced by URL), never base64 in the bundle.

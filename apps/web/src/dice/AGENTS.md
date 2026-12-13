@@ -13,6 +13,7 @@ roll feed and animates rolls new to it; it never decides a number.
 | `dice-panel.tsx`, `roll-builder.tsx`, `check-forms.tsx`, `requests-log.tsx`, `checks.ts`, `words.ts`, `announcer.tsx` | The Dice sheet, the words, the polite announcement                                                                                                                                                                                                                                                                               |
 
 - Players' dice are obsidian with gold numerals, the DM's (and hidden or monster rolls) ivory.
+- The Lighthouse plays Jonathan Swenson's CC0 recordings of real dice (`samples/CREDITS.md`). `recorded-dice.ts` selects the take, including actual 4d6 for character creation. `recorded-playback.ts` starts it at the visible impact and stops it when the broadcast changes player. A physical throw ends with its recorded settling sound.
 - The canvas and plate are decorative (`aria-hidden`); `RollAnnouncer` says the roll where the viewer is
   (inside the character dialog while it is open).
 - Tests: `engine/*.test.ts`, `audio.test.ts`; journeys `tests/e2e/dice.spec.ts`.

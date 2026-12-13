@@ -160,6 +160,9 @@ jobs:
       - name: Build
         run: pnpm run build
 
+      - name: Build and check the network client used by the proxy
+        run: pnpm run build:server
+
       - name: Playwright version
         id: playwright
         run: |
@@ -188,6 +191,10 @@ jobs:
         with:
           path: ~/.cache/ms-playwright
           key: ${{ steps.chromium.outputs.cache-primary-key }}
+
+      - name: Offline book, player, TV and portable archives
+        if: matrix.shard == 1
+        run: pnpm run offline:check
 
       - name: UI and API journeys
         timeout-minutes: 25

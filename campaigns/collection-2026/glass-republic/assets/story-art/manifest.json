@@ -1,0 +1,539 @@
+{
+  "title": "Стеклянная Республика",
+  "sheets": {
+    "story-glass-republic-1": {
+      "originalSha256": "d9179e94dfd0b8a9d5384c609cd0685cfe7458895cbf05e3ac34c8c41225eb62",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 5 EQUAL COLUMNS × 4 EQUAL ROWS = 20 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Стеклянная Республика. Витраж — небольшая городская республика с окрестными дорогами и полками, возвращающимися после войны. Столица живёт за стеклом: двойные окна чайных, сигнальные рамы Галереи возвращения над… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Чайная «Два стекла» · Утро третьей репетиции. В двойных окнах чайной Два стекла дрожит площадь: знаменосцы раз за разом… | Два стекла (Белая нить) | Репетиция на пустой площади (Армия) | Синие бани (Третья дверь) | Обход в 18:00 (Палата)\nRow 2, from left to right: Wide view. Двор резерва · Двор резерва пахнет мелом, смолой и сырой стружкой: под навесом только что сколотили новые стойки.… | Против кого? (Резерв) | Тихий сад (Третья дверь) | Плата за стекло (Причалы) | Доклад (Белая нить)\nRow 3, from left to right: Wide view. Медная пристань · Вечер. По Медному спуску, от Тихого сада вниз к пристани, носильщики несут последние ящики… | Имена для защиты (Причалы) | Условие капитана (Армия) | Угол Медного спуска (Армия — Седьмая комната) | Имена или стекло (Белая нить)\nRow 4, from left to right: Wide view. Дом складок · Дом складок, вечерняя смена. В зале выдачи шуршит бумага: письма здесь сортируют не по адресу, а по… | Седьмая? Вам (Белая нить — её почта) | Я здесь работаю (Палата) | Казармы до утра (Резерв) | Привет госпоже Аммер (Армия)\nCheck layout: 5 across, 4 down, all 20 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 5
+    },
+    "story-glass-republic-5": {
+      "originalSha256": "fca26c8ea38fa1153b6073e1970744ed4aac8fd321829a69b23cc433d8bb4c18",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 5 EQUAL COLUMNS × 4 EQUAL ROWS = 20 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Стеклянная Республика. Витраж — небольшая городская республика с окрестными дорогами и полками, возвращающимися после войны. Столица живёт за стеклом: двойные окна чайных, сигнальные рамы Галереи возвращения над… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Медная пристань · В комнате так тесно, что от двери до скамьи всего два шага. По полу тянется мокрая дорожка. На… | Почти не читал (Третья дверь) | Забыть — это навык (Белая нить) | Бумага у него (Палата) | Зачем ей моё стекло (Резерв)\nRow 2, from left to right: Wide view. Синие бани · Пар Синих бань оседает на синих стёклах высоких окон, и свет в сухом зале отдыха кажется вечерним… | Я вывожу (Третья дверь) | Теперь отдают меня (Причалы) | Белые нитки у сада (Белая нить) | Значит, в четыре (Армия)\nRow 3, from left to right: Wide view. Знамённый двор · Полки впервые проходят площадь целиком, от Знамённого двора до лестницы Палаты; сапоги бьют в такт,… | Читай приказ до конца (Армия) | Кто останется в Зале (Палата) | Покажите открытую дверь (Резерв) | Карта ночи (Нить)\nRow 4, from left to right: Wide view. Палата республики · Полки входят на площадь под огнями Галереи; красные, молочные, зелёные стёкла горят над головами, и… | 22:00 — 23:00 | 00:00 — 02:00 | 03:00 — Вывод по списку | 04:00 — 06:00\nCheck layout: 5 across, 4 down, all 20 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 5
+    }
+  },
+  "pages": [
+    {
+      "chapter": "session-forget-the-order",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "1aaf4bd67f956f913833a2819da2bb27c18875b727c06bdb73d674379fd3ad25",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 329,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-forget-the-order",
+      "page": "session-forget-the-order-scene-1",
+      "file": "01-01.webp",
+      "sha256": "fd1f09550a19f8b39a08095286d639f6c892f1eb1cd3ff3d2c3d1376191aeb5b",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 350,
+        "top": 7,
+        "width": 259,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-forget-the-order",
+      "page": "session-forget-the-order-scene-2",
+      "file": "01-02.webp",
+      "sha256": "976b2a12cccd98e11837e20e67ece837eaecc38ee78c551fc9834bebcbf6bbb4",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 623,
+        "top": 7,
+        "width": 289,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-forget-the-order",
+      "page": "session-forget-the-order-scene-3",
+      "file": "01-03.webp",
+      "sha256": "20e8a4579b0d6b7370ee9a7e6f1f2b5066245cbf4688701279824b2a785d1c33",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 926,
+        "top": 7,
+        "width": 296,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-forget-the-order",
+      "page": "session-forget-the-order-scene-4",
+      "file": "01-04.webp",
+      "sha256": "0b4010c9e22729a4571ea8582e8d22245274860d6ada462ec42ecda7cac1c060",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 1236,
+        "top": 7,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-green-glass",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "cb9b7eb8157360e9c080a4bc1868523c348903b033f6ac091be16c24102de710",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 329,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-green-glass",
+      "page": "session-green-glass-scene-1",
+      "file": "02-01.webp",
+      "sha256": "f2fa3a9797f8bf8d9c48aec0ec5ffbeb933fabd7496ee8e2846f302cd43fb723",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 350,
+        "top": 263,
+        "width": 259,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-green-glass",
+      "page": "session-green-glass-scene-2",
+      "file": "02-02.webp",
+      "sha256": "39348346a8d5383afddac0ee084f805285fdddd059b7c3c775240e373996aff8",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 623,
+        "top": 263,
+        "width": 289,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-green-glass",
+      "page": "session-green-glass-scene-3",
+      "file": "02-03.webp",
+      "sha256": "faf513295dc260f502e120018a5c56a90ca6e03cce841e3f95fa6ec5b85ccacd",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 926,
+        "top": 263,
+        "width": 296,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-green-glass",
+      "page": "session-green-glass-scene-4",
+      "file": "02-04.webp",
+      "sha256": "9c5e221751d1bb21937ab3ec7f28dcca65b7c810df54765c10212cd463142869",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 1236,
+        "top": 263,
+        "width": 293,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "session-copper-steps",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "91820b0c551cd3ad465a9a7535134fd4096e93d998d2625c924c4eb0237f3af6",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 329,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-copper-steps",
+      "page": "session-copper-steps-scene-1",
+      "file": "03-01.webp",
+      "sha256": "bbac274906a77dde65c20c8ce592aa82814aa47c8196504eb71fa66754858b08",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 350,
+        "top": 518,
+        "width": 259,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-copper-steps",
+      "page": "session-copper-steps-scene-2",
+      "file": "03-02.webp",
+      "sha256": "fba446104d4e34ad65cbe104807ebb14870abf545d46940d5feedf8a700c27cc",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 623,
+        "top": 518,
+        "width": 289,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-copper-steps",
+      "page": "session-copper-steps-scene-3",
+      "file": "03-03.webp",
+      "sha256": "df276c51b5ef869b657599dbbb8f0262826f8a34db05bee1763bd149e287e9c2",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 926,
+        "top": 518,
+        "width": 296,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-copper-steps",
+      "page": "session-copper-steps-scene-4",
+      "file": "03-04.webp",
+      "sha256": "4ad5cb05006fb9c28f246ff7f88542d2fea72110bc1c4d6894befe6ab16fe387",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 1236,
+        "top": 518,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-packet-for-seventh",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "3af87aa9506cde5124873a5ce02955b0d66a7eaf3bce4d128bbe8c6e1dc90f15",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 329,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-packet-for-seventh",
+      "page": "session-packet-for-seventh-scene-1",
+      "file": "04-01.webp",
+      "sha256": "7570ea96ba170b4bc5a453ec99d2629904fdacec4596cd6eb2e0090fedd15e18",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 350,
+        "top": 774,
+        "width": 259,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-packet-for-seventh",
+      "page": "session-packet-for-seventh-scene-2",
+      "file": "04-02.webp",
+      "sha256": "48d62f9d81011f694160ee128ebe2bbe1dcdfc2218a9cfd945731a546ba29d2b",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 623,
+        "top": 774,
+        "width": 289,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-packet-for-seventh",
+      "page": "session-packet-for-seventh-scene-3",
+      "file": "04-03.webp",
+      "sha256": "273bef1b22dacc27ffa7e4a6905c2e9af0c3d22bba0a894ef0095bba44f22f5e",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 926,
+        "top": 774,
+        "width": 296,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-packet-for-seventh",
+      "page": "session-packet-for-seventh-scene-4",
+      "file": "04-04.webp",
+      "sha256": "dd3ee9fd8e67bc8cc82babb24bde986f4d66594294f23801874e41002f19069d",
+      "sheet": "story-glass-republic-1",
+      "rect": {
+        "left": 1236,
+        "top": 774,
+        "width": 293,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "session-amber-margins",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "ff56f648915046b15225cccf81a3c3f07a3d3f29efb160005f8923a55d8297ec",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-amber-margins",
+      "page": "session-amber-margins-scene-1",
+      "file": "05-01.webp",
+      "sha256": "a979d9dca7b9512426ae92d5d70641c3d3a4571dad2532c8b8bbec6374fcaaac",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 314,
+        "top": 7,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-amber-margins",
+      "page": "session-amber-margins-scene-2",
+      "file": "05-02.webp",
+      "sha256": "e96e870e56ac24dd392c7c427846c3d4ec8a8cc63e869d5c7bf2cf11b30fdddc",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 621,
+        "top": 7,
+        "width": 294,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-amber-margins",
+      "page": "session-amber-margins-scene-3",
+      "file": "05-03.webp",
+      "sha256": "7db3758568bb3df7b365cbf99d614b3bf1dea096017dc78a6a4c1328ca41de18",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 929,
+        "top": 7,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-amber-margins",
+      "page": "session-amber-margins-scene-4",
+      "file": "05-04.webp",
+      "sha256": "fa89071a25445ac8d78cde040aa6b4e6cbb112267631f4290b2d6fae86e9b8c3",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 1236,
+        "top": 7,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-blue-door",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "671d2d62f545e3f29703e676ae9de1d7a9ff0f3df458fc34902f87387edd1585",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-blue-door",
+      "page": "session-blue-door-scene-1",
+      "file": "06-01.webp",
+      "sha256": "c6d73fabb0b878ac951875ab427aa284bde7c71f4a26446f8c05fe8da571583d",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 314,
+        "top": 263,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-blue-door",
+      "page": "session-blue-door-scene-2",
+      "file": "06-02.webp",
+      "sha256": "eda7679bc4273cdf3ed10569c4b3e45fc60d7171f3e81fb8ab1141adcc1ccc91",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 621,
+        "top": 263,
+        "width": 294,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-blue-door",
+      "page": "session-blue-door-scene-3",
+      "file": "06-03.webp",
+      "sha256": "ddef393caccb45fc2204a061c47f2ba20fcfcbaa2fd1084423aeb6fbbd67d592",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 929,
+        "top": 263,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-blue-door",
+      "page": "session-blue-door-scene-4",
+      "file": "06-04.webp",
+      "sha256": "98d0fd372683abfd7cd3dd216838e0f94f5f4a12f4aea1c88f77764ab01899f1",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 1236,
+        "top": 263,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-rehearsal",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "8d457828ea2aa66fa05b4a361e8730822c382fd9dd0d49da77496a8d22a156ce",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-rehearsal",
+      "page": "session-last-rehearsal-scene-1",
+      "file": "07-01.webp",
+      "sha256": "dd9312169de70dba2cbeb1bfa564582ff391ff651401772d77db380bed347a1d",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 314,
+        "top": 519,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-rehearsal",
+      "page": "session-last-rehearsal-scene-2",
+      "file": "07-02.webp",
+      "sha256": "b46716ad2c2ac20676a59caa87ea02ca19e83a44f292ce1e0b834e47d213e7f2",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 621,
+        "top": 519,
+        "width": 294,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-rehearsal",
+      "page": "session-last-rehearsal-scene-3",
+      "file": "07-03.webp",
+      "sha256": "17b1b03ba9a078ecdd43b5581de33e9163096f470a5dd23c20e32d7a74109ee7",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 929,
+        "top": 519,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-last-rehearsal",
+      "page": "session-last-rehearsal-scene-4",
+      "file": "07-04.webp",
+      "sha256": "50eed719dfc99858ac89d4506612e93bbf8027976bce67dd8711a406c3be120b",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 1236,
+        "top": 519,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-night-of-banners",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "935fce497a29603908073dcb6d13f6bc1cfa2c22dec1a2f6df7cfb98582bd2d6",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-night-of-banners",
+      "page": "session-night-of-banners-scene-1",
+      "file": "08-01.webp",
+      "sha256": "b7c1eb705cecb4b194c64d6afea1f72274caf0a9cc61105a2f8389854649bdb1",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 314,
+        "top": 775,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-night-of-banners",
+      "page": "session-night-of-banners-scene-2",
+      "file": "08-02.webp",
+      "sha256": "87195d11a7c59d4f958605ae07d588458739d9fd529bf8b2528de2784a0de4f9",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 621,
+        "top": 775,
+        "width": 294,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-night-of-banners",
+      "page": "session-night-of-banners-scene-3",
+      "file": "08-03.webp",
+      "sha256": "32de55838121cbe3663eb2a707ffd5e12c8d6ddae97ba8cb42b34b8cdc9342ac",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 929,
+        "top": 775,
+        "width": 293,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "session-night-of-banners",
+      "page": "session-night-of-banners-scene-4",
+      "file": "08-04.webp",
+      "sha256": "dc71b648a1d0d8a07b08cd5f6b8934661096e7484bfd16a331f014ac2a51b61a",
+      "sheet": "story-glass-republic-5",
+      "rect": {
+        "left": 1236,
+        "top": 775,
+        "width": 293,
+        "height": 242
+      }
+    }
+  ]
+}

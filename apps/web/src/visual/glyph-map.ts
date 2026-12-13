@@ -1,6 +1,22 @@
-import type { ContextActionId, DayPhase, EntityKind, KnowledgeType, Weather } from '@ltw/contracts';
+import type {
+  Ability,
+  ContextActionId,
+  DayPhase,
+  EntityKind,
+  KnowledgeType,
+  Weather,
+} from '@ltw/contracts';
 
 import type { GlyphName } from './ui-kit-names.ts';
+
+export const ABILITY_GLYPHS: Readonly<Record<Ability, GlyphName>> = {
+  str: 'melee',
+  dex: 'speed',
+  con: 'hit-points',
+  int: 'study',
+  wis: 'look',
+  cha: 'talk',
+};
 
 /**
  * Which GPT glyph sits beside which word (docs/STAGE_320_DESIGN.md §1.4, §3). A glyph is

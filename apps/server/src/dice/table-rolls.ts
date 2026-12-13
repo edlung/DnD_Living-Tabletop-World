@@ -14,6 +14,8 @@ import {
   modeAfter,
   saveEffects,
   savingThrowModifier,
+  scoreD20,
+  skillCheckMinimum,
   skillModifier,
 } from '@ltw/rules';
 
@@ -125,11 +127,13 @@ export function rollCheck(
   const modifier = checkModifier(sheet, check) + effects.penalty;
   const first = dice.roll(20);
   const { dice: rolled, kept } = d20s(mode, first, mode === 'normal' ? undefined : dice.roll(20));
+  const minimum = check.kind === 'skill' ? skillCheckMinimum(sheet, check.skill) : 1;
   return {
     purpose: check.kind === 'save' ? 'save' : 'check',
     dice: rolled,
     modifier,
-    total: kept + modifier,
+    total: scoreD20(kept, modifier, minimum).total,
+    ...(minimum === 10 ? { minimumD20: minimum } : {}),
     ...(effects.autoFail ? { result: 'failure' as const, autoFail: true as const } : {}),
   };
 }
@@ -160,9 +164,8 @@ export function rerollCheck(dice: DiceSource, group: RollGroup, mode: RollMode):
         ? d20s(mode, again, two)
         : d20s(mode, one, again);
   return {
-    purpose: group.purpose,
+    ...group,
     dice: rolled,
-    modifier: group.modifier,
-    total: kept + group.modifier,
+    total: scoreD20(kept, group.modifier, group.minimumD20).total,
   };
 }

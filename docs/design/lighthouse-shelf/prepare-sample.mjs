@@ -2,6 +2,8 @@
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { format, resolveConfig } from 'prettier';
 import { modifierOf, skillModifier } from '../../../packages/rules/src/character-math.ts';
+import { weaponAttack } from '../../../packages/rules/src/character-derived.ts';
+import { SKILL_IDS } from '../../../packages/contracts/src/rules/character-sheet.ts';
 
 const base = new URL('./', import.meta.url);
 const read = async (path) => JSON.parse(await readFile(new URL(path, base), 'utf8'));
@@ -96,11 +98,13 @@ const fights = Object.fromEntries(
         const attack = sheet.attacks?.[0];
         return {
           id,
+          name: entities[id].name,
           x: position.x,
           y: position.y,
           hp: sheet.hitPoints.max,
           ac: sheet.armorClass,
           ...(attack && {
+            damage: attack.damage,
             action:
               attack.name +
               ' · +' +
@@ -169,6 +173,11 @@ const playerSheets = Object.fromEntries(
         keepsake,
         motive,
         abilities,
+        skills: Object.fromEntries(SKILL_IDS.map((skill) => [skill, skillModifier(sheet, skill)])),
+        weapons: sheet.weapons.map((weaponId) => ({
+          weaponId,
+          damage: weaponAttack(sheet, weaponId).damage,
+        })),
       },
     ];
   }),

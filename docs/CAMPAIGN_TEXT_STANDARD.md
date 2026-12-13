@@ -32,17 +32,39 @@ Conditions use the glossary names (`Схвачен`, `Сбит с ног`, `Ис
   person as the DM will say it — раздатка «Мачты Пепельной Межи», улика «Маршевый порядок».
 - Numbers carry units (минуты, клетки, футы, хиты); no private shorthand.
 - Secrets stay in DM fields (`truth`, `secret`, `dmNote`, `unlock`) and never in player text.
+- Put a playable alternative in `source/table-guide.json` under the session where the DM
+  needs it. Give it a distinct title within that chapter. Start with the condition, let
+  someone speak, offer a choice and say what remains unresolved. A witness may repeat
+  only what they heard. For the built-in adventures, use the private page note.
+- Trace an object through the offer, the actual handover and the next scene that
+  needs it. Check the choices and the no-roll wording together. A loan, a loss
+  and a refused exchange can leave three different options. For an optional
+  hero, read the scene once with the smallest party at the table.
+- For a personal story, offer a decision early, revisit its cost with someone who cares
+  and leave the last word to the player. Give each available hero a turn, including
+  optional roles. A missing hero or a private answer cannot block the party's route.
+  Chapter `spotlight` lines should suggest a concrete action or question. The DM can
+  also open these prompts from individual scenes. Keep them off the public screen.
+- Break a long `dmNote` or built-in page `note` into paragraphs by decision, timing or outcome. Give the first
+  instruction where the DM needs it. The audit flags any single line over 300 words.
+  Use a blank line between alternatives and keep the original thresholds and priorities.
 
 ## 3. What the players hear (boxed text)
 
-`opening`, `readAloud`, `ending`, location `description`, clue `appearance`, handout `text`.
+`opening`, `readAloud`, `ending` (also named `end`), location `description`, clue `appearance`, handout `text`.
 
 - Present tense; «вы» only for what the heroes perceive. Never decide what the heroes feel, think,
   say or do. No dice, difficulty, hit points, rounds or squares.
 - Two or three senses, concrete facts: what the place is, who lives there, what happened here
   before, what people say about it. A player who listens learns something true about the world.
 - End on an open situation — someone speaks, something moves, a choice is in front of them.
+- Read only what holds for the route the party took. Put conditions, alternative outcomes,
+  values to calculate and instructions for the DM in `dmNote`. Give a cue for skipping a scene
+  the party bypassed. Replace bracketed prompts in dialogue with words the character can say.
 - Original prose per campaign in its own voice and genre; no secrets the heroes cannot know yet.
+- When a later scene recalls a promise or a witness, check who was there, who heard it and
+  what became of the people and objects involved. Give the DM a playable response for a
+  refusal or an absence. Leave room for the players to supply their own words.
 
 Length targets (Russian words), so the story is not cut short and still reads aloud in one breath:
 
@@ -80,6 +102,10 @@ world. A rules card handout may be shorter than 60 words.
    variant must stay READY — and run `python3 -B scripts/campaign-text/audit.py <slug>`.
 
 Reference rewrite: `dark-fantasy-2026/ash-tithe`, evening 1 (`sessions-1.json#[0]`).
+
+For the two built-in books, rebuild with `node --conditions=@ltw/source scripts/adventures/books/build.ts`
+before the audit. Run `python3 -B scripts/campaign-text/test_audit.py` to check the distinction
+between spoken text, character dialogue and private directions.
 
 Kept short or laid out on purpose (a form, a chart, a picture-card caption, a battle setup read as
 rules): listed with the reason in `scripts/campaign-text/exceptions.json`, which the audit honours.

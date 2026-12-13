@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "cedar-tournament": {
+      "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Турнир под Кедровой Луной\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Ученик Камня с мягким знаком». Спортсмен в зелёной учебной ленте с условным мягким инвентарём.\nMIDDLE ROW: 4 different individuals of type «Ученик Ленты с мягкой кистью». Спортсмен с оранжевой учебной лентой и условной мягкой кистью.\nBOTTOM ROW: 4 different individuals of type «Ученик Чаши с мягкой лентой». Спортсмен с бирюзовой лентой и условным мягким снарядом.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Ученик Камня с мягким знаком",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "stone-circle-foe-1"
+        ],
+        "4-players": [
+          "stone-circle-foe-1"
+        ],
+        "5-players": [
+          "stone-circle-foe-1"
+        ],
+        "6-players": [
+          "stone-circle-foe-1"
+        ],
+        "7-players": [
+          "stone-circle-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-c96a39b454.webp",
+        "figure": "foe-c96a39b454--figure.webp"
+      }
+    },
+    {
+      "role": "Ученик Камня с мягким знаком",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "stone-circle-foe-2"
+        ],
+        "4-players": [
+          "stone-circle-foe-2"
+        ],
+        "5-players": [
+          "stone-circle-foe-2"
+        ],
+        "6-players": [
+          "stone-circle-foe-2"
+        ],
+        "7-players": [
+          "stone-circle-foe-2"
+        ]
+      },
+      "sha256": "c377221474022590f9353ec1a18501d69cfaf37caa034eb66bdaaa4bf5fc6041",
+      "cell": 1,
+      "rect": {
+        "left": 47,
+        "top": 12,
+        "width": 264,
+        "height": 345
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Ученик Камня с мягким знаком",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "stone-circle-foe-3"
+        ],
+        "5-players": [
+          "stone-circle-foe-3"
+        ],
+        "6-players": [
+          "stone-circle-foe-3"
+        ],
+        "7-players": [
+          "stone-circle-foe-3"
+        ]
+      },
+      "sha256": "2602dadc93b9a64397e5176a9285f9d9598b2d58204000b2bd9162a56fb0757d",
+      "cell": 2,
+      "rect": {
+        "left": 406,
+        "top": 47,
+        "width": 271,
+        "height": 308
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Ученик Камня с мягким знаком",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "stone-circle-foe-4"
+        ],
+        "7-players": [
+          "stone-circle-foe-4"
+        ]
+      },
+      "sha256": "6daf105d55fcc8cf22b8f97cadd88a1747e09dba6b918944479f3f9e3fec77a8",
+      "cell": 3,
+      "rect": {
+        "left": 770,
+        "top": 56,
+        "width": 271,
+        "height": 300
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Ученик Камня с мягким знаком",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "stone-circle-foe-5"
+        ]
+      },
+      "sha256": "3fb3edd8a17c8c7331fb52aea05f8e11b628f2bce2ae4ea222492b9c4d1f4faa",
+      "cell": 4,
+      "rect": {
+        "left": 1133,
+        "top": 10,
+        "width": 268,
+        "height": 347
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Ученик Ленты с мягкой кистью",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "ribbon-arc-foe-1"
+        ],
+        "4-players": [
+          "ribbon-arc-foe-1"
+        ],
+        "5-players": [
+          "ribbon-arc-foe-1"
+        ],
+        "6-players": [
+          "ribbon-arc-foe-1"
+        ],
+        "7-players": [
+          "ribbon-arc-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-a4b4befcc8.webp",
+        "figure": "foe-a4b4befcc8--figure.webp"
+      }
+    },
+    {
+      "role": "Ученик Ленты с мягкой кистью",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "ribbon-arc-foe-2"
+        ],
+        "4-players": [
+          "ribbon-arc-foe-2"
+        ],
+        "5-players": [
+          "ribbon-arc-foe-2"
+        ],
+        "6-players": [
+          "ribbon-arc-foe-2"
+        ],
+        "7-players": [
+          "ribbon-arc-foe-2"
+        ]
+      },
+      "sha256": "cfe66c52067d0ed8bed23b35794035c40854a63c2bd7dbcc100cb112d26cbcde",
+      "cell": 5,
+      "rect": {
+        "left": 36,
+        "top": 368,
+        "width": 267,
+        "height": 352
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Ученик Ленты с мягкой кистью",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "ribbon-arc-foe-3"
+        ],
+        "5-players": [
+          "ribbon-arc-foe-3"
+        ],
+        "6-players": [
+          "ribbon-arc-foe-3"
+        ],
+        "7-players": [
+          "ribbon-arc-foe-3"
+        ]
+      },
+      "sha256": "9c957b126e4314a2962e865130b2aed2b149f5c859657ab77c41d687b1619514",
+      "cell": 6,
+      "rect": {
+        "left": 403,
+        "top": 408,
+        "width": 284,
+        "height": 307
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Ученик Ленты с мягкой кистью",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "ribbon-arc-foe-4"
+        ],
+        "7-players": [
+          "ribbon-arc-foe-4"
+        ]
+      },
+      "sha256": "c736e66566ba412f7c8ea95890e2947370aa14fe7ca858c18adcd64ef8683b79",
+      "cell": 7,
+      "rect": {
+        "left": 752,
+        "top": 419,
+        "width": 316,
+        "height": 299
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Ученик Ленты с мягкой кистью",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "ribbon-arc-foe-5"
+        ]
+      },
+      "sha256": "5aa3f7ca6a0e9fa6e8f57ea13ea412607bec2ccc3a83ac19af76f1f6b825a4d6",
+      "cell": 8,
+      "rect": {
+        "left": 1127,
+        "top": 368,
+        "width": 281,
+        "height": 349
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Ученик Чаши с мягкой лентой",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "bowl-cross-foe-1"
+        ],
+        "4-players": [
+          "bowl-cross-foe-1"
+        ],
+        "5-players": [
+          "bowl-cross-foe-1"
+        ],
+        "6-players": [
+          "bowl-cross-foe-1"
+        ],
+        "7-players": [
+          "bowl-cross-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-9e6764de02.webp",
+        "figure": "foe-9e6764de02--figure.webp"
+      }
+    },
+    {
+      "role": "Ученик Чаши с мягкой лентой",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "bowl-cross-foe-2"
+        ],
+        "4-players": [
+          "bowl-cross-foe-2"
+        ],
+        "5-players": [
+          "bowl-cross-foe-2"
+        ],
+        "6-players": [
+          "bowl-cross-foe-2"
+        ],
+        "7-players": [
+          "bowl-cross-foe-2"
+        ]
+      },
+      "sha256": "fb83e287cf1fc15c1278fc0580f3732b5c298fdaa5c8769cafa82ba920d4d297",
+      "cell": 9,
+      "rect": {
+        "left": 38,
+        "top": 728,
+        "width": 254,
+        "height": 351
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Ученик Чаши с мягкой лентой",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "bowl-cross-foe-3"
+        ],
+        "5-players": [
+          "bowl-cross-foe-3"
+        ],
+        "6-players": [
+          "bowl-cross-foe-3"
+        ],
+        "7-players": [
+          "bowl-cross-foe-3"
+        ]
+      },
+      "sha256": "4a87121b21d656c6fb2c03396299218286c675ce2bc0368e5921f736c07d6eda",
+      "cell": 10,
+      "rect": {
+        "left": 394,
+        "top": 760,
+        "width": 301,
+        "height": 316
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Ученик Чаши с мягкой лентой",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "bowl-cross-foe-4"
+        ],
+        "7-players": [
+          "bowl-cross-foe-4"
+        ]
+      },
+      "sha256": "3d06aa8c52274f58f4d5a06544adbc122e371c24f076da9c63201982a5744ec8",
+      "cell": 11,
+      "rect": {
+        "left": 753,
+        "top": 769,
+        "width": 295,
+        "height": 307
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Ученик Чаши с мягкой лентой",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "bowl-cross-foe-5"
+        ]
+      },
+      "sha256": "d69167df6b621520e2a9710f331eaa3351c024df26a2de6506fb30ebf9ad7468",
+      "cell": 12,
+      "rect": {
+        "left": 1133,
+        "top": 729,
+        "width": 269,
+        "height": 354
+      },
+      "sheet": "cedar-tournament",
+      "file": "actor-15.webp"
+    }
+  ]
+}

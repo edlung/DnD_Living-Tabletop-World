@@ -13,10 +13,15 @@ import { expectUnreachable, holdsAny } from './support/sign-in.ts';
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off', video: 'off' });
 test.setTimeout(60000);
 
-const PRIVATE_ENTRY = /\/src\/workshop\/private\.tsx(?:\?|$)/;
+// The proxy bundle emits the lazy workshop entry and its imported styles
+// as separate requests. Exercise the same URLs for failures and late loads.
+const PRIVATE_ENTRY = /\/assets\/private-[\w-]{8,}\.js(?:\?|$)/;
+const PRIVATE_STYLE = /\/assets\/private-[\w-]{8,}\.css(?:\?|$)/;
 const privateGraph = (url: string) => {
   const path = new URL(url).pathname;
   return (
+    PRIVATE_ENTRY.test(path) ||
+    PRIVATE_STYLE.test(path) ||
     /^\/src\/workshop\/(?:private|editor|scenario-tab)\.tsx$/.test(path) ||
     /^\/src\/(?:styles\/workshop-|i18n\/ru-workshop-)(?:editor|generation|scenario|preview|pictures|editing|activation)\.(?:css|ts)$/.test(
       path,
@@ -100,8 +105,8 @@ test('only deliberate authenticated entry loads private tools, with one first pr
   expect(requests.count('GET', '/api/workshop/auth/session')).toBe(0);
   await page.getByRole('button', { name: 'Enter the workshop', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Your drafts', exact: true })).toBeVisible();
-  expect(requests.paths.some((path) => path.endsWith('/private.tsx'))).toBe(true);
-  expect(requests.paths.some((path) => path.endsWith('/workshop-editor.css'))).toBe(true);
+  expect(requests.paths.some((path) => PRIVATE_ENTRY.test(path))).toBe(true);
+  expect(requests.paths.some((path) => PRIVATE_STYLE.test(path))).toBe(true);
   expect(requests.count('POST', '/api/workshop/auth/redeem')).toBe(1);
   expect(requests.count('GET', '/api/workshop/auth/session')).toBe(1);
   await noCredentialKept(page, token);

@@ -72,22 +72,15 @@ export function coverageInventory(target: LiveTarget): ViewRequest[] {
   // open short rest (Stage 530), when players spend Hit Point Dice.
   if (target.kind === 'CHARACTER' || target.kind === 'DM') {
     views.push(scoped('rolls'), scoped('check-requests'), scoped('rest'));
-    // Table talk (ADR 0044 §1): a message signals whoever may read it.
-    views.push(scoped('chat'));
     // Handouts (§5): a new one signals its readers.
     views.push(scoped('handouts'));
     // Sealed envelopes (ADR 0073 §9): one sealed, opened or taken away signals who reads them —
     // from outside only: the inside is in no answer of the read.
     views.push(scoped('envelopes'));
   }
-  // Stars and wishes (ADR 0071 §2): a new one signals whoever reads it, the display's cast too.
-  if (target.kind === 'CHARACTER' || target.kind === 'DM' || target.display === true) {
-    views.push(scoped('reflections'));
-  }
-  // Cheers at the table (ADR 0072 §3): held a few seconds, shown on every screen and the display.
-  if (target.kind === 'CHARACTER' || target.kind === 'DM' || target.display === true) {
-    views.push(scoped('cheers'));
-  }
+  // Reflections and cheers belong to the books at the table.
+  if (target.kind === 'CHARACTER' || target.kind === 'DM')
+    views.push(scoped('reflections'), scoped('cheers'));
   // A quiet request for a pause (ADR 0073 §2): the DM reads every one, a character its own —
   // so another player's stream is never signalled by one.
   if (target.kind === 'CHARACTER' || target.kind === 'DM') views.push(scoped('pause-requests'));
@@ -97,11 +90,7 @@ export function coverageInventory(target: LiveTarget): ViewRequest[] {
   if (target.kind === 'CHARACTER' || target.kind === 'DM' || target.display === true) {
     views.push(scoped('marks'));
   }
-  if (target.display === true) {
-    // A table display (ADR 0042) also follows the table's rolls and the open join link.
-    views.push(scoped('rolls'), scoped('check-requests'));
-    views.push({ url: `${base}/display/join`, optional: true });
-  }
+  if (target.display === true) views.push(scoped('rolls'));
   // The client reads surroundings and entity context only for an acting character.
   const acting = target.kind === 'CHARACTER';
   if (acting) {

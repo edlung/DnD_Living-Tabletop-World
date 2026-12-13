@@ -28,6 +28,7 @@ registerRussian({
   'The screens cannot show this fight yet: they see a fight only once a character someone plays takes part in it.':
     'Экраны пока не могут показать этот бой: они видят бой, только когда в нём участвует персонаж, за которого кто-то играет.',
   'Full screen': 'Во весь экран',
+  'Leave full screen': 'Свернуть поле',
   'Unpair this screen?': 'Отключить этот экран?',
   Unpair: 'Отключить',
   Keep: 'Оставить',

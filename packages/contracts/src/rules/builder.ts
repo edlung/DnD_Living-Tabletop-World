@@ -1,4 +1,6 @@
 /** The character builder's contracts (docs/adr/0056-characters-from-the-srd.md §2). */
+export * from './ability-rolls.ts';
+export * from './hero-manuscript.ts';
 export {
   ABILITY_METHODS,
   POINT_BUY_BUDGET,

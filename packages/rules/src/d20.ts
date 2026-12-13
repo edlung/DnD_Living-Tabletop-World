@@ -19,6 +19,12 @@ export interface D20Result {
   readonly success: boolean;
 }
 
+/** Score the kept face while preserving the actual dice for the receipt and any reroll. */
+export function scoreD20(kept: number, modifier: number, minimum = 1) {
+  const natural = Math.max(kept, minimum);
+  return { natural, total: natural + modifier };
+}
+
 function rollD20(
   dice: Dice,
   advantage: boolean,
@@ -33,13 +39,16 @@ function rollD20(
 }
 
 /** Ability check or saving throw: success when the total meets or beats the DC. */
-export function d20Test(dice: Dice, options: D20Options): D20Result {
-  const { rolls, natural } = rollD20(
+export function d20Test(
+  dice: Dice,
+  options: D20Options & { readonly minimum?: number },
+): D20Result {
+  const { rolls, natural: kept } = rollD20(
     dice,
     options.advantage ?? false,
     options.disadvantage ?? false,
   );
-  const total = natural + options.modifier;
+  const { natural, total } = scoreD20(kept, options.modifier, options.minimum);
   return { rolls, natural, total, success: total >= options.target };
 }
 

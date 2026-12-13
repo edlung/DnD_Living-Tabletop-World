@@ -149,3 +149,5 @@ export {
   renderChroniclePrompt,
   type ChroniclePrompt,
 } from './chronicle-prompt.ts';
+
+export { writeHeroManuscript, hasHeroAuthor } from './hero-manuscript.ts';

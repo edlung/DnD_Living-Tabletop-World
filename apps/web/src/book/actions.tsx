@@ -6,12 +6,13 @@ import type {
   PreparedEncounterView,
   StartedPreparedEncounterResponse,
 } from '@ltw/contracts';
-import { HANDOUT_TEXT_MAX, HANDOUT_TITLE_MAX, STORY_CAST_CHARS } from '@ltw/contracts';
+import { HANDOUT_TEXT_MAX, HANDOUT_TITLE_MAX, manualCheckDifficulties } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
 import { useId, useRef, useState } from 'react';
 
 import { ApiError, type WorldApi } from '../api/client.ts';
 import { useDiceTable } from '../dice/table.tsx';
+import { checkGroups, checkOf } from '../dice/checks.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { optionWords } from './moments.ts';
 
@@ -142,6 +143,64 @@ function AskOption({
 }
 
 /** A check's options, each asked of a hero or of the whole party through the table's own request. */
+function ManualBookCheck({
+  difficulties,
+  heroes,
+}: {
+  readonly difficulties: number[];
+  readonly heroes: readonly EntityRef[];
+}) {
+  const t = useT();
+  const [choice, setChoice] = useState('');
+  const [dc, setDc] = useState(difficulties[0] ?? 0);
+  const check = checkOf(choice);
+  return (
+    <details className="dmb-asks">
+      <summary>{t('Ask for the roll')}</summary>
+      <label>
+        {t('Check')}
+        <select
+          value={choice}
+          onChange={(e) => {
+            setChoice(e.target.value);
+          }}
+        >
+          <option value="">{t('Choose…')}</option>
+          {checkGroups(t).map((group) => (
+            <optgroup key={group.label} label={group.label}>
+              {group.options.map((o) => (
+                <option key={o.value} value={o.value}>
+                  {o.label}
+                </option>
+              ))}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+      <label>
+        {t('DC')}
+        <select
+          value={dc}
+          onChange={(e) => {
+            setDc(Number(e.target.value));
+          }}
+        >
+          {difficulties.map((n) => (
+            <option key={n} value={n}>
+              {n}
+            </option>
+          ))}
+        </select>
+      </label>
+      {check && (
+        <ul>
+          <AskOption key={choice + '/' + String(dc)} option={{ check, dc }} heroes={heroes} />
+        </ul>
+      )}
+    </details>
+  );
+}
+
 export function AskRoll({
   check,
   heroes,
@@ -150,7 +209,13 @@ export function AskRoll({
   readonly heroes: readonly EntityRef[];
 }) {
   const t = useT();
-  if (check.options.length === 0 || heroes.length === 0) return null;
+  if (heroes.length === 0) return null;
+  if (check.options.length === 0) {
+    const difficulties = manualCheckDifficulties(check);
+    return difficulties.length ? (
+      <ManualBookCheck key={check.line} difficulties={difficulties} heroes={heroes} />
+    ) : null;
+  }
   return (
     <ul className="dmb-asks" aria-label={t('Ask for the roll')}>
       {check.options.map((option) => (
@@ -280,26 +345,18 @@ export function GiveHandout({ title, text }: { readonly title: string; readonly 
 export function CastToScreen({
   api,
   entityId,
-  words,
 }: {
   readonly api: WorldApi;
   readonly entityId: string;
-  /** The words read aloud with this picture, when the spread has them. */
-  readonly words: string | null;
 }) {
   const t = useT();
   const [state, setState] = useState<'idle' | 'busy' | 'shown' | 'failed'>('idle');
-  const cast = async (withWords: boolean) => {
+  const cast = async () => {
     setState('busy');
     try {
       await api.post<CastResponse>(
         'display/cast',
-        {
-          cast:
-            withWords && words !== null
-              ? { kind: 'story', entityId, text: words }
-              : { kind: 'picture', entityId },
-        },
+        { cast: { kind: 'scene', locationId: entityId } },
         AbortSignal.timeout(20_000),
       );
       setState('shown');
@@ -307,28 +364,17 @@ export function CastToScreen({
       setState('failed');
     }
   };
-  const fits = words !== null && words.length > 0 && words.length <= STORY_CAST_CHARS;
   return (
     <div className="dmb-cast">
       <button
         type="button"
         className="dmb-button"
         disabled={state === 'busy'}
-        onClick={() => void cast(false)}
+        onClick={() => void cast()}
       >
         <Glyph name="live" />
         {t('Show on the table’s screen')}
       </button>
-      {fits && (
-        <button
-          type="button"
-          className="dmb-button"
-          disabled={state === 'busy'}
-          onClick={() => void cast(true)}
-        >
-          {t('With the words read aloud')}
-        </button>
-      )}
       <span className="dmb-status" role="status">
         {state === 'shown' && t('The table’s screen shows it.')}
         {state === 'failed' && t('The screens could not be told. Try again.')}

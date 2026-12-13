@@ -212,6 +212,8 @@ function apply(state: WorldState, event: RecordedEvent): WorldState {
       return applySessionEnded(state, event);
     case 'CharacterSheetSet':
       return applyCharacterSheetSet(state, event);
+    case 'CharacterAbilityRolled':
+      return state;
     case 'ClueAdded':
       return applyClueAdded(state, event);
     case 'DisclosureSet':

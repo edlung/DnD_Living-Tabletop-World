@@ -22,7 +22,7 @@ import {
 import { loadCampaignActivationReview } from '../../apps/server/src/workshop/activation/review.ts';
 import { CampaignActivationWorker } from '../../apps/server/src/workshop/activation/worker.ts';
 import { LIBRARY_ROOT, bookJson, libraryJson } from './build.ts';
-import { LIBRARY, libraryCampaign } from './catalog.ts';
+import { LIBRARY, libraryCampaign, type LibraryCampaign } from './catalog.ts';
 
 const library = await loadCampaignLibrary();
 
@@ -78,10 +78,40 @@ async function activate(content: CampaignPackage) {
   return { state, revision: saved.revision };
 }
 
+function checkCast(campaign: LibraryCampaign) {
+  for (const { id, content } of campaign.variants) {
+    const storyCast = content.entities
+      .filter((e) => e.kind === 'npc' || e.kind === 'character')
+      .map((e) => e.key);
+    const fights = content.encounters.map((fight) => [
+      ...content.party,
+      ...fight.combatants.filter((p) => p.side === 'hostile').map((p) => p.entity),
+    ]);
+    for (const purpose of ['image', 'figure']) {
+      const art = new Map<string, string>();
+      for (const picture of campaign.pictures) {
+        if (picture.purpose !== purpose || (purpose === 'image' && picture.variant !== 'reference'))
+          continue;
+        for (const key of picture.subjects[id] ?? []) {
+          if (art.has(key)) throw Error('Ambiguous cast picture ' + key);
+          art.set(key, picture.sha256);
+        }
+      }
+      for (const cast of [storyCast, ...fights]) {
+        const hashes = cast.map((key) => art.get(key));
+        const label = [campaign.source.id, id, purpose].join('/');
+        expect(hashes, label).not.toContain(undefined);
+        expect(new Set(hashes).size, label).toEqual(cast.length);
+      }
+    }
+  }
+}
+
 describe('campaign library', () => {
   it('ships exactly what the campaigns build now', async () => {
     for (const source of LIBRARY) {
       const c = await libraryCampaign(source);
+      checkCast(c);
       const stored: unknown = JSON.parse(
         await readFile(new URL(`${source.id}/library.json`, LIBRARY_ROOT), 'utf8'),
       );

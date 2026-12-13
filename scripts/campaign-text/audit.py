@@ -36,10 +36,13 @@ def is_reference(field: str, value: str | None = None) -> bool:
     if value is not None and IDENTIFIER.fullmatch(value):
         return True
     return field in REFERENCE_FIELDS or field.endswith(('Id', 'Ids'))
-# Text the players hear or hold.
-PLAYER_FIELDS = {'readAloud', 'opening', 'pitch', 'setting', 'text', 'appearance', 'ending'}
 
-PLACEHOLDER = '\u0000'
+
+BOXED_FIELDS = {'opening', 'readAloud', 'ending', 'end'}
+SPOKEN_PLACEHOLDER = re.compile(
+    r'\[[А-Яа-яЁёA-Za-z][\w .-]*\]|„(?:…|\.\.\.)“|(?<!\w)_{2,}(?!\w)'
+)
+DIALOGUE = re.compile(r'«[^»]*»|"[^"]*"|„[^“]*“')
 SKILL_CONTEXT = r'(?:\(|Сл\b|СЛ\b|провер|[Мм]удрост|[Ии]нтеллект|броск|спасброс)'
 
 # (rule id, regex, replacement or None, description)
@@ -72,6 +75,13 @@ AGENCY = re.compile(
     r'\b[Вв]ы\s+(?:решаете|понимаете,|понимаете|чувствуете|боитесь|хотите|соглашаетесь|бросаетесь|'
     r'достаёте|нападаете|кричите|не можете|не в силах|невольно|улыбаетесь|вздрагиваете|'
     r'успокаиваетесь|радуетесь|сжимаете|отступаете|киваете|узнаёте в нём|вспоминаете)\b')
+# Only unquoted directions. People in the story can give orders, and a real table
+# or a group of travellers can be part of the scene.
+STAGE_DIRECTION = re.compile(
+    r'\b(?:игрок(?:и|а|у|ам|ами|ов)?|ведущий (?:читает|называет|решает|объявляет)|'
+    r'попросите|спросите|запишите|зачитайте|зафиксируйте|предложите|поблагодарите|'
+    r'разыграйте|отыграйте|подведите итог\w*|выдайте раздатку|прочтите|'
+    r'дайте (?:столу|каждому)|закончите|завершите|опишите|назовите|вне игры)\b', re.I)
 ABBREV = re.compile(r'(?<![\w.])(?:в|веч)\.\s?(?=\d)')
 LATIN_WORD = re.compile(r'(?<![\w/#.@-])[A-Za-z][A-Za-z]{2,}(?![\w/.@-])')
 KEBAB = re.compile(r'(?<![\w/#.@-])[a-z][a-z0-9]*(?:-[a-z0-9]+)+(?![\w/.@-])')
@@ -82,6 +92,20 @@ LATIN_OK = {'d20', 'd12', 'd10', 'd8', 'd6', 'd4', 'd100', 'XP', 'ImageGen', 'SR
 
 def words(s: str) -> int:
     return len(re.findall(r'[\wЀ-ӿ]+', s))
+
+
+def outside_dialogue(s: str) -> str:
+    """Keep character offsets, including after a long speech."""
+    return DIALOGUE.sub(lambda m: ' ' * len(m.group()), s)
+
+
+def player_pages(book: dict) -> set[str]:
+    return {
+        f'.chapters[{i}].pages[{j}].text'
+        for i, chapter in enumerate(book['chapters'])
+        for j, page in enumerate(chapter['pages'])
+        if page['voice'] == 'players'
+    }
 
 
 def sources() -> list[tuple[str, Path]]:
@@ -137,8 +161,8 @@ def audit(filter_: str | None = None, samples: int = 3):
         for p in files:
             try:
                 data[p] = json.loads(p.read_text('utf-8'))
-            except Exception:
-                continue
+            except json.JSONDecodeError as error:
+                raise ValueError(f'{p}: invalid campaign JSON: {error}') from error
         keys: set[str] = set()
         for v in data.values():
             collect_keys(v, keys)
@@ -156,6 +180,7 @@ def audit(filter_: str | None = None, samples: int = 3):
                     (camp, f'{p.name}{path}', text[a:(m.end() + 50) if m else 160]))
 
         for p, obj in data.items():
+            pages = player_pages(obj) if p.name == 'book.json' else set()
             for path, field, s in strings(obj):
                 for rule, rx, _rep, _desc in TERMS:
                     for m in re.finditer(rx, s):
@@ -173,7 +198,16 @@ def audit(filter_: str | None = None, samples: int = 3):
                     add('double-space', p, path, s, re.search('  ', s))
                 if re.search(r'(?<=\s)-(?=\s)', s):
                     add('hyphen-dash', p, path, s, re.search(r'(?<=\s)-(?=\s)', s))
+                marker = re.search(r'`', s)
+                if marker:
+                    add('markup-in-prose', p, path, s, marker)
                 minimum = MINIMUM.get(field)
+                page_note = p.name == 'book.json' and field == 'note' and '.pages[' in path
+                guide_note = p.name == 'table-guide.json' and field == 'text'
+                if field == 'dmNote' or page_note or guide_note:
+                    for block in s.splitlines():
+                        if words(block) > 300:
+                            add('dm-note-paragraph', p, path, block, None)
                 if p.name == 'world.json' and '.locations[' in path and field == 'description':
                     minimum = 30
                 if p.name.startswith('handouts') and field == 'text':
@@ -187,15 +221,41 @@ def audit(filter_: str | None = None, samples: int = 3):
                     hits[camp]['play-no-dialogue'] += 1
                     if len(examples['play-no-dialogue']) < 2000:
                         examples['play-no-dialogue'].append((camp, f'{p.name}{path}', s[:120]))
-                unquoted = re.sub(r'«[^»]*»', '', s)
-                if field in ('readAloud', 'opening', 'pitch'):
-                    m = READ_ALOUD_MECHANICS.search(unquoted)
+                # Outcomes in the route ledger and handout instructions are not narration.
+                spoken = path in pages or (
+                    field in BOXED_FIELDS and p.name != 'table-routes.json' and '.routes.' not in path
+                )
+                description = (field == 'appearance' or
+                               (field == 'description' and '.locations[' in path))
+                # Scene directions can use board notation. A spoken line should
+                # tell the DM where to pause and supply the value instead.
+                if field == 'play' or page_note or guide_note:
+                    for line in DIALOGUE.finditer(s):
+                        m = SPOKEN_PLACEHOLDER.search(s, line.start(), line.end())
+                        if m:
+                            add('read-aloud-placeholder', p, path, s, m)
+                            break
+                if field == 'outcome' and '.endings[' in path:
+                    m = SPOKEN_PLACEHOLDER.search(s)
                     if m:
-                        add('player-mechanics', p, path, s, m)
-                if field in ('readAloud', 'opening'):
+                        add('read-aloud-placeholder', p, path, s, m)
+                if not (spoken or description or field == 'pitch'):
+                    continue
+                unquoted = outside_dialogue(s)
+                if spoken or description:
+                    m = STAGE_DIRECTION.search(unquoted)
+                    if m:
+                        add('read-aloud-direction', p, path, s, m)
+                    m = SPOKEN_PLACEHOLDER.search(s)
+                    if m:
+                        add('read-aloud-placeholder', p, path, s, m)
                     m = AGENCY.search(unquoted)
                     if m:
                         add('player-agency', p, path, s, m)
+                if spoken or field == 'pitch':
+                    m = READ_ALOUD_MECHANICS.search(unquoted)
+                    if m:
+                        add('player-mechanics', p, path, s, m)
     return hits, examples
 
 

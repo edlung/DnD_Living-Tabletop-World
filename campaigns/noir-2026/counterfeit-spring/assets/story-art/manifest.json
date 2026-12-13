@@ -1,0 +1,435 @@
+{
+  "title": "Поддельная весна",
+  "sheets": {
+    "story-counterfeit-spring-1": {
+      "originalSha256": "34b1af55272a3ccd12deb19c2d1eddb79b5aa468f4e5b95c23b6f97eb3a5b426",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Поддельная весна. Вязовск — вымышленный город трамваев, проводных телефонов и бумажных заказов. Все художники живы, картины написаны в нынешнем сезоне. Листы персонажей третьего уровня — условные игровые профили:… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Стеклянная приёмная · Раиса до конца снимает обёрточную бумагу и прислоняет картину к стопке полотенец. Жёлтый сад… | Не трогая краску | Витрина и подпись | Три разных вопроса\nRow 2, from left to right: Wide view. Мастерская Тамары · Пятница, 20 апреля, утро. Лестница наверх начинается прямо у двери швейной мастерской, и чем выше,… | Не экзамен по живописи | Имя, которое уже было известно | Картон для узкого простенка\nRow 3, from left to right: Wide view. Гостиная Бирка · Суббота, 21 апреля, за окнами снова дождь. В гостиной Эдуарда Бирка горят шесть светильников сразу:… | Вещь подходит хозяину | Четыре целых бутона | Проверка собственной версии\nRow 4, from left to right: Wide view. Примерочная Крупиной · Воскресенье, 22 апреля. Модное ателье Лидии Крупиной закрыто для посетителей: на двери висит… | Пустая строка для Раисы | Цвет важнее имени | Дата на стойке доставки\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-counterfeit-spring-5": {
+      "originalSha256": "eb5c1dfcb6ab5f9e00eb0b1712400dca1225c54bee4042aa8c88a0d9973c95b2",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Поддельная весна. Вязовск — вымышленный город трамваев, проводных телефонов и бумажных заказов. Все художники живы, картины написаны в нынешнем сезоне. Листы персонажей третьего уровня — условные игровые профили:… Aesthetic: period detective fiction, smoke and rain, strong diagonal expressionist shadows and amber highlights, pre-war European architecture, 1930s. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Зимний салон · Понедельник, 23 апреля, утро. Зимний салон ещё не открылся для гостей: шторы задёрнуты наполовину,… | Вопрос, который уже задавали | До первого платежа | Три слова на одном столе\nRow 2, from left to right: Wide view. Комната дневного света · Вторник, 24 апреля. Комната дневного света снята на весь вечер. Большое северное окно отдаёт ровный… | Сумма не является приговором | Цена честного первого лица | Предложение с правом отказа\nRow 3, from left to right: Wide view. Комната дневного света · Четверг, 26 апреля, раннее утро. В северном окне Комнаты дневного света медленно светлеет небо, и… | Пустой мольберт тоже ответ | Проверка без судей | Два конверта\nRow 4, from left to right: Wide view. Зимний салон · Пятница, 27 апреля, шесть вечера. Зимний салон закрыт для обычных посетителей, и за плотными… | Условия до взгляда | Одно обещание напротив другого | Что действительно вернулось\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "two-yellow-gardens",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "d9efcd5bd633d070a0dc43cf898855061f8524df22ca6cd837002d9d755f29ea",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-yellow-gardens",
+      "page": "two-yellow-gardens-scene-1",
+      "file": "01-01.webp",
+      "sha256": "6090d144882ece6c33b92e1e1d6507fc9bf4819911468a20a77cce902a0b5629",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-yellow-gardens",
+      "page": "two-yellow-gardens-scene-2",
+      "file": "01-02.webp",
+      "sha256": "6749154ab05a52ea03d6a329d4f00b03349cdb9a813a1b8e44e82e833f2e43c6",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "two-yellow-gardens",
+      "page": "two-yellow-gardens-scene-3",
+      "file": "01-03.webp",
+      "sha256": "0b3bb66afd133bf907ed66a5f777016995e2c847a45325e6315313b312bc014c",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "variants-in-daylight",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "78ec4784b1019dd4c445d9a8795be60c726e3817bf3037cc92b6f08ebbc74ff4",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "variants-in-daylight",
+      "page": "variants-in-daylight-scene-1",
+      "file": "02-01.webp",
+      "sha256": "56ec4373698658d6987e80f13dd230c9f2b5abb24f68497971e89402b38f715c",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "variants-in-daylight",
+      "page": "variants-in-daylight-scene-2",
+      "file": "02-02.webp",
+      "sha256": "66edcfe93988a4093560ccaa8132fced0da7e58e33dfb35ce7e19b495d92d37e",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "variants-in-daylight",
+      "page": "variants-in-daylight-scene-3",
+      "file": "02-03.webp",
+      "sha256": "82178e606480cb4477b571ff07e1e3e828327f45233a759585849606b9c371f0",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "narrow-wall",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "9616bbdc8b56d3181de57279c84a3f448e00602b34343643ef1cea4a41331a68",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "narrow-wall",
+      "page": "narrow-wall-scene-1",
+      "file": "03-01.webp",
+      "sha256": "1f66883406a5479ab9309d7263382cca37d0165385e4afeb73b255144511f203",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "narrow-wall",
+      "page": "narrow-wall-scene-2",
+      "file": "03-02.webp",
+      "sha256": "a01882d8768d3750f1320847a470201fae67c92302a55082cf3c099abcaeeddd",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "narrow-wall",
+      "page": "narrow-wall-scene-3",
+      "file": "03-03.webp",
+      "sha256": "340d8bd5e26db8b022edeaeec5ad76490c0121caa853cf43b5fe8e9929ca922d",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "signed-innocence",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "98fbca5be34b9fbd4a98a177c2ce40c2ed1bd83890e305f384916193e8fdd3d1",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "signed-innocence",
+      "page": "signed-innocence-scene-1",
+      "file": "04-01.webp",
+      "sha256": "0cb8593c9e6c3bf9cdf6261976f811291c413a48daa02b947970665078aacc2c",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "signed-innocence",
+      "page": "signed-innocence-scene-2",
+      "file": "04-02.webp",
+      "sha256": "ef3fdc6666de4280f3211326543cfc6821e3646d50d02355f18331305c6897a8",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "signed-innocence",
+      "page": "signed-innocence-scene-3",
+      "file": "04-03.webp",
+      "sha256": "859cd608aa886149bdaa83d40b5d9bc6ddf1c8b14cf21c4d35d02d117ec28b10",
+      "sheet": "story-counterfeit-spring-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "polite-instructions",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "d4d4715988dd79cb192360539947b879b96adb03320a362707add04e3e744920",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "polite-instructions",
+      "page": "polite-instructions-scene-1",
+      "file": "05-01.webp",
+      "sha256": "40466badcce01b090b4a984a015860d0996c075b2b38398475f067b5316d8374",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "polite-instructions",
+      "page": "polite-instructions-scene-2",
+      "file": "05-02.webp",
+      "sha256": "bc8190a1cb57601518b6c66972328335a1b99bfcfc335cb132dc1e5e98e6bc59",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "polite-instructions",
+      "page": "polite-instructions-scene-3",
+      "file": "05-03.webp",
+      "sha256": "3bbd152539c62065a0b4a748449bcc9c171690f7fec45bfc8c4b43f3406cd1a2",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "price-of-return",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "a4e2b158b52d6bf523760aeb8724ea2962cf40fdac112ac35f6a2cf33e641f86",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-return",
+      "page": "price-of-return-scene-1",
+      "file": "06-01.webp",
+      "sha256": "b888cdc942b39a44a4e301220902377dc8a1800f7b282346c0d4a470900362ce",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-return",
+      "page": "price-of-return-scene-2",
+      "file": "06-02.webp",
+      "sha256": "3db90641982fe920721a6333410bbbfa0e68d7c6cb1deb49f2182d72a9dcdc12",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "price-of-return",
+      "page": "price-of-return-scene-3",
+      "file": "06-03.webp",
+      "sha256": "49c714a9af4c87467f6469926042a8ad80dbe573f84ecbe3f29c748b62e9ade9",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "daylight-permission",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "5ea0e611004962727f17bee901c1fb0f864d5e750c509f95dc5ca49457809da9",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "daylight-permission",
+      "page": "daylight-permission-scene-1",
+      "file": "07-01.webp",
+      "sha256": "4827858e0893cfeee201022097be6753ce694e434d34858e3806e67d2417a8ed",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "daylight-permission",
+      "page": "daylight-permission-scene-2",
+      "file": "07-02.webp",
+      "sha256": "65f85c160a2ceb37209ef47d711c1c278a02c0ee0d2fe19cce53364ecd30d646",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "daylight-permission",
+      "page": "daylight-permission-scene-3",
+      "file": "07-03.webp",
+      "sha256": "7f668bbf9153d4cdf5ea7adca8055de7aca344ca0f8d6ba8be406c94c4255cfa",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "honest-price",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "ad10b2ec4de154b270e137df73d5114e8e810fd6a60038d9dd784a32e12ee99f",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "honest-price",
+      "page": "honest-price-scene-1",
+      "file": "08-01.webp",
+      "sha256": "414e06320f4cf93f5494d541af2340102790a72626deb4b09be86b11b3fe6a09",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "honest-price",
+      "page": "honest-price-scene-2",
+      "file": "08-02.webp",
+      "sha256": "7a0dbd41720d89cee746a3d95c37236070ddc0552fdfb164d035ef7317c8c0ce",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "honest-price",
+      "page": "honest-price-scene-3",
+      "file": "08-03.webp",
+      "sha256": "ada995b40619a746e68f305c0797ea998ab835b17304d0da62e68a6f8b0e435a",
+      "sheet": "story-counterfeit-spring-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

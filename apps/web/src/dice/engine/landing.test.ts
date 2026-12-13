@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import { landOn, percentile, rotate, topSlot, type Quat } from './landing.ts';
-import { solidOf } from './solids.ts';
+import { dot, solidOf } from './solids.ts';
 import { simulate } from './simulate.ts';
 import { throwRandom } from '../visual-random.ts';
 
@@ -32,15 +32,19 @@ describe('landing a die on the server’s value', () => {
     expect([x, y, z].map((n) => Math.round(n * 1e6) / 1e6)).toEqual([0, 1, 0]);
   });
 
-  it('finds the face on top, and moves the value there with one swap', () => {
+  it('lands every cube value on top while keeping opposite faces seven apart in sum', () => {
     const d6 = solidOf('d6');
     const top = topSlot(d6, [0, 0, 0, 1]);
     // The face whose normal is +y.
     expect(d6.normals[top]).toEqual([0, 1, 0]);
-    for (let value = 1; value <= 6; value += 1) {
-      const labels = landOn(d6.labels, top, value);
-      expect(labels[top]).toBe(value);
-      expect([...labels].sort()).toEqual([...d6.labels].sort());
+    for (const [slot, normal] of d6.normals.entries()) {
+      const opposite = d6.normals.findIndex((other) => dot(normal, other) < -0.99);
+      for (let value = 1; value <= 6; value += 1) {
+        const labels = landOn(d6.labels, slot, value);
+        expect(labels[slot]).toBe(value);
+        expect(labels[opposite]).toBe(7 - value);
+        expect([...labels].sort()).toEqual([...d6.labels].sort());
+      }
     }
   });
 

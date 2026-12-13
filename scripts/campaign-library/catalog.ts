@@ -1,6 +1,7 @@
 import { tableRoutes } from '../campaign-shared/table-routes.ts';
 import { withStartingGear } from './starting-gear.ts';
 import { createHash } from 'node:crypto';
+import { individualFoes } from './individual-foes.ts';
 import { existsSync, readFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 
@@ -152,6 +153,12 @@ const playersLabel = (n: number) =>
 
 const outlineForTable = (root: URL) =>
   tableRoutes(root).map((route) => route.name + '. ' + route.steps.join(' '));
+
+/** The source-only importer verifies the original package before applying the
+ * same table additions here. No added identity is granted to a source-only game. */
+export function forTable(root: URL, content: CampaignPackage): CampaignPackage {
+  return variantOf('source', '', content, worldMapOf(root), outlineForTable(root)).content;
+}
 
 function variantOf(
   id: string,
@@ -326,7 +333,7 @@ async function picturesOf(
       subjects: restrict(Object.fromEntries(variants.map((v) => [v.id, [map.location]]))),
     });
   }
-  return pictures;
+  return individualFoes(root, variants, pictures);
 }
 
 /** The world map's picture, bound to the map place of every variant that has it. */

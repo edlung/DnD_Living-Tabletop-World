@@ -49,21 +49,23 @@ export function ChapterPath({
   };
   return (
     <section className="dmb-path" aria-labelledby={titleId}>
-      <div className="dmb-path-head">
-        <h3 id={titleId} tabIndex={-1}>
-          {t('Contents')}
-        </h3>
-        <button type="button" className="dmb-button" onClick={onMap}>
-          <Glyph name="map" />
-          {t('Open the map of places')}
-        </button>
+      <div className="dmb-path-front">
+        <div className="dmb-path-head">
+          <h3 id={titleId} tabIndex={-1}>
+            {t('Contents')}
+          </h3>
+          <button type="button" className="dmb-button" onClick={onMap}>
+            <Glyph name="map" />
+            {t('Open the map of places')}
+          </button>
+        </div>
+        {book.order !== undefined && <p className="dmb-path-order">{book.order}</p>}
+        <p className="dmb-path-order">
+          {t(
+            'Any chapter can be opened. The ribbon moves only when you turn the page or lay it yourself.',
+          )}
+        </p>
       </div>
-      {book.order !== undefined && <p className="dmb-path-order">{book.order}</p>}
-      <p className="dmb-path-order">
-        {t(
-          'Any chapter can be opened. The ribbon moves only when you turn the page or lay it yourself.',
-        )}
-      </p>
       <ol className="dmb-path-list">
         {pathOf(book, place, found).map((stop) => {
           const leaf = first(stop);
@@ -99,6 +101,7 @@ export function ChapterPath({
                       onRead(leaf);
                     }}
                   >
+                    <Glyph name="chapter" />
                     {t('Read the chapter')}
                   </button>
                   {stop.state !== 'here' && (
@@ -129,6 +132,7 @@ export function ChapterPath({
                         onPlayed(stop.chapter.key, stop.state !== 'played');
                       }}
                     >
+                      <Glyph name={stop.state === 'played' ? 'history' : 'confirm'} />
                       {stop.state === 'played' ? t('Not played yet') : t('Mark as played')}
                     </button>
                   )}

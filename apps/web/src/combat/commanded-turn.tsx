@@ -10,10 +10,10 @@ import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { useReservedHeight } from '../shell/reserved-height.ts';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { useCombatantLabels } from './labels.ts';
 import type { MoveOption } from './move-options.ts';
-import { moveLabel } from './move-words.ts';
+import { moveGlyph, moveLabel } from './move-words.ts';
 
 /**
  * The turn of a creature the player's character commands (docs/adr/0044-online-play.md §7): the
@@ -125,6 +125,7 @@ export function CommandedTurn({
               });
             }}
           >
+            <PlayerActionGlyph name={moveGlyph(option)} />
             {moveLabel(t, option)}
           </button>
         ))}
@@ -137,6 +138,7 @@ export function CommandedTurn({
               onRun({ kind: 'command', command: one.command });
             }}
           >
+            <PlayerActionGlyph name="melee" />
             {one.label}
           </button>
         ))}
@@ -149,6 +151,7 @@ export function CommandedTurn({
               onRun({ kind: 'command', command: suggestion.command });
             }}
           >
+            <PlayerActionGlyph name="confirm" />
             {t('Do it')}
           </button>
         )}
@@ -162,6 +165,7 @@ export function CommandedTurn({
             });
           }}
         >
+          <PlayerActionGlyph name="end-turn" />
           {t('End its turn')}
         </button>
       </div>

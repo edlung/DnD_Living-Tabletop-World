@@ -29,7 +29,7 @@
 .keepsake-form select {
   width: 100%;
   border-color: var(--page-ink-muted);
-  background: var(--page);
+  background-color: var(--page);
   color: var(--page-ink);
   /* 16px: a smaller field makes a phone zoom the page when it takes focus. */
   font-size: 1rem;
@@ -120,7 +120,7 @@
 .campaign-end .stars-form textarea,
 .campaign-end .keepsake-form select {
   border-color: var(--field-edge);
-  background: color-mix(in srgb, var(--ink-950) 70%, transparent);
+  background-color: color-mix(in srgb, var(--ink-950) 70%, transparent);
   color: var(--text);
 }
 /* On the sheet the form does not scroll inside a card: its buttons stand after its fields. */

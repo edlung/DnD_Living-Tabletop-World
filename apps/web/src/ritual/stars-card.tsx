@@ -3,7 +3,7 @@ import { useT } from '@ltw/ui';
 import { useEffect, useId, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { openSession, starsOf, useReflections, writeReflection } from './reflections.ts';
 import { WordsList } from './stars-list.tsx';
 
@@ -126,9 +126,11 @@ export function StarsCard({
               className="primary-button"
               disabled={busy || (empty && mine === null)}
             >
+              <PlayerActionGlyph name="confirm" />
               {t('Keep them')}
             </button>
             <button type="button" disabled={busy} onClick={fold}>
+              <PlayerActionGlyph name="time" />
               {t('Not now')}
             </button>
           </div>
@@ -178,6 +180,7 @@ export function StarsCard({
                 setOpen(true);
               }}
             >
+              <PlayerActionGlyph name="chronicle" />
               {mine ? t('Change mine') : t('Write mine')}
             </button>
           </div>

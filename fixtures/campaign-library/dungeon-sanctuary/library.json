@@ -14,47 +14,48 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "1c67dbcfb718a32ee5927589d39a046a7b1f3f237d0612fec8a0efc6f8ab0dff"
+   "digest": "1a0f2d36c0eb82f8c982da91ca42801ae8bc32dab27ac7ddfa082692aee3b74d"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "564975e11b13082531345d8e80dd9ce67d3d6d3b5ab0bcaa42fb91ef5d09dffa"
+   "digest": "f0f527fcc39b81ebb9af4aebde50acca920b286d5e5a5208494e91471f071626"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "5a33f74e461dbe3db850d877ea2c940f2b95f1eeb0ecf190bcd9ea24e61da0e8"
+   "digest": "6e71b5b3a7f9515fd20fa182b8f405b9466139390cc16ad4f9835d25bedcee70"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "2f162a86c18f8aaa43715966c548ceec91f3a63730b14be91228725cb87d42b7"
+   "digest": "e1cdfdc9b0976c9a62d9c8ab99106aa49a1a915aeacadddd1caefeacbc6b09fe"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "35a3898e0114727edde41ed1a7b77e208033ecc77c6ba512855ed3aa32fe0634"
+   "digest": "fc7cefecb77cf84d424ae462e5616603603564e1aac4953b6854dda1cbe2fa65"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "ba2c86eda7c264c497c56383d6b64dc23c3e7b586210dab35ae78ad967032f2b"
+   "digest": "b7094caa8c1558debdb04eeaffd6d2b1967d04a5e1763d4e93f3b0bf318e265f"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "fd3fd11676c892de0bbfb0bcf327630c57b9b73c85f79f32a05724a94d155900"
+  "sha256": "7ba66104290d6684c1e1aee531a84281aed4f3b70f91faaa2768ee210ab42ff8",
+  "illustrations": "campaigns/fantasy-2026/dungeon-sanctuary/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1247,306 +1248,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-7171879953.webp",
-   "sha256": "d4983b6b600d7e65da862c91cda64fd0eec8d0b18458194b6557c1e9a687207f",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Меловая коза",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2"
-    ],
-    "4-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3"
-    ],
-    "5-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3"
-    ],
-    "6-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4"
-    ],
-    "7-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4",
-     "chalk-goats-foe-5"
-    ],
-    "8-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4",
-     "chalk-goats-foe-5",
-     "chalk-goats-foe-6"
-    ]
-   },
-   "file": "foe-7171879953.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-7171879953.webp",
-   "sha256": "d4983b6b600d7e65da862c91cda64fd0eec8d0b18458194b6557c1e9a687207f",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Меловая коза",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2"
-    ],
-    "4-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3"
-    ],
-    "5-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3"
-    ],
-    "6-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4"
-    ],
-    "7-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4",
-     "chalk-goats-foe-5"
-    ],
-    "8-players": [
-     "chalk-goats-foe-1",
-     "chalk-goats-foe-2",
-     "chalk-goats-foe-3",
-     "chalk-goats-foe-4",
-     "chalk-goats-foe-5",
-     "chalk-goats-foe-6"
-    ]
-   },
-   "file": "foe-7171879953--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-7171879953.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-1d827f2298.webp",
-   "sha256": "f7a768e37435d52441910b2c9f494dde0db81e04e6feee3d6835c0b630a07767",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Камышовый гусь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2"
-    ],
-    "4-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3"
-    ],
-    "5-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3"
-    ],
-    "6-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4"
-    ],
-    "7-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4",
-     "reed-geese-foe-5"
-    ],
-    "8-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4",
-     "reed-geese-foe-5",
-     "reed-geese-foe-6"
-    ]
-   },
-   "file": "foe-1d827f2298.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-1d827f2298.webp",
-   "sha256": "f7a768e37435d52441910b2c9f494dde0db81e04e6feee3d6835c0b630a07767",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Камышовый гусь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2"
-    ],
-    "4-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3"
-    ],
-    "5-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3"
-    ],
-    "6-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4"
-    ],
-    "7-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4",
-     "reed-geese-foe-5"
-    ],
-    "8-players": [
-     "reed-geese-foe-1",
-     "reed-geese-foe-2",
-     "reed-geese-foe-3",
-     "reed-geese-foe-4",
-     "reed-geese-foe-5",
-     "reed-geese-foe-6"
-    ]
-   },
-   "file": "foe-1d827f2298--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-1d827f2298.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-27d205550b.webp",
-   "sha256": "63ab7b708ce5b7e2180623716420abf4cc2a6584458dff88431a69d115d0e982",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Доброволец с мягким щитом",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2"
-    ],
-    "4-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3"
-    ],
-    "5-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3"
-    ],
-    "6-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4"
-    ],
-    "7-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4",
-     "courtesy-drill-foe-5"
-    ],
-    "8-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4",
-     "courtesy-drill-foe-5",
-     "courtesy-drill-foe-6"
-    ]
-   },
-   "file": "foe-27d205550b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-27d205550b.webp",
-   "sha256": "63ab7b708ce5b7e2180623716420abf4cc2a6584458dff88431a69d115d0e982",
-   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Доброволец с мягким щитом",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2"
-    ],
-    "4-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3"
-    ],
-    "5-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3"
-    ],
-    "6-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4"
-    ],
-    "7-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4",
-     "courtesy-drill-foe-5"
-    ],
-    "8-players": [
-     "courtesy-drill-foe-1",
-     "courtesy-drill-foe-2",
-     "courtesy-drill-foe-3",
-     "courtesy-drill-foe-4",
-     "courtesy-drill-foe-5",
-     "courtesy-drill-foe-6"
-    ]
-   },
-   "file": "foe-27d205550b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-27d205550b.webp"
-  },
-  {
    "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/npcs-ruta-troll.webp",
    "sha256": "e91d4a067860b7a8e5aa606933944944934c681cc2893e76326812f14177bcf2",
    "originalSha256": "4915f4c84ddb0ef98e04ffe0e63d79c6e06eaf3d5eed18832d7fdbc419b7d74e",
@@ -2005,6 +1706,960 @@
     ],
     "8-players": [
      "ramp-yard"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-7171879953.webp",
+   "sha256": "d4983b6b600d7e65da862c91cda64fd0eec8d0b18458194b6557c1e9a687207f",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Меловая коза",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "chalk-goats-foe-1"
+    ],
+    "4-players": [
+     "chalk-goats-foe-1"
+    ],
+    "5-players": [
+     "chalk-goats-foe-1"
+    ],
+    "6-players": [
+     "chalk-goats-foe-1"
+    ],
+    "7-players": [
+     "chalk-goats-foe-1"
+    ],
+    "8-players": [
+     "chalk-goats-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-7171879953.webp",
+   "sha256": "d4983b6b600d7e65da862c91cda64fd0eec8d0b18458194b6557c1e9a687207f",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Меловая коза",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "chalk-goats-foe-1"
+    ],
+    "4-players": [
+     "chalk-goats-foe-1"
+    ],
+    "5-players": [
+     "chalk-goats-foe-1"
+    ],
+    "6-players": [
+     "chalk-goats-foe-1"
+    ],
+    "7-players": [
+     "chalk-goats-foe-1"
+    ],
+    "8-players": [
+     "chalk-goats-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "93496ab08c1e30c3e157b010c1b79e8a7627919b149b8ee20de637caf699d460",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 1. Меловая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "chalk-goats-foe-2"
+    ],
+    "4-players": [
+     "chalk-goats-foe-2"
+    ],
+    "5-players": [
+     "chalk-goats-foe-2"
+    ],
+    "6-players": [
+     "chalk-goats-foe-2"
+    ],
+    "7-players": [
+     "chalk-goats-foe-2"
+    ],
+    "8-players": [
+     "chalk-goats-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "93496ab08c1e30c3e157b010c1b79e8a7627919b149b8ee20de637caf699d460",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 1. Меловая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "chalk-goats-foe-2"
+    ],
+    "4-players": [
+     "chalk-goats-foe-2"
+    ],
+    "5-players": [
+     "chalk-goats-foe-2"
+    ],
+    "6-players": [
+     "chalk-goats-foe-2"
+    ],
+    "7-players": [
+     "chalk-goats-foe-2"
+    ],
+    "8-players": [
+     "chalk-goats-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "9ca245e21d04ebba4da46b98df346d1a7de69093a8e216bc29081c15841f0163",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 2. Меловая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "chalk-goats-foe-3"
+    ],
+    "5-players": [
+     "chalk-goats-foe-3"
+    ],
+    "6-players": [
+     "chalk-goats-foe-3"
+    ],
+    "7-players": [
+     "chalk-goats-foe-3"
+    ],
+    "8-players": [
+     "chalk-goats-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "9ca245e21d04ebba4da46b98df346d1a7de69093a8e216bc29081c15841f0163",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 2. Меловая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "chalk-goats-foe-3"
+    ],
+    "5-players": [
+     "chalk-goats-foe-3"
+    ],
+    "6-players": [
+     "chalk-goats-foe-3"
+    ],
+    "7-players": [
+     "chalk-goats-foe-3"
+    ],
+    "8-players": [
+     "chalk-goats-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "cd964f71e5e0898aef392422fc3588b7928f824ff2aa4133e89dbb9fbb94d56a",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 3. Меловая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "chalk-goats-foe-4"
+    ],
+    "7-players": [
+     "chalk-goats-foe-4"
+    ],
+    "8-players": [
+     "chalk-goats-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "cd964f71e5e0898aef392422fc3588b7928f824ff2aa4133e89dbb9fbb94d56a",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 3. Меловая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "chalk-goats-foe-4"
+    ],
+    "7-players": [
+     "chalk-goats-foe-4"
+    ],
+    "8-players": [
+     "chalk-goats-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "deda859c516ff9f95306cb0cf2588cacfcf115acee071c61d9cbe77bccb7c556",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 4. Меловая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "chalk-goats-foe-5"
+    ],
+    "8-players": [
+     "chalk-goats-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "deda859c516ff9f95306cb0cf2588cacfcf115acee071c61d9cbe77bccb7c556",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 4. Меловая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "chalk-goats-foe-5"
+    ],
+    "8-players": [
+     "chalk-goats-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "85849798bbbac84e38883b985dcb7cca36e7d185bcf7c9a853b559fce9be395b",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 5. Меловая коза",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "chalk-goats-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "85849798bbbac84e38883b985dcb7cca36e7d185bcf7c9a853b559fce9be395b",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 5. Меловая коза",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "8-players": [
+     "chalk-goats-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-1d827f2298.webp",
+   "sha256": "f7a768e37435d52441910b2c9f494dde0db81e04e6feee3d6835c0b630a07767",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Камышовый гусь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reed-geese-foe-1"
+    ],
+    "4-players": [
+     "reed-geese-foe-1"
+    ],
+    "5-players": [
+     "reed-geese-foe-1"
+    ],
+    "6-players": [
+     "reed-geese-foe-1"
+    ],
+    "7-players": [
+     "reed-geese-foe-1"
+    ],
+    "8-players": [
+     "reed-geese-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-1d827f2298.webp",
+   "sha256": "f7a768e37435d52441910b2c9f494dde0db81e04e6feee3d6835c0b630a07767",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Камышовый гусь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reed-geese-foe-1"
+    ],
+    "4-players": [
+     "reed-geese-foe-1"
+    ],
+    "5-players": [
+     "reed-geese-foe-1"
+    ],
+    "6-players": [
+     "reed-geese-foe-1"
+    ],
+    "7-players": [
+     "reed-geese-foe-1"
+    ],
+    "8-players": [
+     "reed-geese-foe-1"
+    ]
+   },
+   "file": "encounter-actor-7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "14d3f18e0493c5b1f0f8e0c40dc5cb5c8b1a9b4a3f4a8919ef6c0a5373dfda8d",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 6. Камышовый гусь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "reed-geese-foe-2"
+    ],
+    "4-players": [
+     "reed-geese-foe-2"
+    ],
+    "5-players": [
+     "reed-geese-foe-2"
+    ],
+    "6-players": [
+     "reed-geese-foe-2"
+    ],
+    "7-players": [
+     "reed-geese-foe-2"
+    ],
+    "8-players": [
+     "reed-geese-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "14d3f18e0493c5b1f0f8e0c40dc5cb5c8b1a9b4a3f4a8919ef6c0a5373dfda8d",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 6. Камышовый гусь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "3-players": [
+     "reed-geese-foe-2"
+    ],
+    "4-players": [
+     "reed-geese-foe-2"
+    ],
+    "5-players": [
+     "reed-geese-foe-2"
+    ],
+    "6-players": [
+     "reed-geese-foe-2"
+    ],
+    "7-players": [
+     "reed-geese-foe-2"
+    ],
+    "8-players": [
+     "reed-geese-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "c0c178c0942da724bf2724dd8162908e92b118ca7e7865bb9194acd0a80226dd",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 7. Камышовый гусь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "reed-geese-foe-3"
+    ],
+    "5-players": [
+     "reed-geese-foe-3"
+    ],
+    "6-players": [
+     "reed-geese-foe-3"
+    ],
+    "7-players": [
+     "reed-geese-foe-3"
+    ],
+    "8-players": [
+     "reed-geese-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "c0c178c0942da724bf2724dd8162908e92b118ca7e7865bb9194acd0a80226dd",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 7. Камышовый гусь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "4-players": [
+     "reed-geese-foe-3"
+    ],
+    "5-players": [
+     "reed-geese-foe-3"
+    ],
+    "6-players": [
+     "reed-geese-foe-3"
+    ],
+    "7-players": [
+     "reed-geese-foe-3"
+    ],
+    "8-players": [
+     "reed-geese-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "12004b251fe2a22dcd1f62e842ae8e7ad3e82c15ccbcc68be4f0297a9df66b33",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 8. Камышовый гусь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "reed-geese-foe-4"
+    ],
+    "7-players": [
+     "reed-geese-foe-4"
+    ],
+    "8-players": [
+     "reed-geese-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "12004b251fe2a22dcd1f62e842ae8e7ad3e82c15ccbcc68be4f0297a9df66b33",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 8. Камышовый гусь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "6-players": [
+     "reed-geese-foe-4"
+    ],
+    "7-players": [
+     "reed-geese-foe-4"
+    ],
+    "8-players": [
+     "reed-geese-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "864dda8ae0169b4c42799b2af672715b66b07d63faea4a4d67c8a37ebefc9e24",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 9. Камышовый гусь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "reed-geese-foe-5"
+    ],
+    "8-players": [
+     "reed-geese-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "864dda8ae0169b4c42799b2af672715b66b07d63faea4a4d67c8a37ebefc9e24",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 9. Камышовый гусь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "7-players": [
+     "reed-geese-foe-5"
+    ],
+    "8-players": [
+     "reed-geese-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "87a9f29735084d4414f4f774b781447336ffad21a390789a595190e2042477a8",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 10. Камышовый гусь",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "reed-geese-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "87a9f29735084d4414f4f774b781447336ffad21a390789a595190e2042477a8",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 10. Камышовый гусь",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "8-players": [
+     "reed-geese-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-27d205550b.webp",
+   "sha256": "63ab7b708ce5b7e2180623716420abf4cc2a6584458dff88431a69d115d0e982",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Доброволец с мягким щитом",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "4-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/table/foes-foe-27d205550b.webp",
+   "sha256": "63ab7b708ce5b7e2180623716420abf4cc2a6584458dff88431a69d115d0e982",
+   "originalSha256": "2ff2a376b831cdbfbbcaeb6257bd775a4eb28a79a8d7236178be131a74bc7ea8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Доброволец с мягким щитом",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "4-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-1"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-1"
+    ]
+   },
+   "file": "encounter-actor-13--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "b8ba093bbe28d08afc699670372a4ef3a225080270d85c0a3c44090851e31413",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 11. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "4-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "b8ba093bbe28d08afc699670372a4ef3a225080270d85c0a3c44090851e31413",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 11. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "4-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-2"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "23e9695dae73859736f0db98e825d89aa2096700ea2e98e334ed8097fbbde4ce",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 12. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "23e9695dae73859736f0db98e825d89aa2096700ea2e98e334ed8097fbbde4ce",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 12. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "4-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "5-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "6-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-3"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "47b22358c959d13b302b4f31874a2e1cfb7fa26a2ceea47ee89be4f9a2e40515",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 13. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "courtesy-drill-foe-4"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-4"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "47b22358c959d13b302b4f31874a2e1cfb7fa26a2ceea47ee89be4f9a2e40515",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 13. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "6-players": [
+     "courtesy-drill-foe-4"
+    ],
+    "7-players": [
+     "courtesy-drill-foe-4"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17.webp",
+   "sha256": "d0f8c7cd1449d91795f42c47999ff30d90b2d30d2feb30656f97a1b302a3486c",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 14. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "courtesy-drill-foe-5"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-17.webp",
+   "file": "encounter-actor-17--figure.webp",
+   "sha256": "d0f8c7cd1449d91795f42c47999ff30d90b2d30d2feb30656f97a1b302a3486c",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 14. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp",
+   "subjects": {
+    "7-players": [
+     "courtesy-drill-foe-5"
+    ],
+    "8-players": [
+     "courtesy-drill-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18.webp",
+   "sha256": "07a361e7063de0a333d24f895221ddc559ebdbc17a91ac6db62b4bc3254be6a8",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 15. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "8-players": [
+     "courtesy-drill-foe-6"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/fantasy-2026/dungeon-sanctuary/assets/encounter-art/actor-18.webp",
+   "file": "encounter-actor-18--figure.webp",
+   "sha256": "07a361e7063de0a333d24f895221ddc559ebdbc17a91ac6db62b4bc3254be6a8",
+   "originalSha256": "94ac327c5805830540d147d7e79b3e2114c14447521023c08e49c471df0dfd08",
+   "generated": "2026-12-12",
+   "prompt": "Sheet dungeon-sanctuary, cell 15. Доброволец с мягким щитом",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp",
+   "subjects": {
+    "8-players": [
+     "courtesy-drill-foe-6"
     ]
    }
   },

@@ -1,0 +1,8 @@
+{
+  "engine": "chromium",
+  "selectedMs": [3100, 7000, 15000],
+  "shownMs": [3105, 7005, 15005],
+  "retainedSelection": "20",
+  "selectedExpiredAtMs": 119931,
+  "lastOfferExpiredAtMs": 131279
+}

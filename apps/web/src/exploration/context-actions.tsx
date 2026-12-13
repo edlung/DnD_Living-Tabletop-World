@@ -9,7 +9,7 @@ import type {
 import { useId, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { actionGlyph } from '../visual/glyph-map.ts';
 import { commandFor } from './action-bindings.ts';
 import { ConversationOptions } from './conversation-options.tsx';
@@ -111,6 +111,7 @@ export function ContextActions({
           <Glyph name="talk" />
           <p>{t('What you can say to {name} is in your conversation.', { name })}</p>
           <button type="button" className="conversation-go" onClick={onShowConversation}>
+            <PlayerActionGlyph name="talk" />
             {t('Go to the conversation')}
           </button>
         </div>

@@ -14,40 +14,41 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "f1953689fedfddcaa22efa3a5c1b67cc5e109ecffceef862f5365a11936864a2"
+   "digest": "7980b1c5753ad1b31860395fb53b20324836be229e364130e49088ea742161e2"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "3f164b3233cea4b53b31dfb07bc8bfc5bbdbac1849269ac8c831341b6f4bde02"
+   "digest": "14eeacd5950dbbad5232c5a996923d7be06b1f31d720bee947bfaa032066f06b"
   },
   {
    "id": "without-boris",
    "players": 3,
    "label": "3 игрока, без героя «Борис Камнелист»",
    "file": "packages/without-boris.json",
-   "digest": "57b1f98401f3fa35f8fbf5158b2c49cc436f120039498c29583459efaa3a8fe4"
+   "digest": "f635a436bdae6f5be94048c0b2cc9dd696df5718eec89de3bc973e94a54c27a6"
   },
   {
    "id": "without-nika",
    "players": 3,
    "label": "3 игрока, без героя «Ника Вереск»",
    "file": "packages/without-nika.json",
-   "digest": "1f00438ef393d8b4c431a09e2fd15fc44ecb1c2d51234e15a6f773c36b8186d9"
+   "digest": "d67f604c48b2165efdf988533e0390f923c66907ce61a0dbe4acd619562a2ac4"
   },
   {
    "id": "without-yara",
    "players": 3,
    "label": "3 игрока, без героя «Яра Медуница»",
    "file": "packages/without-yara.json",
-   "digest": "2e4189c7890d0f23315cdf4344fee50538b5bf587d5bc56b7c1f9033e0916376"
+   "digest": "e2dde5cf6d52f5e79b276c5cdcb05f7e3d954a2d7376f52602efb58f884221aa"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "01ca24aa4c3be357824c59885bb5672b45762bcf44d4544e4b10380d87bb8a25"
+  "sha256": "d096965301af12653fec4358f652c573ea6d259e936bc0d32fa9aa7562135459",
+  "illustrations": "campaigns/acorn-express/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -794,126 +795,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/acorn-express/assets/runtime/gardener.webp",
-   "sha256": "fece4d4a5a60d639b275424e3aba4a608f0136ae2ef6d24cc183190f051e8c31",
-   "originalSha256": "b29cfa7f29c539454b708841979521daee9d086b5a14050f3faa979447e17d65",
-   "generated": "2026-11-08",
-   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical maintenance garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers for carrying plant pots, a tiny folded watering spout. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.\nOriginal premium family tabletop adventure illustration. Lush hand-painted gouache and colored-pencil grain on subtly textured paper, cinematic depth, exquisite tactile wood, leaves, wool and glass. A distinctive woodland railway world: chestnut red, jade green, soft cream, honey amber and misty lilac. Richly layered, elegant and emotionally warm, adventurous for children and adults; believable construction and expressive natural forms. No existing franchise, no lettering, no text, no logo, no watermark, no UI, no horror, no violence.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "original-party": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-boris": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-nika": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-yara": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ]
-   },
-   "file": "gardener.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/acorn-express/assets/runtime/gardener.webp",
-   "sha256": "fece4d4a5a60d639b275424e3aba4a608f0136ae2ef6d24cc183190f051e8c31",
-   "originalSha256": "b29cfa7f29c539454b708841979521daee9d086b5a14050f3faa979447e17d65",
-   "generated": "2026-11-08",
-   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical maintenance garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers for carrying plant pots, a tiny folded watering spout. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.\nOriginal premium family tabletop adventure illustration. Lush hand-painted gouache and colored-pencil grain on subtly textured paper, cinematic depth, exquisite tactile wood, leaves, wool and glass. A distinctive woodland railway world: chestnut red, jade green, soft cream, honey amber and misty lilac. Richly layered, elegant and emotionally warm, adventurous for children and adults; believable construction and expressive natural forms. No existing franchise, no lettering, no text, no logo, no watermark, no UI, no horror, no violence.",
-   "references": [],
-   "subjects": {
-    "four-players": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "original-party": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-boris": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-nika": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ],
-    "without-yara": [
-     "porter-a",
-     "porter-b",
-     "gardener-a",
-     "gardener-b",
-     "gardener-c",
-     "repair-a",
-     "repair-b"
-    ]
-   },
-   "file": "gardener--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "gardener.webp"
-  },
-  {
    "source": "campaigns/acorn-express/assets/runtime/ticket.webp",
    "sha256": "7b9181de25e460004d6060d483ff81a2542ff9cd0790aa304dbf8255860f6399",
    "originalSha256": "a588cfa4ed78d75281b23fc66da8a9a1c1a23ef79270b0d7a4235affbf72a721",
@@ -1532,6 +1413,426 @@
     ],
     "without-yara": [
      "storm"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "a4c5f89e83e228aeabb250f507f5e14b4fa3ee0065c5e6fed307d8b9f34fb02a",
+   "originalSha256": "fdad0fa6a8738f0d8a99e3dc7ad621922cf5311c61001d98c7fbfb62bdd69b94",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer larger and reinforced for lifting, a small woven wicker pannier basket strapped across its back, a tiny blank luggage tag swinging from one claw. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "porter-a"
+    ],
+    "original-party": [
+     "porter-a"
+    ],
+    "without-boris": [
+     "porter-a"
+    ],
+    "without-nika": [
+     "porter-a"
+    ],
+    "without-yara": [
+     "porter-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "a4c5f89e83e228aeabb250f507f5e14b4fa3ee0065c5e6fed307d8b9f34fb02a",
+   "originalSha256": "fdad0fa6a8738f0d8a99e3dc7ad621922cf5311c61001d98c7fbfb62bdd69b94",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer larger and reinforced for lifting, a small woven wicker pannier basket strapped across its back, a tiny blank luggage tag swinging from one claw. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "four-players": [
+     "porter-a"
+    ],
+    "original-party": [
+     "porter-a"
+    ],
+    "without-boris": [
+     "porter-a"
+    ],
+    "without-nika": [
+     "porter-a"
+    ],
+    "without-yara": [
+     "porter-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "33895aa4e985ab720f31fe7fa6dccaed49873e0df757c7e8eb77beffbe14531a",
+   "originalSha256": "2536fe1d87081dbbb2e3c3a1fde396cfb426f4a65e1a1a55503802c402901d58",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway, smaller and more compact than its partner: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a rolled canvas carrying-strap wound across its shell, a tiny brass bell hanging from a twig-antenna on its head. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "porter-b"
+    ],
+    "original-party": [
+     "porter-b"
+    ],
+    "without-boris": [
+     "porter-b"
+    ],
+    "without-nika": [
+     "porter-b"
+    ],
+    "without-yara": [
+     "porter-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "33895aa4e985ab720f31fe7fa6dccaed49873e0df757c7e8eb77beffbe14531a",
+   "originalSha256": "2536fe1d87081dbbb2e3c3a1fde396cfb426f4a65e1a1a55503802c402901d58",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway, smaller and more compact than its partner: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a rolled canvas carrying-strap wound across its shell, a tiny brass bell hanging from a twig-antenna on its head. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "four-players": [
+     "porter-b"
+    ],
+    "original-party": [
+     "porter-b"
+    ],
+    "without-boris": [
+     "porter-b"
+    ],
+    "without-nika": [
+     "porter-b"
+    ],
+    "without-yara": [
+     "porter-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "75952e21049b14164cb92cf71e34c896a1af1d2057dddf23c7a8085e302128e8",
+   "originalSha256": "878e63a2d5fc38ea1a3cf1a4d3f71ddead8231961f3d107a9937e703c14b34b1",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, pale jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny potted fern growing from a socket on its back, two small curled leaf-shaped antennae. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "gardener-a"
+    ],
+    "original-party": [
+     "gardener-a"
+    ],
+    "without-boris": [
+     "gardener-a"
+    ],
+    "without-nika": [
+     "gardener-a"
+    ],
+    "without-yara": [
+     "gardener-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "75952e21049b14164cb92cf71e34c896a1af1d2057dddf23c7a8085e302128e8",
+   "originalSha256": "878e63a2d5fc38ea1a3cf1a4d3f71ddead8231961f3d107a9937e703c14b34b1",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, pale jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny potted fern growing from a socket on its back, two small curled leaf-shaped antennae. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "four-players": [
+     "gardener-a"
+    ],
+    "original-party": [
+     "gardener-a"
+    ],
+    "without-boris": [
+     "gardener-a"
+    ],
+    "without-nika": [
+     "gardener-a"
+    ],
+    "without-yara": [
+     "gardener-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "c9c565083059d13d0fcff645af774ccf20317b8cfcef6dd2f889ab541e61afc4",
+   "originalSha256": "238ccc8e25aaca645b6a70c6dbb8a4545c98000a09902ff7bfce33d9f156d067",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, deeper jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer holding a small brass watering can instead of a folded spout, a single flower bud sprouting from the top of its shell. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "gardener-b"
+    ],
+    "original-party": [
+     "gardener-b"
+    ],
+    "without-boris": [
+     "gardener-b"
+    ],
+    "without-nika": [
+     "gardener-b"
+    ],
+    "without-yara": [
+     "gardener-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "c9c565083059d13d0fcff645af774ccf20317b8cfcef6dd2f889ab541e61afc4",
+   "originalSha256": "238ccc8e25aaca645b6a70c6dbb8a4545c98000a09902ff7bfce33d9f156d067",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, deeper jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer holding a small brass watering can instead of a folded spout, a single flower bud sprouting from the top of its shell. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "four-players": [
+     "gardener-b"
+    ],
+    "original-party": [
+     "gardener-b"
+    ],
+    "without-boris": [
+     "gardener-b"
+    ],
+    "without-nika": [
+     "gardener-b"
+    ],
+    "without-yara": [
+     "gardener-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "3e9d545b33a0687c9b3c2744542989cd4d65f7c338ce85af3529076f00989830",
+   "originalSha256": "1230d234a8c5b568d8ef18c50cd73e41bc3483e8a6e63ac0a2b6dc17e3eccf17",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway, older and more weathered than the others: a round beetle-shaped copper shell with a mossy green patina, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny woven basket of acorns carried on its back. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "gardener-c"
+    ],
+    "original-party": [
+     "gardener-c"
+    ],
+    "without-boris": [
+     "gardener-c"
+    ],
+    "without-nika": [
+     "gardener-c"
+    ],
+    "without-yara": [
+     "gardener-c"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "3e9d545b33a0687c9b3c2744542989cd4d65f7c338ce85af3529076f00989830",
+   "originalSha256": "1230d234a8c5b568d8ef18c50cd73e41bc3483e8a6e63ac0a2b6dc17e3eccf17",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway, older and more weathered than the others: a round beetle-shaped copper shell with a mossy green patina, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny woven basket of acorns carried on its back. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "four-players": [
+     "gardener-c"
+    ],
+    "original-party": [
+     "gardener-c"
+    ],
+    "without-boris": [
+     "gardener-c"
+    ],
+    "without-nika": [
+     "gardener-c"
+    ],
+    "without-yara": [
+     "gardener-c"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "a51b802e8829b7cefd6c28d2b5eb4b59a3e343776d2fe2bd8e64f0628734bf7c",
+   "originalSha256": "5b2ebcc4c8cbc334a36aa1ce43cc27eff29d994ae2fea0bbfd6c0e67de0d836c",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway: a round beetle-shaped copper shell with a neatly patched panel, jade ceramic trim, six short wooden articulated legs, two gentle amber lens eyes, one pincer replaced with a small soft-padded wrench-shaped tool tip. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "repair-a"
+    ],
+    "original-party": [
+     "repair-a"
+    ],
+    "without-boris": [
+     "repair-a"
+    ],
+    "without-nika": [
+     "repair-a"
+    ],
+    "without-yara": [
+     "repair-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "a51b802e8829b7cefd6c28d2b5eb4b59a3e343776d2fe2bd8e64f0628734bf7c",
+   "originalSha256": "5b2ebcc4c8cbc334a36aa1ce43cc27eff29d994ae2fea0bbfd6c0e67de0d836c",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway: a round beetle-shaped copper shell with a neatly patched panel, jade ceramic trim, six short wooden articulated legs, two gentle amber lens eyes, one pincer replaced with a small soft-padded wrench-shaped tool tip. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "four-players": [
+     "repair-a"
+    ],
+    "original-party": [
+     "repair-a"
+    ],
+    "without-boris": [
+     "repair-a"
+    ],
+    "without-nika": [
+     "repair-a"
+    ],
+    "without-yara": [
+     "repair-a"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "164bd84302437e59d3da5af2fe25d235e341105d91c4fbc78f4e615954c0a703",
+   "originalSha256": "9fd7348cf52b7e2889400f480ec2691f469bb8acd38cb4f9bb19a6c9c263cc8b",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway, visibly well-used: a round beetle-shaped copper shell with a bent twig-antenna and several small dents, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny wooden pot of tree resin carried under its chin. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "four-players": [
+     "repair-b"
+    ],
+    "original-party": [
+     "repair-b"
+    ],
+    "without-boris": [
+     "repair-b"
+    ],
+    "without-nika": [
+     "repair-b"
+    ],
+    "without-yara": [
+     "repair-b"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/acorn-express/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "164bd84302437e59d3da5af2fe25d235e341105d91c4fbc78f4e615954c0a703",
+   "originalSha256": "9fd7348cf52b7e2889400f480ec2691f469bb8acd38cb4f9bb19a6c9c263cc8b",
+   "generated": "2026-11-30",
+   "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway, visibly well-used: a round beetle-shaped copper shell with a bent twig-antenna and several small dents, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny wooden pot of tree resin carried under its chin. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "four-players": [
+     "repair-b"
+    ],
+    "original-party": [
+     "repair-b"
+    ],
+    "without-boris": [
+     "repair-b"
+    ],
+    "without-nika": [
+     "repair-b"
+    ],
+    "without-yara": [
+     "repair-b"
     ]
    }
   },

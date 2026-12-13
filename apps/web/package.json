@@ -19,7 +19,8 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "vite build",
+    "build:server": "node build-server.mjs && node ../../scripts/offline-table/verify-server.mjs"
   },
   "devDependencies": {
     "@types/three": "0.186.0"

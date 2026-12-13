@@ -1,0 +1,435 @@
+{
+  "title": "Город на спине Сада",
+  "sheets": {
+    "story-root-city-1": {
+      "originalSha256": "e763e30b4f1717f4bfad09d79dbdb3754caf019770cec422b3b494eaf4b8be56",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Город на спине Сада. Листовой Мост обеспечен водой и энергией; его жители строят лёгкие дома, растят еду и спорят о красивом. Сад путешествует по долине медленнее пешехода и не нуждается в спасении. Это научная… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Солнечная площадь · К полудню на Солнечной площади собирается полгорода. Никто не кричит и не бежит: в Листовом Мосту… | Ответ или солнце | Две карточки одного полудня | Ладонь, которая остановилась\nRow 2, from left to right: Wide view. Роща стыков · Роща стыков начинается сразу за лугом, и под первыми ветвями становится прохладно, как в тени моста… | Подпись, которая не листва | Можно ли и предлагаю | Наш маленький встречный вопрос\nRow 3, from left to right: Wide view. Балкон одного листа · Балкон одного листа висит над краем города, как ласточкино гнездо. С него видно сразу две вещи,… | Ответ, который ещё идёт | Один лист — который именно | Пауза принадлежит двоим\nRow 4, from left to right: Wide view. Дом пробных даров · Дом пробных даров стоит на нижней террасе Листового Моста, и в его высоких окнах отражаются сразу и… | Кому досталась чаша | Как выглядит город | Предмет можно не брать\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-root-city-5": {
+      "originalSha256": "e29cc3fce17e498b0c4c3d90cd90e69f067a2ff66265225079d2517572bce5e0",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Город на спине Сада. Листовой Мост обеспечен водой и энергией; его жители строят лёгкие дома, растят еду и спорят о красивом. Сад путешествует по долине медленнее пешехода и не нуждается в спасении. Это научная… Aesthetic: whimsical magical realism, handcrafted poetic dream, theatrical colour, jade and burnt sienna. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Раздельная крона · У Раздельной кроны две большие ветви расходятся над светлым просветом, будто кто-то раздвинул… | От чего отказалась Кромка | Бок не голосовал молчанием | Люди тоже отвечают отдельно\nRow 2, from left to right: Wide view. Белая галерея · Белая галерея тянется вдоль края города длинным навесом, и полотняные ширмы под ним похожи на… | Убрать человеческую подсказку | Кто держит кого | Верный ответ: ещё вопрос\nRow 3, from left to right: Wide view. Низкая пристань · Низкая пристань — всего лишь съёмная площадка у самой земли, но сегодня вокруг неё собралось больше… | Что отдаёт опора | Подписать своё присутствие | До подъёма — обратный ответ\nRow 4, from left to right: Wide view. Поляна ответа · Поляна ответа лежит ровно посередине между городом и Садом, и трава на ней короткая и мягкая, будто… | То, чего не было в репетиции | Поступок вместо эха | Что останется непереведённым\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-shadow",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "1a069ffa8b953a220b3257d2eb651554c223c40786db84b65a2f6ecc7aadd1a2",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-shadow",
+      "page": "first-shadow-scene-1",
+      "file": "01-01.webp",
+      "sha256": "507f00ab5b4700c5de1783c4e017b995d3d265c058e0b572e758767757896f0c",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 392,
+        "top": 7,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-shadow",
+      "page": "first-shadow-scene-2",
+      "file": "01-02.webp",
+      "sha256": "e0c2293057df09c30ffa3757d6c626c729465c37975a72e33da25aa622bdf46b",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-shadow",
+      "page": "first-shadow-scene-3",
+      "file": "01-03.webp",
+      "sha256": "3b587b1854c6a27e77f15a8b0151e93b1a95e5dea23d0b8722efbf6c95735f30",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whose-i",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "84f984482590bf63b195e21d26a43083be340ee9ed2edc2edd90424cce1a2fbf",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 371,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whose-i",
+      "page": "whose-i-scene-1",
+      "file": "02-01.webp",
+      "sha256": "0e2786b75eae70bd95691a7ac087039bfac166a2393f331e21bd560a75203e58",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 392,
+        "top": 263,
+        "width": 369,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whose-i",
+      "page": "whose-i-scene-2",
+      "file": "02-02.webp",
+      "sha256": "9c62d80cdeb479f9ebcc4e4a07b0265d2aa17ebc2485b51ece9748f436092c0f",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "whose-i",
+      "page": "whose-i-scene-3",
+      "file": "02-03.webp",
+      "sha256": "696f2231e3633509a59d8d67d5274f761554aab093eba6d16a78961865eae13d",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "growing-comma",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "2f927a22b7de31f81d49189763edbf47704e12a2e97257c5a032b7711be06dac",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 371,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "growing-comma",
+      "page": "growing-comma-scene-1",
+      "file": "03-01.webp",
+      "sha256": "70bd29dc4b3ab13568029a23da0f355031cb2d20dccb362ac213d2b54c262d5d",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 392,
+        "top": 519,
+        "width": 369,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "growing-comma",
+      "page": "growing-comma-scene-2",
+      "file": "03-02.webp",
+      "sha256": "261abc09ecce34e90ee4d9ec771f7a89ab470a61067e720a799120aa5cd740a3",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "growing-comma",
+      "page": "growing-comma-scene-3",
+      "file": "03-03.webp",
+      "sha256": "1da9d71f9b7818375cbfe46272ecd0d17ce776ce414dd0c188e51ca78369c2bd",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "unasked-gift",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "2086b885e487f15907b9130b71f87215c7f2dc67228734c423791e573328e382",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 371,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "unasked-gift",
+      "page": "unasked-gift-scene-1",
+      "file": "04-01.webp",
+      "sha256": "8bc496d8939b2e29eeb23b893133360df0ae3d947c8793d478433b0045f92446",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 392,
+        "top": 774,
+        "width": 369,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "unasked-gift",
+      "page": "unasked-gift-scene-2",
+      "file": "04-02.webp",
+      "sha256": "249561c6c5c845a78631acfe53800bf4fa336b5ea651434dcddd6179dd8598a3",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "unasked-gift",
+      "page": "unasked-gift-scene-3",
+      "file": "04-03.webp",
+      "sha256": "63efc3313367ec23320344e76972a9a98206a995882f76d8aba20c58545462e4",
+      "sheet": "story-root-city-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "clear-no",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "0faa00b332250bf30ce2f6f86129d701675d5ceb1015ebab2ed3b6348ca6bed9",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "clear-no",
+      "page": "clear-no-scene-1",
+      "file": "05-01.webp",
+      "sha256": "38a184ca574b5dd3f3046d8b70a1c8836b584649c46f691951e2c52352191e26",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "clear-no",
+      "page": "clear-no-scene-2",
+      "file": "05-02.webp",
+      "sha256": "1969655fc74f69df118cb3e57f086b3b21f6b09acf70acab209db95302a92300",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "clear-no",
+      "page": "clear-no-scene-3",
+      "file": "05-03.webp",
+      "sha256": "84fb274e8e808b252b62f3746c79c6b56d86bd5af0a691e2a45c5c96cb8d7efa",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "garden-asks",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "8732efbe92085616be11b3a70eebfba9fc58c017bd346a5b23317adb7e2a834a",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 7,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "garden-asks",
+      "page": "garden-asks-scene-1",
+      "file": "06-01.webp",
+      "sha256": "f3cbd626ea71b27d3b19279c95a7d641c5498047ef7a7fd538e19622d212f8df",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 391,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "garden-asks",
+      "page": "garden-asks-scene-2",
+      "file": "06-02.webp",
+      "sha256": "4bd9a469d3262c90b3017b2fd1ef44d1da3a1b0a836ba47b0785051be8d66f42",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 775,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "garden-asks",
+      "page": "garden-asks-scene-3",
+      "file": "06-03.webp",
+      "sha256": "5676326e16ca573f6226ee4d484317b9ed1ff05eda72cb7e951d52ff4dc23d9a",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 1159,
+        "top": 262,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "weight-of-offer",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "77fb5431d5eac74d020bff3a35b39d2c008ab3abc12df4f61c019ed80892f7b8",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "weight-of-offer",
+      "page": "weight-of-offer-scene-1",
+      "file": "07-01.webp",
+      "sha256": "11a5a6ee18802b83ad63e8da819ebcf0a6bd13306f3d3dedd148ad4d0e785a01",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "weight-of-offer",
+      "page": "weight-of-offer-scene-2",
+      "file": "07-02.webp",
+      "sha256": "80d804eb439b78b051036d9cb79a263ca5223ec27cb2046ee9a455ced4c84150",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "weight-of-offer",
+      "page": "weight-of-offer-scene-3",
+      "file": "07-03.webp",
+      "sha256": "057c9297e21f01ce1d90b155657449d77330f582aa58591c59bfe474b121284d",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-answer",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "5b85a1aa364e10a0a30c5557862590e125e65dba50e167451a5a4ccb90db953c",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-answer",
+      "page": "first-answer-scene-1",
+      "file": "08-01.webp",
+      "sha256": "4642cd51986d4e3e5e6f36531655a833cb45e6debfede09a7b04413a8222e88b",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-answer",
+      "page": "first-answer-scene-2",
+      "file": "08-02.webp",
+      "sha256": "84b549c1635a74a29d1a53ed7147dde85f82aa77b4b7869e42f322cec7b47b0e",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "first-answer",
+      "page": "first-answer-scene-3",
+      "file": "08-03.webp",
+      "sha256": "a9440d68d88d907254f86bb2ba13dd8a840fc9dbccdd677d813c5ca95e7d3161",
+      "sheet": "story-root-city-5",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    }
+  ]
+}

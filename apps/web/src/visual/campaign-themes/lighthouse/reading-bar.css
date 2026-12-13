@@ -1,0 +1,259 @@
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] .reading-bar {
+    --edge-start: max(12px, env(safe-area-inset-left));
+    --edge-end: max(12px, env(safe-area-inset-right));
+    position: relative;
+    z-index: 5;
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: max(2px, env(safe-area-inset-top)) var(--edge-end) 2px var(--edge-start);
+    border-bottom: 1px solid #b49b68;
+    background: linear-gradient(100deg, #163637, #213c3c 55%, #182e32), #1c3738;
+    color: #f7ebd0;
+
+    & .reading-pages {
+      flex: none;
+    }
+    & .reading-picker,
+    & .reading-book-word {
+      display: none;
+    }
+    & .folio-bookmarks {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 4px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+    }
+    & .folio-bookmarks button,
+    & .reading-home,
+    & .reading-picker {
+      flex: none;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 4px 12px;
+      border: 1px solid transparent;
+      border-radius: 3px;
+      color: #f4e8cb;
+      background: transparent;
+      font: 600 1rem/1.15 var(--font-display);
+    }
+    & .folio-bookmarks button:is([aria-current='page'], [aria-pressed='true']),
+    & .reading-picker[aria-expanded='true'] {
+      border-color: #9e895e;
+      background: #304e49;
+      box-shadow: inset 0 -2px #dfc48c;
+    }
+    & .folio-bookmarks button:hover,
+    & .reading-picker:hover,
+    & .player-settings > summary:hover {
+      color: #fff4db;
+      background: #345453;
+    }
+    & .reading-dock {
+      display: flex;
+      flex: 1 1 0;
+      min-width: 0;
+      justify-content: end;
+    }
+    & .reading-dock .dock {
+      position: static;
+      inset: auto;
+      z-index: auto;
+      display: flex;
+      align-items: center;
+      justify-content: end;
+      translate: none;
+      gap: 4px;
+      width: 100%;
+      min-height: 0;
+      max-width: none;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: none;
+      box-shadow: none;
+    }
+    & .dock .dock-items {
+      display: flex;
+      flex: none;
+      align-items: stretch;
+      gap: 4px;
+    }
+    & .dock .dock-items > li {
+      flex: none;
+    }
+    & .dock .dock-button {
+      display: inline-flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-width: 44px;
+      width: auto;
+      min-height: 44px;
+      padding: 4px 8px;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+    & .dock-button > .glyph,
+    & .folio-bookmarks button > .glyph {
+      width: 18px;
+      height: 18px;
+    }
+    & .dock .dock-label {
+      display: none;
+    }
+    & .dock .dock-short {
+      display: inline;
+    }
+    & .dock .dock-more {
+      position: static;
+      flex: none;
+      min-width: 44px;
+      padding: 0;
+      border: 0;
+    }
+    & .dock .dock-more-list,
+    & .player-settings .session-controls,
+    & .reading-connection {
+      position: absolute;
+      inset: auto;
+      inset-block-start: calc(100% + 5px);
+      inset-inline-end: var(--edge-end);
+      max-width: calc(100% - var(--edge-start) - var(--edge-end));
+      max-height: calc(100dvh - 100% - 8px - env(safe-area-inset-bottom));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
+    & .player-settings .session-controls {
+      width: 20rem;
+    }
+    & .reading-settings {
+      flex: none;
+    }
+    & .player-settings {
+      position: static;
+    }
+    & .player-settings > summary {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      gap: 0;
+      padding: 0;
+      border: 1px solid transparent;
+      background: transparent;
+    }
+    & .player-settings > summary > span:not(.glyph) {
+      display: none;
+    }
+    & .reading-connection {
+      pointer-events: none;
+    }
+    & .reading-settings:has(details[open]) .reading-connection {
+      display: none;
+    }
+    & :is(button, summary):focus-visible {
+      outline: 2px solid #f8d58c;
+      outline-offset: -3px;
+    }
+  }
+}
+@media screen and (width < 60rem) {
+  .session-shell[data-campaign-theme='lighthouse'] .reading-bar {
+    & .reading-picker {
+      display: inline-flex;
+    }
+    & .reading-picker > .glyph:last-child {
+      width: 12px;
+      height: 12px;
+    }
+    & .reading-bookmarks {
+      position: absolute;
+      inset-block-start: calc(100% + 5px);
+      inset-inline-start: var(--edge-start);
+      width: min(19rem, calc(100% - var(--edge-start) - var(--edge-end)));
+      max-height: calc(100dvh - 100% - 8px - env(safe-area-inset-bottom));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: 8px;
+      border: 1px solid #a98a5b;
+      border-radius: 4px;
+      background: #1c383a;
+      box-shadow: 0 6px 16px #06171a66;
+    }
+    & .reading-pages:not([data-expanded]) .reading-bookmarks {
+      display: none;
+    }
+    & .reading-bookmarks .folio-bookmarks {
+      align-items: stretch;
+      flex-direction: column;
+    }
+    & .folio-bookmarks button {
+      justify-content: start;
+      text-align: start;
+    }
+  }
+}
+@media screen and (max-width: 540px) {
+  .session-shell[data-campaign-theme='lighthouse'] .reading-bar {
+    --edge-start: max(4px, env(safe-area-inset-left));
+    --edge-end: max(4px, env(safe-area-inset-right));
+    gap: 4px;
+    & .reading-current {
+      display: none;
+    }
+    & .reading-book-word {
+      display: inline;
+    }
+    & .reading-picker {
+      gap: 3px;
+      padding-inline: 4px;
+      font-size: 0.9rem;
+    }
+    & .reading-picker > .glyph:first-child {
+      width: 16px;
+      height: 16px;
+    }
+    & .reading-picker > .glyph:last-child {
+      width: 10px;
+      height: 10px;
+    }
+    & .reading-dock .dock,
+    & .dock .dock-items {
+      gap: 0;
+    }
+    & .dock .dock-button {
+      flex-direction: column;
+      gap: 2px;
+      padding: 2px 4px;
+      font-size: max(12px, 0.8rem);
+      line-height: 1;
+    }
+    & .dock-button > .glyph {
+      width: 17px;
+      height: 17px;
+    }
+    & .reading-bookmarks,
+    & .player-settings .session-controls,
+    & .dock .dock-more-list {
+      max-width: calc(100% - 16px);
+    }
+    & .reading-bookmarks {
+      inset-inline-start: max(8px, env(safe-area-inset-left));
+    }
+    & .player-settings .session-controls,
+    & .dock .dock-more-list {
+      inset-inline-end: max(8px, env(safe-area-inset-right));
+    }
+  }
+}

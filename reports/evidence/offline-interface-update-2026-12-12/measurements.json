@@ -1,0 +1,106 @@
+{
+  "packages": {
+    "lighthouse-offline.zip": {
+      "sha256": "a19c3dcdd03b33624f8c2b3c196b7758c431593cc96a506443bff6a2abad41ca",
+      "size": 15251821,
+      "files": 109,
+      "verified": 108
+    },
+    "lighthouse-player.zip": {
+      "sha256": "be6fbaa179c0634e5a18367155824616ccaecebd49d7b3980da9d47bd0456065",
+      "size": 1453801,
+      "files": 47,
+      "verified": 46
+    }
+  },
+  "readerAndEventPreviews": [
+    {
+      "engine": "Chromium",
+      "width": 1024,
+      "height": 768,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 463,
+      "previews": 114,
+      "scrollablePreviews": 0,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "Chromium",
+      "width": 1440,
+      "height": 900,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 569,
+      "previews": 114,
+      "scrollablePreviews": 0,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "Chromium",
+      "width": 320,
+      "height": 480,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 263,
+      "previews": 114,
+      "scrollablePreviews": 86,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "Chromium",
+      "width": 390,
+      "height": 844,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 655,
+      "previews": 114,
+      "scrollablePreviews": 60,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "Chromium",
+      "width": 568,
+      "height": 320,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 196,
+      "previews": 114,
+      "scrollablePreviews": 96,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "WebKit",
+      "width": 320,
+      "height": 480,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 263,
+      "previews": 114,
+      "scrollablePreviews": 70,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "WebKit",
+      "width": 390,
+      "height": 844,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 655,
+      "previews": 114,
+      "scrollablePreviews": 60,
+      "clippedHeadingTops": 0
+    },
+    {
+      "engine": "WebKit",
+      "width": 844,
+      "height": 390,
+      "sections": 108,
+      "horizontalOverflow": 0,
+      "minReaderHeight": 266,
+      "previews": 114,
+      "scrollablePreviews": 60,
+      "clippedHeadingTops": 0
+    }
+  ]
+}

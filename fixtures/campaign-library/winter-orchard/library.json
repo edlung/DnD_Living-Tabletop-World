@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "0c157201ba2539363ec174d5523c3e4f6ee534f48ed4db8a3d0ca2c7cb96c162"
+   "digest": "cd3c6ca1400b0298fa82c7f5841e68ebaeb5c85bf6e3af62d6bc66bfdd4e3c0f"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "384e16b491caa8ae8ad007b441dc779a9f8fc98dccb4943165ca70d528b779c9"
+   "digest": "3068e74a12a79cbae1f769968bc4e72ff6580a3ab56c411eec3dcee2bdf3011d"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "bccb45b2155af3b9799ff19bee2a05a6633c55cc9e5c285e8f00160ef8d2da47"
+   "digest": "158e92c1e9dfb142afe8ed676827223b38fde1bb3bcd6e76f7c274a46a10fd15"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "c3ec896e937c5167da40936ac66cc37552807105b1938ca79d1c332f19f2c52f"
+   "digest": "ed459d54105f664669bfc78131c4d655ed698ec452a5d15f6583b2baf123d244"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "b301213de16402bfb6390e340d85d7e584d647ff412f76b8d9056cc6ce0c191f"
+   "digest": "2d65eae36206be6d5fc63fb223c0492544ffc37fc385451390a668c834d9b7fd"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "17bd4bbe12886dd206f22ce4b8d37ce042a803a4e51ca95cee1a51b8f0fb2ce7"
+  "sha256": "c819d766734e02bc7dc9b4d8eec6e9d3778fdecf5cd737c714f497afc7e6eecd",
+  "illustrations": "campaigns/dark-fantasy-2026/winter-orchard/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1052,258 +1053,6 @@
    "derivedFrom": "var-snow.webp"
   },
   {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-8ed209b87f.webp",
-   "sha256": "728bcdafc09c281fffc96ac7d06bce455fac32264bfdfc5be67c6600959b8eb8",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Холодный отблеск",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2"
-    ],
-    "4-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3"
-    ],
-    "5-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3"
-    ],
-    "6-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3",
-     "mirror-echoes-foe-4"
-    ],
-    "7-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3",
-     "mirror-echoes-foe-4",
-     "mirror-echoes-foe-5"
-    ]
-   },
-   "file": "foe-8ed209b87f.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-8ed209b87f.webp",
-   "sha256": "728bcdafc09c281fffc96ac7d06bce455fac32264bfdfc5be67c6600959b8eb8",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Холодный отблеск",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2"
-    ],
-    "4-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3"
-    ],
-    "5-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3"
-    ],
-    "6-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3",
-     "mirror-echoes-foe-4"
-    ],
-    "7-players": [
-     "mirror-echoes-foe-1",
-     "mirror-echoes-foe-2",
-     "mirror-echoes-foe-3",
-     "mirror-echoes-foe-4",
-     "mirror-echoes-foe-5"
-    ]
-   },
-   "file": "foe-8ed209b87f--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-8ed209b87f.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-a8d0908a8a.webp",
-   "sha256": "a5d172c4d57dc4ebcd8928d523a5078b15d67c68884d263bcdaeb372083a66b4",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плетёный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2"
-    ],
-    "4-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3"
-    ],
-    "5-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3"
-    ],
-    "6-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3",
-     "lamp-wickers-foe-4"
-    ],
-    "7-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3",
-     "lamp-wickers-foe-4",
-     "lamp-wickers-foe-5"
-    ]
-   },
-   "file": "foe-a8d0908a8a.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-a8d0908a8a.webp",
-   "sha256": "a5d172c4d57dc4ebcd8928d523a5078b15d67c68884d263bcdaeb372083a66b4",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плетёный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2"
-    ],
-    "4-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3"
-    ],
-    "5-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3"
-    ],
-    "6-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3",
-     "lamp-wickers-foe-4"
-    ],
-    "7-players": [
-     "lamp-wickers-foe-1",
-     "lamp-wickers-foe-2",
-     "lamp-wickers-foe-3",
-     "lamp-wickers-foe-4",
-     "lamp-wickers-foe-5"
-    ]
-   },
-   "file": "foe-a8d0908a8a--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-a8d0908a8a.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-9caccf6d2b.webp",
-   "sha256": "290854126db5dac99ab407f7fb4cacf9ba8eb8cc5ff15c101d8e356cca09734e",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пустой распорядитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2"
-    ],
-    "4-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3"
-    ],
-    "5-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3"
-    ],
-    "6-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3",
-     "white-ushers-foe-4"
-    ],
-    "7-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3",
-     "white-ushers-foe-4",
-     "white-ushers-foe-5"
-    ]
-   },
-   "file": "foe-9caccf6d2b.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-9caccf6d2b.webp",
-   "sha256": "290854126db5dac99ab407f7fb4cacf9ba8eb8cc5ff15c101d8e356cca09734e",
-   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пустой распорядитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2"
-    ],
-    "4-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3"
-    ],
-    "5-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3"
-    ],
-    "6-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3",
-     "white-ushers-foe-4"
-    ],
-    "7-players": [
-     "white-ushers-foe-1",
-     "white-ushers-foe-2",
-     "white-ushers-foe-3",
-     "white-ushers-foe-4",
-     "white-ushers-foe-5"
-    ]
-   },
-   "file": "foe-9caccf6d2b--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9caccf6d2b.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/npcs-dara-keeper.webp",
    "sha256": "ddb513730861e6bfe9b2e66610b9fd2adb91bcfa9aee2f57b0680efa4a05b71c",
    "originalSha256": "34767f9b976f47bf15d6eabfee3ec268e300d8fafff05a92d22daedeef113e19",
@@ -1690,6 +1439,762 @@
     ],
     "7-players": [
      "white-ward"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-8ed209b87f.webp",
+   "sha256": "728bcdafc09c281fffc96ac7d06bce455fac32264bfdfc5be67c6600959b8eb8",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Холодный отблеск",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "4-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-8ed209b87f.webp",
+   "sha256": "728bcdafc09c281fffc96ac7d06bce455fac32264bfdfc5be67c6600959b8eb8",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Холодный отблеск",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "4-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-1"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "257be5aa1825531632063c5acf73e33e12b3e308a041525599bc88dae9cca982",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 1. Холодный отблеск",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "4-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "257be5aa1825531632063c5acf73e33e12b3e308a041525599bc88dae9cca982",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 1. Холодный отблеск",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "4-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-2"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "27094488f3b02faa675504bfcbac165194549b5b750a01ccf478c7f4311e7cb7",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 2. Холодный отблеск",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "27094488f3b02faa675504bfcbac165194549b5b750a01ccf478c7f4311e7cb7",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 2. Холодный отблеск",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "5-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "6-players": [
+     "mirror-echoes-foe-3"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "df33ad98d9e728568437671eac63cde9f1e8561690ac740720c2c50227a26427",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 3. Холодный отблеск",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "mirror-echoes-foe-4"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "df33ad98d9e728568437671eac63cde9f1e8561690ac740720c2c50227a26427",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 3. Холодный отблеск",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "mirror-echoes-foe-4"
+    ],
+    "7-players": [
+     "mirror-echoes-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "421aafc7e25276e1b0d1981d75d5795c42f61accdc8cc34315098d117391b208",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 4. Холодный отблеск",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "mirror-echoes-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "421aafc7e25276e1b0d1981d75d5795c42f61accdc8cc34315098d117391b208",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 4. Холодный отблеск",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "mirror-echoes-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-a8d0908a8a.webp",
+   "sha256": "a5d172c4d57dc4ebcd8928d523a5078b15d67c68884d263bcdaeb372083a66b4",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плетёный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "4-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-a8d0908a8a.webp",
+   "sha256": "a5d172c4d57dc4ebcd8928d523a5078b15d67c68884d263bcdaeb372083a66b4",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плетёный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "4-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-1"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "e008c19c27eda533ac7084959dd63a61e90ead6c04ad1cced94a1f79c78a5480",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 5. Плетёный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "4-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "e008c19c27eda533ac7084959dd63a61e90ead6c04ad1cced94a1f79c78a5480",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 5. Плетёный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "4-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-2"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "787afc9cba00ee0c8368eb98bb68843010aa13eb6b43f4ed35ddd435965254cd",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 6. Плетёный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "787afc9cba00ee0c8368eb98bb68843010aa13eb6b43f4ed35ddd435965254cd",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 6. Плетёный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "5-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "6-players": [
+     "lamp-wickers-foe-3"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "aa5b344345df7f2543850ae448bc658e0456c1a4d87c71ebe94f7da552c91e12",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 7. Плетёный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "lamp-wickers-foe-4"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "aa5b344345df7f2543850ae448bc658e0456c1a4d87c71ebe94f7da552c91e12",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 7. Плетёный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "lamp-wickers-foe-4"
+    ],
+    "7-players": [
+     "lamp-wickers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "898249d5cd5b07de6776ff5ebe31fba825f648992a9f91e944c6a78d22c56f16",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 8. Плетёный сторож",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "lamp-wickers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "898249d5cd5b07de6776ff5ebe31fba825f648992a9f91e944c6a78d22c56f16",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 8. Плетёный сторож",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "lamp-wickers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-9caccf6d2b.webp",
+   "sha256": "290854126db5dac99ab407f7fb4cacf9ba8eb8cc5ff15c101d8e356cca09734e",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пустой распорядитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "white-ushers-foe-1"
+    ],
+    "4-players": [
+     "white-ushers-foe-1"
+    ],
+    "5-players": [
+     "white-ushers-foe-1"
+    ],
+    "6-players": [
+     "white-ushers-foe-1"
+    ],
+    "7-players": [
+     "white-ushers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/table/foes-foe-9caccf6d2b.webp",
+   "sha256": "290854126db5dac99ab407f7fb4cacf9ba8eb8cc5ff15c101d8e356cca09734e",
+   "originalSha256": "f8f0fde8c53f5a0403a9d6b2dd1f8cee96d626653a7284ba777f544859ddb31c",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пустой распорядитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "white-ushers-foe-1"
+    ],
+    "4-players": [
+     "white-ushers-foe-1"
+    ],
+    "5-players": [
+     "white-ushers-foe-1"
+    ],
+    "6-players": [
+     "white-ushers-foe-1"
+    ],
+    "7-players": [
+     "white-ushers-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "78292aa18cc29620a0a85d81b1b75ede4a613b13240a862cea95a9bf0ecac719",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 9. Пустой распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "white-ushers-foe-2"
+    ],
+    "4-players": [
+     "white-ushers-foe-2"
+    ],
+    "5-players": [
+     "white-ushers-foe-2"
+    ],
+    "6-players": [
+     "white-ushers-foe-2"
+    ],
+    "7-players": [
+     "white-ushers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "78292aa18cc29620a0a85d81b1b75ede4a613b13240a862cea95a9bf0ecac719",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 9. Пустой распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "white-ushers-foe-2"
+    ],
+    "4-players": [
+     "white-ushers-foe-2"
+    ],
+    "5-players": [
+     "white-ushers-foe-2"
+    ],
+    "6-players": [
+     "white-ushers-foe-2"
+    ],
+    "7-players": [
+     "white-ushers-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "f487a56f1b3d89707cdfe8299c8cdd02bf5e504414110361d9a897c543d5f72b",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 10. Пустой распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "white-ushers-foe-3"
+    ],
+    "5-players": [
+     "white-ushers-foe-3"
+    ],
+    "6-players": [
+     "white-ushers-foe-3"
+    ],
+    "7-players": [
+     "white-ushers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "f487a56f1b3d89707cdfe8299c8cdd02bf5e504414110361d9a897c543d5f72b",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 10. Пустой распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "white-ushers-foe-3"
+    ],
+    "5-players": [
+     "white-ushers-foe-3"
+    ],
+    "6-players": [
+     "white-ushers-foe-3"
+    ],
+    "7-players": [
+     "white-ushers-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "db44e435361b46a9e00a3448ad698ad0b3a8d846b7e8cb3b45cec3141600e02a",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 11. Пустой распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "white-ushers-foe-4"
+    ],
+    "7-players": [
+     "white-ushers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "db44e435361b46a9e00a3448ad698ad0b3a8d846b7e8cb3b45cec3141600e02a",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 11. Пустой распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "white-ushers-foe-4"
+    ],
+    "7-players": [
+     "white-ushers-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "ef53fe41bfe3503da37146ceb5cf9ea18493d205368890dc5d8bccfca7bce96a",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 12. Пустой распорядитель",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "white-ushers-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/winter-orchard/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "ef53fe41bfe3503da37146ceb5cf9ea18493d205368890dc5d8bccfca7bce96a",
+   "originalSha256": "f57c48cf07585f96f9369b87ba39ca1d11b8c8300234e549a81b041350aafbac",
+   "generated": "2026-12-12",
+   "prompt": "Sheet winter-orchard, cell 12. Пустой распорядитель",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "white-ushers-foe-5"
     ]
    }
   },

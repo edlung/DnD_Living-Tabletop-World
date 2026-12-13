@@ -34,12 +34,17 @@ export function useScrollEdges(
     };
     measure();
     box.addEventListener('scroll', measure, { passive: true });
+    // A player can resize a background tab while the TV is in front; observers resume at paint.
+    window.addEventListener('resize', measure);
+    document.addEventListener('visibilitychange', measure);
     // The box, and what it holds: content read after it opened grows inside an unchanged box.
     const observer = new ResizeObserver(measure);
     observer.observe(box);
     for (const child of box.children) observer.observe(child);
     return () => {
       box.removeEventListener('scroll', measure);
+      window.removeEventListener('resize', measure);
+      document.removeEventListener('visibilitychange', measure);
       observer.disconnect();
     };
   }, [ref, content, axis]);

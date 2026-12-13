@@ -1,0 +1,435 @@
+{
+  "title": "Знамя размером с ладонь",
+  "sheets": {
+    "story-small-banner-1": {
+      "originalSha256": "5d79da3211e74d1ac3b458a6e1b5550e7aaeea0151cbba3d46200bc2e29eaa15",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Знамя размером с ладонь. Дом Медный Напёрсток стоит среди обычных человеческих и великанских поселений. Ладонники появляются там, где несколько поколений заботливо делают вещи руками; они выращивают еду, обменивают труд… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Кромка гостевой скатерти · Великанская рука ставит чайную чашку на дальний край стола — далеко от вас, за целую улицу, — но… | Складка идёт по улице | Стрелка у деревянной скалы | Знамя не приказывает\nRow 2, from left to right: Wide view. Катушечные террасы · Катушечные террасы похожи на город, построенный в шкатулке для рукоделия: улицы бегут между… | Лента для всех и для каждого | Приписка под жёлтым знаком | Пустая катушка катится первой\nRow 3, from left to right: Wide view. Буфетная площадь · Буфетная площадь встречает прохладой: резная дверца отбрасывает на полки решётчатую тень, и по её… | Мост, на котором нельзя разминуться | Когда площадь становится стеной | Башня с подписью мастера\nRow 4, from left to right: Wide view. Упаковочный стол · Упаковочный стол — край света для ладонного гостя. Обёрточная бумага стоит холмами, и её сгибы… | Через бумажные холмы | Два плана на одном столе | Пусть сначала увидят остановку\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    },
+    "story-small-banner-5": {
+      "originalSha256": "ff0afaef7ebcef9bed9c37d4f1675c36bfa9e4ef8b3c23e1642dea087de804d7",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 4 EQUAL COLUMNS × 4 EQUAL ROWS = 16 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Знамя размером с ладонь. Дом Медный Напёрсток стоит среди обычных человеческих и великанских поселений. Ладонники появляются там, где несколько поколений заботливо делают вещи руками; они выращивают еду, обменивают труд… Aesthetic: whimsical warm fantasy, playful tactile details, lyrical river-blue, saffron and old gold. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Мотыльковый карниз · Штора поднимается складками выше любых крыш — бархатные горы цвета спелой сливы, и между ними… | Посадка без приказа | Полоса, которую не сворачивают | Вода тоже бывает грузом\nRow 2, from left to right: Wide view. Двор у порога · Двор у порога пахнет мокрым камнем и садовой землёй. Каменный порог, стёртый посередине сотнями… | Остановка у каменной гряды | Крышка принадлежит обещанию | Приёмка чужими руками\nRow 3, from left to right: Wide view. Упаковочный стол · Накануне погрузки дом звучит иначе: никто не торопится, но все внимательны, как перед первым… | Проверка чужими руками | Сигнал должен вернуться | Чьи руки сделали надёжно\nRow 4, from left to right: Wide view. Двор у порога · Утреннее чаепитие закончилось, и Медный Напёрсток гудит, как улей. Шторы уже сняты и скатаны… | Поднять то, что придумали вместе | Восемь рук и одна большая ладонь | Показ с именами авторов\nCheck layout: 4 across, 4 down, all 16 panels the same size on a perfectly straight grid.",
+      "rows": 4,
+      "columns": 4
+    }
+  },
+  "pages": [
+    {
+      "chapter": "first-hem",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "39e5f7b22f95b483c65f1d0948dccb5721486b6d017e5f68969bf351e69cc1a4",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-hem",
+      "page": "first-hem-scene-1",
+      "file": "01-01.webp",
+      "sha256": "b20ffffe0e408cfd5d47bcf14bb41ac78f4ade24f3cb0f55e5d32d691e3552ee",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-hem",
+      "page": "first-hem-scene-2",
+      "file": "01-02.webp",
+      "sha256": "9f72b5a0ef6ab83d1e305b4eee77ab4a0f0122c09276bdd2ff716187e2de9664",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "first-hem",
+      "page": "first-hem-scene-3",
+      "file": "01-03.webp",
+      "sha256": "7749ef651485a841053e13b1de5338bf14c4e571fac5a9988618a30858132d93",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "ribbons-and-claims",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "a84092834ec90d80835bdc03ccb615910d3ead0ffe1e74e744341c1c22a0abf0",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ribbons-and-claims",
+      "page": "ribbons-and-claims-scene-1",
+      "file": "02-01.webp",
+      "sha256": "e3ad261170bbdec131a6f177aea05f1628420214045234b983c17fa378bc13f7",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ribbons-and-claims",
+      "page": "ribbons-and-claims-scene-2",
+      "file": "02-02.webp",
+      "sha256": "6d4854887cbda72673ed0592d6ada0318432ccc3e1c5269881a27a663d8fea37",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "ribbons-and-claims",
+      "page": "ribbons-and-claims-scene-3",
+      "file": "02-03.webp",
+      "sha256": "138accffc7b6470b81ffc53ea756d32cd58148ea3779f90ce8da9d39f2844bfd",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 241
+      }
+    },
+    {
+      "chapter": "cupboard-sideways",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "09f1e083ab3bc735ecf08e942b49a025fbd862290f41bce555f857c4251a7f51",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 7,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cupboard-sideways",
+      "page": "cupboard-sideways-scene-1",
+      "file": "03-01.webp",
+      "sha256": "a9e85c8e6ea8f39543a0c52973da24a2686329a08191afd2a85bc897cec44f1e",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 391,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cupboard-sideways",
+      "page": "cupboard-sideways-scene-2",
+      "file": "03-02.webp",
+      "sha256": "4b56caff7427ae037bbab0bf7d417d24fe6e941a4e84e9d092bb12d4efb14104",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 775,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "cupboard-sideways",
+      "page": "cupboard-sideways-scene-3",
+      "file": "03-03.webp",
+      "sha256": "f4e2e86a29a272ea2dfa7f126e9140d44ff8ddf0ee1bfff18943ffe46be41569",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 1159,
+        "top": 518,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "letters-for-giants",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "01acddd55b8ea4ffe085583be08e66601c0b073ced8f49bd59b1a6d696b058d9",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 7,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "letters-for-giants",
+      "page": "letters-for-giants-scene-1",
+      "file": "04-01.webp",
+      "sha256": "9962e70aa290d9f8e4df3b2823d48bac1d11bb635e52c088ea9feaecc993df07",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 391,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "letters-for-giants",
+      "page": "letters-for-giants-scene-2",
+      "file": "04-02.webp",
+      "sha256": "042ae72d982898d374ce4b1d97dd2d0cb53392c2907d0ef2dd5a7dc72cd2435d",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 775,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "letters-for-giants",
+      "page": "letters-for-giants-scene-3",
+      "file": "04-03.webp",
+      "sha256": "0e6372f06511ea16d8dcecfbfe43a05b03fefd1f526d0989c85d7e59b8c9b598",
+      "sheet": "story-small-banner-1",
+      "rect": {
+        "left": 1159,
+        "top": 774,
+        "width": 370,
+        "height": 243
+      }
+    },
+    {
+      "chapter": "wings-above-basin",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "a3a0a06bf9178471013e1feee8d2d146666be48bea0b5f2e89fae640be41eb9b",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wings-above-basin",
+      "page": "wings-above-basin-scene-1",
+      "file": "05-01.webp",
+      "sha256": "095757c66ccda7fb9439b46d9eddbd774a0eec26aa296f15534f48a67e971e09",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 391,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wings-above-basin",
+      "page": "wings-above-basin-scene-2",
+      "file": "05-02.webp",
+      "sha256": "e3a829496cfceeec83173a4638c4dcfd64c458f659fa9ccbee802f03647568dd",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 775,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "wings-above-basin",
+      "page": "wings-above-basin-scene-3",
+      "file": "05-03.webp",
+      "sha256": "81f8ae2c6c765efccfb2329116348f068e1e6b49f1491acb4370f9f90260fe4c",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 1159,
+        "top": 7,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-lid-short",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "ca744922f2ac3634b7f4267fe67cee21ca90f1dce0de69b14aae325f1f122ef8",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 7,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-lid-short",
+      "page": "one-lid-short-scene-1",
+      "file": "06-01.webp",
+      "sha256": "e17383dc61bab3aa3dce7b8345c82f00e1d76e2b47a67a9a30048c67fe6926bf",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 391,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-lid-short",
+      "page": "one-lid-short-scene-2",
+      "file": "06-02.webp",
+      "sha256": "067cd0a753f52fbc903194659b1966b87c1f80a678c46e52de53e4ad3f692bb1",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 775,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "one-lid-short",
+      "page": "one-lid-short-scene-3",
+      "file": "06-03.webp",
+      "sha256": "e16b52e54fea292df5f59ed6b1f2d8863a9fee187ea9a9d781c646eea48c5b6b",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 1159,
+        "top": 263,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "empty-box-rehearsal",
+      "page": null,
+      "file": "07-00.webp",
+      "sha256": "22897420c227bd0b1c5c52ddc41deb5871ca258412b1288420efca53566f462b",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 7,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "empty-box-rehearsal",
+      "page": "empty-box-rehearsal-scene-1",
+      "file": "07-01.webp",
+      "sha256": "c5dc57b518abcb5bb1dfc93fa3ce9523c8278822b04ed1b5f427ab263f93fd8b",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 391,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "empty-box-rehearsal",
+      "page": "empty-box-rehearsal-scene-2",
+      "file": "07-02.webp",
+      "sha256": "860a42d8be7efd88110d6643be3d87fbfddb7708a5662cd3e0c4b977701d2c95",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 775,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "empty-box-rehearsal",
+      "page": "empty-box-rehearsal-scene-3",
+      "file": "07-03.webp",
+      "sha256": "66186c7b7152ee3b7789c59a0dd079007a916fdee80d88d2079fd60c0d529507",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 1159,
+        "top": 519,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "moving-day",
+      "page": null,
+      "file": "08-00.webp",
+      "sha256": "34a032f62c8f5473a208be5fc717ca3ec159f5cda8d9ab324cd6d12a609dfc0d",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 7,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "moving-day",
+      "page": "moving-day-scene-1",
+      "file": "08-01.webp",
+      "sha256": "da1877a3538c057c63210373ec200c5544c7e2ced25f330336314dedb52c9155",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 391,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "moving-day",
+      "page": "moving-day-scene-2",
+      "file": "08-02.webp",
+      "sha256": "7647b11ad47bf93202977ac160aef19f243ed07209ff89295f0d76171a8645dc",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 775,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    },
+    {
+      "chapter": "moving-day",
+      "page": "moving-day-scene-3",
+      "file": "08-03.webp",
+      "sha256": "66c4a90ebf4e5467c4902a90377861d1847ce9c18f4c869c591b4bc1995f4bdb",
+      "sheet": "story-small-banner-5",
+      "rect": {
+        "left": 1159,
+        "top": 775,
+        "width": 370,
+        "height": 242
+      }
+    }
+  ]
+}

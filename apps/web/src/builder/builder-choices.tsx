@@ -6,9 +6,10 @@ import {
   type WeaponId,
 } from '@ltw/contracts';
 import { readableLabel, useT } from '@ltw/ui';
-import { useId } from 'react';
+import { useId, type ReactNode } from 'react';
 
 import { skillName } from '../character/words.ts';
+import { SkillEngraving } from '../character/skill-engraving.tsx';
 import { Field, Problems } from './builder-fields.tsx';
 import type { Builder, Draft } from './use-builder.ts';
 
@@ -24,6 +25,8 @@ export function Several<T extends string>({
   from,
   chosen,
   nameOf,
+  markOf,
+  canChoose,
   onChange,
   lang,
 }: {
@@ -32,6 +35,8 @@ export function Several<T extends string>({
   readonly from: readonly T[];
   readonly chosen: readonly T[];
   readonly nameOf: (id: T) => string;
+  readonly markOf?: (id: T) => ReactNode;
+  readonly canChoose?: (id: T) => boolean;
   readonly onChange: (next: T[]) => void;
   readonly lang?: string | undefined;
 }) {
@@ -53,11 +58,12 @@ export function Several<T extends string>({
               <input
                 type="checkbox"
                 checked={on}
-                disabled={!on && full}
+                disabled={!on && (full || canChoose?.(id) === false)}
                 onChange={() => {
                   onChange(on ? chosen.filter((one) => one !== id) : [...chosen, id]);
                 }}
               />
+              {markOf?.(id)}
               {nameOf(id)}
             </label>
           );
@@ -102,8 +108,9 @@ export function SkillsStep({
         from={cls.skills.from.filter((skill) => !fixed.has(skill))}
         chosen={draft.skills}
         nameOf={(skill) => skillName(t, skill)}
+        markOf={(skill) => <SkillEngraving skill={skill} />}
         onChange={(skills) => {
-          update({ skills, expertise: [] });
+          update({ skills });
         }}
       />
       {speciesCount + skilled > 0 && (
@@ -114,7 +121,15 @@ export function SkillsStep({
             (skill) => !fixed.has(skill) && !draft.skills.includes(skill),
           )}
           chosen={draft.moreSkills}
+          canChoose={(skill) => {
+            const own = species?.skillChoice?.from ?? [];
+            return (
+              own.includes(skill) ||
+              draft.moreSkills.filter((s) => !own.includes(s)).length < skilled
+            );
+          }}
           nameOf={(skill) => skillName(t, skill)}
+          markOf={(skill) => <SkillEngraving skill={skill} />}
           onChange={(moreSkills) => {
             update({ moreSkills });
           }}
@@ -127,6 +142,7 @@ export function SkillsStep({
           from={proficient}
           chosen={draft.expertise}
           nameOf={(skill) => skillName(t, skill)}
+          markOf={(skill) => <SkillEngraving skill={skill} />}
           onChange={(expertise) => {
             update({ expertise });
           }}

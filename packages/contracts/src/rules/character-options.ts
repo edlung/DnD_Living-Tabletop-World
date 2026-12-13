@@ -98,6 +98,8 @@ export interface BackgroundOptions {
   readonly abilityScores: readonly Ability[];
   readonly feat: string;
   readonly featId: string;
+  /** The list prescribed by the original feat, independent of the language on the card. */
+  readonly magicInitiateList?: 'cleric' | 'druid' | 'wizard';
   readonly skills: readonly Skill[];
   readonly tools: OptionTools;
   readonly equipment: readonly OptionEquipment[];

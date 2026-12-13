@@ -1,3 +1,4 @@
+import { randomUUID } from 'node:crypto';
 import pg from 'pg';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
@@ -69,6 +70,31 @@ describe('the table rolls tables', () => {
     await expect(pool.query('UPDATE ltw_table_rolls SET hidden = true')).rejects.toThrow();
   });
 
+  it('selects only a real player’s new public rolls across their seats, including equal timestamps', async () => {
+    const store = new PostgresTableStore(pool);
+    const playerActorId = 'one-player';
+    const append = async (changes: Partial<TableRollRecord>) => {
+      const r = roll(randomUUID(), changes);
+      await store.addRoll(r);
+      return r.rollId;
+    };
+    await append({ playerActorId });
+    const cursor = await store.rollCursor('ravenford');
+    await append({ playerActorId, hidden: true });
+    await append({ playerActorId, audienceId: 'elowen-starwhisper' });
+    await append({ playerActorId: 'other' });
+    await append({}); // legacy record or the DM rolling the same character’s check
+    await append({ playerActorId, campaignId: 'elsewhere' });
+    const first = await append({ playerActorId });
+    const second = await append({ playerActorId, rollerId: 'another-hero' });
+    expect(
+      (await store.publicPlayerRolls('ravenford', playerActorId, cursor, 5)).map((r) => r.rollId),
+    ).toEqual([first, second]);
+    expect(
+      (await store.publicPlayerRolls('ravenford', playerActorId, cursor, 1)).map((r) => r.rollId),
+    ).toEqual([second]);
+  });
+
   it('answers a request once however answers race, and cancels only open ones', async () => {
     const store = new PostgresTableStore(pool);
     const requestId = '10000000-0000-4000-8000-000000000001';
@@ -104,6 +130,36 @@ describe('the table rolls tables', () => {
       null,
       group,
     ]);
+  });
+
+  it('reads an automatic failure from the linked roll after reopening the store', async () => {
+    const first = new PostgresTableStore(pool);
+    const requestId = randomUUID();
+    await first.addRequest({
+      ...request(requestId),
+      check: { kind: 'save', ability: 'dex' },
+      dc: 15,
+    });
+    const answer = roll(randomUUID(), {
+      requestId,
+      groups: [
+        {
+          purpose: 'save',
+          dice: [{ sides: 20, value: 18 }],
+          modifier: 9,
+          total: 27,
+          result: 'failure',
+          autoFail: true,
+        },
+      ],
+    });
+    expect(await first.answerRequest(answer, 27)).toBe(true);
+    const reopened = new PostgresTableStore(pool);
+    expect((await reopened.recentRequests('ravenford', 1))[0]).toMatchObject({
+      total: 27,
+      autoFail: true,
+    });
+    expect(await reopened.findRequest('ravenford', requestId)).toMatchObject({ autoFail: true });
   });
 
   it('keeps entered and private rolls, private requests and the DM’s confirmation once (0031)', async () => {

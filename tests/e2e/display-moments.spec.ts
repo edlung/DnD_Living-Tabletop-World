@@ -14,10 +14,8 @@ import {
 } from './support/sign-in.ts';
 
 /**
- * The table screen's moments in the browser (docs/adr/0059-atmosphere.md §4–6; Stage 690d): each
- * cast fades in (with reduced motion, the screen cuts); a new place's title card stands big over
- * its picture for a few seconds; a roll the table may see shows big over the cast, then goes; the
- * dice cast lists the latest rolls with their dice.
+ * Scene changes respect reduced motion. A public die appears over the illustrated location,
+ * which returns after it lands.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -61,14 +59,13 @@ test('the table’s screen fades to each cast, names a new place and shows rolls
   await expect(tv.getByRole('heading', { level: 1, name: 'Market Square' })).toBeVisible();
 
   // Another cast fades in.
-  const form = dm.locator('#sheet-screen').getByRole('region', { name: 'What the screens show' });
-  await form.getByRole('radio', { name: 'A title card', exact: true }).check();
-  await form.getByLabel('Title', { exact: true }).fill('Chapter One');
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  await expect(tv.getByRole('heading', { level: 1, name: 'Chapter One' })).toBeVisible();
+  await dm
+    .getByLabel('Illustrated location', { exact: true })
+    .selectOption({ label: 'North Gate' });
+  await expect(tv.getByRole('heading', { level: 1, name: 'North Gate' })).toBeVisible();
   expect(await animation(tv, '.display-cast')).toBe('display-fade-in');
 
-  // A player's roll shows big over the title card, with its dice, then goes.
+  // A player's roll shows big over the selected place, with its dice, then goes.
   const link = await invite(dm, 'Elowen Starwhisper');
   const player = await (await browser.newContext()).newPage();
   await openInvitation(player, joinPath(tokenOf(link)));
@@ -76,19 +73,15 @@ test('the table’s screen fades to each cast, names a new place and shows rolls
   const sheet = player.locator('#sheet-dice');
   await sheet.getByRole('button', { name: 'Add a d20' }).click();
   await sheet.getByRole('button', { name: 'Roll', exact: true }).click();
-  const big = tv.locator('.display-big-roll');
-  await expect(big).toContainText('Elowen Starwhisper');
-  await expect(big.locator('.display-dice-faces li')).toHaveCount(1);
-  await expectAccessible(tv, 'a roll big over the title card');
-  await expect(big).toHaveCount(0, { timeout: 10_000 });
-
-  // The dice cast lists the latest rolls with their dice.
-  await openSheet(dm, 'Table screen');
-  await form.getByRole('radio', { name: 'The table’s rolls', exact: true }).check();
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  await expect(tv.locator('.display-rolls .display-dice-faces li')).toHaveCount(1);
+  const stage = tv.locator('.display-dice-stage');
+  await expect(stage).toBeVisible();
+  await expect(stage.locator('.dice-plate-who')).toContainText('Elowen Starwhisper');
+  await expect(stage.locator('.display-die-face')).toHaveCount(1);
+  await expect(stage).toBeHidden();
+  await expect(tv.getByRole('heading', { level: 1, name: 'North Gate' })).toBeVisible();
+  await expectAccessible(tv, 'the selected scene after the public roll');
 
   // With reduced motion, the screen cuts.
-  const still = await pairedTv(browser, dm, 'reduce', 'dice');
+  const still = await pairedTv(browser, dm, 'reduce', 'scene');
   expect(await animation(still, '.display-cast')).toBe('none');
 });

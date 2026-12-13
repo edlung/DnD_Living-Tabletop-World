@@ -251,9 +251,6 @@
     & .folio-bookmarks button {
       font-size: 1rem;
     }
-    & .player-folio[data-leaf]:not([data-leaf='adventure']) .folio-portrait-page {
-      display: none;
-    }
     & .folio-portrait-page {
       grid-template-columns: 72px minmax(0, 1fr);
       align-items: center;

@@ -317,6 +317,65 @@ describe('a check rolled again at the table', () => {
     expect(await requests()).toMatchObject({ status: 'rolled', total: 19, success: true });
   });
 
+  it('keeps Reliable Talent on a requested skill and its reroll, with the actual faces in the log', async () => {
+    const original = await sheet();
+    if (!original) throw new Error('missing fixture character');
+    const rogue = {
+      ...original,
+      classes: [{ classId: 'rogue', level: 7 }],
+      abilities: { ...original.abilities, dex: 16 },
+      skills: { proficient: ['stealth'], expertise: ['stealth'] },
+    };
+    const skill = { kind: 'skill', skill: 'stealth' };
+    try {
+      await dmCommand({ type: 'SetCharacterSheet', entityId: ELOWEN, sheet: rogue });
+      await inspire();
+      const asked = await post(
+        app,
+        `${BASE}/check-requests?perspective=DM`,
+        {
+          characterId: ELOWEN,
+          check: skill,
+          mode: 'normal',
+          dc: 19,
+        },
+        TOKENS.dm,
+      );
+      expect(asked.statusCode).toBe(201);
+      const requestId = asked.json<{ request: { requestId: string } }>().request.requestId;
+      queue.push(2);
+      const first = await check({ check: skill, requestId });
+      expect(first.groups[0]).toMatchObject({ dice: [{ value: 2 }], modifier: 9, total: 19 });
+      queue.push(4);
+      const replacement = (await reroll(first.rollId)).json<{ roll: RollEntry }>().roll;
+      expect(replacement.groups[0]).toMatchObject({ dice: [{ value: 4 }], modifier: 9, total: 19 });
+      const requests = (
+        await get(app, `${BASE}/check-requests?perspective=DM`, TOKENS.dm)
+      ).json<CheckRequestsResponse>().requests;
+      expect(requests.find((r) => r.requestId === requestId)).toMatchObject({
+        success: true,
+        total: 19,
+      });
+      queue.push(2);
+      const untrained = await check({ check: { kind: 'skill', skill: 'acrobatics' } });
+      expect(untrained.groups[0]?.total).toBe(5);
+      queue.push(2, 15);
+      const advantage = await check({ check: skill, mode: 'advantage' });
+      expect(advantage.groups[0]).toMatchObject({
+        dice: [{ value: 2, dropped: true }, { value: 15 }],
+        total: 24,
+      });
+      queue.push(15, 2);
+      const disadvantage = await check({ check: skill, mode: 'disadvantage' });
+      expect(disadvantage.groups[0]).toMatchObject({
+        dice: [{ value: 15, dropped: true }, { value: 2 }],
+        total: 19,
+      });
+    } finally {
+      await dmCommand({ type: 'SetCharacterSheet', entityId: ELOWEN, sheet: original });
+    }
+  });
+
   it('refuses what Heroic Inspiration cannot roll again, and spends nothing then', async () => {
     const { heroicInspiration } = (await sheet()) ?? {};
     if (heroicInspiration === true) {

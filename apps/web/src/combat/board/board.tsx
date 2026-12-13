@@ -99,13 +99,24 @@ export function Board({
   const { width, height, difficult, cover } = encounter.battlefield;
   const grid = { width, height };
   const tilt = view.mode === 'tilted' ? TILT : null;
+  const standingFigures = tilt !== null || view.standingFigures === true;
   const fitted = space
-    ? fitCell(space, grid, tilt, {
+    ? fitCell(space, view.frame ?? grid, tilt, {
         min: view.minCell ?? (view.narrow ? 36 : 24),
         max: view.maxCell ?? 72,
       })
     : 40;
-  const cell = Math.round(fitted * view.zoom);
+  const framed =
+    view.fillViewport && space && !tilt
+      ? Math.max(
+          fitted,
+          Math.min(
+            view.maxCell ?? 72,
+            Math.ceil(Math.max(space.width / grid.width, space.height / grid.height)),
+          ),
+        )
+      : fitted;
+  const cell = Math.max(1, Math.round(framed * view.zoom));
   const layout = boardLayout(grid, cell, tilt);
   const hard = new Set(difficult.map(key));
   const walls = new Set((encounter.battlefield.walls ?? []).map(key));
@@ -182,6 +193,8 @@ export function Board({
         }
       : {}),
   };
+  const looked = pointed ?? focused ?? selected;
+  const aimedAt = looked ? key(looked) : null;
   const squares: React.ReactNode[] = [];
   for (let y = 0; y < height; y += 1) {
     for (let x = 0; x < width; x += 1) {
@@ -290,6 +303,9 @@ export function Board({
             />
           )}
           <DangerMarks trap={dangers.traps.get(id)} hazard={dangers.hazards.get(id)} />
+          {!occupant && (isSelected || id === aimedAt) && (
+            <span className="square-aim" aria-hidden="true" />
+          )}
           {warFog.has(id) && (
             <span className={`square-war-fog square-war-fog--${fogView}`} aria-hidden="true" />
           )}
@@ -303,7 +319,7 @@ export function Board({
               cover={level}
               image={imageOf(occupant.entity.entityId)}
               figure={figureOf(occupant.entity.entityId)}
-              tilted={tilt !== null}
+              standingFigures={standingFigures}
               facingLeft={facingLeft.has(occupant.entity.entityId)}
               current={occupant.entity.entityId === currentCombatantId}
               selected={isSelected}
@@ -318,7 +334,7 @@ export function Board({
               cover={null}
               image={imageOf(rider.entity.entityId)}
               figure={figureOf(rider.entity.entityId)}
-              tilted={tilt !== null}
+              standingFigures={standingFigures}
               facingLeft={facingLeft.has(rider.entity.entityId)}
               current={rider.entity.entityId === currentCombatantId}
               selected={false}
@@ -330,7 +346,6 @@ export function Board({
     }
   }
   const route = mover && path.length > 0 ? [mover.position, ...path] : [];
-  const looked = pointed ?? focused ?? selected;
   // The ruler's far end: where it was set, else where the pointer or the keyboard is.
   const rulerEnd = ruler ? (ruler.to ?? pointed ?? focused) : null;
   return (

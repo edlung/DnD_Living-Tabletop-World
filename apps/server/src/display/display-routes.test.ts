@@ -156,17 +156,22 @@ describe('the table display', () => {
     });
     const put = (body: unknown, cookie = dm) =>
       table.send('POST', '/campaigns/ravenford/display/cast', { cookie }, body);
-    const titled = await put({
-      cast: { kind: 'title', title: 'Chapter II', subtitle: 'The road' },
-    });
-    expect(titled.json<CastResponse>().revision).toBe(1);
+    expect(
+      (await put({ cast: { kind: 'title', title: 'Chapter II', subtitle: 'The road' } }))
+        .statusCode,
+    ).toBe(400);
+    expect(
+      (await put({ cast: { kind: 'scene', locationId: 'golden-stag-inn' } })).json<CastResponse>()
+        .revision,
+    ).toBe(1);
     expect((await cast()).json<CastResponse>().cast).toEqual({
-      kind: 'title',
-      title: 'Chapter II',
-      subtitle: 'The road',
+      kind: 'scene',
+      locationId: 'golden-stag-inn',
     });
-    expect((await put({ cast: { kind: 'blank' } }, display)).statusCode).toBe(403);
-    expect((await put({ cast: { kind: 'picture', entityId: 'no-such-thing' } })).statusCode).toBe(
+    expect((await put({ cast: { kind: 'scene', locationId: null } }, display)).statusCode).toBe(
+      403,
+    );
+    expect((await put({ cast: { kind: 'scene', locationId: 'no-such-thing' } })).statusCode).toBe(
       404,
     );
   });
@@ -180,26 +185,10 @@ describe('the table display', () => {
       table.send('POST', '/campaigns/ravenford/display/cast', { cookie: dm }, { cast });
     // The Abandoned Caravan Site: the DM's secret until the party finds it (knowledge-boundary.json).
     const SECRET = 'location-f3b82c8b';
-    expect((await put({ kind: 'scene', locationId: SECRET })).statusCode).toBe(200);
-    expect((await read(dm)).json<CastResponse>()).toMatchObject({
-      cast: { kind: 'scene', locationId: SECRET },
-      place: SECRET,
-    });
-    const shown = await read(display);
-    expect(shown.json<CastResponse>()).toMatchObject({
-      cast: { kind: 'scene', locationId: null },
-      place: null,
-    });
-    expect(shown.body.includes(SECRET)).toBe(false);
-    expect((await put({ kind: 'picture', entityId: SECRET })).statusCode).toBe(200);
-    expect((await read(display)).json<CastResponse>().cast).toEqual({ kind: 'blank' });
-    // Whom the battlefield keeps in view: named only when the party knows it, else whoever acts.
-    expect((await put({ kind: 'battlefield', zoom: 1.5, focus: SECRET })).statusCode).toBe(200);
-    expect((await read(display)).json<CastResponse>()).toEqual({
-      cast: { kind: 'battlefield', zoom: 1.5, focus: null },
-      revision: 3,
-      place: null,
-    });
+    expect((await put({ kind: 'scene', locationId: SECRET })).statusCode).toBe(404);
+    expect((await read(display)).body).not.toContain(SECRET);
+    expect((await put({ kind: 'picture', entityId: SECRET })).statusCode).toBe(400);
+    expect((await put({ kind: 'battlefield', focus: SECRET })).statusCode).toBe(404);
     expect((await put({ kind: 'battlefield', focus: 'no-such-thing' })).statusCode).toBe(404);
     // A place the party knows is shown as cast.
     await put({ kind: 'scene', locationId: 'golden-stag-inn' });
@@ -218,9 +207,12 @@ describe('the table’s join link', () => {
     expect(opened.statusCode).toBe(201);
     const { link, code } = opened.json<CreatedTableLinkResponse>();
     expect(link.startsWith('https://table.example/table#')).toBe(true);
-    // The table's display shows it, for the room to scan.
+    // The master can share a seat link from the book. Pairing the TV does not grant a seat.
     const join = await table.send('GET', '/campaigns/ravenford/display/join', { cookie: display });
-    expect(join.json<DisplayJoinResponse>()).toMatchObject({ link, code });
+    expect(join.statusCode).toBe(403);
+    expect(join.body).not.toContain(code);
+    const fromBook = await table.send('GET', '/campaigns/ravenford/display/join', { cookie: dm });
+    expect(fromBook.json<DisplayJoinResponse>()).toMatchObject({ link, code });
 
     const key = { token: link.slice(link.indexOf('#') + 1) };
     const offer = await table.send('POST', '/auth/table/offer', {}, { key });
@@ -244,7 +236,7 @@ describe('the table’s join link', () => {
     );
     await table.send('POST', '/campaigns/ravenford/table-link/close', { cookie: dm }, {});
     expect((await table.send('POST', '/auth/table/offer', {}, { key })).statusCode).toBe(401);
-    const shown = await table.send('GET', '/campaigns/ravenford/display/join', { cookie: display });
+    const shown = await table.send('GET', '/campaigns/ravenford/display/join', { cookie: dm });
     expect(shown.json<DisplayJoinResponse>()).toEqual({ link: null, code: null, expiresAt: null });
   });
 

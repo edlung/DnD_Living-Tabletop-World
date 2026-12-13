@@ -10,8 +10,8 @@ import { entryIn } from '../items/srd-words.ts';
  * (docs/adr/0057-encounters-maps-loot.md §9).
  */
 export const characterBuilder: CharacterBuilderPort = {
-  build(choices, d6, language, startingLevel = 1) {
-    const built = buildCharacter(choices, d6);
+  build(choices, d6, language, startingLevel = 1, rolls) {
+    const built = buildCharacter(choices, d6, rolls);
     if (!built.ok) return built;
     return {
       ...built,

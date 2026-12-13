@@ -20,6 +20,7 @@ interface RollRow {
   readonly campaign_id: string;
   readonly roll_id: string;
   readonly roller_id: string | null;
+  readonly player_actor_id: string | null;
   readonly subject: RollSubject;
   readonly groups: readonly RollGroup[];
   readonly hidden: boolean;
@@ -45,13 +46,14 @@ interface RequestRow {
   readonly created_at: Date;
   readonly group_id: string | null;
   readonly is_private: boolean;
+  readonly auto_fail: boolean | null;
 }
 
 const ROLL_COLUMNS =
   'campaign_id, roll_id, roller_id, subject, groups, hidden, request_id, created_at, entered, ' +
-  'audience_id, reroll_of, check_mode';
+  'audience_id, reroll_of, check_mode, player_actor_id';
 const INSERT_ROLL = `INSERT INTO ltw_table_rolls (${ROLL_COLUMNS})
-  VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)`;
+  VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)`;
 /** A roll with whether the DM confirmed it. */
 const SELECT_ROLLS = `SELECT ${ROLL_COLUMNS.split(', ')
   .map((column) => `r.${column}`)
@@ -61,11 +63,15 @@ const SELECT_ROLLS = `SELECT ${ROLL_COLUMNS.split(', ')
 const REQUEST_COLUMNS =
   'campaign_id, request_id, character_id, check_spec, mode, dc, status, roll_id, total, ' +
   'created_at, group_id, is_private';
+const SELECT_REQUESTS = `SELECT q.*, r.groups->0->>'autoFail' = 'true' AS auto_fail
+  FROM ltw_check_requests q LEFT JOIN ltw_table_rolls r
+  ON (r.campaign_id, r.roll_id) = (q.campaign_id, q.roll_id)`;
 
 const toRoll = (row: RollRow): TableRollRecord => ({
   campaignId: row.campaign_id,
   rollId: row.roll_id,
   rollerId: row.roller_id,
+  ...(row.player_actor_id === null ? {} : { playerActorId: row.player_actor_id }),
   subject: row.subject,
   groups: row.groups,
   hidden: row.hidden,
@@ -88,6 +94,7 @@ const toRequest = (row: RequestRow): CheckRequestRecord => ({
   status: row.status,
   rollId: row.roll_id,
   total: row.total,
+  ...(row.auto_fail ? { autoFail: true } : {}),
   at: row.created_at.toISOString(),
   groupId: row.group_id,
   private: row.is_private,
@@ -106,6 +113,7 @@ const rollValues = (record: TableRollRecord) => [
   record.audienceId,
   record.rerollOf ?? null,
   record.mode ?? null,
+  record.playerActorId ?? null,
 ];
 
 export class PostgresTableStore implements TableStore {
@@ -123,6 +131,23 @@ export class PostgresTableStore implements TableStore {
     const { rows } = await this.#pool.query<RollRow>(
       `${SELECT_ROLLS} WHERE r.campaign_id = $1 ORDER BY r.position DESC LIMIT $2`,
       [campaignId, limit],
+    );
+    return rows.map(toRoll).reverse();
+  }
+
+  async rollCursor(campaignId: string): Promise<string> {
+    const { rows } = await this.#pool.query<{ cursor: string }>(
+      'SELECT COALESCE(MAX(position), 0)::text AS cursor FROM ltw_table_rolls WHERE campaign_id = $1',
+      [campaignId],
+    );
+    return rows[0]?.cursor ?? '0';
+  }
+
+  async publicPlayerRolls(campaignId: string, actorId: string, after: string, limit: number) {
+    const { rows } = await this.#pool.query<RollRow>(
+      `${SELECT_ROLLS} WHERE r.campaign_id = $1 AND r.player_actor_id = $2 AND r.position > $3
+       AND NOT r.hidden AND r.audience_id IS NULL ORDER BY r.position DESC LIMIT $4`,
+      [campaignId, actorId, after, limit],
     );
     return rows.map(toRoll).reverse();
   }
@@ -167,8 +192,7 @@ export class PostgresTableStore implements TableStore {
 
   async recentRequests(campaignId: string, limit: number): Promise<readonly CheckRequestRecord[]> {
     const { rows } = await this.#pool.query<RequestRow>(
-      `SELECT ${REQUEST_COLUMNS} FROM ltw_check_requests WHERE campaign_id = $1
-       ORDER BY position DESC LIMIT $2`,
+      `${SELECT_REQUESTS} WHERE q.campaign_id = $1 ORDER BY q.position DESC LIMIT $2`,
       [campaignId, limit],
     );
     return rows.map(toRequest);
@@ -176,7 +200,7 @@ export class PostgresTableStore implements TableStore {
 
   async findRequest(campaignId: string, requestId: string): Promise<CheckRequestRecord | null> {
     const { rows } = await this.#pool.query<RequestRow>(
-      `SELECT ${REQUEST_COLUMNS} FROM ltw_check_requests WHERE campaign_id = $1 AND request_id = $2`,
+      `${SELECT_REQUESTS} WHERE q.campaign_id = $1 AND q.request_id = $2`,
       [campaignId, requestId],
     );
     const row = rows[0];

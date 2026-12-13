@@ -1,3 +1,4 @@
+import type { HeroStudio } from '../../characters/studio-routes.ts';
 import { AMMUNITION_KINDS, campaignIdSchema, entityIdSchema } from '@ltw/contracts';
 import type { CharacterSheet, InventoryResponse, WeaponId } from '@ltw/contracts';
 import {
@@ -26,7 +27,10 @@ const loadOf = (state: WorldState, entityId: string, sheet: CharacterSheet): num
     ? loadSpeedFt(sheet, carriedWeightLb(state, entityId))
     : null;
 
-export function registerCharacterRoutes(app: FastifyInstance, deps: RouteDependencies): void {
+export function registerCharacterRoutes(
+  app: FastifyInstance,
+  deps: RouteDependencies & { studio: HeroStudio },
+): void {
   app.get('/campaigns/:campaignId/entities/:entityId/sheet', async (request, reply) => {
     const ready = await withPerspective(request, reply, deps, { params, query });
     if (!ready) return reply;
@@ -55,6 +59,12 @@ export function registerCharacterRoutes(app: FastifyInstance, deps: RouteDepende
       (context.perspective.kind === 'CHARACTER' && context.perspective.holderId === path.entityId);
     return reply.send({
       ...body,
+      ...(own && (await deps.studio.store.portrait(path.campaignId, path.entityId))
+        ? { hasPersonalPortrait: true }
+        : {}),
+      ...(own && context.state.entities.get(path.entityId)?.description
+        ? { description: context.state.entities.get(path.entityId)?.description }
+        : {}),
       derived: deriveCharacter(body.sheet, wielded, ammunition, language, load),
       ...(wish !== undefined && own ? { portraitWish: wish } : {}),
     });

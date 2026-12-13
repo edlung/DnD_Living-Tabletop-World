@@ -12,11 +12,8 @@ import {
 } from './support/sign-in.ts';
 
 /**
- * The table's screen in a room (work-orders/NATIVE_TV_POLISH_2026-11-15.md §1): a scene cast to
- * where the party is follows a fight, and the DM is told when the screens cannot see one; whom the
- * table waits for never covers the turn order; the quiet corner leaves only "Sound on" and a remote
- * reaches it; a screen that lost its network says so and shows the present once it is back; a
- * screen that could not reach the table tries again by itself.
+ * A paired television follows the party’s fight, stays clear of personal check requests,
+ * accepts a remote control and recovers after losing its connection.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
@@ -39,12 +36,6 @@ async function pairedTv(browser: Browser, dm: Page): Promise<Page> {
   return tv;
 }
 
-const box = async (page: Page, selector: string) => {
-  const found = await page.locator(selector).first().boundingBox();
-  if (found === null) throw new Error(`${selector} has no box`);
-  return found;
-};
-
 test('the screen follows a fight, keeps the turn order clear and survives a lost network', async ({
   browser,
 }) => {
@@ -57,17 +48,17 @@ test('the screen follows a fight, keeps the turn order clear and survives a lost
   expect(await tv.evaluate(() => getComputedStyle(document.documentElement).fontSize)).toBe('16px');
 
   // The DM's sheet says what a scene cast to the party does in a fight.
-  const form = dm.locator('#sheet-screen').getByRole('region', { name: 'What the screens show' });
-  await expect(form).toContainText('While the party fights, the screens show the battlefield');
+  const form = dm.locator('#sheet-screen').getByRole('region', { name: 'On the television' });
+  await expect(form).toContainText('Combat opens with initiative.');
 
-  // A fight nobody's character takes part in: the screens cannot see it, and the DM is told.
+  // A fight nobody's character takes part in: the television continues to show its location.
   await openSheet(dm, 'Encounter');
   await dm
     .locator('#sheet-encounter')
     .getByRole('button', { name: 'Start encounter', exact: true })
     .click();
   await openSheet(dm, 'Table screen');
-  await expect(form).toContainText('The screens cannot show this fight yet');
+  await expect(tv.locator('.display-scene')).toBeVisible();
   await expect(screen).toHaveAttribute('data-cast', 'scene');
 
   // A player takes a seat: the party fights, and the screen shows the battlefield by itself.
@@ -76,27 +67,19 @@ test('the screen follows a fight, keeps the turn order clear and survives a lost
   await openInvitation(player, joinPath(tokenOf(link)));
   await expect(screen).toHaveAttribute('data-cast', 'battlefield');
   await openSheet(dm, 'Table screen');
-  await expect(form).not.toContainText('The screens cannot show this fight yet');
+  await expect(tv.locator('.display-battle .encounter-anchor')).toBeVisible();
 
-  // The same check asked twice is one line with its count, at the foot, clear of the turn order.
   await openSheet(dm, 'Dice');
   const dice = dm.locator('#sheet-dice');
-  for (let asked = 0; asked < 2; asked += 1) {
-    await dice
-      .getByLabel('Character', { exact: true })
-      .last()
-      .selectOption({ label: 'Elowen Starwhisper' });
-    await dice.getByLabel('Check', { exact: true }).last().selectOption({ label: 'Perception' });
-    await dice.getByRole('button', { name: 'Ask', exact: true }).click();
-  }
-  const strip = tv.locator('.display-waiting-strip');
-  await expect(strip).toContainText('Elowen Starwhisper');
-  await expect(strip.locator('li')).toHaveCount(1);
-  await expect(strip).toContainText('×2');
-  await expect(strip).toHaveClass(/is-low/);
-  const waits = await box(tv, '.display-waiting-strip');
-  const order = await box(tv, '.display-battle .encounter-anchor');
-  expect(waits.y).toBeGreaterThan(order.y + order.height);
+  await dice
+    .getByLabel('Character', { exact: true })
+    .last()
+    .selectOption({ label: 'Elowen Starwhisper' });
+  await dice.getByLabel('Check', { exact: true }).last().selectOption({ label: 'Perception' });
+  await dice.getByRole('button', { name: 'Ask', exact: true }).click();
+  await expect(player.locator('.asked-check')).toContainText('Perception');
+  await expect(tv.locator('.display-waiting-strip')).toHaveCount(0);
+  await expect(tv.locator('.display-battle .encounter-anchor')).toBeVisible();
 
   // The quiet corner goes; while sound waits for its press only "Sound on" stays.
   const corner = tv.locator('.display-corner');
@@ -126,14 +109,17 @@ test('the screen follows a fight, keeps the turn order clear and survives a lost
   const plate = tv.locator('.display-link-plate');
   await expect(plate).toContainText('No connection to the table');
   await openSheet(dm, 'Table screen');
-  await form.getByRole('radio', { name: 'A title card', exact: true }).check();
-  await form.getByLabel('Title', { exact: true }).fill('After the storm');
-  await form.getByRole('button', { name: 'Show on the screens', exact: true }).click();
-  await expect(form).toContainText('Now: A title card');
+  await form
+    .getByLabel('Illustrated location', { exact: true })
+    .selectOption({ label: 'North Gate' });
   await tv.context().setOffline(false);
   await expect(plate).toHaveCount(0);
-  await expect(tv.getByRole('heading', { level: 1, name: 'After the storm' })).toBeVisible({
-    timeout: 45_000,
+  await expect(screen).toHaveAttribute('data-cast', 'battlefield');
+  await openSheet(dm, 'Encounter');
+  await dm.getByRole('button', { name: 'End encounter', exact: true }).click();
+  await dm.getByRole('button', { name: 'Yes, end encounter', exact: true }).click();
+  await expect(tv.getByRole('heading', { level: 1, name: 'North Gate' })).toBeVisible({
+    timeout: 45000,
   });
 });
 

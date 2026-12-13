@@ -55,7 +55,18 @@ export function ChronicleDialog({
     if (!open && dialog.open) dialog.close();
   }, [open]);
   return (
-    <dialog ref={ref} className="chronicle-dialog" aria-label={t('Chronicle')} onClose={onClose}>
+    <dialog
+      ref={ref}
+      className="chronicle-dialog"
+      aria-label={t('Chronicle')}
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+      onClose={(event) => {
+        if (open && event.target === event.currentTarget && !event.currentTarget.open) onClose();
+      }}
+    >
       <div className="chronicle-frame">
         <IconButton
           glyph="close"

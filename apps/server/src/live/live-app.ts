@@ -4,6 +4,7 @@ import {
   buildApp,
   credentialHeaderOf,
   memoryChat,
+  memoryNotes,
   memoryMarks,
   memoryHandouts,
   memoryAgreement,
@@ -13,6 +14,7 @@ import {
   memoryTable,
   type AppDependencies,
 } from '../http/app.ts';
+import { MemoryStudio } from '../characters/studio-store.ts';
 import { memoryCheers } from '../cheers/cheer-routes.ts';
 import { memoryClientErrors } from '../client-errors/client-error-routes.ts';
 import { memoryPauses } from '../pause/pause-routes.ts';
@@ -49,7 +51,10 @@ export function buildLiveApp(
     perProcess: limits.perProcess,
   });
   // One table for the application and its fingerprint twin, so a roll signals its viewers.
+  const notes = deps.notes ?? memoryNotes();
   const shared: AppDependencies = {
+    notes,
+    studio: deps.studio ?? { store: new MemoryStudio(notes.store) },
     ...deps,
     table: deps.table ?? memoryTable(),
     // And one lobby: a pause or a "ready" signals its viewers too (ADR 0043 §6).

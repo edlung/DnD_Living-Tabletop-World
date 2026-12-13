@@ -59,7 +59,6 @@ describe('the coverage inventory', () => {
       '/campaigns/ravenford/check-requests',
       '/campaigns/ravenford/rest',
       // Table talk (ADR 0044 §1) and handouts (§5).
-      '/campaigns/ravenford/chat',
       '/campaigns/ravenford/handouts',
       '/campaigns/ravenford/envelopes',
       // Stars and wishes (ADR 0071 §2).
@@ -98,7 +97,6 @@ describe('the coverage inventory', () => {
       '/campaigns/ravenford/rolls',
       '/campaigns/ravenford/check-requests',
       '/campaigns/ravenford/rest',
-      '/campaigns/ravenford/chat',
       '/campaigns/ravenford/handouts',
       '/campaigns/ravenford/envelopes',
       // Stars and wishes (ADR 0071 §2).
@@ -137,17 +135,12 @@ describe('the coverage inventory', () => {
     }
   });
 
-  it('gives a table display the stars, the cheers, the marks, the rolls and the join link', () => {
+  it('gives the screen battle marks and dice without waking it for personal pages or seat invitations', () => {
     const views = coverageInventory(target({ display: true }));
     expect(paths(views)).toEqual([
       ...ALWAYS,
-      '/campaigns/ravenford/reflections',
-      // Cheers at the table (ADR 0072 §3): the TV shows them too.
-      '/campaigns/ravenford/cheers',
       '/campaigns/ravenford/marks',
       '/campaigns/ravenford/rolls',
-      '/campaigns/ravenford/check-requests',
-      '/campaigns/ravenford/display/join ?',
     ]);
     // A request for a pause (ADR 0073 §2) is never a display's or the party's view's to read.
     for (const views of [

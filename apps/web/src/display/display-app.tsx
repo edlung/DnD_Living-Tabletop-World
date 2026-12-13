@@ -1,4 +1,8 @@
-import { campaignAppearance, campaignTheme } from '../visual/campaign-themes/index.ts';
+import {
+  campaignAppearance,
+  campaignTheme,
+  CampaignThemeContext,
+} from '../visual/campaign-themes/index.ts';
 import type {
   CastResponse,
   DisplaySessionResponse,
@@ -13,7 +17,6 @@ import { LiveActiveContext, LiveRefreshContext, LiveRetryContext } from '../api/
 import { useResource } from '../api/resource.ts';
 import { useScreenAwake } from '../alerts/screen.ts';
 import { TableMusic } from '../audio/table-music.tsx';
-import { DisplayCheers } from '../comforts/cheers.tsx';
 import { TableAmbience } from '../audio/table-sound.tsx';
 import { onForgetAsked, reportToHost } from '../native/tv-report.ts';
 import { useHostedTvSound } from '../native/tv-sound.ts';
@@ -34,7 +37,6 @@ import {
   spacedCode,
   type SessionAnswer,
 } from './display-flow.ts';
-import { WaitingStrip } from './waiting-strip.tsx';
 
 /**
  * The table display (docs/adr/0042-table-display.md): a TV's browser opens `/display`, shows a
@@ -279,7 +281,9 @@ function DisplayStage({
       <LiveRetryContext.Provider value={true}>
         <LiveRefreshContext.Provider value={live.refresh}>
           <ApprovedImagesContext.Provider value={images}>
-            <DisplayScreen api={api} live={live} session={session} onForget={onForget} />
+            <CampaignThemeContext.Provider value={campaignTheme(session.campaignName)?.id}>
+              <DisplayScreen api={api} live={live} session={session} onForget={onForget} />
+            </CampaignThemeContext.Provider>
           </ApprovedImagesContext.Provider>
         </LiveRefreshContext.Provider>
       </LiveRetryContext.Provider>
@@ -301,7 +305,8 @@ function DisplayScreen({
 }) {
   const t = useT();
   const loadCast = useCallback(
-    (signal: AbortSignal) => api.get<CastResponse>('display/cast', signal, false),
+    (signal: AbortSignal) =>
+      api.get<CastResponse>('display/cast', signal, false, { receiver: 'screen' }),
     [api],
   );
   const cast = useResource('display-cast', loadCast);
@@ -359,25 +364,11 @@ function DisplayScreen({
               campaignName={session.campaignName}
             />
           </div>
-          {/* The dice cast lists whom the table waits for itself; the join card is for joining. */}
-          {!['dice', 'join'].includes(shown.cast.kind) && (
-            <WaitingStrip
-              api={api}
-              refresh={live.refresh}
-              directory={directory}
-              low={shown.cast.kind === 'battlefield'}
-            />
-          )}
-          {/* A roll the table may see, big over the cast; a plate beside the battlefield. */}
           <BigRoll
             api={api}
             refresh={live.refresh}
             compact={shown.cast.kind === 'battlefield'}
-            playerDice3d={
-              campaignTheme(session.campaignName)?.id === 'lighthouse' &&
-              (shown.cast.kind === 'battlefield' || shown.cast.kind === 'scene') &&
-              shown.cast.playerDice3d === true
-            }
+            playerDice3d
           />
         </>
       ) : (
@@ -398,8 +389,6 @@ function DisplayScreen({
       <TableAmbience api={api} refresh={live.refresh} choice={choice} placeId={followed} />
       <TableMusic api={api} music={table?.sound.music ?? null} />
       <LinkPlate status={live.status} />
-      {/* The table's cheers, for a moment over whatever is cast (ADR 0072 §3). */}
-      <DisplayCheers api={api} />
       <DisplayCorner name={session.name} onForget={onForget} />
     </main>
   );

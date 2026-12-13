@@ -89,6 +89,7 @@ export type ResolvedCommand =
           | 'DelayTurn'
           | 'ApplyAuthoring'
           | 'CreateCharacter'
+          | 'RollCharacterAbility'
           | 'WorkDowntime'
           | 'Travel'
           | PlayerCommandType;
@@ -116,6 +117,7 @@ export type ResolvedCommand =
       | 'UseCreatureAction'
       | 'DawnRecharge'
       | 'CreateCharacter'
+      | 'RollCharacterAbility'
       | 'WorkDowntime'
       | 'Travel'
     > & {

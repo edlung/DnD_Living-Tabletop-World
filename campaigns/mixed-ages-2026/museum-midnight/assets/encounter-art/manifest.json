@@ -1,0 +1,387 @@
+{
+  "sheets": {
+    "museum-midnight": {
+      "originalSha256": "f14edba85600dad2ee19bcf5c8a612c062365a29a896dc30ddc7fa76cfc316ab",
+      "prompt": "Single production digital sprite atlas for an original Russian illustrated board game, \"Музей ненаступившего завтра\". LANDSCAPE. It is mandatory that it be exactly 4 columns by 3 rows with exactly 12 separated full-body miniatures, occupying equally sized invisible cells. No border, no lines, no scenery, true transparent alpha. Read each Russian role as a drawing brief. NEVER draw any words or letters.\nWhimsical magical realism, warm poetic storybook, handmade objects with personality.\nTOP ROW: 4 different individuals of type «Бумажный смотритель». Мягкая складная фигура в бумажном жилете с тупым сценическим указателем.\nMIDDLE ROW: 4 different individuals of type «Сценический исполнитель». Тканевый манекен с нарисованной улыбкой и мягкой тростью.\nBOTTOM ROW: 4 different individuals of type «Медная тележка». Невысокая музейная тележка с мягкими бортами и нарисованными глазами.\nPremium hand-painted gouache adventure book illustration of theatrical standees. Crisp high contrast silhouette and rich tactile highlights. Every one is easily distinguishable at game scale. Each row varies proportions, head shape, surface, colour, posture, personal effects, profile. Humans if present are fully clothed adults with different faces, caps, hair, builds. Magical objects should be the objects themselves, animated. Each miniature looks slightly towards the right. Left to right within a row: tall slender elegant; short stout with heavy base; slightly crouching leaning forward; upright asymmetrical design. Unarmed, nonviolent poses. One single connected silhouette per cell, all small details touching that silhouette. All feet visible, no clipping or overlap. Empty horizontal and vertical gutters of true transparency between ALL figures, equal margins, each sprite centred in its cell and filling 80% height. No bases, shadow, writing, numerals, frames, labels, backdrop or floating effects. Respect anatomy of animals and the distinct shape language of individual object characters. Clothing notes apply only to humanoids. No floor shadows.",
+      "generated": "2026-12-12",
+      "references": []
+    }
+  },
+  "actors": [
+    {
+      "role": "Бумажный смотритель",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "paper-ushers-foe-1"
+        ],
+        "4-players": [
+          "paper-ushers-foe-1"
+        ],
+        "5-players": [
+          "paper-ushers-foe-1"
+        ],
+        "6-players": [
+          "paper-ushers-foe-1"
+        ],
+        "7-players": [
+          "paper-ushers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-ec0ce7bb97.webp",
+        "figure": "foe-ec0ce7bb97--figure.webp"
+      }
+    },
+    {
+      "role": "Бумажный смотритель",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "paper-ushers-foe-2"
+        ],
+        "4-players": [
+          "paper-ushers-foe-2"
+        ],
+        "5-players": [
+          "paper-ushers-foe-2"
+        ],
+        "6-players": [
+          "paper-ushers-foe-2"
+        ],
+        "7-players": [
+          "paper-ushers-foe-2"
+        ]
+      },
+      "sha256": "cac6213908dcb6dc3d4acb83213409e7ff72890700fb3d62f521e0218f0977ae",
+      "cell": 1,
+      "rect": {
+        "left": 59,
+        "top": 8,
+        "width": 247,
+        "height": 348
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-02.webp"
+    },
+    {
+      "role": "Бумажный смотритель",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "paper-ushers-foe-3"
+        ],
+        "5-players": [
+          "paper-ushers-foe-3"
+        ],
+        "6-players": [
+          "paper-ushers-foe-3"
+        ],
+        "7-players": [
+          "paper-ushers-foe-3"
+        ]
+      },
+      "sha256": "3c9702f6319b7c284f56f8ec87d7932229a15107f7caff644fdbe243dc113b18",
+      "cell": 2,
+      "rect": {
+        "left": 400,
+        "top": 55,
+        "width": 286,
+        "height": 300
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-03.webp"
+    },
+    {
+      "role": "Бумажный смотритель",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "paper-ushers-foe-4"
+        ],
+        "7-players": [
+          "paper-ushers-foe-4"
+        ]
+      },
+      "sha256": "d8028149c0d84d18b246ede097eeba7ee32ecf70521db98a9a8708fb2ed44a8b",
+      "cell": 3,
+      "rect": {
+        "left": 764,
+        "top": 55,
+        "width": 287,
+        "height": 301
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-04.webp"
+    },
+    {
+      "role": "Бумажный смотритель",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "paper-ushers-foe-5"
+        ]
+      },
+      "sha256": "b3dc469b3ad6bfe9b3b3996ceca83b3ba23c42cc757d9b9b718853b4a071dc36",
+      "cell": 4,
+      "rect": {
+        "left": 1157,
+        "top": 9,
+        "width": 244,
+        "height": 347
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-05.webp"
+    },
+    {
+      "role": "Сценический исполнитель",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "perfect-actors-foe-1"
+        ],
+        "4-players": [
+          "perfect-actors-foe-1"
+        ],
+        "5-players": [
+          "perfect-actors-foe-1"
+        ],
+        "6-players": [
+          "perfect-actors-foe-1"
+        ],
+        "7-players": [
+          "perfect-actors-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-aa7a28f0c5.webp",
+        "figure": "foe-aa7a28f0c5--figure.webp"
+      }
+    },
+    {
+      "role": "Сценический исполнитель",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "perfect-actors-foe-2"
+        ],
+        "4-players": [
+          "perfect-actors-foe-2"
+        ],
+        "5-players": [
+          "perfect-actors-foe-2"
+        ],
+        "6-players": [
+          "perfect-actors-foe-2"
+        ],
+        "7-players": [
+          "perfect-actors-foe-2"
+        ]
+      },
+      "sha256": "701244b63fc3c03e521198db18995619449906683adbb5621d9c051d6731a2c4",
+      "cell": 5,
+      "rect": {
+        "left": 48,
+        "top": 369,
+        "width": 264,
+        "height": 351
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-07.webp"
+    },
+    {
+      "role": "Сценический исполнитель",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "perfect-actors-foe-3"
+        ],
+        "5-players": [
+          "perfect-actors-foe-3"
+        ],
+        "6-players": [
+          "perfect-actors-foe-3"
+        ],
+        "7-players": [
+          "perfect-actors-foe-3"
+        ]
+      },
+      "sha256": "17b123dd3e43a75604f2116223e109d2fb235119637f0f3075da28f582b06a62",
+      "cell": 6,
+      "rect": {
+        "left": 386,
+        "top": 385,
+        "width": 310,
+        "height": 330
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-08.webp"
+    },
+    {
+      "role": "Сценический исполнитель",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "perfect-actors-foe-4"
+        ],
+        "7-players": [
+          "perfect-actors-foe-4"
+        ]
+      },
+      "sha256": "bae1439a6c3bb7133cbc214c543604de1e0860fa921a35e57f5c4e11967d6195",
+      "cell": 7,
+      "rect": {
+        "left": 770,
+        "top": 401,
+        "width": 264,
+        "height": 321
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-09.webp"
+    },
+    {
+      "role": "Сценический исполнитель",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "perfect-actors-foe-5"
+        ]
+      },
+      "sha256": "d7b4a17d5e6e57c0a7d5d305e1d3dd5b889fbc94188d64a836988a38091f9240",
+      "cell": 8,
+      "rect": {
+        "left": 1121,
+        "top": 364,
+        "width": 300,
+        "height": 352
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-10.webp"
+    },
+    {
+      "role": "Медная тележка",
+      "ordinal": 1,
+      "subjects": {
+        "3-players": [
+          "brass-movers-foe-1"
+        ],
+        "4-players": [
+          "brass-movers-foe-1"
+        ],
+        "5-players": [
+          "brass-movers-foe-1"
+        ],
+        "6-players": [
+          "brass-movers-foe-1"
+        ],
+        "7-players": [
+          "brass-movers-foe-1"
+        ]
+      },
+      "reuse": {
+        "portrait": "foe-2e7cc4ec8b.webp",
+        "figure": "foe-2e7cc4ec8b--figure.webp"
+      }
+    },
+    {
+      "role": "Медная тележка",
+      "ordinal": 2,
+      "subjects": {
+        "3-players": [
+          "brass-movers-foe-2"
+        ],
+        "4-players": [
+          "brass-movers-foe-2"
+        ],
+        "5-players": [
+          "brass-movers-foe-2"
+        ],
+        "6-players": [
+          "brass-movers-foe-2"
+        ],
+        "7-players": [
+          "brass-movers-foe-2"
+        ]
+      },
+      "sha256": "4824e9b041e036d20ee9d15c2d5be1af5fe0bd02080d78062896c612fbbdce58",
+      "cell": 9,
+      "rect": {
+        "left": 32,
+        "top": 740,
+        "width": 287,
+        "height": 326
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-12.webp"
+    },
+    {
+      "role": "Медная тележка",
+      "ordinal": 3,
+      "subjects": {
+        "4-players": [
+          "brass-movers-foe-3"
+        ],
+        "5-players": [
+          "brass-movers-foe-3"
+        ],
+        "6-players": [
+          "brass-movers-foe-3"
+        ],
+        "7-players": [
+          "brass-movers-foe-3"
+        ]
+      },
+      "sha256": "97cd329a29849242c9e4d36165a1d08c1d8e80cc9de3c3dbeaadb7642cc13798",
+      "cell": 10,
+      "rect": {
+        "left": 374,
+        "top": 789,
+        "width": 304,
+        "height": 271
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-13.webp"
+    },
+    {
+      "role": "Медная тележка",
+      "ordinal": 4,
+      "subjects": {
+        "6-players": [
+          "brass-movers-foe-4"
+        ],
+        "7-players": [
+          "brass-movers-foe-4"
+        ]
+      },
+      "sha256": "b0ad4b950cd82fde473b6e1db1ea8d3840e55bb573618bf331ea2c831b271b21",
+      "cell": 11,
+      "rect": {
+        "left": 744,
+        "top": 792,
+        "width": 320,
+        "height": 265
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-14.webp"
+    },
+    {
+      "role": "Медная тележка",
+      "ordinal": 5,
+      "subjects": {
+        "7-players": [
+          "brass-movers-foe-5"
+        ]
+      },
+      "sha256": "3eac8bbeec662a5cf1de0105fa0aa2fbb35e9b0b4a97c5358285407df6c375d1",
+      "cell": 12,
+      "rect": {
+        "left": 1144,
+        "top": 732,
+        "width": 260,
+        "height": 336
+      },
+      "sheet": "museum-midnight",
+      "file": "actor-15.webp"
+    }
+  ]
+}

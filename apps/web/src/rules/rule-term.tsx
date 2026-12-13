@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { RulesEntryResponse } from '@ltw/contracts';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useId, useState, type ReactNode } from 'react';
@@ -32,6 +33,7 @@ export function RuleTerm({
         popoverTarget={popover}
         aria-describedby={`${id}-hint`}
       >
+        <PlayerActionGlyph name="study" />
         {children}
       </button>
       <span id={`${id}-hint`} className="visually-hidden">

@@ -72,7 +72,7 @@ export function JournalSheet({
             <EncounterSummary encounter={journal.encounter} />
           </div>
           <div className="journal-pane journal-pane--events">
-            <RecentEvents key={revision} api={api} />
+            <RecentEvents api={api} revision={revision} />
           </div>
           <div className="journal-pane journal-pane--known">
             <JournalKnown

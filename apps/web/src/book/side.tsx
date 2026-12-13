@@ -1,6 +1,6 @@
 import type { CampaignBook, EntityRef } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useId } from 'react';
+import { useId, type ReactNode } from 'react';
 
 import { Glyph } from '../visual/glyph.tsx';
 import { AskRoll } from './actions.tsx';
@@ -76,11 +76,40 @@ function Moments({
   );
 }
 
+function ChapterPrompts({ chapter }: { readonly chapter: Leaf['chapter'] }) {
+  const t = useT();
+  return (
+    <>
+      {chapter.spotlight.length > 0 && (
+        <details className="dmb-secret">
+          <summary>{t('A turn for everyone')}</summary>
+          <p>
+            {t('Use prompts for the heroes at the table. Anyone can pass or answer in private.')}
+          </p>
+          <ul className="dmb-list">
+            {chapter.spotlight.map((prompt, index) => (
+              <li key={index}>{prompt}</li>
+            ))}
+          </ul>
+        </details>
+      )}
+      {chapter.guide.map((entry) => (
+        <details key={entry.title} className="dmb-secret">
+          <summary>{entry.title}</summary>
+          <p>{entry.text}</p>
+        </details>
+      ))}
+    </>
+  );
+}
+
 export function Brief({
   book,
   leaf,
   lines,
   heroes,
+  illustration,
+  screenAction,
   note,
   onNote,
   onOpen,
@@ -90,6 +119,8 @@ export function Brief({
   readonly lines: readonly MomentLine[];
   /** The party's heroes: a roll of the page is asked of one of them, or of all. */
   readonly heroes: readonly EntityRef[];
+  readonly illustration?: ReactNode;
+  readonly screenAction: ReactNode;
   readonly note: string;
   readonly onNote: (note: string) => void;
   readonly onOpen: (moment: Moment, opener: HTMLElement) => void;
@@ -114,6 +145,7 @@ export function Brief({
                 <p>{chapter.goal}</p>
               </>
             )}
+            <ChapterPrompts key={chapter.key} chapter={chapter} />
             {chapter.dmNote !== '' && (
               <>
                 <h4>{t('The campaign’s note for the DM')}</h4>
@@ -145,12 +177,6 @@ export function Brief({
                 </div>
               )}
             </dl>
-            {chapter.guide.map((entry) => (
-              <details key={entry.title} className="dmb-secret">
-                <summary>{entry.title}</summary>
-                <p>{entry.text}</p>
-              </details>
-            ))}
             {chapter.detour && (
               <details className="dmb-secret">
                 <summary>{t('If the party changed the plan')}</summary>
@@ -193,7 +219,9 @@ export function Brief({
             )}
           </>
         )}
+        {illustration}
         <Moments lines={lines} onOpen={onOpen} />
+        {page !== null && <ChapterPrompts key={chapter.key} chapter={chapter} />}
         {page === null && (chapter.ending !== '' || chapter.reward.length > 0) && (
           <details className="dmb-secret">
             <summary>{t('How the chapter ends')}</summary>
@@ -222,6 +250,7 @@ export function Brief({
             onNote(event.target.value);
           }}
         />
+        {screenAction}
         {book.looseEncounters.length > 0 &&
           page === null &&
           chapter.number === book.chapters[0]?.number && (

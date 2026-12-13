@@ -1,0 +1,187 @@
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse'] .world-main[data-volume='book'] {
+    --dock-h: 0px;
+    background: var(--codex-leaf);
+    isolation: isolate;
+    & > .reading-bar {
+      z-index: 42;
+      grid-area: 1 / 1;
+    }
+    &:has(> .reading-bar) {
+      grid-template-rows: auto minmax(0, 1fr);
+    }
+    &:has(> .reading-bar) > .stage {
+      grid-area: 2 / 1;
+      position: relative;
+      padding-bottom: 0;
+      overflow: hidden;
+      isolation: isolate;
+    }
+    & .sheet:not([data-full-book]) {
+      inset: 0;
+      border: 0;
+      padding: 0;
+      background: #1b3436;
+    }
+    & .sheet:not([data-full-book]) > .sheet-header {
+      padding: 4px max(14px, env(safe-area-inset-right)) 4px max(14px, env(safe-area-inset-left));
+      min-height: 44px;
+      background: #203b3a;
+      border-bottom: 1px solid #967d51;
+    }
+    & .sheet:not([data-full-book]) > .sheet-body {
+      border-inline: 3px double #a89167;
+      padding-bottom: max(16px, env(safe-area-inset-bottom));
+    }
+    & .lighthouse-scene {
+      padding: 0;
+      scrollbar-gutter: auto;
+      background: var(--codex-leaf);
+    }
+    & .lighthouse-scene :is(.scene-panorama, .scene-spread, .dialogue-panel) {
+      max-width: none;
+      border-radius: 0;
+      border-inline: 0;
+    }
+    & .lighthouse-scene .scene-panorama {
+      min-height: clamp(260px, 56dvh, 780px);
+      border: 0;
+    }
+    & .lighthouse-scene .scene-spread {
+      box-shadow: none;
+      background: var(--codex-leaf);
+      padding: clamp(18px, 2.4vw, 36px);
+    }
+    & .lighthouse-scene .backdrop-vignette {
+      background: linear-gradient(0deg, #10242af2, #11292e80 19%, transparent 48%);
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .reading-home {
+    display: inline-flex;
+    min-width: 44px;
+  }
+  .world-main[data-volume='atlas'] {
+    height: 100dvh;
+  }
+  .session-shell:has(.world-main[data-volume='atlas']) > .topbar,
+  .world-main[data-volume='atlas'] .stage > .dock {
+    display: none;
+  }
+  @media (min-width: 901px) {
+    .world-main[data-volume='book'] .lighthouse-scene .scene-spread {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      background:
+        linear-gradient(
+          90deg,
+          transparent 46%,
+          #9c82593d 49.8%,
+          #75593570 50%,
+          #bba37733 50.3%,
+          transparent 54%
+        ),
+        var(--codex-leaf);
+    }
+  }
+  @media (max-width: 540px) {
+    .session-shell[data-campaign-theme='lighthouse'] .reading-bar .reading-home {
+      padding: 4px;
+      gap: 4px;
+      font-size: 0.9rem;
+    }
+    .world-main[data-volume='book'] .scene.lighthouse-scene .scene-panorama {
+      min-height: clamp(200px, 46dvh, 400px);
+    }
+  }
+}
+@media screen {
+  .session-shell[data-campaign-theme='lighthouse']:has(.world-main[data-volume='battle'])
+    > .topbar {
+    display: none;
+  }
+  .world-main[data-volume='battle'] .stage--battle:has(.field-switch-tools[data-panels='closed']) {
+    --dock-h: 0px;
+    padding-bottom: max(6px, env(safe-area-inset-bottom));
+  }
+  .world-main[data-volume='battle']
+    .stage--battle:has(.field-switch-tools[data-panels='closed'])
+    > .dock {
+    display: none;
+  }
+  @media (max-width: 899px) {
+    .field-camera-corner :is(.field-to-book, .field-dice) span:last-child {
+      display: none;
+    }
+  }
+  @media (max-width: 650px) {
+    [data-campaign-theme='lighthouse']
+      .stage--battle:has(.field-switch-tools[data-panels='closed'])
+      .field-camera-corner {
+      display: grid;
+      grid-template-columns: repeat(2, 44px);
+      gap: 5px;
+    }
+  }
+  .session-shell[data-campaign-theme='lighthouse']
+    :is(.hero-dialog, .chronicle-dialog, .builder-dialog[data-edition='lighthouse'])[open] {
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .chronicle-dialog .chronicle-frame {
+    padding: 0;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .chronicle-frame .chronicle-book {
+    max-width: none;
+  }
+  .session-shell[data-campaign-theme='lighthouse'] .chronicle-frame .book-spread {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  @media (min-width: 901px) {
+    .session-shell[data-campaign-theme='lighthouse'] .hero-dialog .hero-frame {
+      max-width: none;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      height: 100%;
+    }
+    .session-shell[data-campaign-theme='lighthouse']
+      .builder-dialog[data-edition='lighthouse'][open] {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .builder-dialog[data-edition='lighthouse'] .ability-tray[data-throwing] {
+    position: fixed;
+    z-index: 12;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    aspect-ratio: auto;
+    border: 0;
+  }
+  .ability-landing-score {
+    position: absolute;
+    bottom: max(6%, env(safe-area-inset-bottom));
+    left: 50%;
+    translate: -50% 0;
+    display: flex;
+    align-items: center;
+    gap: 0.55em;
+    padding: 10px 16px;
+    background: #392a1e;
+    border: 1px solid #b49b68;
+    border-radius: 4px;
+    font: 600 1.4rem var(--font-display);
+    color: #f8ecd1;
+  }
+  .ability-landing-score del {
+    color: #dcc5ac;
+    text-decoration-thickness: 2px;
+  }
+}

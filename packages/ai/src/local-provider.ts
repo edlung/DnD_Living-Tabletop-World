@@ -226,7 +226,7 @@ export function createLocalProvider(): LocalProvider {
         if (task.kind === 'relevance') {
           return Promise.reject(new ProviderError('UNAVAILABLE', 'no local relevance ranker'));
         }
-        if (task.kind === 'campaign-preparation') {
+        if (task.kind === 'campaign-preparation' || task.kind === 'hero-manuscript') {
           return Promise.reject(new ProviderError('UNAVAILABLE', 'no local campaign generator'));
         }
         // The local chronicle writer is the deterministic template (ADR 0024 §3).

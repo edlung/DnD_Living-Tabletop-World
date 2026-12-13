@@ -11,7 +11,7 @@ import type { WorldApi } from '../api/client.ts';
 import { useResource } from '../api/resource.ts';
 import { formatWorldTime } from '../dm/world-time.ts';
 import { useApprovedImage } from '../visual/approved-images.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { KnowledgeBadge } from '../visual/knowledge-cards.tsx';
 import { Medallion } from '../visual/medallion.tsx';
 import { textureUrl } from '../visual/ui-kit.ts';
@@ -115,7 +115,10 @@ function MarginNote({
       {kinds.length > 0 && <p>{t('Recorded as: {kinds}', { kinds: kinds.join(', ') })}</p>}
       {sources.length > 0 && (
         <details className="source-references">
-          <summary>{t('Source references')}</summary>
+          <summary>
+            <PlayerActionGlyph name="evidence" />
+            {t('Source references')}
+          </summary>
           <ul>
             {sources.map((source) => (
               <li key={source.eventId}>
@@ -150,6 +153,7 @@ function Person({ api, person }: { readonly api: WorldApi; readonly person: Enti
 export function ChapterPages({
   api,
   chapter,
+  chapterNumber,
   isDm,
   teller,
   names,
@@ -157,6 +161,7 @@ export function ChapterPages({
 }: {
   readonly api: WorldApi;
   readonly chapter: ChronicleChapterView;
+  readonly chapterNumber?: number | undefined;
   readonly isDm: boolean;
   /** Say whom the chapter is told from: the DM's book, and a player's for the party's chapters. */
   readonly teller: boolean;
@@ -173,6 +178,12 @@ export function ChapterPages({
     <article className="book-chapter" aria-label={chapter.title}>
       <div className="book-page book-page--left">
         <header className="chapter-head">
+          {chapterNumber !== undefined && (
+            <p className="chronicle-chapter-number">
+              <Glyph name="bookmark" />
+              {t('Chapter {number}', { number: chapterNumber })}
+            </p>
+          )}
           <p className="chapter-eyebrow">
             {formatWorldTime(span.from, t)} – {formatWorldTime(span.to, t)}
             {teller &&
@@ -196,7 +207,10 @@ export function ChapterPages({
         <div className="chapter-teller">
           <p>{t(proseTeller(chapter.prose.provider))}</p>
           <details className="source-references">
-            <summary>{t('How it was written')}</summary>
+            <summary>
+              <PlayerActionGlyph name="chronicle" />
+              {t('How it was written')}
+            </summary>
             <p>
               <code>
                 {chapter.prose.provider} · {chapter.prose.model}

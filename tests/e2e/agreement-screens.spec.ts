@@ -16,16 +16,14 @@ import {
 test.afterEach(closePages);
 
 /**
- * The table's agreement on the table's screen (docs/adr/0071-memory-and-ritual.md §4, Stage 740),
- * on the invitation-mode servers: the DM writes the page and shows it for the first meeting; the
- * TV reads the same page, follows a change of its words, and receives nothing of who has said
- * "Understood".
+ * The DM writes and revises the agreement and checks the first-evening list. The television
+ * stays on the illustrated scene and receives no agreement data.
  */
 test.use({ baseURL: SIGN_IN_ORIGIN, trace: 'off', screenshot: 'off' });
 
 const WAIT = { timeout: 15_000 };
 
-test('the DM shows the agreement on the table’s screen for the first meeting', async ({
+test('the DM reads the agreement at the first meeting while the TV keeps its illustration', async ({
   browser,
 }) => {
   test.setTimeout(180_000);
@@ -33,14 +31,10 @@ test('the DM shows the agreement on the table’s screen for the first meeting',
   const words = WORDS.en;
 
   const tv = await freshPage(browser);
-  const received: string[] = [];
-  tv.on('response', (response) => {
-    if (response.url().includes('/agreement')) {
-      void response.text().then(
-        (body) => received.push(body),
-        () => undefined,
-      );
-    }
+  const agreementRequests: string[] = [];
+  tv.on('request', (request) => {
+    const path = new URL(request.url()).pathname;
+    if (path === '/api/campaigns/' + campaign + '/agreement') agreementRequests.push(path);
   });
   await tv.goto('/display');
   const code = tv.locator('.display-code');
@@ -68,24 +62,16 @@ test('the DM shows the agreement on the table’s screen for the first meeting',
   await tool.getByLabel('Anything else, one per line (optional)', { exact: true }).fill('Spiders');
   await tool.getByLabel('Our sign for a pause (optional)', { exact: true }).fill('Raise a hand');
   await tool.getByRole('button', { name: 'Save the agreement', exact: true }).click();
-  await tool
-    .getByRole('button', { name: 'Show the agreement on the table’s screens', exact: true })
-    .click();
-  await expect(tool.getByRole('status').filter({ hasText: 'Read it aloud' })).toBeVisible(WAIT);
-  const shown = tv.locator('.display-agreement');
-  await expect(shown).toContainText('Adventurous: danger and daring, and it ends well', WAIT);
-  await expect(shown).toContainText('Spiders');
-  await expect(shown).toContainText('Raise a hand');
-  await expect(shown).toContainText('Then everyone presses “Understood” on their own screen.');
-  await expectAccessible(tv, 'the agreement on the table’s screen');
-  // Changed words reach the screen as it stands.
+  const agreement = tool.locator('.agreement-page');
+  await expect(agreement).toContainText('Spiders', WAIT);
+  await expect(agreement).toContainText('Raise a hand');
   await tool.getByRole('radio', { name: /^Cosy/ }).check();
   await tool.getByRole('button', { name: 'Save the changes', exact: true }).click();
-  await expect(shown).toContainText('Cosy: warm, funny, nobody is in real danger', WAIT);
-
-  // Who has said "Understood" is the DM's alone: the screen was sent no list.
-  expect(received.length).toBeGreaterThan(0);
-  expect(received.some((body) => body.includes('"readers":['))).toBe(false);
+  await expect(agreement).toContainText('Cosy: warm, funny, nobody is in real danger', WAIT);
+  await expect(tv.locator('.display-scene')).toBeVisible(WAIT);
+  await expect(tv.locator('main')).not.toContainText('Spiders');
+  expect(agreementRequests).toEqual([]);
+  await expectAccessible(tv, 'the television while the agreement is read');
 
   // A campaign the same DM starts anew: nothing has been played, and the Session sheet says what
   // to do before the first evening — ticked as it is done, with the way to the DM's guide.

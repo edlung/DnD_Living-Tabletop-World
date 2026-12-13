@@ -1,0 +1,40 @@
+[
+  {
+    "engine": "chromium",
+    "previousBook": [1, 2],
+    "previousPlayer": 1,
+    "updatedBook": 3,
+    "updatedPlayer": 3,
+    "health": {
+      "dock-keepers": {
+        "dock-keeper-a": 3
+      }
+    },
+    "order": [0, 2, 1, 3, 4],
+    "heroHP": 30,
+    "recoveryLimit": 8,
+    "staleRecoveryBlocked": true,
+    "failedInitiativeKeptOriginal": true,
+    "oldEditionsDeclineNew": true,
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "previousBook": [1, 2],
+    "previousPlayer": 1,
+    "updatedBook": 3,
+    "updatedPlayer": 3,
+    "health": {
+      "dock-keepers": {
+        "dock-keeper-a": 3
+      }
+    },
+    "order": [0, 2, 1, 3, 4],
+    "heroHP": 30,
+    "recoveryLimit": 8,
+    "staleRecoveryBlocked": true,
+    "failedInitiativeKeptOriginal": true,
+    "oldEditionsDeclineNew": true,
+    "errors": []
+  }
+]

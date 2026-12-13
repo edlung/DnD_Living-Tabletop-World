@@ -12,7 +12,7 @@ import { useId, useState } from 'react';
 import type { WorldApi } from '../api/client.ts';
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { SrdBlocks } from '../rules/srd-blocks.tsx';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { ArcaneRecovery, FontOfMagic, LayOnHands, Inspire } from './feature-forms.tsx';
 import {
   ACT_WORDS,
@@ -175,6 +175,7 @@ function FeatureUse({
         use(feature, extra);
       }}
     >
+      <PlayerActionGlyph name="blessing" />
       {t(label)}
     </button>
   );
@@ -236,7 +237,10 @@ function FeatureWords({
           });
       }}
     >
-      <summary>{t('Every class feature, in its words')}</summary>
+      <summary>
+        <PlayerActionGlyph name="study" />
+        {t('Every class feature, in its words')}
+      </summary>
       {failed ? (
         <p role="status">{t('The features could not be read.')}</p>
       ) : !features ? (

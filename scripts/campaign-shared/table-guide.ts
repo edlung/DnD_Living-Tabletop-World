@@ -31,7 +31,15 @@ export function tableGuide(root: URL, session?: number): string {
     session === undefined
       ? '<p>Перед чтением вступления сверьте место героев, присутствующих людей и предметы с итогом прошлого вечера. Если условия встречи отпали, сыграйте последствия там, где находится партия. Событие по расписанию может произойти за кадром. Герои узнают о нём от тех, кто был на месте.</p>'
       : '';
-  return `<section class="panel section" data-dm-branches><h2>Если партия изменила план</h2>${entryCheck}${body}${alternatives.map((route) => '<h3>' + escape(route.name) + '</h3><p>' + route.steps.map(escape).join(' ') + '</p>').join('')}</section>`;
+  const routes = alternatives
+    .map(
+      (route) =>
+        '<h3>' + escape(route.name) + '</h3><p>' + route.steps.map(escape).join(' ') + '</p>',
+    )
+    .join('');
+  const roles =
+    '<p>Выберите вопросы для тех, кто за столом. Можно ответить наедине или пропустить вопрос. В эпилоге вернитесь к тому, что действительно сыграли.</p>';
+  return `<section class="panel section" data-dm-branches><h2>Личные истории и развилки</h2>${roles}${entryCheck}${body}${routes ? '<h2>Если партия изменила план</h2>' + routes : ''}</section>`;
 }
 
 /** The opening artwork is safe to open by itself on the table's screen. */

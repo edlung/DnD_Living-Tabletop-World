@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "f21657a63e8a44ce5037cb835239dadf0d73eb3cbbe6a6bd05e765a2a0dcc1bd"
+   "digest": "8710205581bb49e11f9d90770242612713cbdb9b21045a613adcd1f6e63e6d97"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "ba137ef332af4f37c0020ab0cbb9331e03547ade1f5ca573234ccaceaa158eac"
+   "digest": "aa5c300cf04293f0c5fb54106803adfc8a53ad536d282d8289151d1bf03dd4ad"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "4ae7ff7e7c3d515404f672510a6400384b429604e5e9be6c8bf6a74c1f65d23b"
+   "digest": "bee27ff7a86abc7bbc262439ddabfbf103e4fa9a5f42d86db1a41f56ceca3790"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "4886c8331fd19b474cf6f86272ae53e3134b4ba28ac43f3e96a352e57ee6bb03"
+   "digest": "a9469b851d991ac452dafcbbe6e6796acd006dcf5e863732b3fc11bb5b704d34"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "1a1cd18730c200bc4e48880ca71eacd4302f426aa5351188e5a937ad05d90569"
+   "digest": "3316ff3475f801285247898808707c6f4a79ef82941459dcac12c31ece8f4414"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "247bb9ad82427020375cfd044d7187369e09c87980b276208af232745781d531"
+  "sha256": "59a04d8f5e3c7e1d3e515abdf15352661b007df73bee1217d47248d15affdb56",
+  "illustrations": "campaigns/dark-fantasy-2026/marrow-crown/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1267,362 +1268,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-hollowed.webp",
-   "sha256": "953aade41e1d04aee953f263ea4be12cdc044d0d5a8e2f0f880c67fb60c089ee",
-   "originalSha256": "547b1fedf419287f93759f9ebae6d0b6f5044ad84a4046a465fa60850478147c",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-hollowed.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hollowed dead explorer in an old expedition jacket, dry and light, faint white threads at the seams, reaching hands, no gore.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2"
-    ],
-    "4-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2"
-    ],
-    "5-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3"
-    ],
-    "6-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3"
-    ],
-    "7-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "teeth-hollowed-foe-4",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3",
-     "forest-hollowed-foe-4"
-    ]
-   },
-   "file": "token-hollowed.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-hollowed.webp",
-   "sha256": "953aade41e1d04aee953f263ea4be12cdc044d0d5a8e2f0f880c67fb60c089ee",
-   "originalSha256": "547b1fedf419287f93759f9ebae6d0b6f5044ad84a4046a465fa60850478147c",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-hollowed.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hollowed dead explorer in an old expedition jacket, dry and light, faint white threads at the seams, reaching hands, no gore.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2"
-    ],
-    "4-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2"
-    ],
-    "5-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3"
-    ],
-    "6-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3"
-    ],
-    "7-players": [
-     "teeth-hollowed-foe-1",
-     "teeth-hollowed-foe-2",
-     "teeth-hollowed-foe-3",
-     "teeth-hollowed-foe-4",
-     "forest-hollowed-foe-1",
-     "forest-hollowed-foe-2",
-     "forest-hollowed-foe-3",
-     "forest-hollowed-foe-4"
-    ]
-   },
-   "file": "token-hollowed--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-hollowed.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-spinner.webp",
-   "sha256": "2c6f1c24d9db4965f46b11907be53a18ed1fbe7ea26b7791d7b93ee490248926",
-   "originalSha256": "ef7067f20ec369ba5987fabdbc102b614af1c1549371e9745c3f01025d657e5f",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-spinner.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A pale long-legged spider-like creature the size of a pony, sallow belly, glistening greasy web strands.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2"
-    ],
-    "4-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2"
-    ],
-    "5-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3"
-    ],
-    "6-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3"
-    ],
-    "7-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "camp-spinners-foe-4",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3",
-     "fissure-spinners-foe-4"
-    ]
-   },
-   "file": "token-spinner.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-spinner.webp",
-   "sha256": "2c6f1c24d9db4965f46b11907be53a18ed1fbe7ea26b7791d7b93ee490248926",
-   "originalSha256": "ef7067f20ec369ba5987fabdbc102b614af1c1549371e9745c3f01025d657e5f",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-spinner.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A pale long-legged spider-like creature the size of a pony, sallow belly, glistening greasy web strands.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2"
-    ],
-    "4-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2"
-    ],
-    "5-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3"
-    ],
-    "6-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3"
-    ],
-    "7-players": [
-     "camp-spinners-foe-1",
-     "camp-spinners-foe-2",
-     "camp-spinners-foe-3",
-     "camp-spinners-foe-4",
-     "fissure-spinners-foe-1",
-     "fissure-spinners-foe-2",
-     "fissure-spinners-foe-3",
-     "fissure-spinners-foe-4"
-    ]
-   },
-   "file": "token-spinner--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-spinner.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-follower.webp",
-   "sha256": "93cd9389542cdc4992a58e00b8f46a2be26c17eb36776413bcf723ce6112afcc",
-   "originalSha256": "38346a0e367829aaa99ce892135e60188b4f0251f11621caa291a7175bc38ddf",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-follower.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A long dry segmented shell like a spine, its front a beak ringed by four thin bone fingers, crawling.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "throat-follower-boss"
-    ],
-    "4-players": [
-     "throat-follower-boss"
-    ],
-    "5-players": [
-     "throat-follower-boss"
-    ],
-    "6-players": [
-     "throat-follower-boss"
-    ],
-    "7-players": [
-     "throat-follower-boss"
-    ]
-   },
-   "file": "token-follower.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-follower--figure.webp",
-   "sha256": "f366d6a08a79d5158b9041d47cba02ee9443f667462f02767f1172153688ce97",
-   "originalSha256": "38346a0e367829aaa99ce892135e60188b4f0251f11621caa291a7175bc38ddf",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-follower.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A long dry segmented shell like a spine, its front a beak ringed by four thin bone fingers, crawling.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "throat-follower-boss"
-    ],
-    "4-players": [
-     "throat-follower-boss"
-    ],
-    "5-players": [
-     "throat-follower-boss"
-    ],
-    "6-players": [
-     "throat-follower-boss"
-    ],
-    "7-players": [
-     "throat-follower-boss"
-    ]
-   },
-   "file": "token-follower--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-follower.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-nest.webp",
-   "sha256": "7907f9eb09ab170cfe9238128305a23baf93b2c8b8046e727550eea0f883d6f5",
-   "originalSha256": "d2ef62470a6c22213b9388cbd328b0ee4c285f20a7f130a7e0236f2d273b3ed7",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-nest.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A heavy pale body on three folded bone legs with two whip-like roots and a wide maw, on its back a white bone lattice crown with a faint red marrow bowl beneath.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "seam-nest-boss"
-    ],
-    "4-players": [
-     "seam-nest-boss"
-    ],
-    "5-players": [
-     "seam-nest-boss"
-    ],
-    "6-players": [
-     "seam-nest-boss"
-    ],
-    "7-players": [
-     "seam-nest-boss"
-    ]
-   },
-   "file": "token-nest.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-nest.webp",
-   "sha256": "7907f9eb09ab170cfe9238128305a23baf93b2c8b8046e727550eea0f883d6f5",
-   "originalSha256": "d2ef62470a6c22213b9388cbd328b0ee4c285f20a7f130a7e0236f2d273b3ed7",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-nest.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A heavy pale body on three folded bone legs with two whip-like roots and a wide maw, on its back a white bone lattice crown with a faint red marrow bowl beneath.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "cradle-crown.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "seam-nest-boss"
-    ],
-    "4-players": [
-     "seam-nest-boss"
-    ],
-    "5-players": [
-     "seam-nest-boss"
-    ],
-    "6-players": [
-     "seam-nest-boss"
-    ],
-    "7-players": [
-     "seam-nest-boss"
-    ]
-   },
-   "file": "token-nest--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "token-nest.webp"
-  },
-  {
    "source": "campaigns/dark-fantasy-2026/marrow-crown/illustrations/cards/travel-kit.webp",
    "sha256": "1cdec259f689c9f77784441b561e27a83c8bd056e58a34c250e17215446097ce",
    "originalSha256": "1c5fed6e5d5d2cc69194748a9512235f948510eb43460efc08913440e296c4d1",
@@ -2329,6 +1974,954 @@
      "salt-mouth"
     ]
    }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1.webp",
+   "sha256": "97a67fe5e881d41148f00336de754912565ff02f1faba66074a34f8c194adc4c",
+   "originalSha256": "390caf1e0535ba80da4de21dbcc4620c7728f1f4a64ad2c3ab548e3091822eef",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "camp-spinners-foe-1"
+    ],
+    "4-players": [
+     "camp-spinners-foe-1"
+    ],
+    "5-players": [
+     "camp-spinners-foe-1"
+    ],
+    "6-players": [
+     "camp-spinners-foe-1"
+    ],
+    "7-players": [
+     "camp-spinners-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-01.webp",
+   "file": "encounter-actor-1--figure.webp",
+   "sha256": "97a67fe5e881d41148f00336de754912565ff02f1faba66074a34f8c194adc4c",
+   "originalSha256": "390caf1e0535ba80da4de21dbcc4620c7728f1f4a64ad2c3ab548e3091822eef",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp",
+   "subjects": {
+    "3-players": [
+     "camp-spinners-foe-1"
+    ],
+    "4-players": [
+     "camp-spinners-foe-1"
+    ],
+    "5-players": [
+     "camp-spinners-foe-1"
+    ],
+    "6-players": [
+     "camp-spinners-foe-1"
+    ],
+    "7-players": [
+     "camp-spinners-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "21b566a791495500defb0514a4f8a3acb3cc75a34d3664958eef62acf87f4249",
+   "originalSha256": "314a0156abf43b55d8b924da23d937624708f3c713b2952e4013b721d149ee46",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "camp-spinners-foe-2"
+    ],
+    "4-players": [
+     "camp-spinners-foe-2"
+    ],
+    "5-players": [
+     "camp-spinners-foe-2"
+    ],
+    "6-players": [
+     "camp-spinners-foe-2"
+    ],
+    "7-players": [
+     "camp-spinners-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "21b566a791495500defb0514a4f8a3acb3cc75a34d3664958eef62acf87f4249",
+   "originalSha256": "314a0156abf43b55d8b924da23d937624708f3c713b2952e4013b721d149ee46",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "camp-spinners-foe-2"
+    ],
+    "4-players": [
+     "camp-spinners-foe-2"
+    ],
+    "5-players": [
+     "camp-spinners-foe-2"
+    ],
+    "6-players": [
+     "camp-spinners-foe-2"
+    ],
+    "7-players": [
+     "camp-spinners-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "ac2139b2d74088525189803357c378467ee46b33f67c0d0446b7b1293245c220",
+   "originalSha256": "75d61d314e6bfd6d496f77929256cb5ff2076b658cc8815be35e777556ac3dff",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "camp-spinners-foe-3"
+    ],
+    "6-players": [
+     "camp-spinners-foe-3"
+    ],
+    "7-players": [
+     "camp-spinners-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "ac2139b2d74088525189803357c378467ee46b33f67c0d0446b7b1293245c220",
+   "originalSha256": "75d61d314e6bfd6d496f77929256cb5ff2076b658cc8815be35e777556ac3dff",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as camp-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "5-players": [
+     "camp-spinners-foe-3"
+    ],
+    "6-players": [
+     "camp-spinners-foe-3"
+    ],
+    "7-players": [
+     "camp-spinners-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "22b5c6b99b999220ee54c193faa8fbafa278ee7bc032ad961a8a948d681e2c0d",
+   "originalSha256": "00c8506210f1a597f1be8bea04bd1a97c46fb77ab0e3f448e6bee15ab46ba920",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "camp-spinners-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "22b5c6b99b999220ee54c193faa8fbafa278ee7bc032ad961a8a948d681e2c0d",
+   "originalSha256": "00c8506210f1a597f1be8bea04bd1a97c46fb77ab0e3f448e6bee15ab46ba920",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "7-players": [
+     "camp-spinners-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "cd55986bad5444e55c459b024a619373a881a04ce896aeb250497201c1c949ff",
+   "originalSha256": "5e9ff3b745dd571ea4da78b884a406f9eedc3312ec096137124b5233a921309d",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "4-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "5-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "cd55986bad5444e55c459b024a619373a881a04ce896aeb250497201c1c949ff",
+   "originalSha256": "5e9ff3b745dd571ea4da78b884a406f9eedc3312ec096137124b5233a921309d",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "3-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "4-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "5-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-1"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6.webp",
+   "sha256": "d1b76412a263a6a7f06703ccb4723cc66602152d1aa4c43c959a36a9f726083a",
+   "originalSha256": "343746c34ae84929ec20e1b9f3c513d8b89df079b50df7262e532b9adbe79277",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "4-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "5-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-06.webp",
+   "file": "encounter-actor-6--figure.webp",
+   "sha256": "d1b76412a263a6a7f06703ccb4723cc66602152d1aa4c43c959a36a9f726083a",
+   "originalSha256": "343746c34ae84929ec20e1b9f3c513d8b89df079b50df7262e532b9adbe79277",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as fissure-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp",
+   "subjects": {
+    "3-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "4-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "5-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-2"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "6c4720a365cc4b429519ada9506f9e8b48eac3462bf0a40c87e3ecde1a1d4e32",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 1. Пряха",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "fissure-spinners-foe-3"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-3"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "6c4720a365cc4b429519ada9506f9e8b48eac3462bf0a40c87e3ecde1a1d4e32",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 1. Пряха",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "5-players": [
+     "fissure-spinners-foe-3"
+    ],
+    "6-players": [
+     "fissure-spinners-foe-3"
+    ],
+    "7-players": [
+     "fissure-spinners-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "127b21d17e883dc289507d32b34b5b107515436d7fd117f452db5da6002050d8",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 2. Пряха",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "fissure-spinners-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "127b21d17e883dc289507d32b34b5b107515436d7fd117f452db5da6002050d8",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 2. Пряха",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "7-players": [
+     "fissure-spinners-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "322de919d69b11f257f4bfbd5c201753f14be4b52e649474c13d9100029985d4",
+   "originalSha256": "19080e25c3ea9355c74da13d9c9527ec3478519172a529a8e0c529f486f76c44",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "4-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "5-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "322de919d69b11f257f4bfbd5c201753f14be4b52e649474c13d9100029985d4",
+   "originalSha256": "19080e25c3ea9355c74da13d9c9527ec3478519172a529a8e0c529f486f76c44",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "3-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "4-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "5-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-1"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "578e4827b8e5691a2d9ba72852868eaaa57ca2b04b95df9ae33c68c97a245138",
+   "originalSha256": "dac27e2043078acede08596c17af1e67e64934d6d38b7fb9d22e1019703708a0",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "4-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "5-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "578e4827b8e5691a2d9ba72852868eaaa57ca2b04b95df9ae33c68c97a245138",
+   "originalSha256": "dac27e2043078acede08596c17af1e67e64934d6d38b7fb9d22e1019703708a0",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "3-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "4-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "5-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-2"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11.webp",
+   "sha256": "29943ed3ea1ff3559b28d9fe01d600585292a137d3e44293cc6f9082c64910ec",
+   "originalSha256": "225a27dee6a3180b2dc485bd6b178978645b94a3db40bd38651f7420f3f4eac6",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "teeth-hollowed-foe-3"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-3"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-11.webp",
+   "file": "encounter-actor-11--figure.webp",
+   "sha256": "29943ed3ea1ff3559b28d9fe01d600585292a137d3e44293cc6f9082c64910ec",
+   "originalSha256": "225a27dee6a3180b2dc485bd6b178978645b94a3db40bd38651f7420f3f4eac6",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as forest-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp",
+   "subjects": {
+    "5-players": [
+     "teeth-hollowed-foe-3"
+    ],
+    "6-players": [
+     "teeth-hollowed-foe-3"
+    ],
+    "7-players": [
+     "teeth-hollowed-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "ef64f2e47680cf762298a762b7337381fdf4a156b06e3128f52beda13f38c923",
+   "originalSha256": "4474096b8306d26dbb93cb7c06d22658f44e874ed9f09514c568c66b645f1c5c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "teeth-hollowed-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "ef64f2e47680cf762298a762b7337381fdf4a156b06e3128f52beda13f38c923",
+   "originalSha256": "4474096b8306d26dbb93cb7c06d22658f44e874ed9f09514c568c66b645f1c5c",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "7-players": [
+     "teeth-hollowed-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "79c8b14728c8f2ff4fbac3de4332e655e1aa615467e78ac55e817d5d91a8a9f4",
+   "originalSha256": "04f7afdef03e1c7d7b43395db9e07afba39d2462d5317676041afbbf0a10dfc8",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "4-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "5-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "79c8b14728c8f2ff4fbac3de4332e655e1aa615467e78ac55e817d5d91a8a9f4",
+   "originalSha256": "04f7afdef03e1c7d7b43395db9e07afba39d2462d5317676041afbbf0a10dfc8",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "3-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "4-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "5-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-1"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-1"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "9083f47543f0a19ccaa110b7d524a21e45690a344c67e57d7da095121dd78f5e",
+   "originalSha256": "a9b8a9a9e8097d598bb25267d77af3d5763e61e76962ad9c5e755758062ef768",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "4-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "5-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "9083f47543f0a19ccaa110b7d524a21e45690a344c67e57d7da095121dd78f5e",
+   "originalSha256": "a9b8a9a9e8097d598bb25267d77af3d5763e61e76962ad9c5e755758062ef768",
+   "generated": "2026-12-01",
+   "prompt": "Generate one image and save it as teeth-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "3-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "4-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "5-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-2"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "e33318b8b1a796d1f53011dae10a76b5b31132b364769c3e3f987324ff90e703",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 3. Выеденный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "5-players": [
+     "forest-hollowed-foe-3"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-3"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "e33318b8b1a796d1f53011dae10a76b5b31132b364769c3e3f987324ff90e703",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 3. Выеденный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "5-players": [
+     "forest-hollowed-foe-3"
+    ],
+    "6-players": [
+     "forest-hollowed-foe-3"
+    ],
+    "7-players": [
+     "forest-hollowed-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16.webp",
+   "sha256": "9d9a02c212f42df159874e473cf55d23d3603b00a992ecbf0809160a286efdb6",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 4. Выеденный",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "forest-hollowed-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/encounter-art/actor-16.webp",
+   "file": "encounter-actor-16--figure.webp",
+   "sha256": "9d9a02c212f42df159874e473cf55d23d3603b00a992ecbf0809160a286efdb6",
+   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
+   "generated": "2026-12-12",
+   "prompt": "Sheet troupe-3, cell 4. Выеденный",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-16.webp",
+   "subjects": {
+    "7-players": [
+     "forest-hollowed-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-nest.webp",
+   "sha256": "7907f9eb09ab170cfe9238128305a23baf93b2c8b8046e727550eea0f883d6f5",
+   "originalSha256": "d2ef62470a6c22213b9388cbd328b0ee4c285f20a7f130a7e0236f2d273b3ed7",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-nest.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A heavy pale body on three folded bone legs with two whip-like roots and a wide maw, on its back a white bone lattice crown with a faint red marrow bowl beneath.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "cradle-crown.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "seam-nest-boss"
+    ],
+    "4-players": [
+     "seam-nest-boss"
+    ],
+    "5-players": [
+     "seam-nest-boss"
+    ],
+    "6-players": [
+     "seam-nest-boss"
+    ],
+    "7-players": [
+     "seam-nest-boss"
+    ]
+   },
+   "file": "encounter-actor-17.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-nest.webp",
+   "sha256": "7907f9eb09ab170cfe9238128305a23baf93b2c8b8046e727550eea0f883d6f5",
+   "originalSha256": "d2ef62470a6c22213b9388cbd328b0ee4c285f20a7f130a7e0236f2d273b3ed7",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-nest.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A heavy pale body on three folded bone legs with two whip-like roots and a wide maw, on its back a white bone lattice crown with a faint red marrow bowl beneath.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "cradle-crown.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "seam-nest-boss"
+    ],
+    "4-players": [
+     "seam-nest-boss"
+    ],
+    "5-players": [
+     "seam-nest-boss"
+    ],
+    "6-players": [
+     "seam-nest-boss"
+    ],
+    "7-players": [
+     "seam-nest-boss"
+    ]
+   },
+   "file": "encounter-actor-17--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-17.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-follower.webp",
+   "sha256": "93cd9389542cdc4992a58e00b8f46a2be26c17eb36776413bcf723ce6112afcc",
+   "originalSha256": "38346a0e367829aaa99ce892135e60188b4f0251f11621caa291a7175bc38ddf",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-follower.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A long dry segmented shell like a spine, its front a beak ringed by four thin bone fingers, crawling.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "cradle-crown.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "throat-follower-boss"
+    ],
+    "4-players": [
+     "throat-follower-boss"
+    ],
+    "5-players": [
+     "throat-follower-boss"
+    ],
+    "6-players": [
+     "throat-follower-boss"
+    ],
+    "7-players": [
+     "throat-follower-boss"
+    ]
+   },
+   "file": "encounter-actor-18.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/marrow-crown/assets/runtime/token-follower--figure.webp",
+   "sha256": "f366d6a08a79d5158b9041d47cba02ee9443f667462f02767f1172153688ce97",
+   "originalSha256": "38346a0e367829aaa99ce892135e60188b4f0251f11621caa291a7175bc38ddf",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-follower.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A long dry segmented shell like a spine, its front a beak ringed by four thin bone fingers, crawling.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "cradle-crown.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "throat-follower-boss"
+    ],
+    "4-players": [
+     "throat-follower-boss"
+    ],
+    "5-players": [
+     "throat-follower-boss"
+    ],
+    "6-players": [
+     "throat-follower-boss"
+    ],
+    "7-players": [
+     "throat-follower-boss"
+    ]
+   },
+   "file": "encounter-actor-18--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-18.webp"
   },
   {
    "file": "world-map.webp",

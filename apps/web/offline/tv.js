@@ -3,30 +3,71 @@
   const frames = window.PublicFrames,
     rolls = window.TableRolls,
     queue = [];
-  let busy = false;
-  el('frame').innerHTML = frames.markup({ kind: 'idle' });
-  function next() {
-    if (!queue.length) {
-      busy = false;
-      return;
-    }
-    busy = true;
-    void rolls.play(queue.shift(), { tv: true, done: next });
+  const link = window.RollLink;
+  let active, timer;
+  function reset() {
+    clearTimeout(timer);
+    queue.length = 0;
+    active = null;
+    rolls.clear();
   }
-  window.TableWindows.join('tv', (packet) => {
-    if (packet?.type === 'frame' && frames.valid(packet.frame)) {
-      el('frame').innerHTML = frames.markup(packet.frame);
-      if (packet.frame.kind === 'idle') {
-        queue.length = 0;
-        rolls.clear();
-        busy = false;
+  function disconnected() {
+    reset();
+    window.MapFocus.display(null);
+    el('frame').innerHTML = frames.markup({ kind: 'idle' }, false);
+  }
+  function signal(item, phase) {
+    host.send(link.status(item.id, phase));
+  }
+  function finish(item) {
+    if (active !== item) return;
+    clearTimeout(timer);
+    signal(item, 'done');
+    active = null;
+    rolls.clear();
+    void next();
+  }
+  function label() {
+    const advance = el('throw').querySelector('[data-next-throw]');
+    if (advance) advance.textContent = queue.length ? 'Следующий · ' + queue.length : 'Убрать итог';
+  }
+  async function next() {
+    if (active || !queue.length) return;
+    const item = queue.shift();
+    active = item;
+    signal(item, 'rolling');
+    const completed = await rolls.play(item.roll, { tv: true });
+    if (!completed || active !== item) return;
+    const advance = document.createElement('button');
+    advance.className = 'plate-button advance-roll';
+    advance.dataset.nextThrow = '';
+    advance.onclick = () => finish(item);
+    el('throw').append(advance);
+    label();
+    signal(item, 'visible');
+    timer = setTimeout(() => finish(item), item.duration);
+  }
+  disconnected();
+  const host = window.TableWindows.join(
+    'tv',
+    (packet) => {
+      if (packet?.type === 'frame' && frames.valid(packet.frame)) {
+        if (packet.frame.kind === 'idle') reset();
+        window.MapFocus.display(null);
+        el('frame').innerHTML = frames.markup(packet.frame);
       }
-    }
-    if (packet?.type === 'roll' && rolls.valid(packet.roll)) {
-      queue.push(packet.roll);
-      if (!busy) next();
-    }
-  });
+      if (window.MapFocus.valid(packet)) {
+        window.MapFocus.display(el('frame').querySelector('.frame-map'), packet);
+      }
+      if (link.valid(packet)) {
+        queue.push(packet);
+        signal(packet, 'queued');
+        label();
+        void next();
+      }
+    },
+    disconnected,
+  );
   const full = el('fullscreen');
   full.onclick = async () => {
     try {

@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../visual/glyph.tsx';
 import { useT } from '@ltw/ui';
 import { useEffect, useSyncExternalStore } from 'react';
 
@@ -54,6 +55,7 @@ export function SoundOnButton({ className }: { readonly className: string }) {
   if (!useSoundWaiting()) return null;
   return (
     <button type="button" className={className} onClick={unlockAudio}>
+      <PlayerActionGlyph name="sound" />
       {t('Sound on')}
     </button>
   );

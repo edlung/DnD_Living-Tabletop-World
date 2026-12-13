@@ -1,15 +1,18 @@
 import type { EncounterView, EntityKind, PlayerAssetView } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useId, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 
 import type { WorldApi } from '../api/client.ts';
+import { usePageSwipe } from '../book/page-swipe.ts';
+import { ReadingBar } from '../book/reading-bar.tsx';
+import { needsPageTurn, turnFolio } from '../book/volume-turn.tsx';
 import { BuilderDialog } from '../builder/builder-dialog.tsx';
 import { Requests } from '../dice/requests-log.tsx';
 import { useDiceTable } from '../dice/table.tsx';
 import { handoutElementId } from '../handouts/handouts.tsx';
 import { Sheet } from '../shell/sheet.tsx';
-import { focusOn, type SheetId, type HeroTab, type Shell } from '../shell/use-shell.ts';
-import { Glyph } from '../visual/glyph.tsx';
+import { focusOn, type SheetId, type Shell } from '../shell/use-shell.ts';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import type { GlyphName } from '../visual/ui-kit-names.ts';
 import { PartyRail } from './party-rail.tsx';
 import { JournalQuests } from './journal-quests.tsx';
@@ -19,23 +22,24 @@ import { LighthouseProfile } from './lighthouse-profile.tsx';
 
 export interface PlayerBookSeat {
   readonly campaignId: string;
+  readonly campaignName: string;
   readonly onCreated: (characterId: string) => void;
 }
 
 const leaves = [
-  ['adventure', 'Adventure', 'map'],
+  ['hero', 'My hero', 'character'],
+  ['place', 'Place', 'place'],
   ['journal', 'Field journal', 'journal'],
-  ['party', 'Party', 'party'],
-  ['evening', 'Table gathering', 'dawn'],
 ] as const;
 export type PlayerPage = (typeof leaves)[number][0];
 
 function lastLeaf(key: string): PlayerPage {
   try {
     const saved = sessionStorage.getItem(key);
-    return leaves.find(([id]) => id === saved)?.[0] ?? 'adventure';
+    if (saved === 'party' || saved === 'adventure') return 'place';
+    return leaves.find(([id]) => id === saved)?.[0] ?? 'hero';
   } catch {
-    return 'adventure';
+    return 'hero';
   }
 }
 
@@ -58,8 +62,10 @@ function Links({ links }: { readonly links: readonly Link[] }) {
             data-book-sheet={link.sheet}
             data-folio-tool={link.glyph}
           >
-            <Glyph name={link.glyph} />
-            <span>{link.title}</span>
+            <span className="folio-link-label">
+              <PlayerActionGlyph name={link.glyph} />
+              {link.title}
+            </span>
             {link.count ? (
               <strong className="folio-count">{link.count}</strong>
             ) : (
@@ -78,6 +84,7 @@ export function LighthouseFolio({
   actorId,
   name,
   place,
+  seat,
   stageArt,
   stageName,
   battlefield,
@@ -86,13 +93,13 @@ export function LighthouseFolio({
   onSelect,
   onMeetingSlot,
   onReturn,
-  onCreated,
 }: {
   readonly api: WorldApi;
   readonly shell: Shell;
   readonly actorId: string;
   readonly name: string;
   readonly place: string | undefined;
+  readonly seat: PlayerBookSeat;
   readonly stageName: string | null;
   readonly stageArt: PlayerAssetView | null;
   readonly battlefield: boolean;
@@ -101,18 +108,30 @@ export function LighthouseFolio({
   readonly onSelect: (id: string, kind: EntityKind) => void;
   readonly onMeetingSlot: (node: HTMLDivElement | null) => void;
   readonly onReturn: () => void;
-  readonly onCreated: PlayerBookSeat['onCreated'];
 }) {
   const t = useT();
   const table = useDiceTable();
   const storage = 'ltw.player-book:' + api.campaignId + ':' + actorId;
   const [leaf, setLeaf] = useState<PlayerPage>(() => lastLeaf(storage));
+  const [visited, setVisited] = useState<ReadonlySet<PlayerPage>>(() => new Set([leaf]));
   const [making, setMaking] = useState(false);
   const pageId = useId();
+  const swipe = usePageSwipe();
+  const leavesBox = useRef<HTMLDivElement>(null);
   const open = shell.sheet === 'player-book';
   const ownTurn = encounter?.currentCombatantId === actorId;
   const go = (next: PlayerPage) => {
-    setLeaf(next);
+    if (needsPageTurn(leaf, next)) {
+      const index = (page: PlayerPage) => leaves.findIndex(([id]) => id === page);
+      turnFolio(
+        () => {
+          if (leavesBox.current) leavesBox.current.scrollTop = 0;
+          setVisited((pages) => (pages.has(next) ? pages : new Set([...pages, next])));
+          setLeaf(next);
+        },
+        index(next) < index(leaf) ? 'back' : 'forward',
+      );
+    }
     try {
       sessionStorage.setItem(storage, next);
     } catch {
@@ -130,14 +149,15 @@ export function LighthouseFolio({
   });
   const showHandout = (id: string) => {
     table?.readHandout(id);
-    shell.openSheetFromBook('journal');
-    requestAnimationFrame(() => {
-      const target = document.getElementById(handoutElementId(id));
-      if (focusOn(target)) target?.scrollIntoView({ block: 'center' });
+    turnFolio(() => {
+      shell.openSheetFromBook('journal');
+      requestAnimationFrame(() => {
+        const target = document.getElementById(handoutElementId(id));
+        if (focusOn(target)) target?.scrollIntoView({ block: 'center' });
+      });
     });
   };
-  const talk = route('chat', 'talk', 'Messages at the table', table?.chat.unread);
-  const rules = route('rules', 'study', 'Rules');
+  const rules = route('rules', 'rules-reference', 'Rules');
   const chronicle: Link = {
     glyph: 'chronicle',
     title: t('Chronicle'),
@@ -145,12 +165,8 @@ export function LighthouseFolio({
       shell.openChronicle();
     },
   };
-  const shared = table?.online ? [route('shared', 'live', 'Table screen')] : [];
   const unread = table?.unreadHandouts ?? [];
   const heading = leaves.find(([id]) => id === leaf);
-  const hero = (tab: HeroTab) => {
-    shell.openHero(actorId, tab);
-  };
   return (
     <>
       <Sheet
@@ -158,147 +174,161 @@ export function LighthouseFolio({
         glyph="chapter"
         title={t('Player’s book')}
         open={open}
+        fullBook
         onClose={shell.closeSheet}
       >
-        {open && (
-          <div className="player-folio" data-leaf={leaf}>
-            <nav className="folio-bookmarks" aria-label={t('Pages of your book')}>
-              {leaves.map(([id, label, glyph]) => (
-                <button
-                  key={id}
-                  id={pageId + '-' + id}
-                  type="button"
-                  aria-current={leaf === id ? 'page' : undefined}
-                  aria-controls={pageId}
-                  onClick={() => {
-                    go(id);
-                  }}
-                >
-                  <Glyph name={glyph} />
-                  {t(label)}
-                </button>
-              ))}
-            </nav>
-            <div className="folio-notices" aria-live="polite">
-              {ownTurn && (
-                <button type="button" className="folio-turn-call" onClick={onReturn}>
-                  <Glyph name="encounter" />
-                  {t('Your turn · open battlefield')}
-                </button>
-              )}
-              <Requests characters={[]} />
-              {table?.error && <p role="alert">{table.error}</p>}
-              {unread.map((item) => (
-                <button
-                  key={item.handoutId}
-                  type="button"
-                  className="folio-new-handout"
-                  onClick={() => {
-                    showHandout(item.handoutId);
-                  }}
-                >
-                  <Glyph name="journal" />
-                  {t('Read new handout: {title}', { title: item.title })}
-                </button>
-              ))}
-            </div>
-            <LighthouseProfile
-              api={api}
-              actorId={actorId}
-              revision={revision}
-              name={name}
-              place={place}
-              onHero={(tab) => {
-                shell.openHero(actorId, tab);
-              }}
-              onCreate={() => {
-                setMaking(true);
-              }}
-            />
-            <section className="folio-index" id={pageId} aria-labelledby={pageId + '-' + leaf}>
-              <div className="folio-page-heading">
-                <h3>{heading && t(heading[1])}</h3>
-                {encounter && (
-                  <button type="button" className="folio-fight-round" onClick={onReturn}>
+        <div
+          className="player-folio"
+          data-leaf={leaf}
+          data-page-turn={leaves.findIndex(([id]) => id === leaf)}
+        >
+          {open && (
+            <ReadingBar page={heading ? t(heading[1]) : t('Book')}>
+              <nav className="folio-bookmarks" aria-label={t('Pages of your book')}>
+                {leaves.map(([id, label, glyph]) => (
+                  <button
+                    key={id}
+                    id={pageId + '-' + id}
+                    type="button"
+                    aria-current={leaf === id ? 'page' : undefined}
+                    aria-controls={pageId}
+                    onClick={() => {
+                      go(id);
+                    }}
+                  >
+                    <Glyph name={glyph} />
+                    <span>{t(label)}</span>
+                  </button>
+                ))}
+              </nav>
+            </ReadingBar>
+          )}
+          <div
+            className="reading-leaves"
+            ref={leavesBox}
+            {...swipe((back) => {
+              const next = leaves[leaves.findIndex(([id]) => id === leaf) + (back ? -1 : 1)];
+              if (next) go(next[0]);
+            })}
+          >
+            {open && (
+              <div className="folio-notices" aria-live="polite">
+                {ownTurn && (
+                  <button type="button" className="folio-turn-call" onClick={onReturn}>
                     <Glyph name="encounter" />
-                    {ownTurn ? t('Your turn') : t('Round {round}', { round: encounter.round })}
+                    {t('Your turn · open battlefield')}
                   </button>
                 )}
+                <Requests />
+                {leaf !== 'journal' && <div className="folio-meeting" ref={onMeetingSlot} />}
+                {table?.error && <p role="alert">{table.error}</p>}
+                {unread.map((item) => (
+                  <button
+                    key={item.handoutId}
+                    type="button"
+                    className="folio-new-handout"
+                    onClick={() => {
+                      showHandout(item.handoutId);
+                    }}
+                  >
+                    <Glyph name="journal" />
+                    {t('Read new handout: {title}', { title: item.title })}
+                  </button>
+                ))}
               </div>
-              {leaf === 'adventure' && (
-                <>
-                  <SceneRibbon
-                    art={stageArt}
-                    name={stageName}
-                    fight={encounter !== null}
-                    onOpen={onReturn}
-                  />
-                  <Links
-                    links={[
-                      route('dice', 'roll', 'Rolls and requests'),
-                      {
-                        glyph: 'inspect',
-                        title: t('Pack and equipment'),
-                        go: () => {
-                          shell.openHero(actorId, 'inventory');
-                        },
+            )}
+            {visited.has('hero') && (
+              <LighthouseProfile
+                hidden={leaf !== 'hero'}
+                api={api}
+                actorId={actorId}
+                revision={revision}
+                name={name}
+                campaignName={seat.campaignName}
+                place={place}
+                onCreate={() => {
+                  turnFolio(() => {
+                    setMaking(true);
+                  });
+                }}
+              />
+            )}
+            {leaf === 'place' && (
+              <section className="folio-portrait-page family-place">
+                <p className="family-running-title">{seat.campaignName}</p>
+                <SceneRibbon
+                  art={stageArt}
+                  name={stageName ?? place ?? null}
+                  fight={encounter !== null}
+                  onOpen={onReturn}
+                />
+                <Links links={[route('places', 'map', 'World map')]} />
+              </section>
+            )}
+            {leaf === 'journal' && (
+              <section className="folio-portrait-page family-journal">
+                <p className="family-running-title">{seat.campaignName}</p>
+                <h2>{t('Field journal')}</h2>
+                <p className="family-byline">{name}</p>
+                <Links
+                  links={[
+                    {
+                      glyph: 'bookmark',
+                      title: t('My notes'),
+                      go: () => {
+                        shell.openHero(actorId, 'story');
                       },
-                      {
-                        glyph: 'cast',
-                        title: t('Spells'),
-                        go: () => {
-                          shell.openHero(actorId, 'spells');
-                        },
+                    },
+                    route('journal', 'journal', 'Discoveries and handouts'),
+                    chronicle,
+                  ]}
+                />
+              </section>
+            )}
+            <section className="folio-index" id={pageId} aria-labelledby={pageId + '-' + leaf}>
+              <p className="family-running-title">{t('Player’s book')}</p>
+              <div className="folio-page-heading">
+                <h3>
+                  {t(leaf === 'hero' ? 'Character sheet' : leaf === 'place' ? 'Party' : 'Quests')}
+                </h3>
+              </div>
+              {leaf === 'hero' && (
+                <Links
+                  links={[
+                    {
+                      glyph: 'character',
+                      title: t('Overview'),
+                      go: () => {
+                        shell.openHero(actorId, 'overview');
                       },
-                      route('places', 'map', 'Places and travel'),
-                      route('journal', 'journal', 'Discoveries and handouts'),
-                      talk,
-                      chronicle,
-                    ]}
-                  />
-                </>
+                    },
+                    {
+                      glyph: 'study',
+                      title: t('Skills'),
+                      go: () => {
+                        shell.openHero(actorId, 'skills');
+                      },
+                    },
+                    {
+                      glyph: 'cast',
+                      title: t('Spells'),
+                      go: () => {
+                        shell.openHero(actorId, 'spells');
+                      },
+                    },
+                    {
+                      glyph: 'pack',
+                      title: t('Pack'),
+                      go: () => {
+                        shell.openHero(actorId, 'inventory');
+                      },
+                    },
+                    rules,
+                  ]}
+                />
               )}
-              {leaf === 'journal' && (
-                <>
-                  <Links
-                    links={[
-                      {
-                        glyph: 'bookmark',
-                        title: t('Personal notes and backstory'),
-                        go: () => {
-                          shell.openHero(actorId, 'story');
-                        },
-                      },
-                      route('journal', 'journal', 'Discoveries and handouts'),
-                      chronicle,
-                    ]}
-                  />
-                  <JournalQuests api={api} revision={revision} />
-                  {table && table.handouts.length > 0 && (
-                    <section className="folio-handouts">
-                      <h4>{t('Handouts')}</h4>
-                      <ul className="folio-links">
-                        {[...table.handouts].reverse().map((item) => (
-                          <li key={item.handoutId}>
-                            <button
-                              type="button"
-                              onClick={() => {
-                                showHandout(item.handoutId);
-                              }}
-                            >
-                              <Glyph name="journal" />
-                              <span>{item.title}</span>
-                              <Glyph name="chevron-right" />
-                            </button>
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
-                  )}
-                </>
-              )}
-              {leaf === 'party' && (
-                <>
+              {visited.has('place') && (
+                <div hidden={leaf !== 'place'}>
                   <PartyRail
                     api={api}
                     encounter={encounter}
@@ -309,53 +339,42 @@ export function LighthouseFolio({
                       else onSelect(id, kind);
                     }}
                   />
-                  <Links links={[talk, ...shared]} />
-                </>
+                </div>
               )}
-              {leaf === 'evening' && (
-                <>
-                  <div className="folio-meeting" ref={onMeetingSlot} />
-                  <Links links={[rules, ...shared, chronicle]} />
-                </>
-              )}
-              {leaf !== 'adventure' && (
-                <button type="button" className="folio-return" onClick={onReturn}>
-                  <Glyph name={encounter ? 'encounter' : 'look'} />
-                  {t(encounter ? 'Return to the battlefield' : 'Return to the scene')}
-                </button>
+              {visited.has('journal') && (
+                <div hidden={leaf !== 'journal'}>
+                  <JournalQuests api={api} revision={revision} />
+                  {open && leaf === 'journal' && (
+                    <div className="folio-meeting" data-book-leaf="journal" ref={onMeetingSlot} />
+                  )}
+                </div>
               )}
             </section>
           </div>
-        )}
+        </div>
       </Sheet>
       <LighthouseDock
-        battlefield={battlefield}
         shell={shell}
-        fight={encounter !== null}
+        battlefield={battlefield}
         ownTurn={ownTurn}
         onTable={onReturn}
-        onHero={hero}
-        onCreate={() => {
-          setMaking(true);
-        }}
-        onPage={(page) => {
-          go(page);
-          shell.openSheet('player-book');
-          requestAnimationFrame(() => {
-            focusOn(document.getElementById(pageId + '-' + page));
-          });
+        onHero={() => {
+          shell.openHero(actorId, 'overview');
         }}
       />
       <BuilderDialog
+        bookNavigation
         api={api}
         open={making}
         onClose={() => {
-          setMaking(false);
+          turnFolio(() => {
+            setMaking(false);
+          }, 'back');
         }}
         onMade={(id) => {
           setMaking(false);
           shell.dismissSheet();
-          onCreated(id);
+          seat.onCreated(id);
         }}
       />
     </>

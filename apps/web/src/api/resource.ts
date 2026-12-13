@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { ApiError } from './client.ts';
 import { TRAILING_REREAD_MS, useLiveActive, useLiveRefresh, useLiveRetry } from './live-context.ts';
@@ -43,6 +43,8 @@ type ReadKind = 'foreground' | 'background' | 'trailing';
 /** A background read that failed is read again after this long, doubling to the longest. */
 export const RETRY_READ_MS = 2_000;
 export const RETRY_READ_MAX_MS = 30_000;
+/** Recheck a still-visible player prompt even if the live comparison missed its withdrawal. */
+const WAITING_REREAD_MS = 5_000;
 
 /** A failure another try may not meet: the network, the server; never a refusal. */
 const passing = (error: unknown) =>
@@ -58,8 +60,9 @@ const passing = (error: unknown) =>
  * `TRAILING_REREAD_MS` after it completed: a change undone within one comparison cycle never
  * reaches the fingerprint, so no signal would correct a read that saw the state in between,
  * whatever caused that read (the first load, a signal, the viewer's own action). A newer read
- * replaces a pending trailing read (its own completion schedules the next one), and a trailing
- * read schedules none, so a quiet screen stops reading. Closing ends it all.
+ * replaces a pending trailing read. A successful trailing read can itself see a short-lived
+ * pause or check request. A caller waiting for its resolution rechecks that resource at a
+ * slower cadence until the wait ends. Other quiet screens stop reading. Closing ends it all.
  *
  * Where the screen asks for it (`retry`: the table's screen alone, `LiveRetryContext`), a
  * background read that failed for a passing reason (the network, the server) is read again,
@@ -77,6 +80,7 @@ export class GenerationReads<T> {
   readonly #controllers = new Set<AbortController>();
   #open = true;
   readonly #retry: boolean;
+  readonly #whileWaiting: ((value: T) => boolean) | undefined;
   #running = false;
   #queued: Exclude<ReadKind, 'foreground'> | null = null;
   #trailing: ReturnType<typeof setTimeout> | undefined;
@@ -90,11 +94,14 @@ export class GenerationReads<T> {
     readonly live: boolean;
     /** A failed background read is read again until one answers (the table's screen). */
     readonly retry?: boolean;
+    /** Only the viewer's own outstanding prompt or an active public pause. */
+    readonly whileWaiting?: ((value: T) => boolean) | undefined;
   }) {
     this.#load = options.load;
     this.#show = options.show;
     this.#live = options.live;
     this.#retry = options.retry ?? false;
+    this.#whileWaiting = options.whileWaiting;
   }
 
   /** The generation's first read. */
@@ -135,29 +142,29 @@ export class GenerationReads<T> {
     const controller = new AbortController();
     this.#controllers.add(controller);
     const ticket = this.#order.start();
-    let again = false;
+    let delay = kind === 'trailing' ? undefined : TRAILING_REREAD_MS;
     try {
       const value = await this.#load(controller.signal);
       this.#failures = 0;
-      if (this.#open && this.#order.succeeded(ticket)) this.#show({ status: 'ready', value });
+      if (this.#open && this.#order.succeeded(ticket)) {
+        this.#show({ status: 'ready', value });
+        if (kind === 'trailing' && this.#whileWaiting?.(value)) delay = WAITING_REREAD_MS;
+      }
     } catch (error) {
       if (this.#open && kind === 'foreground' && this.#order.failed(ticket)) {
         this.#show({ status: 'error', message: messageOf(error) });
       }
-      again = this.#retry && kind !== 'foreground' && passing(error);
+      if (this.#retry && kind !== 'foreground' && passing(error)) {
+        this.#failures += 1;
+        delay = Math.min(RETRY_READ_MS * 2 ** (this.#failures - 1), RETRY_READ_MAX_MS);
+      }
     } finally {
       this.#controllers.delete(controller);
-      if (this.#open && this.#live && (again || kind !== 'trailing')) {
+      if (this.#open && this.#live && delay !== undefined) {
         clearTimeout(this.#trailing);
-        if (again) this.#failures += 1;
-        this.#trailing = setTimeout(
-          () => {
-            this.#background('trailing');
-          },
-          again
-            ? Math.min(RETRY_READ_MS * 2 ** (this.#failures - 1), RETRY_READ_MAX_MS)
-            : TRAILING_REREAD_MS,
-        );
+        this.#trailing = setTimeout(() => {
+          this.#background('trailing');
+        }, delay);
       }
     }
   }
@@ -172,7 +179,11 @@ export class GenerationReads<T> {
  * read is followed by one trailing read (`GenerationReads`). Nothing is remounted, so drafts and
  * selections stay.
  */
-export function useResource<T>(key: string, load: (signal: AbortSignal) => Promise<T>) {
+export function useResource<T>(
+  key: string,
+  load: (signal: AbortSignal) => Promise<T>,
+  whileWaiting?: (value: T) => boolean,
+) {
   const refresh = useLiveRefresh();
   const active = useLiveActive();
   const retry = useLiveRetry();
@@ -180,6 +191,10 @@ export function useResource<T>(key: string, load: (signal: AbortSignal) => Promi
   const generation = `${key}:${attempt}`;
   const [stored, setStored] = useState<{ key: string; resource: Resource<T> } | null>(null);
   const reads = useRef<GenerationReads<T> | null>(null);
+  // Keep the refresh handle stable while a timed read or a live subscription is active.
+  const reread = useCallback(() => {
+    reads.current?.reread();
+  }, []);
   const seen = useRef(refresh);
   useEffect(() => {
     const current = new GenerationReads({
@@ -189,6 +204,7 @@ export function useResource<T>(key: string, load: (signal: AbortSignal) => Promi
       },
       live: active,
       retry,
+      whileWaiting,
     });
     // A signal that came with this generation is covered by its foreground read.
     seen.current = refresh;
@@ -199,7 +215,7 @@ export function useResource<T>(key: string, load: (signal: AbortSignal) => Promi
       reads.current = null;
     };
     // `refresh` is read once per generation, deliberately not a dependency.
-  }, [generation, load, active, retry]);
+  }, [generation, load, active, retry, whileWaiting]);
   useEffect(() => {
     if (seen.current === refresh) return;
     seen.current = refresh;
@@ -214,8 +230,6 @@ export function useResource<T>(key: string, load: (signal: AbortSignal) => Promi
      * A background re-read now (after the viewer's own action): what is shown stays meanwhile,
      * and a trailing read follows as for any read.
      */
-    reread: () => {
-      reads.current?.reread();
-    },
+    reread,
   };
 }

@@ -1,13 +1,22 @@
 import type { RollEntry, RollGroup } from '@ltw/contracts';
 import { useT } from '@ltw/ui';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useContext, useEffect, useRef, useState } from 'react';
 
 import { cueFor, playCue } from '../audio/cues.ts';
+import { CampaignThemeContext } from '../visual/campaign-themes/index.ts';
+import { Glyph } from '../visual/glyph.tsx';
 import { nativeHaptic } from '../native/signals.ts';
 import { listenForUnlock, playImpacts, type Impact } from './audio.ts';
 import type { DiceEngine, DieRequest, Landing } from './engine/index.ts';
 import { animates, useDiceSettings } from './settings.ts';
 import { DiceFaces } from './dice-faces.tsx';
+import { takeForDice } from './recorded-dice.ts';
+import {
+  playRecordedLanding,
+  playRecordedThrow,
+  prepareDiceTray,
+  warmDiceTake,
+} from './recorded-playback.ts';
 import {
   purposeWords,
   resultWords,
@@ -70,17 +79,25 @@ export function RollPlayback({
   entry,
   screen = false,
   isDm = false,
+  watching = false,
+  returnTo = null,
   onLanded,
   onDone,
 }: {
   readonly entry: RollEntry | null;
   readonly screen?: boolean;
   readonly isDm?: boolean;
+  readonly watching?: boolean;
+  readonly returnTo?: HTMLElement | null;
   readonly onLanded?: (entry: RollEntry) => void;
   readonly onDone: (entry: RollEntry) => void;
 }) {
   const t = useT();
   const settings = useDiceSettings();
+  const lighthouse = useContext(CampaignThemeContext) === 'lighthouse';
+  const modal = lighthouse && !screen;
+  const dialog = useRef<HTMLDialogElement>(null);
+  const announced = useRef<string | null>(null);
   const layer = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const engine = useRef<Promise<DiceEngine | null> | null>(null);
@@ -88,7 +105,21 @@ export function RollPlayback({
   const latest = useRef({ settings, onLanded, onDone });
   latest.current = { settings, onLanded, onDone };
 
+  const land = useCallback((roll: RollEntry) => {
+    if (announced.current === roll.rollId) return;
+    announced.current = roll.rollId;
+    latest.current.onLanded?.(roll);
+  }, []);
+  const dismiss = () => {
+    if (!entry) return;
+    land(entry);
+    latest.current.onDone(entry);
+  };
+
   useEffect(() => listenForUnlock(), []);
+  useEffect(() => {
+    return lighthouse ? prepareDiceTray('1d20') : undefined;
+  }, [lighthouse]);
   useEffect(
     () => () => {
       const held = engine.current;
@@ -115,7 +146,7 @@ export function RollPlayback({
   }, [loadEngine, screen, settings]);
 
   useEffect(() => {
-    const element = layer.current;
+    const element = modal ? dialog.current : layer.current;
     if (!entry || !element) return;
     const run = new AbortController();
     const halted = () => run.signal.aborted;
@@ -123,8 +154,12 @@ export function RollPlayback({
     const play = async () => {
       const flies = !entry.entered;
       const motion = flies && animates(latest.current.settings) && !document.hidden;
+      if (lighthouse && flies) warmDiceTake(takeForDice(entry.groups[0]?.dice ?? []));
       const open = () => {
-        element.showPopover();
+        if (element instanceof HTMLDialogElement) {
+          if (watching) element.open = true;
+          else element.showModal();
+        } else element.showPopover();
         setShown({ entry, landed: 0, at: null, leaving: false });
       };
       if (!screen) open();
@@ -132,40 +167,53 @@ export function RollPlayback({
       if (halted()) return;
       if (screen) open();
       activeEngine = loaded;
-      const set = entry.hidden || entry.roller === null ? 'ivory' : 'obsidian';
-      const shared =
-        !entry.hidden &&
-        !entry.private &&
-        entry.roller !== null &&
-        element.closest("[data-campaign-theme='lighthouse']") !== null;
+      const creation = entry.subject.kind === 'creation-ability' ? entry.subject.number - 1 : null;
+      const set =
+        creation === null && (entry.hidden || entry.roller === null) ? 'ivory' : 'obsidian';
+      const shared = !entry.hidden && !entry.private && lighthouse;
       let at: Shown['at'] = null;
       for (const [index, group] of entry.groups.entries()) {
         setShown({ entry, landed: index, at, leaving: false });
         const sound = latest.current.settings;
+        const take = lighthouse ? takeForDice(group.dice) : null;
         if (loaded && group.dice.length > 0) {
           try {
-            const key = shared ? entry.rollId + '/' + String(index) : undefined;
-            const thrown = loaded.throw(requestsOf(group), set, key);
+            const key =
+              creation !== null
+                ? 'ability/' + String(creation) + '/' + group.dice.map((d) => d.value).join('-')
+                : shared
+                  ? entry.rollId + '/' + String(index)
+                  : undefined;
+            const thrown = loaded.throw(
+              requestsOf(group),
+              set,
+              key,
+              creation !== null ? 'tray' : undefined,
+            );
             element.setAttribute('data-rolling', '');
-            if (sound.sound) playImpacts(thrown.hits, sound.volume);
+            if (take) playRecordedThrow(thrown, take, run.signal);
+            else if (sound.sound) playImpacts(thrown.hits, sound.volume, run.signal);
             at = await within(thrown.landed, LANDING_WAIT_MS);
           } catch {
             // A TV can lose its WebGL context in mid-throw. The recorded result is still available.
             at = null;
           }
-        } else if (!screen) {
-          if (flies && sound.sound && group.dice.length > 0)
-            playImpacts(STILL_TUMBLE, sound.volume);
-          await wait(450);
+        } else {
+          if (flies && sound.sound && group.dice.length > 0) {
+            if (take) playRecordedLanding(take, run.signal);
+            else if (!screen) playImpacts(STILL_TUMBLE, sound.volume, run.signal);
+          }
+          if (!screen) await wait(450);
         }
         if (halted()) return;
         if (!screen && flies && sound.sound && group.dice.length > 0) nativeHaptic('dice');
         setShown({ entry, landed: index + 1, at, leaving: false });
-        if (sound.sound) playCue(cueFor(entry, index), sound.volume);
+        const current = latest.current.settings;
+        if (current.sound && !take) playCue(cueFor(entry, index), current.volume, run.signal);
         if (index + 1 < entry.groups.length) await wait(900);
         if (halted()) return;
       }
-      latest.current.onLanded?.(entry);
+      land(entry);
       await wait(2600);
       if (halted()) return;
       setShown({ entry, landed: entry.groups.length, at, leaving: true });
@@ -177,10 +225,20 @@ export function RollPlayback({
       run.abort();
       activeEngine?.clear();
       element.removeAttribute('data-rolling');
-      if (element.matches(':popover-open')) element.hidePopover();
+      if (element instanceof HTMLDialogElement) {
+        const focusedTable = element.contains(document.activeElement);
+        element.close();
+        if (
+          focusedTable &&
+          returnTo?.isConnected &&
+          returnTo.getClientRects().length &&
+          document.activeElement === document.body
+        )
+          returnTo.focus({ preventScroll: true });
+      } else if (element.matches(':popover-open')) element.hidePopover();
       setShown(null);
     };
-  }, [entry, screen, loadEngine]);
+  }, [entry, screen, loadEngine, land, lighthouse, modal, watching, returnTo]);
 
   // The plate keeps clear of the dice: above them where there is room, else below.
   const above = shown?.at ? shown.at.top > 220 : false;
@@ -189,7 +247,7 @@ export function RollPlayback({
     <div
       className={`dice-plate${shown.leaving ? ' is-leaving' : ''}${shown.at ? ` is-placed ${above ? 'is-above' : 'is-below'}` : ''}`}
       style={
-        shown.at && !screen
+        shown.at && !screen && !lighthouse
           ? {
               left: `${String(Math.round(Math.min(Math.max(shown.at.x, 190), window.innerWidth - 190)))}px`,
               top: `${String(Math.round(above ? shown.at.top - 12 : shown.at.bottom + 12))}px`,
@@ -198,7 +256,7 @@ export function RollPlayback({
       }
     >
       <p className="dice-plate-who">
-        <span>{rollerWords(t, shown.entry.roller)}</span>
+        <span>{rollerWords(t, shown.entry.roller, shown.entry.subject)}</span>
         <span>{subjectWords(t, shown.entry.subject)}</span>
         {rollMarks(t, shown.entry, isDm).map((mark) => (
           <span key={mark} className="dice-plate-mark">
@@ -233,6 +291,45 @@ export function RollPlayback({
     </div>
   );
 
+  const contents = (
+    <>
+      <canvas ref={canvas} className="dice-canvas" aria-hidden="true" />
+      {lighthouse && (
+        <div className="throw-table-heading">
+          <span>
+            <Glyph name="roll" />
+            {t('Dice table')}
+          </span>
+          {modal && (
+            <button
+              type="button"
+              className="throw-table-close"
+              aria-label={t('Close dice table')}
+              onClick={dismiss}
+            >
+              <Glyph name="close" />
+            </button>
+          )}
+        </div>
+      )}
+      {plate}
+    </>
+  );
+  if (modal)
+    return (
+      <dialog
+        ref={dialog}
+        className="dice-layer throw-table"
+        data-watching={watching || undefined}
+        aria-label={t('Dice table')}
+        onCancel={(event) => {
+          event.preventDefault();
+          dismiss();
+        }}
+      >
+        {contents}
+      </dialog>
+    );
   return (
     <div
       ref={layer}
@@ -243,8 +340,7 @@ export function RollPlayback({
       aria-hidden={screen ? undefined : true}
       role={screen ? 'status' : undefined}
     >
-      <canvas ref={canvas} className="dice-canvas" aria-hidden="true" />
-      {plate}
+      {contents}
     </div>
   );
 }

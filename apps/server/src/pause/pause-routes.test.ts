@@ -2,7 +2,6 @@ import {
   PAUSE_AGAIN_MS,
   PAUSE_ASK_MS,
   PAUSE_SEEN_MS,
-  type ChatLogResponse,
   type DisplayPairingResponse,
   type PauseAsksResponse,
 } from '@ltw/contracts';
@@ -186,8 +185,8 @@ describe('a request for a pause', () => {
 
   it('leaves no message in chat: it is not table talk', async () => {
     await ask('PLAYER', TOKENS.player);
-    const chat = (await get(app, `${BASE}/chat?perspective=DM`, TOKENS.dm)).json<ChatLogResponse>();
-    expect(chat.messages).toEqual([]);
+    expect((await get(app, `${BASE}/chat?perspective=DM`, TOKENS.dm)).statusCode).toBe(404);
+    expect(await asksOf('DM', TOKENS.dm)).toHaveLength(1);
   });
 });
 

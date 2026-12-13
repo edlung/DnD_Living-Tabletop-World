@@ -3,6 +3,7 @@ import { expect as baseExpect } from '@playwright/test';
 import {
   anchor,
   battlefield,
+  ELOWEN,
   enterCombat,
   expectAccepted,
   expendedSlots,
@@ -18,6 +19,7 @@ import {
   tablePresence,
   turnAnnounced,
   turnBanner,
+  waitForBothSeats,
 } from './support/live.ts';
 import { TOKENS } from './support/session.ts';
 import { openSheet } from './support/shell.ts';
@@ -46,14 +48,20 @@ test('the turn passes from the player to the DM and back without a refresh', asy
   const dm = await browser.newPage();
   const player = await browser.newPage();
   await enterCombat(dm, campaign, TOKENS.dm);
-  await enterCombat(player, campaign);
+  await Promise.all([
+    waitForBothSeats(dm, campaign, ELOWEN),
+    waitForBothSeats(player, campaign, ELOWEN),
+    enterCombat(player, campaign),
+  ]);
   await expectLive(dm);
   await expectLive(player);
   await expect(turnBanner(player)).toHaveText('Your turn');
   await expect(turnBanner(dm)).toHaveText("Elowen Starwhisper's turn");
-  // Each sees the other at the table.
-  await expect(tablePresence(player)).toContainText('DM connected');
-  await expect(tablePresence(dm)).toContainText('Elowen Starwhisper · connected');
+  for (const seat of [player, dm]) {
+    await expect(
+      tablePresence(seat).getByRole('button', { name: /^Elowen Starwhisper/ }),
+    ).toBeVisible();
+  }
 
   // An unsubmitted DM intent, which no refresh may replace, nor closing its sheet.
   await openSheet(dm, 'Add to the world');

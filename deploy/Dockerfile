@@ -30,13 +30,9 @@ RUN --mount=type=cache,id=ltw-pnpm-store,target=/pnpm-store \
 COPY tsconfig.base.json tsconfig.build.json ./
 COPY apps apps
 COPY packages packages
-COPY scripts/offline-table/edition.mjs scripts/offline-table/edition.mjs
+COPY scripts/offline-table/verify-server.mjs scripts/offline-table/verify-server.mjs
 COPY NOTICE.md ./
-COPY fixtures/campaign-library/lighthouse/book.json fixtures/campaign-library/lighthouse/book.json
-COPY docs/design/lighthouse-shelf docs/design/lighthouse-shelf
-COPY campaigns/lighthouse/assets/manifest.json campaigns/lighthouse/assets/manifest.json
-COPY campaigns/lighthouse/assets/runtime campaigns/lighthouse/assets/runtime
-RUN pnpm build
+RUN pnpm run build:server
 # What the server runs: compiled packages without declarations, migrations, runtime fixtures.
 RUN mkdir -p /out/apps/server /out/fixtures \
  && cp -R apps/server/package.json apps/server/dist apps/server/migrations /out/apps/server/ \
@@ -56,7 +52,16 @@ COPY campaigns /tmp/campaigns
 RUN node -e "const fs=require('fs'),path=require('path');const root='/out/fixtures/campaign-library';\
 for (const id of JSON.parse(fs.readFileSync(root+'/index.json','utf8')).campaigns) {\
   const l=JSON.parse(fs.readFileSync(path.join(root,id,'library.json'),'utf8'));\
-  for (const rel of new Set([l.cover,...l.pictures.map((p)=>p.source)])) {\
+  const files=new Set([l.cover,...l.pictures.map((p)=>p.source)]);\
+  const directory=l.book?.illustrations;\
+  if (directory) {\
+    const manifest=directory+'manifest.json';files.add(manifest);\
+    for (const page of JSON.parse(fs.readFileSync(path.join('/tmp',manifest),'utf8')).pages) {\
+      if (!/^[0-9]{2}-[0-9]{2}[.]webp$/.test(page.file)) throw new Error('Invalid book plate');\
+      files.add(directory+page.file);\
+    }\
+  }\
+  for (const rel of files) {\
     const to=path.join('/out',rel);fs.mkdirSync(path.dirname(to),{recursive:true});\
     fs.copyFileSync(path.join('/tmp',rel),to);}}" \
  && rm -rf /tmp/campaigns
@@ -90,7 +95,7 @@ LABEL org.opencontainers.image.title="Living Tabletop World proxy" \
 RUN addgroup -S -g 1000 caddy && adduser -S -D -H -u 1000 -G caddy caddy \
  && chown -R caddy:caddy /data /config \
  && setcap -r /usr/bin/caddy
-COPY --from=build /app/apps/web/build /srv
+COPY --from=build /app/apps/web/build-server /srv
 COPY deploy/proxy/trust /srv-trust
 COPY deploy/proxy/Caddyfile /etc/caddy/Caddyfile
 RUN PUBLIC_HOST=ltw.example TLS_MODE=acme caddy validate --config /etc/caddy/Caddyfile \

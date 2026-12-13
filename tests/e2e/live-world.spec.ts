@@ -1,7 +1,7 @@
 import { expect } from '@playwright/test';
 
 import { enterAsDm, propose, review } from './support/authoring.ts';
-import { expectAccepted, submit } from './support/combat.ts';
+import { ELOWEN, expectAccepted, submit } from './support/combat.ts';
 import { test } from './support/journey.ts';
 import {
   countWorldReads,
@@ -9,7 +9,9 @@ import {
   LIVE_CAMPAIGNS,
   LIVE_URL,
   liveBadge,
+  readsQuiet,
   tablePresence,
+  waitForBothSeats,
 } from './support/live.ts';
 import { collectApiBodies, enterWorld, TOKENS } from './support/session.ts';
 import { openSheet } from './support/shell.ts';
@@ -32,13 +34,13 @@ test('private authoring reaches the player only once published, without a refres
   await expect(scene.getByRole('heading', { name: 'North Gate' })).toBeVisible();
   const tomas = scene.getByRole('button', { name: /Stranger|Tomas Reed/ });
   const dm = await browser.newPage();
-  await enterAsDm(dm, campaign);
+  await Promise.all([waitForBothSeats(player, campaign, ELOWEN), enterAsDm(dm, campaign)]);
   await expectLive(dm);
   await expectLive(player);
-  await expect(tablePresence(player)).toContainText('DM connected');
-  // The DM's arrival was a signal: let the trailing re-reads that follow its reads pass
-  // (TRAILING_REREAD_MS, 1.5 s after each read completed) before counting.
-  await player.waitForTimeout(3_000);
+  await expect(
+    tablePresence(player).getByRole('button', { name: /^Elowen Starwhisper/ }),
+  ).toBeVisible();
+  await readsQuiet([player]);
 
   // While the DM drafts, the player is never signalled: nothing is re-read or shown.
   const reads = countWorldReads(player);

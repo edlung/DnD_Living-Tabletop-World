@@ -1,5 +1,5 @@
 import type { CampaignBookPage } from '@ltw/contracts';
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 
 import { runsOf, type TextRun } from './model.ts';
 
@@ -69,6 +69,40 @@ function Blocks({
   );
 }
 
+/** Lay out each continuation at the top of a fresh leaf, including its paragraph insets. */
+function startsIn(probe: HTMLElement, room: number): number[] {
+  const unitsIn = (element: HTMLElement) => [
+    ...element.querySelectorAll<HTMLElement>('[data-unit]'),
+  ];
+  const exceeds = (mark: HTMLElement) => mark.offsetTop + mark.offsetHeight > room;
+  if (!unitsIn(probe).some(exceeds)) return [0];
+
+  // Work on a temporary copy: resizing the observed source here would schedule another fit.
+  const copy = probe.cloneNode(true) as HTMLElement;
+  probe.after(copy);
+  try {
+    const marks = unitsIn(copy);
+    const starts = [0];
+    let from = 0;
+    for (let i = 1; i < marks.length; i++) {
+      const mark = marks[i];
+      if (!mark || !exceeds(mark)) continue;
+      starts.push(i);
+      for (const consumed of marks.slice(from, i)) {
+        const paragraph = consumed.parentElement;
+        consumed.remove();
+        if (paragraph && !paragraph.firstElementChild)
+          (paragraph.closest('blockquote') ?? paragraph).remove();
+      }
+      copy.removeAttribute('data-opening');
+      from = i;
+    }
+    return starts;
+  } finally {
+    copy.remove();
+  }
+}
+
 export function PageText({
   passages,
   page,
@@ -94,29 +128,36 @@ export function PageText({
   const signature = units.map((unit) => unit.text).join('\u0001');
   // Where each screen starts, as an index into the units.
   const [starts, setStarts] = useState<readonly number[]>([0]);
+  const measured = useRef('');
+  const fit = useCallback(() => {
+    const box = frame.current;
+    const probe = measure.current;
+    if (!box || !probe) return;
+    const room = box.clientHeight;
+    const style = getComputedStyle(box);
+    const dimensions = [
+      signature,
+      room,
+      probe.clientWidth,
+      probe.clientHeight,
+      style.fontSize,
+      style.overflowY,
+    ].join('|');
+    if (measured.current === dimensions) return;
+    measured.current = dimensions;
+    const next = room < 80 || style.overflowY === 'visible' ? [0] : startsIn(probe, room);
+    setStarts((current) =>
+      current.length === next.length && current.every((at, i) => at === next[i]) ? current : next,
+    );
+    onScreens(next.length);
+  }, [signature, onScreens]);
+  // The ribbon and type-size controls can change the available room in this commit.
+  // Settle the text and its counter before WebKit paints it or captures it for a turn.
+  useLayoutEffect(fit);
   useLayoutEffect(() => {
     const box = frame.current;
     const probe = measure.current;
     if (!box || !probe) return;
-    const fit = () => {
-      const room = box.clientHeight;
-      const marks = [...probe.querySelectorAll<HTMLElement>('[data-unit]')];
-      // A page that grows with its text (a narrow screen) has no height to fit: one screen.
-      if (room < 80 || getComputedStyle(box).overflowY === 'visible' || marks.length === 0) {
-        setStarts([0]);
-        return;
-      }
-      const next = [0];
-      let top = marks[0]?.offsetTop ?? 0;
-      marks.forEach((mark, index) => {
-        if (index > (next.at(-1) ?? 0) && mark.offsetTop + mark.offsetHeight - top > room) {
-          next.push(index);
-          top = mark.offsetTop;
-        }
-      });
-      setStarts((current) => (current.join() === next.join() ? current : next));
-    };
-    fit();
     const watch = new ResizeObserver(fit);
     watch.observe(box);
     // A font that arrives late changes the copy's height, not the frame's.
@@ -124,10 +165,7 @@ export function PageText({
     return () => {
       watch.disconnect();
     };
-  }, [signature]);
-  useLayoutEffect(() => {
-    onScreens(starts.length);
-  }, [starts.length, onScreens]);
+  }, [fit]);
 
   const shown = Math.min(screen, starts.length - 1);
   const from = starts[shown] ?? 0;
@@ -155,18 +193,23 @@ export function PageText({
         );
   return (
     <div className="dmb-text-frame">
-      <div ref={frame} className="dmb-text" data-screens={starts.length}>
+      <div
+        ref={frame}
+        className="dmb-text"
+        data-opening={shown === 0 || undefined}
+        data-screens={starts.length}
+      >
         <Blocks units={visible} render={linked} />
       </div>
-      {/* The same text, each sentence marked, to learn where a screen ends. */}
-      <div ref={measure} className="dmb-text dmb-measure" aria-hidden="true">
+      {/* Always measure the full passage with its opening initial, even while reading its last lines. */}
+      <div ref={measure} className="dmb-text dmb-measure" data-opening aria-hidden="true" inert>
         {blocksOf(units).map((block) => {
           const own = units
             .map((unit, index) => ({ unit, index }))
             .filter(({ unit }) => unit.passage === block.key);
           const marks = own.map(({ unit, index }) => (
             <span key={index} data-unit={index}>
-              {unit.text}
+              {linked(unit.text)}
             </span>
           ));
           return block.aloud ? (

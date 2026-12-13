@@ -14,6 +14,9 @@
   padding: 0;
   list-style: none;
 }
+.builder-step-picker {
+  display: none;
+}
 .builder-nav-step {
   min-height: 36px;
   padding: 0.3rem 0.7rem;
@@ -37,18 +40,48 @@
   color: var(--ink-900);
 }
 .builder-body {
+  flex: 1 1 auto;
   overflow-y: auto;
   min-height: 0;
-  padding-right: 0.25rem;
+  min-width: 0;
+  margin-inline: -6px;
+  padding: 6px;
+  scroll-padding-block: 8px;
 }
 .builder-step {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   align-content: start;
 }
 .builder-step h3 {
   margin: 0.5rem 0 0;
   font-size: 1.15rem;
+}
+.builder-review-links,
+.builder-retry {
+  min-width: 0;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.builder-review-links {
+  margin: 0;
+  padding: 8px 12px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+}
+.builder-review-links legend {
+  padding-inline: 4px;
+  color: var(--text);
+}
+.builder-review-links button,
+.builder-retry button {
+  min-height: 44px;
+}
+.builder-nav-open .builder-nav-title {
+  color: var(--gold-bright);
 }
 .builder-cards {
   display: grid;
@@ -112,6 +145,7 @@
 }
 .builder-field {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.3rem;
   max-width: 28rem;
 }
@@ -120,6 +154,15 @@
 .builder-field input {
   width: 100%;
   min-width: 0;
+  min-height: 44px;
+  font-size: max(16px, 1rem);
+}
+.builder-field :is(input, select):focus-visible,
+.builder-step-picker select:focus-visible {
+  border-color: var(--teal);
+  outline: 2px solid var(--teal);
+  outline-offset: -2px;
+  box-shadow: none;
 }
 .builder-row,
 .builder-scores {
@@ -167,21 +210,6 @@
 .builder-options label span {
   overflow-wrap: anywhere;
 }
-.builder-rank ol {
-  display: grid;
-  gap: 0.35rem;
-  max-width: 22rem;
-  margin: 0;
-  padding-left: 1.5rem;
-}
-.builder-rank li span {
-  display: inline-block;
-  min-width: 9rem;
-}
-.builder-move {
-  min-width: 40px;
-  justify-content: center;
-}
 .builder-problems {
   margin: 0;
   padding: 0.5rem 0.75rem 0.5rem 1.75rem;
@@ -195,6 +223,9 @@
 .builder-footer-actions {
   display: flex;
   gap: 0.5rem;
+}
+.builder-make-short {
+  display: none;
 }
 /* A level taken (builder/level-dialog.tsx): as tall as its choices, the way to take it below them. */
 .level-dialog {
@@ -217,40 +248,84 @@
   margin: 0;
   font-size: 0.9rem;
 }
-/* The step's title shows on a narrow screen, where the steps keep only their numbers. */
-.builder-step-title {
-  display: none;
-  margin: 0 0 0.75rem;
-  font-size: 1.2rem;
+/* Small screens keep every step one native menu away, with the current title fully visible. */
+@media (max-width: 650px), (max-height: 500px) and (max-width: 1199px) {
+  .builder-nav ol {
+    display: none;
+  }
+  .builder-step-picker {
+    display: grid;
+    grid-template-areas: 'step';
+    align-items: center;
+    min-width: 0;
+    max-inline-size: 28rem;
+  }
+  .builder-step-picker > * {
+    grid-area: step;
+  }
+  .builder-step-picker .glyph {
+    z-index: 1;
+    margin-inline-start: 12px;
+    color: var(--teal);
+    pointer-events: none;
+  }
+  .builder-step-picker select {
+    width: 100%;
+    min-width: 0;
+    padding-inline-start: calc(20px + 1.15em);
+    font-size: max(16px, 1rem);
+    font-weight: 600;
+  }
 }
 @media (max-width: 600px) {
-  .builder-step-title {
-    display: block;
-  }
-  .builder-nav ol {
-    gap: 0.4rem;
-  }
-  .builder-nav-step {
-    min-width: 34px;
-    padding: 0.25rem;
-    justify-content: center;
-  }
-  .builder-nav-title {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
   .builder-facts {
     grid-template-columns: minmax(0, 1fr);
   }
   .builder-facts dd {
     margin-bottom: 0.4rem;
   }
+  .builder-summary {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 0 12px;
+  }
+  .builder-summary > * {
+    padding-block: 0.45rem;
+    border-bottom: 1px solid var(--line);
+    overflow-wrap: anywhere;
+  }
+  .builder-summary dd {
+    margin: 0;
+  }
+  .builder-summary .builder-detail-fact,
+  .builder-summary .builder-detail-fact + dd {
+    grid-column: 1 / -1;
+  }
+  .builder-summary .builder-detail-fact {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+}
+@media (max-width: 360px) {
+  .builder-dialog[open]:has(.builder-nav) {
+    width: calc(100vw - 16px);
+    max-width: calc(100vw - 16px);
+    padding-inline: 12px;
+  }
 }
 /* The DM's way in, on the Players sheet: a row of its own above the invitation forms. */
 .players-grid .players-make {
   grid-column: 1 / -1;
+}
+/* Leave a usable scrolling page when a phone is rotated or a keyboard shortens the view. */
+@media screen and (max-height: 500px) {
+  .builder-dialog[open]:has(.builder-nav) {
+    width: min(56rem, calc(100vw - 12px));
+    height: calc(100dvh - 8px);
+    max-height: calc(100dvh - 8px);
+    padding: 6px 12px;
+    gap: 4px;
+  }
+  .builder-dialog .guide-header h2 {
+    font-size: 1.2rem;
+  }
 }

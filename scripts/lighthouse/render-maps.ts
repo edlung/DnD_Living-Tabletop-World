@@ -1,6 +1,7 @@
-import { cast, DEFAULT_PARTY, world } from './data.ts';
+import { printableFigures } from '../campaign-shared/printable-figures.ts';
+import { DEFAULT_PARTY, world } from './data.ts';
 import { encounters, foeEntities } from './encounters.ts';
-import { artFile, esc, img, link, p, page, save } from './render-common.ts';
+import { artFile, esc, link, p, page, save } from './render-common.ts';
 
 /** Exact grid from the native encounter; illustrations around it never imply extra collision. */
 export function battleMap(encounter: ReturnType<typeof encounters>[number]) {
@@ -69,16 +70,12 @@ export async function renderMaps() {
       `<header class="chapter-head"><span class="eyebrow">Только ведущему</span><h1>Места для смелых идей</h1>${p('Три короткие встречи для троих героев. Сначала предлагайте выход без боя. Все тактические клетки совпадают с native package; декорации вне сетки не создают дополнительных препятствий.')}${link('tokens.html', 'Листы фигур для печати', 'button')}</header>${battleCards}<section class="section"><h2>Острова</h2><img class="map" src="maps/archipelago.svg" alt="Закрытая схема путешествия для ведущего">${p(world.order)}</section>`,
     ),
   );
-  const tokens = [
-    ...cast.heroes.map((h) => ({ art: h.art, name: h.name })),
-    ...cast.npcs.map((n) => ({ art: n.key === 'omb' ? 'observatory' : n.key, name: n.name })),
-    ...foeEntities().map((f) => ({ art: 'automaton', name: f.name })),
-  ];
+  const tokens = printableFigures('lighthouse');
   await save(
     'tokens.html',
     page(
       'Фигуры для печати',
-      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Скрывайте будущих персонажей до знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token">${img(token.art, token.name)}<figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
+      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Скрывайте будущих персонажей до знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token"><img class="landscape" src="${esc(token.path)}" alt="${esc(token.name)}" loading="lazy" style="object-fit:contain"><figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
     ),
   );
 }

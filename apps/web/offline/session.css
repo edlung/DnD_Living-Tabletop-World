@@ -1,0 +1,422 @@
+/* Private controls never become part of a projected frame. */
+.encounter-info,
+.battle-list {
+  margin-top: 8px;
+}
+.battle-list {
+  border-block: 1px solid #ae9d7c80;
+  padding: 10px 0;
+  font: 16px/1.4 var(--reader);
+}
+.battle-list summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font: 600 14px var(--sans);
+  cursor: pointer;
+}
+.battle-list svg {
+  width: 16px;
+  height: 16px;
+}
+.battle-list p {
+  margin: 8px 0;
+}
+.battle-list small {
+  display: block;
+}
+.cast-actions:has([data-turn]:not([hidden])) {
+  gap: 5px;
+}
+.cast-actions:has([data-turn]:not([hidden])) button {
+  padding: 9px 11px;
+}
+.battle-editor {
+  width: min(880px, calc(100vw - 32px));
+  max-height: 95dvh;
+}
+.move-desk {
+  display: grid;
+  grid-template-columns: minmax(220px, 31%) minmax(0, 1fr);
+}
+.move-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  font: 15px/1.36 var(--sans);
+}
+.move-panel h2 {
+  font: 700 26px/1 var(--display);
+}
+.move-panel label,
+.move-panel select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+.move-panel select {
+  margin-top: 5px;
+  font: 16px var(--sans);
+  padding: 7px;
+  background: #fff9eb;
+  border: 1px solid #ae9d7c;
+  border-radius: 3px;
+}
+[data-starting-stats] {
+  font-size: 13px;
+}
+[data-destination] {
+  font-weight: 600;
+  color: #214351;
+  min-height: 2.75em;
+}
+.move-panel .solid {
+  margin-top: auto;
+}
+.move-board {
+  min-height: min(73dvh, 460px);
+  display: grid;
+  container-type: size;
+  background: #112428;
+}
+.move-board .battle-view {
+  grid-template-rows: minmax(0, 1fr);
+}
+.move-board .battle-caption {
+  display: none;
+}
+.move-square {
+  position: absolute;
+  width: 10%;
+  height: 12.5%;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+}
+.move-square:hover,
+.move-square:focus-visible {
+  background: #fff1ba33;
+  outline: 2px solid #fff;
+  outline-offset: -2px;
+}
+.move-square[aria-pressed='true'] {
+  box-shadow:
+    inset 0 0 0 3px #ffde72,
+    inset 0 0 0 4px #192d38;
+  background: #fff2c135;
+}
+@media (max-width: 659px) and (min-height: 480px), (max-width: 479px) {
+  .move-desk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .move-board {
+    grid-row: 1;
+    min-height: min(73vw, 48dvh);
+  }
+  .move-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 10px;
+    gap: 7px;
+  }
+  .move-panel :is(h2, label, p) {
+    grid-column: 1/-1;
+  }
+  .move-panel h2 {
+    font-size: 22px;
+  }
+  .move-panel button {
+    padding: 8px 7px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 480px) and (max-height: 559px) {
+  .encounter-info,
+  .encounter-info + button {
+    grid-column: 1/-1;
+  }
+  .move-panel {
+    gap: 5px;
+    padding: 8px;
+    font-size: 13px;
+  }
+  .move-panel h2 {
+    font-size: 20px;
+  }
+  .move-panel button {
+    min-height: 36px;
+    padding: 5px;
+  }
+  .move-board {
+    min-height: 90dvh;
+  }
+}
+
+@media (max-width: 370px) and (max-height: 540px) {
+  .move-panel {
+    gap: 5px;
+    padding: 6px;
+  }
+  .move-panel button {
+    font-size: 13px;
+  }
+}
+
+.islands {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 6px;
+  margin-top: 10px;
+}
+.islands button {
+  display: grid;
+  align-content: center;
+  gap: 3px;
+  min-height: 60px;
+  padding: 8px 12px;
+  text-align: left;
+  background: #fdf6e6;
+  color: #203d38;
+  border: 1px solid #b6a17b;
+  border-radius: 4px;
+  font: 17px/1.2 var(--reader);
+}
+.islands button:hover {
+  background: #dbdfcd;
+}
+.islands small,
+.recap-search {
+  font: 14px/1.4 var(--sans);
+}
+.recap-search {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+.recap-search label {
+  flex: 1 1 160px;
+}
+.recap-search input {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  font: 16px var(--reader);
+  color: #222d36;
+  margin-top: 5px;
+  border-radius: 3px;
+  border: 1px solid #ad9876;
+  background: #fffaef;
+  padding: 9px;
+}
+.recap-search output {
+  padding-bottom: 8px;
+}
+[data-recap] {
+  padding: 12px 0;
+  border-bottom: 1px solid #b59d7757;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+[data-recap] h4 {
+  margin: 3px 0;
+  font: 700 22px/1.25 var(--display);
+  color: #283f47;
+}
+[data-recap] .fine {
+  color: #775226;
+}
+
+@media (max-width: 479px) {
+  #panel[open]:has(#cast-preview .battle-view) {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #panel:has(#cast-preview .battle-view) .panel-head {
+    flex: none;
+  }
+  #panel .panel-body:has(#cast-preview .battle-view) {
+    min-height: 0;
+    overflow-y: auto;
+    scroll-padding: 6px 0 90px;
+    scrollbar-width: thin;
+  }
+  #panel .panel-body:has(#cast-preview .battle-view) > * {
+    flex-shrink: 0;
+  }
+}
+
+.battle-list summary {
+  scroll-margin-top: 94px;
+}
+.battle-list summary svg {
+  flex: none;
+}
+.battle-list summary svg:last-child {
+  margin-left: auto;
+}
+.battle-list[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+@media (max-width: 479px) {
+  .battle-list summary {
+    scroll-margin-top: 0;
+  }
+}
+
+/* A public sheet roll remains a suggestion until the DM compares it. */
+.guide-tools [data-shared] svg {
+  display: none;
+}
+.guide-tools [data-shared]::before {
+  content: attr(data-shared);
+  font: 700 11px var(--sans);
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  padding: 1px 2px;
+  color: #ffe0a1;
+}
+.shared-check {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  background: #37645112;
+  border-inline-start: 3px solid #44634e;
+  color: #223f37;
+  font: 14px/1.4 var(--sans);
+}
+.shared-check span {
+  display: block;
+}
+.shared-check .paper-action {
+  min-height: 42px;
+  white-space: normal;
+}
+#roll-form.using-shared :is(.scene-formula, .reported-check, .check-choice:not(:has([name='dc']))) {
+  display: none;
+}
+@media (max-height: 559px) {
+  #roll-form:has(.shared-check:not([hidden])) > button {
+    position: static;
+  }
+}
+@media (min-width: 480px) and (max-height: 559px) {
+  .scene-roll:has(.shared-check:not([hidden])) fieldset {
+    grid-row: 4 / span 2;
+  }
+  .scene-roll:not(.using-shared):has(.shared-check:not([hidden])) .check-choice:has([name='dc']) {
+    grid-row: 4;
+  }
+  .scene-roll:has([name='dc']):has(.shared-check:not([hidden])) fieldset {
+    grid-row: 5;
+  }
+  .scene-roll.using-shared:not(:has([name='dc'])) > button {
+    grid-column: 1 / -1;
+  }
+  .shared-check {
+    padding: 4px 8px;
+    font-size: 13px;
+  }
+}
+
+/* The DM's health record stays outside the public map and its pieces. */
+.battle-list [data-health-count] {
+  margin-inline-start: auto;
+  font-size: 13px;
+  color: #60421f;
+}
+.battle-list .health-hint,
+.battle-list .base-stat,
+.battle-list [data-health-warning] {
+  font: 14px/1.4 var(--sans);
+  margin-block: 9px 4px;
+}
+.battle-list .health-hint {
+  color: #5c5342;
+}
+.battle-list [data-health-warning] {
+  color: #802c1e;
+}
+.dm-health {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px 14px;
+  border: 1px solid #bfae8a;
+  border-radius: 6px;
+  background: #fbf3de80;
+  margin-top: 10px;
+  padding: 10px 12px;
+}
+.dm-health strong {
+  font: 700 19px/1.2 var(--display);
+}
+.dm-health.current {
+  border-color: #7b5629;
+  box-shadow: inset 3px 0 #966d35;
+}
+.dm-health .acting {
+  display: none;
+  font: 600 12px/1 var(--sans);
+  color: #5e3f16;
+  margin-left: 8px;
+}
+.dm-health.current .acting {
+  display: inline-block;
+}
+.battle-list .dm-health p {
+  margin: 3px 0;
+  font: 14px/1.4 var(--sans);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.dm-health progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  accent-color: #3a6850;
+}
+.dm-health.depleted [data-health-total] {
+  color: #842f1a;
+  font-weight: 700;
+}
+.dm-health .paper-action {
+  min-height: 42px;
+  font-size: 14px;
+}
+.dm-health small,
+.dm-health [data-undo-health] {
+  grid-column: 1/-1;
+}
+.dm-health [data-undo-health] {
+  justify-self: start;
+  border-color: transparent;
+  padding-inline: 0;
+  color: #154857;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 520px) {
+  .dm-health {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .battle-list summary {
+    display: grid;
+    grid-template-columns: 16px minmax(0, 1fr) auto 16px;
+    gap: 6px;
+  }
+  .battle-list [data-health-count] {
+    font-size: 12px;
+  }
+  .dm-health [data-undo-health] {
+    justify-self: stretch;
+  }
+}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 import { reportPart } from '../report/reporter.ts';
+import { turnFolio } from '../book/volume-turn.tsx';
 
 /**
  * The dock's sheets (docs/STAGE_320_DESIGN.md §5.1); DM sheets only in the DM perspective (the
@@ -56,13 +57,25 @@ const SHEETS: readonly SheetId[] = [
 const storedKey = (key: string) => `ltw.sheet:${key}`;
 const bookReturnKey = (key: string) => storedKey(key) + ':from-book';
 
+/** Selecting the DM's volume on the shelf opens its ribbon, even after visiting another tool. */
+export function enterMasterBook(campaignId: string): void {
+  const seat = `${campaignId}:DM`;
+  rememberSheet(seat, 'book', 'book');
+  try {
+    sessionStorage.removeItem(bookReturnKey(seat));
+  } catch {
+    // Without storage the book is already this seat's default.
+  }
+}
+
 function rememberedSheet(key: string | undefined, first: SheetId | null): SheetId | null {
-  if (key === undefined) return null;
+  if (key === undefined) return first;
   try {
     const value = sessionStorage.getItem(storedKey(key));
+    if (value === 'chat' || value === 'shared') return first;
     return value === null ? first : (SHEETS.find((id) => id === value) ?? null);
   } catch {
-    return null;
+    return first;
   }
 }
 
@@ -90,7 +103,7 @@ export const DOCK_MORE_ID = 'dock-more';
 
 /** Moves focus to an element still on screen, if there is one. */
 export function focusOn(element: HTMLElement | null | undefined): boolean {
-  if (!element?.isConnected || !element.checkVisibility()) return false;
+  if (!element?.isConnected || !element.getClientRects().length) return false;
   element.focus({ preventScroll: true });
   return true;
 }
@@ -118,7 +131,8 @@ export function useShell(rememberAs?: string, first: SheetId | null = null) {
   const last = useRef<'sheet' | 'details'>('sheet');
   // A section opened from the DM's book (ADR 0074 §3.7): closing it comes back to the book.
   const [initialBook] = useState(() => {
-    if (first !== 'player-book' || !rememberAs || !sheet || sheet === first) return null;
+    if ((first !== 'player-book' && first !== 'book') || !rememberAs || !sheet || sheet === first)
+      return null;
     try {
       return sessionStorage.getItem(bookReturnKey(rememberAs)) === sheet ? first : null;
     } catch {
@@ -128,19 +142,35 @@ export function useShell(rememberAs?: string, first: SheetId | null = null) {
   const fromBook = useRef<'book' | 'player-book' | null>(initialBook);
   const rememberOrigin = (book: typeof fromBook.current, next: SheetId | null) => {
     fromBook.current = book;
-    if (first !== 'player-book' || !rememberAs) return;
+    if ((first !== 'player-book' && first !== 'book') || !rememberAs) return;
     try {
-      if (book === 'player-book' && next) sessionStorage.setItem(bookReturnKey(rememberAs), next);
+      if (book === first && next) sessionStorage.setItem(bookReturnKey(rememberAs), next);
       else sessionStorage.removeItem(bookReturnKey(rememberAs));
     } catch {
       /* Session storage is optional. */
     }
+  };
+  // Save the reader's destination on the gesture. A reload can precede the browser's first animation frame.
+  const turnTo = (
+    next: SheetId | null,
+    book: typeof fromBook.current,
+    direction: 'forward' | 'back',
+    onOpen?: () => void,
+  ) => {
+    rememberOrigin(book, next);
+    rememberSheet(rememberAs, next, first);
+    turnFolio(() => {
+      setOpenSheet(next);
+      last.current = 'sheet';
+      onOpen?.();
+    }, direction);
   };
   // What is open, for a report of what broke (docs/adr/0073-table-ideas.md §1): a name only.
   reportPart(chronicle ? 'chronicle' : hero !== null ? 'hero' : (sheet ?? 'none'));
   return {
     sheet,
     playerEdition: first === 'player-book',
+    masterEdition: first === 'book',
     returnsToPlayerBook: fromBook.current === 'player-book',
     chronicle,
     chronicleChapter: chapter,
@@ -150,58 +180,48 @@ export function useShell(rememberAs?: string, first: SheetId | null = null) {
     heroTab,
     /** Opens a character's dialog, at a tab when one is named (else where it was last read). */
     openHero: (entityId: string, tab?: HeroTab) => {
-      setHero(entityId);
-      if (tab) setHeroTab(tab);
+      turnFolio(() => {
+        setHero(entityId);
+        if (tab) setHeroTab(tab);
+      });
     },
     closeHero: () => {
-      setHero(null);
+      turnFolio(() => {
+        setHero(null);
+      }, 'back');
     },
     showHeroTab: setHeroTab,
     /** The dock: opens a sheet, or closes it when it is already open. */
     toggleSheet: (id: SheetId) => {
-      // A section opened over the open book comes back to it, as from a bookmark.
-      rememberOrigin(
-        (sheet === 'book' || sheet === 'player-book') && id !== sheet ? sheet : null,
-        id,
-      );
-      setSheet(sheet === id ? null : id);
-      last.current = 'sheet';
+      const closing = sheet === id;
+      const book = !closing && (sheet === 'book' || sheet === 'player-book') ? sheet : null;
+      turnTo(closing ? null : id, book, closing || id === first ? 'back' : 'forward');
     },
-    /** Opens a sheet from elsewhere (an NPC card's edit opens its proposal under Add). */
     openSheet: (id: SheetId) => {
-      rememberOrigin(null, null);
-      setSheet(id);
-      last.current = 'sheet';
+      turnTo(id, null, id === first ? 'back' : 'forward');
     },
-    /** Opens a section from a bookmark of the DM's book: its Close returns to the book's page. */
     openSheetFromBook: (id: SheetId) => {
-      rememberOrigin(first === 'player-book' ? 'player-book' : 'book', id);
-      setSheet(id);
-      last.current = 'sheet';
+      turnTo(id, first === 'player-book' ? 'player-book' : 'book', 'forward');
     },
-    /** Closes the open sheet and returns focus to its dock button, or to More that holds it. */
     closeSheet: () => {
       if (sheet === null) return;
-      if (fromBook.current && sheet !== fromBook.current) {
-        const book = fromBook.current;
-        rememberOrigin(null, null);
-        setSheet(book);
-        if (book === 'player-book')
-          requestAnimationFrame(() => {
-            const restored = focusOn(
+      const origin = fromBook.current;
+      const next = origin !== sheet ? origin : null;
+      turnTo(next, null, 'back', () => {
+        requestAnimationFrame(() => {
+          if (
+            next &&
+            focusOn(
               document.querySelector<HTMLElement>(
-                `#sheet-player-book [data-book-sheet="${sheet}"]`,
+                `#${sheetElementId(next)} [data-book-sheet="${sheet}"]`,
               ),
-            );
-            if (!restored && !focusOn(document.getElementById(dockButtonId(sheet))))
-              focusOn(document.getElementById(DOCK_MORE_ID));
-          });
-        return;
-      }
-      if (!focusOn(document.getElementById(dockButtonId(sheet)))) {
-        focusOn(document.getElementById(DOCK_MORE_ID));
-      }
-      setSheet(null);
+            )
+          )
+            return;
+          if (!focusOn(document.getElementById(dockButtonId(sheet))))
+            focusOn(document.getElementById(DOCK_MORE_ID));
+        });
+      });
     },
     /** Closes the open sheet without moving focus (what was picked in it took focus). */
     dismissSheet: () => {
@@ -210,19 +230,25 @@ export function useShell(rememberAs?: string, first: SheetId | null = null) {
     },
     /** Opens the book, at a chapter when one is named (each asking is a new one). */
     openChronicle: (chronicleId: string | null = null) => {
-      if (chronicleId !== null) {
-        setChapter({ chronicleId });
-        setWhole(false);
-      }
-      setChronicle(true);
+      turnFolio(() => {
+        if (chronicleId !== null) {
+          setChapter({ chronicleId });
+          setWhole(false);
+        }
+        setChronicle(true);
+      });
     },
     /** Opens the Chronicle at the campaign's whole book. */
     openBook: () => {
-      setWhole(true);
-      setChronicle(true);
+      turnFolio(() => {
+        setWhole(true);
+        setChronicle(true);
+      });
     },
     closeChronicle: () => {
-      setChronicle(false);
+      turnFolio(() => {
+        setChronicle(false);
+      }, 'back');
     },
     /** The selection's panel opened: it is now the topmost for Escape. */
     detailsOpened: () => {

@@ -32,7 +32,11 @@ def build_portable(pack, theme, data):
         kind = data["entities"].get(key, {}).get("kind")
         group = {"character": "Герои", "npc": "Персонажи ведущего"}.get(kind, "Противники")
         groups[group].append(card(name(key), path))
+    if data.get("opponents"):
+        groups["Противники"] = [card(label, path) for label, path in data["opponents"]]
     sections = [section(title, pieces) for title, pieces in groups.items()]
+    sections.extend(section(chapter, [card(label, path) for label, path in entries])
+                    for chapter, entries in data["story"])
     title = escape(theme["names"][0])
     atlas = target(data["atlas"])
     grounds = section("Поля боя", [card(name(k), p) for k, p in data["grounds"].items()])

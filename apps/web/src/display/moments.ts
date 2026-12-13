@@ -21,41 +21,21 @@ export function castKey(cast: CastResponse): string {
   }
 }
 
-/** Most rolls shown big after one read: an older backlog is only listed. */
-export const AT_ONCE = 3;
-
-/**
- * The rolls the table may see that are new since `seen`, oldest first: the latest `AT_ONCE` of
- * them; a hidden roll is never one.
- */
+/** Every new public roll is played in receipt order, including a burst from several phones. */
 export function freshRolls(rolls: readonly RollEntry[], seen: ReadonlySet<string>): RollEntry[] {
-  return rolls
-    .filter((roll) => !roll.hidden && !roll.private && !seen.has(roll.rollId))
-    .slice(-AT_ONCE);
+  return rolls.filter((roll) => !roll.hidden && !roll.private && !seen.has(roll.rollId));
 }
 
-/**
- * A scene cast to "where the party is" follows a fight (docs/adr/0042-table-display.md §3): while
- * the party takes part in one, the screen shows the battlefield, whole and following whoever acts,
- * and the scene again once it is over. A place the DM picked, or any other cast, stays as cast.
- */
 export function followedCast(cast: CastResponse, fighting: boolean): CastResponse {
-  const shown = cast.cast;
-  if (!fighting || shown.kind !== 'scene' || shown.locationId !== null) return cast;
-  return {
-    ...cast,
-    cast: {
-      kind: 'battlefield',
-      zoom: 1,
-      focus: null,
-      ...(shown.playerDice3d && { playerDice3d: true }),
-    },
-  };
+  if (fighting && cast.cast.kind !== 'battlefield')
+    return { ...cast, cast: { kind: 'battlefield', zoom: 1, focus: null } };
+  if (!fighting && cast.cast.kind !== 'scene')
+    return { ...cast, cast: { kind: 'scene', locationId: null } };
+  return cast;
 }
 
-/** Whether a cast follows a fight, so the screen reads whether the party is in one. */
 export const followsFight = (cast: CastResponse): boolean =>
-  cast.cast.kind === 'scene' && cast.cast.locationId === null;
+  cast.cast.kind === 'scene' || cast.cast.kind === 'battlefield';
 
 /** One line of whom the table waits for: a name, what is asked, and how many times. */
 export interface WaitLine {

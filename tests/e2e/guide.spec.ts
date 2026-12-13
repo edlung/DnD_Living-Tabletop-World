@@ -6,8 +6,8 @@ import { test } from './support/journey.ts';
 import { enterWorld, TOKENS } from './support/session.ts';
 
 /**
- * The first-session guide (docs/adr/0044-online-play.md §8): five short pages from "How to play" in
- * the top bar — the screens, exploring, a turn, the dice, talking — and, since Stage 740
+ * The first-session guide (docs/adr/0044-online-play.md §8): four short pages from "How to play" in
+ * the top bar — the screens, exploring, a turn and the dice — and, since Stage 740
  * (docs/adr/0071-memory-and-ritual.md §4), "Our table" as its last; in English and in Russian.
  */
 test('a new player reads how to play, page by page, and comes back to the world', async ({
@@ -19,19 +19,19 @@ test('a new player reads how to play, page by page, and comes back to the world'
   const guide = page.getByRole('dialog', { name: 'How to play' });
   await expect(guide.getByRole('heading', { name: 'Your screens' })).toBeVisible();
   await expectAccessible(page, 'the guide');
-  for (const title of ['Exploring', 'Your turn in a fight', 'Rolling dice', 'Talking']) {
+  for (const title of ['Exploring', 'Your turn in a fight', 'Rolling dice']) {
     await guide.getByRole('button', { name: 'Next' }).click();
     await expect(guide.getByRole('heading', { name: title })).toBeVisible();
   }
-  await expect(guide).toContainText('Page 5 of 6');
+  await expect(guide).toContainText('Page 4 of 5');
   await guide.getByRole('button', { name: 'Back' }).click();
-  await expect(guide.getByRole('heading', { name: 'Rolling dice' })).toBeVisible();
+  await expect(guide.getByRole('heading', { name: 'Your turn in a fight' })).toBeVisible();
   await guide.getByRole('button', { name: 'Next' }).click();
   // The last page is the table's own: its agreement, not written at this table yet.
   await guide.getByRole('button', { name: 'Next' }).click();
   await expect(guide.getByRole('heading', { name: 'Our table' })).toBeVisible();
   await expect(guide).toContainText('The DM has not written the table’s agreement yet.');
-  await expect(guide).toContainText('Page 6 of 6');
+  await expect(guide).toContainText('Page 5 of 5');
   await guide.getByRole('button', { name: 'Start playing' }).click();
   await expect(guide).toBeHidden();
   await expect(button).toBeFocused();
@@ -51,7 +51,7 @@ test('the guide speaks Russian on a phone', async ({ browser }) => {
   await page.getByRole('button', { name: 'Как играть', exact: true }).click();
   const guide = page.getByRole('dialog', { name: 'Как играть' });
   await expect(guide.getByRole('heading', { name: 'Ваши экраны' })).toBeVisible();
-  await expect(guide).toContainText('Страница 1 из 6');
+  await expect(guide).toContainText('Страница 1 из 5');
   await expectAccessible(page, 'the guide in Russian on a phone');
   await context.close();
 });

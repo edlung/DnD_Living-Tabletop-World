@@ -2,9 +2,29 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
-## Current request — offline tabletop demo, 2026-11-29
+## Current request — offline tabletop demo, updated 2026-12-13
 
 The owner's current brief centres play on a local campaign book, a second display for the table, private and public 3D dice, and a player's illustrated character sheet. The playable demonstration uses the complete Lighthouse campaign. Scope and verification are in `work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md`. The desktop web build and both local play commands open the offline edition.
+
+On 2026-12-12 the owner requested the motion-first interface as the default offline edition for all three windows. The [portable packages](design/offline-table/README.md) use the existing offline saves. The earlier design preview keeps a separate storage prefix.
+
+The owner requested all 17 items of the [offline repair plan](OFFLINE_FIX_PLAN_2026-12-12.md). The current work order includes the local backup format and the separate network build for tests and the proxy. No publication or deployment is included.
+
+The follow-up [interface review](../reports/OFFLINE_INTERFACE_REVIEW_2026-12-12.md) covers the book, sheet and TV. The same offline work order includes all four groups of changes. See [checks and remaining physical trials](../reports/OFFLINE_INTERFACE_UPDATE_2026-12-12.md).
+
+The owner requested a complete simulated playthrough with the DM and three players, fixes and another run. The [session record](../reports/OFFLINE_PLAYTHROUGH_2026-12-12.md) distinguishes browser results from human play acceptance. The scope remains the two portable editions.
+
+The follow-up to the simulated game covers [shared rolls](../reports/OFFLINE_SHARED_ROLLS_2026-12-12.md) under the same work order. A displayed sheet check can be used once in the current scene with explicit DM confirmation. Private throws, difficulty and the decision remain local to their respective windows.
+
+The [offline hero paths](../reports/OFFLINE_HERO_PATHS_2026-12-13.md) of 2026-12-13 add optional character arcs, choices earned through play and agreements within the crew under the same offline work order. Personal moves and agreements use version 6 of the respective role's backup. The party stays at level 3.
+
+The [offline council pass](../reports/OFFLINE_COUNCIL_2026-12-12.md) of 2026-12-12 links proposals, trials and personal consequences in chapters IX–XII. Book version 5 contains a DM-recorded plan. Confirmed standard endings reuse the existing chapter XI link. Earlier saves without a plan and player editions keep their formats. Table acceptance remains with the owner.
+
+The [offline campaign follow-up](../reports/OFFLINE_DEPTH_2026-12-12.md) of 2026-12-12 continues the [same work order](../work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md). The DM confirms every consequence and keeps route, party, relationship and duration notes locally. Player sheets can exchange inventory in one profile. Version 4 adds role-specific records and accepts earlier formats for each role. Human table acceptance remains pending.
+
+The owner requested all ten [live table improvements](../reports/OFFLINE_EVENING_2026-12-12.md) after the health pass. The same offline work order covers the DM desk, evenings, player notebooks, public display and recovery. Version 3 keeps the new role-specific records. Existing copies still open.
+
+The [health follow-up](../reports/OFFLINE_HEALTH_2026-12-12.md) adds DM-only encounter records and per-actor undo to the offline demo. Book backups use version 2 when they contain changed encounter health and version 1 otherwise. Player backups still use version 1. A zero total leaves the turn and its consequences to the DM.
 
 ## Earlier request — the DM's book, 2026-11-22
 

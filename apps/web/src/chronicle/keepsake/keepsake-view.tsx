@@ -1,3 +1,4 @@
+import { PlayerActionGlyph } from '../../visual/glyph.tsx';
 import { StatusPanel, useT } from '@ltw/ui';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
@@ -106,6 +107,7 @@ export function KeepsakeView({
                 setPrinting('button');
               }}
             >
+              <PlayerActionGlyph name="copy" />
               {printing === 'button' ? t('Preparing the pages…') : t('Print or save as PDF')}
             </button>
             <p role="status">{printing === 'button' ? t('Loading the pictures…') : ''}</p>

@@ -11,7 +11,7 @@ import { useId, useState } from 'react';
 
 import type { ExplorationIntent } from '../exploration/use-action.ts';
 import { Opening } from '../shell/opening.tsx';
-import { Glyph } from '../visual/glyph.tsx';
+import { Glyph, PlayerActionGlyph } from '../visual/glyph.tsx';
 import { PACE_EFFECTS, PACE_NAMES, TERRAIN_WORDS } from './travel-words.ts';
 
 /**
@@ -168,6 +168,7 @@ export function TravelForm({
               });
             }}
           >
+            <PlayerActionGlyph name="travel" />
             {t('Set out')}
           </button>
         </div>

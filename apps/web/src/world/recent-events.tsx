@@ -7,6 +7,7 @@ import { useResource } from '../api/resource.ts';
 import { formatWorldTime } from '../dm/world-time.ts';
 import { Glyph } from '../visual/glyph.tsx';
 import { latestFirst } from './memory-order.ts';
+import { useRereadOn } from './use-world-data.ts';
 
 /** The recall projection's cap (`MAX_RECALL_LIMIT`). */
 const JOURNAL_LIMIT = 50;
@@ -15,7 +16,13 @@ const JOURNAL_LIMIT = 50;
  * Remembered events are the existing scoped projection, never raw world history, shown latest
  * first (`memory-order.ts`).
  */
-export function RecentEvents({ api }: { readonly api: WorldApi }) {
+export function RecentEvents({
+  api,
+  revision,
+}: {
+  readonly api: WorldApi;
+  readonly revision: number;
+}) {
   const t = useT();
   const load = useCallback(
     // As many as the projection gives (its cap), not its default ten most relevant: a timeline.
@@ -23,7 +30,8 @@ export function RecentEvents({ api }: { readonly api: WorldApi }) {
       api.get<MemoryRecallResponse>('memories', signal, true, { limit: String(JOURNAL_LIMIT) }),
     [api],
   );
-  const { resource, retry } = useResource('memories', load);
+  const { resource, retry, reread } = useResource('memories', load);
+  useRereadOn(revision, reread);
   return (
     <section className="recent-events sheet-section" aria-label={t('Remembered events')}>
       <h3>{t('Remembered events')}</h3>

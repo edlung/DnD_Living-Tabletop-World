@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "6d17ae4f667dff4a17b5dba2b282594ee0ac18ee4914d97646c1a55b69a92d47"
+   "digest": "b268843ecd339e3f9da43f704d848ce7f9fcd86730f6efb5fa77fa236066f0a3"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "544d7f3927922c14a0b6e8e43caad4bf2fe1297448362cd6d50ba397e3eb0e78"
+   "digest": "133d6e45aaca839e1d4941f54a22ee2f4eb2700f79a82cfb8711697c7aa7f62a"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "3182e92e2239f5f55602fca8926e5c20dfd23913d9acc984fc642f70cfc2d7ea"
+   "digest": "303c9e5a0120c9f3c6d72be75e6f4ca0c7c466f378515ee7a6c39812257498dd"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "5b647a98a385e5c1fb22c2839a4d0ab1380fece5bc3cf96c4125fbda3137f9f1"
+   "digest": "6f094ad26952646e36fb348c9d8b1248100de66580a7e542ab712317e3ccda39"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "2b420c9dcfad60656d22c7ecf16a4ee6729ca2e3e5fc91cfbd6f350dcd139ade"
+   "digest": "a6f835f3fcd440d9d8858bdf484caa160141ca31a1f936d04d4f5299056bdaf4"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "b4b4e1cdb25a03e2f99139c2aa4315b50e6bc09c21e72b09daea504e00f0f25e"
+  "sha256": "881c83bc17ee5bbead0fef59fbc4329dca5d8bd20df8fbc70beb6433ec7e4da2",
+  "illustrations": "campaigns/mixed-ages-2026/paper-sea/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -782,258 +783,6 @@
    "derivedFrom": "nimi-rey.webp"
   },
   {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-d40201b3e8.webp",
-   "sha256": "fa2892281eb2d240f8e4cc111d4ae0205d56d49b87ee7a3987b21d885ed3bf92",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный великан",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2"
-    ],
-    "4-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3"
-    ],
-    "5-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3"
-    ],
-    "6-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3",
-     "epic-folds-foe-4"
-    ],
-    "7-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3",
-     "epic-folds-foe-4",
-     "epic-folds-foe-5"
-    ]
-   },
-   "file": "foe-d40201b3e8.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-d40201b3e8.webp",
-   "sha256": "fa2892281eb2d240f8e4cc111d4ae0205d56d49b87ee7a3987b21d885ed3bf92",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный великан",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2"
-    ],
-    "4-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3"
-    ],
-    "5-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3"
-    ],
-    "6-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3",
-     "epic-folds-foe-4"
-    ],
-    "7-players": [
-     "epic-folds-foe-1",
-     "epic-folds-foe-2",
-     "epic-folds-foe-3",
-     "epic-folds-foe-4",
-     "epic-folds-foe-5"
-    ]
-   },
-   "file": "foe-d40201b3e8--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-d40201b3e8.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-28bbdf5a26.webp",
-   "sha256": "2d54dd9b324314f0b693c0d78a73ea1e583e2e994de42b82cf197e70477f3261",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Надутое сравнение",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2"
-    ],
-    "4-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3"
-    ],
-    "5-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3"
-    ],
-    "6-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3",
-     "comic-folds-foe-4"
-    ],
-    "7-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3",
-     "comic-folds-foe-4",
-     "comic-folds-foe-5"
-    ]
-   },
-   "file": "foe-28bbdf5a26.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-28bbdf5a26.webp",
-   "sha256": "2d54dd9b324314f0b693c0d78a73ea1e583e2e994de42b82cf197e70477f3261",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Надутое сравнение",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2"
-    ],
-    "4-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3"
-    ],
-    "5-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3"
-    ],
-    "6-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3",
-     "comic-folds-foe-4"
-    ],
-    "7-players": [
-     "comic-folds-foe-1",
-     "comic-folds-foe-2",
-     "comic-folds-foe-3",
-     "comic-folds-foe-4",
-     "comic-folds-foe-5"
-    ]
-   },
-   "file": "foe-28bbdf5a26--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-28bbdf5a26.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-562e7e04f1.webp",
-   "sha256": "b17c1ba6551ad457ae42d49dc67547ab7b81160759881d454fc502b345e4b6f3",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямая скобка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2"
-    ],
-    "4-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3"
-    ],
-    "5-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3"
-    ],
-    "6-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3",
-     "final-folds-foe-4"
-    ],
-    "7-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3",
-     "final-folds-foe-4",
-     "final-folds-foe-5"
-    ]
-   },
-   "file": "foe-562e7e04f1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-562e7e04f1.webp",
-   "sha256": "b17c1ba6551ad457ae42d49dc67547ab7b81160759881d454fc502b345e4b6f3",
-   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямая скобка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2"
-    ],
-    "4-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3"
-    ],
-    "5-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3"
-    ],
-    "6-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3",
-     "final-folds-foe-4"
-    ],
-    "7-players": [
-     "final-folds-foe-1",
-     "final-folds-foe-2",
-     "final-folds-foe-3",
-     "final-folds-foe-4",
-     "final-folds-foe-5"
-    ]
-   },
-   "file": "foe-562e7e04f1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-562e7e04f1.webp"
-  },
-  {
    "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/places-comma-quay.webp",
    "sha256": "a627a7930add53df15abd7ad25daed6fe6f049c250a08e52b9b9a554c9a706d6",
    "originalSha256": "842247000b40bf44423845f1fc442156b3d22ac07ddc1473d3c7486e850da2ab",
@@ -1720,6 +1469,762 @@
     ],
     "7-players": [
      "bracket-salon"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-d40201b3e8.webp",
+   "sha256": "fa2892281eb2d240f8e4cc111d4ae0205d56d49b87ee7a3987b21d885ed3bf92",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный великан",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "epic-folds-foe-1"
+    ],
+    "4-players": [
+     "epic-folds-foe-1"
+    ],
+    "5-players": [
+     "epic-folds-foe-1"
+    ],
+    "6-players": [
+     "epic-folds-foe-1"
+    ],
+    "7-players": [
+     "epic-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-d40201b3e8.webp",
+   "sha256": "fa2892281eb2d240f8e4cc111d4ae0205d56d49b87ee7a3987b21d885ed3bf92",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный великан",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "epic-folds-foe-1"
+    ],
+    "4-players": [
+     "epic-folds-foe-1"
+    ],
+    "5-players": [
+     "epic-folds-foe-1"
+    ],
+    "6-players": [
+     "epic-folds-foe-1"
+    ],
+    "7-players": [
+     "epic-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "7ab8de682a865ae135e23aea3e7b79d9821e9c0e5301c075eb11952efbd689b1",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 1. Бумажный великан",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "epic-folds-foe-2"
+    ],
+    "4-players": [
+     "epic-folds-foe-2"
+    ],
+    "5-players": [
+     "epic-folds-foe-2"
+    ],
+    "6-players": [
+     "epic-folds-foe-2"
+    ],
+    "7-players": [
+     "epic-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "7ab8de682a865ae135e23aea3e7b79d9821e9c0e5301c075eb11952efbd689b1",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 1. Бумажный великан",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "epic-folds-foe-2"
+    ],
+    "4-players": [
+     "epic-folds-foe-2"
+    ],
+    "5-players": [
+     "epic-folds-foe-2"
+    ],
+    "6-players": [
+     "epic-folds-foe-2"
+    ],
+    "7-players": [
+     "epic-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "9ed11d83336a3847ea4d9a35d41203ca5c9334e183bcec807202a5723139f404",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 2. Бумажный великан",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "epic-folds-foe-3"
+    ],
+    "5-players": [
+     "epic-folds-foe-3"
+    ],
+    "6-players": [
+     "epic-folds-foe-3"
+    ],
+    "7-players": [
+     "epic-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "9ed11d83336a3847ea4d9a35d41203ca5c9334e183bcec807202a5723139f404",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 2. Бумажный великан",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "epic-folds-foe-3"
+    ],
+    "5-players": [
+     "epic-folds-foe-3"
+    ],
+    "6-players": [
+     "epic-folds-foe-3"
+    ],
+    "7-players": [
+     "epic-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "590a3ccc4159b820c217baa3d6d5251c6fe12acdec3a14f827b277fe42e89420",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 3. Бумажный великан",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "epic-folds-foe-4"
+    ],
+    "7-players": [
+     "epic-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "590a3ccc4159b820c217baa3d6d5251c6fe12acdec3a14f827b277fe42e89420",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 3. Бумажный великан",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "epic-folds-foe-4"
+    ],
+    "7-players": [
+     "epic-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "4067e04090fe9a5747dfb321636a1a33170d610ac3c7f31be78cabce27fe6dcd",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 4. Бумажный великан",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "epic-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "4067e04090fe9a5747dfb321636a1a33170d610ac3c7f31be78cabce27fe6dcd",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 4. Бумажный великан",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "epic-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-28bbdf5a26.webp",
+   "sha256": "2d54dd9b324314f0b693c0d78a73ea1e583e2e994de42b82cf197e70477f3261",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Надутое сравнение",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "comic-folds-foe-1"
+    ],
+    "4-players": [
+     "comic-folds-foe-1"
+    ],
+    "5-players": [
+     "comic-folds-foe-1"
+    ],
+    "6-players": [
+     "comic-folds-foe-1"
+    ],
+    "7-players": [
+     "comic-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-28bbdf5a26.webp",
+   "sha256": "2d54dd9b324314f0b693c0d78a73ea1e583e2e994de42b82cf197e70477f3261",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Надутое сравнение",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "comic-folds-foe-1"
+    ],
+    "4-players": [
+     "comic-folds-foe-1"
+    ],
+    "5-players": [
+     "comic-folds-foe-1"
+    ],
+    "6-players": [
+     "comic-folds-foe-1"
+    ],
+    "7-players": [
+     "comic-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "e7752baa6a543ee83fc86bdf8f4335729a585febefcdaea14bee48081085f659",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 5. Надутое сравнение",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "comic-folds-foe-2"
+    ],
+    "4-players": [
+     "comic-folds-foe-2"
+    ],
+    "5-players": [
+     "comic-folds-foe-2"
+    ],
+    "6-players": [
+     "comic-folds-foe-2"
+    ],
+    "7-players": [
+     "comic-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "e7752baa6a543ee83fc86bdf8f4335729a585febefcdaea14bee48081085f659",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 5. Надутое сравнение",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "comic-folds-foe-2"
+    ],
+    "4-players": [
+     "comic-folds-foe-2"
+    ],
+    "5-players": [
+     "comic-folds-foe-2"
+    ],
+    "6-players": [
+     "comic-folds-foe-2"
+    ],
+    "7-players": [
+     "comic-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "2117e887fc7cc2c0d8ee5484f0ac197c52564e721c404e1663f7cc2740961e29",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 6. Надутое сравнение",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "comic-folds-foe-3"
+    ],
+    "5-players": [
+     "comic-folds-foe-3"
+    ],
+    "6-players": [
+     "comic-folds-foe-3"
+    ],
+    "7-players": [
+     "comic-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "2117e887fc7cc2c0d8ee5484f0ac197c52564e721c404e1663f7cc2740961e29",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 6. Надутое сравнение",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "comic-folds-foe-3"
+    ],
+    "5-players": [
+     "comic-folds-foe-3"
+    ],
+    "6-players": [
+     "comic-folds-foe-3"
+    ],
+    "7-players": [
+     "comic-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "0c0b0ccc89dac04ee8bef26953a0be8d4784c253fe47941c135bac46d5e04360",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 7. Надутое сравнение",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "comic-folds-foe-4"
+    ],
+    "7-players": [
+     "comic-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "0c0b0ccc89dac04ee8bef26953a0be8d4784c253fe47941c135bac46d5e04360",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 7. Надутое сравнение",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "comic-folds-foe-4"
+    ],
+    "7-players": [
+     "comic-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "bb66275bbd64b3df90d2848bd079837d6451945af187b8519483c91abbc55983",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 8. Надутое сравнение",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "comic-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "bb66275bbd64b3df90d2848bd079837d6451945af187b8519483c91abbc55983",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 8. Надутое сравнение",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "comic-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-562e7e04f1.webp",
+   "sha256": "b17c1ba6551ad457ae42d49dc67547ab7b81160759881d454fc502b345e4b6f3",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямая скобка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "final-folds-foe-1"
+    ],
+    "4-players": [
+     "final-folds-foe-1"
+    ],
+    "5-players": [
+     "final-folds-foe-1"
+    ],
+    "6-players": [
+     "final-folds-foe-1"
+    ],
+    "7-players": [
+     "final-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/table/foes-foe-562e7e04f1.webp",
+   "sha256": "b17c1ba6551ad457ae42d49dc67547ab7b81160759881d454fc502b345e4b6f3",
+   "originalSha256": "f6d3760541d9b57d1e2115966259fa3d0d1eed35ea9b29ad3d436ac9d3856e8f",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямая скобка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "final-folds-foe-1"
+    ],
+    "4-players": [
+     "final-folds-foe-1"
+    ],
+    "5-players": [
+     "final-folds-foe-1"
+    ],
+    "6-players": [
+     "final-folds-foe-1"
+    ],
+    "7-players": [
+     "final-folds-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "1f6cd92aa74dddc3572d26055400376e3db055bef95a08bc811a7eb61a9a74a3",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 9. Упрямая скобка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "final-folds-foe-2"
+    ],
+    "4-players": [
+     "final-folds-foe-2"
+    ],
+    "5-players": [
+     "final-folds-foe-2"
+    ],
+    "6-players": [
+     "final-folds-foe-2"
+    ],
+    "7-players": [
+     "final-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "1f6cd92aa74dddc3572d26055400376e3db055bef95a08bc811a7eb61a9a74a3",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 9. Упрямая скобка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "final-folds-foe-2"
+    ],
+    "4-players": [
+     "final-folds-foe-2"
+    ],
+    "5-players": [
+     "final-folds-foe-2"
+    ],
+    "6-players": [
+     "final-folds-foe-2"
+    ],
+    "7-players": [
+     "final-folds-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "baf9549b7a44b69fe3f7bfe30d76f1e88209b9cb1fa2902fced774c0fa73c8d5",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 10. Упрямая скобка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "final-folds-foe-3"
+    ],
+    "5-players": [
+     "final-folds-foe-3"
+    ],
+    "6-players": [
+     "final-folds-foe-3"
+    ],
+    "7-players": [
+     "final-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "baf9549b7a44b69fe3f7bfe30d76f1e88209b9cb1fa2902fced774c0fa73c8d5",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 10. Упрямая скобка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "final-folds-foe-3"
+    ],
+    "5-players": [
+     "final-folds-foe-3"
+    ],
+    "6-players": [
+     "final-folds-foe-3"
+    ],
+    "7-players": [
+     "final-folds-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "c3f29c69d009ba08e814747be63fb11dc7457cde8ac011bada17a006555dc408",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 11. Упрямая скобка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "final-folds-foe-4"
+    ],
+    "7-players": [
+     "final-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "c3f29c69d009ba08e814747be63fb11dc7457cde8ac011bada17a006555dc408",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 11. Упрямая скобка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "final-folds-foe-4"
+    ],
+    "7-players": [
+     "final-folds-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "0e86826a8a8a9a6e24d61a42f6a8f4b98bb720c06f7f92f8b36bd33b2fb55008",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 12. Упрямая скобка",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "final-folds-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/paper-sea/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "0e86826a8a8a9a6e24d61a42f6a8f4b98bb720c06f7f92f8b36bd33b2fb55008",
+   "originalSha256": "a3597431a3cc0325defa3710fdacee283900b9a43d8c649e158419824db7b844",
+   "generated": "2026-12-12",
+   "prompt": "Sheet paper-sea, cell 12. Упрямая скобка",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "final-folds-foe-5"
     ]
    }
   },

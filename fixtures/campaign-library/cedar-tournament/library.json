@@ -14,40 +14,41 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "dce33c2d3d18fc9b08a5f56af2f63b2255650d51c412110b572bcdc3a92ab945"
+   "digest": "7b624ee2af0e2024d60e704f0ccba63e5d5e954a79413e2a620a7807cf49553b"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "6927d6b8df0ce124535352cc08f890c416ad00dab6144aecbd162ff27b8c3709"
+   "digest": "c7f6f67a89bd23ddf6e85c9379e3032449e1067d6f78c1d969250a832bd811da"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "3193e0341410a234c12b02bb0ffd522c24da4121f003cf316528de7d55068469"
+   "digest": "a6781fcb2d6d2fdb54a2354146bb4f15a30651072e5652a98731f2f1863711f9"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "4c8bb05f92d38305e05a2b252603fd922540067324451554eb217f1314fa4925"
+   "digest": "7d7e9777c3dfd6d1f593d0c31cae7e8d9722cf0e0d52ae16c94f33766450eaaf"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "53b14996d3362e78fb4956d355183a7c94501a5ea0fcfde8a642daae7e78fc61"
+   "digest": "39e272f73ba504245576bba952d3dfa5419ed066e8b54c87e8dadd31c292d667"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "0d9caf9afc9edb18946e9799f08d1d9a07c825c1b0f5467545bfaceb2b51d8c8"
+  "sha256": "92269b486f8ce0f851a57c53bc2e8ee922da59b316b0dae41bc641dbcf7429fb",
+  "illustrations": "campaigns/mixed-ages-2026/cedar-tournament/assets/story-art/"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1022,258 +1023,6 @@
    "derivedFrom": null
   },
   {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-c96a39b454.webp",
-   "sha256": "327803726d5b38cc04b9bdd8118682b8d82f8025d43142c993916fdb94a5c44e",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Камня с мягким знаком",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2"
-    ],
-    "4-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3"
-    ],
-    "5-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3"
-    ],
-    "6-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3",
-     "stone-circle-foe-4"
-    ],
-    "7-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3",
-     "stone-circle-foe-4",
-     "stone-circle-foe-5"
-    ]
-   },
-   "file": "foe-c96a39b454.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-c96a39b454.webp",
-   "sha256": "327803726d5b38cc04b9bdd8118682b8d82f8025d43142c993916fdb94a5c44e",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Камня с мягким знаком",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2"
-    ],
-    "4-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3"
-    ],
-    "5-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3"
-    ],
-    "6-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3",
-     "stone-circle-foe-4"
-    ],
-    "7-players": [
-     "stone-circle-foe-1",
-     "stone-circle-foe-2",
-     "stone-circle-foe-3",
-     "stone-circle-foe-4",
-     "stone-circle-foe-5"
-    ]
-   },
-   "file": "foe-c96a39b454--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-c96a39b454.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-a4b4befcc8.webp",
-   "sha256": "069b2b9f6e44026b92821fb6751fc142ade187d0954b78ec1584acefa2a4e4a5",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Ленты с мягкой кистью",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2"
-    ],
-    "4-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3"
-    ],
-    "5-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3"
-    ],
-    "6-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3",
-     "ribbon-arc-foe-4"
-    ],
-    "7-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3",
-     "ribbon-arc-foe-4",
-     "ribbon-arc-foe-5"
-    ]
-   },
-   "file": "foe-a4b4befcc8.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-a4b4befcc8.webp",
-   "sha256": "069b2b9f6e44026b92821fb6751fc142ade187d0954b78ec1584acefa2a4e4a5",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Ленты с мягкой кистью",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2"
-    ],
-    "4-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3"
-    ],
-    "5-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3"
-    ],
-    "6-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3",
-     "ribbon-arc-foe-4"
-    ],
-    "7-players": [
-     "ribbon-arc-foe-1",
-     "ribbon-arc-foe-2",
-     "ribbon-arc-foe-3",
-     "ribbon-arc-foe-4",
-     "ribbon-arc-foe-5"
-    ]
-   },
-   "file": "foe-a4b4befcc8--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-a4b4befcc8.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-9e6764de02.webp",
-   "sha256": "da481a0366bbcb1d1c565594d08cd7120731b7d1d5f78884ecc73b38f482cf7f",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Чаши с мягкой лентой",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2"
-    ],
-    "4-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3"
-    ],
-    "5-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3"
-    ],
-    "6-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3",
-     "bowl-cross-foe-4"
-    ],
-    "7-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3",
-     "bowl-cross-foe-4",
-     "bowl-cross-foe-5"
-    ]
-   },
-   "file": "foe-9e6764de02.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-9e6764de02.webp",
-   "sha256": "da481a0366bbcb1d1c565594d08cd7120731b7d1d5f78884ecc73b38f482cf7f",
-   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ученик Чаши с мягкой лентой",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2"
-    ],
-    "4-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3"
-    ],
-    "5-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3"
-    ],
-    "6-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3",
-     "bowl-cross-foe-4"
-    ],
-    "7-players": [
-     "bowl-cross-foe-1",
-     "bowl-cross-foe-2",
-     "bowl-cross-foe-3",
-     "bowl-cross-foe-4",
-     "bowl-cross-foe-5"
-    ]
-   },
-   "file": "foe-9e6764de02--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "foe-9e6764de02.webp"
-  },
-  {
    "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/npcs-iva.webp",
    "sha256": "eb22fe3f829deea729b42699c89e82d6539581535fa6f10a0f6a06304dd4da0c",
    "originalSha256": "b9ce10b2e6abdaec719434385968515275e57c4b8bb64eb396b3c85ca856ab10",
@@ -1660,6 +1409,762 @@
     ],
     "7-players": [
      "bowl-court"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-c96a39b454.webp",
+   "sha256": "327803726d5b38cc04b9bdd8118682b8d82f8025d43142c993916fdb94a5c44e",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Камня с мягким знаком",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "stone-circle-foe-1"
+    ],
+    "4-players": [
+     "stone-circle-foe-1"
+    ],
+    "5-players": [
+     "stone-circle-foe-1"
+    ],
+    "6-players": [
+     "stone-circle-foe-1"
+    ],
+    "7-players": [
+     "stone-circle-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-c96a39b454.webp",
+   "sha256": "327803726d5b38cc04b9bdd8118682b8d82f8025d43142c993916fdb94a5c44e",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Камня с мягким знаком",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "stone-circle-foe-1"
+    ],
+    "4-players": [
+     "stone-circle-foe-1"
+    ],
+    "5-players": [
+     "stone-circle-foe-1"
+    ],
+    "6-players": [
+     "stone-circle-foe-1"
+    ],
+    "7-players": [
+     "stone-circle-foe-1"
+    ]
+   },
+   "file": "encounter-actor-1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-1.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2.webp",
+   "sha256": "c377221474022590f9353ec1a18501d69cfaf37caa034eb66bdaaa4bf5fc6041",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 1. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "stone-circle-foe-2"
+    ],
+    "4-players": [
+     "stone-circle-foe-2"
+    ],
+    "5-players": [
+     "stone-circle-foe-2"
+    ],
+    "6-players": [
+     "stone-circle-foe-2"
+    ],
+    "7-players": [
+     "stone-circle-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-02.webp",
+   "file": "encounter-actor-2--figure.webp",
+   "sha256": "c377221474022590f9353ec1a18501d69cfaf37caa034eb66bdaaa4bf5fc6041",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 1. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-2.webp",
+   "subjects": {
+    "3-players": [
+     "stone-circle-foe-2"
+    ],
+    "4-players": [
+     "stone-circle-foe-2"
+    ],
+    "5-players": [
+     "stone-circle-foe-2"
+    ],
+    "6-players": [
+     "stone-circle-foe-2"
+    ],
+    "7-players": [
+     "stone-circle-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3.webp",
+   "sha256": "2602dadc93b9a64397e5176a9285f9d9598b2d58204000b2bd9162a56fb0757d",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 2. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "stone-circle-foe-3"
+    ],
+    "5-players": [
+     "stone-circle-foe-3"
+    ],
+    "6-players": [
+     "stone-circle-foe-3"
+    ],
+    "7-players": [
+     "stone-circle-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-03.webp",
+   "file": "encounter-actor-3--figure.webp",
+   "sha256": "2602dadc93b9a64397e5176a9285f9d9598b2d58204000b2bd9162a56fb0757d",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 2. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-3.webp",
+   "subjects": {
+    "4-players": [
+     "stone-circle-foe-3"
+    ],
+    "5-players": [
+     "stone-circle-foe-3"
+    ],
+    "6-players": [
+     "stone-circle-foe-3"
+    ],
+    "7-players": [
+     "stone-circle-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4.webp",
+   "sha256": "6daf105d55fcc8cf22b8f97cadd88a1747e09dba6b918944479f3f9e3fec77a8",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 3. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "stone-circle-foe-4"
+    ],
+    "7-players": [
+     "stone-circle-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-04.webp",
+   "file": "encounter-actor-4--figure.webp",
+   "sha256": "6daf105d55fcc8cf22b8f97cadd88a1747e09dba6b918944479f3f9e3fec77a8",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 3. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-4.webp",
+   "subjects": {
+    "6-players": [
+     "stone-circle-foe-4"
+    ],
+    "7-players": [
+     "stone-circle-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5.webp",
+   "sha256": "3fb3edd8a17c8c7331fb52aea05f8e11b628f2bce2ae4ea222492b9c4d1f4faa",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 4. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "stone-circle-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-05.webp",
+   "file": "encounter-actor-5--figure.webp",
+   "sha256": "3fb3edd8a17c8c7331fb52aea05f8e11b628f2bce2ae4ea222492b9c4d1f4faa",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 4. Ученик Камня с мягким знаком",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-5.webp",
+   "subjects": {
+    "7-players": [
+     "stone-circle-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-a4b4befcc8.webp",
+   "sha256": "069b2b9f6e44026b92821fb6751fc142ade187d0954b78ec1584acefa2a4e4a5",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Ленты с мягкой кистью",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "4-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-a4b4befcc8.webp",
+   "sha256": "069b2b9f6e44026b92821fb6751fc142ade187d0954b78ec1584acefa2a4e4a5",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Ленты с мягкой кистью",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "4-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-1"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-1"
+    ]
+   },
+   "file": "encounter-actor-6--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-6.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7.webp",
+   "sha256": "cfe66c52067d0ed8bed23b35794035c40854a63c2bd7dbcc100cb112d26cbcde",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 5. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "4-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-07.webp",
+   "file": "encounter-actor-7--figure.webp",
+   "sha256": "cfe66c52067d0ed8bed23b35794035c40854a63c2bd7dbcc100cb112d26cbcde",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 5. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-7.webp",
+   "subjects": {
+    "3-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "4-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-2"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8.webp",
+   "sha256": "9c957b126e4314a2962e865130b2aed2b149f5c859657ab77c41d687b1619514",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 6. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-08.webp",
+   "file": "encounter-actor-8--figure.webp",
+   "sha256": "9c957b126e4314a2962e865130b2aed2b149f5c859657ab77c41d687b1619514",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 6. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-8.webp",
+   "subjects": {
+    "4-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "5-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "6-players": [
+     "ribbon-arc-foe-3"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9.webp",
+   "sha256": "c736e66566ba412f7c8ea95890e2947370aa14fe7ca858c18adcd64ef8683b79",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 7. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "ribbon-arc-foe-4"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-09.webp",
+   "file": "encounter-actor-9--figure.webp",
+   "sha256": "c736e66566ba412f7c8ea95890e2947370aa14fe7ca858c18adcd64ef8683b79",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 7. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-9.webp",
+   "subjects": {
+    "6-players": [
+     "ribbon-arc-foe-4"
+    ],
+    "7-players": [
+     "ribbon-arc-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10.webp",
+   "sha256": "5aa3f7ca6a0e9fa6e8f57ea13ea412607bec2ccc3a83ac19af76f1f6b825a4d6",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 8. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "ribbon-arc-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-10.webp",
+   "file": "encounter-actor-10--figure.webp",
+   "sha256": "5aa3f7ca6a0e9fa6e8f57ea13ea412607bec2ccc3a83ac19af76f1f6b825a4d6",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 8. Ученик Ленты с мягкой кистью",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-10.webp",
+   "subjects": {
+    "7-players": [
+     "ribbon-arc-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-9e6764de02.webp",
+   "sha256": "da481a0366bbcb1d1c565594d08cd7120731b7d1d5f78884ecc73b38f482cf7f",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Чаши с мягкой лентой",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "bowl-cross-foe-1"
+    ],
+    "4-players": [
+     "bowl-cross-foe-1"
+    ],
+    "5-players": [
+     "bowl-cross-foe-1"
+    ],
+    "6-players": [
+     "bowl-cross-foe-1"
+    ],
+    "7-players": [
+     "bowl-cross-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/table/foes-foe-9e6764de02.webp",
+   "sha256": "da481a0366bbcb1d1c565594d08cd7120731b7d1d5f78884ecc73b38f482cf7f",
+   "originalSha256": "79512f6d32281f1dfa90f8f85696cfdcc5070b0947da541114ca5cf984ca9ad5",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ученик Чаши с мягкой лентой",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "bowl-cross-foe-1"
+    ],
+    "4-players": [
+     "bowl-cross-foe-1"
+    ],
+    "5-players": [
+     "bowl-cross-foe-1"
+    ],
+    "6-players": [
+     "bowl-cross-foe-1"
+    ],
+    "7-players": [
+     "bowl-cross-foe-1"
+    ]
+   },
+   "file": "encounter-actor-11--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-11.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12.webp",
+   "sha256": "fb83e287cf1fc15c1278fc0580f3732b5c298fdaa5c8769cafa82ba920d4d297",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 9. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "3-players": [
+     "bowl-cross-foe-2"
+    ],
+    "4-players": [
+     "bowl-cross-foe-2"
+    ],
+    "5-players": [
+     "bowl-cross-foe-2"
+    ],
+    "6-players": [
+     "bowl-cross-foe-2"
+    ],
+    "7-players": [
+     "bowl-cross-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-12.webp",
+   "file": "encounter-actor-12--figure.webp",
+   "sha256": "fb83e287cf1fc15c1278fc0580f3732b5c298fdaa5c8769cafa82ba920d4d297",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 9. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-12.webp",
+   "subjects": {
+    "3-players": [
+     "bowl-cross-foe-2"
+    ],
+    "4-players": [
+     "bowl-cross-foe-2"
+    ],
+    "5-players": [
+     "bowl-cross-foe-2"
+    ],
+    "6-players": [
+     "bowl-cross-foe-2"
+    ],
+    "7-players": [
+     "bowl-cross-foe-2"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13.webp",
+   "sha256": "4a87121b21d656c6fb2c03396299218286c675ce2bc0368e5921f736c07d6eda",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 10. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "4-players": [
+     "bowl-cross-foe-3"
+    ],
+    "5-players": [
+     "bowl-cross-foe-3"
+    ],
+    "6-players": [
+     "bowl-cross-foe-3"
+    ],
+    "7-players": [
+     "bowl-cross-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-13.webp",
+   "file": "encounter-actor-13--figure.webp",
+   "sha256": "4a87121b21d656c6fb2c03396299218286c675ce2bc0368e5921f736c07d6eda",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 10. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-13.webp",
+   "subjects": {
+    "4-players": [
+     "bowl-cross-foe-3"
+    ],
+    "5-players": [
+     "bowl-cross-foe-3"
+    ],
+    "6-players": [
+     "bowl-cross-foe-3"
+    ],
+    "7-players": [
+     "bowl-cross-foe-3"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14.webp",
+   "sha256": "3d06aa8c52274f58f4d5a06544adbc122e371c24f076da9c63201982a5744ec8",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 11. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "6-players": [
+     "bowl-cross-foe-4"
+    ],
+    "7-players": [
+     "bowl-cross-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-14.webp",
+   "file": "encounter-actor-14--figure.webp",
+   "sha256": "3d06aa8c52274f58f4d5a06544adbc122e371c24f076da9c63201982a5744ec8",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 11. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-14.webp",
+   "subjects": {
+    "6-players": [
+     "bowl-cross-foe-4"
+    ],
+    "7-players": [
+     "bowl-cross-foe-4"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15.webp",
+   "sha256": "d69167df6b621520e2a9710f331eaa3351c024df26a2de6506fb30ebf9ad7468",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 12. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null,
+   "subjects": {
+    "7-players": [
+     "bowl-cross-foe-5"
+    ]
+   }
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/cedar-tournament/assets/encounter-art/actor-15.webp",
+   "file": "encounter-actor-15--figure.webp",
+   "sha256": "d69167df6b621520e2a9710f331eaa3351c024df26a2de6506fb30ebf9ad7468",
+   "originalSha256": "552bccd5aed20d871e7a39aa9e8757edfaeb6e652a1975de8696119e2bc7fa38",
+   "generated": "2026-12-12",
+   "prompt": "Sheet cedar-tournament, cell 12. Ученик Чаши с мягкой лентой",
+   "references": [],
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "encounter-actor-15.webp",
+   "subjects": {
+    "7-players": [
+     "bowl-cross-foe-5"
     ]
    }
   },

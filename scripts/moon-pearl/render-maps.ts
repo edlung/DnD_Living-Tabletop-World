@@ -1,6 +1,7 @@
-import { cast, DEFAULT_PARTY, world } from './data.ts';
-import { PEARL_ENCOUNTERS, crabKeys, encounters, foeEntities } from './encounters.ts';
-import { artFile, esc, img, link, p, page, save } from './render-common.ts';
+import { printableFigures } from '../campaign-shared/printable-figures.ts';
+import { DEFAULT_PARTY, world } from './data.ts';
+import { PEARL_ENCOUNTERS, encounters, foeEntities } from './encounters.ts';
+import { artFile, esc, link, p, page, save } from './render-common.ts';
 
 const coordinate = (position: { x: number; y: number }) =>
   `${String.fromCharCode(65 + position.x)}${position.y + 1}`;
@@ -98,19 +99,12 @@ export async function renderMaps() {
       `<header class="chapter-head"><span class="eyebrow">Только ведущему</span><h1>Пути под морем и смелые идеи</h1>${p('Три необязательные встречи: приёмка в Стеклянном Дворе, причал в девятый вечер и галерея Наутилуса во время торгов. Каждая идёт на своём поле, с противниками по числам справочника под городскими масками, и у каждой есть мирный выход. Сначала предложите его. Клетки точно совпадают с пакетом кампании; нарисованные декорации не создают скрытых препятствий. В Галерее Большой Волны боевой встречи нет: там наблюдают световой узор из сухой ниши.')}${link('tokens.html', 'Фигуры для печати', 'button')}</header>${battleCards}<section class="section"><h2>Городские связи</h2><img class="map" src="maps/city.svg" alt="Схема сухих путей Перламутра">${p(world.order)}<div class="reading stack">${world.routes.map(([from, to, travel]) => p(`${world.locations.find((l) => l.key === from)?.name} — ${world.locations.find((l) => l.key === to)?.name}: ${travel}`)).join('')}</div></section>`,
     ),
   );
-  const tokens = [
-    ...cast.heroes.map((h) => ({ art: h.art, name: h.name })),
-    ...cast.npcs.map((n) => ({ art: n.key, name: n.name })),
-    ...foeEntities(DEFAULT_PARTY).map((f) => ({
-      art: crabKeys.includes(f.key) ? 'fold-crab' : 'brass-pointer',
-      name: f.name,
-    })),
-  ];
+  const tokens = printableFigures('moon-pearl');
   await save(
     'tokens.html',
     page(
       'Фигуры для печати',
-      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Будущих персонажей показывайте после знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token">${img(token.art, token.name)}<figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
+      `<header class="chapter-head"><span class="eyebrow">Только ведущему · выдавайте постепенно</span><h1>Попутчики и знакомые</h1>${p('Печатайте при масштабе 100%. Круги диаметром 28 мм подходят для домашних подставок. Будущих персонажей показывайте после знакомства.')}</header><div class="token-grid">${tokens.map((token) => `<figure class="token"><img class="landscape" src="${esc(token.path)}" alt="${esc(token.name)}" loading="lazy" style="object-fit:contain"><figcaption>${esc(token.name)}</figcaption></figure>`).join('')}</div>`,
     ),
   );
 }

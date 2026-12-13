@@ -78,6 +78,8 @@ export default defineConfig(
       '**/node_modules/**',
       '**/dist/**',
       '**/build/**',
+      'apps/web/build-server/**',
+      'output/playtest-*/**',
       'docs/design/lighthouse-shelf/runtime/dice3d.min.js',
       '**/coverage/**',
       'playwright-report/**',
@@ -155,6 +157,7 @@ export default defineConfig(
     files: [
       'deploy/local/**/*.mjs',
       'scripts/offline-table/*.mjs',
+      'apps/web/build-server.mjs',
       'apps/web/vite.config.mjs',
       'docs/design/lighthouse-shelf/*.mjs',
       'scripts/campaign-library/*.mjs',

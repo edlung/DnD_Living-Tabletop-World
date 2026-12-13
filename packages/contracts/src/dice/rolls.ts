@@ -44,6 +44,8 @@ export interface RollGroup {
   readonly dice: readonly RolledDie[];
   readonly modifier: number;
   readonly total: number;
+  /** Reliable Talent on this throw, including a later Inspiration reroll of its recorded dice. */
+  readonly minimumD20?: 10;
   /** A natural 20 on an attack roll. */
   readonly critical?: true;
   /** Hit or miss, success or failure, where the viewer may know it. */
@@ -72,6 +74,7 @@ export type RollSubject =
   | { readonly kind: 'save'; readonly ability: Ability }
   | { readonly kind: 'death-save' }
   | { readonly kind: 'initiative' }
+  | { readonly kind: 'creation-ability'; readonly number: number }
   | { readonly kind: 'hit-die' }
   | { readonly kind: 'dice' }
   /**

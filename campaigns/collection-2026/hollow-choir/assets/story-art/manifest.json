@@ -1,0 +1,493 @@
+{
+  "title": "Хор Пустых Комнат",
+  "sheets": {
+    "story-hollow-choir-1": {
+      "originalSha256": "3d86dc66e65f336ac68635f08e755afb538328e75de3d04a9887205853fa91e5",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 6 EQUAL COLUMNS × 3 EQUAL ROWS = 18 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Хор Пустых Комнат. Дождливое княжество Эсталь: кареты, каменные усадьбы, бытовая магия, которую никто не считает чудом. Дом Тёплого Порога стоит над давно пересохшим рвом старой крепости, у дороги из Верхней… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Вестибюль с часами · Без двадцати двенадцать карета стоит у моста через ров: дождь заливает настил, по доскам бегут… | Дверь за спиной | Гости и свечи | Половина первого | Обмер | Первый удар\nRow 2, from left to right: Wide view. Большая гостиная · Час ночи. Какую дверь ни открой — даже ту, что вела в кухню, даже ту, что вела в сад, — за ней… | Все двери в гостиную | Ужин | Половина второго | Тёплые обои | Второй удар\nRow 3, from left to right: Wide view. Галерея дверей · Два часа. Галерея длиннее, чем была: дверей в ней больше, и стоят они не там, где их оставили.… | Знакомый голос | Трубы | Половина третьего | Имя | Третий удар\nCheck layout: 6 across, 3 down, all 18 panels the same size on a perfectly straight grid.",
+      "rows": 3,
+      "columns": 6
+    },
+    "chimes": {
+      "originalSha256": "8b97dc2b08e1bfb6d791a15cb53ed0cfdb6b69643cff1b086370f63ff84b8346",
+      "prompt": "Create one high-resolution LANDSCAPE illustrated storyboard, a perfectly aligned contact sheet 4 COLUMNS and 3 ROWS, exactly 12 small horizontal oil paintings of the same late 19th century candle-lit Gothic manor on a rainy night. All 12 rectangles exactly equal width and height, separated by narrow straight WHITE gutters, no outer border. Every cell is a different illustration for a different scene. NO writing, NO labels, no text, no typography, no speech bubbles, no numbers or symbols. No montages inside a cell. Warm amber candlelight against cold cyan rain, aged dark walnut, gilded frames, scarlet brocade and teal damask. Very detailed literary fantasy, romantic realism, rich oil pigments, hand-painted edges. Hands and distant figures in silhouette from behind only. No gore, no overt monsters. The passage of time in an uncanny house is suggested by small environmental changes.\nTOP ROW, four pictures from left to right: 1. The end of a dark wood gallery, a single tall door creaks open revealing a sliver of golden light. 2. Overhead view of a small gathering of anxious guests and a man with a rolled plan lit by a single bright tall candle in his hand. 3. A tarnished pocket watch on the edge of a deserted banquet table between a silver platter and crimson napkins. 4. Three guests seen from behind at a fireplace with a cluster of lit tapers in their hands, the large fireplace on the left.\nMIDDLE ROW four different pictures left to right: 5. A close damp grille at the foot of a haunted gallery, a silk ribbon on the floor. 6. Inside a massive antique clock, brass pendulum and worn brass gears mid-swing. 7. A trembling flame shines down from above into a floor hatch over descending oak steps. 8. Closeup of four short dripping white candles flickering in a draft, different lengths, ornate blue-green wallpaper and a tall mirror in dark bokeh.\nBOTTOM ROW, four pictures left to right: 9. Fogged glass of a conservatory with wet night flowers outside and the silhouette of a man reflected in the glass. 10. Through an archway a table is set for a fifth guest, an empty velvet chair in the foreground, distant night turning to blue. 11. The silhouette of a tall Grandfather clock against a staircase in the first pale light of dawn; dial turned away. 12. The last candle stub in an amber glass bowl by a frosted window, thin line of warm dawn on the horizon. All rows of FOUR only.",
+      "rows": 3,
+      "columns": 4
+    },
+    "story-hollow-choir-4": {
+      "originalSha256": "34b13201b39282d0ae78fa132dd26222dc39330ae4367674e5c2bafc0a9f0eb9",
+      "prompt": "Create a single print-ready illustrated story sheet for an original tabletop book. Wide landscape canvas, 3:2. EXACT rigid grid 6 EQUAL COLUMNS × 3 EQUAL ROWS = 18 independent rectangular landscape paintings, thin straight pure white gutters. Entire canvas edge to edge, no margins. Every cell is a different full-bleed scene. Never merge or stagger panels. Do not draw any letters or titles, labels, numbers or writing.\nWorld: Хор Пустых Комнат. Дождливое княжество Эсталь: кареты, каменные усадьбы, бытовая магия, которую никто не считает чудом. Дом Тёплого Порога стоит над давно пересохшим рвом старой крепости, у дороги из Верхней… Aesthetic: atmospheric literary fantasy, painterly, luminous. Premium illustrated fine-art storybook, richly textured opaque gouache, delicate ink shadows, strong evocative staging read at thumbnail size. Repeated architecture and coherent palette. Use the following Russian cues as pictorial inspiration only. Each | separates panels. For each row vary camera: establishing exterior, intimate objects, atmospheric medium shot, close gesture. Show characters only as distant back views, cropped gestures or silhouettes, no faces in focus. Let tools, hands and environment evoke choices. No spoilers, solutions, outcomes, personal details, no violence, nudity, gore, weapons or injury. All objects theatrical, safe and evocative. No legible text even on documents.\nRow 1, from left to right: Wide view. Склеп Урмов · Три часа. Посреди паркета галереи — квадратный люк, и каменные ступени уходят вниз, под дом. Снизу… | Люк | Ниши | Половина четвёртого | Голос хозяина | Четвёртый удар\nRow 2, from left to right: Wide view. Зимний сад · Четыре часа. Стекло Зимнего сада холодное и гладкое, как лёд на пруду. По ту сторону — ваши: видны… | Стена посреди стола | Стекло поёт | Половина пятого | Кулачок шести | Пятый удар\nRow 3, from left to right: Wide view. Вестибюль с часами · Пять. В доме осталось четыре комнаты — вестибюль, гостиная, кухня и галерея, — и все они смотрят на… | Тесный дом | У часов | Половина шестого | Бой шести | Шестая метка\nCheck layout: 6 across, 3 down, all 18 panels the same size on a perfectly straight grid.",
+      "rows": 3,
+      "columns": 6
+    }
+  },
+  "pages": [
+    {
+      "chapter": "hour-of-the-door",
+      "page": null,
+      "file": "01-00.webp",
+      "sha256": "508ca7a4e330c7ee9ccb319a8534d68d2f9e10f9d197d1240f6a4fd4174ae46f",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 253,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-door",
+      "page": "hour-of-the-door-scene-1",
+      "file": "01-01.webp",
+      "sha256": "5a0c47d86c574fd471fc734bb69990bba1a49fa87cfc1a82018a6e6a359a4bca",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 274,
+        "top": 7,
+        "width": 231,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-door",
+      "page": "hour-of-the-door-scene-2",
+      "file": "01-02.webp",
+      "sha256": "261b3629a76de93d891d48ea04c1c25889c1e3eec6ac470f0753e1d4860aae6b",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 519,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-door",
+      "page": "hour-of-the-door-scene-3",
+      "file": "01-03.webp",
+      "sha256": "03b31b6602dfeb3a98a3146ed960c1113249bd9c8c453c3ad8448d55bc5d590c",
+      "sheet": "chimes",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 348,
+        "height": 347
+      }
+    },
+    {
+      "chapter": "hour-of-the-door",
+      "page": "hour-of-the-door-scene-4",
+      "file": "01-04.webp",
+      "sha256": "70b1f644fbda0b15fc91abc2205a69d067f54816cc4c5bd5fde2e8191e4a3a47",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 1031,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-door",
+      "page": "hour-of-the-door-scene-5",
+      "file": "01-05.webp",
+      "sha256": "f6e2729f4d50581ff320778fa067223ecad867076571d4b9354bd329cb7ea7e6",
+      "sheet": "chimes",
+      "rect": {
+        "left": 369,
+        "top": 7,
+        "width": 348,
+        "height": 347
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": null,
+      "file": "02-00.webp",
+      "sha256": "5cfc4f7fb78d55af472a5d5ee64e56c255b597750daf7eabf45e5968fc9eab2f",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 7,
+        "top": 348,
+        "width": 253,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": "hour-of-the-supper-scene-1",
+      "file": "02-01.webp",
+      "sha256": "e0d1ee684308a3595e0dbc7847477485b715d3e69cc48da1fb6ffb75c3541c5f",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 274,
+        "top": 348,
+        "width": 231,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": "hour-of-the-supper-scene-2",
+      "file": "02-02.webp",
+      "sha256": "3b290e72fc41152555bd04e66ad2c1bf181d7286906285018dbb935c85ee27fa",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 519,
+        "top": 348,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": "hour-of-the-supper-scene-3",
+      "file": "02-03.webp",
+      "sha256": "568ce3bd008537e9cc45544b9d343ba0c6adeb0b784c57052ce52f40dd84ac51",
+      "sheet": "chimes",
+      "rect": {
+        "left": 731,
+        "top": 7,
+        "width": 348,
+        "height": 347
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": "hour-of-the-supper-scene-4",
+      "file": "02-04.webp",
+      "sha256": "38bcbc99276dc4e88a470e7e669656e5694fb921035cf757f9a405bc1e6a8116",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 1031,
+        "top": 348,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-supper",
+      "page": "hour-of-the-supper-scene-5",
+      "file": "02-05.webp",
+      "sha256": "3a509c763aab8ba6b3bde533d1229df710699c5d0680dfc8ed641040beb24bb3",
+      "sheet": "chimes",
+      "rect": {
+        "left": 1093,
+        "top": 7,
+        "width": 348,
+        "height": 347
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": null,
+      "file": "03-00.webp",
+      "sha256": "1c792e5f617bc76a7b9456272894abad865a7e3c3d030ad06139113bf6a87aa9",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 7,
+        "top": 689,
+        "width": 253,
+        "height": 328
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": "hour-of-voices-scene-1",
+      "file": "03-01.webp",
+      "sha256": "adcdd5bda4ae15cd196410a013a4942d5420375155be1b34a24a82c40cd423f4",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 274,
+        "top": 689,
+        "width": 231,
+        "height": 328
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": "hour-of-voices-scene-2",
+      "file": "03-02.webp",
+      "sha256": "6bb2611dd40169e4986dcbb6a15a94bbc50be35f55ab9d242b815d29b5919ff1",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 519,
+        "top": 689,
+        "width": 242,
+        "height": 328
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": "hour-of-voices-scene-3",
+      "file": "03-03.webp",
+      "sha256": "6cd26889f57c46ec58b2045e467ab4b5f692bf6064cb3f9fe8ede3271ecf2e6c",
+      "sheet": "chimes",
+      "rect": {
+        "left": 7,
+        "top": 368,
+        "width": 348,
+        "height": 348
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": "hour-of-voices-scene-4",
+      "file": "03-04.webp",
+      "sha256": "89dc39467be3d045704bfd6f9994d9d66f6196d3f123aab9ea680597bf370f4f",
+      "sheet": "story-hollow-choir-1",
+      "rect": {
+        "left": 1031,
+        "top": 689,
+        "width": 242,
+        "height": 328
+      }
+    },
+    {
+      "chapter": "hour-of-voices",
+      "page": "hour-of-voices-scene-5",
+      "file": "03-05.webp",
+      "sha256": "d4c0743c73747baf12f3e91649801b35cdc1dc53a5367553bb4ed9fd2a95b2dd",
+      "sheet": "chimes",
+      "rect": {
+        "left": 369,
+        "top": 368,
+        "width": 348,
+        "height": 348
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": null,
+      "file": "04-00.webp",
+      "sha256": "a33eacc59d7e0b20c5537f09ecab80463b54a06be3cea3dcac6b39e4c6d356a0",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 7,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": "hour-of-the-crypt-scene-1",
+      "file": "04-01.webp",
+      "sha256": "d3906fd36796847355b33bc313a3f65ca8be50bdfb1dc11183b429c3fcdbbbc8",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 263,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": "hour-of-the-crypt-scene-2",
+      "file": "04-02.webp",
+      "sha256": "c0d9d2293fa92614ea8dbd5e75ec661315e56ef8ee45ccb2d85e3d5aa5433638",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 519,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": "hour-of-the-crypt-scene-3",
+      "file": "04-03.webp",
+      "sha256": "85ffdd9f2659b0b5255cd9a83825aa0aa482ac68a01a0e1c8d49db5dc56fdec8",
+      "sheet": "chimes",
+      "rect": {
+        "left": 731,
+        "top": 368,
+        "width": 348,
+        "height": 348
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": "hour-of-the-crypt-scene-4",
+      "file": "04-04.webp",
+      "sha256": "38385aa439d75fcd6c719227d706e86069178af6a76a37dcd958b2c2ce2875a6",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 1031,
+        "top": 7,
+        "width": 242,
+        "height": 327
+      }
+    },
+    {
+      "chapter": "hour-of-the-crypt",
+      "page": "hour-of-the-crypt-scene-5",
+      "file": "04-05.webp",
+      "sha256": "f08389e0f3a9bb430feae600ddb3e5937129c0c3668d2df733ee6811296dc73f",
+      "sheet": "chimes",
+      "rect": {
+        "left": 1093,
+        "top": 368,
+        "width": 348,
+        "height": 348
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": null,
+      "file": "05-00.webp",
+      "sha256": "014db1fa00e21ff5b4d5bf1be274086317dd1ab5ff714fe26b3f8cdb846480a2",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 7,
+        "top": 348,
+        "width": 242,
+        "height": 326
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": "hour-of-the-split-scene-1",
+      "file": "05-01.webp",
+      "sha256": "4d71fbe40cd4d8834b954b82080c33d883828d680da26b7e935a49771df409ce",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 263,
+        "top": 348,
+        "width": 242,
+        "height": 326
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": "hour-of-the-split-scene-2",
+      "file": "05-02.webp",
+      "sha256": "0f40dfb246e861167fa41b272551da2a524927a32cda7d7ceb1f1e915273054c",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 519,
+        "top": 348,
+        "width": 242,
+        "height": 326
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": "hour-of-the-split-scene-3",
+      "file": "05-03.webp",
+      "sha256": "bd13dbda36976a61cc5c3bfdd820bd275282c3ab5e276c4c69a9f5171d21b325",
+      "sheet": "chimes",
+      "rect": {
+        "left": 7,
+        "top": 730,
+        "width": 348,
+        "height": 349
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": "hour-of-the-split-scene-4",
+      "file": "05-04.webp",
+      "sha256": "d2de7e395c5de3a91c8b93a297d7634d089efa399dea501890215701985c267b",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 1031,
+        "top": 348,
+        "width": 242,
+        "height": 326
+      }
+    },
+    {
+      "chapter": "hour-of-the-split",
+      "page": "hour-of-the-split-scene-5",
+      "file": "05-05.webp",
+      "sha256": "ce9e910b0a03e63ef9238f6cf6b6cd035a3dca737c8a121d7614e42eeeff0636",
+      "sheet": "chimes",
+      "rect": {
+        "left": 369,
+        "top": 730,
+        "width": 348,
+        "height": 349
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": null,
+      "file": "06-00.webp",
+      "sha256": "2eaccad804db66c687c688db48f5b197d93e22c51d97bd5bfeb40f1475ba4bd4",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 7,
+        "top": 688,
+        "width": 242,
+        "height": 329
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": "hour-of-six-scene-1",
+      "file": "06-01.webp",
+      "sha256": "f48e53173eb05b1f8cc6219080ef70b30149a8ce8d130a02381eac3a68920531",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 263,
+        "top": 688,
+        "width": 242,
+        "height": 329
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": "hour-of-six-scene-2",
+      "file": "06-02.webp",
+      "sha256": "7e8622add5ffae47b056bbfa10647d873abfdcd5e750f92dbe700c234278f074",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 519,
+        "top": 688,
+        "width": 242,
+        "height": 329
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": "hour-of-six-scene-3",
+      "file": "06-03.webp",
+      "sha256": "b719e5112b2154cde2826f4435fca4cf8c015c17f0a8a6e097ad64b0f72c6156",
+      "sheet": "chimes",
+      "rect": {
+        "left": 731,
+        "top": 730,
+        "width": 348,
+        "height": 349
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": "hour-of-six-scene-4",
+      "file": "06-04.webp",
+      "sha256": "960f2a3c17b91b94d35b28ec35f76d7ff46423552373c8626bc07866be44b412",
+      "sheet": "story-hollow-choir-4",
+      "rect": {
+        "left": 1031,
+        "top": 688,
+        "width": 242,
+        "height": 329
+      }
+    },
+    {
+      "chapter": "hour-of-six",
+      "page": "hour-of-six-scene-5",
+      "file": "06-05.webp",
+      "sha256": "58752a1e04783fd98aeec89b684ecc0f097c0e9a2f089314e76949b1dc28a811",
+      "sheet": "chimes",
+      "rect": {
+        "left": 1093,
+        "top": 730,
+        "width": 348,
+        "height": 349
+      }
+    }
+  ]
+}

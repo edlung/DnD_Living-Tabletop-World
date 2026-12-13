@@ -4,6 +4,7 @@ import { describe, expect, it } from 'vitest';
 
 import { loadCampaignLibrary } from '../campaigns/library.ts';
 import { createBookSource } from './book-source.ts';
+import { bookIllustration } from './book-illustration.ts';
 
 /**
  * Which book a published campaign has (docs/adr/0074-dm-book.md §3.1): the library's, found
@@ -59,17 +60,18 @@ describe('the book of a published campaign', () => {
     expect(found?.book.title).toBe('Маяк Между Ветрами');
     expect(found?.book.chapters).toHaveLength(12);
     const first = found?.book.chapters[0];
-    expect(found?.ids.entities[first?.place ?? '']).toBe(
-      revision.identities.entities[first?.place ?? ''],
-    );
-    for (const person of found?.book.people ?? [])
-      expect(found?.ids.entities[person.key]).toMatch(/^entity-\d+$/);
-    for (const clue of found?.book.clues ?? [])
-      expect(found?.ids.clues[clue.key]).toMatch(/^clue-/);
-    for (const key of found?.book.chapters.flatMap((c) => c.encounters) ?? [])
-      expect(found?.ids.encounters[key]).toMatch(/^encounter-/);
+    if (!found || !first) throw new Error('Expected the Lighthouse book');
+    const picture = await bookIllustration(found, first.key);
+    expect(picture).toMatch(/^data:image\/webp;base64,UklGR/);
+    expect(await bookIllustration(found, 'ravenford-site')).toBeNull();
+    expect(found.ids.entities[first.place]).toBe(revision.identities.entities[first.place]);
+    for (const person of found.book.people)
+      expect(found.ids.entities[person.key]).toMatch(/^entity-\d+$/);
+    for (const clue of found.book.clues) expect(found.ids.clues[clue.key]).toMatch(/^clue-/);
+    for (const key of found.book.chapters.flatMap((c) => c.encounters))
+      expect(found.ids.encounters[key]).toMatch(/^encounter-/);
     // Only what the book names: a hero's key is not handed out with it.
-    for (const hero of content.party) expect(found?.ids.entities[hero]).toBeUndefined();
+    for (const hero of content.party) expect(found.ids.entities[hero]).toBeUndefined();
   });
 
   it('finds the book of a package the library no longer ships as it is, by the campaign’s name', async () => {

@@ -1,7 +1,7 @@
 {
   "modelRequested": "gpt-6-astra",
   "effortRequested": "max",
-  "sourceSha256": "e00dc4e7956c95f58659a3681594223baffca9749fac2c7678a4b83f43a0ee6e",
+  "sourceSha256": "49c89d0e77c4b17a78e190d723a2cd09290dedef7a8df56c6d55c7648c2ff1b8",
   "content": {
     "sessions": 8,
     "scenes": 24,
@@ -27,7 +27,7 @@
   "variants": [
     {
       "size": 3,
-      "sha256": "9480ba6ef80edb0533188561395052de36a95c326b04f678e24fa8178b0c8a24",
+      "sha256": "31bac517d795b2ec5cf8c47f96501e344f8c1e785d550b45ed9dfa887825bce4",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -40,7 +40,7 @@
     },
     {
       "size": 4,
-      "sha256": "0cafbd23e179f4a31e0bc3ba5b52ae6fbb7b58ab2fd15a541cfec6a4073776dc",
+      "sha256": "668ac61b365c2240888333894d49586d950ec7ebfb72e5bdf84986392a1f0537",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -53,7 +53,7 @@
     },
     {
       "size": 5,
-      "sha256": "5eeb06354d79cf2fef65a36c794f16b0e872124f094366a1422e7b1040cd717d",
+      "sha256": "b8855d85ae893dc9e4442eb39d0eb19f5029d9cc060a4bc56e02c0d8122cf64c",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -66,7 +66,7 @@
     },
     {
       "size": 6,
-      "sha256": "8d3da728edbd13212812a4c22f8ddd360a99dd5c9bfc24816d64a13ee3bb97b1",
+      "sha256": "2b884af92a7d01afb31641ffdbcc73bdc6ba81bf17b01eabd4a144f44fd5b8f2",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -79,7 +79,7 @@
     },
     {
       "size": 7,
-      "sha256": "a1fe9ae25773c497909fe81c05a14238ac5b7230038f4fc8a5521eda2d29dc8e",
+      "sha256": "ae40a57f81663183193b15a4d274ea019f1011f3f8b205c9ef88866725a10bf4",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -92,7 +92,7 @@
     },
     {
       "size": 8,
-      "sha256": "caccca8dd6aff8ff416ac07c581f6e0a6cc734a7b3fd298a1f7f2214fa63b873",
+      "sha256": "dc8779c76df6c1872a7dffb3df7f8c6fc728b3d4a67310e86b15c736dbfa88c8",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],

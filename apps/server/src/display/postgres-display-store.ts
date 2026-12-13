@@ -216,6 +216,33 @@ export class PostgresDisplayStore implements DisplayStore {
     return rows[0]?.revision ?? 1;
   }
 
+  async switchCast(campaignId: string, revision: number, cast: unknown, now: string) {
+    const query =
+      revision === 0
+        ? `INSERT INTO ltw_display_casts (campaign_id, cast_view, updated_at, revision)
+         VALUES ($1, $2, $3, 1) ON CONFLICT (campaign_id) DO NOTHING`
+        : `UPDATE ltw_display_casts SET cast_view = $2, updated_at = $3, revision = revision + 1
+         WHERE campaign_id = $1 AND revision = $4`;
+    const values: (string | number)[] = [campaignId, JSON.stringify(cast), now];
+    if (revision !== 0) values.push(revision);
+    const { rowCount } = await this.#pool.query(query, values);
+    return rowCount === 1;
+  }
+
+  async updateCastFrame(
+    campaignId: string,
+    revision: number,
+    version: number,
+    value: unknown,
+  ): Promise<boolean> {
+    const { rowCount } = await this.#pool.query(
+      `UPDATE ltw_display_casts SET cast_view = $4::jsonb
+       WHERE campaign_id = $1 AND revision = $2 AND cast_view->>'version' = $3`,
+      [campaignId, revision, String(version), JSON.stringify(value)],
+    );
+    return rowCount === 1;
+  }
+
   async createTableLink(link: Omit<TableLinkRecord, 'closedAt'>): Promise<void> {
     await this.#pool.query(
       `INSERT INTO ltw_table_links (link_id, campaign_id, token_hash, code_hash, created_by, created_at, expires_at)

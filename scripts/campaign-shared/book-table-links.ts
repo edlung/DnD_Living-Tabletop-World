@@ -1,10 +1,12 @@
 import { existsSync, readFileSync } from 'node:fs';
+import { withBookIllustrations } from './book-illustrations.ts';
 
 const library = new URL('../../fixtures/campaign-library/', import.meta.url);
 
 /** Put the table's complete downloadable editions and art within reach of the ordinary GM book.
  * Player handouts and session pages keep their own navigation. */
 export function withBookTableLinks(root: URL, file: string, page: string): string {
+  page = withBookIllustrations(root, file, page);
   const showNavigation = ['guide.html', 'index.html', 'maps.html'].includes(file);
   if (!showNavigation && !/^session-\d+\.html$/.test(file)) return page;
   const slug = root.pathname.split('/').filter(Boolean).at(-1);
