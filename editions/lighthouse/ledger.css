@@ -1,0 +1,220 @@
+.ledger,
+.recovery,
+.queue-row,
+[data-order] {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font: 16px/1.43 var(--reader);
+}
+.ledger :where(h3, h4, p) {
+  margin: 0 0 9px;
+}
+.ledger h3 {
+  font: 700 26px/1.08 var(--display);
+}
+.ledger h4 {
+  font: 600 14px var(--sans);
+  color: var(--muted);
+  margin-top: 16px;
+}
+.ledger :where(label, small, summary),
+.recovery summary,
+[data-order] summary {
+  font: 600 14px/1.4 var(--sans);
+}
+.ledger summary,
+.recovery summary,
+[data-order] summary {
+  cursor: pointer;
+  padding: 11px 0;
+  color: #284a41;
+}
+.ledger details,
+.recovery,
+[data-order] details {
+  border-block: 1px solid #bda77e80;
+  margin-block: 10px;
+}
+.ledger form {
+  display: grid;
+  gap: 10px;
+  align-items: end;
+  margin-block: 14px;
+}
+.ledger label {
+  min-width: 0;
+  display: block;
+}
+.ledger :is(textarea, select, input:not([type='checkbox'])),
+.queue-row input,
+.shared-check select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 42px;
+  display: block;
+  font: 16px/1.36 var(--reader);
+  padding: 8px 10px;
+  background: #fffaf080;
+  border: 1px solid #a49773;
+  border-radius: 5px;
+  color: var(--ink);
+  margin-top: 5px;
+}
+.ledger textarea {
+  resize: vertical;
+  min-height: 86px;
+}
+.ledger-tools,
+.queue-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.ledger button,
+.recovery button,
+[data-order] button {
+  max-width: 100%;
+  min-height: 40px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.recovery button {
+  display: block;
+  text-align: left;
+}
+.recovery p,
+.ledger [role='status'] {
+  font: 14px/1.45 var(--sans);
+  color: var(--muted);
+}
+.ledger [type='checkbox'] {
+  width: 18px;
+  height: 18px;
+  vertical-align: middle;
+  accent-color: var(--night);
+}
+.kit-opener {
+  border: 1px solid #a2926e;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 45px;
+  width: 100%;
+  margin: 17px 0 8px;
+  padding: 10px 14px;
+  background: #f6ecd557;
+  color: #314e44;
+  font: 600 15px var(--sans);
+}
+.kit-opener svg:last-child {
+  margin-left: auto;
+}
+.stock,
+.queue-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 40px 3ch 40px 40px;
+  align-items: center;
+  gap: 6px;
+  padding-block: 6px;
+  border-bottom: 1px solid #bda77e66;
+}
+.stock button,
+.queue-row button {
+  border: 1px solid #a49773;
+  background: #fff9ed85;
+  border-radius: 5px;
+  font: 500 21px var(--sans);
+  color: #27453c;
+}
+.stock output {
+  text-align: center;
+  font: 600 15px var(--sans);
+}
+.ledger button:disabled,
+[data-order] button:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+.ledger button:hover:enabled:not(.solid),
+.queue-row button:hover:enabled,
+.kit-opener:hover {
+  background-color: #e5d6b8;
+  color: var(--ink);
+}
+.ledger form[data-new-item] {
+  grid-template-columns: 1fr 1fr;
+}
+[data-new-item] label:nth-child(2) {
+  grid-row: 2;
+  grid-column: 1/-1;
+}
+[data-new-item] button {
+  grid-column: 1/-1;
+}
+@media (max-width: 460px) {
+  .stock strong {
+    grid-column: 1/-1;
+  }
+  .stock {
+    grid-template-columns: 40px 4ch 40px 1fr;
+  }
+  .stock button:last-child {
+    justify-self: end;
+    width: 40px;
+  }
+  .ledger form[data-new-item] {
+    grid-template-columns: minmax(0, 1fr) 90px;
+  }
+}
+
+.rehearsal progress {
+  width: 100%;
+  height: 7px;
+  display: block;
+  margin: 10px 0 16px;
+  accent-color: #33544b;
+}
+.rehearsal > button:not(.paper-action) {
+  width: 100%;
+  margin: 5px 0;
+}
+.rehearsal button img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.rehearsal .lesson-tip {
+  padding: 10px 0;
+  border-top: 1px solid #bca983;
+  color: #55513d;
+  margin: 10px 0;
+  font: 14px/1.5 var(--sans);
+}
+.ledger [data-entry-log] {
+  max-height: 220px;
+  overflow: auto;
+}
+[data-diff] li {
+  padding: 4px 0;
+  white-space: pre-wrap;
+}
+[data-diff] ol {
+  padding-left: 20px;
+  max-height: 32dvh;
+  overflow: auto;
+}
+[data-profiles] input {
+  font: 16px var(--reader);
+}
+[data-ambience] label {
+  margin: 7px 0;
+}
+[data-ambience] input[type='range'] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}

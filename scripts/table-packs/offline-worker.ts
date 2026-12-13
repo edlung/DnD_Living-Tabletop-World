@@ -60,6 +60,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   // The relay's stream (ADR 0077) is live: never from a cache, never through this worker.
   if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/relay/')) return;
+  // Extras are separate documents. A failed download must never return the shelf's HTML.
+  const local = url.pathname.slice(new URL(self.registration.scope).pathname.length);
+  if (['lighthouse/', 'downloads/', 'illustrated/'].some((path) => local.startsWith(path))) return;
   event.respondWith(
     caches.match(request, { ignoreSearch: true, ignoreVary: true }).then(
       (hit) => hit || fetch(request).catch(() => (request.mode === 'navigate' ? caches.match('./') : Response.error())),

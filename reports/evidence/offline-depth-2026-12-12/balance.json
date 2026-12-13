@@ -1,0 +1,650 @@
+{
+  "summary": {
+    "scenes": 36,
+    "chapters": 12,
+    "tests": 22,
+    "failForward": 36,
+    "otherDcs": 2,
+    "min": 1800,
+    "max": 2320,
+    "minutes": 1505,
+    "dc": {
+      "10": 5,
+      "11": 6,
+      "12": 11
+    },
+    "best": {
+      "55": 2,
+      "60": 6,
+      "65": 3,
+      "70": 4,
+      "75": 4,
+      "80": 2,
+      "85": 1
+    },
+    "options": {
+      "0": 21,
+      "1": 8,
+      "2": 7
+    },
+    "coverage": {
+      "asya": 9,
+      "tess": 12,
+      "finn": 6
+    },
+    "coverageAlone": {
+      "asya": 4,
+      "tess": 11,
+      "finn": 2
+    }
+  },
+  "data": [
+    {
+      "chapter": 1,
+      "key": "festival",
+      "title": "Вечер, который забыл закончиться",
+      "minutes": 120,
+      "min": 150,
+      "max": 180,
+      "scenes": [
+        {
+          "title": "Ваш стол на празднике",
+          "minutes": 30,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Три одинаковых звона",
+          "minutes": 45,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Внимательность",
+              "dc": 10,
+              "percent": {
+                "finn": 70,
+                "tess": 60,
+                "asya": 70
+              },
+              "best": 70
+            },
+            {
+              "skill": "Анализ",
+              "dc": 10,
+              "percent": {
+                "finn": 55,
+                "tess": 85,
+                "asya": 55
+              },
+              "best": 85
+            }
+          ]
+        },
+        {
+          "title": "Пристань и маленький выбор",
+          "minutes": 45,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "key": "first-flight",
+      "title": "Дом, который выбрал дорогу",
+      "minutes": 120,
+      "min": 150,
+      "max": 180,
+      "scenes": [
+        {
+          "title": "Своя полка у окна",
+          "minutes": 30,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Заблудившийся ветер",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Выживание",
+              "dc": 11,
+              "percent": {
+                "finn": 65,
+                "tess": 55,
+                "asya": 65
+              },
+              "best": 65
+            },
+            {
+              "skill": "Анализ",
+              "dc": 11,
+              "percent": {
+                "finn": 50,
+                "tess": 80,
+                "asya": 50
+              },
+              "best": 80
+            }
+          ]
+        },
+        {
+          "title": "Письмо без адреса",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "key": "orchard",
+      "title": "Яблоко, которое не хотело становиться завтраком",
+      "minutes": 120,
+      "min": 150,
+      "max": 200,
+      "scenes": [
+        {
+          "title": "Пикник среди недозрелых яблок",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Природа",
+              "dc": 11,
+              "percent": {
+                "finn": 50,
+                "tess": 60,
+                "asya": 60
+              },
+              "best": 60
+            },
+            {
+              "skill": "Анализ",
+              "dc": 11,
+              "percent": {
+                "finn": 50,
+                "tess": 80,
+                "asya": 50
+              },
+              "best": 80
+            }
+          ]
+        },
+        {
+          "title": "Вода ищет новый путь",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Ловкость",
+              "dc": 12,
+              "percent": {
+                "finn": 50,
+                "tess": 60,
+                "asya": 50
+              },
+              "best": 60
+            },
+            {
+              "skill": "Сила",
+              "dc": 12,
+              "percent": {
+                "finn": 60,
+                "tess": 45,
+                "asya": 50
+              },
+              "best": 60
+            }
+          ]
+        },
+        {
+          "title": "Кому достанется первый плод",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "key": "library",
+      "title": "Книга с двумя правдивыми концами",
+      "minutes": 130,
+      "min": 150,
+      "max": 200,
+      "scenes": [
+        {
+          "title": "Поймать библиотечный прилив",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Ловкость",
+              "dc": 10,
+              "percent": {
+                "finn": 60,
+                "tess": 70,
+                "asya": 60
+              },
+              "best": 70
+            }
+          ]
+        },
+        {
+          "title": "Два рассказа об одном шторме",
+          "minutes": 55,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Анализ",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 75,
+                "asya": 45
+              },
+              "best": 75
+            }
+          ]
+        },
+        {
+          "title": "Право дописать поля",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "key": "market",
+      "title": "Цена хорошей истории",
+      "minutes": 125,
+      "min": 150,
+      "max": 180,
+      "scenes": [
+        {
+          "title": "Три кармана, три сделки",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Убеждение",
+              "dc": 11,
+              "percent": {
+                "finn": 50,
+                "tess": 55,
+                "asya": 70
+              },
+              "best": 70
+            }
+          ]
+        },
+        {
+          "title": "Отражение с опозданием",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Магия",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 55,
+                "asya": 45
+              },
+              "best": 55
+            }
+          ]
+        },
+        {
+          "title": "Кто открыл новый путь",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "key": "forge",
+      "title": "Мост, который собирают вместе",
+      "minutes": 140,
+      "min": 180,
+      "max": 210,
+      "scenes": [
+        {
+          "title": "Что именно сломалось",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Магия",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 55,
+                "asya": 45
+              },
+              "best": 55
+            },
+            {
+              "skill": "Анализ",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 75,
+                "asya": 45
+              },
+              "best": 75
+            }
+          ]
+        },
+        {
+          "title": "Сборка мостика",
+          "minutes": 55,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Сила",
+              "dc": 12,
+              "percent": {
+                "finn": 60,
+                "tess": 45,
+                "asya": 50
+              },
+              "best": 60
+            },
+            {
+              "skill": "Ловкость",
+              "dc": 12,
+              "percent": {
+                "finn": 50,
+                "tess": 60,
+                "asya": 50
+              },
+              "best": 60
+            }
+          ]
+        },
+        {
+          "title": "Упрямый автомат и три проекта",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "key": "observatory",
+      "title": "Почта для большой звезды",
+      "minutes": 125,
+      "min": 150,
+      "max": 190,
+      "scenes": [
+        {
+          "title": "Посадка на живой причал",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Внимательность",
+              "dc": 10,
+              "percent": {
+                "finn": 70,
+                "tess": 60,
+                "asya": 70
+              },
+              "best": 70
+            }
+          ]
+        },
+        {
+          "title": "Звезда сдвинулась",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Выживание",
+              "dc": 12,
+              "percent": {
+                "finn": 60,
+                "tess": 50,
+                "asya": 60
+              },
+              "best": 60
+            },
+            {
+              "skill": "Анализ",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 75,
+                "asya": 45
+              },
+              "best": 75
+            }
+          ]
+        },
+        {
+          "title": "Старый маршрут и новая песня",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "key": "bells",
+      "title": "Город, который говорил хором",
+      "minutes": 125,
+      "min": 150,
+      "max": 190,
+      "scenes": [
+        {
+          "title": "Четыре короткие просьбы",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Проницательность",
+              "dc": 11,
+              "percent": {
+                "finn": 55,
+                "tess": 55,
+                "asya": 75
+              },
+              "best": 75
+            }
+          ]
+        },
+        {
+          "title": "Мелодия с местом для каждого",
+          "minutes": 50,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Выступление",
+              "dc": 10,
+              "percent": {
+                "finn": 55,
+                "tess": 60,
+                "asya": 65
+              },
+              "best": 65
+            }
+          ]
+        },
+        {
+          "title": "Кто имеет право не петь",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "key": "council",
+      "title": "Свободное место за столом",
+      "minutes": 135,
+      "min": 150,
+      "max": 210,
+      "scenes": [
+        {
+          "title": "Что вернулось с вами",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Подпись Руны",
+          "minutes": 45,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Три стула для завтрашнего дня",
+          "minutes": 55,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "key": "winter",
+      "title": "Чай в неподвижной минуте",
+      "minutes": 125,
+      "min": 150,
+      "max": 190,
+      "scenes": [
+        {
+          "title": "Комната с незаконченной фразой",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Я хотел выиграть минуту",
+          "minutes": 55,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": [
+            {
+              "skill": "Убеждение",
+              "dc": 12,
+              "percent": {
+                "finn": 45,
+                "tess": 50,
+                "asya": 65
+              },
+              "best": 65
+            }
+          ]
+        },
+        {
+          "title": "Не источник питания",
+          "minutes": 35,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "key": "lighthouse",
+      "title": "Маяк Между Ветрами",
+      "minutes": 140,
+      "min": 180,
+      "max": 240,
+      "scenes": [
+        {
+          "title": "Сначала сделать безопасно",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [12, 10],
+          "tests": []
+        },
+        {
+          "title": "Хранитель старого рисунка",
+          "minutes": 45,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Записать не ответ, а способ слушать",
+          "minutes": 55,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "key": "homecoming",
+      "title": "Адрес, которого не было на карте",
+      "minutes": 100,
+      "min": 90,
+      "max": 150,
+      "scenes": [
+        {
+          "title": "Три открытки из будущего",
+          "minutes": 30,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Место для вашей мечты",
+          "minutes": 40,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        },
+        {
+          "title": "Дом — это куда можно вернуться",
+          "minutes": 30,
+          "failForward": true,
+          "otherDcs": [],
+          "tests": []
+        }
+      ]
+    }
+  ]
+}

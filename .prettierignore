@@ -1,3 +1,8 @@
+# Generated read-only HTML library and the prebuilt dice runtime. Keep the portable book data verbatim.
+editions/illustrated/
+editions/lighthouse/runtime/
+editions/lighthouse/data/*.js
+
 # Generated / dependency / build output
 node_modules/
 dist/

@@ -2,6 +2,13 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Website integration, 2026-12-13
+
+The owner requested the merge into main and deployment to the existing VPS.
+See `work-orders/LIGHTHOUSE_SITE_2026-12-13.md`. The site build is `pnpm run table:site`.
+It includes the published Lighthouse fixes from PR 242, the offline shelf and its current packs.
+The three-hero game and illustrated references live under `editions/` with separate state.
+
 ## Request — the rest of the list, 2026-12-10
 
 - Owner: «Давай сделаем все что еще осталось в работе»

@@ -210,3 +210,46 @@ body[data-screen='start'] {
 .shelf-keep[data-keeping='may-clear'] .keep-line {
   color: var(--cream);
 }
+
+.site-editions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 28px;
+  padding: 20px;
+  border: 1px solid rgb(232 205 160 / 28%);
+  border-radius: 8px;
+  background: linear-gradient(120deg, rgb(191 142 75 / 12%), rgb(0 0 0 / 18%));
+  color: #f0e1c4;
+}
+.site-editions h2 {
+  font:
+    600 clamp(1.45rem, 3vw, 1.9rem) / 1.1 'Cormorant Garamond',
+    Georgia,
+    serif;
+  margin: 0;
+}
+.site-editions p {
+  max-width: 62ch;
+  margin: 6px 0;
+  color: #d8ccb6;
+  line-height: 1.5;
+}
+.site-editions summary,
+.edition-library {
+  color: #e8c78f;
+  cursor: pointer;
+  padding: 10px 0;
+  line-height: 1.45;
+}
+.edition-library {
+  max-width: 36ch;
+  text-underline-offset: 3px;
+}
+@media (max-width: 860px) {
+  .site-editions {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    padding: 16px;
+  }
+}

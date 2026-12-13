@@ -1,3 +1,6 @@
+/** Only the hosted build includes the standalone editions. */
+declare const __LTW_SITE__: boolean;
+
 declare module '*.css';
 
 declare module '*.webp?url' {

@@ -17,6 +17,7 @@ task needs.
 | What the product is, what went, what stays | `docs/OFFLINE_TABLE_PLAN.md`, ADR `docs/adr/0076-offline-table.md` (accepted), the owner's words `reviews/OWNER_OFFLINE_TABLE_2026-11-29.json` |
 | Invariants | `ARCHITECTURE_INVARIANTS.md` (v1.0, the offline table) |
 | A stage's scope and report | `work-orders/OFFLINE_<stage>.md`, `reports/OFFLINE_<stage>_COMPLETION.md` (Stages 1210–1280; documents of this program are named `OFFLINE_` because another program used `STAGE_1200`/`STAGE_1210`) |
+| Web editions, separate saves, portable files and illustrated DM materials | `editions/AGENTS.md`, `apps/table/src/editions.ts`, `scripts/table-packs/editions.py`, `docs/OFFLINE_RELEASE.md` section 3 |
 | The demo the client grew from | `docs/design/offline-table/` at `194ca2ae` (removed in Stage 1270 with the online client it read from) |
 | The book's look per campaign | ADR 0075 §1, `docs/design/ravenford-art-bible.md`; the owner's rule: all art by the OpenAI image model |
 | Builds for devices and stores; the evening at a real table | `docs/OFFLINE_RELEASE.md`, `docs/OFFLINE_EVENING_RU.md`; the program's report `reports/OFFLINE_TABLE_PROGRAM.md` |

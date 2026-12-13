@@ -1,3 +1,4 @@
+import { editions } from './editions.ts';
 import { lengthLine } from './length.ts';
 import { dress } from './data.ts';
 import { h, icon, must, raw } from './html.ts';
@@ -89,6 +90,7 @@ export async function mountShelf(app: HTMLElement): Promise<() => void> {
       <li><span class="device-icon">${icon('dice')}</span><b>Кубики</b><span>Мастер бросает себе или на стол: 3D-кубики катятся по приглушённой картинке телевизора.</span></li>
       <li><span class="device-icon">${icon('people')}</span><b>Экран игрока</b><span>Карточка героя в стиле кампании и свои 3D-кубики.</span></li>
     </ol>
+    ${typeof __LTW_SITE__ !== 'undefined' && __LTW_SITE__ && !nativeApp() ? editions() : ''}
     <section class="shelf" aria-label="Книги"><p class="muted">Загружаем книги…</p></section>
     <section class="shelf-tools" aria-label="Книги и состояние на этом устройстве">
       <label class="cast is-wide file-button">${icon('book')}<span>Добавить книгу из файла</span><input type="file" accept=".ltwbook" data-add hidden /></label>

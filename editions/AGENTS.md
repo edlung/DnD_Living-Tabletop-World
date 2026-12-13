@@ -1,0 +1,26 @@
+# Static web editions
+
+The main client and its packs stay in `apps/table`. `pnpm run table:site` adds these optional
+documents to the web build only. Keep their links out of the native apps, starter pack and service
+worker's initial download. Keep saved games separate. Never import a standalone game as shelf state.
+
+## Lighthouse for three
+
+`lighthouse/` contains the files of the portable edition from `510463b6`. They open from disk,
+including the first run. The portable book and player guides are `offline.txt` and `player.txt`.
+`files.json` lists the shared player files and the additional DM-only files. No DM data, private
+art or session notes belong in the player download or on the TV. The ZIPs and user guide are in
+`docs/design/offline-table/`. Update the file lists with any source changes, then run
+`python3 scripts/table-packs/editions.py --pack` and `pnpm run test:editions`. Check the archive
+digests in the user guide. The book's generated data and illustrations came from the source
+edition at `510463b6`. The current shelf uses newer campaign packs and a different schema.
+
+## Illustrated DM references
+
+`illustrated/` is the static export reachable from `campaigns/interface/index.html` in `510463b6`,
+with its relative paths intact. Treat it as generated content. Regenerate as a whole from the
+matching source version. Do not copy a whole checkout into a site. The release check follows the
+links and rejects missing and extra files. These documents include story spoilers for the DM.
+
+Run `python3 scripts/table-packs/editions.py --check` to compare the ZIPs with the source and
+traverse the library. The hosted checks are in `tests/table-library/editions.spec.ts`.

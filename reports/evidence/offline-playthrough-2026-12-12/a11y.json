@@ -1,0 +1,194 @@
+[
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "health",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "ability",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "battle",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "move",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "invalid-total",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "result",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "islands",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "recap",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "health",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "ability",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "battle",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "move",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "invalid-total",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "result",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "islands",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "recap",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "health",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "ability",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "battle",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "move",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "invalid-total",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "result",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "islands",
+    "overflow": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1366,
+    "height": 820,
+    "step": "recap",
+    "overflow": false,
+    "violations": []
+  }
+]

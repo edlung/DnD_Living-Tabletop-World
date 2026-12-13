@@ -8,7 +8,7 @@ Android builds a release bundle (`app-release.aab`, unsigned).
 
 ```bash
 pnpm install --frozen-lockfile
-pnpm run table:library               # apps/table/dist with all 53 books (offline Stage 1330)
+pnpm run table:library               # apps/table/dist with the full pack library (offline Stage 1330)
 pnpm run table:packs                 # every library book as apps/table/packs-out/<id>.ltwbook
 ```
 
@@ -40,7 +40,12 @@ only (the journeys use it).
 
 ## 3. The web version (any static host)
 
-Upload the contents of `apps/table/dist/` (after `pnpm run table:library`) to any HTTPS static host
+Use `pnpm run table:site` for the website. It builds the full pack library, adds the three-hero
+Lighthouse edition and both ZIPs, and copies the illustrated DM references after worker generation.
+These extras are fetched on demand and have separate saves. `table:library` stays small enough for
+the native shells and omits the site links and extras.
+
+Upload the contents of `apps/table/dist/` to any HTTPS static host
 (a folder on the existing VPS behind Caddy, GitHub Pages, Netlify, Cloudflare Pages). After the
 first open it works with the network off (service worker) with the starter book; every other book
 is on the shelf and is kept for play without a network with its «Сохранить для игры без сети»

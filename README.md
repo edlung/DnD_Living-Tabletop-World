@@ -29,6 +29,8 @@ Other commands:
 | Command | What it does |
 |---|---|
 | `pnpm run table:packs` | builds every library book's pack into `apps/table/packs-out/` (`-- --books a,b` for some) |
+| `pnpm run table:site` | full web library, the [three-hero Lighthouse edition](docs/design/offline-table/README.md), ZIPs and illustrated DM references |
+| `pnpm run test:editions` | verifies the downloads and illustrated references and plays the portable game in Chromium and WebKit |
 | `pnpm run table:build` | the static client in `apps/table/dist/` (any static host; works offline after the first open) |
 | `pnpm run test` | unit tests |
 | `pnpm run test:table` | browser journeys in Chromium and WebKit on an iPad (build the packs and the client first) |

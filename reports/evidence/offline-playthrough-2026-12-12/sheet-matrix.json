@@ -1,0 +1,86 @@
+[
+  {
+    "engine": "chromium",
+    "width": 320,
+    "height": 480,
+    "hero": "tess",
+    "choices": 24
+  },
+  {
+    "engine": "chromium",
+    "width": 568,
+    "height": 320,
+    "hero": "asya",
+    "choices": 24
+  },
+  {
+    "engine": "chromium",
+    "width": 390,
+    "height": 844,
+    "hero": "finn",
+    "choices": 24
+  },
+  {
+    "engine": "chromium",
+    "width": 844,
+    "height": 390,
+    "hero": "tess",
+    "choices": 24
+  },
+  {
+    "engine": "chromium",
+    "width": 768,
+    "height": 1024,
+    "hero": "asya",
+    "choices": 24
+  },
+  {
+    "engine": "chromium",
+    "width": 1366,
+    "height": 820,
+    "hero": "finn",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "height": 480,
+    "hero": "tess",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 568,
+    "height": 320,
+    "hero": "asya",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 390,
+    "height": 844,
+    "hero": "finn",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 844,
+    "height": 390,
+    "hero": "tess",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 768,
+    "height": 1024,
+    "hero": "asya",
+    "choices": 24
+  },
+  {
+    "engine": "webkit",
+    "width": 1366,
+    "height": 820,
+    "hero": "finn",
+    "choices": 24
+  }
+]

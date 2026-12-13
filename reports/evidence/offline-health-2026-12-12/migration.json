@@ -1,0 +1,42 @@
+[
+  {
+    "name": "chromium",
+    "legacyBookVersion": 1,
+    "turnAfterImport": 1,
+    "oldBookDeclinedV2": true,
+    "oldDataPreserved": true,
+    "healthOnlyFightCount": 1,
+    "masterRoundTrip": true,
+    "npcHealth": {
+      "dock-keepers": {
+        "dock-keeper-a": 3,
+        "dock-keeper-b": 0
+      }
+    },
+    "sheetRoundTrip": true,
+    "sheetVersion": 1,
+    "hero": "finn",
+    "hp": 30,
+    "errors": []
+  },
+  {
+    "name": "webkit",
+    "legacyBookVersion": 1,
+    "turnAfterImport": 1,
+    "oldBookDeclinedV2": true,
+    "oldDataPreserved": true,
+    "healthOnlyFightCount": 1,
+    "masterRoundTrip": true,
+    "npcHealth": {
+      "dock-keepers": {
+        "dock-keeper-a": 3,
+        "dock-keeper-b": 0
+      }
+    },
+    "sheetRoundTrip": true,
+    "sheetVersion": 1,
+    "hero": "finn",
+    "hp": 30,
+    "errors": []
+  }
+]

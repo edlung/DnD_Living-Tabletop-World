@@ -19,6 +19,7 @@ const relay = process.env['LTW_RELAY_URL'] ?? 'http://127.0.0.1:4621';
 export default defineConfig({
   root: here,
   base: './',
+  define: { __LTW_SITE__: JSON.stringify(process.env['LTW_TABLE_SITE'] === '1') },
   plugins: [offlineWorker()],
   resolve: { conditions: ['@ltw/source'] },
   // The floor under the styles (offline Stage 1620, ADR 0100): what a player's old phone and a TV's

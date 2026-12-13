@@ -1,0 +1,62 @@
+[
+  {
+    "engine": "chromium",
+    "heroCorrections": [
+      {
+        "id": "asya",
+        "base": 24,
+        "damage": 1,
+        "after": 23,
+        "restored": 24
+      },
+      {
+        "id": "tess",
+        "base": 24,
+        "damage": 8,
+        "after": 16,
+        "restored": 24
+      },
+      {
+        "id": "finn",
+        "base": 31,
+        "damage": 36,
+        "after": 0,
+        "restored": 31
+      }
+    ],
+    "draftRetainedOnRotate": true,
+    "popupClosedBeforeConfirmation": true,
+    "unchangedAtCancel": 10,
+    "zeroActorKeptInOrder": true
+  },
+  {
+    "engine": "webkit",
+    "heroCorrections": [
+      {
+        "id": "asya",
+        "base": 24,
+        "damage": 1,
+        "after": 23,
+        "restored": 24
+      },
+      {
+        "id": "tess",
+        "base": 24,
+        "damage": 8,
+        "after": 16,
+        "restored": 24
+      },
+      {
+        "id": "finn",
+        "base": 31,
+        "damage": 36,
+        "after": 0,
+        "restored": 31
+      }
+    ],
+    "draftRetainedOnRotate": true,
+    "popupClosedBeforeConfirmation": true,
+    "unchangedAtCancel": 10,
+    "zeroActorKeptInOrder": true
+  }
+]

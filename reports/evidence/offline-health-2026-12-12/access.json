@@ -1,0 +1,290 @@
+[
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "dm-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "dm-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "dm-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "dm-heal",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "dm-restore",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "player-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "player-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 320,
+    "height": 480,
+    "step": "player-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "dm-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "dm-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "dm-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "dm-heal",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "dm-restore",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "player-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "player-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 568,
+    "height": 320,
+    "step": "player-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "dm-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "dm-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "dm-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "dm-heal",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "dm-restore",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "player-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "player-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "webkit",
+    "width": 390,
+    "height": 844,
+    "step": "player-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "dm-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "dm-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "dm-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "dm-heal",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "dm-restore",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "player-preview",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "player-undo",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  },
+  {
+    "name": "chromium",
+    "width": 1280,
+    "height": 850,
+    "step": "player-zero",
+    "overflow": false,
+    "overlap": false,
+    "violations": []
+  }
+]
