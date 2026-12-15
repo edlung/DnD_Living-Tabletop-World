@@ -1,0 +1,260 @@
+/*
+ * The heroes' paths in the DM's book (ADR 0114): the path's spread, what a scene and an evening
+ * offer, how the stories stand at an evening's end. The parts shared with the player's card are
+ * in `growth.css`.
+ */
+
+/* The head of the spread: who, how far, the way back to the sheet */
+.growth-head {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.growth-head .growth-face {
+  width: 72px;
+  height: 72px;
+  font-size: 2rem;
+}
+.growth-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  line-height: 1.1;
+}
+.growth-head p {
+  margin: 2px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.growth-head .cast {
+  align-self: start;
+}
+
+/* A path's name is set as a name here too, not as the page's small running heads. */
+.page-body .growth-page .growth-path h3 {
+  display: block;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ink);
+}
+.page-body .growth-page .growth-path h3::after {
+  content: none;
+}
+.page-body .growth-page .growth-rule {
+  margin: 14px 0 0;
+}
+
+/* The DM's own small scene: the book's speech to the DM alone */
+.growth-seed {
+  padding: 12px 16px;
+  border-left: 3px solid var(--accent-ink, var(--accent));
+  border-radius: 0 6px 6px 0;
+  background: rgb(255 255 255 / 24%);
+}
+.growth-seed h3 {
+  margin-top: 0;
+}
+.page-body .growth-seed p {
+  margin: 0;
+}
+.page-body .growth-seed p + p {
+  margin-top: 8px;
+  font-size: 0.88rem;
+}
+
+/* A line that opens a scene or a hero's path */
+.growth-wheres {
+  display: grid;
+  gap: 8px;
+}
+.growth-where {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 22%);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+}
+.growth-where.has-faces {
+  grid-template-columns: auto minmax(0, 1fr) 18px;
+}
+.growth-where:hover {
+  border-color: var(--accent-ink, var(--accent));
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.growth-where > span:not(.growth-faces) {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.growth-where small {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+.growth-where b {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.growth-where > span > span {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.growth-where .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--ink-soft);
+}
+.growth-where.is-past b,
+.growth-where.is-past > span > span {
+  color: var(--ink-soft);
+}
+
+/* A part that is empty until there is something to play */
+.growth-here:empty {
+  display: none;
+}
+.growth-faces {
+  display: flex;
+}
+.growth-faces .growth-face + .growth-face {
+  margin-left: -14px;
+}
+.growth-chance {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+}
+.growth-here > h3 + .growth-chance {
+  border-top: 0;
+  padding-top: 0;
+}
+.growth-chance h4 {
+  margin: 0 0 3px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+.growth-chance p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.42;
+}
+.growth-chance .growth-more {
+  margin: 2px 0 4px;
+}
+.growth-chance .growth-more p {
+  color: var(--ink-soft);
+}
+.growth-chance .paper-btn {
+  min-height: 40px;
+  margin-top: 6px;
+}
+
+/* A hero's story at an evening's end: the same folded line as a word with a companion */
+.growth-close {
+  border-top: 1px solid var(--rule);
+}
+.growth-close summary {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 5px 2px;
+  cursor: pointer;
+  list-style: none;
+}
+.growth-close summary::-webkit-details-marker {
+  display: none;
+}
+.growth-close summary .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--ink-soft);
+}
+.growth-close[open] summary .icon {
+  transform: rotate(90deg);
+}
+.growth-close .cast {
+  justify-self: start;
+}
+.growth-question {
+  font-style: italic;
+}
+
+/* On the hero's sheet */
+.growth-line {
+  margin: 2px 0 10px;
+}
+.growth-line > span {
+  flex: 1;
+}
+
+/* The slip */
+.growth-slip .slip-actions .is-hurt {
+  margin-right: 0;
+}
+.growth-slip .growth-cue {
+  margin: 0 0 10px;
+}
+.growth-slip .growth-spend {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.growth-slip .note-field > span {
+  display: block;
+  margin-bottom: 6px;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+.growth-slip .note-field textarea {
+  min-height: 108px;
+}
+.growth-say {
+  margin: 6px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--danger);
+}
+.growth-say:empty {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .growth-head {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+  .growth-head .growth-face {
+    width: 56px;
+    height: 56px;
+  }
+  .growth-head h2 {
+    font-size: 1.5rem;
+  }
+  .growth-head .cast {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}

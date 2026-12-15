@@ -65,6 +65,8 @@ export function leafKey(leaf: Leaf): string {
     case 'people':
     case 'heroes':
       return `${leaf.kind}:${String(leaf.index)}`;
+    case 'growth':
+      return `growth:${leaf.hero}`;
     case 'fight':
       return `fight:${leaf.encounter}`;
     default:
@@ -156,6 +158,15 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       text: hero.description,
       leaf: at((l) => l.kind === 'heroes' && l.index === i - (i % 2)),
     });
+    // The hero's two paths (ADR 0114), found by the path's name, the technique's or its words.
+    for (const path of campaign.growth?.heroes[hero.key]?.paths ?? [])
+      entries.push({
+        kind: 'hero',
+        title: `Путь «${path.title}»`,
+        where: hero.name,
+        text: join(path.deed, `Приём «${path.skill}».`, path.effect, path.gift, path.echo),
+        leaf: at((l) => l.kind === 'growth' && l.hero === hero.key),
+      });
   });
   for (const encounter of campaign.encounters)
     entries.push({
@@ -214,6 +225,8 @@ export function whereOf(campaign: Campaign, leaf: Leaf): string {
       return 'Люди';
     case 'heroes':
       return 'Герои';
+    case 'growth':
+      return `Путь героя · ${campaign.heroes.find((x) => x.key === leaf.hero)?.name ?? leaf.hero}`;
     case 'world':
       return 'Мир';
     case 'clues':

@@ -15,3 +15,12 @@ skills, weapons, armour class, hit points — is worked out from it, not from th
 numbers. `node scripts/hero-builds/cli.ts` names a build for a hero that has none; one written by
 hand is kept. `--class <id>` gives a new class (ADR 0105); `--called` and `--fill` give the Bard
 and the Druid where a hero's trade calls for them or the lot gave a class (ADR 0113).
+
+`assets/table-editions/growth.json` (ADR 0114) has the words of the heroes' paths: for each hero a
+beginning and two paths, for every two heroes a pact, keyed by the two keys in alphabetical order
+(`a+b`). The shape and the lengths are `scripts/table-packs/growth.ts`, the way they are written
+`docs/CAMPAIGN_TEXT_STANDARD.md` §10. After a change: `python3 -B
+scripts/campaign-text/growth.py <book>`, then `node scripts/table-packs/build.ts --books <book>`.
+A new hero needs two paths and a pact with every other hero of the book; a renamed scene takes its
+prompts along. The DM's fields (`beginning`, `threads`, `deedAt`, `skillAt`, `at`) are not for
+players.

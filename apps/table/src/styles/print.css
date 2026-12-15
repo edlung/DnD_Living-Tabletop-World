@@ -211,6 +211,7 @@ body[data-screen='print'] {
   height: 26mm;
   border-radius: 4px;
   object-fit: cover;
+  object-position: top;
 }
 .ps-title p {
   margin: 2px 0 0;

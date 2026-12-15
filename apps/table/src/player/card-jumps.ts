@@ -3,7 +3,7 @@ import { h, type Html } from '../html.ts';
 /**
  * The card's jumps (offline Stage 1560): a row under the card's header that stays in view and
  * takes the player to a part of the long card with one press — the attacks, the spells, the class
- * features, the checks, the belongings. A part the hero does not have (no spells, no features)
+ * features, the checks, the belongings, the hero's path. A part the hero does not have (no spells, no features)
  * shows no jump. The head's height is told to the styles (`--head-h`), so that a part lands under
  * the head and not behind it.
  */
@@ -13,6 +13,7 @@ const PARTS: readonly (readonly [string, string, string])[] = [
   ['features', 'Умения', '.panel.features'],
   ['checks', 'Проверки', '.panel.checks'],
   ['things', 'Вещи', '.panel.purse'],
+  ['path', 'Путь', '.panel.growth'],
 ];
 
 export function jumpsNav(): Html {

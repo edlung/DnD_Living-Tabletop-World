@@ -1,5 +1,10 @@
 import { expect, test } from '@playwright/test';
 
+import { importedBook, importedId } from './imported-book.ts';
+
+/** The room of an A4 page less 10 mm margins at 96 dpi: 277 mm are 1046.9 px. */
+const ROOM = 1046.9;
+
 /**
  * Offline Stage 1430 (ADR 0087): printing to paper — from the book's title page to the print page:
  * a sheet a hero with the subclass and the QR code, the DM's memo, the handouts by choice; the
@@ -15,9 +20,14 @@ test('the print page lays out the heroes’ sheets, the memo and the handouts', 
   await expect(sheets.first()).toContainText('Воин, 3 уровень · Чемпион');
   await expect(sheets.first().locator('svg.qr')).toBeVisible();
   await expect(page.locator('.dm-memo h2')).toHaveText('Памятка мастера');
+  // Beside each sheet the hero's path (ADR 0114).
+  await expect(page.locator('.path-sheet')).toHaveCount(4);
+  await expect(page.locator('.path-sheet').first()).toContainText('Пробный пролёт');
   await expect(page.locator('.print-count')).toHaveText(
-    'К печати: 4 листа героев, памятка мастера.',
+    'К печати: 4 листа героев, 4 пути героев, памятка мастера.',
   );
+  await page.getByRole('checkbox', { name: 'Пути героев' }).uncheck();
+  await expect(page.locator('.path-sheet')).toHaveCount(0);
 
   // One hero out, the handouts in; the choice is kept.
   await page.getByRole('checkbox', { name: 'Тэс Быстрый Стежок' }).uncheck();
@@ -46,18 +56,41 @@ test('the print page lays out the heroes’ sheets, the memo and the handouts', 
   await expect(page.locator('.print-count')).toHaveText('Ничего не выбрано.');
 });
 
-test('on paper the bar is gone and a hero’s sheet fits one A4 page', async ({ page }) => {
-  // A4 less 10 mm margins at 96 dpi: 718 × 1047 px.
+test('on paper the bar is gone and a hero’s sheet and path fit one A4 page each', async ({
+  page,
+}) => {
+  // A4 less 10 mm margins at 96 dpi: 718 × 1047 px of window, ROOM of page.
   await page.setViewportSize({ width: 718, height: 1047 });
   await page.goto('/#print-lighthouse');
   await page.emulateMedia({ media: 'print' });
   await expect(page.locator('.print-bar')).toBeHidden();
   await expect(page.locator('.hero-sheet')).toHaveCount(4);
   const heights = await page
-    .locator('.hero-sheet')
+    .locator('.hero-sheet, .path-sheet')
     .evaluateAll((sheets) => sheets.map((s) => s.getBoundingClientRect().height));
-  expect(heights.length).toBe(4);
-  for (const height of heights) expect(height).toBeLessThanOrEqual(1047);
+  expect(heights.length).toBe(8);
+  for (const height of heights) expect(height).toBeLessThanOrEqual(ROOM);
+});
+
+test('with six at the table the words to five companions still fit one A4 page', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 718, height: 1047 });
+  await page.goto('/');
+  await page.locator('input[data-add]').setInputFiles(await importedBook());
+  await expect(page.locator(`.shelf-book[data-book="${importedId}"]`)).toBeVisible();
+  await page.evaluate((key) => {
+    localStorage.setItem(key, '6');
+  }, `ltw-table:party:${importedId}`);
+  await page.goto(`/#print-${importedId}`);
+  await page.emulateMedia({ media: 'print' });
+  const words = page.locator('.path-sheet.is-words');
+  await expect(words).toHaveCount(6);
+  await expect(words.first().locator('.pp-word')).toHaveCount(5);
+  for (const height of await words.evaluateAll((sheets) =>
+    sheets.map((s) => s.getBoundingClientRect().height),
+  ))
+    expect(height).toBeLessThanOrEqual(ROOM);
 });
 
 test('at the 20th level a hero’s sheet still fits one A4 page', async ({ page }) => {
@@ -72,5 +105,5 @@ test('at the 20th level a hero’s sheet still fits one A4 page', async ({ page 
   const heights = await page
     .locator('.hero-sheet')
     .evaluateAll((sheets) => sheets.map((s) => s.getBoundingClientRect().height));
-  for (const height of heights) expect(height).toBeLessThanOrEqual(1047);
+  for (const height of heights) expect(height).toBeLessThanOrEqual(ROOM);
 });

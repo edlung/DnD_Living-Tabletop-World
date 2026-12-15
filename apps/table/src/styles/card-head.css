@@ -24,7 +24,8 @@
 .card-jumps button {
   flex: 1 0 auto;
   min-height: 40px;
-  padding: 0 8px;
+  /* Six words on one line: the room beside a word shrinks with the phone, down to 1px at 320. */
+  padding: 0 clamp(1px, 9vw - 29.5px, 8px);
   border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
   border-radius: 999px;
   background: rgb(255 255 255 / 5%);
@@ -38,6 +39,14 @@
 }
 .card-jumps button[hidden] {
   display: none;
+}
+@media (max-width: 359px) {
+  .card-jumps {
+    gap: 3px;
+  }
+  .card-jumps button {
+    font-size: 0.75rem;
+  }
 }
 .card-jumps button:hover,
 .card-jumps button:focus-visible {

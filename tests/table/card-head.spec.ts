@@ -37,9 +37,9 @@ test('the card’s first screen holds the hit points; the jumps stay and lead to
     'skills-panel',
   ]);
 
-  // Five jumps for a cleric, on one line, each a full target.
+  // Six jumps for a cleric with a path of her own, on one line, each a full target.
   const jumps = page.locator('.card-jumps button:visible');
-  await expect(jumps).toHaveText(['Атаки', 'Магия', 'Умения', 'Проверки', 'Вещи']);
+  await expect(jumps).toHaveText(['Атаки', 'Магия', 'Умения', 'Проверки', 'Вещи', 'Путь']);
   const row = await box('.card-jumps');
   for (const jump of await jumps.all()) {
     const at = await jump.boundingBox();
@@ -51,6 +51,7 @@ test('the card’s first screen holds the hit points; the jumps stay and lead to
   for (const [word, part] of [
     ['Проверки', '.panel.checks'],
     ['Вещи', '.panel.purse'],
+    ['Путь', '.panel.growth'],
     ['Атаки', '.panel.attacks'],
   ] as const) {
     await page.locator('.card-jumps button', { hasText: word }).click();
@@ -77,6 +78,7 @@ test('a hero without spells has no jump to them', async ({ page }) => {
     'Умения',
     'Проверки',
     'Вещи',
+    'Путь',
   ]);
   // The abilities and the saving throws roll as before, from their panel.
   await page.locator('.panel.checks .ability-save').first().click();

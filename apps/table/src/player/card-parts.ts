@@ -161,6 +161,7 @@ export function sheetMarkup(
   max: number,
   at: SheetState = { value: '', arg: '', note: null },
   gentle = false,
+  paths = false,
 ): Html {
   switch (kind) {
     case 'hp':
@@ -184,7 +185,7 @@ export function sheetMarkup(
     case 'pause':
       return shell('Попросить паузу', pauseSheet(at.note ?? ''));
     case 'help':
-      return shell('Как играть', helpSheet(gentle));
+      return shell('Как играть', helpSheet(gentle, paths));
     case 'leave':
       // The arrow in the head left the card at one touch (playtest 2026-12-09, finding 24).
       return shell(
