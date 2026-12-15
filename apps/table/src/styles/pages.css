@@ -202,6 +202,9 @@
   background: rgb(180 69 47 / 8%);
   font-size: 0.95em;
 }
+.cast-row + .fail {
+  margin-top: 12px;
+}
 
 /* The right page: the picture for the TV, then what the table needs. */
 .stack {

@@ -17,6 +17,7 @@ import { balanced, type HeroLike } from '../../apps/table/src/fight/balance.ts';
 import { withLevels } from './level-plan.ts';
 import { lighthouseChapter } from '../../apps/table/src/packs/lighthouse-choices.ts';
 import type { Chapter } from '../../apps/table/src/data.ts';
+import { readGrowth } from './growth.ts';
 import { firstPlace } from './places.ts';
 
 /**
@@ -50,6 +51,8 @@ const loadOr = async (path: string, fallback: J): Promise<J> => {
     return fallback;
   }
 };
+
+const keysOf = (list: readonly { readonly key: string }[]): string[] => list.map((x) => x.key);
 
 const MATERIALS = [
   'cover',
@@ -476,6 +479,12 @@ export async function buildBook(
       places,
       people,
       heroes,
+      growth: await readGrowth(
+        base,
+        id,
+        keysOf(heroes),
+        keysOf(leveled.flatMap((c: J) => c.pages as J[])),
+      ),
       items,
       encounters: defaultFights,
       parties,

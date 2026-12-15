@@ -47,7 +47,7 @@ export function cluesSpread(campaign: Campaign): SpreadView {
 }
 
 export function referenceSpread(campaign: Campaign, rules = false): SpreadView {
-  if (rules) return rulesSpread(campaign.noDeathSaves === true);
+  if (rules) return rulesSpread(campaign.noDeathSaves === true, Boolean(campaign.growth));
   const pocket = campaign.pocket ?? {};
   return {
     head: 'Справочник',

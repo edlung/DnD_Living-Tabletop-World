@@ -4,15 +4,18 @@ import { plural } from '../words.ts';
 import { chronicleEvenings, chroniclePage } from './chronicle.ts';
 import { dmMemo, handoutPages } from './dm-memo.ts';
 import { heroSheet } from './hero-sheet.ts';
+import { pathSheet } from './path-sheet.ts';
 
 /**
  * Printing to paper (offline Stage 1430, ADR 0087): `#print-<book>` lays the chosen pages out as
- * A4 sheets — the heroes' sheets at the table's level and party, the handouts, the DM's memo — with
+ * A4 sheets — the heroes' sheets at the table's level and party, their paths, the handouts, the DM's memo — with
  * a bar to choose them and «Печать» (the browser's own print, or «Сохранить как PDF»). The bar
  * never reaches the paper. The choice stays on the device.
  */
 interface Choice {
   readonly heroes: boolean;
+  /** A hero's path beside the hero's sheet (ADR 0114). */
+  readonly paths: boolean;
   readonly handouts: boolean;
   readonly memo: boolean;
   /** The table's evenings from the journal (offline Stage 1610). */
@@ -21,7 +24,18 @@ interface Choice {
   readonly skip: readonly string[];
 }
 
-const DEFAULT: Choice = { heroes: true, handouts: false, memo: true, chronicle: false, skip: [] };
+const PARTS = ['heroes', 'paths', 'memo', 'handouts', 'chronicle'] as const;
+type Part = (typeof PARTS)[number];
+const isPart = (part: string | undefined): part is Part => PARTS.some((one) => one === part);
+
+const DEFAULT: Choice = {
+  heroes: true,
+  paths: true,
+  handouts: false,
+  memo: true,
+  chronicle: false,
+  skip: [],
+};
 
 export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
   const key = `print:${campaign.id}`;
@@ -33,6 +47,7 @@ export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
       <h1>Печать <small>${campaign.title}</small></h1>
       <fieldset class="print-pick"><legend>Что напечатать</legend>
         <label><input type="checkbox" data-part="heroes" /><span>Листы героев</span></label>
+        ${campaign.growth ? h`<label><input type="checkbox" data-part="paths" /><span>Пути героев</span></label>` : ''}
         <label><input type="checkbox" data-part="memo" /><span>Памятка мастера</span></label>
         <label><input type="checkbox" data-part="handouts" ${campaign.handouts.length ? '' : 'disabled'} /><span>Раздатки (${campaign.handouts.length})</span></label>
         <label><input type="checkbox" data-part="chronicle" ${played ? '' : 'disabled'} /><span>Хроника (${played ? `встреч: ${String(played)}` : 'ещё не играли'})</span></label>
@@ -51,21 +66,26 @@ export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
   const go = must<HTMLButtonElement>(host, '.print-go');
   const paint = () => {
     for (const input of host.querySelectorAll<HTMLInputElement>('[data-part]')) {
-      const part = input.dataset['part'] as 'heroes' | 'memo' | 'handouts' | 'chronicle';
-      input.checked = choice[part] && !input.disabled;
+      const part = input.dataset['part'];
+      input.checked = isPart(part) && choice[part] && !input.disabled;
     }
     for (const input of host.querySelectorAll<HTMLInputElement>('[data-hero]')) {
       input.checked = !choice.skip.includes(input.dataset['hero'] ?? '');
-      input.disabled = !choice.heroes;
+      input.disabled = !choice.heroes && !(choice.paths && campaign.growth);
     }
-    const heroes = choice.heroes ? campaign.heroes.filter((x) => !choice.skip.includes(x.key)) : [];
+    const picked = campaign.heroes.filter((x) => !choice.skip.includes(x.key));
+    const heroes = choice.heroes ? picked : [];
+    const paths = choice.paths && campaign.growth ? picked : [];
     const handouts = choice.handouts ? campaign.handouts.length : 0;
     const chronicle = choice.chronicle && played > 0;
     pages.innerHTML =
-      h`${heroes.map((hero) => heroSheet(campaign, hero))}${choice.memo ? dmMemo(campaign) : ''}${choice.handouts ? handoutPages(campaign) : ''}${chronicle ? chroniclePage(campaign) : ''}`.text;
+      h`${picked.map((hero) => h`${choice.heroes ? heroSheet(campaign, hero) : ''}${paths.length ? pathSheet(campaign, hero) : ''}`)}${choice.memo ? dmMemo(campaign) : ''}${choice.handouts ? handoutPages(campaign) : ''}${chronicle ? chroniclePage(campaign) : ''}`.text;
     const parts = [
       heroes.length
         ? `${String(heroes.length)} ${plural(heroes.length, 'лист героя', 'листа героев', 'листов героев')}`
+        : '',
+      paths.length
+        ? `${String(paths.length)} ${plural(paths.length, 'путь героя', 'пути героев', 'путей героев')}`
         : '',
       choice.memo ? 'памятка мастера' : '',
       handouts ? `${String(handouts)} ${plural(handouts, 'раздатка', 'раздатки', 'раздаток')}` : '',
@@ -78,8 +98,7 @@ export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
     const input = event.target as HTMLInputElement;
     const part = input.dataset['part'];
     const hero = input.dataset['hero'];
-    if (part === 'heroes' || part === 'memo' || part === 'handouts' || part === 'chronicle')
-      choice = { ...choice, [part]: input.checked };
+    if (isPart(part)) choice = { ...choice, [part]: input.checked };
     if (hero)
       choice = {
         ...choice,

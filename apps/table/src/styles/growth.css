@@ -1,0 +1,356 @@
+/*
+ * A hero's path and the words given between heroes (ADR 0114): the same markup on the player's
+ * card (a paper panel) and in the DM's book (a page). What the table wrote down is in the hand
+ * the journal uses; the steps are a road with four stops.
+ */
+
+/* The road: four stops on one line */
+.growth-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 2px 0 14px;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--ink-soft);
+}
+.growth-steps li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 5px;
+}
+.growth-steps li + li::before {
+  position: absolute;
+  top: 13px;
+  right: calc(50% + 17px);
+  left: calc(-50% + 17px);
+  height: 0;
+  border-top: 2px dotted color-mix(in srgb, var(--ink) 35%, transparent);
+  content: '';
+}
+.growth-steps i {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1.5px solid color-mix(in srgb, var(--ink) 40%, transparent);
+  border-radius: 50%;
+  font-style: normal;
+  font-weight: 700;
+}
+.growth-steps .icon {
+  width: 16px;
+  height: 16px;
+}
+.growth-steps .is-done i {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper-c);
+}
+.growth-steps .is-done + li::before {
+  border-top: 2px solid var(--ink);
+}
+.growth-steps [aria-current] {
+  color: var(--ink);
+  font-weight: 700;
+}
+.growth-steps [aria-current] i {
+  border-color: var(--accent-ink, var(--ink));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+/* The two paths side by side where there is room */
+.growth-paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+.growth-path {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 14px 14px;
+  border-top: 3px double var(--accent-ink, var(--accent));
+  border-radius: 0 0 6px 6px;
+  background: rgb(255 255 255 / 24%);
+}
+.growth-path h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.15;
+}
+.growth-path p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.42;
+}
+.growth-path .eyebrow {
+  margin-bottom: -4px;
+  color: var(--accent-ink, var(--ink-soft));
+}
+/* The press stands at the foot of the card, level with its neighbour's. */
+.growth-path > .paper-btn {
+  margin-top: auto;
+}
+.growth-path > .paper-btn,
+.growth-presses .paper-btn,
+.growth-gift .paper-btn {
+  min-height: 44px;
+}
+.growth-lead,
+.growth-rule {
+  margin: 0 0 12px;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+.growth-rule {
+  margin: 14px 0 0;
+}
+.growth-echo {
+  color: var(--ink-soft);
+}
+.growth-echo b,
+.growth-move b,
+.growth-trial b {
+  color: var(--ink);
+}
+.growth-gift {
+  display: grid;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+
+/* What the table wrote */
+.growth-memo {
+  padding-left: 12px;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.growth-memo small {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.growth-memo p,
+.growth-quote {
+  font-family: var(--font-hand);
+  font-size: 0.98rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Folded parts: a line with a mark that turns */
+.growth-more summary,
+.growth-other summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.growth-more summary::before,
+.growth-other summary::before {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: 0 2px;
+  border-right: 2px solid currentcolor;
+  border-bottom: 2px solid currentcolor;
+  transform: rotate(-45deg);
+  content: '';
+}
+.growth-more[open] summary::before,
+.growth-other[open] summary::before {
+  transform: rotate(45deg);
+}
+.growth-more summary::-webkit-details-marker,
+.growth-other summary::-webkit-details-marker,
+.growth-pact summary::-webkit-details-marker {
+  display: none;
+}
+.growth-more > * + * {
+  margin-top: 6px;
+}
+.growth-other {
+  margin-top: 10px;
+}
+
+/* A word with a companion */
+.growth-pact {
+  border-top: 1px solid var(--rule);
+}
+.growth-pact summary {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 6px 2px;
+  cursor: pointer;
+  list-style: none;
+}
+.growth-pact summary .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--ink-soft);
+}
+.growth-pact[open] summary .icon {
+  transform: rotate(90deg);
+}
+.growth-with {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  line-height: 1.25;
+}
+.growth-with b {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+.growth-with small {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.growth-pact[data-stage='move'] .growth-with small {
+  font-weight: 700;
+  color: var(--accent-ink, var(--ink));
+}
+.growth-pact-body {
+  display: grid;
+  gap: 10px;
+  padding: 2px 2px 14px;
+}
+.growth-pact-body p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.42;
+}
+.growth-presses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.growth-presses:empty {
+  display: none;
+}
+.growth-face {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+  object-fit: cover;
+  object-position: 50% 12%;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-style: normal;
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--ink) 35%, transparent);
+}
+.growth-who p {
+  margin: 12px 0 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+.growth-who > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 8px;
+}
+.growth-who button {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 5px;
+  min-height: 44px;
+  padding: 6px 2px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.growth-who button:hover {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+/* A step back: quiet, the last thing on the panel */
+.growth-back {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 7px;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentcolor 40%, transparent);
+  text-underline-offset: 3px;
+}
+.growth-back:hover {
+  color: var(--ink);
+}
+.growth-back .icon {
+  width: 16px;
+  height: 16px;
+}
+.growth-news:empty {
+  display: none;
+}
+.growth-news {
+  margin: 0 0 10px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* The paper sheet on the card */
+.growth-cue {
+  line-height: 1.45;
+}
+.player-sheet .growth-spend {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+  font-weight: 600;
+}
+.growth-sheet .sheet-actions {
+  margin-top: 14px;
+}
+.growth-sheet .sheet-actions .paper-btn {
+  min-height: 46px;
+}
+.growth-sheet .sheet-warn:empty {
+  display: none;
+}
+.growth-quote {
+  margin: 10px 0;
+  padding-left: 12px;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 60%, transparent);
+}

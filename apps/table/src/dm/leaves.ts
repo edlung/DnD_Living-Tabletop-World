@@ -15,6 +15,8 @@ export type Leaf =
   | { readonly kind: 'world' }
   | { readonly kind: 'people'; readonly index: number }
   | { readonly kind: 'heroes'; readonly index: number }
+  /** A hero's path (ADR 0114), one spread for each hero at the table. */
+  | { readonly kind: 'growth'; readonly hero: string }
   | { readonly kind: 'fight'; readonly encounter: string }
   | { readonly kind: 'clues' }
   /** The reference: its own spread, then «Как вести игру» (`rules`, offline Stage 1480). */
@@ -43,6 +45,8 @@ export function leavesOf(campaign: Campaign): Leaf[] {
     leaves.push({ kind: 'people', index });
   for (let index = 0; index < campaign.heroes.length; index += 2)
     leaves.push({ kind: 'heroes', index });
+  for (const hero of campaign.heroes)
+    if (campaign.growth?.heroes[hero.key]) leaves.push({ kind: 'growth', hero: hero.key });
   for (const encounter of campaign.encounters)
     leaves.push({ kind: 'fight', encounter: encounter.key });
   leaves.push({ kind: 'clues' }, { kind: 'reference' }, { kind: 'reference', rules: true });
@@ -72,7 +76,12 @@ export const BOOKMARKS: readonly Bookmark[] = [
   },
   { id: 'world', label: 'Мир', material: 'part-world', test: (l) => l.kind === 'world' },
   { id: 'people', label: 'Люди', material: 'part-hero', test: (l) => l.kind === 'people' },
-  { id: 'heroes', label: 'Герои', material: 'part-heroes', test: (l) => l.kind === 'heroes' },
+  {
+    id: 'heroes',
+    label: 'Герои',
+    material: 'part-heroes',
+    test: (l) => l.kind === 'heroes' || l.kind === 'growth',
+  },
   { id: 'fights', label: 'Бои', material: 'part-scene', test: (l) => l.kind === 'fight' },
   { id: 'clues', label: 'Улики', material: 'part-journal', test: (l) => l.kind === 'clues' },
   {

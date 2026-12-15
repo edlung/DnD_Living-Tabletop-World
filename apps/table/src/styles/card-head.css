@@ -13,18 +13,21 @@
 }
 .card-jumps {
   display: flex;
+  /* Words wider than the line wrap, and `card-jumps.ts` then sets them in even rows. */
+  flex-wrap: wrap;
   gap: 4px;
   padding: 0 0 10px;
-  overflow-x: auto;
-  scrollbar-width: none;
 }
-.card-jumps::-webkit-scrollbar {
-  display: none;
+.card-jumps.is-rows {
+  display: grid;
+  grid-template-columns: repeat(var(--jump-columns, 3), minmax(0, 1fr));
 }
 .card-jumps button {
   flex: 1 0 auto;
   min-height: 40px;
-  padding: 0 8px;
+  /* The jumps share the line's free room out among them, so this is only the least room beside a
+     word: kept small, it leaves six words one line in a wider font too. */
+  padding: 0 2px;
   border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
   border-radius: 999px;
   background: rgb(255 255 255 / 5%);
@@ -38,6 +41,15 @@
 }
 .card-jumps button[hidden] {
   display: none;
+}
+@media (max-width: 359px) {
+  .card-jumps {
+    gap: 3px;
+  }
+  .card-jumps button {
+    padding: 0 1px;
+    font-size: 0.75rem;
+  }
 }
 .card-jumps button:hover,
 .card-jumps button:focus-visible {
