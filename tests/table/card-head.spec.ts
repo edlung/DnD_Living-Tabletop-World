@@ -37,13 +37,17 @@ test('the card’s first screen holds the hit points; the jumps stay and lead to
     'skills-panel',
   ]);
 
-  // Six jumps for a cleric with a path of her own, on one line, each a full target.
+  // Six jumps for a cleric with a path of her own, on one line, each a full target. The line holds
+  // them in the wider system font of a Linux runner too.
   const jumps = page.locator('.card-jumps button:visible');
   await expect(jumps).toHaveText(['Атаки', 'Магия', 'Умения', 'Проверки', 'Вещи', 'Путь']);
+  await expect(page.locator('.card-jumps')).not.toHaveClass(/is-rows/);
   const row = await box('.card-jumps');
+  const line = (await box('.card-jumps button')).y;
   for (const jump of await jumps.all()) {
     const at = await jump.boundingBox();
     expect(at?.height).toBeGreaterThanOrEqual(40);
+    expect(at?.y).toBeCloseTo(line, 0);
     expect((at?.x ?? 0) + (at?.width ?? 0)).toBeLessThanOrEqual(row.x + row.width + 1);
   }
 
@@ -69,6 +73,53 @@ test('the card’s first screen holds the hit points; the jumps stay and lead to
       .toBe(true);
     expect((await box('.player-head')).y).toBeLessThanOrEqual(1);
   }
+});
+
+test('words wider than the line put the jumps in two rows of three, none past the edge', async ({
+  page,
+}) => {
+  // Wider letters stand for a wider system font or larger text: an Android maker's font, a setting.
+  await page.addInitScript(() => {
+    addEventListener('DOMContentLoaded', () => {
+      const wide = document.createElement('style');
+      wide.textContent = '.card-jumps button { letter-spacing: 0.2em; }';
+      document.head.append(wide);
+    });
+  });
+  await page.goto('/#player-lighthouse-asya');
+  const jumps = page.locator('.card-jumps button:visible');
+  await expect(jumps).toHaveCount(6);
+  await expect(page.locator('.card-jumps')).toHaveClass(/is-rows/);
+  const row = await page.locator('.card-jumps').boundingBox();
+  if (!row) throw new Error('no jumps');
+  const boxes = await jumps.evaluateAll((buttons: Element[]) =>
+    buttons.map((button) => {
+      const at = button.getBoundingClientRect();
+      return { y: Math.round(at.y), left: at.left, right: at.right, height: at.height };
+    }),
+  );
+  const tops = [...new Set(boxes.map((at) => at.y))];
+  expect(tops.map((y) => boxes.filter((at) => at.y === y).length)).toEqual([3, 3]);
+  for (const at of boxes) {
+    expect(at.height).toBeGreaterThanOrEqual(40);
+    expect(at.left).toBeGreaterThanOrEqual(row.x - 1);
+    expect(at.right).toBeLessThanOrEqual(row.x + row.width + 1);
+  }
+
+  // The taller head still lets a jump bring its part right under it.
+  await page.locator('.card-jumps button', { hasText: 'Путь' }).click();
+  await expect
+    .poll(
+      async () => {
+        const head = await page.locator('.player-head').boundingBox();
+        const part = await page.locator('.panel.growth').first().boundingBox();
+        if (!head || !part) return false;
+        const offset = part.y - (head.y + head.height);
+        return offset >= -1 && offset < 24;
+      },
+      { timeout: 10_000 },
+    )
+    .toBe(true);
 });
 
 test('a hero without spells has no jump to them', async ({ page }) => {
