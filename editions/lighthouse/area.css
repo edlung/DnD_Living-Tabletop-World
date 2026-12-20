@@ -1,0 +1,194 @@
+/* The same numbered board, with a full-size alternative to tapping a square. */
+dialog.act-menu.area-edit {
+  width: min(790px, 96vw);
+}
+.act-menu.area-edit
+  section
+  > :is([data-act-spells], [data-act-grip], [data-act-tactics], [data-act-rows], .act-help) {
+  display: none;
+}
+.act-menu [data-act-area] {
+  margin-block: 8px;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+.act-menu [data-area-open] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 4px;
+  text-align: left;
+  color: #fff7df;
+  background: #1e435c;
+}
+.act-menu [data-area-open] span {
+  color: #f8da9b;
+  font-size: 14px;
+}
+.area-columns,
+.area-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+}
+.area-bar,
+.area-verdict {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 8px;
+}
+.area-bar {
+  font: 700 20px var(--display);
+  margin-bottom: 8px;
+  border-top: 1px solid #cdb98d;
+  padding-top: 8px;
+}
+.act-menu :is([data-area-back], [data-area-cancel], [data-area-reset]) {
+  background: #fffaf0;
+  color: #203d51;
+  border-color: #998462;
+}
+.area-pair {
+  gap: 8px;
+  margin-block: 4px;
+  align-items: end;
+}
+.area-location {
+  align-items: center;
+}
+.act-menu [data-area-grid] {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  background: #192f43;
+  gap: 1px;
+  padding: 2px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.act-menu [data-area-grid] button {
+  display: grid;
+  place-content: center;
+  padding: 0;
+  border: none;
+  min-height: 24px;
+  min-width: 0;
+  aspect-ratio: 1;
+  width: 100%;
+  color: #f3f6f9;
+  border-radius: 2px;
+  background: #435c70;
+  font: 700 clamp(13px, 4vw, 17px)/1 var(--sans);
+  touch-action: manipulation;
+}
+.act-menu [data-area-grid] .area-hit {
+  background: #ffda89;
+  color: #4e300f;
+}
+.act-menu [data-area-grid] :is(.area-party, .area-foe) {
+  color: #fff;
+  border-radius: 50%;
+  background: #126b61;
+  box-shadow: inset 0 0 0 1px #f7f1cc;
+}
+.act-menu [data-area-grid] .area-foe {
+  background: #943b2a;
+}
+.act-menu [data-area-grid] :is(.area-party, .area-foe).area-hit {
+  box-shadow: inset 0 0 0 3px #ffda89;
+}
+.act-menu [data-area-grid] [aria-pressed='true'] {
+  box-shadow: inset 0 0 0 2px #132d43;
+  outline: 3px solid #fff;
+  outline-offset: -4px;
+  border-radius: 2px;
+  text-decoration: underline;
+}
+.act-menu :is([data-area-summary], [data-area-preview], [data-area-targets], [data-area-wait]) {
+  padding: 9px;
+  border-radius: 6px;
+  background: #f6e9cc;
+  margin-block: 6px;
+}
+.act-menu :is([data-area-summary], [data-area-targets]) {
+  background: #e4f0e7;
+  color: #0d443d;
+}
+.act-menu [data-area-wait] {
+  font-weight: bold;
+  background: #1e435c;
+  color: #fff;
+}
+.area-verdict {
+  border-top: 1px solid #729587;
+  margin-top: 7px;
+  padding-top: 6px;
+}
+.area-verdict small,
+[data-area-panel] small {
+  display: block;
+  width: 100%;
+  font-size: 14px;
+}
+.act-menu [data-area-setup] summary {
+  min-height: 44px;
+  padding: 12px 4px;
+  font-weight: 700;
+  color: #164f49;
+  cursor: pointer;
+}
+.act-menu [data-area-name] {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  min-height: 44px;
+  border: 1px solid #ac9262;
+  padding: 6px;
+  border-radius: 6px;
+  background: #fffdf6;
+  color: #142b42;
+}
+.act-menu [data-area-panel] :is([data-area-display], [data-area-risk], [data-area-replace]) {
+  display: flex;
+  min-height: 44px;
+  gap: 9px;
+  align-items: center;
+  padding: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.act-menu [data-area-panel] input[type='checkbox'] {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  accent-color: #16564d;
+}
+.act-menu :is([data-area-risk], [data-area-replace], [data-area-reason]) {
+  color: #772e10;
+  background: #ffebd1;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 7px;
+  margin-block: 4px;
+}
+.act-menu
+  [data-area-panel]
+  :is([data-area-cast], [data-area-cancel], [data-area-reset], [data-area-fire]) {
+  display: block;
+  width: 100%;
+  margin-block: 7px;
+}
+@media (max-width: 680px) {
+  .area-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3px;
+  }
+  .act-menu [data-area-grid] {
+    max-width: 390px;
+    margin: auto;
+  }
+}

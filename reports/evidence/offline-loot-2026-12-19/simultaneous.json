@@ -1,0 +1,218 @@
+[
+  {
+    "engine": "chromium",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 5,
+        "xp": 910,
+        "finn": 1,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 10,
+        "xp": 920,
+        "finn": 2,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 15,
+        "xp": 930,
+        "finn": 2,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 20,
+        "xp": 940,
+        "finn": 3,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 25,
+        "xp": 950,
+        "finn": 4,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 30,
+        "xp": 960,
+        "finn": 5,
+        "asya": 1
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 5,
+        "xp": 910,
+        "finn": 1,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 10,
+        "xp": 920,
+        "finn": 1,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 15,
+        "xp": 930,
+        "finn": 2,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 20,
+        "xp": 940,
+        "finn": 3,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 25,
+        "xp": 950,
+        "finn": 4,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 30,
+        "xp": 960,
+        "finn": 5,
+        "asya": 1
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 5,
+        "xp": 910,
+        "finn": 1,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 10,
+        "xp": 920,
+        "finn": 2,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 15,
+        "xp": 930,
+        "finn": 3,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 20,
+        "xp": 940,
+        "finn": 4,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 25,
+        "xp": 950,
+        "finn": 4,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 30,
+        "xp": 960,
+        "finn": 5,
+        "asya": 1
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 5,
+        "xp": 910,
+        "finn": 1,
+        "asya": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 10,
+        "xp": 920,
+        "finn": 1,
+        "asya": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 15,
+        "xp": 930,
+        "finn": 1,
+        "asya": 2
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 20,
+        "xp": 940,
+        "finn": 1,
+        "asya": 3
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 25,
+        "xp": 950,
+        "finn": 2,
+        "asya": 3
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 30,
+        "xp": 960,
+        "finn": 2,
+        "asya": 4
+      }
+    ]
+  }
+]

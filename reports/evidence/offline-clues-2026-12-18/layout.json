@@ -1,0 +1,438 @@
+{
+  "engines": "Chromium book, WebKit touch sheets",
+  "customFieldLengths": { "title": 120, "place": 120, "text": 900, "answer": 900 },
+  "stats": [
+    {
+      "view": "book / chapter",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / chapter",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 17,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / links",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / solution",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / clue",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    }
+  ]
+}

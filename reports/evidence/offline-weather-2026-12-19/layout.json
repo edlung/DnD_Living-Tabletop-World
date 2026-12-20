@@ -1,0 +1,691 @@
+{
+  "engine": "Chromium book and TV / touch WebKit sheet",
+  "stats": [
+    {
+      "view": "Sheet · overview",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · overview",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · overview",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · editor",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 18,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · expanded history",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · expanded history",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Sheet · battle",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 45,
+      "overlap": 0
+    },
+    {
+      "view": "Book · battle",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 45,
+      "overlap": 0
+    }
+  ],
+  "screens": [
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 320,
+      "height": 568,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 390,
+      "height": 844,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 568,
+      "height": 320,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 844,
+      "height": 390,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 960,
+      "height": 540,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 1280,
+      "height": 720,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 19.84,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 1366,
+      "height": 768,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 21.173,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 1920,
+      "height": 1080,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 24.3,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "battle",
+      "crossing": 0,
+      "width": 3840,
+      "height": 2160,
+      "summary": "Гроза · Шквал · Мокрый настил · Видимость 30 фт · 10 фт за клетку · Стрельба с помехой",
+      "fontSize": 42,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 320,
+      "height": 568,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 390,
+      "height": 844,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 568,
+      "height": 320,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 844,
+      "height": 390,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 960,
+      "height": 540,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 16,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 1280,
+      "height": 720,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 21.12,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 1366,
+      "height": 768,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 22.539,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 1920,
+      "height": 1080,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 31.68,
+      "overflow": 0,
+      "overlap": 0
+    },
+    {
+      "mode": "map",
+      "crossing": 0,
+      "width": 3840,
+      "height": 2160,
+      "summary": "Гроза · Шквал · Мокрый настил · Путь · вдвое дольше",
+      "fontSize": 42,
+      "overflow": 0,
+      "overlap": 0
+    }
+  ]
+}

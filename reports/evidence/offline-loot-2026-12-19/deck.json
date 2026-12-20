@@ -1,0 +1,125 @@
+{
+  "deck": [
+    {
+      "die": 1,
+      "coins": 12,
+      "xp": 50,
+      "items": [
+        {
+          "name": "Медная подзорная труба",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Фитиль",
+          "count": 2,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "die": 2,
+      "coins": 8,
+      "xp": 75,
+      "items": [
+        {
+          "name": "Связка портовых ключей",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Свеча",
+          "count": 3,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "die": 3,
+      "coins": 15,
+      "xp": 100,
+      "items": [
+        {
+          "name": "Морской компас",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Сухой паёк",
+          "count": 3,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "die": 4,
+      "coins": 18,
+      "xp": 75,
+      "items": [
+        {
+          "name": "Костяной свисток",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Масло для фонаря",
+          "count": 2,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "die": 5,
+      "coins": 20,
+      "xp": 100,
+      "items": [
+        {
+          "name": "Шёлковая сеть",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Перевязочный набор",
+          "count": 3,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    },
+    {
+      "die": 6,
+      "coins": 32,
+      "xp": 150,
+      "items": [
+        {
+          "name": "Серебряная брошь",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Сигнальный огонь",
+          "count": 2,
+          "kind": "supply"
+        }
+      ],
+      "valid": true
+    }
+  ],
+  "chapter": {
+    "before": 765,
+    "after": 765,
+    "level": 3,
+    "xp": 2700,
+    "offer": {
+      "source": "Награда за главу",
+      "road": 0,
+      "coins": 0,
+      "xp": 1800,
+      "items": []
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "chromium": {
+    "old": {
+      "afterCancellingTV": {
+        "actor": "asya",
+        "entered": ""
+      },
+      "acceptsRawFace": false,
+      "minimum": false,
+      "overlap": {
+        "closeAndHidePixels": 968,
+        "resultAndClosePixels": 0
+      },
+      "configureFromSkills": 0,
+      "damageHeading": "Бросок кубиков",
+      "hasHistory": 0,
+      "static": [
+        {
+          "state": "loading",
+          "label": ""
+        },
+        {
+          "state": "loading",
+          "label": ""
+        }
+      ]
+    },
+    "new": {
+      "afterCancellingTV": {
+        "actor": "tess",
+        "entered": "9"
+      },
+      "acceptsRawFace": true,
+      "minimum": true,
+      "overlap": {
+        "closeAndHidePixels": 0,
+        "resultAndClosePixels": 0
+      },
+      "configureFromSkills": 1,
+      "damageHeading": "Урон · Рапира",
+      "hasHistory": 1,
+      "static": [
+        {
+          "state": "static",
+          "label": "3"
+        },
+        {
+          "state": "static",
+          "label": "5"
+        }
+      ]
+    },
+    "stress": {
+      "touch": ["320x480", "375x667", "390x844", "480x320", "568x320", "844x390"],
+      "playback": {
+        "still": ["2", "3"],
+        "total": "-2",
+        "elapsed": 6505,
+        "dispose": 3,
+        "replaced": "4"
+      },
+      "records": 8,
+      "animated": {
+        "faces": [1, 2],
+        "state": "settled",
+        "math": "Грани 1 + 2 −2 = 1",
+        "total": 1
+      },
+      "hideThenClose": true
+    },
+    "axe": [
+      {
+        "name": "skills",
+        "pass": 11,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "skill",
+        "pass": 17,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "receipt",
+        "pass": 13,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "history",
+        "pass": 14,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "free",
+        "pass": 17,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "scene",
+        "pass": 18,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "raw",
+        "pass": 18,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "verdict",
+        "pass": 13,
+        "review": ["color-contrast"],
+        "violations": []
+      },
+      {
+        "name": "public",
+        "pass": 12,
+        "review": ["color-contrast"],
+        "violations": []
+      }
+    ],
+    "queue": {
+      "sent": [
+        {
+          "check": "perception",
+          "total": "3"
+        },
+        {
+          "check": "investigation",
+          "total": "25"
+        },
+        {
+          "check": "survival",
+          "total": "2"
+        }
+      ],
+      "statuses": [
+        ["В очереди на ТВ", "В очереди на ТВ", "Результат на ТВ"],
+        ["В очереди на ТВ", "Результат на ТВ", "Показано на ТВ"],
+        ["Показ прерван", "Показ прерван", "Показано на ТВ"]
+      ],
+      "draft": ["finn", "face", "7"],
+      "privateNoteUnchanged": true
+    },
+    "sheet": {
+      "finn": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [
+          ["Урон · Длинный меч", 8, 1, 3],
+          ["Урон · Ручной топор", 6, 1, 3]
+        ],
+        "bad": []
+      },
+      "tess": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [
+          ["Урон · Рапира", 8, 1, 3],
+          ["Урон · Короткий лук", 6, 1, 3]
+        ],
+        "bad": []
+      },
+      "asya": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [["Урон · Боевой посох", 6, 1, 1]],
+        "bad": []
+      }
+    }
+  },
+  "webkit": {
+    "old": {
+      "afterCancellingTV": {
+        "actor": "asya",
+        "entered": ""
+      },
+      "acceptsRawFace": false,
+      "minimum": false,
+      "overlap": {
+        "closeAndHidePixels": 961,
+        "resultAndClosePixels": 0
+      },
+      "configureFromSkills": 0,
+      "damageHeading": "Бросок кубиков",
+      "hasHistory": 0,
+      "static": [
+        {
+          "state": "loading",
+          "label": ""
+        },
+        {
+          "state": "loading",
+          "label": ""
+        }
+      ]
+    },
+    "new": {
+      "afterCancellingTV": {
+        "actor": "tess",
+        "entered": "9"
+      },
+      "acceptsRawFace": true,
+      "minimum": true,
+      "overlap": {
+        "closeAndHidePixels": 0,
+        "resultAndClosePixels": 0
+      },
+      "configureFromSkills": 1,
+      "damageHeading": "Урон · Рапира",
+      "hasHistory": 1,
+      "static": [
+        {
+          "state": "static",
+          "label": "3"
+        },
+        {
+          "state": "static",
+          "label": "5"
+        }
+      ]
+    },
+    "stress": {
+      "touch": ["320x480", "375x667", "390x844", "480x320", "568x320", "844x390"],
+      "playback": {
+        "still": ["2", "3"],
+        "total": "-2",
+        "elapsed": 6503,
+        "dispose": 3,
+        "replaced": "4"
+      },
+      "records": 8,
+      "animated": {
+        "faces": [3, 5],
+        "state": "settled",
+        "math": "Грани 3 + 5 −2 = 6",
+        "total": 6
+      },
+      "hideThenClose": true
+    },
+    "queue": {
+      "sent": [
+        {
+          "check": "perception",
+          "total": "9"
+        },
+        {
+          "check": "investigation",
+          "total": "9"
+        },
+        {
+          "check": "survival",
+          "total": "13"
+        }
+      ],
+      "statuses": [
+        ["В очереди на ТВ", "В очереди на ТВ", "Результат на ТВ"],
+        ["В очереди на ТВ", "Результат на ТВ", "Показано на ТВ"],
+        ["Показ прерван", "Показ прерван", "Показано на ТВ"]
+      ],
+      "draft": ["finn", "face", "7"],
+      "privateNoteUnchanged": true
+    },
+    "sheet": {
+      "finn": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [
+          ["Урон · Длинный меч", 8, 1, 3],
+          ["Урон · Ручной топор", 6, 1, 3]
+        ],
+        "bad": []
+      },
+      "tess": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [
+          ["Урон · Рапира", 8, 1, 3],
+          ["Урон · Короткий лук", 6, 1, 3]
+        ],
+        "bad": []
+      },
+      "asya": {
+        "prepared": 24,
+        "direct": 24,
+        "weapons": [["Урон · Боевой посох", 6, 1, 1]],
+        "bad": []
+      }
+    }
+  }
+}

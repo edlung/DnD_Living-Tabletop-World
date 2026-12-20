@@ -32,6 +32,20 @@
       line(gap, top, w - gap, top, '#f5d7a941');
       const spacing = compact ? clamp((w - gap * 2 - 228) / 4, 48, 95) : clamp(w * 0.096, 76, 146),
         mid = compact ? (w - (w >= 740 ? 56 : 124)) / 2 : w * (after === 3 ? 0.52 : 0.426);
+      const left = gap + deskWidth + 10;
+      const room = mid - 2 * spacing - left - 8;
+      if (!slim && room >= 116) {
+        const x = left + room / 2;
+        const ink = hit('start', 'Новая партия', x, y, Math.min(room, 180), 44);
+        label(
+          'Новая партия',
+          x,
+          y,
+          ui(w < 1180 ? 14 : 16, 600),
+          lit('start') ? ink : gold,
+          'center',
+        );
+      }
       routes.forEach(([key, name], i) => {
         const x = mid + (i - 1.5) * spacing,
           selected = s.screen === key;

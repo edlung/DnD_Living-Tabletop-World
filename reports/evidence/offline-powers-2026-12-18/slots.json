@@ -1,0 +1,134 @@
+{
+  "chromium": {
+    "book": [
+      {
+        "party": 1,
+        "left": "1 / 2",
+        "custom": "Круг 0"
+      },
+      {
+        "party": 2,
+        "left": "1 / 2",
+        "custom": "Круг 1"
+      },
+      {
+        "party": 3,
+        "left": "1 / 2",
+        "custom": "Круг 2"
+      },
+      {
+        "party": 4,
+        "left": "1 / 2",
+        "custom": "Круг 3"
+      },
+      {
+        "party": 5,
+        "left": "1 / 2",
+        "custom": "Круг 4"
+      },
+      {
+        "party": 6,
+        "left": "1 / 2",
+        "custom": "Круг 5"
+      }
+    ],
+    "sheet": [
+      {
+        "party": 1,
+        "left": "1 / 2",
+        "custom": "Круг 0"
+      },
+      {
+        "party": 2,
+        "left": "1 / 2",
+        "custom": "Круг 1"
+      },
+      {
+        "party": 3,
+        "left": "1 / 2",
+        "custom": "Круг 2"
+      },
+      {
+        "party": 4,
+        "left": "1 / 2",
+        "custom": "Круг 3"
+      },
+      {
+        "party": 5,
+        "left": "1 / 2",
+        "custom": "Круг 4"
+      },
+      {
+        "party": 6,
+        "left": "1 / 2",
+        "custom": "Круг 5"
+      }
+    ]
+  },
+  "webkit": {
+    "book": [
+      {
+        "party": 1,
+        "left": "1 / 2",
+        "custom": "Круг 0"
+      },
+      {
+        "party": 2,
+        "left": "1 / 2",
+        "custom": "Круг 1"
+      },
+      {
+        "party": 3,
+        "left": "1 / 2",
+        "custom": "Круг 2"
+      },
+      {
+        "party": 4,
+        "left": "1 / 2",
+        "custom": "Круг 3"
+      },
+      {
+        "party": 5,
+        "left": "1 / 2",
+        "custom": "Круг 4"
+      },
+      {
+        "party": 6,
+        "left": "1 / 2",
+        "custom": "Круг 5"
+      }
+    ],
+    "sheet": [
+      {
+        "party": 1,
+        "left": "1 / 2",
+        "custom": "Круг 0"
+      },
+      {
+        "party": 2,
+        "left": "1 / 2",
+        "custom": "Круг 1"
+      },
+      {
+        "party": 3,
+        "left": "1 / 2",
+        "custom": "Круг 2"
+      },
+      {
+        "party": 4,
+        "left": "1 / 2",
+        "custom": "Круг 3"
+      },
+      {
+        "party": 5,
+        "left": "1 / 2",
+        "custom": "Круг 4"
+      },
+      {
+        "party": 6,
+        "left": "1 / 2",
+        "custom": "Круг 5"
+      }
+    ]
+  }
+}

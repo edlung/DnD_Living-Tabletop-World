@@ -1,0 +1,882 @@
+[
+  {
+    "phase": "solo",
+    "label": "Выбрать героя",
+    "size": 12,
+    "bold": false,
+    "ratio": 14.02,
+    "limit": 4.5
+  },
+  {
+    "phase": "solo",
+    "label": "№1 · Отдельно",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.36,
+    "limit": 4.5
+  },
+  {
+    "phase": "solo",
+    "label": "Выбрать",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.95,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Выберите героя",
+    "size": 23,
+    "bold": true,
+    "ratio": 14.47,
+    "limit": 3
+  },
+  {
+    "phase": "heroes",
+    "label": "Партия 1 · Отдельно",
+    "size": 19,
+    "bold": true,
+    "ratio": 7.64,
+    "limit": 3
+  },
+  {
+    "phase": "heroes",
+    "label": "Сменить партию",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.27,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Финн Меднолист",
+    "size": 20,
+    "bold": true,
+    "ratio": 12,
+    "limit": 3
+  },
+  {
+    "phase": "heroes",
+    "label": "Воин · Дворф",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.99,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Атлетика +5 · ♥ 31/31",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.7,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Тэс Быстрый Стежок",
+    "size": 20,
+    "bold": true,
+    "ratio": 11.9,
+    "limit": 3
+  },
+  {
+    "phase": "heroes",
+    "label": "Плут · Человек",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.9,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Скрытность +7 · ♥ 24/24",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.7,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Ася Вереск",
+    "size": 20,
+    "bold": true,
+    "ratio": 11.81,
+    "limit": 3
+  },
+  {
+    "phase": "heroes",
+    "label": "Жрица · Полуэльфийка",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Медицина +5 · ♥ 24/24",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.6,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Сверьте номер с мастером и назовите своего героя. Между устройствами нет синхронизации.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "heroes",
+    "label": "Сохранения · Резервная копия",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Выберите героя",
+    "size": 23,
+    "bold": true,
+    "ratio": 14.47,
+    "limit": 3
+  },
+  {
+    "phase": "chosen",
+    "label": "Партия 1 · Отдельно",
+    "size": 19,
+    "bold": true,
+    "ratio": 7.64,
+    "limit": 3
+  },
+  {
+    "phase": "chosen",
+    "label": "Сменить партию",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.27,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Финн Меднолист",
+    "size": 20,
+    "bold": true,
+    "ratio": 9.11,
+    "limit": 3
+  },
+  {
+    "phase": "chosen",
+    "label": "Воин · Дворф",
+    "size": 12,
+    "bold": false,
+    "ratio": 9.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Атлетика +5 · ♥ 31/31",
+    "size": 12,
+    "bold": false,
+    "ratio": 5.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Тэс Быстрый Стежок",
+    "size": 20,
+    "bold": true,
+    "ratio": 11.9,
+    "limit": 3
+  },
+  {
+    "phase": "chosen",
+    "label": "Плут · Человек",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.9,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Скрытность +7 · ♥ 24/24",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.7,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Ася Вереск",
+    "size": 20,
+    "bold": true,
+    "ratio": 11.81,
+    "limit": 3
+  },
+  {
+    "phase": "chosen",
+    "label": "Жрица · Полуэльфийка",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Медицина +5 · ♥ 24/24",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.6,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Сверьте номер с мастером и назовите своего героя. Между устройствами нет синхронизации.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "chosen",
+    "label": "Сохранения · Резервная копия",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выберите партию",
+    "size": 23,
+    "bold": true,
+    "ratio": 14.3,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Сейчас · Партия 1",
+    "size": 22,
+    "bold": true,
+    "ratio": 7.69,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Выберите номер, который назвал мастер.",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.93,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "1",
+    "size": 28,
+    "bold": true,
+    "ratio": 4.88,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 1",
+    "size": 13,
+    "bold": false,
+    "ratio": 10.13,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Сейчас",
+    "size": 12,
+    "bold": false,
+    "ratio": 10.13,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "2",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.5,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 2",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.49,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выбрать",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.49,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "3",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.46,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 3",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.41,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выбрать",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "4",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.46,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 4",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.49,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выбрать",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "5",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.41,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 5",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.31,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выбрать",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "6",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.45,
+    "limit": 3
+  },
+  {
+    "phase": "numbers",
+    "label": "Партия 6",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Выбрать",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.31,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Герои и записи каждой партии хранятся отдельно.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "К героям",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "numbers",
+    "label": "Сохранения",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Новая партия",
+    "size": 36,
+    "bold": true,
+    "ratio": 14.62,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Сейчас · Партия 1",
+    "size": 22,
+    "bold": true,
+    "ratio": 7.64,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Название для мастера",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.92,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "· по желанию",
+    "size": 12.5,
+    "bold": false,
+    "ratio": 12.84,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Начать партию №1",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Выберите свободный номер. Прежние записи сохранятся.",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "1",
+    "size": 28,
+    "bold": true,
+    "ratio": 5.3,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 1",
+    "size": 14,
+    "bold": false,
+    "ratio": 9.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Сейчас · свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 9.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "2",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.46,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 2",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "3",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.46,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 3",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.4,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "4",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.41,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 4",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "5",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.41,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 5",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "6",
+    "size": 28,
+    "bold": true,
+    "ratio": 6.41,
+    "limit": 3
+  },
+  {
+    "phase": "start",
+    "label": "Партия 6",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Свободно",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "При смене номера книга откроется заново. Названия видны только мастеру.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Назад",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "start",
+    "label": "Сохранения",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "Партия №1 готова",
+    "size": 36,
+    "bold": true,
+    "ratio": 14.45,
+    "limit": 3
+  },
+  {
+    "phase": "welcome",
+    "label": "Партия 1",
+    "size": 29,
+    "bold": true,
+    "ratio": 12.92,
+    "limit": 3
+  },
+  {
+    "phase": "welcome",
+    "label": "откройте общий лист, выберите героя и передавайте ход друг другу. На ТВ попадут только броски, которые вы решите показать.",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "За одним компьютером",
+    "size": 15,
+    "bold": true,
+    "ratio": 12.83,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "Открыть лист игрока",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.02,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "игроки открывают",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.64,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "из распакованного lighthouse-player.zip. В «Выбрать героя» укажите партию №1.",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.61,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "На своих телефонах",
+    "size": 15,
+    "bold": true,
+    "ratio": 12.53,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "player.html",
+    "size": 15,
+    "bold": true,
+    "ratio": 12.72,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "Листы на других устройствах работают отдельно. Договоритесь о героях и называйте результаты вслух.",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.52,
+    "limit": 4.5
+  },
+  {
+    "phase": "welcome",
+    "label": "Читать первую сцену",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "linked",
+    "label": "Сменить героя",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.86,
+    "limit": 4.5
+  },
+  {
+    "phase": "linked",
+    "label": "№1 · С мастером",
+    "size": 11,
+    "bold": false,
+    "ratio": 11.74,
+    "limit": 4.5
+  },
+  {
+    "phase": "lost",
+    "label": "Сменить героя",
+    "size": 12,
+    "bold": false,
+    "ratio": 13.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "lost",
+    "label": "№1 · Связь потеряна",
+    "size": 11,
+    "bold": false,
+    "ratio": 9.69,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Выберите героя",
+    "size": 21,
+    "bold": true,
+    "ratio": 14.45,
+    "limit": 3
+  },
+  {
+    "phase": "disconnect",
+    "label": "Партия 1 · Связь потеряна",
+    "size": 17,
+    "bold": true,
+    "ratio": 7.63,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Играть отдельно",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Финн Меднолист",
+    "size": 19,
+    "bold": true,
+    "ratio": 9.11,
+    "limit": 3
+  },
+  {
+    "phase": "disconnect",
+    "label": "Воин · Дворф",
+    "size": 11,
+    "bold": false,
+    "ratio": 9.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Атлетика +5 · ♥ 31/31",
+    "size": 11,
+    "bold": false,
+    "ratio": 5.75,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Тэс Быстрый Стежок",
+    "size": 19,
+    "bold": true,
+    "ratio": 11.9,
+    "limit": 3
+  },
+  {
+    "phase": "disconnect",
+    "label": "Плут · Человек",
+    "size": 11,
+    "bold": false,
+    "ratio": 11.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Скрытность +7 · ♥ 24/24",
+    "size": 11,
+    "bold": false,
+    "ratio": 6.65,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Ася Вереск",
+    "size": 19,
+    "bold": true,
+    "ratio": 11.7,
+    "limit": 3
+  },
+  {
+    "phase": "disconnect",
+    "label": "Жрица · Полуэльфийка",
+    "size": 11,
+    "bold": false,
+    "ratio": 11.62,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Медицина +5 · ♥ 24/24",
+    "size": 11,
+    "bold": false,
+    "ratio": 6.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "disconnect",
+    "label": "Закройте лист и откройте его из книги снова или продолжите отдельно с теми же записями.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.39,
+    "limit": 4.5
+  }
+]

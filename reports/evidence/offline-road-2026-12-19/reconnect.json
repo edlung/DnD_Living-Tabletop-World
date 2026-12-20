@@ -1,0 +1,109 @@
+{
+  "firstFailure": "WebKit verify-lan.mjs waiting for [data-live-battle] after book reload, timeout 10 s",
+  "isolatedVerifyLan": [
+    {
+      "run": 1,
+      "passed": true
+    },
+    {
+      "run": 2,
+      "passed": true
+    },
+    {
+      "run": 3,
+      "passed": true
+    },
+    {
+      "run": 4,
+      "passed": true
+    }
+  ],
+  "stress": [
+    {
+      "edition": "road",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": true,
+      "reloads": 12,
+      "visibleWithCorrectTurn": 12,
+      "fetchDiagnostics": 1,
+      "cleanRun": false
+    },
+    {
+      "edition": "road",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": true,
+      "reloads": 12,
+      "visibleWithCorrectTurn": 12,
+      "fetchDiagnostics": 2,
+      "cleanRun": false
+    },
+    {
+      "edition": "road",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": false,
+      "reloads": 12,
+      "visibleWithCorrectTurn": 12,
+      "fetchDiagnostics": 0,
+      "cleanRun": true
+    },
+    {
+      "edition": "road",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": false,
+      "reloads": 12,
+      "visibleWithCorrectTurn": 12,
+      "fetchDiagnostics": 1,
+      "cleanRun": false
+    },
+    {
+      "edition": "camp",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": false,
+      "reloads": 20,
+      "visibleWithCorrectTurn": 20,
+      "fetchDiagnostics": 2,
+      "cleanRun": false
+    },
+    {
+      "edition": "road",
+      "browser": "WebKit",
+      "players": 3,
+      "tv": 1,
+      "turn": "Тэс",
+      "requestInterception": false,
+      "reloads": 20,
+      "visibleWithCorrectTurn": 20,
+      "fetchDiagnostics": 0,
+      "cleanRun": true
+    }
+  ],
+  "previousEditionTracesMs": [
+    {
+      "loading": 0,
+      "fetchDiagnostic": 4,
+      "oldPageHide": 9,
+      "documentReady": 162
+    },
+    {
+      "loading": 0,
+      "fetchDiagnostic": 1,
+      "oldPageHide": 9,
+      "documentReady": 128
+    }
+  ]
+}

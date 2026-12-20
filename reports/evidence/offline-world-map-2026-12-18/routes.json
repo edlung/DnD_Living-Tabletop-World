@@ -1,0 +1,73 @@
+{
+  "chromium": {
+    "heroTour": "first",
+    "growth": [
+      [1, "asya", "earn=garden"],
+      [4, "finn", "earn=bridge"],
+      [5, "tess", "earn=trail"],
+      [6, "asya", "pact=finn"],
+      [10, "tess", "pact=asya"],
+      [11, "finn", "pact=tess"],
+      [8, "asya", "use-path"],
+      [9, "asya", "keep=finn"],
+      [13, "tess", "use-path"],
+      [13, "tess", "keep=asya"],
+      [15, "finn", "keep=tess"],
+      [16, "finn", "use-path"],
+      [23, "asya", "gift"],
+      [24, "tess", "gift"],
+      [19, "asya", "duet=finn"],
+      [21, "tess", "duet=asya"],
+      [31, "finn", "duet=tess"],
+      [33, "finn", "gift"]
+    ],
+    "scenes": 36,
+    "order": [
+      1, 2, 3, 4, 5, 6, 10, 11, 12, 7, 8, 9, 13, 14, 15, 16, 17, 18, 22, 23, 24, 19, 20, 21, 25, 26,
+      27, 28, 29, 30, 31, 32, 33, 34, 35, 36
+    ],
+    "chapters": 12,
+    "frames": 31,
+    "checks": 16,
+    "errors": [],
+    "network": [],
+    "observations": []
+  },
+  "webkit": {
+    "heroTour": "second",
+    "growth": [
+      [1, "asya", "earn=welcome"],
+      [4, "finn", "earn=teach"],
+      [5, "tess", "earn=guide"],
+      [6, "asya", "pact=finn"],
+      [10, "tess", "pact=asya"],
+      [11, "finn", "pact=tess"],
+      [12, "asya", "strain=finn"],
+      [7, "tess", "strain=asya"],
+      [8, "finn", "strain=tess"],
+      [9, "asya", "keep=finn"],
+      [13, "tess", "keep=asya"],
+      [14, "tess", "use-path"],
+      [15, "finn", "keep=tess"],
+      [17, "finn", "use-path"],
+      [22, "asya", "use-path"],
+      [23, "asya", "gift"],
+      [24, "tess", "gift"],
+      [19, "asya", "duet=finn"],
+      [21, "tess", "duet=asya"],
+      [31, "finn", "duet=tess"],
+      [33, "finn", "gift"]
+    ],
+    "scenes": 36,
+    "order": [
+      1, 2, 3, 4, 5, 6, 10, 11, 12, 7, 8, 9, 13, 14, 15, 16, 17, 18, 22, 23, 24, 19, 20, 21, 25, 26,
+      27, 28, 29, 30, 31, 32, 33, 34, 35, 36
+    ],
+    "chapters": 12,
+    "frames": 31,
+    "checks": 16,
+    "errors": [],
+    "network": [],
+    "observations": []
+  }
+}

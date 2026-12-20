@@ -1,0 +1,51 @@
+{
+  "guests": { "Ася": 29, "Финн": 32, "ТВ": 32, "Тэс": 13 },
+  "book": 40,
+  "tv": [
+    {
+      "width": 1280,
+      "height": 720,
+      "map": [0, 596.875, 16, 0],
+      "weather": [596.875, 658.875, 21.12, 0],
+      "sign": [658.875, 720, 26.88, 0]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "map": [0, 902.921875, 16, 0],
+      "weather": [902.921875, 989.3125, 31.68, 0],
+      "sign": [989.3125, 1080, 40.32, 0]
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "map": [0, 1924.8125, 16, 0],
+      "weather": [1924.8125, 2034.8125, 42, 0],
+      "sign": [2034.8125, 2160, 56, 0]
+    }
+  ],
+  "leaks": { "unpublishedDraftOrAdvice": 0, "guestSecret": 0, "tvExtra": 0 },
+  "overview": {
+    "lost": true,
+    "noDuplicate": true,
+    "lateHero": true,
+    "storageRetry": true,
+    "clock": 1110,
+    "final": {
+      "place": "Фонарная Гавань",
+      "sign": "На мокрой тропе видны две сухие полосы.",
+      "skill": "perception",
+      "id": 1,
+      "at": 1080,
+      "reveal": "Засада · За камнями ждут ловцы. Поперёк дороги натянут шнур от подвесной сети.",
+      "answers": {
+        "finn": { "rev": 5, "action": "В укрытие", "roll": { "face": 8, "bonus": 3 } },
+        "tess": { "rev": 8, "action": "Помочь", "roll": null },
+        "asya": { "rev": 4, "action": "Осмотреться", "roll": { "face": 3, "bonus": 3 } }
+      },
+      "ended": 1110,
+      "minutes": 30,
+      "outcome": "Обошли стороной"
+    }
+  }
+}

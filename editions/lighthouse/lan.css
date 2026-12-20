@@ -1,0 +1,215 @@
+.lan-entry {
+  min-height: 100dvh;
+  padding: 18px;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at 55% 0%, #2b5360, #0c1421 77%);
+  color: #162e39;
+}
+.lan-entry main {
+  padding: clamp(18px, 5vw, 36px);
+  width: min(100%, 420px);
+  border-radius: 8px;
+  background: #faf0d9;
+  border: 3px double #a88449;
+}
+.lan-entry h1 {
+  margin: 8px 0;
+  font: 700 38px/1 var(--display);
+}
+.lan-entry :is(p, label),
+.lan-panel,
+.lan-view {
+  font: 16px/1.4 var(--sans);
+  overflow-wrap: anywhere;
+}
+.lan-entry input {
+  display: block;
+  width: 100%;
+  border: 1px solid #947044;
+  border-radius: 4px;
+  color: inherit;
+  background: #fff9eb;
+  text-align: center;
+  letter-spacing: 0.23em;
+  font: 600 28px var(--sans);
+  padding: 10px;
+  margin: 8px 0;
+}
+.lan-entry button {
+  width: 100%;
+  min-height: 48px;
+  font-size: 16px;
+}
+.lan-entry [role='status'],
+[data-lan-warning] {
+  color: #903219;
+}
+.lan-panel :is(p, ul),
+.lan-view p {
+  margin: 0 0 10px;
+}
+.lan-panel button,
+.lan-view button,
+.lan-entry button,
+[data-sheet-party] [data-exit] {
+  min-height: 44px;
+}
+.lan-panel [data-lan-status] {
+  font: 700 22px/1.15 var(--display);
+  color: #22524b;
+}
+.lan-codes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  text-align: center;
+  margin: 12px 0;
+}
+.lan-codes h3 {
+  font: 700 23px/1.1 var(--display);
+  margin: 0 0 6px;
+}
+.lan-codes svg {
+  display: block;
+  width: min(100%, 155px);
+  height: auto;
+  margin: auto;
+}
+.lan-codes strong {
+  display: block;
+  letter-spacing: 0.11em;
+  color: #1f4749;
+  font-size: 22px;
+  margin: 6px 0;
+}
+.lan-codes button {
+  padding-inline: 5px;
+}
+[data-members] {
+  padding: 0;
+  list-style: none;
+}
+[data-members] li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #b9a683;
+  gap: 4px;
+  padding: 7px 0;
+}
+[data-members] small {
+  display: block;
+  color: #41534a;
+  font-size: 14px;
+}
+[data-members] button {
+  flex: none;
+}
+[data-lan-feed].plate-button {
+  width: min(100% - 28px, 1070px);
+  display: flex;
+  margin: 10px auto 0;
+  padding: 5px 12px;
+  min-height: 44px;
+  background: #25433f;
+  border: 1px solid #779c8e;
+  color: #fff4dc;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+[data-lan-feed]::before {
+  content: 'Стол';
+  flex: none;
+  white-space: nowrap;
+  color: #ffda96;
+}
+[data-lan-feed]::after {
+  content: '›';
+  font-size: 21px;
+}
+[data-sheet-party] [data-exit] {
+  margin-block: 9px 0;
+}
+[data-join-again] {
+  z-index: 22;
+  position: fixed;
+  bottom: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  min-height: 48px;
+}
+.lan-view {
+  padding: 12px;
+}
+.lan-view .cast-preview {
+  margin-block: 10px;
+  width: 100%;
+  aspect-ratio: 16/9;
+  container-name: audience;
+  container-type: size;
+}
+.lan-view [aria-current] {
+  color: #235149;
+  font-weight: 700;
+}
+.lan-view [data-public-title] {
+  font: 700 22px var(--display);
+}
+.lan-view ol {
+  margin: 6px auto 12px;
+  line-height: 1.45;
+}
+.lan-view .battle-caption,
+.lan-view .battle-key {
+  display: none;
+}
+#panel .lan-view #cast-preview .battle-view {
+  display: block;
+  padding: 4px;
+}
+#panel .lan-view #cast-preview .battle-space {
+  height: 100%;
+  width: 100%;
+}
+#panel .lan-view #cast-preview:has(.battle-view) {
+  aspect-ratio: 5/4;
+}
+#panel .lan-view .frame-caption {
+  display: none;
+}
+@media (max-width: 430px) {
+  .lan-panel {
+    font-size: 14px;
+  }
+  .lan-codes {
+    gap: 6px;
+  }
+  .lan-view {
+    padding: 6px;
+  }
+}
+
+@media (min-width: 840px) {
+  #panel:has([data-members]) {
+    width: min(930px, 94vw);
+  }
+  [data-lan-devices]:has([data-members]) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 26px;
+    align-items: start;
+  }
+  [data-lan-devices] > :not(.lan-codes, [data-members]) {
+    grid-column: 1/-1;
+  }
+  [data-members] {
+    grid-column: 2;
+    grid-row: 3;
+  }
+  .lan-codes {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}

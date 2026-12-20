@@ -6,7 +6,7 @@
   const hero = (actor) => Object.hasOwn(window.LighthouseHeroes, actor.id);
   const record = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
   const undo = new Map();
-  let pending;
+  let pending, redraw;
   function valid(data) {
     if (!record(data)) return false;
     return Object.entries(data).every(
@@ -73,11 +73,9 @@
     done?.();
   }
   const idFor = (fight, actor) => fight + '/' + actor.id;
-  function reset(fight) {
+  function forget(fight) {
     for (const actor of fights[fight].actors) undo.delete(idFor(fight, actor));
-    const data = read();
-    if (!data?.[fight]) return;
-    save(without(data, fight));
+    pending = null;
   }
   function describe(data) {
     const changes = [];
@@ -89,6 +87,29 @@
     return changes.length ? changes.join(' · ') : 'начальные значения';
   }
 
+  // Build a reversible entry. Publish the undo only once the whole attack
+  // (including its private log) has actually reached storage.
+  function damage(fight, actor, from, to) {
+    return damages(fight, [{ actor, from, to }]);
+  }
+  function damages(fight, patches) {
+    const d = read();
+    if (!d || pending || !patches.length) return null;
+    const next = { ...d, [fight]: { ...d[fight] } };
+    for (const { actor, from, to } of patches) {
+      if ((next[fight][actor.id] ?? actor.hp) !== from || !window.TableData.health(to, from - 1))
+        return null;
+      next[fight][actor.id] = to;
+    }
+    if (!valid(next)) return null;
+    return {
+      entry: entry(next),
+      after() {
+        for (const { actor, from, to } of patches) undo.set(idFor(fight, actor), { from, to });
+        redraw?.();
+      },
+    };
+  }
   function mount(area, fight, onChange) {
     const { actors } = fights[fight];
     const others = actors.filter((actor) => !hero(actor));
@@ -110,15 +131,16 @@
       </section>`,
         )
         .join('')}
-      <p class="health-hint">Герои отмечают здоровье на своих листах.</p>
+      <p class="health-hint">Здоровье героев общее с подключёнными листами. Нажмите на число для изменения.</p>
       ${actors
         .filter(hero)
         .map(
           (actor) =>
-            `<p class="base-stat"><strong>${esc(actor.name)}</strong> · Защита ${actor.ac} · В начале ${actor.hp}</p>`,
+            `<p class="base-stat" data-life-key="${actor.id}"><strong>${esc(actor.name)}</strong> · Защита <span data-hero-ac>${actor.ac}</span> <button data-life-open aria-haspopup="dialog"></button> <span data-life-tags hidden></span></p>`,
         )
         .join('')}
     </details>`;
+    window.BookLife.refresh();
     const list = area.querySelector('details');
     const rows = [...list.querySelectorAll('[data-npc]')];
     const warning = list.querySelector('[data-health-warning]');
@@ -126,6 +148,7 @@
     retry.onclick = () => {
       if (pending) save(pending);
       refresh();
+      onChange();
       if (retry.hidden) list.querySelector('summary').focus();
     };
     const count = list.querySelector('[data-health-count]');
@@ -178,7 +201,8 @@
             refresh();
             onChange();
             requestAnimationFrame(() => {
-              if (edit.isConnected) rows[i].scrollIntoView({ block: 'nearest' });
+              if (edit.isConnected && list.open && !document.activeElement.closest('[data-roster]'))
+                rows[i].scrollIntoView({ block: 'nearest' });
             });
             return true;
           },
@@ -189,15 +213,25 @@
         undo.delete(id);
         refresh();
         onChange();
-        edit.focus({ preventScroll: true });
+        if (list.open && !document.activeElement.closest('[data-roster]'))
+          edit.focus({ preventScroll: true });
       };
     });
+    redraw = () => {
+      if (area.isConnected) {
+        refresh();
+        onChange();
+      }
+    };
     return (turn) => {
       refresh();
       rows.forEach((row, i) => row.classList.toggle('current', actors[turn] === others[i]));
     };
   }
   window.EncounterHealth = {
+    damage,
+    damages,
+    dirty: () => !!pending,
     store,
     entry,
     valid,
@@ -205,7 +239,7 @@
     describe,
     value,
     changed,
-    reset,
+    forget,
     mount,
   };
 })();

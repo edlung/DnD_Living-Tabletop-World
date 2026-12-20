@@ -1,0 +1,9 @@
+# TV and DM display check, 2026-12-18
+
+Start with [the assessment](../../OFFLINE_TV_2026-12-18.md). Keep this evidence with the revision it describes. Routine browser regressions belong in `scripts/offline-table/verify-display.mjs`.
+
+- The paired WebKit images are real views at 1280 × 720 with reduced motion, from the 17 December ZIP (`old`) and the replacement (`new`). The dice use fixed test data for the same result in both screenshots.
+- `desk.json` compares the same six active modes on each DM viewport. The failures record width, height, kind and the controls that required scrolling or missed the hit test. The preview check compares the picture with the space below the heading and above the action buttons.
+- `television.json` counts unique frame cases at each width and height. The visible rectangles include titles, event text, battle field, participants and coordinates. `edge` counts distinct frame, tag and type combinations that enter the outer 3.5% band. `clipped` reports the same combinations outside the viewport or with overflow. The smallest and largest long-card body fonts and minimum active-turn label size use CSS pixels.
+- `interactions.json` includes CSS pixel measurements of the public roll, a map marker rectangle [left, top, width, height] and touch tests. For the extra map checks, x ranges over [0, .03, .5, .95, 1] and y over [0, .04, .5, .96, 1] at 1×, 2× and 3×. The margin is the minimum normalized clearance of the ring. The drift compares its centre with the point on the transformed artwork, in CSS pixels.
+- `playthrough.json` summarizes two offline sessions and separate interruption probes with motion enabled. axe ran on the DM panel at two widths and the TV at one, in Chromium only. `archives.json` compares all packaged paths and file contents with the build, excluding the generated guide and digest list for the byte comparison.

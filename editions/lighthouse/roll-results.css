@@ -1,0 +1,295 @@
+/* Local controls share a row. Even the book on a phone can hide the TV
+   without closing the receipt, or close the receipt without hiding the TV. */
+.roll-formula {
+  color: #ffe0a1;
+  font: 650 14px/1.3 var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+}
+.roll-formula .fine {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+}
+.arithmetic {
+  font: 550 clamp(16px, 2.45vh, 24px)/1.4 var(--sans);
+  font-variant-numeric: tabular-nums;
+  word-spacing: 0.1em;
+}
+.roll-verdict {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 12px;
+  margin-top: 8px;
+  min-height: 28px;
+}
+.roll-verdict [data-verdict] {
+  font: 700 clamp(17px, 2.65vh, 28px)/1.3 var(--sans);
+  margin: 0;
+  color: #ffdf9c;
+}
+[data-margin] {
+  font: 550 clamp(14px, 2.2vh, 21px)/1.3 var(--sans);
+}
+.dice-stage[data-state='static'] .stage-sample {
+  display: grid;
+  place-items: center;
+  width: min(33vw, 23vh);
+  aspect-ratio: 1;
+  font: 700 min(13vw, 10vh)/1 var(--sans);
+  background: #142637;
+  border: 2px solid #d4ac62;
+  border-radius: 20%;
+}
+@media (min-height: 560px), (max-width: 479px) {
+  #throw:not([hidden]):has([data-roll-route]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    justify-items: center;
+    align-items: center;
+    gap: clamp(10px, 2.6vh, 32px) 6px;
+    padding: max(env(safe-area-inset-top), 4dvh) 10px max(env(safe-area-inset-bottom), 3dvh);
+  }
+  #throw:has([data-roll-route]) > * {
+    position: static;
+    grid-column: 1/-1;
+  }
+  #throw:has([data-roll-route]) .throw-field {
+    align-self: stretch;
+    width: 100%;
+  }
+  #throw .end-throw {
+    grid-row: 4;
+    transform: none;
+  }
+  #throw:has(.stop-tv:not([hidden])) .end-throw {
+    grid-column: 2;
+    justify-self: start;
+  }
+  #throw:has([data-roll-route]) .stop-tv {
+    grid-column: 1;
+    justify-self: end;
+    grid-row: 4;
+  }
+  #throw .plate-button {
+    min-height: 44px;
+    padding-inline: clamp(10px, 2vw, 24px);
+  }
+}
+@media (min-width: 480px) and (max-height: 559px) {
+  #throw:has([data-roll-route]):not([hidden]) {
+    grid-template-columns: minmax(0, 1fr) clamp(240px, 44vw, 380px);
+    gap: 2dvh 4px;
+  }
+  #throw:has([data-roll-route]) .throw-field {
+    height: 70dvh;
+  }
+  #throw:has([data-roll-route]) .throw-caption h2 {
+    font-size: clamp(20px, 6vh, 30px);
+    margin-top: 4px;
+  }
+  .roll-verdict {
+    margin-top: 4px;
+  }
+  .roll-verdict [data-verdict] {
+    font-size: 16px;
+  }
+  #throw .stop-tv {
+    min-height: 44px;
+    bottom: max(6px, env(safe-area-inset-bottom));
+  }
+}
+@media (max-height: 559px) and (max-width: 479px) {
+  #throw:not([hidden]):has([data-roll-route]) {
+    padding-block: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-bottom));
+    gap: 8px;
+  }
+  .throw-caption h2 {
+    font-size: 25px;
+  }
+  .throw-receipt strong {
+    font-size: 51px;
+  }
+}
+@media (min-width: 480px) {
+  .tv-desk .roll-formula {
+    font-size: min(3.6vh, 4vw);
+  }
+}
+@media (max-width: 479px) {
+  .tv-desk .throw-receipt {
+    bottom: max(14vh, 66px);
+  }
+}
+
+/* One-shot preparation on the sheet. The default tap is always private. */
+.player-desk .ability-heading {
+  align-items: center;
+}
+.ability-heading > span {
+  margin-left: auto;
+}
+@media (max-width: 479px) {
+  .player-desk .ability-heading {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1px;
+  }
+  .player-desk .ability-heading > span {
+    margin-left: 0;
+  }
+  .ability-heading [data-prepare-check] {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+.player-desk .skill-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+.player-desk .skill-actions p {
+  margin: 0;
+}
+.player-desk [data-prepare-check] {
+  font: 600 13px/1.2 var(--sans);
+  padding: 5px 8px;
+  min-height: 44px;
+  flex-shrink: 0;
+  color: #ffe1a6;
+}
+.player-desk [data-prepare-check][aria-pressed='true'] {
+  background: #f6d798;
+  color: #14263b;
+}
+.player-desk [data-preparing] {
+  border-color: #f6d798;
+}
+@media (max-width: 479px), (max-height: 559px) {
+  .player-desk .ability-heading {
+    flex-wrap: nowrap;
+    margin-block: 4px;
+    min-height: 44px;
+  }
+  .player-desk .ability-heading h2 {
+    font-size: clamp(19px, 5.7vw, 23px);
+  }
+  .player-desk .skill-actions button {
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 375px) {
+  .player-desk [data-prepare-check] svg {
+    display: none;
+  }
+}
+
+/* Keep recent results outside the form. Going back preserves pending input. */
+.panel-head [data-recent-rolls] {
+  margin-left: auto;
+  color: #ffe1a6;
+  padding: 6px 10px;
+  font: 600 14px var(--sans);
+  min-height: 42px;
+}
+.panel-head:has([data-recent-rolls]) {
+  gap: 6px;
+}
+#roll-list {
+  font: 15px/1.45 var(--sans);
+  color: #1b3047;
+}
+#roll-list p {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+#roll-list article {
+  border-top: 1px solid #89724d61;
+  padding-block: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#roll-list article > div {
+  display: grid;
+  gap: 2px;
+}
+#roll-list article b {
+  font: 700 21px/1.1 var(--display);
+}
+#roll-list strong {
+  color: #234b3e;
+  font-variant-numeric: tabular-nums;
+}
+#roll-list small {
+  font-size: 14px;
+}
+#roll-list .paper-action {
+  font: 600 14px var(--sans);
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #9e814e;
+  border-radius: 5px;
+  background: #fff9eb;
+  color: #1b3047;
+}
+#roll-list .paper-action:is(:hover, :focus-visible) {
+  background: #ead9b9;
+}
+@media (min-width: 360px) {
+  #roll-list article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+@media (max-width: 479px) {
+  #panel .panel-head:has([data-recent-rolls]) {
+    padding-inline: 10px;
+  }
+  #panel .panel-head [data-recent-rolls] {
+    font-size: 13px;
+    padding-inline: 7px;
+  }
+  #panel .panel-head:has([data-recent-rolls]) h2 {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 680px) and (max-width: 960px) and (max-height: 475px) {
+  .player-desk .ability-heading {
+    margin: 0;
+  }
+  .player-desk .abilities button {
+    min-height: 45px;
+  }
+}
+@media (max-width: 479px) and (max-height: 530px), (min-width: 480px) and (max-height: 455px) {
+  .player-desk #roll-form fieldset:has(.audience) legend,
+  .player-desk #roll-form fieldset:has(.die-choices) legend {
+    position: absolute;
+    clip-path: inset(50%);
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+  }
+  #panel #roll-form .public-time {
+    margin-top: 3px;
+  }
+  #panel #roll-form .form-note {
+    font-size: 12px;
+    margin-block: 2px 0;
+    line-height: 1.2;
+  }
+}
+@media (max-width: 479px) and (max-height: 530px) {
+  .sheet-check > span {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}

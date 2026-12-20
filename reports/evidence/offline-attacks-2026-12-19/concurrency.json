@@ -1,0 +1,48 @@
+{
+  "mode": "loopback without TV; handle concurrent calls under the actual book lock",
+  "gearIssue": {
+    "effects": [null, null],
+    "before": {
+      "count": 1,
+      "sides": 8,
+      "bonus": 3,
+      "hit": 5
+    },
+    "after": {
+      "count": 1,
+      "sides": 8,
+      "bonus": 6,
+      "hit": 7
+    },
+    "err": "strikeExpired"
+  },
+  "race": {
+    "issued": [null, "strikePending"],
+    "applied": [null, "strikeExpired"],
+    "rolls": 1,
+    "amount": 10,
+    "after": 0,
+    "remaining": [4]
+  },
+  "changedAfterRoll": {
+    "broken": null,
+    "err": "strikeExpired",
+    "available": [2],
+    "status": "waiting"
+  },
+  "failed": {
+    "before": 24,
+    "err": "strikeSave",
+    "afterFailure": 24,
+    "pending": "waiting",
+    "retried": null,
+    "after": 19
+  },
+  "capped": {
+    "errs": [],
+    "count": 20,
+    "oldest": 3,
+    "latest": 22,
+    "valid": true
+  }
+}

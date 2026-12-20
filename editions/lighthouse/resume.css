@@ -1,0 +1,171 @@
+#panel:has(.backup) {
+  scroll-padding-block: 84px 76px;
+}
+.backup h3 {
+  margin: 0;
+  font: 700 25px/1.12 var(--display);
+  text-wrap: pretty;
+}
+.save-identity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.save-identity details[open] {
+  flex-basis: 100%;
+}
+.save-identity summary,
+.backup summary {
+  min-height: 44px;
+}
+.backup :is(.save-info, [data-file], [data-save-hint]) {
+  font: 14px/1.42 var(--sans);
+  color: #5b4732;
+  margin: 12px 0;
+}
+.backup [data-backup-status]:not(:empty) {
+  margin: 0 0 8px;
+  background: #fff9ec;
+  border-left: 4px solid #966124;
+  padding: 10px;
+  font: 600 15px/1.42 var(--sans);
+}
+.save-actions {
+  margin-top: 12px;
+}
+.save-actions,
+.save-confirm {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr 1fr;
+  gap: 8px;
+}
+#panel .save-actions > *,
+#panel .save-confirm button {
+  min-width: 0;
+  padding: 8px 6px;
+  font: 600 14px/1.3 var(--sans);
+  min-height: 44px;
+  text-align: center;
+  margin: 0;
+}
+.backup .pick-copy {
+  place-content: center;
+  color: #253247;
+}
+.backup [data-save-hint]:empty {
+  display: none;
+}
+.backup [data-saves] button,
+.backup [data-pending] button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: 8px;
+  white-space: normal;
+}
+#panel .backup [data-resume] {
+  padding: 10px 12px;
+  color: #244a42;
+}
+.backup [data-resume='0'] {
+  margin-top: 16px;
+  background: #fff9ec;
+  border-left: 4px solid #326356;
+}
+.backup [data-resume] span {
+  display: block;
+  margin-top: 3px;
+  color: #172c43;
+  font: 18px/1.2 var(--reader);
+}
+.backup [data-pending] {
+  margin-block: 12px;
+}
+.backup [data-next-place] {
+  font-weight: bold;
+  color: #61431a;
+  background: #fff8e9;
+  padding: 10px 12px;
+  border-left: 4px solid #99672d;
+}
+.backup [data-diff] ol {
+  padding-left: 24px;
+}
+.backup [data-diff] li + li {
+  margin-top: 10px;
+}
+.backup [data-after] label {
+  margin: 8px 0;
+  padding: 0;
+  border: 0;
+}
+/* WebKit's native menu can force a 27px control despite min-height. */
+#panel .backup [data-after] select {
+  appearance: none;
+  min-height: 44px;
+  margin-top: 4px;
+  padding-right: 28px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position:
+    right 15px center,
+    right 10px center;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+@media (forced-colors: active) {
+  #panel .backup [data-after] select {
+    appearance: auto;
+    background-image: none;
+  }
+}
+.save-confirm {
+  grid-template-columns: 1fr 2fr;
+  padding-block: 10px;
+  background: #f8edd6;
+  border-top: 1px solid #b09362;
+  position: sticky;
+  bottom: 0;
+}
+@media (max-width: 500px) and (min-height: 401px), (max-width: 405px) {
+  .save-actions {
+    grid-template-columns: 1fr 1fr;
+  }
+  .save-actions .solid {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 540px), (max-height: 440px) {
+  .backup,
+  .backup [data-resume] span {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+  .backup h3 {
+    font-size: 21px;
+  }
+  .backup p {
+    margin: 7px 0;
+  }
+  #panel:has(.backup) .panel-body {
+    padding: 6px 12px 12px;
+  }
+  #panel:has(.backup) {
+    scroll-padding-block: 63px 78px;
+  }
+}
+@media (max-height: 440px) {
+  .save-identity {
+    margin: 0;
+  }
+  .save-help {
+    font: 15px/1.25 var(--reader);
+  }
+  .save-confirm {
+    padding-block: 5px;
+  }
+}

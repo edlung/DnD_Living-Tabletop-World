@@ -1,0 +1,20 @@
+{
+  "player": {
+    "from": 10,
+    "to": 11,
+    "initialSharedCount": 0,
+    "privateNotesPreserved": true,
+    "progressRestored": "1/2",
+    "logRestored": 1,
+    "XP": 2700
+  },
+  "book": {
+    "from": 10,
+    "to": 11,
+    "initialSharedCount": 0,
+    "privateNotesPreserved": true,
+    "progressRestored": "1/2",
+    "logRestored": 1,
+    "XP": 2134
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "purse": 2,
+  "market": [
+    {
+      "id": 2,
+      "by": "finn",
+      "shop": 1,
+      "merchant": "Мастерская фонарщика",
+      "op": "buy",
+      "name": "Фонарь",
+      "kind": "item",
+      "qty": 1,
+      "unit": 18,
+      "total": 18
+    }
+  ],
+  "transfer": [
+    {
+      "seq": 7,
+      "from": "asya",
+      "to": "finn",
+      "name": "Морское стекло",
+      "count": 1
+    }
+  ],
+  "loot": [
+    {
+      "name": "Лён",
+      "kind": "supply",
+      "count": 1
+    }
+  ],
+  "craft": [
+    {
+      "id": 3,
+      "by": "finn",
+      "mode": "upgrade",
+      "place": "",
+      "qty": 1,
+      "out": {
+        "name": "Штормовой фонарь",
+        "count": 1,
+        "kind": "item"
+      },
+      "need": [
+        {
+          "name": "Фонарь",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Лён",
+          "count": 1,
+          "kind": "supply"
+        },
+        {
+          "name": "Морское стекло",
+          "count": 1,
+          "kind": "supply"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "by": "asya",
+      "mode": "gather",
+      "place": "Песчаная коса",
+      "qty": 1,
+      "out": {
+        "name": "Морское стекло",
+        "count": 1,
+        "kind": "supply"
+      },
+      "need": []
+    }
+  ],
+  "asyasBag": 1,
+  "finnsReward": {
+    "name": "Штормовой фонарь",
+    "count": 1,
+    "kind": "item"
+  }
+}

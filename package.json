@@ -25,6 +25,7 @@
     "campaigns:text": "python3 scripts/campaign-text/audit.py",
     "validate": "pnpm run format:check && pnpm run lint && pnpm run typecheck && pnpm run context-budget && pnpm run test && pnpm run build && pnpm run table:floor && pnpm run test:table",
     "validate:ci-local": "bash scripts/ci-local.sh",
+    "lighthouse:lan": "node editions/lighthouse/lighthouse.mjs",
     "test:editions": "python3 scripts/table-packs/editions.py --check && node scripts/offline-table/verify.mjs && node scripts/offline-table/verify.mjs --webkit",
     "table:site": "LTW_TABLE_SITE=1 pnpm run table:library && python3 scripts/table-packs/editions.py",
     "table:library": "node scripts/table-packs/build.ts --library && node_modules/.bin/vite build --config apps/table/vite.config.ts"

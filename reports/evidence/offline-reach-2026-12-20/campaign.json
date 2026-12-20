@@ -1,0 +1,20 @@
+[
+  {
+    "engine": "chromium",
+    "route": "first",
+    "scenes": 36,
+    "checks": 16,
+    "finalScene": "Дом — это куда можно вернуться",
+    "errors": [],
+    "external": []
+  },
+  {
+    "engine": "webkit",
+    "route": "second",
+    "scenes": 36,
+    "checks": 16,
+    "finalScene": "Дом — это куда можно вернуться",
+    "errors": [],
+    "external": []
+  }
+]

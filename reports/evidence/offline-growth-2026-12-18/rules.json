@@ -1,0 +1,24 @@
+{
+  "base": "original-party.json",
+  "reference": ["character-math.ts", "rest.ts", "level-up.ts", "srd/classes.json"],
+  "levels": {
+    "3": 900,
+    "4": 2700,
+    "5": 6500
+  },
+  "characters": ["finn", "tess", "asya"],
+  "orderedChoices": 36,
+  "promotions": 216,
+  "skillsChecked": 3888,
+  "abilityScoresAndModifiersChecked": 1296,
+  "healthRanges": {
+    "finn-4": [40, 44],
+    "finn-5": [49, 54],
+    "tess-4": [31, 35],
+    "tess-5": [38, 43],
+    "asya-4": [31, 35],
+    "asya-5": [38, 43]
+  },
+  "damagePreserved": 7,
+  "baseUnchanged": true
+}

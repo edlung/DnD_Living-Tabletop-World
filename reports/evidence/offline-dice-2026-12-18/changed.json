@@ -1,0 +1,38 @@
+{
+  "offline": {
+    "added": ["roll-records.js", "roll-results.css", "scene-checks.css"],
+    "removed": [],
+    "modified": [
+      "SHA256SUMS.txt",
+      "combat-desk.js",
+      "companions.js",
+      "index.html",
+      "phone-dialogs.css",
+      "player.html",
+      "player.js",
+      "reader.js",
+      "rehearsal.js",
+      "roll-link.js",
+      "rolls.js",
+      "scene-checks.js",
+      "tv.html",
+      "Начать.txt"
+    ]
+  },
+  "player": {
+    "added": ["roll-records.js", "roll-results.css"],
+    "removed": [],
+    "modified": [
+      "SHA256SUMS.txt",
+      "companions.js",
+      "phone-dialogs.css",
+      "player.html",
+      "player.js",
+      "rehearsal.js",
+      "roll-link.js",
+      "rolls.js",
+      "tv.html",
+      "Начать.txt"
+    ]
+  }
+}

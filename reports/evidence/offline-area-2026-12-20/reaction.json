@@ -1,0 +1,14 @@
+{
+  "before": {
+    "diff1": ["token"],
+    "diff2": ["token"],
+    "err": "actStale",
+    "remaining": 1
+  },
+  "after": {
+    "diff1": [],
+    "diff2": [],
+    "err": null,
+    "remaining": 0
+  }
+}

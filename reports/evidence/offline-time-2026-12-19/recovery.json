@@ -1,0 +1,132 @@
+[
+  {
+    "role": "book",
+    "old": 15,
+    "oldRoundtrip": true,
+    "entries": [
+      {
+        "slot": 1,
+        "version": 16,
+        "events": 1,
+        "now": 1090,
+        "display": "18:10",
+        "at": 1150,
+        "private": true
+      },
+      {
+        "slot": 2,
+        "version": 16,
+        "events": 1,
+        "now": 1140,
+        "display": "19:00",
+        "at": 1200,
+        "private": true
+      },
+      {
+        "slot": 3,
+        "version": 16,
+        "events": 1,
+        "now": 1319,
+        "display": "21:59",
+        "at": 1379,
+        "private": true
+      },
+      {
+        "slot": 4,
+        "version": 16,
+        "events": 1,
+        "now": 1320,
+        "display": "22:00",
+        "at": 1380,
+        "private": true
+      },
+      {
+        "slot": 5,
+        "version": 16,
+        "events": 1,
+        "now": 1439,
+        "display": "23:59",
+        "at": 1499,
+        "private": true
+      },
+      {
+        "slot": 6,
+        "version": 16,
+        "events": 1,
+        "now": 1440,
+        "display": "00:00",
+        "at": 1500,
+        "private": true
+      }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  },
+  {
+    "role": "sheet",
+    "old": 15,
+    "oldRoundtrip": true,
+    "entries": [
+      {
+        "slot": 1,
+        "version": 16,
+        "events": 1,
+        "now": 1090,
+        "display": "18:10",
+        "at": 1150,
+        "private": false
+      },
+      {
+        "slot": 2,
+        "version": 16,
+        "events": 1,
+        "now": 1140,
+        "display": "19:00",
+        "at": 1200,
+        "private": false
+      },
+      {
+        "slot": 3,
+        "version": 16,
+        "events": 1,
+        "now": 1319,
+        "display": "21:59",
+        "at": 1379,
+        "private": false
+      },
+      {
+        "slot": 4,
+        "version": 16,
+        "events": 1,
+        "now": 1320,
+        "display": "22:00",
+        "at": 1380,
+        "private": false
+      },
+      {
+        "slot": 5,
+        "version": 16,
+        "events": 1,
+        "now": 1439,
+        "display": "23:59",
+        "at": 1499,
+        "private": false
+      },
+      {
+        "slot": 6,
+        "version": 16,
+        "events": 1,
+        "now": 1440,
+        "display": "00:00",
+        "at": 1500,
+        "private": false
+      }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  }
+]

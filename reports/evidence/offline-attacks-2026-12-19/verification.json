@@ -1,0 +1,47 @@
+{
+  "unitFiles": 627,
+  "unitTests": 5124,
+  "offlineAndPackageExit": 0,
+  "fullChecks": [
+    {
+      "artifact": "build",
+      "browser": "chromium",
+      "result": "passed"
+    },
+    {
+      "artifact": "build",
+      "browser": "webkit",
+      "result": "passed"
+    },
+    {
+      "artifact": "temporary ZIPs",
+      "browser": "chromium",
+      "result": "passed"
+    },
+    {
+      "artifact": "temporary ZIPs",
+      "browser": "webkit",
+      "result": "passed"
+    },
+    {
+      "artifact": "final ZIPs",
+      "browser": "chromium",
+      "result": "passed"
+    },
+    {
+      "artifact": "final ZIPs",
+      "browser": "webkit",
+      "result": "passed"
+    }
+  ],
+  "priorTemporaryRun": "Phone target reset after two invitations. Added review for a replacement and retained controls across reconnects.",
+  "focusedReruns": {
+    "chromium": 3,
+    "webkit": 3
+  },
+  "repositoryValidation": {
+    "exit": 1,
+    "step": "format:check",
+    "unchangedCampaignManifests": 53
+  }
+}

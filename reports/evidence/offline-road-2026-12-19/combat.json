@@ -1,0 +1,26 @@
+{
+  "master": "Chromium",
+  "tv": "Chromium",
+  "phone": "WebKit 320×568",
+  "firstTurn": "Финн",
+  "nextTurn": "Тэс",
+  "hiddenPreview": true,
+  "signOnlyOnMap": true,
+  "answersKept": true,
+  "record": {
+    "place": "",
+    "sign": "Вода под мостками идёт кругами, хотя ветра почти нет.",
+    "skill": "perception",
+    "id": 1,
+    "at": 1080,
+    "reveal": "Засада · Под настилом спрятались двое. Один тянет верёвку, чтобы перекрыть выход к воде.",
+    "answers": {
+      "finn": { "rev": 3, "action": "Помочь", "roll": null },
+      "tess": { "rev": 4, "action": "", "roll": { "face": 19, "bonus": 1 } },
+      "asya": { "rev": 1, "action": "", "roll": null }
+    },
+    "ended": 1080,
+    "minutes": 0,
+    "outcome": "Бой окончен"
+  }
+}

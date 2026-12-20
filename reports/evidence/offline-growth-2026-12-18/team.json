@@ -1,0 +1,33 @@
+{
+  "team": {
+    "asya": {
+      "level": 5,
+      "xp": 6500,
+      "hp": 38,
+      "log": ["take", "take", "award"]
+    },
+    "finn": {
+      "level": 5,
+      "xp": 6500,
+      "hp": 54,
+      "log": ["take", "take", "award"]
+    },
+    "tess": {
+      "level": 3,
+      "xp": 6500,
+      "hp": 24,
+      "log": ["award"]
+    }
+  },
+  "failedBookWrite": "team unchanged, one award after retry",
+  "failedPromotion": "level 3 at 24/24 until retry",
+  "lateJoinTess": true,
+  "afterShortRest": {
+    "secondWind": 3,
+    "level3Slots": 1
+  },
+  "afterLongRest": {
+    "secondWind": 3,
+    "level3Slots": 2
+  }
+}

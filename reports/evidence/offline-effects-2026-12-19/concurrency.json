@@ -1,0 +1,13 @@
+{
+  "denied": "offline",
+  "originalRevision": 2,
+  "phoneWear": "conflict",
+  "bookEdit": "applied",
+  "newRevision": 3,
+  "latest": "effect",
+  "bookAndOwner": [17, 16, 8, 6, true],
+  "storageFailure": "Лист не сохранён. Проверьте доступ к хранилищу.",
+  "afterFailure": [11, 11],
+  "afterRetry": [14, 14],
+  "secondTabRecheck": true
+}

@@ -1,0 +1,76 @@
+.act-menu [data-act-grip]:not([hidden]),
+.grip-state,
+.grip-choices,
+.grip-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 7px;
+  overflow-wrap: anywhere;
+  font: 500 14px/1.35 var(--sans);
+}
+.act-menu [data-act-grip] {
+  margin-block: 8px;
+}
+.grip-state,
+.grip-choices,
+.grip-result {
+  padding: 10px;
+  border: 1px solid #99b1a3;
+  background: #eaf4e9;
+  color: #153e36;
+  border-radius: 8px;
+}
+.grip-result {
+  gap: 3px;
+  background: #f6ecd2;
+  color: #563814;
+  border-color: #d0b57a;
+}
+.grip-result strong,
+.grip-state strong {
+  font-size: 16px;
+}
+.grip-result small {
+  font-size: 13px;
+}
+.grip-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.act-menu [data-act-grip] button {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  font: 650 15px/1.22 var(--sans);
+  padding: 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.act-menu [data-grip='menu'],
+.act-menu [data-grip='back'],
+.act-menu [data-grip='letGo'] {
+  color: #15493f;
+  background: #fffef8;
+  border: 1px solid #68968a;
+  box-shadow: 0 1px 0 #7253252e;
+}
+.act-menu [data-act-grip] button:disabled,
+.act-menu [data-act-grip][inert] button {
+  opacity: 1;
+  background: #eee7d7;
+  color: #655d50;
+  box-shadow: none;
+  border-color: #d0c5ae;
+}
+.act-menu [data-act-grip] label {
+  line-height: 1.45;
+}
+.act-menu [data-grip-target] {
+  margin-top: 7px;
+  font-size: 16px;
+}
+.act-menu.grip-open :is([data-act-tactics], [data-act-rows], .act-help, [data-act-alert]) {
+  display: none;
+}

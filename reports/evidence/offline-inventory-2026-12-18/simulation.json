@@ -1,0 +1,13 @@
+{
+  "seed": 77327,
+  "commands": 5000,
+  "coins": 2478,
+  "transfers": 2283,
+  "denied": 239,
+  "replays": 4761,
+  "itemsBefore": 150,
+  "itemsAfter": 150,
+  "balance": 566,
+  "treasuryEntries": 30,
+  "transferEntries": 30
+}

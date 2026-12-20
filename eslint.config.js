@@ -76,7 +76,7 @@ export default defineConfig(
     name: 'ltw/ignores',
     ignores: [
       '**/node_modules/**',
-      'editions/lighthouse/runtime/dice3d.min.js',
+      'editions/lighthouse/runtime/*.js',
       '**/dist/**',
       '**/build/**',
       '**/coverage/**',
@@ -141,11 +141,15 @@ export default defineConfig(
   {
     ...tseslint.configs.disableTypeChecked,
     name: 'ltw/portable-book-tests',
-    files: ['scripts/offline-table/*.mjs'],
+    files: ['scripts/offline-table/*.mjs', 'editions/lighthouse/*.mjs'],
   },
   {
     name: 'ltw/cli-entry-points',
-    files: ['scripts/**/cli.ts', 'scripts/offline-table/verify.mjs'],
+    files: [
+      'scripts/**/cli.ts',
+      'scripts/offline-table/verify.mjs',
+      'editions/lighthouse/lighthouse.mjs',
+    ],
     rules: { 'no-console': 'off' },
   },
   ...boundaryConfigs,

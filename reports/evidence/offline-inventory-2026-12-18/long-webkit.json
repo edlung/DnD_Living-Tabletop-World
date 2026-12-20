@@ -1,0 +1,62 @@
+{
+  "phone": [
+    {
+      "viewport": 320,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 390,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 568,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 844,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    }
+  ],
+  "book": [
+    {
+      "viewport": 1280,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 1024,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 768,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    },
+    {
+      "viewport": 390,
+      "overflow": 0,
+      "panel": 0,
+      "targets": 240,
+      "minHeight": 44
+    }
+  ]
+}

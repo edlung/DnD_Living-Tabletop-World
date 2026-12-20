@@ -1,0 +1,16 @@
+[
+  {
+    "feet": 5,
+    "checked": 41808,
+    "exits": 1760,
+    "diagonalExits": 1072,
+    "exitsToZero": 9
+  },
+  {
+    "feet": 10,
+    "checked": 41808,
+    "exits": 2464,
+    "diagonalExits": 1548,
+    "exitsToZero": 13
+  }
+]

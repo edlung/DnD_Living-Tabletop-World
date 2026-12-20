@@ -1,0 +1,430 @@
+{
+  "chromium": [
+    {
+      "role": "book",
+      "old": 18,
+      "new": 19,
+      "separate": true,
+      "restoredV18": true,
+      "restoredV19": true,
+      "entries": [
+        {
+          "slot": 1,
+          "place": "Бухта №1",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 9,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 3
+        },
+        {
+          "slot": 2,
+          "place": "Бухта №2",
+          "skill": "nature",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 2,
+              "bonus": 2
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        },
+        {
+          "slot": 3,
+          "place": "Бухта №3",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 8,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 4,
+          "place": "Бухта №4",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 13,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        },
+        {
+          "slot": 5,
+          "place": "Бухта №5",
+          "skill": "acrobatics",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 6,
+              "bonus": 1
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 6,
+          "place": "Бухта №6",
+          "skill": "survival",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 12,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "old": 18,
+      "new": 19,
+      "separate": true,
+      "restoredV18": true,
+      "restoredV19": true,
+      "entries": [
+        {
+          "slot": 1,
+          "place": "Бухта №1",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Осмотреться",
+            "roll": {
+              "face": 15,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 3
+        },
+        {
+          "slot": 2,
+          "place": "Бухта №2",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "В укрытие",
+            "roll": {
+              "face": 13,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 3,
+          "place": "Бухта №3",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Переговоры",
+            "roll": {
+              "face": 8,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 4,
+          "place": "Бухта №4",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Обойти",
+            "roll": {
+              "face": 13,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 5,
+          "place": "Бухта №5",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Помочь",
+            "roll": {
+              "face": 10,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 6,
+          "place": "Бухта №6",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Осмотреться",
+            "roll": {
+              "face": 14,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        }
+      ]
+    }
+  ],
+  "webkit": [
+    {
+      "role": "book",
+      "old": 18,
+      "new": 19,
+      "separate": true,
+      "restoredV18": true,
+      "restoredV19": true,
+      "entries": [
+        {
+          "slot": 1,
+          "place": "Бухта №1",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 8,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 3
+        },
+        {
+          "slot": 2,
+          "place": "Бухта №2",
+          "skill": "nature",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 19,
+              "bonus": 2
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        },
+        {
+          "slot": 3,
+          "place": "Бухта №3",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 11,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 4,
+          "place": "Бухта №4",
+          "skill": "perception",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 4,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        },
+        {
+          "slot": 5,
+          "place": "Бухта №5",
+          "skill": "acrobatics",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 13,
+              "bonus": 1
+            }
+          },
+          "secret": true,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 6,
+          "place": "Бухта №6",
+          "skill": "survival",
+          "answer": {
+            "rev": 2,
+            "action": "",
+            "roll": {
+              "face": 9,
+              "bonus": 3
+            }
+          },
+          "secret": true,
+          "revealed": true,
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "role": "player",
+      "old": 18,
+      "new": 19,
+      "separate": true,
+      "restoredV18": true,
+      "restoredV19": true,
+      "entries": [
+        {
+          "slot": 1,
+          "place": "Бухта №1",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Осмотреться",
+            "roll": {
+              "face": 3,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 3
+        },
+        {
+          "slot": 2,
+          "place": "Бухта №2",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "В укрытие",
+            "roll": {
+              "face": 17,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 3,
+          "place": "Бухта №3",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Переговоры",
+            "roll": {
+              "face": 9,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 4,
+          "place": "Бухта №4",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Обойти",
+            "roll": {
+              "face": 10,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 5,
+          "place": "Бухта №5",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Помочь",
+            "roll": {
+              "face": 16,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        },
+        {
+          "slot": 6,
+          "place": "Бухта №6",
+          "skill": "perception",
+          "answer": {
+            "rev": 3,
+            "action": "Осмотреться",
+            "roll": {
+              "face": 1,
+              "bonus": 3
+            }
+          },
+          "secret": false,
+          "revealed": false,
+          "stock": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "baseline": {
+    "lighthouse-offline.zip": "eeece4e10c4ed86b9cb68ad25e1b9ab201018dd7d32ae2ce485b6443f3cc2786",
+    "lighthouse-player.zip": "fb409ba2b81dec8ebbad56ecd08bcf1bb883a960153c8b8cf2a698eab3e9bbe4"
+  },
+  "archives": {
+    "lighthouse-player.zip": {
+      "sha256": "512d189b39b072808f31e6a772ec1ed6f17d2dbb9ee4a8b90bfbdb86ef082672",
+      "files": 71,
+      "checksumsVerified": 70,
+      "identicalToBuild": 69,
+      "bookOnlyFiles": 0
+    },
+    "lighthouse-offline.zip": {
+      "sha256": "be28f1eacd712e8aefd349019231d4c9c82c6af328aeae323ee5c24a3c0db571",
+      "files": 211,
+      "checksumsVerified": 210,
+      "identicalToBuild": 209,
+      "bookOnlyFiles": 140
+    }
+  }
+}

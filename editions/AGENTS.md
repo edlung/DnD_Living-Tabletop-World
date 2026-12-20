@@ -6,8 +6,11 @@ worker's initial download. Keep saved games separate. Never import a standalone 
 
 ## Lighthouse for three
 
-`lighthouse/` contains the files of the portable edition from `510463b6`. They open from disk,
-including the first run. The portable book and player guides are `offline.txt` and `player.txt`.
+`lighthouse/` contains the files of the portable edition, first from `510463b6`,
+then with the work of 2026-12-17 to 2026-12-20. They open from disk, including the first run.
+`LIGHTHOUSE_MODULES.md` says what each module owns: read the paragraph of the feature you touch.
+`lighthouse.mjs` (`pnpm run lighthouse:lan`) is the optional local network launcher.
+`lan-files.json` is a copy of `files.json` that `--pack` writes; `runtime/` holds bundled libraries. The portable book and player guides are `offline.txt` and `player.txt`.
 `files.json` lists the shared player files and the additional DM-only files. No DM data, private
 art or session notes belong in the player download or on the TV. The ZIPs and user guide are in
 `docs/design/offline-table/`. Update the file lists with any source changes, then run

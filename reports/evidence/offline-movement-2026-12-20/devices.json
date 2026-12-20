@@ -1,0 +1,91 @@
+{
+  "profiles": {
+    "dm": "Chromium 1280x800",
+    "tv": "Chromium 1280x720",
+    "finn": "WebKit mobile 320x568",
+    "asya": "WebKit mobile 390x844"
+  },
+  "cases": [
+    {
+      "name": "detour",
+      "cost": "30 фт · останется 0 фт",
+      "balance": "Осталось 30 из 30 фт",
+      "description": "Б3 → Ж3 · 6 кл.",
+      "allowed": true,
+      "drawnSteps": 6,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "blocked",
+      "cost": "45 фт · не хватает 15 фт",
+      "balance": "Осталось 30 из 30 фт",
+      "description": "Б3 → К3 · 9 кл.",
+      "allowed": false,
+      "drawnSteps": 9,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "mud",
+      "cost": "10 фт · ×2 на 1 кл. · останется 20 фт",
+      "balance": "Осталось 30 из 30 фт",
+      "description": "Б3 → В3 · 1 кл.",
+      "allowed": true,
+      "drawnSteps": 1,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "budget",
+      "cost": "45 фт · не хватает 15 фт",
+      "balance": "Осталось 30 из 30 фт",
+      "description": "Б3 → К3 · 9 кл.",
+      "allowed": false,
+      "drawnSteps": 9,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "dash",
+      "cost": "45 фт · останется 15 фт",
+      "balance": "Осталось 60 из 60 фт",
+      "description": "Б3 → К3 · 9 кл.",
+      "allowed": true,
+      "drawnSteps": 9,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "review",
+      "cost": "45 фт · останется 15 фт",
+      "balance": "Осталось 60 из 60 фт",
+      "description": "Б3 → К3 · 9 кл.",
+      "allowed": true,
+      "drawnSteps": 9,
+      "overflow": false,
+      "actionInView": true
+    },
+    {
+      "name": "asya",
+      "cost": "25 фт · останется 5 фт",
+      "balance": "Осталось 30 из 30 фт",
+      "description": "Б5 → Ж3 · 5 кл.",
+      "allowed": true,
+      "drawnSteps": 5,
+      "overflow": false,
+      "actionInView": true
+    }
+  ],
+  "committed": {
+    "dock-keepers": [
+      {
+        "round": 1,
+        "who": 0,
+        "spent": 45,
+        "boost": 30
+      }
+    ]
+  },
+  "reverted": null
+}

@@ -1,0 +1,186 @@
+{
+  "units": "CSS px",
+  "sizes": [
+    [320, 480],
+    [320, 568],
+    [360, 740],
+    [375, 667],
+    [390, 844],
+    [412, 915],
+    [430, 932],
+    [480, 320],
+    [568, 320],
+    [640, 360],
+    [667, 375],
+    [740, 360],
+    [844, 390],
+    [915, 412],
+    [932, 430]
+  ],
+  "barAfter": {
+    "portrait": 62,
+    "landscape": 52
+  },
+  "browsers": {
+    "chromium": [
+      {
+        "build": "before",
+        "hero": "asya",
+        "healthBottom": [419, 424, 611, 619, 632, 646, 658, 264, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          683, 688, 875, 811, 824, 838, 850, 497, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "before",
+        "hero": "tess",
+        "healthBottom": [441, 445, 634, 619, 632, 646, 658, 286, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          705, 709, 898, 811, 824, 838, 850, 518, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "before",
+        "hero": "finn",
+        "healthBottom": [419, 424, 611, 619, 632, 646, 658, 264, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          683, 688, 875, 811, 824, 838, 850, 497, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "asya",
+        "healthBottom": [264, 297, 298, 300, 308, 315, 321, 197, 197, 248, 248, 148, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 468, 469, 471, 479, 486, 492, 368, 368, 419, 419, 287, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "tess",
+        "healthBottom": [264, 326, 298, 329, 335, 338, 341, 197, 197, 248, 248, 154, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 497, 469, 500, 506, 509, 512, 368, 368, 419, 419, 300, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "finn",
+        "healthBottom": [264, 297, 298, 300, 308, 315, 321, 197, 197, 248, 248, 148, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 468, 469, 471, 479, 486, 492, 368, 368, 419, 419, 287, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      }
+    ],
+    "webkit": [
+      {
+        "build": "before",
+        "hero": "asya",
+        "healthBottom": [419, 424, 611, 619, 632, 646, 658, 264, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          683, 688, 875, 811, 824, 838, 850, 497, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "before",
+        "hero": "tess",
+        "healthBottom": [441, 445, 634, 619, 632, 646, 658, 286, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          705, 709, 898, 811, 824, 838, 850, 518, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "before",
+        "hero": "finn",
+        "healthBottom": [419, 424, 611, 619, 632, 646, 658, 264, 264, 265, 266, 274, 279, 282, 282],
+        "abilitiesBottom": [
+          683, 688, 875, 811, 824, 838, 850, 497, 497, 431, 432, 440, 445, 448, 448
+        ],
+        "abilitiesVisible": {
+          "portrait": 3,
+          "landscape": 0
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "asya",
+        "healthBottom": [264, 297, 298, 300, 308, 315, 321, 197, 197, 248, 248, 148, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 468, 469, 471, 479, 486, 492, 368, 368, 419, 419, 287, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "tess",
+        "healthBottom": [264, 326, 298, 329, 335, 338, 341, 197, 197, 248, 248, 154, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 497, 469, 500, 506, 509, 512, 368, 368, 419, 419, 300, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      },
+      {
+        "build": "after",
+        "hero": "finn",
+        "healthBottom": [264, 297, 298, 300, 308, 315, 321, 197, 197, 248, 248, 148, 148, 148, 148],
+        "abilitiesBottom": [
+          403, 468, 469, 471, 479, 486, 492, 368, 368, 419, 419, 287, 287, 287, 287
+        ],
+        "abilitiesVisible": {
+          "portrait": 7,
+          "landscape": 4
+        },
+        "horizontalOverflows": 0
+      }
+    ]
+  }
+}

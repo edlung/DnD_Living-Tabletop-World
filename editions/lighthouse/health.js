@@ -1,129 +1,155 @@
+// The card and its fixed shortcut display the same confirmed record. Local
+// drafts remain visible only on their originating sheet until saved or discarded.
 (() => {
-  const { el, read, write, exclusive, tell } = window.AtTable;
-  const { clamp, adjust } = window.TableVitals;
-  const previous = new Map();
-  const heroes = window.LighthouseHeroes;
-  const pending = new Map();
-  let active;
-  function saved(id) {
-    const n = read('hp-' + id);
-    return window.TableData.health(n, heroes[id].hp) ? n : heroes[id].hp;
-  }
-  // A temporary adjustment is a delta. Preview it against the same saved
-  // total that the next confirmed write will use, even after another tab edits.
-  function value(id, latest = saved(id)) {
-    const draft = pending.get(id);
-    return draft ? clamp(latest + draft.value - draft.base, heroes[id].hp) : latest;
-  }
-  function refresh() {
+  const { el, tell } = window.AtTable;
+  const rules = window.LifeRules;
+  let active, visible, reread;
+  const value = (id) => window.LifeSheet.current(id)?.hp;
+  function refresh(rechecked = false) {
     const id = active;
     if (!id) return;
-    const hp = value(id),
-      max = heroes[id].hp;
-    const card = el('hero-card');
-    const set = (selector, disabled) => {
-      card.querySelector(selector).disabled = disabled;
-    };
-    const text = hp + ' / ' + max;
-    if (el('hero-hp').textContent !== text) el('hero-hp').textContent = text;
-    card
-      .querySelector('[data-adjust-hp]')
-      .setAttribute('aria-label', 'Здоровье ' + text + ' · Урон и лечение');
-    set('[data-hp="-1"]', hp === 0);
-    set('[data-hp="1"]', hp === max);
-    card.querySelector('[data-zero]').hidden = hp > 0;
-    const correction = card.querySelector('[data-correction]');
-    const last = previous.get(id);
-    if (last && (hp !== last.to || last.saved !== saved(id))) previous.delete(id);
-    correction.hidden = !previous.has(id);
-    if (!correction.hidden) {
-      correction.querySelector('span').textContent = `Здоровье · ${last.from} → ${hp}`;
-      correction
-        .querySelector('button')
-        .setAttribute('aria-label', `Отменить изменение здоровья · вернуть ${last.from}`);
+    const io = window.LifeSheet;
+    const d = io.current(id),
+      max = rules.limit(id, d);
+    // A sibling tab can observe the scalar HP key just before its matching
+    // journal arrives. Keep the confirmed display during that short interval.
+    // Any click still reads both keys again inside the write lock.
+    if (!d && !io.shared && visible && rechecked !== true) {
+      reread ??= setTimeout(() => refresh(true), 100);
+      return;
     }
-    const warning = card.querySelector('[data-temporary]');
-    warning.hidden = !pending.size;
-    if (pending.size) {
-      const names = [...pending.keys()].map((k) => heroes[k].name).join(', ');
+    clearTimeout(reread);
+    reread = undefined;
+    const card = el('hero-card'),
+      find = (s) => card.querySelector(s);
+    const hp = d?.hp ?? '—',
+      text = hp + ' / ' + max;
+    if (el('hero-hp').textContent !== text) el('hero-hp').textContent = text;
+    find('[data-pocket-hp]').textContent = hp + '/' + max;
+    find('[data-adjust-hp]').setAttribute('aria-label', 'Здоровье ' + text + ' · Урон и лечение');
+    const locked = !d || !io.ready(id);
+    find('[data-hp="-1"]').disabled = locked || (!hp && !d?.temp);
+    find('[data-hp="1"]').disabled = locked || hp === max;
+    find('[data-zero]').hidden = hp !== 0;
+    const state = find('[data-life-alert]');
+    const importing =
+      io.shared &&
+      d?.version === 0 &&
+      !io.local(id)?.cap &&
+      window.LifeView.different(d, io.local(id));
+    state.textContent = io.sending.has(id)
+      ? io.shared
+        ? 'Ждём подтверждения книги…'
+        : 'Сохраняем…'
+      : !d || (locked && !io.draft.has(id))
+        ? io.shared
+          ? io.hint(id)
+          : 'Не удалось прочитать здоровье. Проверьте копию листа.'
+        : importing
+          ? 'На личном листе другие значения. Откройте здоровье, чтобы сверить их перед первым изменением.'
+          : '';
+    const magic =
+      id === 'asya' && io.shared ? window.SheetInventory.current(id)?.powers?.magic : null;
+    if (!state.textContent && magic)
+      state.textContent =
+        window.SpellRules.notice(magic) ||
+        (!window.ActionSheet.personal(id) ? window.SpellRules.summary(magic.focus) : '');
+    state.hidden = !state.textContent;
+    const temp = find('[data-life-temp]');
+    temp.hidden = !d?.temp;
+    temp.textContent = d?.temp ? 'Временные +' + d.temp : '';
+    const flags = find('[data-life-flags]');
+    flags.hidden = !d?.states.length;
+    flags.textContent = d ? rules.summary(d.states) : '';
+    const correction = find('[data-correction]'),
+      undo = find('[data-undo-hp]');
+    const last = d?.log[0];
+    const reversible = !!last && io.canUndo(id, d);
+    correction.hidden = !last || io.draft.has(id) || (!io.shared && !reversible);
+    if (!correction.hidden) {
+      correction.querySelector('span').textContent =
+        rules.author(last, true) + rules.describe(last);
+      undo.hidden = !reversible;
+      undo.disabled = locked;
+      undo.setAttribute('aria-label', 'Отменить · ' + rules.describe(last));
+    }
+    const warning = find('[data-temporary]');
+    warning.hidden = !io.draft.size;
+    if (io.draft.size) {
+      const names = [...io.draft.keys()].map((k) => window.LighthouseHeroes[k].name).join(', ');
       warning.querySelector('span').textContent =
         'Временно в этом окне · ' + names + '. При перезагрузке или закрытии изменения пропадут.';
-      warning.querySelector('[data-retry]').hidden = !pending.has(id);
-      const jump = warning.querySelector('[data-open-pending]');
-      const other = [...pending.keys()].find((k) => k !== id);
+      find('[data-retry]').hidden = find('[data-discard-life]').hidden = !io.draft.has(id);
+      const jump = find('[data-open-pending]');
+      const other = [...io.draft.keys()].find((k) => k !== id);
       jump.hidden = !other;
       if (other) {
         jump.dataset.openPending = other;
         jump.textContent = 'Открыть ' + { asya: 'Асю', tess: 'Тэс', finn: 'Финна' }[other];
       }
     }
-  }
-  function change(id, delta, confirm, undo) {
-    return exclusive(() => {
-      const latest = saved(id);
-      const draft = pending.get(id);
-      const base = draft?.base ?? latest;
-      const max = heroes[id].hp;
-      const before = value(id, latest);
-      if (confirm && (confirm.before !== before || confirm.saved !== latest)) return;
-      if (undo && (previous.get(id) !== undo || before !== undo.to || latest !== undo.saved)) {
-        refresh();
-        return tell('Здоровье уже изменилось. Проверьте текущее значение.');
-      }
-      const adjusted = clamp(before + delta, max);
-      if (delta && adjusted === before) return;
-      const stored = adjusted === latest || write('hp-' + id, adjusted);
-      if (stored) pending.delete(id);
-      else if (delta) pending.set(id, { base: latest, value: adjusted });
-      if (undo || (!delta && base !== latest)) previous.delete(id);
-      else if (delta)
-        previous.set(id, { from: before, to: adjusted, saved: stored ? adjusted : latest });
-      else if (stored && previous.has(id)) previous.get(id).saved = adjusted;
-      if (confirm) confirm.applied = true;
-      refresh();
-      if (undo && active === id)
-        el('hero-card').querySelector('[data-adjust-hp]').focus({ preventScroll: true });
-    });
-  }
-  function edit(id) {
-    adjust({
-      person: heroes[id],
-      snapshot: () => ({ before: value(id), saved: saved(id) }),
-      async commit(start, after) {
-        await change(id, after - start.before, start);
-        return start.applied;
-      },
-    });
+    const option = document.querySelector('[data-hero="' + id + '"] [data-seat-life]');
+    if (option) option.textContent = d ? ' · ♥ ' + hp + '/' + max : '';
+    visible = d;
+    window.dispatchEvent(new Event('life-change'));
   }
   function bind(id, selectHero) {
     active = id;
-    const card = el('hero-card');
-    card.querySelectorAll('[data-hp]').forEach((b) => {
-      b.onclick = () => void change(id, Number(b.dataset.hp));
-    });
-    card.querySelector('[data-adjust-hp]').onclick = () => edit(id);
-    card.querySelector('[data-undo-hp]').onclick = () => {
-      const last = previous.get(id);
-      if (last) void change(id, last.from - last.to, null, last);
+    visible = null;
+    const io = window.LifeSheet,
+      card = el('hero-card'),
+      find = (s) => card.querySelector(s);
+    const perform = async (op, amount) => {
+      if (!visible || !io.ready(id)) return;
+      const error = await io.send(
+        id,
+        {
+          type: 'life',
+          op,
+          version: visible.version,
+          ...(amount ? { amount } : {}),
+        },
+        { step: amount === 1 },
+      );
+      if (error) tell(window.TradeRules.errors[error]);
+      else if (op === 'undo' && active === id)
+        find('[data-adjust-hp]').focus({ preventScroll: true });
     };
-    const jump = card.querySelector('[data-open-pending]');
+    find('[data-hp="-1"]').onclick = () => perform('damage', 1);
+    find('[data-hp="1"]').onclick = () => perform('heal', 1);
+    find('[data-undo-hp]').onclick = () => perform('undo');
+    find('[data-adjust-hp]').onclick = () => window.LifeView.open(id, io);
+    card.querySelectorAll('[data-life-link]').forEach((b) => {
+      b.onclick = () => window.LifeView.open(id, io, b.dataset.lifeLink);
+    });
+    const jump = find('[data-open-pending]');
     jump.onclick = () => selectHero(jump.dataset.openPending);
-    card.querySelector('[data-retry]').onclick = () => void change(id, 0);
+    find('[data-retry]').onclick = async () => {
+      if (await io.send(id, null, { retry: true }))
+        tell('Повтор не удался. Проверьте остаток и доступ к хранилищу.');
+    };
+    find('[data-discard-life]').onclick = () => {
+      if (window.confirm('Сбросить временную правку здоровья этого героя?')) {
+        io.draft.delete(id);
+        refresh();
+      }
+    };
     refresh();
   }
   window.AtTable.watchSaved(() => {
-    let changed = false;
-    for (const [id, last] of previous) {
-      if (saved(id) !== last.saved) {
-        previous.delete(id);
-        if (active === id) changed = true;
-      }
-    }
     if (
-      changed ||
-      (active && el('hero-hp').textContent !== value(active) + ' / ' + heroes[active].hp)
+      active &&
+      !window.LifeSheet.shared &&
+      JSON.stringify(window.LifeSheet.current(active)) !== JSON.stringify(visible)
     )
       refresh();
   });
-  window.SheetHealth = { bind, dirty: () => pending.size > 0, value };
+  window.addEventListener('inventory-change', refresh);
+  window.SheetHealth = {
+    bind,
+    refresh,
+    value,
+    pending: () => [...window.LifeSheet.draft.keys()],
+    dirty: () => window.LifeSheet.draft.size > 0,
+  };
 })();

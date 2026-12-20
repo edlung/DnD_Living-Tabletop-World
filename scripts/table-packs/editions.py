@@ -13,6 +13,8 @@ ROOT = Path(__file__).resolve().parents[2]
 EDITIONS = ROOT / 'editions'
 BOOK = EDITIONS / 'lighthouse'
 LIBRARY = EDITIONS / 'illustrated'
+# The local network launcher reads its own copy of the two file lists.
+LAN_LIST = 'lan-files.json'
 ARCHIVES = ROOT / 'docs/design/offline-table'
 SITE = ROOT / 'apps/table/dist'
 INDEX = 'campaigns/interface/index.html'
@@ -64,6 +66,8 @@ def check_library():
 
 def portable_files():
     roles = json.loads((EDITIONS / 'files.json').read_bytes())
+    if (BOOK / LAN_LIST).read_bytes() != (EDITIONS / 'files.json').read_bytes():
+        raise ValueError(f'{LAN_LIST} differs from files.json. Rebuild with --pack.')
     player = set(roles['player'])
     master = set(roles['master'])
     if (len(player) != len(roles['player']) or len(master) != len(roles['master'])
@@ -92,7 +96,7 @@ def pack(path, files):
         for name, data in sorted(files.items()):
             info = ZipInfo(name, (2026, 12, 12, 0, 0, 0))
             info.compress_type = ZIP_DEFLATED
-            info.external_attr = 0o100644 << 16
+            info.external_attr = (0o100755 if name == 'Start.command' else 0o100644) << 16
             archive.writestr(info, data)
 
 
@@ -110,6 +114,8 @@ def main():
     mode.add_argument('--pack', action='store_true', help='rebuild the two portable ZIPs')
     args = parser.parse_args()
     references = check_library()
+    if args.pack:
+        shutil.copyfile(EDITIONS / 'files.json', BOOK / LAN_LIST)
     archives = []
     for path, files in portable_files():
         if args.pack:

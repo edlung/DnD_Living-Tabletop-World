@@ -1,0 +1,218 @@
+[
+  {
+    "engine": "chromium",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 1,
+        "receipts": 1,
+        "coins": 93,
+        "stock": 2,
+        "till": 107,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 97,
+        "stock": 3,
+        "till": 103,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 90,
+        "stock": 2,
+        "till": 110,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 94,
+        "stock": 3,
+        "till": 106,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 87,
+        "stock": 2,
+        "till": 113,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 91,
+        "stock": 3,
+        "till": 109,
+        "hero": 0
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 93,
+        "stock": 2,
+        "till": 107,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 97,
+        "stock": 3,
+        "till": 103,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 90,
+        "stock": 2,
+        "till": 110,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 94,
+        "stock": 3,
+        "till": 106,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 87,
+        "stock": 2,
+        "till": 113,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 91,
+        "stock": 3,
+        "till": 109,
+        "hero": 0
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 93,
+        "stock": 2,
+        "till": 107,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 97,
+        "stock": 3,
+        "till": 103,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 90,
+        "stock": 2,
+        "till": 110,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 94,
+        "stock": 3,
+        "till": 106,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 87,
+        "stock": 2,
+        "till": 113,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 91,
+        "stock": 3,
+        "till": 109,
+        "hero": 0
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "coins": 93,
+        "stock": 2,
+        "till": 107,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "coins": 97,
+        "stock": 3,
+        "till": 103,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "coins": 90,
+        "stock": 2,
+        "till": 110,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "coins": 94,
+        "stock": 3,
+        "till": 106,
+        "hero": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "coins": 87,
+        "stock": 2,
+        "till": 113,
+        "hero": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "coins": 91,
+        "stock": 3,
+        "till": 109,
+        "hero": 0
+      }
+    ]
+  }
+]

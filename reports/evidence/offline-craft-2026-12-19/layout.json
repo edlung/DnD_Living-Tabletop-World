@@ -1,0 +1,160 @@
+[
+  {
+    "book": "Chromium",
+    "phone": "Chromium touch",
+    "views": [
+      "book start",
+      "phone start",
+      "gather",
+      "inventory",
+      "source editor",
+      "long source",
+      "need materials",
+      "upgrade",
+      "presets",
+      "recipe editor",
+      "recipes",
+      "long upgrade",
+      "after gathering",
+      "history"
+    ],
+    "measurements": 112,
+    "sizes": {
+      "320x568": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "360x740": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "390x844": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "568x320": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "844x390": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "768x1024": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "1024x640": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "1280x800": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      }
+    }
+  },
+  {
+    "book": "Chromium",
+    "phone": "WebKit touch",
+    "views": [
+      "book start",
+      "phone start",
+      "gather",
+      "inventory",
+      "source editor",
+      "long source",
+      "need materials",
+      "upgrade",
+      "presets",
+      "recipe editor",
+      "recipes",
+      "long upgrade",
+      "after gathering",
+      "history"
+    ],
+    "measurements": 112,
+    "sizes": {
+      "320x568": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "360x740": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "390x844": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "568x320": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "844x390": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "768x1024": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "1024x640": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      },
+      "1280x800": {
+        "dialogs": 14,
+        "totalControls": 128,
+        "minHeight": 46,
+        "maxOverflow": 0,
+        "overlap": 0
+      }
+    }
+  }
+]

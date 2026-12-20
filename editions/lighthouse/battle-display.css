@@ -1,0 +1,240 @@
+/* The number on a token identifies the same piece throughout the fight.
+   Names and squares remain separate from the painting. */
+
+#frame {
+  container-name: audience;
+}
+@container audience (min-width: 1px) {
+  :is(#frame, #cast-preview) .battle-view {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 32%;
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 2cqh 2cqw;
+    padding: 4.9cqh 4.5cqw 0;
+    background: radial-gradient(ellipse at 30% 60%, #1d3549, #080f1c 74%);
+  }
+  :is(#frame, #cast-preview) .battle-caption {
+    grid-column: 1/-1;
+    padding: 0;
+    gap: 1.5cqw;
+    font-variant-numeric: lining-nums tabular-nums;
+  }
+  :is(#frame, #cast-preview) .battle-caption h1 {
+    font-size: min(2.85cqw, 5.8cqh);
+    line-height: 1.1;
+    text-align: center;
+  }
+  :is(#frame, #cast-preview) .battle-caption .fine {
+    color: #ffda96;
+    font-size: min(2.05cqw, 4.6cqh);
+    letter-spacing: 0.06em;
+  }
+  :is(#frame, #cast-preview) .battle-caption > span:last-child {
+    font: 600 min(2.05cqw, 4.6cqh)/1.2 var(--sans);
+    text-align: right;
+    color: #ffdf9d;
+  }
+  :is(#frame, #cast-preview) .battle-space {
+    min-width: 0;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-grid {
+    background-size: 10% 12.5%;
+    background-image:
+      linear-gradient(90deg, #fff5ccad 1px, #26170966 1px 2px, transparent 2px),
+      linear-gradient(#fff5ccad 1px, #26170966 1px 2px, transparent 2px);
+    box-shadow: inset 0 0 0 1px #e8c882;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-field {
+    box-shadow:
+      0 0 0 1px #edd69599,
+      0 0 2.8cqh #070e1d;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-token {
+    overflow: visible;
+    border-width: min(0.3cqw, 0.42cqh);
+    border-color: #fff1d2;
+    background: #12273e;
+    width: 8.8%;
+    box-shadow:
+      0 0 0 0.2cqh #0a1529,
+      0 0 1cqh #071025;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-token img {
+    border-radius: 50%;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-token.active {
+    outline: min(0.56cqw, 0.66cqh) solid #ffd16b;
+    border-color: #38321a;
+    z-index: 1;
+  }
+  :is(#frame, #cast-preview) .battle-key {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: grid;
+    gap: 1.1cqh;
+    align-content: center;
+    min-height: 0;
+  }
+  :is(#frame, #cast-preview) .battle-key li {
+    border-bottom: 1px solid #e8d49a4f;
+    padding: 1.7cqh 0.75cqw;
+    display: grid;
+    align-items: center;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.9cqw;
+    font: 600 min(1.87cqw, 4cqh)/1.18 var(--sans);
+  }
+  :is(#frame, #cast-preview) .battle-key strong {
+    color: #ffdc9a;
+    font-variant-numeric: tabular-nums;
+  }
+  :is(#frame, #cast-preview) .battle-key [aria-current] {
+    background: #ffdc9a;
+    color: #132032;
+    border-radius: 0.5cqh;
+  }
+  :is(#frame, #cast-preview) .battle-key [aria-current] strong {
+    color: inherit;
+  }
+  :is(#frame, #cast-preview) .battle-key b,
+  :is(#frame, #cast-preview, .move-board) .battle-token b {
+    display: grid;
+    place-items: center;
+    background: #0f2237;
+    color: #fff2ce;
+    outline: 0.08em solid #ffe4ad;
+    border-radius: 50%;
+    font: 700 min(1.8cqw, 3.9cqh)/1 var(--sans);
+    width: 1.55em;
+    aspect-ratio: 1;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-token b {
+    position: absolute;
+    left: -6%;
+    bottom: -6%;
+    font-size: min(3.15cqw, 3.9cqh);
+    width: 1.3em;
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-token.active b {
+    background: #ffdc81;
+    color: #0d192a;
+    outline-color: #142237;
+  }
+
+  :is(#frame, #cast-preview, .move-board) .battle-field {
+    width: min(95cqw, 118cqh);
+    margin: min(4cqw, 5.5cqh) 0 0 min(4cqw, 5.5cqh);
+  }
+  :is(#frame, #cast-preview, .move-board) .battle-axis {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    color: #ffdfa7;
+    font: 600 min(2.85cqw, 3.6cqh)/1 var(--sans);
+  }
+  .battle-axis.columns {
+    grid-template-columns: repeat(10, 1fr);
+    inset: -6% 0 100%;
+  }
+  .battle-axis.rows {
+    grid-template-rows: repeat(8, 1fr);
+    inset: 0 100% 0 -5%;
+  }
+}
+
+/* Gold always means the turn. The arrow and four mint corners show a move,
+   including a move made out of turn. Both survive reduced motion. */
+.move-origin,
+.move-landing {
+  position: absolute;
+  pointer-events: none;
+  width: 10%;
+  height: 12.5%;
+  z-index: 2;
+  color: #88ffed;
+  filter: drop-shadow(0 1px 1px #09111e);
+}
+.move-origin::before,
+.move-origin::after {
+  content: '';
+  position: absolute;
+}
+.move-origin::before {
+  inset: 12%;
+  border: dashed clamp(1px, 0.35cqw, 8px) currentColor;
+  border-radius: 50%;
+  background: #081b2de0;
+}
+.move-origin::after {
+  inset: 26%;
+  background: currentColor;
+  clip-path: polygon(0 41%, 61% 41%, 40% 19%, 54% 5%, 99% 50%, 54% 95%, 40% 81%, 61% 59%, 0 59%);
+  transform: rotate(var(--direction));
+}
+.move-landing {
+  border: clamp(2px, 0.52cqw, 12px) solid;
+  clip-path: polygon(
+    0 0,
+    26% 0,
+    26% 26%,
+    74% 26%,
+    74% 0,
+    100% 0,
+    100% 26%,
+    74% 26%,
+    74% 74%,
+    100% 74%,
+    100% 100%,
+    74% 100%,
+    74% 74%,
+    26% 74%,
+    26% 100%,
+    0 100%,
+    0 74%,
+    26% 74%,
+    26% 26%,
+    0 26%
+  );
+}
+.battle-transfer {
+  grid-column: 2/-1;
+  justify-self: start;
+  padding: 0.2em 0.48em;
+  background: #91f5dd;
+  color: #082334;
+  border-radius: 0.18em;
+  font-size: 0.95em;
+  font-variant-numeric: tabular-nums;
+}
+.battle-key li:has(.battle-transfer) {
+  row-gap: 0.28em;
+}
+
+.battle-key .battle-grip {
+  display: block;
+  color: #ffe4a8;
+  font: 650 0.8em/1.2 var(--sans);
+}
+:is(#frame, #cast-preview) .battle-key:has(.battle-grip) li {
+  padding-block: 0.9cqh;
+}
+.battle-key [aria-current] .battle-grip {
+  color: inherit;
+}
+
+.battle-field .spell-zone {
+  position: absolute;
+  width: 10%;
+  height: 12.5%;
+  background: #fa9e326b;
+  box-shadow: inset 0 0 0 2px #ffe6a5;
+  pointer-events: none;
+}
+.battle-key li[data-zone] {
+  box-shadow: inset 5px 0 #ffae55;
+}
+.battle-key li[data-zone] b {
+  outline: 3px solid #ffae55;
+  outline-offset: 2px;
+}

@@ -3,11 +3,11 @@
   const { esc, icon, panel } = window.AtTable;
   const clamp = (value, max) => Math.max(0, Math.min(max, value));
 
-  function overlay(body) {
+  function overlay(body, title = 'Урон и лечение') {
     const dialog = document.createElement('dialog');
     dialog.className = 'encounter-adjust';
     dialog.setAttribute('aria-labelledby', 'adjust-title');
-    dialog.innerHTML = `<header class="panel-head"><h2 id="adjust-title">Урон и лечение</h2>
+    dialog.innerHTML = `<header class="panel-head"><h2 id="adjust-title">${esc(title)}</h2>
       <button class="icon-button" aria-label="Отмена" data-cancel-health>${icon('close')}</button></header>
       <div class="panel-body">${body}<p class="panel-feedback" role="status"></p></div>`;
     document.body.append(dialog);
@@ -64,5 +64,5 @@
     amount.focus();
     amount.select();
   }
-  window.TableVitals = { adjust, clamp };
+  window.TableVitals = { adjust, clamp, overlay };
 })();

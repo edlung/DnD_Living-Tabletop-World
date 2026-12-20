@@ -1,0 +1,9 @@
+{
+  "mode": "public fight",
+  "missNotified": true,
+  "openPhoneFromField": true,
+  "tvTurnBeforeReset": 2,
+  "tvTurnAfterReset": 1,
+  "lastStatus": "cancel",
+  "restoredNPC": "10 / 10"
+}

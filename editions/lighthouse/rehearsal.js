@@ -56,7 +56,7 @@
        ${Object.entries(approaches)
          .map(
            ([key, [label]]) =>
-             `<button class="subtle" data-plan="${key}">${label} · ${dice.abilities[key]} ${signed(dice.bonus(heroes[actor], key))}</button>`,
+             `<button class="subtle" data-plan="${key}">${label} · ${dice.abilities[key]} ${signed(dice.bonus(window.GrowthStats.current(actor), key))}</button>`,
          )
          .join('')}`,
       );
@@ -84,7 +84,7 @@
       d.querySelector('[data-right]').onclick = throwDie;
     }
     function throwDie() {
-      const bonus = dice.bonus(heroes[actor], skill);
+      const bonus = dice.bonus(window.GrowthStats.current(actor), skill);
       const d = step(
         4,
         'Одна проверка',
@@ -96,7 +96,7 @@
         roll = dice.create(actor, 20, 1, bonus, skill);
         d.close();
         el('throw').addEventListener('throw-end', resolve, { once: true });
-        void dice.play(roll);
+        void dice.play(roll, { practice: true });
       };
     }
     function resolve() {

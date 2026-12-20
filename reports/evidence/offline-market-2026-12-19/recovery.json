@@ -1,0 +1,120 @@
+[
+  {
+    "role": "book",
+    "oldArchiveVersion": 20,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredOpenAndClosed": true,
+    "soldAfterRestore": true,
+    "version": 21,
+    "entries": [
+      {
+        "slot": 1,
+        "source": "У пристани №1",
+        "carriedLoot": true,
+        "open": true,
+        "merchant": 64,
+        "party": 11
+      },
+      {
+        "slot": 2,
+        "source": "У пристани №2",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 51,
+        "party": 0
+      },
+      {
+        "slot": 3,
+        "source": "У пристани №3",
+        "carriedLoot": false,
+        "open": true,
+        "merchant": 52,
+        "party": 0
+      },
+      {
+        "slot": 4,
+        "source": "У пристани №4",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 53,
+        "party": 0
+      },
+      {
+        "slot": 5,
+        "source": "У пристани №5",
+        "carriedLoot": false,
+        "open": true,
+        "merchant": 54,
+        "party": 0
+      },
+      {
+        "slot": 6,
+        "source": "У пристани №6",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 55,
+        "party": 0
+      }
+    ]
+  },
+  {
+    "role": "player",
+    "oldArchiveVersion": 20,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredOpenAndClosed": true,
+    "soldAfterRestore": true,
+    "version": 21,
+    "entries": [
+      {
+        "slot": 1,
+        "source": "У пристани №1",
+        "carriedLoot": true,
+        "open": true,
+        "merchant": 64,
+        "party": 11
+      },
+      {
+        "slot": 2,
+        "source": "У пристани №2",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 51,
+        "party": 0
+      },
+      {
+        "slot": 3,
+        "source": "У пристани №3",
+        "carriedLoot": false,
+        "open": true,
+        "merchant": 52,
+        "party": 0
+      },
+      {
+        "slot": 4,
+        "source": "У пристани №4",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 53,
+        "party": 0
+      },
+      {
+        "slot": 5,
+        "source": "У пристани №5",
+        "carriedLoot": false,
+        "open": true,
+        "merchant": 54,
+        "party": 0
+      },
+      {
+        "slot": 6,
+        "source": "У пристани №6",
+        "carriedLoot": false,
+        "open": false,
+        "merchant": 55,
+        "party": 0
+      }
+    ]
+  }
+]

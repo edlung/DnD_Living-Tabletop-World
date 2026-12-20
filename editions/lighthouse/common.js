@@ -6,10 +6,8 @@
       (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c],
     );
   const el = (id) => document.getElementById(id);
-  const store =
-    'ltw:offline:lighthouse:1:' +
-    (window.TableSlots?.id ? 'group' + window.TableSlots.id + ':' : '');
-  const storageKey = (key) => store + key;
+  const storageKey = (key, group = window.TableSlots?.id) =>
+    'ltw:offline:lighthouse:1:' + (group ? 'group' + group + ':' : '') + key;
   // Serialize related writes across same-origin windows, including backup restores.
   const outstanding = new Set();
   const scope = storageKey(el('hero-card') ? 'sheet' : 'book');

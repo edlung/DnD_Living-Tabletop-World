@@ -1,0 +1,11 @@
+{
+  "shortRows": 180,
+  "limitReached": "decisionLimit",
+  "oneParentLinkedTo": 179,
+  "refusedParentDeletion": "decisionLinked",
+  "addAfterFreeingRoom": true,
+  "textBudgetBytes": 98304,
+  "fullRussianDecisionRows": 12,
+  "lettersPerRow": 4000,
+  "textLimitReached": "decisionLimit"
+}

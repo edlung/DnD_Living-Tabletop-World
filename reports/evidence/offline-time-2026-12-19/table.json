@@ -1,0 +1,107 @@
+{
+  "book": "Chromium",
+  "sheets": "WebKit with touch",
+  "tv": "Chromium",
+  "server": "loopback",
+  "concurrentReminders": 2,
+  "lateJoin": "tess",
+  "skippedNoticeCount": 2,
+  "conflict": "local text retained and write disabled until reviewed",
+  "dropout": "Finn at 22:00 to day 2 midnight, draft retained and revised",
+  "lostResponse": { "submitted": 1, "aborted": 1, "committed": 1 },
+  "deadline": [
+    "day 2 at 06:00",
+    "late after 10 min",
+    "completed",
+    "reopened",
+    "clock returned to due time"
+  ],
+  "privacy": [
+    {
+      "seat": "asya",
+      "responses": 35,
+      "privateEvent": false,
+      "privateDraft": false,
+      "receivedCalendar": true,
+      "receivedPublicReminders": true
+    },
+    {
+      "seat": "finn",
+      "responses": 35,
+      "privateEvent": false,
+      "privateDraft": false,
+      "receivedCalendar": true,
+      "receivedPublicReminders": true
+    },
+    {
+      "seat": "tess",
+      "responses": 27,
+      "privateEvent": false,
+      "privateDraft": false,
+      "receivedCalendar": true,
+      "receivedPublicReminders": true
+    },
+    {
+      "seat": "tv",
+      "responses": 35,
+      "privateEvent": false,
+      "privateDraft": false,
+      "receivedCalendar": false,
+      "receivedPublicReminders": false
+    }
+  ],
+  "clock": {
+    "seq": 14,
+    "now": 1800,
+    "tick": 14,
+    "last": null,
+    "events": [
+      {
+        "id": 2,
+        "rev": 2,
+        "at": 1320,
+        "title": "Маяк погаснет",
+        "private": true,
+        "done": false,
+        "by": "dm"
+      },
+      {
+        "id": 4,
+        "rev": 4,
+        "at": 1800,
+        "title": "Подготовить лодку",
+        "private": false,
+        "done": false,
+        "by": "finn"
+      },
+      {
+        "id": 3,
+        "rev": 6,
+        "at": 1140,
+        "title": "Встреча на пристани перенесена",
+        "private": false,
+        "done": false,
+        "by": "asya"
+      },
+      {
+        "id": 9,
+        "rev": 9,
+        "at": 1800,
+        "title": "Запастись водой",
+        "private": false,
+        "done": false,
+        "by": "finn"
+      },
+      {
+        "id": 10,
+        "rev": 10,
+        "at": 1500,
+        "title": "Зайти на почту",
+        "private": false,
+        "done": false,
+        "by": "asya"
+      }
+    ],
+    "due": [{ "task": 1, "rev": 1, "at": 1800 }]
+  }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "role": "book",
+    "oldArchiveVersion": 21,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredPlanAndCompleted": true,
+    "craftedAfterRestore": true,
+    "version": 22,
+    "entries": [
+      {
+        "slot": 1,
+        "place": "Запас на берегу №1",
+        "carriedMarket": true,
+        "supply": 6,
+        "planned": true,
+        "work": 1,
+        "party": 23
+      },
+      {
+        "slot": 2,
+        "place": "Запас на берегу №2",
+        "carriedMarket": false,
+        "supply": 7,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      },
+      {
+        "slot": 3,
+        "place": "Запас на берегу №3",
+        "carriedMarket": false,
+        "supply": 8,
+        "planned": true,
+        "work": 1,
+        "party": 0
+      },
+      {
+        "slot": 4,
+        "place": "Запас на берегу №4",
+        "carriedMarket": false,
+        "supply": 9,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      },
+      {
+        "slot": 5,
+        "place": "Запас на берегу №5",
+        "carriedMarket": false,
+        "supply": 10,
+        "planned": true,
+        "work": 1,
+        "party": 0
+      },
+      {
+        "slot": 6,
+        "place": "Запас на берегу №6",
+        "carriedMarket": false,
+        "supply": 11,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      }
+    ]
+  },
+  {
+    "role": "player",
+    "oldArchiveVersion": 21,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredPlanAndCompleted": true,
+    "craftedAfterRestore": true,
+    "version": 22,
+    "entries": [
+      {
+        "slot": 1,
+        "place": "Запас на берегу №1",
+        "carriedMarket": true,
+        "supply": 6,
+        "planned": true,
+        "work": 1,
+        "party": 23
+      },
+      {
+        "slot": 2,
+        "place": "Запас на берегу №2",
+        "carriedMarket": false,
+        "supply": 7,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      },
+      {
+        "slot": 3,
+        "place": "Запас на берегу №3",
+        "carriedMarket": false,
+        "supply": 8,
+        "planned": true,
+        "work": 1,
+        "party": 0
+      },
+      {
+        "slot": 4,
+        "place": "Запас на берегу №4",
+        "carriedMarket": false,
+        "supply": 9,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      },
+      {
+        "slot": 5,
+        "place": "Запас на берегу №5",
+        "carriedMarket": false,
+        "supply": 10,
+        "planned": true,
+        "work": 1,
+        "party": 0
+      },
+      {
+        "slot": 6,
+        "place": "Запас на берегу №6",
+        "carriedMarket": false,
+        "supply": 11,
+        "planned": false,
+        "work": 3,
+        "party": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "panels": [
+    {
+      "engine": "chromium",
+      "reader": "Пристань и маленький выбор",
+      "desk": true,
+      "windows": 1
+    },
+    {
+      "engine": "webkit",
+      "reader": "Пристань и маленький выбор",
+      "desk": true,
+      "windows": 1
+    }
+  ],
+  "axe": {
+    "editor": {
+      "passes": 24,
+      "review": 1,
+      "violations": []
+    },
+    "desk": {
+      "passes": 34,
+      "review": 2,
+      "violations": []
+    },
+    "players": {
+      "passes": 19,
+      "review": 1,
+      "violations": []
+    },
+    "HP": {
+      "passes": 22,
+      "review": 1,
+      "violations": []
+    },
+    "dice": {
+      "passes": 22,
+      "review": 1,
+      "violations": []
+    },
+    "portrait": {
+      "passes": 34,
+      "review": 2,
+      "violations": []
+    }
+  },
+  "touch": {
+    "chromium": [
+      {
+        "width": 390,
+        "height": 844,
+        "cell": 33.3,
+        "return": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "cell": 41.4,
+        "return": true
+      },
+      {
+        "width": 320,
+        "height": 480,
+        "cell": 26.6,
+        "return": true
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "cell": 29.8,
+        "return": true
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "cell": 47.7,
+        "return": true
+      }
+    ],
+    "webkit": [
+      {
+        "width": 390,
+        "height": 844,
+        "cell": 33.3,
+        "return": true
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "cell": 41.4,
+        "return": true
+      },
+      {
+        "width": 320,
+        "height": 480,
+        "cell": 26.6,
+        "return": true
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "cell": 29.8,
+        "return": true
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "cell": 47.7,
+        "return": true
+      }
+    ]
+  },
+  "reconnect": [
+    {
+      "engine": "chromium",
+      "normalMotion": true,
+      "reloadNoTrail": true,
+      "adjacentCells": [
+        {
+          "label": "1",
+          "left": 120.2734375,
+          "right": 180.1015625,
+          "numberLeft": 118.9296875,
+          "numberRight": 148.1328125
+        },
+        {
+          "label": "4",
+          "left": 188.2734375,
+          "right": 248.1015625,
+          "numberLeft": 186.9296875,
+          "numberRight": 216.1328125
+        }
+      ],
+      "hideDiscardsPreview": true,
+      "visibleAfterRoll": true,
+      "sceneChangeNoTrail": true,
+      "disconnectDiscardsPreview": true,
+      "isolation": {
+        "hasDM": false,
+        "private": false,
+        "battleStorage": []
+      }
+    },
+    {
+      "engine": "webkit",
+      "normalMotion": true,
+      "reloadNoTrail": true,
+      "adjacentCells": [
+        {
+          "label": "1",
+          "left": 120.171875,
+          "right": 180,
+          "numberLeft": 118.828125,
+          "numberRight": 148.03125
+        },
+        {
+          "label": "4",
+          "left": 188.171875,
+          "right": 248,
+          "numberLeft": 186.828125,
+          "numberRight": 216.03125
+        }
+      ],
+      "hideDiscardsPreview": true,
+      "visibleAfterRoll": true,
+      "sceneChangeNoTrail": true,
+      "disconnectDiscardsPreview": true,
+      "isolation": {
+        "hasDM": false,
+        "private": false,
+        "battleStorage": []
+      }
+    }
+  ]
+}

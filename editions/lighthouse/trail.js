@@ -90,6 +90,7 @@
     };
     function evening() {
       area.innerHTML = `<div class="desk-grid"><section>
+        <p>Вечера и дела видны только мастеру. Для игроков добавьте отдельную запись.</p><button class="paper-action" data-q-desk>Задания и журнал команды</button>
         <div data-nights></div>
         <form data-evening>
           <label>Чем закончился вечер<textarea required rows="4" maxlength="1200" placeholder="Что решила команда и с чего начать в следующий раз"></textarea></label>
@@ -98,10 +99,22 @@
         </form>
         <p>Итог сохранится в книге. Для переноса на другое устройство скачайте копию мастера.</p>
       </section><section>
-        <h3>Дела команды</h3>
+        <h3>Дела · только мастеру</h3>
         <form data-task><label>Новое дело · ${esc(frame.page.title)}<input maxlength="200" required placeholder="Кому и что обещали"></label>
         <button class="subtle">Добавить дело</button></form><div data-tasks></div>
       </section></div>`;
+      area.addEventListener('click', (e) => {
+        const k = e.target.closest('button')?.dataset;
+        if (!k) return;
+        if ('qDesk' in k) window.QuestBook.open();
+        if (k.qNight)
+          window.QuestBook.open({
+            op: 'note',
+            kind: 'Итог вечера',
+            text: data.nights[Number(k.qNight)].summary,
+          });
+        if (k.qCopy) window.QuestBook.open({ op: 'task', title: data.tasks[Number(k.qCopy)].text });
+      });
       const done = area.querySelector('[data-evening]');
       const add = area.querySelector('[data-task]');
       const note = done.querySelector('textarea');
@@ -123,6 +136,7 @@
           (night, i) => `<article>
           <span class="fine">Вечер ${data.nights.length - i} · ${new Date(night.when).toLocaleDateString('ru-RU')}</span>
           <p>${esc(night.summary)}</p>
+          <button class="paper-action" data-q-night="${i}">В журнал команды…</button>
           ${link(night.scene, 'Продолжить · ' + pages[night.scene].page.title)}</article>`,
         );
         area.querySelector('[data-nights]').innerHTML = html.length
@@ -139,9 +153,9 @@
             .map(
               (t, i) => `<article class="task">
           <label><input type="checkbox" data-done="${i}" ${t.done ? 'checked' : ''}><span>${esc(t.text)}</span></label>
-          ${link(t.scene)} <button class="paper-action" data-remove-task="${i}">Удалить</button></article>`,
+          ${link(t.scene)} <button class="paper-action" data-q-copy="${i}">В задания команды…</button> <button class="paper-action" data-remove-task="${i}">Удалить</button></article>`,
             )
-            .join('') || '<p>Открытых дел пока нет.</p>';
+            .join('') || '<p>Дел пока нет.</p>';
         list.querySelectorAll('[data-done]').forEach(
           (b) =>
             (b.onchange = () => {
@@ -157,7 +171,7 @@
         list.querySelectorAll('[data-remove-task]').forEach(
           (b) =>
             (b.onclick = () => {
-              if (window.confirm('Удалить дело из списка команды?'))
+              if (window.confirm('Удалить дело из личного списка мастера?'))
                 save((next) => {
                   next.tasks.splice(Number(b.dataset.removeTask), 1);
                   return next;
@@ -217,6 +231,7 @@
       const list = area.querySelector('.threads');
       const picker = area.querySelector('[data-person-filter]');
       function draw() {
+        const decisions = window.DecisionBook.links();
         list.innerHTML =
           thumbs
             .map((f) => {
@@ -225,7 +240,10 @@
               const scenes = pages.filter(
                 (s) =>
                   s.i === f.i &&
-                  (!recorded || decision(s.page).trim() || Object.hasOwn(data.paths, s.index)),
+                  (!recorded ||
+                    decisions.has(s.index) ||
+                    decision(s.page).trim() ||
+                    Object.hasOwn(data.paths, s.index)),
               );
               if (!scenes.length) return '';
               return `<article><div class="island-title"><img src="art/${f.art}.webp" alt=""><div>
@@ -236,10 +254,10 @@
                 const consequence = chapter.consequences[data.paths[s.index]];
                 const note = decision(s.page);
                 return `<details ${s === frame || note || consequence ? 'open' : ''}><summary>${esc(s.page.title)}</summary>
-              <p>${esc(note || 'Решение пока не записано')}</p>
+              <p>${esc(note || (decisions.has(s.index) ? 'Решение открыто команде' : 'Решение пока не записано'))}</p>
               <label>Если<select data-path="${s.index}"><option value="">Не выбрано</option>${chapter.consequences.map((c, i) => `<option value="${i}" ${c === consequence ? 'selected' : ''}>${esc(c.if)}</option>`).join('')}</select></label>
               <p class="effect">${consequence ? '→ ' + esc(consequence.then) : ''}</p>
-              ${link(s.index, 'К сцене')}</details>`;
+              ${link(s.index, 'К сцене')} ${decisions.button(s.index)}</details>`;
               })
               .join('')}</article>`;
             })

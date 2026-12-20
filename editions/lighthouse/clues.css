@@ -1,0 +1,53 @@
+.player-desk .hero-card [data-open-clues] {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 18px;
+  min-height: 52px;
+  gap: 9px;
+  text-align: left;
+}
+[data-open-clues] small {
+  display: block;
+  color: #f2cf93;
+  font: 13px/1.36 var(--sans);
+}
+#panel :is([data-clue-ref], [data-clue-quick]) {
+  min-height: 44px;
+  margin: 6px 0;
+  white-space: normal;
+}
+#panel [data-clue-quick][hidden],
+.investigation :is([data-i-status], [data-i-error], .i-tools):empty {
+  display: none;
+}
+.investigation [data-kind='hint'] {
+  color: #184861;
+  background: #dfeef2;
+}
+.investigation [data-kind='mystery'] {
+  color: #794116;
+  background: #fce5b8;
+}
+.investigation :is([data-kind='theory'], [data-kind='note']) {
+  color: #523b67;
+  background: #eee5f5;
+}
+.investigation [data-kind='solved'] {
+  color: #fffbed;
+  background: #185748;
+}
+#panel .investigation button[data-i-remove] {
+  color: #852f28;
+  background: #fbdfd3;
+}
+#panel [data-scene-clues] {
+  min-height: 44px;
+  margin: 6px 0;
+}
+.player-desk .hero-card [data-new-clue] {
+  border-color: #ffcd73;
+  background: #294038;
+}
+[data-new-clue] small:before {
+  content: '● ';
+  color: #ffcd73;
+}

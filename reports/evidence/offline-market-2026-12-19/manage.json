@@ -1,0 +1,34 @@
+{
+  "shopRemoved": true,
+  "buybackQty": 1,
+  "coins": 40,
+  "receipts": [
+    {
+      "id": 4,
+      "by": "asya",
+      "shop": 1,
+      "merchant": "У Петра <b>у моря</b>",
+      "op": "sell",
+      "name": "Плащ «Бриз»",
+      "kind": "item",
+      "qty": 1,
+      "unit": 4,
+      "total": 4
+    },
+    {
+      "id": 3,
+      "by": "asya",
+      "shop": 1,
+      "merchant": "У Петра <b>у моря</b>",
+      "op": "buy",
+      "name": "Плащ «Бриз»",
+      "kind": "item",
+      "qty": 2,
+      "unit": 7,
+      "total": 14
+    }
+  ],
+  "otherBagSize": 1,
+  "closedOrdersBlocked": true,
+  "namesRenderedAsText": true
+}

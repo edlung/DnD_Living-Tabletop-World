@@ -37,7 +37,7 @@
   };
   const checks = { ...abilities, ...skills };
   let generation = 0,
-    stages = [],
+    attempts = [],
     restore,
     inert = [];
   function valid(r) {
@@ -74,8 +74,8 @@
   function clear() {
     generation++;
     window.RollLink.stop();
-    stages.forEach((s) => s.dispose());
-    stages = [];
+    attempts.forEach((cancel) => cancel());
+    attempts = [];
     const host = el('throw');
     const wasOpen = !host.hidden;
     host.hidden = true;
@@ -88,7 +88,50 @@
     restore = null;
     if (wasOpen) host.dispatchEvent(new Event('throw-end'));
   }
-  async function play(r, { tv = false, dc, route = 'Только я', ticket } = {}) {
+  // The receipt is authoritative even when the renderer cannot start or settle.
+  function toss(surface, roll, index, reduced) {
+    return new Promise((resolve) => {
+      const face = roll.faces[index];
+      let stage,
+        finished = false;
+      const timer = setTimeout(fallback, 6500);
+      function finish() {
+        finished = true;
+        clearTimeout(timer);
+        resolve();
+      }
+      function release() {
+        stage?.dispose();
+        stage = null;
+      }
+      function fallback() {
+        if (finished) return;
+        finish();
+        const still = document.createElement('div');
+        still.className = 'dice-stage';
+        still.dataset.state = 'static';
+        still.dataset.face = face;
+        still.innerHTML = `<span class="stage-sample">${face}</span>`;
+        surface.replaceWith(still);
+        release();
+      }
+      attempts.push(() => {
+        finish();
+        release();
+      });
+      async function animate() {
+        const engine = await dice.load();
+        if (finished) return;
+        stage = await engine.createStage(surface, roll.sides, roll.sides);
+        if (finished) return release();
+        if (!stage) return fallback();
+        await stage.roll(face, null, reduced, finish, dice.randomSource(roll.seed + index));
+      }
+      void animate().catch(fallback);
+    });
+  }
+
+  async function play(r, { tv = false, dc, route = 'Только я', ticket, title, practice } = {}) {
     if (!valid(r)) return;
     clear();
     const run = generation,
@@ -98,14 +141,28 @@
       (r.faces.length === 1 ? '' : r.faces.length) +
       'd' +
       r.sides +
-      (r.modifier ? ' ' + signed(r.modifier) : '');
+      (r.modifier || r.check ? ' ' + signed(r.modifier) : '');
+    const heading = checks[r.check] ?? ((!tv && title) || 'Бросок кубиков');
+    const compare = !tv && Number.isInteger(dc) && window.TableSceneChecks;
+    const verdict = compare ? compare.verdictFor(total, dc) : '';
     host.hidden = false;
-    host.innerHTML = `<div class="throw-caption"><span class="fine pale">${esc(actors[r.actor])}</span>${tv ? '' : `<span role="status" data-roll-route>${esc(route)}</span>`}<h2>${esc(checks[r.check] ?? 'Бросок кубиков')}</h2></div>
+    host.innerHTML = `<div class="throw-caption"><span class="fine pale">${esc(actors[r.actor])}</span>${tv ? '' : `<span role="status" data-roll-route>${esc(route)}</span>`}<h2 id="throw-title">${esc(heading)}</h2></div>
       <div class="throw-field" data-count="${r.faces.length}">${r.faces.map(() => dice.surface(r.sides)).join('')}</div>
-      <div class="throw-receipt" role="status"><span class="fine pale">${formula}</span><strong data-roll-result>…</strong><span class="arithmetic"></span>${!tv && Number.isInteger(dc) ? '<span data-verdict></span>' : ''}</div>
+      <div class="throw-receipt" role="status"><span class="roll-formula">Итог · <span class="fine pale">${formula}</span></span><strong data-roll-result>…</strong><span class="arithmetic"></span>${compare ? '<div class="roll-verdict"><span data-verdict></span><span data-margin></span></div>' : ''}</div>
       ${tv ? '' : `<button class="plate-button end-throw" aria-label="Закрыть результат">${icon('close')}Закрыть</button>`}`;
     if (!tv) {
-      if (ticket) window.RollLink.watch(host.querySelector('[data-roll-route]'), ticket, route);
+      const update =
+        !practice &&
+        window.RollRecords.record(r, {
+          title: heading,
+          name: actors[r.actor],
+          formula,
+          total,
+          route,
+          verdict,
+        });
+      if (ticket)
+        window.RollLink.watch(host.querySelector('[data-roll-route]'), ticket, route, update);
       restore = document.activeElement;
       inert = [...host.parentElement.children].filter(
         (e) => e !== host && e.id !== 'notice' && !e.inert,
@@ -115,6 +172,7 @@
       });
       host.setAttribute('role', 'dialog');
       host.setAttribute('aria-modal', 'true');
+      host.setAttribute('aria-labelledby', 'throw-title');
       host.querySelector('button').onclick = clear;
       host.querySelector('button').focus();
       if (window.TableProjector?.active()) {
@@ -131,36 +189,22 @@
       }
     }
     const reduced = window.Lantern.quiet();
-    async function toss(surface, index) {
-      try {
-        const engine = await dice.load();
-        if (run !== generation) return;
-        const stage = await engine.createStage(surface, r.sides, r.sides);
-        if (run !== generation || !stage) {
-          stage?.dispose();
-          return;
-        }
-        stages.push(stage);
-        await new Promise((settle) =>
-          stage.roll(r.faces[index], null, reduced, settle, dice.randomSource(r.seed + index)),
-        );
-      } catch {
-        if (run !== generation) return;
-        surface.dataset.state = 'static';
-        surface.querySelector('.stage-sample').textContent = r.faces[index];
-      }
-    }
-    await Promise.all([...host.querySelectorAll('.dice-stage')].map(toss));
+    await Promise.all(
+      [...host.querySelectorAll('.dice-stage')].map((surface, i) => toss(surface, r, i, reduced)),
+    );
     if (run !== generation) return;
     const result = host.querySelector('[data-roll-result]');
     result.textContent = total;
     result.dataset.total = total;
     host.querySelector('.arithmetic').textContent =
-      r.faces.length > 1 || r.modifier
-        ? r.faces.join(' + ') + (r.modifier ? ' ' + signed(r.modifier) : '') + ' = ' + total
-        : 'Выпало на кубике';
-    const verdict = host.querySelector('[data-verdict]');
-    if (verdict) verdict.textContent = `Сл ${dc} · ${total >= dc ? 'Успех' : 'Неудача'}`;
+      (r.faces.length > 1 ? 'Грани ' : 'Грань ') +
+      r.faces.join(' + ') +
+      (r.modifier || r.check ? ' ' + signed(r.modifier) : '') +
+      (r.modifier || r.check || r.faces.length > 1 ? ' = ' + total : '');
+    if (compare) {
+      host.querySelector('[data-verdict]').textContent = verdict;
+      host.querySelector('[data-margin]').textContent = compare.margin(total, dc);
+    }
     return true;
   }
   function audience(publicAvailable = true, why = '') {
@@ -169,13 +213,29 @@
       <option value="3100">3,1 с</option><option value="7000">7 с</option><option value="15000">15 с</option>
       </select></label>${why ? `<p class="form-note" role="status">${esc(why)}</p>` : ''}</fieldset>`;
   }
-  function submit(dialog, receipt, publish, dc) {
+  // A blocked popup must not change the faces on a second submission.
+  const pending = new WeakMap();
+  function prepare(form, actor, sides, count, modifier, check = '') {
+    const last = pending.get(form);
+    if (
+      last &&
+      last.actor === actor &&
+      last.sides === sides &&
+      last.faces.length === count &&
+      last.modifier === modifier &&
+      last.check === check
+    )
+      return last;
+    return create(actor, sides, count, modifier, check);
+  }
+  function submit(dialog, receipt, publish, dc, title) {
     if (!valid(receipt)) return;
     const form = dialog.querySelector('form');
     const shared = form.elements.audience.value === 'table';
     const packet = shared ? window.RollLink.packet(receipt, form.elements.duration.value) : null;
     const route = shared ? publish(packet) : 'Только я';
     if (!route) {
+      pending.set(form, receipt);
       // The window manager knows why the attempt failed. Keep its explanation
       // beside the audience, even after the transient status has expired.
       let retry = form.querySelector('[data-roll-error]');
@@ -195,8 +255,9 @@
       form.querySelector('[type="submit"]').focus();
       return;
     }
+    pending.delete(form);
     dialog.close();
-    void play(receipt, { dc, route, ticket: packet?.id });
+    void play(receipt, { dc, route, ticket: packet?.id, title });
     return true;
   }
   function dieArt(sides, count) {
@@ -216,11 +277,12 @@
       `<optgroup label="${title}">${Object.entries(names)
         .map(([key, name]) => `<option value="${key}">${name} ${signed(bonus(hero, key))}</option>`)
         .join('')}</optgroup>`;
-    return `<label class="check-choice sheet-check">Бросок героя<select name="skill">
+    return `<label class="check-choice sheet-check"><span>Бросок героя</span><select name="skill">
       <option value="">Свободный бросок</option>${group('Характеристики', abilities)}${group('Навыки', skills)}
     </select></label>`;
   }
   function composer({
+    render = panel,
     actor,
     hero,
     publicAvailable = true,
@@ -229,9 +291,12 @@
     sides = 20,
     count = 1,
     modifier = 0,
+    weapon,
+    selected = '',
+    title = '',
   }) {
-    const dialog = panel(
-      'Кубики',
+    const dialog = render(
+      title || 'Кубики',
       `<form id="roll-form">${hero ? sheetChecks(hero) : ''}<fieldset><legend>Набор кубиков</legend><div class="die-choices">${[
         ['d20', 20, 1],
         ['d4', 4, 1],
@@ -250,6 +315,7 @@
     );
     const form = dialog.querySelector('form');
     const skill = form.elements.skill;
+    if (skill) skill.value = selected;
     const amount = form.elements.modifier;
     const dieGroup = form.querySelector('fieldset');
     const output = form.querySelector('output');
@@ -274,28 +340,72 @@
           (count * faces + value)
         : 'Введите целое число от −20 до +20';
     }
-    form.oninput = preview;
+    if (!title)
+      window.RollRecords.attach(dialog, actor, (roll, previous) => {
+        if (window.EffectRolls?.repeat(roll)) return;
+        if (skill) skill.value = roll.check;
+        form.elements.die.value =
+          (roll.faces.length === 1 ? '' : roll.faces.length) + 'd' + roll.sides;
+        amount.value = roll.check ? 0 : roll.modifier;
+        title = previous.startsWith('Урон · ') ? previous : '';
+        dialog.querySelector('.panel-head h2').textContent = title || 'Кубики';
+        form.elements.audience.value = 'self';
+        form.querySelector('[data-roll-error]')?.remove();
+        preview();
+      });
+
+    const syncWeapon = weapon ? window.EffectRolls.bind(dialog, form, actor, weapon) : null;
+    function update() {
+      if (!form.isConnected) return;
+      if (skill) {
+        hero = window.GrowthStats.current(actor);
+        for (const opt of skill.options)
+          if (opt.value) opt.textContent = checks[opt.value] + ' ' + signed(bonus(hero, opt.value));
+      }
+      syncWeapon?.();
+      preview();
+    }
+    if (skill || weapon) {
+      window.addEventListener('inventory-change', update);
+      dialog.addEventListener(
+        'close',
+        () => window.removeEventListener('inventory-change', update),
+        { once: true },
+      );
+    }
+    form.oninput = () => {
+      syncWeapon?.();
+      preview();
+    };
     if (skill)
       skill.onchange = () => {
+        title = '';
+        dialog.querySelector('.panel-head h2').textContent = 'Кубики';
+        form.querySelector('[data-roll-error]')?.remove();
         form.elements.audience.value = 'self';
         preview();
       };
+    syncWeapon?.();
     preview();
     form.onsubmit = (e) => {
       e.preventDefault();
+      if (syncWeapon && !syncWeapon()) return;
       if (skill?.value) {
+        hero = window.GrowthStats.current(actor);
         const check = skill.value;
-        submit(dialog, create(actor, 20, 1, bonus(hero, check), check), publish);
+        submit(dialog, prepare(form, actor, 20, 1, bonus(hero, check), check), publish);
         return;
       }
       const die = form.querySelector('[name="die"]:checked');
-      const receipt = create(
+      const receipt = prepare(
+        form,
         actor,
         Number(die.dataset.sides),
         Number(die.dataset.count),
         Number(form.elements.modifier.value),
       );
-      submit(dialog, receipt, publish);
+      if (weapon) window.EffectRolls.record(receipt, weapon);
+      submit(dialog, receipt, publish, undefined, title);
     };
   }
   document.addEventListener('keydown', (e) => {
@@ -311,6 +421,7 @@
     checks,
     valid,
     create,
+    prepare,
     audience,
     submit,
     composer,

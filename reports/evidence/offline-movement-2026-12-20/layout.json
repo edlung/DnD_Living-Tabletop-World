@@ -1,0 +1,470 @@
+[
+  {
+    "width": 320,
+    "height": 480,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 24,
+      "height": 24
+    },
+    "targets": 80,
+    "scrollY": 56,
+    "confirmEnd": 2,
+    "confirmCenter": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 30,
+      "height": 30
+    },
+    "targets": 80,
+    "scrollY": 45,
+    "confirmEnd": -15,
+    "confirmCenter": true
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 33,
+      "height": 33
+    },
+    "targets": 80,
+    "scrollY": 44,
+    "confirmEnd": -21,
+    "confirmCenter": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 36,
+      "height": 36
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -66,
+    "confirmCenter": true
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 40,
+      "height": 40
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -66,
+    "confirmCenter": true
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 28,
+      "height": 28
+    },
+    "targets": 80,
+    "scrollY": 22,
+    "confirmEnd": -33,
+    "confirmCenter": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 45,
+      "height": 45
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -72,
+    "confirmCenter": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 62,
+      "height": 62
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -72,
+    "confirmCenter": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "role": "master",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 64,
+      "height": 64
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -72,
+    "confirmCenter": true
+  },
+  {
+    "width": 320,
+    "height": 480,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 24,
+      "height": 24
+    },
+    "targets": 80,
+    "scrollY": 7,
+    "confirmEnd": -40,
+    "confirmCenter": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 30,
+      "height": 30
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -47,
+    "confirmCenter": true
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 33,
+      "height": 33
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -60,
+    "confirmCenter": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 36,
+      "height": 36
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -47,
+    "confirmCenter": true
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 40,
+      "height": 40
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -47,
+    "confirmCenter": true
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 28,
+      "height": 28
+    },
+    "targets": 80,
+    "scrollY": 5,
+    "confirmEnd": -33,
+    "confirmCenter": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 45,
+      "height": 45
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -53,
+    "confirmCenter": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 62,
+      "height": 62
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -53,
+    "confirmCenter": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "role": "player",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 64,
+      "height": 64
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -53,
+    "confirmCenter": true
+  },
+  {
+    "width": 320,
+    "height": 480,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 24,
+      "height": 24
+    },
+    "targets": 80,
+    "scrollY": 30,
+    "confirmEnd": -19,
+    "confirmCenter": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 30,
+      "height": 30
+    },
+    "targets": 80,
+    "scrollY": 13,
+    "confirmEnd": -42,
+    "confirmCenter": true
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 33,
+      "height": 33
+    },
+    "targets": 80,
+    "scrollY": 17,
+    "confirmEnd": -44,
+    "confirmCenter": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 36,
+      "height": 36
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -61,
+    "confirmCenter": true
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 40,
+      "height": 40
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -61,
+    "confirmCenter": true
+  },
+  {
+    "width": 568,
+    "height": 320,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 28,
+      "height": 28
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -49,
+    "confirmCenter": true
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 45,
+      "height": 45
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -71,
+    "confirmCenter": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 62,
+      "height": 62
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -71,
+    "confirmCenter": true
+  },
+  {
+    "width": 1280,
+    "height": 800,
+    "role": "approval",
+    "overflow": 0,
+    "gridClipped": false,
+    "cell": {
+      "hit": true,
+      "width": 64,
+      "height": 64
+    },
+    "targets": 80,
+    "scrollY": 0,
+    "confirmEnd": -71,
+    "confirmCenter": true
+  },
+  {
+    "role": "tv",
+    "width": 1024,
+    "height": 768,
+    "routeBelowToken": true,
+    "endError": 0.015,
+    "gridClipped": false,
+    "fields": 5
+  },
+  {
+    "role": "tv",
+    "width": 1280,
+    "height": 720,
+    "routeBelowToken": true,
+    "endError": 0.008,
+    "gridClipped": false,
+    "fields": 5
+  },
+  {
+    "role": "tv",
+    "width": 1920,
+    "height": 1080,
+    "routeBelowToken": true,
+    "endError": 0.011,
+    "gridClipped": false,
+    "fields": 5
+  },
+  {
+    "role": "tv",
+    "width": 3840,
+    "height": 2160,
+    "routeBelowToken": true,
+    "endError": 0.019,
+    "gridClipped": false,
+    "fields": 5
+  }
+]

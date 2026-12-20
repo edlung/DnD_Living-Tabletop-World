@@ -1,0 +1,234 @@
+.bag-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  min-width: 0;
+  container-type: inline-size;
+}
+:is(#panel, .hero-card) .bag-services :is(craft-link, market-link) button[data-active] {
+  height: calc(100% - 9px);
+  margin: 2px 0 7px;
+  gap: 7px;
+}
+:is(#panel, .hero-card) craft-link button[data-craft-open][data-active='false'] {
+  background: linear-gradient(120deg, #184150, #285d5a);
+}
+@container (max-width:500px) {
+  :is(#panel, .hero-card) .bag-services :is(craft-link, market-link) button[data-active] {
+    grid-template-columns: 1fr;
+    padding: 8px 10px;
+  }
+  .bag-services button:is([data-craft-open], [data-market-open]) :is(b, svg) {
+    display: none;
+  }
+}
+@container (max-width:340px) {
+  :is(#panel, .hero-card) .bag-services :is(craft-link, market-link) button[data-active] {
+    padding: 7px;
+    font-size: 15px;
+  }
+  :is(#panel, .hero-card) .bag-services :is(craft-link, market-link) button[data-active] small {
+    font-size: 13px;
+  }
+}
+dialog.craft {
+  scroll-padding-top: 72px;
+  font-variant-numeric: tabular-nums;
+}
+.craft [hidden],
+.craft :is([data-craft-status], [data-craft-review]):empty {
+  display: none;
+}
+.craft header [data-craft-close] {
+  padding: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  flex: none;
+  font-size: 24px;
+}
+.craft header [data-craft-quick] {
+  background: #f4d398;
+  color: #302738;
+  border-color: #f4d398;
+}
+.craft small {
+  display: block;
+  font-size: 14px;
+  line-height: 1.34;
+  color: #594a34;
+}
+.craft :is(.cr-head, .cr-total, .cr-note, [data-craft-review], [data-craft-status], .cr-cost) {
+  display: grid;
+  gap: 4px;
+  padding: 11px 14px;
+  border-radius: 10px;
+}
+.craft .cr-head {
+  background: linear-gradient(115deg, #193949, #255855);
+  color: #ffdda2;
+}
+.craft .cr-head small {
+  color: #ffdda2;
+}
+.craft .cr-head h3 {
+  color: #fff8e7;
+}
+.craft :is(.cr-note, [data-craft-review], [data-craft-status]) {
+  color: #6d330e;
+  background: #f7e2bc;
+  font-weight: 650;
+}
+.craft .cr-total {
+  background: #d8ebdf;
+  color: #123e38;
+}
+.craft .cr-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+}
+.craft .cr-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.craft .cr-tabs button {
+  padding: 7px;
+}
+.craft .cr-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 120px;
+  gap: 10px;
+}
+.craft .cr-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.craft .cr-tools button {
+  flex: 1 1 auto;
+}
+.craft :is(.cr-record, .cr-card) {
+  gap: 8px;
+}
+.craft .cr-card ul {
+  display: grid;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 3px;
+}
+.craft .cr-card li {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  color: #22524a;
+}
+.craft .cr-card li b {
+  flex: none;
+}
+.craft .cr-card [data-short='true'] {
+  color: #923b16;
+}
+.craft .cr-line strong {
+  color: #244c49;
+}
+.craft input::placeholder {
+  color: #674935;
+  opacity: 1;
+}
+.craft .cr-line [data-craft-qty] {
+  width: 112px;
+}
+.craft .cr-pin {
+  color: #573711;
+  background: #ffedbe;
+  text-align: left;
+  border-color: #ce9958;
+}
+.craft .cr-cost {
+  background: #fffbef;
+  border-left: 4px solid #448669;
+}
+.craft .cr-cost span {
+  color: #205140;
+}
+.craft .cr-cost[data-short='true'] {
+  border-left-color: #be6c2b;
+}
+.craft .cr-cost[data-short='true'] span {
+  color: #943a10;
+  font-weight: 630;
+}
+.craft .cr-cost [data-craft-follow] {
+  background: #f7ecd4;
+  border-color: #be9157;
+  color: #684011;
+}
+@media (max-width: 540px) {
+  .craft :is(.rd-body, .rd-deck, form) {
+    gap: 9px;
+  }
+  .craft .cr-tabs button {
+    font-size: 15px;
+    padding: 5px;
+  }
+  .craft .cr-pair {
+    grid-template-columns: minmax(0, 1fr) 90px;
+  }
+  .craft .cr-line button {
+    padding: 7px 10px;
+  }
+  .craft .cr-card h3 {
+    font-size: 21px;
+  }
+  .craft .cr-card li {
+    font-size: 15px;
+  }
+  .craft :is(.cr-head, .cr-total, .cr-note, [data-craft-review], [data-craft-status], .cr-cost) {
+    padding: 9px 11px;
+  }
+}
+@media (max-width: 365px) {
+  .craft :is(.rd-body, .rd-deck, form, .cr-tabs) {
+    gap: 6px;
+  }
+  .craft .cr-tabs button {
+    padding: 4px 2px;
+    font-size: 14px;
+  }
+  .craft header button {
+    padding: 7px;
+    font-size: 15px;
+  }
+  .craft .cr-line button {
+    font-size: 15px;
+  }
+  .craft .cr-pair {
+    grid-template-columns: minmax(0, 1fr) 80px;
+    gap: 6px;
+  }
+  .craft .cr-line {
+    gap: 6px;
+  }
+  .craft .cr-card li {
+    font-size: 14px;
+  }
+  .craft .cr-edit select {
+    padding-left: 7px;
+  }
+}
+
+.craft .cr-card [data-craft-change] {
+  color: #694b27;
+  font-size: 14px;
+  background: #f8efdb;
+  padding: 6px 9px;
+}
+@media (max-width: 380px) {
+  .craft .cr-card [data-craft-change] {
+    padding: 6px 7px;
+  }
+}

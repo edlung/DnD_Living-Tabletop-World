@@ -158,8 +158,10 @@ async function sheetActions(context, sheet) {
   await a.locator('[name=amount]').fill('4');
   await b.locator('[data-hp="-1"]').click();
   await expect(hp).toHaveText('23 / 24');
-  await apply();
-  await expect(a.locator('.panel-feedback')).toContainText('Проверьте');
+  await expect(a.locator('.adjust-hp button')).toBeDisabled();
+  await expect(a.locator('[data-life-feedback]')).toContainText('Сверьте');
+  await expect(a.locator('[name=amount]')).toHaveValue('4');
+  await click('[data-life-renew]');
   await expect(a.locator('.adjust-hp output')).toContainText('23 → 19');
   await apply();
   await expect(hp).toHaveText('19 / 24');

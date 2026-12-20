@@ -3,7 +3,7 @@
   const L = window.Lantern,
     book = window.TableReading,
     project = window.TableProjector;
-  const tabs = { story: 'Сцена', guide: 'За ширмой', materials: 'Материалы' };
+  const tabs = { story: 'Сцена', quick: 'Быстро', guide: 'За ширмой', materials: 'Материалы' };
   function chapterLinks({ chapter, start, index }) {
     const links = chapter.pages.map((scene, n) => {
       const current = index === start + n ? 'aria-current="page"' : '';
@@ -52,16 +52,44 @@
   }
   function reader(state, go, mark) {
     const d = el('panel');
+    const positions = new Map();
+    const routes = [];
+    let saveClosed;
+    // A quick close can hide the page before the browser dispatches scroll.
+    // Capture its live position before hiding, even if it reopens in the same frame.
+    d.addEventListener('beforetoggle', (event) => {
+      if (event.newState === 'closed') saveClosed?.();
+    });
+    d.addEventListener(
+      'close',
+      () => {
+        if (!d.open) saveClosed?.();
+      },
+      { capture: true },
+    );
     d.addEventListener('keydown', (e) => {
       if (
         e.altKey ||
         e.ctrlKey ||
         e.metaKey ||
         e.shiftKey ||
-        e.target.closest('textarea, input, select') ||
-        !['ArrowLeft', 'ArrowRight'].includes(e.key)
+        e.target.closest('textarea, input, select')
       )
         return;
+      const body = d.querySelector('#page-body');
+      if (!body) return;
+      if (['q', 'й'].includes(e.key)) {
+        e.preventDefault();
+        d.querySelector('[data-tab="quick"]').click();
+        return;
+      }
+      if (['PageUp', 'PageDown'].includes(e.key)) {
+        e.preventDefault();
+        const sticky = body.querySelector('.guide-tools, .material-tools')?.offsetHeight ?? 0;
+        body.scrollTop += (e.key === 'PageDown' ? 1 : -1) * (body.clientHeight - sticky - 28);
+        return;
+      }
+      if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
       const turn = d.querySelector(e.key === 'ArrowLeft' ? '[data-flip="-1"]' : '[data-flip="1"]');
       if (!turn) return;
       e.preventDefault();
@@ -72,9 +100,8 @@
       project.controls(chapter, page, moment, type, id);
     };
     const { journal, backup, bindDecision, drafts } = L.createJournal(state, go);
-    function open(section = 'story', positions = new Map()) {
+    function open(section = 'story') {
       const { page, chapter, moment, n, location, number, index } = state.page;
-      const ready = page.check.options.length || page.manualDcs.length;
       panel(
         page.title,
         `<section class="reading">
@@ -86,7 +113,10 @@
         </div>
         <section class="leaf">
           <nav class="paper-tabs" aria-label="Разделы книги">${Object.entries(tabs)
-            .map(([key, title]) => `<button data-tab="${key}">${title}</button>`)
+            .map(
+              ([key, title]) =>
+                `<button data-tab="${key}" ${key === 'quick' ? 'title="Быстрое ведение сцены · Q" aria-label="Быстрое ведение сцены"' : ''}>${title}</button>`,
+            )
             .join('')}</nav>
           <section class="page-body" id="page-body" tabindex="0" aria-label="Текст для мастера"></section>
           <footer class="leaf-footer">
@@ -95,8 +125,8 @@
             <button data-contents aria-label="Оглавление · Сцена ${n + 1} из ${chapter.pages.length}" title="Оглавление" aria-haspopup="dialog">
               ${icon('list')} Оглавление · ${n + 1}/${chapter.pages.length}
             </button>
-            <button data-screen aria-label="Подготовить показ на ТВ" title="Подготовить показ на ТВ" aria-haspopup="dialog">
-              ${icon('monitor')}<span>На ТВ</span>
+            <button data-screen aria-label="Пульт ТВ" title="Пульт ТВ" aria-haspopup="dialog">
+              ${icon('monitor')}<span>Пульт ТВ</span>
             </button>
             <button class="page-arrow" data-flip="1" aria-label="Следующая сцена" ${index === L.pages.length - 1 ? 'disabled' : ''}>${icon('arrow')}</button>
           </footer>
@@ -127,73 +157,101 @@
       // Store only the reader's position. Rebuild the text on each visit so
       // changes to decisions are also reflected in the final chapter.
       const positionKey = () => index + '/' + section;
-      function remember() {
+      function remember(top = area.scrollTop) {
         positions.set(positionKey(), {
-          top: area.scrollTop,
+          top,
           expanded: [...area.querySelectorAll('details')].map((item) => item.open),
         });
       }
-      function turnTo(target, focus) {
-        if (target === index) return;
+      let lastTop = 0;
+      area.addEventListener('scroll', () => {
+        if (area.clientHeight) lastTop = area.scrollTop;
+      });
+      saveClosed = () => {
+        if (area.isConnected) {
+          remember(area.clientHeight ? area.scrollTop : lastTop);
+          saveClosed = null;
+        }
+      };
+      function turnTo(target, focus, mode = section === 'quick' ? 'quick' : 'story') {
         remember();
-        go(target);
-        open('story', positions);
+        if (target !== index) go(target);
+        open(mode);
         const next = d.querySelector(focus);
-        (next.disabled ? d.querySelector('[data-contents]') : next).focus({ preventScroll: true });
+        (next && !next.disabled ? next : d.querySelector('[data-contents]')).focus({
+          preventScroll: true,
+        });
       }
-      // Tools reuse the one modal. Keep the actual page, including expanded
-      // details, draft text and scroll position, until the result is dismissed.
+      const tools = L.readerTools;
+      const push = tools.panels(d, () => state.page.index === index);
       function useTool(button, launch, onReturn) {
-        const leaf = [...d.children];
         const top = area.scrollTop;
-        launch();
-        if (area.isConnected) return;
-        function resume() {
-          if (d.open || state.page.index !== index) return;
-          d.replaceChildren(...leaf);
-          d.showModal();
-          d.scrollTop = 0;
+        push(button, launch, () => {
           area.scrollTop = top;
-          button.focus({ preventScroll: true });
-          // The contents can also lead to saves and the journal. Reflect any
-          // edits in this scene and in the final chapter on the way back.
-          if (button.matches('[data-contents], [data-open-journal]') && section !== 'story') {
+          // These tools can change saved decisions or the confirmed epilogue.
+          if (
+            button.matches('[data-contents], [data-open-journal], [data-reader-council]') &&
+            section !== 'story'
+          ) {
             remember();
             draw(section);
+            if (button.hasAttribute('data-reader-council'))
+              area.querySelector('[data-reader-council]').focus({ preventScroll: true });
           }
-          onReturn?.();
           window.TableSceneChecks.hint(area, page);
+          onReturn?.();
+        });
+      }
+      function lookup(button, council = false) {
+        let destination;
+        function visit(target, mode = 'guide') {
+          destination = { target, mode };
+          d.close();
         }
-        d.addEventListener(
-          'close',
+        const show = (card, id) => push(card, () => cast('event', id));
+        useTool(
+          button,
+          () => tools.reference(state.page, council, visit, show),
           () => {
-            const tray = el('throw');
-            if (tray.hidden) return resume();
-            tray.addEventListener('throw-end', resume, { capture: true, once: true });
+            if (destination) turnTo(destination.target, '#page-body', destination.mode);
           },
-          { capture: true, once: true },
         );
       }
+      tools.addSearch(d, lookup);
+      const screen = d.querySelector('[data-screen]');
+      const syncScreen = tools.handouts(area, screen);
       const draw = (key) => {
         const back = Object.keys(tabs).indexOf(key) < Object.keys(tabs).indexOf(section);
         section = key;
         d.querySelectorAll('[data-tab]').forEach((b) =>
           b.setAttribute('aria-pressed', String(b.dataset.tab === key)),
         );
-        const tools =
-          key === 'guide'
-            ? `<div class="guide-tools">
-          ${ready ? `<button data-dice class="solid">${icon('dice')} Проверка</button>` : ''}
-          ${moment.fight ? `<button class="subtle" data-cast="battle" data-id="${moment.fight}">${icon('grid')} Поле</button>` : ''}
-          <button class="subtle" data-note>${icon('quill')} Решение</button></div>`
-            : '';
-        area.innerHTML = tools + book[key](chapter, page, moment, n, drafts.size);
-        if (key === 'materials') materialLinks(area);
+        const playable = key === 'guide' || key === 'quick';
+        const quick = key === 'quick';
+        d.querySelector('.reading').classList.toggle('fast-reading', quick);
+        area.innerHTML =
+          (playable ? L.quickScene.actions(state.page, quick) : '') +
+          (quick
+            ? L.quickScene.quick(state.page)
+            : book[key](chapter, page, moment, n, drafts.size));
+        if (key === 'materials') tools.materialLinks(area);
         syncDraft();
-        if (key === 'guide') {
-          const echoes = document.createElement('section');
-          area.querySelector('.guide-tools').after(echoes);
-          window.LivingScenes.mount(echoes, state.page);
+        if (playable) {
+          if (!quick) {
+            const echoes = document.createElement('section');
+            area.querySelector('.guide-tools').after(echoes);
+            window.LivingScenes.mount(echoes, state.page);
+            const plan = echoes.querySelector('.plan-note');
+            if (plan) {
+              const link = document.createElement('button');
+              link.type = 'button';
+              link.className = 'paper-action';
+              link.dataset.planLink = '';
+              link.textContent = 'Открыть Совет';
+              plan.append(' ', link);
+            }
+          }
+          window.QuestBook.summary();
           bindDecision(area, page, syncDraft);
           window.TableSceneChecks.render(area, page);
         }
@@ -202,7 +260,9 @@
           area.querySelectorAll('details').forEach((item, i) => {
             item.open = !!saved.expanded[i];
           });
+        syncScreen();
         area.scrollTop = saved?.top ?? 0;
+        lastTop = area.scrollTop;
         track();
         if (!L.quiet())
           area.animate?.(
@@ -220,7 +280,11 @@
           draw(b.dataset.tab);
         };
       });
-      d.querySelector('[data-screen]').onclick = (e) => useTool(e.currentTarget, () => cast());
+      screen.onclick = () => {
+        syncScreen();
+        const id = screen.dataset.handout;
+        useTool(screen, () => (id ? cast('event', id) : cast()));
+      };
       d.querySelector('[data-contents]').onclick = (e) => {
         let target = index;
         useTool(
@@ -229,7 +293,9 @@
             contents((chosen) => {
               target = chosen;
             }),
-          () => turnTo(target, '[data-contents]'),
+          () => {
+            if (target !== index) turnTo(target, '[data-contents]');
+          },
         );
       };
       d.querySelectorAll('[data-chapter-scene]').forEach((b) => {
@@ -240,27 +306,58 @@
           } else turnTo(Number(b.dataset.chapterScene), '[data-chapter-scene][aria-current]');
         };
       });
+      const previous = d.querySelector('[data-flip="-1"]');
+      const route = routes.at(-1);
+      if (route?.to === index) {
+        previous.dataset.routeBack = '';
+        previous.title = 'Вернуться к выбору маршрута · ' + L.pages[route.from].page.title;
+        previous.setAttribute('aria-label', previous.title);
+        previous.insertAdjacentHTML('beforeend', '<span>К выбору</span>');
+      }
       d.querySelectorAll('[data-flip]').forEach((b) => {
         const step = Number(b.dataset.flip);
-        b.onclick = () => turnTo(index + step, '[data-flip="' + step + '"]');
+        b.onclick = () => {
+          if (b.hasAttribute('data-route-back')) {
+            routes.pop();
+            turnTo(route.from, '[data-island="' + index + '"]', route.mode);
+            const choice = d.querySelector('[data-island="' + index + '"]');
+            choice.closest('details').open = true;
+            choice.scrollIntoView({ block: 'center' });
+          } else turnTo(index + step, '[data-flip="' + step + '"]');
+        };
       });
       area.onclick = (e) => {
         const b = e.target.closest('button');
         if (!b) return;
+        if (b.matches('[data-d-scene],[data-scene-clues],[data-clue-ref],[data-book-time]'))
+          return L.quickScene.notebook(b, useTool, area);
         if (b.hasAttribute('data-open-journal')) return useTool(b, journal);
-        if (b.hasAttribute('data-island'))
-          return turnTo(Number(b.dataset.island), '[data-contents]');
+        if (b.hasAttribute('data-plan-link'))
+          return lookup(area.querySelector('[data-reader-council]'), true);
+        if (b.hasAttribute('data-reader-council')) return lookup(b, true);
+        if (b.hasAttribute('data-show-routes'))
+          return tools.revealGroup(area, area.querySelector('[data-island]').closest('details'));
+        if (b.hasAttribute('data-island')) {
+          const to = Number(b.dataset.island);
+          routes.push({ from: index, to, mode: section });
+          return turnTo(to, '[data-route-back]');
+        }
         if (b.hasAttribute('data-recall')) {
           d.querySelector('[data-tab="materials"]').click();
-          revealGroup(area, area.querySelector('[data-records]').parentElement);
+          tools.revealGroup(area, area.querySelector('[data-records]').parentElement);
           return;
         }
-        if (b.hasAttribute('data-dice')) {
+        if (b.matches('[data-dice], [data-offer-hint]')) {
           const checks = window.TableSceneChecks;
           const previous = checks.last(page);
           useTool(
             b,
-            () => checks.open(page, project.publish),
+            () =>
+              checks.open(
+                page,
+                project.publish,
+                b.hasAttribute('data-offer-hint') ? checks.available(page)[0] : undefined,
+              ),
             () => {
               if (previous !== checks.last(page)) checks.render(area, page, true);
             },
@@ -284,45 +381,13 @@
                 sides,
                 count,
                 modifier: bonus,
+                title: 'Урон · ' + actor.name,
               }),
             );
           }
         }
       };
       draw(section);
-    }
-    function revealGroup(area, item) {
-      if (item.matches('details')) item.open = true;
-      const title = item.firstElementChild;
-      if (title.matches('h3')) title.tabIndex = -1;
-      title.focus({ preventScroll: true });
-      area.scrollTop +=
-        item.getBoundingClientRect().top -
-        area.querySelector('.material-tools').getBoundingClientRect().bottom -
-        8;
-    }
-    function materialLinks(area) {
-      book.filterNotes(area);
-      const groups = [...area.querySelectorAll(':scope > .read-block, :scope > details')];
-      const nav = document.createElement('nav');
-      nav.className = 'material-tools';
-      nav.setAttribute('aria-label', 'Группы материалов');
-      nav.innerHTML = `<label>К разделу<select>
-        <option value="">Все разделы</option>
-        ${groups.map((item, i) => `<option value="${i}">${esc(item.firstElementChild.textContent)}</option>`).join('')}
-        </select></label><button class="paper-action">Свернуть всё</button>`;
-      area.prepend(nav);
-      const select = nav.querySelector('select');
-      select.onchange = () => {
-        if (!select.value) return;
-        const item = groups[Number(select.value)];
-        revealGroup(area, item);
-        select.value = '';
-      };
-      nav.querySelector('button').onclick = () => {
-        area.querySelectorAll('details[open]').forEach((item) => (item.open = false));
-        area.scrollTop = 0;
-      };
     }
     function person() {
       const who = state.page.person;
@@ -331,10 +396,12 @@
         `<section class="encounter"><img src="art/portrait-${esc(who.key)}.webp" alt="">
         <div><span class="fine">На сцене</span><p>${esc(who.public)}</p>
         <h3>Голос и реплики</h3><p>${esc(who.voice)}</p>
-        <button class="solid" data-more>${icon('people')} Материалы главы</button>
+        <button class="solid" data-meet="${esc(who.key)}">${esc(window.ContactBook.label(who.key))}</button>
+        <button class="subtle" data-more>${icon('people')} Материалы главы</button>
         ${state.page.chapter.people.includes(who.key) ? `<button class="subtle" data-portrait>${icon('monitor')} Подготовить показ портрета</button>` : ''}
         </div></section>`,
       );
+      d.querySelector('[data-meet]').onclick = () => window.ContactBook.open(who.key);
       d.querySelector('[data-more]').onclick = () => open('materials');
       const b = d.querySelector('[data-portrait]');
       if (b) b.onclick = () => cast('portrait', who.key);
@@ -359,8 +426,9 @@
       });
       panel(
         'Места архипелага',
-        `<div class="locations"><button class="solid" data-map>${icon('monitor')}Подготовить показ карты</button>${list.join('')}</div>`,
+        `<div class="locations"><button class="subtle" data-book-chart>Карта мира · Путь команды</button><button class="solid" data-map>${icon('monitor')}Подготовить показ карты</button>${list.join('')}</div>`,
       );
+      d.querySelector('[data-book-chart]').onclick = () => window.ChartBook.open();
       d.querySelector('[data-map]').onclick = () => cast('map');
       d.querySelectorAll('[data-location]').forEach(
         (button) =>
@@ -396,7 +464,7 @@
         shortcut('С начала главы', state.page.start);
       panel(
         'Оглавление',
-        `<nav class="routes" aria-label="Место чтения">${links}<button class="paper-action" data-copies>${icon('shelf')}Сохранения</button></nav><div class="route-help"><strong>Маршрут команды · 3-й уровень</strong><p>${esc(window.DMBook.order)}</p></div><div class="toc">${sections.join('')}</div>`,
+        `<nav class="routes" aria-label="Место чтения">${links}<button class="paper-action" data-copies>${icon('shelf')}Сохранения</button></nav><div class="route-help"><strong>Маршрут команды · уровни 3–5</strong><p>${esc(window.DMBook.order)}</p></div><div class="toc">${sections.join('')}</div>`,
       );
       d.querySelector('[data-copies]').onclick = () => backup(() => contents(choose));
       d.querySelectorAll('[data-shortcut]').forEach(

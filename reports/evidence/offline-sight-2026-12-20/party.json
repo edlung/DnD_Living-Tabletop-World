@@ -1,0 +1,32 @@
+{
+  "labels": [
+    "№2 → №4 · 5 фт · Без укрытия",
+    "№2 → №4 · 5 фт · Без укрытия",
+    "№2 → №4 · 5 фт · Без укрытия",
+    "№2 → №4 · 5 фт · Без укрытия",
+    "№2 → №4 · 5 фт · Без укрытия"
+  ],
+  "order": ["book", "Asya", "Finn", "Tess", "TV"],
+  "fieldsObserved": {
+    "p": {
+      "private": false,
+      "marks": true
+    },
+    "q": {
+      "private": false,
+      "marks": true
+    },
+    "t": {
+      "private": false,
+      "marks": true,
+      "offer": true,
+      "receipt": true
+    },
+    "tv": {
+      "private": false,
+      "marks": true
+    }
+  },
+  "independentRuler": true,
+  "otherRulersClosedOnHide": true
+}

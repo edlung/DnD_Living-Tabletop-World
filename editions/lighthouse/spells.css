@@ -1,0 +1,143 @@
+.act-menu .spells {
+  margin: 8px 0;
+  background: #fffdf6;
+  border: 1px solid #b39a68;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.spells summary {
+  padding: 12px;
+  min-height: 44px;
+  color: #184b4c;
+  cursor: pointer;
+}
+.spells summary span {
+  display: inline-block;
+  margin-left: 10px;
+  font: 650 14px/1.3 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.spells[open] summary {
+  border-bottom: 1px solid #dfcfaa;
+}
+.spell-body,
+[data-spell-other],
+[data-spell-focus] {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.spell-body {
+  padding: 10px 12px 12px;
+}
+.spell-body :is(input, select) {
+  margin: 3px 0 0;
+}
+.spell-body input[type='text'] {
+  min-height: 44px;
+  width: 100%;
+  font: 16px var(--sans);
+  background: #fffdf6;
+  color: #142b42;
+  border: 1px solid #a58a60;
+  padding: 6px;
+  border-radius: 6px;
+}
+.spell-body fieldset {
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  border: 0;
+}
+.spell-body legend {
+  font-size: 14px;
+  padding: 0 0 3px;
+}
+[data-spell-slots] {
+  display: flex;
+  gap: 5px;
+}
+[data-spell-slots] label {
+  flex: 1;
+  position: relative;
+  cursor: pointer;
+}
+[data-spell-slots] input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+[data-spell-slots] span {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  font-size: 15px;
+  border: 1px solid #b49a73;
+  border-radius: 7px;
+  background: #fff8e7;
+}
+[data-spell-slots] :checked + span {
+  background: #143958;
+  color: #fff;
+}
+[data-spell-slots] :disabled + span {
+  background: #ebe6de;
+  color: #595652;
+}
+[data-spell-slots] :focus-visible + span {
+  outline: 3px solid #ad521d;
+  outline-offset: 1px;
+}
+.spells [data-spell-replace] {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  min-height: 44px;
+}
+[data-spell-replace] input {
+  width: 21px;
+  height: 21px;
+  flex: none;
+  accent-color: #16564d;
+}
+[data-spell-focus],
+.spell-feedback,
+[data-life-focus]:not([hidden]),
+[data-power-focus]:not([hidden]) {
+  background: #e3f1e9;
+  color: #163e3b;
+  font: 600 14px/1.32 var(--sans);
+  padding: 9px;
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+}
+.spell-feedback {
+  background: #f5e9ce;
+  color: #50391e;
+}
+[data-spell-preview],
+[data-spell-reason] {
+  font-size: 14px;
+}
+[data-spell-reason] {
+  color: #81300f;
+  font-weight: 650;
+}
+.spells [data-spell-end] {
+  background: #fffdf6;
+  color: #1c4f4c;
+}
+.spells [data-spell-focus] small {
+  font-size: 14px;
+  font-weight: 500;
+}
+[data-power-focus] button {
+  margin-top: 5px;
+  display: block;
+}

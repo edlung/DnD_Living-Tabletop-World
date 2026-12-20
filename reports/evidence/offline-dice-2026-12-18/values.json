@@ -1,0 +1,76 @@
+{
+  "chromium": {
+    "combinations": 210,
+    "heroes": {
+      "finn": 70,
+      "tess": 70,
+      "asya": 70
+    },
+    "difficulties": {
+      "10": 87,
+      "11": 18,
+      "12": 105
+    },
+    "accepted": 8400,
+    "rejected": 1260,
+    "comparisons": {
+      "below": 1767,
+      "equal": 210,
+      "above": 2223
+    },
+    "bad": [],
+    "freeRolls": {
+      "book": {
+        "valid": 205,
+        "invalid": 20,
+        "errors": [],
+        "minTotal": -19,
+        "maxTotal": 40
+      },
+      "sheet": {
+        "valid": 205,
+        "invalid": 20,
+        "errors": [],
+        "minTotal": -19,
+        "maxTotal": 40
+      }
+    }
+  },
+  "webkit": {
+    "combinations": 210,
+    "heroes": {
+      "finn": 70,
+      "tess": 70,
+      "asya": 70
+    },
+    "difficulties": {
+      "10": 87,
+      "11": 18,
+      "12": 105
+    },
+    "accepted": 8400,
+    "rejected": 1260,
+    "comparisons": {
+      "below": 1767,
+      "equal": 210,
+      "above": 2223
+    },
+    "bad": [],
+    "freeRolls": {
+      "book": {
+        "valid": 205,
+        "invalid": 20,
+        "errors": [],
+        "minTotal": -19,
+        "maxTotal": 40
+      },
+      "sheet": {
+        "valid": 205,
+        "invalid": 20,
+        "errors": [],
+        "minTotal": -19,
+        "maxTotal": 40
+      }
+    }
+  }
+}

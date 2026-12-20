@@ -1,0 +1,78 @@
+{
+  "sheet": [
+    {
+      "slot": 6,
+      "hp": 8,
+      "condition": "Лист 6",
+      "entries": 2
+    },
+    {
+      "slot": 5,
+      "hp": 9,
+      "condition": "Лист 5",
+      "entries": 2
+    },
+    {
+      "slot": 4,
+      "hp": 10,
+      "condition": "Лист 4",
+      "entries": 2
+    },
+    {
+      "slot": 3,
+      "hp": 11,
+      "condition": "Лист 3",
+      "entries": 2
+    },
+    {
+      "slot": 2,
+      "hp": 12,
+      "condition": "Лист 2",
+      "entries": 2
+    },
+    {
+      "slot": 1,
+      "hp": 13,
+      "condition": "Лист 1",
+      "entries": 2
+    }
+  ],
+  "book": [
+    {
+      "slot": 6,
+      "hp": 15,
+      "condition": "Книга 6",
+      "entries": 2
+    },
+    {
+      "slot": 5,
+      "hp": 16,
+      "condition": "Книга 5",
+      "entries": 2
+    },
+    {
+      "slot": 4,
+      "hp": 17,
+      "condition": "Книга 4",
+      "entries": 2
+    },
+    {
+      "slot": 3,
+      "hp": 18,
+      "condition": "Книга 3",
+      "entries": 2
+    },
+    {
+      "slot": 2,
+      "hp": 19,
+      "condition": "Книга 2",
+      "entries": 2
+    },
+    {
+      "slot": 1,
+      "hp": 20,
+      "condition": "Книга 1",
+      "entries": 2
+    }
+  ]
+}

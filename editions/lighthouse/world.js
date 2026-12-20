@@ -24,7 +24,8 @@
     fields(v, ['tone', 'reason']) && exists(bonds, v.tone) && text(v.reason, 240);
   function valid(data) {
     return (
-      fields(data, Object.keys(fresh())) &&
+      (fields(data, Object.keys(fresh())) ||
+        (fields(data, [...Object.keys(fresh()), 'shared']) && data.shared === true)) &&
       Array.isArray(data.opened) &&
       data.opened.every(place) &&
       new Set(data.opened).size === data.opened.length &&
@@ -38,7 +39,11 @@
         (k, v) =>
           exists(heroes, k) &&
           fields(v, ['hp', 'state', 'wish']) &&
-          (v.hp === null || window.TableData.health(v.hp, heroes[k].hp)) &&
+          (v.hp === null ||
+            window.TableData.health(
+              v.hp,
+              window.GrowthRules.cap(k, { level: 5, boost: ['con', 'con'] }),
+            )) &&
           text(v.state, 80) &&
           text(v.wish, 240),
       ) &&
@@ -62,11 +67,12 @@
   }
   const extension = {
     key,
-    version: 4,
+    version: (d) => (d?.shared ? 12 : 4),
     snapshot: () => read(key),
     valid,
     entry: (d) => entry(key, d),
     describe: (d) =>
+      (d.shared ? 'Общая карта · ' : '') +
       'Остановок ' +
       d.route.length +
       ' · отношений ' +
@@ -84,6 +90,7 @@
     entry ? labels[entry.tone] + (entry.reason ? ' · ' + entry.reason : '') : '';
   function describeChanges(data, put) {
     if (!data) return;
+    put('Карта мира', data.shared ? 'Отметки открыты команде' : 'Только в книге');
     put('Путь', data.route.map((i) => pages[i].location).join(' → '));
     put('Открытые места', data.opened.map((k) => places[k].name).join(', '));
     for (const [k, v] of Object.entries(data.contacts)) put(people[k].name, signal(v, bonds));
@@ -105,6 +112,7 @@
       if (!next) return;
       if (!valid(next)) return tell('Проверьте введённые значения.');
       if (!write(key, next)) return;
+      window.dispatchEvent(new Event('world-change'));
       after(next);
     });
   }

@@ -48,8 +48,6 @@
       };
       update();
       new MutationObserver(update).observe(hp, { childList: true });
-      const rolls = card.querySelector('.ability-heading span');
-      rolls.innerHTML = icon('dice') + 'Лично · d20';
       card
         .querySelectorAll('.abilities button')
         .forEach((b, i) => b.style.setProperty('--i', String(i)));

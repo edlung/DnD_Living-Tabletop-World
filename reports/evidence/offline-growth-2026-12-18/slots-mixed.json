@@ -1,0 +1,90 @@
+{
+  "sheet": [
+    {
+      "slot": 6,
+      "xp": 2905,
+      "level": 4,
+      "reason": "Лист 6",
+      "entries": 2
+    },
+    {
+      "slot": 5,
+      "xp": 2904,
+      "level": 3,
+      "reason": "Лист 5",
+      "entries": 1
+    },
+    {
+      "slot": 4,
+      "xp": 2903,
+      "level": 4,
+      "reason": "Лист 4",
+      "entries": 2
+    },
+    {
+      "slot": 3,
+      "xp": 2902,
+      "level": 3,
+      "reason": "Лист 3",
+      "entries": 1
+    },
+    {
+      "slot": 2,
+      "xp": 2901,
+      "level": 4,
+      "reason": "Лист 2",
+      "entries": 2
+    },
+    {
+      "slot": 1,
+      "xp": 2900,
+      "level": 3,
+      "reason": "Лист 1",
+      "entries": 1
+    }
+  ],
+  "book": [
+    {
+      "slot": 6,
+      "xp": 2705,
+      "level": 4,
+      "reason": "Книга 6",
+      "entries": 2
+    },
+    {
+      "slot": 5,
+      "xp": 2704,
+      "level": 3,
+      "reason": "Книга 5",
+      "entries": 1
+    },
+    {
+      "slot": 4,
+      "xp": 2703,
+      "level": 4,
+      "reason": "Книга 4",
+      "entries": 2
+    },
+    {
+      "slot": 3,
+      "xp": 2702,
+      "level": 3,
+      "reason": "Книга 3",
+      "entries": 1
+    },
+    {
+      "slot": 2,
+      "xp": 2701,
+      "level": 4,
+      "reason": "Книга 2",
+      "entries": 2
+    },
+    {
+      "slot": 1,
+      "xp": 2700,
+      "level": 3,
+      "reason": "Книга 1",
+      "entries": 1
+    }
+  ]
+}

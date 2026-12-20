@@ -1,0 +1,24 @@
+{
+  "chromium": {
+    "weatherConflict": "save blocked, draft retained and reapplied explicitly",
+    "closedRoute": true,
+    "clockConflict": "stale draft blocked, current reloaded",
+    "entries": [
+      { "at": 1090, "sky": "heat" },
+      { "at": 1080, "sky": "fog" },
+      { "at": 1080, "sky": "storm" }
+    ],
+    "travel": { "base": 40, "pace": 125, "from": 1090, "to": 1140 }
+  },
+  "webkit": {
+    "weatherConflict": "save blocked, draft retained and reapplied explicitly",
+    "closedRoute": true,
+    "clockConflict": "stale draft blocked, current reloaded",
+    "entries": [
+      { "at": 1090, "sky": "heat" },
+      { "at": 1080, "sky": "fog" },
+      { "at": 1080, "sky": "storm" }
+    ],
+    "travel": { "base": 40, "pace": 125, "from": 1090, "to": 1140 }
+  }
+}

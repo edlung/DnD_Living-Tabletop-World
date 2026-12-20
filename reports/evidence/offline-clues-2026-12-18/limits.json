@@ -1,0 +1,12 @@
+{
+  "fullShortRows": 160,
+  "limitReached": "clueLimit",
+  "maxLinksOnOneForm": 24,
+  "rejected25": true,
+  "staleBacklinkWrite": "clueStale",
+  "removedBacklinks": 159,
+  "textBudgetBytes": 98304,
+  "fullRussianTextRows": 53,
+  "textPerRow": 900,
+  "textLimitReached": "clueLimit"
+}
