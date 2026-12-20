@@ -4,7 +4,7 @@
  "genre": "Тёмное готическое фэнтези о призраках, неподвижной памяти и праве измениться",
  "audience": "14+",
  "pitch": "В затопленной Велини фонари показывают тех, кого давно нет. Большинство образов повторяет знакомые жесты, но одна женщина вдруг задаёт вопрос, которого никогда не было в её прошлом. За восемь вечеров герои выяснят, кто способен услышать ответ, почему чужая память не позволяет призраку измениться и можно ли помочь умершему начать собственную историю, не обещая живым возвращения прежней жизни.",
- "tone": "Меланхолическое готическое чудо, тревога перед слишком точным утешением, любопытство к новому собеседнику и надежда без отмены утраты. Ужас создают застывшие улыбки, повторяющиеся бытовые звуки и чужие слова, произнесённые вместо человека.",
+ "tone": "Меланхолическое готическое чудо и медленный ужас подмены: застывшие улыбки соседей, повторяющих чужую строку, стук ложки, который после свежей подписи звучит на удар больше, и чужие слова, сказанные вместо человека, — сначала у одного окна, потом у весла, потом на площади. Против этого — любопытство к новой собеседнице и надежда без отмены утраты.",
  "duration": "8 сессий; 165 минут: вступление и повторение 10 минут, три сцены по 45 минут, перерыв 10 минут и завершение 10 минут. Перерыв после второй сцены или раньше по просьбе участника.",
  "cover": "campaigns/dark-fantasy-2026/lantern-mere/illustrations/opening.webp",
  "defaultVariant": "4-players",
@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "94c1a817b3d5fa575c1462929c9389ca22070920ed78d038681ef134ec85af09"
+   "digest": "0318490877d951f63eead630b6b3fcd2dd887f60fda4b3e48bbb0f7c7426a905"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "35195efb3ddf6144bc75ecc0f2012160de3224217f78dd90eba571d9bc995e5a"
+   "digest": "095d68c8d81a84d10b1e413a7e981b070202c6e6913ed5f586e133e487d1705f"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "97b7d4c6789044f336368995d41eb0e1729506a0afe70304bf20abedf299ab4a"
+   "digest": "8a26ed853c65cdad716131a8baf4f230bf2eb68f4246a180b26a4e2308a5811e"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "c98c10345e73dfc9d8e035345a3d140c0fa5bb80f4d7aab1aaa2d84c21252e6f"
+   "digest": "2940b9f1c4fa3cc38e5a0427e1008f1dcc2575da9551d79564808eb8ff1ad4d8"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "72d901e330c54ab64c5b514c9a95e92785f93d267fd11d693af3519d595cb727"
+   "digest": "5b3403de8094558bf516a7fba35da328f78a7aa77cf18822b3cd5bdad90e44a6"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "bd69a4658b2a3999bd265e2b4bec94795209611a5c645f3c940bbd651d91beb3",
-  "illustrations": "campaigns/dark-fantasy-2026/lantern-mere/assets/story-art/"
+  "sha256": "2133562ee10fe0f4f105aa8afe20b78b5771a81b9e38321c8a12e7ec6cc7342b"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -893,6 +892,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-70e2a67737.webp",
+   "sha256": "74e8972b1ae3fd0db8fea1b443613535b38bd94fbeac8beff658153022093766",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Фарфоровая помеха",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2"
+    ],
+    "4-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3"
+    ],
+    "5-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3"
+    ],
+    "6-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3",
+     "porcelain-repeats-foe-4"
+    ],
+    "7-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3",
+     "porcelain-repeats-foe-4",
+     "porcelain-repeats-foe-5"
+    ]
+   },
+   "file": "foe-70e2a67737.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-70e2a67737.webp",
+   "sha256": "74e8972b1ae3fd0db8fea1b443613535b38bd94fbeac8beff658153022093766",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Фарфоровая помеха",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2"
+    ],
+    "4-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3"
+    ],
+    "5-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3"
+    ],
+    "6-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3",
+     "porcelain-repeats-foe-4"
+    ],
+    "7-players": [
+     "porcelain-repeats-foe-1",
+     "porcelain-repeats-foe-2",
+     "porcelain-repeats-foe-3",
+     "porcelain-repeats-foe-4",
+     "porcelain-repeats-foe-5"
+    ]
+   },
+   "file": "foe-70e2a67737--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-70e2a67737.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-f81e1979b0.webp",
+   "sha256": "a4ffc1455f5fc2bf74404078f675e5f31f6c88dc096b3a9487d5f7708916c6ce",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дождевой отблеск",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2"
+    ],
+    "4-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3"
+    ],
+    "5-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3"
+    ],
+    "6-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3",
+     "rain-steps-foe-4"
+    ],
+    "7-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3",
+     "rain-steps-foe-4",
+     "rain-steps-foe-5"
+    ]
+   },
+   "file": "foe-f81e1979b0.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-f81e1979b0.webp",
+   "sha256": "a4ffc1455f5fc2bf74404078f675e5f31f6c88dc096b3a9487d5f7708916c6ce",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Дождевой отблеск",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2"
+    ],
+    "4-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3"
+    ],
+    "5-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3"
+    ],
+    "6-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3",
+     "rain-steps-foe-4"
+    ],
+    "7-players": [
+     "rain-steps-foe-1",
+     "rain-steps-foe-2",
+     "rain-steps-foe-3",
+     "rain-steps-foe-4",
+     "rain-steps-foe-5"
+    ]
+   },
+   "file": "foe-f81e1979b0--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-f81e1979b0.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-0d27ec23ff.webp",
+   "sha256": "c1c3613e6b070406d79db0608b651b2331abd5c25d587eb17a89679efa27ca04",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чернильный контур",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2"
+    ],
+    "4-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3"
+    ],
+    "5-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3"
+    ],
+    "6-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3",
+     "ink-shapes-foe-4"
+    ],
+    "7-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3",
+     "ink-shapes-foe-4",
+     "ink-shapes-foe-5"
+    ]
+   },
+   "file": "foe-0d27ec23ff.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-0d27ec23ff.webp",
+   "sha256": "c1c3613e6b070406d79db0608b651b2331abd5c25d587eb17a89679efa27ca04",
+   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Чернильный контур",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2"
+    ],
+    "4-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3"
+    ],
+    "5-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3"
+    ],
+    "6-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3",
+     "ink-shapes-foe-4"
+    ],
+    "7-players": [
+     "ink-shapes-foe-1",
+     "ink-shapes-foe-2",
+     "ink-shapes-foe-3",
+     "ink-shapes-foe-4",
+     "ink-shapes-foe-5"
+    ]
+   },
+   "file": "foe-0d27ec23ff--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-0d27ec23ff.webp"
+  },
+  {
    "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/heroes-lada-roven.webp",
    "sha256": "c9d0cf24736b6374bb1cdc2984d0b6efb9966596c83da45bde7c35006d08f44a",
    "originalSha256": "460eecef49253ca5a4a9e9a9a743e31eb0cbaf02657d4b111bb684b63c5c7ca8",
@@ -1499,762 +1750,6 @@
     ],
     "7-players": [
      "mirror-square"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-70e2a67737.webp",
-   "sha256": "74e8972b1ae3fd0db8fea1b443613535b38bd94fbeac8beff658153022093766",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Фарфоровая помеха",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "4-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-70e2a67737.webp",
-   "sha256": "74e8972b1ae3fd0db8fea1b443613535b38bd94fbeac8beff658153022093766",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Фарфоровая помеха",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "4-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-1"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "a85c2913297f7515844d8b5fe33c3e65ad95346218d9620f89ecc4029ad8a6cd",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 1. Фарфоровая помеха",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "4-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "a85c2913297f7515844d8b5fe33c3e65ad95346218d9620f89ecc4029ad8a6cd",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 1. Фарфоровая помеха",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "4-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-2"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "794c9f6cf1c122e944673c6b5e29bacb6fc8e8c8aaadd7d59afad1a6966c1202",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 2. Фарфоровая помеха",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "794c9f6cf1c122e944673c6b5e29bacb6fc8e8c8aaadd7d59afad1a6966c1202",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 2. Фарфоровая помеха",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "5-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "6-players": [
-     "porcelain-repeats-foe-3"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "5d6dcb45e4cd4cf5eb9374f5288c84497fe15a7a2150778b0a24120455e39bdc",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 3. Фарфоровая помеха",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "porcelain-repeats-foe-4"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "5d6dcb45e4cd4cf5eb9374f5288c84497fe15a7a2150778b0a24120455e39bdc",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 3. Фарфоровая помеха",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "porcelain-repeats-foe-4"
-    ],
-    "7-players": [
-     "porcelain-repeats-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "984158e0b7fa6addd6e53abbc739df7eba9fd61e8be8334cb8deba412b54b7fa",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 4. Фарфоровая помеха",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "porcelain-repeats-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "984158e0b7fa6addd6e53abbc739df7eba9fd61e8be8334cb8deba412b54b7fa",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 4. Фарфоровая помеха",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "porcelain-repeats-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-f81e1979b0.webp",
-   "sha256": "a4ffc1455f5fc2bf74404078f675e5f31f6c88dc096b3a9487d5f7708916c6ce",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дождевой отблеск",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "rain-steps-foe-1"
-    ],
-    "4-players": [
-     "rain-steps-foe-1"
-    ],
-    "5-players": [
-     "rain-steps-foe-1"
-    ],
-    "6-players": [
-     "rain-steps-foe-1"
-    ],
-    "7-players": [
-     "rain-steps-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-f81e1979b0.webp",
-   "sha256": "a4ffc1455f5fc2bf74404078f675e5f31f6c88dc096b3a9487d5f7708916c6ce",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Дождевой отблеск",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "rain-steps-foe-1"
-    ],
-    "4-players": [
-     "rain-steps-foe-1"
-    ],
-    "5-players": [
-     "rain-steps-foe-1"
-    ],
-    "6-players": [
-     "rain-steps-foe-1"
-    ],
-    "7-players": [
-     "rain-steps-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "01efd89dd0db37f30879d9ccaf5563967639c117d6b011de8cd200de406e1f67",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 5. Дождевой отблеск",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "rain-steps-foe-2"
-    ],
-    "4-players": [
-     "rain-steps-foe-2"
-    ],
-    "5-players": [
-     "rain-steps-foe-2"
-    ],
-    "6-players": [
-     "rain-steps-foe-2"
-    ],
-    "7-players": [
-     "rain-steps-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "01efd89dd0db37f30879d9ccaf5563967639c117d6b011de8cd200de406e1f67",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 5. Дождевой отблеск",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "rain-steps-foe-2"
-    ],
-    "4-players": [
-     "rain-steps-foe-2"
-    ],
-    "5-players": [
-     "rain-steps-foe-2"
-    ],
-    "6-players": [
-     "rain-steps-foe-2"
-    ],
-    "7-players": [
-     "rain-steps-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "521b5f4ceb6bd431a3c9acde1bd5025823e427cd9802481220fc0e91fa6ffed4",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 6. Дождевой отблеск",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "rain-steps-foe-3"
-    ],
-    "5-players": [
-     "rain-steps-foe-3"
-    ],
-    "6-players": [
-     "rain-steps-foe-3"
-    ],
-    "7-players": [
-     "rain-steps-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "521b5f4ceb6bd431a3c9acde1bd5025823e427cd9802481220fc0e91fa6ffed4",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 6. Дождевой отблеск",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "rain-steps-foe-3"
-    ],
-    "5-players": [
-     "rain-steps-foe-3"
-    ],
-    "6-players": [
-     "rain-steps-foe-3"
-    ],
-    "7-players": [
-     "rain-steps-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "2f0928c8479e0cc8779edd00964cd35afd6e3d990a32a8f360bc7c1a5a2fd596",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 7. Дождевой отблеск",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "rain-steps-foe-4"
-    ],
-    "7-players": [
-     "rain-steps-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "2f0928c8479e0cc8779edd00964cd35afd6e3d990a32a8f360bc7c1a5a2fd596",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 7. Дождевой отблеск",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "rain-steps-foe-4"
-    ],
-    "7-players": [
-     "rain-steps-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "28709952b05a0987d24b4a9c43532f4a93ea11ddd2338cebd4e08e215293ae48",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 8. Дождевой отблеск",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "rain-steps-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "28709952b05a0987d24b4a9c43532f4a93ea11ddd2338cebd4e08e215293ae48",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 8. Дождевой отблеск",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "rain-steps-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-0d27ec23ff.webp",
-   "sha256": "c1c3613e6b070406d79db0608b651b2331abd5c25d587eb17a89679efa27ca04",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чернильный контур",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ink-shapes-foe-1"
-    ],
-    "4-players": [
-     "ink-shapes-foe-1"
-    ],
-    "5-players": [
-     "ink-shapes-foe-1"
-    ],
-    "6-players": [
-     "ink-shapes-foe-1"
-    ],
-    "7-players": [
-     "ink-shapes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/table/foes-foe-0d27ec23ff.webp",
-   "sha256": "c1c3613e6b070406d79db0608b651b2331abd5c25d587eb17a89679efa27ca04",
-   "originalSha256": "f46b851ff140b498aa29c544222cec16dfec23db7d93e0715029dd880a59aa0d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Чернильный контур",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ink-shapes-foe-1"
-    ],
-    "4-players": [
-     "ink-shapes-foe-1"
-    ],
-    "5-players": [
-     "ink-shapes-foe-1"
-    ],
-    "6-players": [
-     "ink-shapes-foe-1"
-    ],
-    "7-players": [
-     "ink-shapes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "3e36e9d314bfa8fdbf48141dd6dc5b2848e620e7b3e254a7b14c2148a3467ecb",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 9. Чернильный контур",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "ink-shapes-foe-2"
-    ],
-    "4-players": [
-     "ink-shapes-foe-2"
-    ],
-    "5-players": [
-     "ink-shapes-foe-2"
-    ],
-    "6-players": [
-     "ink-shapes-foe-2"
-    ],
-    "7-players": [
-     "ink-shapes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "3e36e9d314bfa8fdbf48141dd6dc5b2848e620e7b3e254a7b14c2148a3467ecb",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 9. Чернильный контур",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "ink-shapes-foe-2"
-    ],
-    "4-players": [
-     "ink-shapes-foe-2"
-    ],
-    "5-players": [
-     "ink-shapes-foe-2"
-    ],
-    "6-players": [
-     "ink-shapes-foe-2"
-    ],
-    "7-players": [
-     "ink-shapes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "856a4c0555b43a7c0d0ed44a97aa6183562c21e4aad4ab013ec8dd1f4e3f86b5",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 10. Чернильный контур",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "ink-shapes-foe-3"
-    ],
-    "5-players": [
-     "ink-shapes-foe-3"
-    ],
-    "6-players": [
-     "ink-shapes-foe-3"
-    ],
-    "7-players": [
-     "ink-shapes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "856a4c0555b43a7c0d0ed44a97aa6183562c21e4aad4ab013ec8dd1f4e3f86b5",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 10. Чернильный контур",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "ink-shapes-foe-3"
-    ],
-    "5-players": [
-     "ink-shapes-foe-3"
-    ],
-    "6-players": [
-     "ink-shapes-foe-3"
-    ],
-    "7-players": [
-     "ink-shapes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "a4779e3af71645cdcdd7fcb086672572b7d450ebb428549312a0797dfb7ed5ae",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 11. Чернильный контур",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "ink-shapes-foe-4"
-    ],
-    "7-players": [
-     "ink-shapes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "a4779e3af71645cdcdd7fcb086672572b7d450ebb428549312a0797dfb7ed5ae",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 11. Чернильный контур",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "ink-shapes-foe-4"
-    ],
-    "7-players": [
-     "ink-shapes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "1bb950309979ba0698104e480262682be9e1b90336623cd48e27b4f3d2fa95da",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 12. Чернильный контур",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "ink-shapes-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/lantern-mere/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "1bb950309979ba0698104e480262682be9e1b90336623cd48e27b4f3d2fa95da",
-   "originalSha256": "0d26db8d31c3d3a5f78159e87ef5e3c01190bf3f56ef31dc759ef1f3ba8d4771",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-mere-b, cell 12. Чернильный контур",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "ink-shapes-foe-5"
     ]
    }
   },

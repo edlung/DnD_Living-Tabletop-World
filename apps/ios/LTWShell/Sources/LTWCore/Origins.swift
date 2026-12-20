@@ -1,67 +1,41 @@
 import Foundation
 
-/// The server the app plays on and the links it opens (docs/adr/0070-native-apps.md §1, §4); the
-/// cases are `apps/native-shim/cases.json`, read by the Kotlin and web tests too. Debug builds
-/// also play on a loopback `http` server, the only one whose cookie the server sets without
-/// `Secure`.
+/// Where the apps' game window may go and which codes it opens (docs/adr/0070-native-apps.md §1,
+/// §4, as amended by offline Stage 1280): the table client is bundled in the app and served at
+/// `ltw://table`; nothing is fetched from a server. The cases are `apps/native-shim/cases.json`,
+/// read by the Kotlin tests too.
 public enum Origins {
-    /// What a scanned code or an opened link asks for.
-    public enum Link: Equatable, Sendable {
-        /// A link of the server the app plays on: open it in the game.
-        case open(url: String)
-        /// A link of another server: ask first, then play there.
-        case switchServer(origin: String, url: String)
-        /// Not a table's code.
-        case reject
-    }
+    /// The bundled table client's origin (`TableScheme` serves it from the app's `table` folder).
+    public static let table = "ltw://table"
+    /// The scheme LTW Player registers, so a phone's camera opens a hero's code in the app.
+    public static let playerScheme = "ltwplayer"
 
     /// Where a navigation of the game's view may go.
     public enum Navigation: Equatable, Sendable {
         case inside, outside, refuse
     }
 
-    private static let loopback: Set<String> = ["localhost", "127.0.0.1"]
-    /// The start page, a table's code, and the links that carry a token: a player's invitation, a
-    /// password reset, and the workshop's invitation of a co-author.
-    private static let linkPaths: Set<String> = [
-        "", "/", "/table", "/table/", "/join", "/join/", "/reset", "/reset/",
-        "/workshop/join", "/workshop/join/",
-    ]
-
-    /// A typed server as its origin, `https://host[:port]`, or nil.
-    public static func normalize(_ input: String, debug: Bool) -> String? {
-        let text = input.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !text.isEmpty, let parts = split(text.contains("://") ? text : "https://" + text)
-        else { return nil }
-        return origin(of: parts, debug: debug)
-    }
-
-    /// A scanned code or an opened link, against the server the app plays on.
-    public static func classify(_ text: String, current: String, debug: Bool) -> Link {
-        guard let parts = split(text.trimmingCharacters(in: .whitespacesAndNewlines)),
-            parts.query == nil,
-            linkPaths.contains(parts.path),
-            let origin = origin(of: parts, debug: debug)
-        else { return .reject }
-        let fragment = parts.fragment
-        let wellFormed: Bool
-        switch parts.path.hasSuffix("/") ? String(parts.path.dropLast()) : parts.path {
-        case "": wellFormed = fragment == nil
-        case "/table": wellFormed = fragment.map(isToken) ?? true
-        default: wellFormed = fragment.map(isToken) ?? false
-        }
-        guard wellFormed else { return .reject }
-        let url = origin + (parts.path.isEmpty ? "/" : parts.path) + (fragment.map { "#" + $0 } ?? "")
-        return origin == current ? .open(url: url) : .switchServer(origin: origin, url: url)
-    }
-
-    /// The game's view stays on its server; other web addresses open outside; nothing else.
-    public static func navigation(_ url: String, current: String, debug: Bool) -> Navigation {
+    /// The bundled client stays in the game's view; web addresses open outside; nothing else.
+    public static func navigation(_ url: String) -> Navigation {
         guard let parts = split(url) else { return .refuse }
         switch parts.scheme {
-        case "http", "https": return origin(of: parts, debug: debug) == current ? .inside : .outside
+        case "ltw":
+            return parts.host == "table" && parts.port == nil && !parts.hasUserInfo ? .inside : .refuse
+        case "http", "https": return .outside
         default: return .refuse
         }
+    }
+
+    /// A scanned or opened text as the bundled client's address of the hero's card it carries
+    /// (offline Stage 1260: the whole sheet rides in the fragment), or nil when it carries none.
+    /// The DM's book writes `ltwplayer://table/#hero-…` in the app and its own address in a browser.
+    public static func hero(_ text: String) -> String? {
+        guard let parts = split(text.trimmingCharacters(in: .whitespacesAndNewlines)),
+            ["https", "http", "ltw", playerScheme].contains(parts.scheme),
+            !parts.hasUserInfo, parts.query == nil,
+            let fragment = parts.fragment, isHeroCode(fragment)
+        else { return nil }
+        return table + "/#" + fragment
     }
 
     // MARK: - Parsing
@@ -77,7 +51,8 @@ public enum Origins {
     }
 
     /// A small, strict reading of `scheme://authority/path?query#fragment` — the same on every iOS,
-    /// so the shared cases decide it, not Foundation's version of URL parsing.
+    /// so the shared cases decide it, not Foundation's version of URL parsing. `about:blank` and
+    /// `javascript:` have no `://` and are none.
     static func split(_ text: String) -> Parts? {
         guard !text.unicodeScalars.contains(where: isForbidden),
             let marker = text.range(of: "://")
@@ -120,26 +95,14 @@ public enum Origins {
             query: query, fragment: fragment)
     }
 
-    private static func origin(of parts: Parts, debug: Bool) -> String? {
-        guard !parts.hasUserInfo else { return nil }
-        switch parts.scheme {
-        case "https":
-            return "https://" + parts.host + (parts.port.map { $0 == 443 ? "" : ":\($0)" } ?? "")
-        case "http" where debug && loopback.contains(parts.host):
-            return "http://" + parts.host + (parts.port.map { $0 == 80 ? "" : ":\($0)" } ?? "")
-        default:
-            return nil
-        }
-    }
-
     private static func isHost(_ name: String) -> Bool {
         name.range(
             of: "^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)*$",
             options: .regularExpression) != nil
     }
 
-    private static func isToken(_ text: String) -> Bool {
-        text.range(of: "^[A-Za-z0-9_-]{43}$", options: .regularExpression) != nil
+    private static func isHeroCode(_ text: String) -> Bool {
+        text.range(of: "^hero-[A-Za-z0-9_-]{1,4000}(\\.[0-9]{1,2})?$", options: .regularExpression) != nil
     }
 
     /// Characters no URL of the product carries: blanks, controls and the ones RFC 3986 excludes.

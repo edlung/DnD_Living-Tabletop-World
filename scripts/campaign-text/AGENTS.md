@@ -1,18 +1,38 @@
 # Campaign text tools
 
 The standard is `docs/CAMPAIGN_TEXT_STANDARD.md` (owner request 2026-11-23). These tools read and
-write only prose string values of `campaigns/**/source/*.json`. Keep reference fields (keys, ids,
-links) unchanged. The audit also reads the two built-in Russian books after assembly.
-Each series has its own builder for generated packages and HTML.
+write only prose string values of `campaigns/**/source/*.json`; reference fields (keys, ids,
+links) are never touched. The series' builders are gone; `spread.py` carries a text change into
+the copies the table and the kept studio outputs hold.
 
 - `audit.py [slug]` — read-only findings: rules shorthand, internal keys, latin words, rules words
-  in player text, texts below the standard's minimum, scenes without NPC dialogue, and individual
-  lines over 300 words in a DM note (`dm-note-paragraph`). Exits 1 while
+  in player text, directions to the DM inside a read-aloud text, texts below the standard's
+  minimum, scenes without NPC dialogue, the rehearsed routes' references. Exits 1 while
   anything is left. `exceptions.json` names the texts kept short or laid out on purpose (forms,
   charts, picture-card captions, battle setups), each with its reason; add one only with a reason.
-- `python3 -B scripts/campaign-text/test_audit.py` covers read-aloud directions, agency, placeholders,
-  rules language, private notes, routes and invalid input. When editing a finale, check both
-  `end` and `ending` and keep alternate outcomes in `dmNote`.
+- `routes.py <series>/<slug> <refs.json> [--check]` — the references of the rehearsed table routes
+  (`source/table-routes.json`): sets the discovery's evening and clues, the lost fight's evening,
+  a follow-up place in the source and the book, and checks them; the audit runs the same checks
+  (`route-early-discovery`, `route-defeat-evening`, `route-unknown-*`, `route-book-copy`).
+- `dm_word.py [--check]` — the DM is «мастер» in every book, as on the table's pages (owner request
+  2026-12-09): renames the DM's «ведущий» in the sources and every copy alike and refreshes the
+  digests; its `KEEP` lists the story's own «ведущий» (a walker leading a mountain, a mule's
+  driver, a host), its `REWRITE` the sentences changed by hand. The audit's `dm-word` runs the
+  same test over the sources.
+- `table_words.py [--check]` — the books written the table's way (owner request 2026-12-10): dice
+  as «1к6 + 3» in Russian prose, and a fight's card named by its page and button («на странице
+  «Стол», с кнопкой «Начать бой»»); every copy alike, digests refreshed. The audit's `dice-latin`
+  and `fight-card-page` hold both in the sources. `copies.py` is what this tool and `dm_word.py`
+  share: the list of copies and the digests' refresh.
 - `fix_terms.py [--dry] [slug]` — deterministic rules-word and key fixes; run prettier after it.
 - `dump.py <series>/<slug> [--part …]` — a campaign's prose as addressed lines.
-- `apply.py <series>/<slug> <patch.json> [--force]` — replace addressed texts with checks.
+- `apply.py <series>/<slug> <patch.json> [--force] [--check]` — replace addressed texts in the
+  sources with checks; `--check` writes nothing.
+- `spread.py <series>/<slug> <patch.json> [--force] [--check]` — the way to change a text since the
+  studio's builders left (offline Stage 1270): runs `apply.py`, then puts each new text wherever
+  the old one stands — the DM book and packages under `fixtures/campaign-library/<id>/`, the
+  editions in `assets/table-editions/`, the studio's last `package.json`, `variants/` and HTML —
+  and refreshes the digests in `library.json` and `verification.json` that follow from a changed
+  file. A series' digest of its whole source (`sourceSha256`) records the studio's last build and
+  is left alone. The built-in adventures (`fixtures/ravenford-ru/`, `fixtures/hollowmere-ru/`)
+  have no `source/`: their `book.json` is edited in place.

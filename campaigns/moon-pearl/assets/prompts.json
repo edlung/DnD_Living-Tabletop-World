@@ -425,6 +425,51 @@
         "leya.png",
         "bubo.png"
       ]
+    },
+    {
+      "id": "paper-reception-foe-1",
+      "file": "paper-reception-foe-1.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, one large folded pincer held open with a small blank permit tag flipped up and showing, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "paper-reception-foe-2",
+      "file": "paper-reception-foe-2.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, smaller and more angular than its partner, pincers folded shut, an extra row of accordion paper creases along its back, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-1",
+      "file": "quay-chase-foe-1.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab: polished brass shell, two little iron rollers in place of its back legs, front pincers wrapped in soft rope padding so they never scratch cargo, a tiny wooden crate lashed to its back with more rope, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-2",
+      "file": "quay-chase-foe-2.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab, heavier-built than its partner: a dented brass shell, two sturdy iron rollers in place of its back legs, front pincers wrapped in soft rope padding, a neat coil of spare rope slung over one shoulder, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-3",
+      "file": "quay-chase-foe-3.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded entirely from pale overlapping paper receipts, no legible marks, clinging low to the ground with small hooked paper claws, one antenna raised as if squeaking for help, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-4",
+      "file": "quay-chase-foe-4.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from slightly crumpled, more weathered paper receipts than its sibling, no legible marks, perched up on its back legs reaching one small claw forward, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-5",
+      "file": "quay-chase-foe-5.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from pale paper receipts in a different accordion fold pattern than its siblings, clutching a small torn paper ticket stub (no legible marks) in one claw, warm glass eyes, scuttling sideways pose. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "auction-hall-foe-1",
+      "file": "auction-hall-foe-1.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with an iridescent pearly nautilus-shell back (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held open, brass split-pin joints, warm glass eyes, calm patient stance. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "auction-hall-foe-2",
+      "file": "auction-hall-foe-2.png",
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with a duller, more matte nacre shell than its partner (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held firmly closed around nothing, brass split-pin joints, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
     }
   ]
 }

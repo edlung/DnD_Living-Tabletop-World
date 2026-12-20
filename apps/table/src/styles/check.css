@@ -1,0 +1,126 @@
+/* «Проверка устройства» (offline Stage 1670): three screens' verdicts, then each thing in words. */
+body[data-screen='check'] {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgb(255 214 150 / 9%), transparent 70%),
+    linear-gradient(180deg, #120e0b, #080706);
+  background-color: #080706;
+  background-repeat: no-repeat;
+  color: #d8ccb6;
+}
+.check {
+  max-width: 880px;
+  gap: 24px;
+}
+.check-result {
+  display: grid;
+  gap: 24px;
+}
+.check-roles,
+.check-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.check-roles {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.check-role {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2px 12px;
+  align-items: center;
+  padding: 14px 16px;
+  border: 1px solid rgb(232 205 160 / 16%);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 4%);
+}
+.check-role .check-sign {
+  grid-row: span 2;
+}
+.check-role b {
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  color: #f0e1c4;
+}
+.check-role.is-ok {
+  border-color: rgb(143 194 122 / 55%);
+}
+.check-role.is-weak {
+  border-color: rgb(224 176 79 / 55%);
+}
+.check-role.is-no {
+  border-color: rgb(229 115 92 / 65%);
+}
+.check-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 12px 0;
+  border-top: 1px solid rgb(232 205 160 / 12%);
+}
+.check-item b {
+  color: #f0e1c4;
+}
+.check-item p {
+  margin: 4px 0 0;
+  line-height: 1.45;
+}
+.check-mark {
+  margin-left: 4px;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+}
+.check-sign {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.is-ok > .check-sign {
+  background: #8fc27a;
+  color: #10170c;
+}
+.is-weak > .check-sign {
+  background: #e0b04f;
+  color: #1d1406;
+}
+.is-no > .check-sign {
+  background: #e5735c;
+  color: #1e0b07;
+}
+.is-info > .check-sign {
+  background: rgb(232 205 160 / 22%);
+  color: #f0e1c4;
+}
+.check-item.is-ok .check-mark {
+  color: #a9d497;
+}
+.check-item.is-weak .check-mark {
+  color: #ebc272;
+}
+.check-item.is-no .check-mark {
+  color: #f09a87;
+}
+.check-item.is-info .check-mark {
+  color: #cbbda6;
+}
+.check-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.check-acts .cast {
+  min-height: 40px;
+  text-decoration: none;
+}
+.check-foot {
+  margin: 0;
+}

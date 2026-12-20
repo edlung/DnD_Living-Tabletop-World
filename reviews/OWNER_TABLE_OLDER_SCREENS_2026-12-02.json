@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Stages 1600 and 1610 stood as pull requests 172 and 173, validated locally, their checks on GitHub delayed by an outage of GitHub Actions. The session had told the owner that Stage 1620 (older TVs and iOS 15, finding 16 of the second readiness pass, `reviews/OWNER_TABLE_SECOND_PASS_2026-12-02.json`) was not begun. He had earlier answered «Да, слить и дальше» to going on.",
+  "words": ["следующий этап?"],
+  "decision": "The session read the words as a go-ahead for the next stage in the plan it had given him, offline Stage 1620, and began it as its own pull request on top of Stage 1610; it is the last of queue 2. Where the floor lies (Safari 15.4 and Chromium 94 for the card, the shelf and the TV; a current browser for the DM's book — ADR 0100) is the session's choice and the owner's to overrule. Queue 3 and finding 17 stay unauthorized. Merging and deploying stay the owner's."
+}

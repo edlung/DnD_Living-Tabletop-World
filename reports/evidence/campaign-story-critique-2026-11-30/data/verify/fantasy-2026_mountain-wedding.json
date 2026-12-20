@@ -1,0 +1,97 @@
+{
+  "id": "fantasy-2026/mountain-wedding",
+  "checked": 13,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть в sessions-4.json#[1].readAloud; шкала названа «Пролёты между Аремой и Торвеном» (handouts.json#[0].text), Неми говорит «Шестнадцать пролётов до Торвена» (sessions-1.json#[0].scenes[0].play), ориентиры «неудачный 16→16» в вечерах 7–8 есть. Но вечер 8 уже пересказывает полосы как степень «видят/слышат друг друга» через щель (sessions-4.json#[1].scenes[0].play: «12–17 — лица видят друг друга через щель»), так что это несогласованность абстрактной шкалы с географией, а не слом кампании — major, не critical."
+    },
+    {
+      "finding": "F02",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "sessions-1.json#[1].ending безусловно говорит «Стопа Аремы стоит в Сухом зеве… теперь меньше пролётов, чем утром», хотя choices[1] той же сцены даёт сложенную ленту (стопа возвращается, +1), а dmNote называет средний ориентир «16→16 (Арема сорвана)». sessions-4.json#[0].ending «Плечо замирает повёрнутым к разлому» при failForward «Если Арема остановила поворот… расстояние растёт на 1» — то же противоречие."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Противоречие подтверждено: sessions-3.json#[0].scenes[0].readAloud/play — дальний конец «сужается в острое лезвие», scenes[1].readAloud — груда «там, где дуга становится лезвием», а dmNote и encounters.json#[1].terrain — «дальний широкий конец (главная постановка)», полка «под острым краем». Довод про «шаг в никуда» слабее: в вечер 4 постановка Торвена — «край расщелины у Косого моста» (sessions-2.json#[1].dmNote), в вечер 5 — дальний конец моста; это близко, но не явно то же место."
+    },
+    {
+      "finding": "F04",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "table-guide.json#[1].text вводит «Новый исход вечера — раздельные горы и добровольное возвращение» и «людей с подготовленных мест» (толпы в тексте нет, «люди» не встречаются); README: «Исходов три». table-routes.json#.decision «останавливаем наклон» противоречит world.json#.truth[0] «Последний наклон нельзя отменить на полпути… согласие… уже дано»; chapters[7] «Ждём согласия обеих гор», chapters[4] «Убираем руки с Ломана» (верёвка его не держит, sessions-2.json#[1].dmNote) — шаблонный текст мимо кампании."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "encounters.json#[3].peaceful «остановить последнюю попытку… Свидетели… дату следующей встречи» противоречит world.json#.truth[0] и не опирается ни на каких свидетелей в кампании. encounters.json#[1].peaceful «уступить мост… Измените время встречи» спорит с README и sessions-3.json#[0].dmNote («обязательна, ровно четыре раунда»); оба trigger начинаются с шаблонного «Условие участия… хотят вмешаться»."
+    },
+    {
+      "finding": "F06",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Пересказ вступления в play есть в большинстве сцен, и реплики звучат дважды (Ирдо про ворона: sessions-3.json#[0].scenes[0].readAloud и play; Руна: sessions-3.json#[1].scenes[0].readAloud и play; «Девять на запад, три на север!» в sessions-2.json#[1].scenes[1]). Но «во всех 16» преувеличено: sessions-1.json#[1].scenes[0].play, sessions-2.json#[0].scenes[0].play, sessions-4.json#[1].scenes[0].play начинаются иначе. Это редакторское дублирование в тексте ведущего, игру не ломает."
+    },
+    {
+      "finding": "F07",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "cast.json#.heroes[*].hook — все «пришёл на террасу научиться/увидеть», bond только внутри отряда, связей с Ирдо, Эшей, Неми, Руной, Ломаном нет; personalQuestion — тренинговые формулировки. Вне cast Борин и Нива встречаются только в spotlight (по 1–2 строки), Лина — ещё в одном choice; world.json#.endings и sessions-4.json#[1].ending героев не называют."
+    },
+    {
+      "finding": "F08",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата есть в sessions-1.json#[1].scenes[0].play; clues.json#[0].statement уже в вечер 1 говорит, что правая нога не несёт веса; play противоречит choices[4] («сначала она проверяет стол»), failForward выдаёт свидетельство без разговора. Но README прямо задумывает три независимых пути, а шов в колене и краденый камень открываются в вечер 4 (clues.json#[7], «Свистящий осколок»), происхождение — в вечер 7; «полностью дано к вечеру 2» — преувеличение."
+    },
+    {
+      "finding": "F09",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "inner-crack действительно только в sessions-4.json#[0].clues и [1].clues, в вечер 3 (sessions-2.json#[0].clues) его нет. Но о трещине можно спросить в вечер 6 (sessions-3.json#[1].scenes[0].check: «о ней можно спросить Торвена здесь же»), отказ Аремы «Пока… нет» сам подталкивает к вопросу, а в вечер 7 это явное дело в списке (sessions-4.json#[0].scenes[0].choices[4]) с повторным вопросом о нижнем рисунке; запасной путь — Л 6+. Цепочка рабочая, проблема в бедном раннем посеве."
+    },
+    {
+      "finding": "F10",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.endings[1].outcome/cost и sessions-4.json#[1].ending для «Свадьбы у подножий» всегда роняют Верхушку и делают Ломана высоким и хвастливым; ветка «Ломан отозвал Верхушку» (sessions-4.json#[1].consequences[3].then) описана только для «Горы женаты». Руна в исходе не упомянута — это мелочь, закрытие нижней дороги в cost есть."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Ответ подсказан до раскрытия: sessions-3.json#[0].scenes[0].choices[3] и play («Горизонтальная — висишь над ним. Лента на полке — садись туда»), затем Ломан сам объявляет тактику (scenes[1].play), Ирдо даёт решение и ведущий зачитывает правило в ending; consequences[2] и sessions-2.json#[1].consequences[2] — «Перелом… наступает при любом исходе». Описание точное."
+    },
+    {
+      "finding": "F12",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "1) Дела «подкрасться» в вечер 4 нет: sessions-2.json#[1].scenes[0].check — путь В «без броска» всегда, так что sessions-2.json#[0].consequences[0] ничего не даёт. 2) sessions-3.json#[0].consequences[0] совпадает с базовым раскладом sessions-3.json#[1].dmNote (Ломан за центральной россыпью). 3) sessions-3.json#[1].consequences[2]/[3] обещают разное в вечер 7, но sessions-4.json#[0].scenes[1].play и dmNote одинаковы для обоих случаев."
+    },
+    {
+      "finding": "F13",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Указания в завершениях есть: sessions-1.json#[0].ending (скобки с названием предмета и «или того, кто стоял ближе»), sessions-1.json#[1].ending («ведущий читает «Свидетельство Эши»»), sessions-2.json#[1].ending («Спросите стол…»), sessions-4.json#[1].ending («Конец наступает картиной…»); Яр и Сева действуют за игроков. Но это шлифовка оформления, «Утром его там не будет» — допустимое повествовательное предвестие; на major не тянет."
+    }
+  ]
+}

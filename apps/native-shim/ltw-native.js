@@ -1,5 +1,5 @@
 // The page's side of the native apps' bridge (docs/adr/0070-native-apps.md §2). Both shells
-// inject this file at document start in the chosen server's frames, with __LTW_NATIVE_CONFIG__
+// inject this file at document start in the bundled table client's frames, with __LTW_NATIVE_CONFIG__
 // replaced by their own description: { platform, app, features }. It installs `window.ltwNative`
 // in the main frame only and hands the shell's messages to the page as `ltw-native` events.
 (function () {

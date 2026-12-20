@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "egor-fal": {
+      "gender": "m",
+      "build": "fighter-striker"
+    },
+    "sana-poloz": {
+      "gender": "f",
+      "build": "rogue-duelist"
+    },
+    "lada-kelp": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "miren-list": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "rusya-vyaz": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "nik-utok": {
+      "gender": "m",
+      "build": "monk-open-hand"
+    },
+    "asya-kapel": {
+      "gender": "f",
+      "build": "bard-minstrel"
+    },
+    "denis-vetr": {
+      "gender": "m",
+      "build": "druid-stormcaller"
+    }
+  }
+}

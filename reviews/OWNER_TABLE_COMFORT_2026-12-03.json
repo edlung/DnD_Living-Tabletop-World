@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-03",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-03; this record is written by that session.",
+  "context": "After Stages 1660–1720 were merged and deployed (release 40b3edda), the owner said «да» to the record and asked to prepare the next stages for comfortable play. The session proposed: 1 the Druid's beast forms from the SRD's own text (installing a PDF reader, poppler, on this machine), 2 a class chosen at the table reaching an open phone by itself, 3 the one-evening book brought to the others' level (its own painted dice and controls, a critic's reading, the text check), 4 the table saved to the server by itself at an evening's end, 5 the phones' diaries gathered into the DM's book with the players' consent, 6 the fights counted again for the table's own heroes, 7 the journeys on the live site in Safari/iPad, 8 a trial evening, 9 play without the internet, 10 a lock on the DM's book.",
+  "words": ["1,2,3,4,5,6"],
+  "decision": "Items 1–6 are authorized, each its own offline stage and pull request: 1730 a class reaches an open phone (item 2), 1740 the table saved to the server at an evening's end (item 4), 1750 the phones' diaries gathered with consent (item 5), 1760 the fights counted for the table's heroes (item 6), 1770 the Druid's beast forms with poppler installed through Homebrew (item 1), 1780 the one-evening book brought to the others' level (item 3). The session's order. Items 7–10 are not authorized. Merging and deploying stay the owner's."
+}

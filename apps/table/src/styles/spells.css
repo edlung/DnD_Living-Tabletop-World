@@ -1,0 +1,94 @@
+/* The spell book on the hero's card (offline Stage 1470, ADR 0090): by circle, with what is rolled. */
+.spell-book .sheet-hint {
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.spell-book .circle {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+.spell-book .slot-row {
+  margin-bottom: 10px;
+  color: var(--ink);
+}
+.spell-book .slot-row span {
+  min-width: 5.5em;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.spell-book .slot {
+  width: 28px;
+  height: 28px;
+}
+.spell-book .circle.is-higher .slot-row:last-child {
+  margin-bottom: 0;
+}
+.spell-book .spell {
+  grid-template-columns: 56px minmax(0, 1fr);
+  align-items: start;
+}
+.spell-book .spell.is-plain {
+  grid-template-columns: minmax(0, 1fr);
+}
+.spell-book .spell img {
+  grid-row: auto;
+}
+.spell-book .spell .spell-cast {
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.spell-up {
+  font-style: italic;
+}
+.spell-rolls {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.spell .spell-rolls .roll-pill {
+  grid-column: auto;
+  min-height: 36px;
+  margin-top: 0;
+}
+.spell-save {
+  padding: 0.5em 0.8em;
+  border: 1px dashed color-mix(in srgb, var(--ink) 40%, transparent);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* A higher slot's roll (offline Stage 1690): beside the spell's own, quieter. */
+.spell-rolls .upcast {
+  font-weight: 600;
+}
+
+/* The Sorcerer's Font of Magic (offline Stage 1690): a slot to points and back. */
+.font-steps {
+  display: grid;
+  gap: 6px;
+  margin: 8px 0 4px;
+}
+.font-steps > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.font-steps small {
+  flex-basis: 100%;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.font-step:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

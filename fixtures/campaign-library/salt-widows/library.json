@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "002922cdc945da73f987d6435304410c678f2d6562502c6bc35ff3332745e137"
+   "digest": "f07dbe937b9fe5e0bfbbaa684e04854edbcc0febb5e7f70ceef5d3c7b244c9b4"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "999f29fa6a2c077c30078fd7b1fb679950a3c479ede62e6b3e1c18401a7d7587"
+   "digest": "0fb93d74f6f835b1403119188f79075eb39bac1e2226dda0f33f019895fa25c8"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "259e755acc39ca33867f471ad0aa3083de8d5405e03d6d462340ab6719000d26"
+   "digest": "ea80026f8b4c879cc56e8fcaa1bc6e1dbb2fc1f80aac5cd4279d9335ca14e9eb"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "31e654683a1ec0673e2c6ef23e581d0932a108ddc3804d329d1f4c44c6015c51"
+   "digest": "2cf69cf41c3d9ddeaa0f8ed7fd05dd376a0abd5ab1143f13aa39324bb9b26f20"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "855c81c7a0aac3a39cfea6fd7800a6298ca2e3626ec68d3a645208e812326267"
+   "digest": "d29a1ff0525da9b26f6c5967f3467fc9dd7d534389f90ac214dd1e338a9e66c7"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "e4121b81cf7c8d85f85e4d4245dbb15ea73055730902cdeea43537b54df00038",
-  "illustrations": "campaigns/dark-fantasy-2026/salt-widows/assets/story-art/"
+  "sha256": "d99f0977a08f647bfc9ca41944d5bfa5ebb3af0068420222ab1ff74183b1b1c8"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1300,6 +1299,422 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-predator.webp",
+   "sha256": "3dfb43e5eeb0a4dfda4545a261fc92195e85bf12ea17766fbe356467bd3d4969",
+   "originalSha256": "5ec1a68c2acca944d3ba7e156996b657f31f83132153ee5c28517ceded2661dc",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-predator.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A pale eyeless salt predator like a shark that swims through salt crust, white rough hide, fins cutting through crystals.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2"
+    ],
+    "4-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3"
+    ],
+    "5-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4"
+    ],
+    "6-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "brine-break-foe-5",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4",
+     "radan-in-brine-foe-5"
+    ],
+    "7-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "brine-break-foe-5",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4",
+     "radan-in-brine-foe-5"
+    ]
+   },
+   "file": "token-predator.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-predator--figure.webp",
+   "sha256": "c574ea687de66e47f542a03397f69b5f2b372bb94b88f7d166b743d44390acee",
+   "originalSha256": "5ec1a68c2acca944d3ba7e156996b657f31f83132153ee5c28517ceded2661dc",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-predator.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A pale eyeless salt predator like a shark that swims through salt crust, white rough hide, fins cutting through crystals.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2"
+    ],
+    "4-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3"
+    ],
+    "5-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4"
+    ],
+    "6-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "brine-break-foe-5",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4",
+     "radan-in-brine-foe-5"
+    ],
+    "7-players": [
+     "brine-break-foe-1",
+     "brine-break-foe-2",
+     "brine-break-foe-3",
+     "brine-break-foe-4",
+     "brine-break-foe-5",
+     "radan-in-brine-foe-1",
+     "radan-in-brine-foe-2",
+     "radan-in-brine-foe-3",
+     "radan-in-brine-foe-4",
+     "radan-in-brine-foe-5"
+    ]
+   },
+   "file": "token-predator--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-predator.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-raider.webp",
+   "sha256": "a1ab1acd13602ea88730b26909fe6870ee67b0edfdc96d813fb83b89394a6cfc",
+   "originalSha256": "117a8e260e8cd80c471f8afd2632850c7d9739acdcce8a05d862d58aa780dc13",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-raider.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hunter-raider of the Black Net crew in a patched black cloak with night-glass beads, a hooked gaff and a knife, widow scarf on the wrist.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4"
+    ],
+    "4-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5"
+    ],
+    "5-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6"
+    ],
+    "6-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6",
+     "night-boarders-foe-7",
+     "night-boarders-foe-8"
+    ],
+    "7-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "net-deck-foe-4",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6",
+     "night-boarders-foe-7",
+     "night-boarders-foe-8",
+     "night-boarders-foe-9"
+    ]
+   },
+   "file": "token-raider.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-raider.webp",
+   "sha256": "a1ab1acd13602ea88730b26909fe6870ee67b0edfdc96d813fb83b89394a6cfc",
+   "originalSha256": "117a8e260e8cd80c471f8afd2632850c7d9739acdcce8a05d862d58aa780dc13",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-raider.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A hunter-raider of the Black Net crew in a patched black cloak with night-glass beads, a hooked gaff and a knife, widow scarf on the wrist.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4"
+    ],
+    "4-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5"
+    ],
+    "5-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6"
+    ],
+    "6-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6",
+     "night-boarders-foe-7",
+     "night-boarders-foe-8"
+    ],
+    "7-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-3",
+     "net-deck-foe-4",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5",
+     "night-boarders-foe-6",
+     "night-boarders-foe-7",
+     "night-boarders-foe-8",
+     "night-boarders-foe-9"
+    ]
+   },
+   "file": "token-raider--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-raider.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-harpooner.webp",
+   "sha256": "88d38b57faafe732bb873030934979aa230f2545cb1b4f597ba1f4653670ed9b",
+   "originalSha256": "8a1d8339896afd721b4e5dbf34b27b1a118c2b7c9a7556185685247cc786a5f6",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-harpooner.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A light harpooner archer with a short harpoon bow, perched as if on a mast, widow scarf on the wrist.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "net-deck-foe-3"
+    ],
+    "4-players": [
+     "net-deck-foe-3"
+    ],
+    "5-players": [
+     "net-deck-foe-4"
+    ],
+    "6-players": [
+     "net-deck-foe-4",
+     "net-deck-foe-5"
+    ],
+    "7-players": [
+     "net-deck-foe-5",
+     "net-deck-foe-6"
+    ]
+   },
+   "file": "token-harpooner.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-harpooner.webp",
+   "sha256": "88d38b57faafe732bb873030934979aa230f2545cb1b4f597ba1f4653670ed9b",
+   "originalSha256": "8a1d8339896afd721b4e5dbf34b27b1a118c2b7c9a7556185685247cc786a5f6",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-harpooner.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. A light harpooner archer with a short harpoon bow, perched as if on a mast, widow scarf on the wrist.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "net-deck-foe-3"
+    ],
+    "4-players": [
+     "net-deck-foe-3"
+    ],
+    "5-players": [
+     "net-deck-foe-4"
+    ],
+    "6-players": [
+     "net-deck-foe-4",
+     "net-deck-foe-5"
+    ],
+    "7-players": [
+     "net-deck-foe-5",
+     "net-deck-foe-6"
+    ]
+   },
+   "file": "token-harpooner--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-harpooner.webp"
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-leviathan.webp",
+   "sha256": "a1570213760522de992b10c56d93d9436e43ec9d42ad75fcecd644ca844e4f73",
+   "originalSha256": "6a387ec8377c54f483dfd0dc7bb5b656ab229d4b9190cd5d6e88c9d4b638e1a0",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-leviathan.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. The salt leviathan Belorez breaching from salt crust, a colossal pale head and back plated with black molt shards, an old seam scar along its flank.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "widows-line-hunt-boss"
+    ],
+    "4-players": [
+     "widows-line-hunt-boss"
+    ],
+    "5-players": [
+     "widows-line-hunt-boss"
+    ],
+    "6-players": [
+     "widows-line-hunt-boss"
+    ],
+    "7-players": [
+     "widows-line-hunt-boss"
+    ]
+   },
+   "file": "token-leviathan.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-leviathan.webp",
+   "sha256": "a1570213760522de992b10c56d93d9436e43ec9d42ad75fcecd644ca844e4f73",
+   "originalSha256": "6a387ec8377c54f483dfd0dc7bb5b656ab229d4b9190cd5d6e88c9d4b638e1a0",
+   "generated": "2026-11-14",
+   "prompt": "Generate one image and save it as token-leviathan.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. The salt leviathan Belorez breaching from salt crust, a colossal pale head and back plated with black molt shards, an old seam scar along its flank.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "cover.png",
+    "empty-kitchen.png"
+   ],
+   "subjects": {
+    "3-players": [
+     "widows-line-hunt-boss"
+    ],
+    "4-players": [
+     "widows-line-hunt-boss"
+    ],
+    "5-players": [
+     "widows-line-hunt-boss"
+    ],
+    "6-players": [
+     "widows-line-hunt-boss"
+    ],
+    "7-players": [
+     "widows-line-hunt-boss"
+    ]
+   },
+   "file": "token-leviathan--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-leviathan.webp"
+  },
+  {
    "source": "campaigns/dark-fantasy-2026/salt-widows/illustrations/cards/travel-kit.webp",
    "sha256": "bfe55de3f7ef17c977331e214aea3cb22b85abca57945a6fea8357fbb033aa50",
    "originalSha256": "9379b032f18624f9c0da0f3513b6d2bb182387bf503e38d2fd95628e2bf99f0c",
@@ -1973,1368 +2388,6 @@
      "widows-line"
     ]
    }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1.webp",
-   "sha256": "00a5641891bc4caf5e1c67422f349f9aae1c98746c38229b84d0270d41fa6213",
-   "originalSha256": "35061b732081373dcde5f109e9a407c73a9e784406f1189ca9be6e52ae610486",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "brine-break-foe-1"
-    ],
-    "4-players": [
-     "brine-break-foe-1"
-    ],
-    "5-players": [
-     "brine-break-foe-1"
-    ],
-    "6-players": [
-     "brine-break-foe-1"
-    ],
-    "7-players": [
-     "brine-break-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1--figure.webp",
-   "sha256": "00a5641891bc4caf5e1c67422f349f9aae1c98746c38229b84d0270d41fa6213",
-   "originalSha256": "35061b732081373dcde5f109e9a407c73a9e784406f1189ca9be6e52ae610486",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp",
-   "subjects": {
-    "3-players": [
-     "brine-break-foe-1"
-    ],
-    "4-players": [
-     "brine-break-foe-1"
-    ],
-    "5-players": [
-     "brine-break-foe-1"
-    ],
-    "6-players": [
-     "brine-break-foe-1"
-    ],
-    "7-players": [
-     "brine-break-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "621901feff49545af1dc96b77408ff206b3a12d928f81a21cfb45391f1f78c53",
-   "originalSha256": "9657d615497a0d774c086777edf7eb3ed97b870dc9f739762087c2e4c85eea75",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "brine-break-foe-2"
-    ],
-    "4-players": [
-     "brine-break-foe-2"
-    ],
-    "5-players": [
-     "brine-break-foe-2"
-    ],
-    "6-players": [
-     "brine-break-foe-2"
-    ],
-    "7-players": [
-     "brine-break-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "621901feff49545af1dc96b77408ff206b3a12d928f81a21cfb45391f1f78c53",
-   "originalSha256": "9657d615497a0d774c086777edf7eb3ed97b870dc9f739762087c2e4c85eea75",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "brine-break-foe-2"
-    ],
-    "4-players": [
-     "brine-break-foe-2"
-    ],
-    "5-players": [
-     "brine-break-foe-2"
-    ],
-    "6-players": [
-     "brine-break-foe-2"
-    ],
-    "7-players": [
-     "brine-break-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "9da5415e37cf814fa8c8838cf97ae5c7583e317eef6777af146da64f424af324",
-   "originalSha256": "7bce0b5e6e03a817a3459db462001e5c3002fcfbe5fce11c18b613fd048be576",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "brine-break-foe-3"
-    ],
-    "5-players": [
-     "brine-break-foe-3"
-    ],
-    "6-players": [
-     "brine-break-foe-3"
-    ],
-    "7-players": [
-     "brine-break-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "9da5415e37cf814fa8c8838cf97ae5c7583e317eef6777af146da64f424af324",
-   "originalSha256": "7bce0b5e6e03a817a3459db462001e5c3002fcfbe5fce11c18b613fd048be576",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "brine-break-foe-3"
-    ],
-    "5-players": [
-     "brine-break-foe-3"
-    ],
-    "6-players": [
-     "brine-break-foe-3"
-    ],
-    "7-players": [
-     "brine-break-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "1dc526a4d3dd2add680de3c85cf2fcea644498744661ccef421c75ad7f51fc04",
-   "originalSha256": "b7b419bce2bdb8504d32e78cb7b06a03ba6bf09eb57c4ae25d5c6f49775a07a0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "brine-break-foe-4"
-    ],
-    "6-players": [
-     "brine-break-foe-4"
-    ],
-    "7-players": [
-     "brine-break-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "1dc526a4d3dd2add680de3c85cf2fcea644498744661ccef421c75ad7f51fc04",
-   "originalSha256": "b7b419bce2bdb8504d32e78cb7b06a03ba6bf09eb57c4ae25d5c6f49775a07a0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as brine-break-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "5-players": [
-     "brine-break-foe-4"
-    ],
-    "6-players": [
-     "brine-break-foe-4"
-    ],
-    "7-players": [
-     "brine-break-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "2d33338154dc7a13dea2064857d0005da937c2e4617cebd28fc55950f911aa5d",
-   "originalSha256": "428f2919151d76cf5cb64b674a1827e456055fd97caac4cbac5de7831b01a1c0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "brine-break-foe-5"
-    ],
-    "7-players": [
-     "brine-break-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "2d33338154dc7a13dea2064857d0005da937c2e4617cebd28fc55950f911aa5d",
-   "originalSha256": "428f2919151d76cf5cb64b674a1827e456055fd97caac4cbac5de7831b01a1c0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "6-players": [
-     "brine-break-foe-5"
-    ],
-    "7-players": [
-     "brine-break-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "df624e667cb304c64963136f348f0f484e69a5274dcc515fdc34ab91d0062245",
-   "originalSha256": "0477efef73d6bcd344180cb9e8846ae355d729b7f67439623f995062d02c31ce",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "4-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "df624e667cb304c64963136f348f0f484e69a5274dcc515fdc34ab91d0062245",
-   "originalSha256": "0477efef73d6bcd344180cb9e8846ae355d729b7f67439623f995062d02c31ce",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "3-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "4-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-1"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "c85ed3618aa61b4a33c7dd98d09ef138602bfe8456f9b1270928db02bd21157e",
-   "originalSha256": "96a9305dc55c0c342e4d35a5a719e2457a3e7096b3b50ec60b89f8dba97e40f0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "4-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "c85ed3618aa61b4a33c7dd98d09ef138602bfe8456f9b1270928db02bd21157e",
-   "originalSha256": "96a9305dc55c0c342e4d35a5a719e2457a3e7096b3b50ec60b89f8dba97e40f0",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "4-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-2"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "ca68179d096ecf92654a17e074034c34e3e6214d20e19360089ba532bf16dcbf",
-   "originalSha256": "44a92568b451bb995438bc80885c96a6d5799bb2db0e083758af9adb87d998a8",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "ca68179d096ecf92654a17e074034c34e3e6214d20e19360089ba532bf16dcbf",
-   "originalSha256": "44a92568b451bb995438bc80885c96a6d5799bb2db0e083758af9adb87d998a8",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as radan-in-brine-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "5-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-3"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "893fc73262a84a4568203a5e1787d5b87f58cbf42209a5247b9cfadb1c7c9b14",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 5. Резун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "radan-in-brine-foe-4"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-4"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "893fc73262a84a4568203a5e1787d5b87f58cbf42209a5247b9cfadb1c7c9b14",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 5. Резун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "5-players": [
-     "radan-in-brine-foe-4"
-    ],
-    "6-players": [
-     "radan-in-brine-foe-4"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "c874700bb92df84ea536f727b8dd7d0c9db67d87a64272cc37550fae6222ff89",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 6. Резун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "radan-in-brine-foe-5"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "c874700bb92df84ea536f727b8dd7d0c9db67d87a64272cc37550fae6222ff89",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 6. Резун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "radan-in-brine-foe-5"
-    ],
-    "7-players": [
-     "radan-in-brine-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "40598cc0bb424a1208767607bc71cb980397129267a74ad7cbd46ab39d552a25",
-   "originalSha256": "c64eb935b2a1633574ab12efdf43778cecbca5da1a64ecbae25926aea747fe43",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в кожаном фартуке, задубевшем от соли, с двумя короткими ножами для пластин; на шее вдовий платок. Бросает нож, как гарпун. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-1"
-    ],
-    "4-players": [
-     "night-boarders-foe-1"
-    ],
-    "5-players": [
-     "night-boarders-foe-1"
-    ],
-    "6-players": [
-     "night-boarders-foe-1"
-    ],
-    "7-players": [
-     "night-boarders-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "40598cc0bb424a1208767607bc71cb980397129267a74ad7cbd46ab39d552a25",
-   "originalSha256": "c64eb935b2a1633574ab12efdf43778cecbca5da1a64ecbae25926aea747fe43",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в кожаном фартуке, задубевшем от соли, с двумя короткими ножами для пластин; на шее вдовий платок. Бросает нож, как гарпун. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-1"
-    ],
-    "4-players": [
-     "night-boarders-foe-1"
-    ],
-    "5-players": [
-     "night-boarders-foe-1"
-    ],
-    "6-players": [
-     "night-boarders-foe-1"
-    ],
-    "7-players": [
-     "night-boarders-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "57e7e1772219af61d6ff502fbc43eccb1267612d8c420f0d39805b6835d6ba1f",
-   "originalSha256": "dd9619ac58f6f4b3d3a016f06912ec0e2c5e9335065c962e96afa02996522ac5",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-2"
-    ],
-    "4-players": [
-     "night-boarders-foe-2"
-    ],
-    "5-players": [
-     "night-boarders-foe-2"
-    ],
-    "6-players": [
-     "night-boarders-foe-2"
-    ],
-    "7-players": [
-     "night-boarders-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "57e7e1772219af61d6ff502fbc43eccb1267612d8c420f0d39805b6835d6ba1f",
-   "originalSha256": "dd9619ac58f6f4b3d3a016f06912ec0e2c5e9335065c962e96afa02996522ac5",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-2"
-    ],
-    "4-players": [
-     "night-boarders-foe-2"
-    ],
-    "5-players": [
-     "night-boarders-foe-2"
-    ],
-    "6-players": [
-     "night-boarders-foe-2"
-    ],
-    "7-players": [
-     "night-boarders-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "7b1503c7c5dc45eae81a074b6730d925c2d591cc665fae558608daea2eb285de",
-   "originalSha256": "3fa0f77eab2022e85e9d32178f86f8127f55c563a18f55850a53be7cc45685fe",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 3: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-3"
-    ],
-    "4-players": [
-     "night-boarders-foe-3"
-    ],
-    "5-players": [
-     "night-boarders-foe-3"
-    ],
-    "6-players": [
-     "night-boarders-foe-3"
-    ],
-    "7-players": [
-     "night-boarders-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "7b1503c7c5dc45eae81a074b6730d925c2d591cc665fae558608daea2eb285de",
-   "originalSha256": "3fa0f77eab2022e85e9d32178f86f8127f55c563a18f55850a53be7cc45685fe",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 3: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-3"
-    ],
-    "4-players": [
-     "night-boarders-foe-3"
-    ],
-    "5-players": [
-     "night-boarders-foe-3"
-    ],
-    "6-players": [
-     "night-boarders-foe-3"
-    ],
-    "7-players": [
-     "night-boarders-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "0c6ddfa86cb278a40525eefeba9711818d4f1814fd499a695030d1b1b60c1f95",
-   "originalSha256": "c81f3f8fe2c05ac50391e68dd105218c95bbf1b3f65f6cf7aaebdf422c2ed28e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 4: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-4"
-    ],
-    "4-players": [
-     "night-boarders-foe-4"
-    ],
-    "5-players": [
-     "night-boarders-foe-4"
-    ],
-    "6-players": [
-     "night-boarders-foe-4"
-    ],
-    "7-players": [
-     "night-boarders-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "0c6ddfa86cb278a40525eefeba9711818d4f1814fd499a695030d1b1b60c1f95",
-   "originalSha256": "c81f3f8fe2c05ac50391e68dd105218c95bbf1b3f65f6cf7aaebdf422c2ed28e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 4: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "night-boarders-foe-4"
-    ],
-    "4-players": [
-     "night-boarders-foe-4"
-    ],
-    "5-players": [
-     "night-boarders-foe-4"
-    ],
-    "6-players": [
-     "night-boarders-foe-4"
-    ],
-    "7-players": [
-     "night-boarders-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "1795ad85f1c05d61d3e97a0a00c25bf92cb73f3681e3a089a9fefafc1a9dbba8",
-   "originalSha256": "ed05682fb44c6518e284812df678293a87923a1e6dd5b8988d5a73461640d9db",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 5: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "night-boarders-foe-5"
-    ],
-    "5-players": [
-     "night-boarders-foe-5"
-    ],
-    "6-players": [
-     "night-boarders-foe-5"
-    ],
-    "7-players": [
-     "night-boarders-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "1795ad85f1c05d61d3e97a0a00c25bf92cb73f3681e3a089a9fefafc1a9dbba8",
-   "originalSha256": "ed05682fb44c6518e284812df678293a87923a1e6dd5b8988d5a73461640d9db",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 5: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "night-boarders-foe-5"
-    ],
-    "5-players": [
-     "night-boarders-foe-5"
-    ],
-    "6-players": [
-     "night-boarders-foe-5"
-    ],
-    "7-players": [
-     "night-boarders-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "27a25ce10ed6add0425bf21c63ae209e67d5a979e054da3980c7605bcd6bde28",
-   "originalSha256": "a29382341e0f488890139408367575baf41cac6fedbbe2c90d4c15206d53db9a",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 6: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "night-boarders-foe-6"
-    ],
-    "6-players": [
-     "night-boarders-foe-6"
-    ],
-    "7-players": [
-     "night-boarders-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "27a25ce10ed6add0425bf21c63ae209e67d5a979e054da3980c7605bcd6bde28",
-   "originalSha256": "a29382341e0f488890139408367575baf41cac6fedbbe2c90d4c15206d53db9a",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 6: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "5-players": [
-     "night-boarders-foe-6"
-    ],
-    "6-players": [
-     "night-boarders-foe-6"
-    ],
-    "7-players": [
-     "night-boarders-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "0ab8c0bb4ca51783866ff7c60a71b574745f340bd2a7a3161927c88ed4c26691",
-   "originalSha256": "e2f7f192dd2aa5921d6e0f987892ad8de8cc85be21e733d7683278bf24bd0075",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 7: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "night-boarders-foe-7"
-    ],
-    "7-players": [
-     "night-boarders-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "0ab8c0bb4ca51783866ff7c60a71b574745f340bd2a7a3161927c88ed4c26691",
-   "originalSha256": "e2f7f192dd2aa5921d6e0f987892ad8de8cc85be21e733d7683278bf24bd0075",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 7: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "6-players": [
-     "night-boarders-foe-7"
-    ],
-    "7-players": [
-     "night-boarders-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "6eda05d6667c869cbb474c01d052dbf8a3d84432827b6a19934fc03cb098721a",
-   "originalSha256": "923a2e4e4b81574a4696944cf3515b85a6e3248cff82fe83b2dbbbd309612c41",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 8: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "night-boarders-foe-8"
-    ],
-    "7-players": [
-     "night-boarders-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "6eda05d6667c869cbb474c01d052dbf8a3d84432827b6a19934fc03cb098721a",
-   "originalSha256": "923a2e4e4b81574a4696944cf3515b85a6e3248cff82fe83b2dbbbd309612c41",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 8: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "6-players": [
-     "night-boarders-foe-8"
-    ],
-    "7-players": [
-     "night-boarders-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19.webp",
-   "sha256": "f60358630bc2da86a3c06ea715595e947dee5ead1244c6489694f6f768d96c1d",
-   "originalSha256": "1a8403c6b1c891f8ccc1642d92bddcfaef35c9ec38fe52d35e0643c5cf1d9424",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-9.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 9: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "night-boarders-foe-9"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19--figure.webp",
-   "sha256": "f60358630bc2da86a3c06ea715595e947dee5ead1244c6489694f6f768d96c1d",
-   "originalSha256": "1a8403c6b1c891f8ccc1642d92bddcfaef35c9ec38fe52d35e0643c5cf1d9424",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as night-boarders-foe-9.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 9: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-19.webp",
-   "subjects": {
-    "7-players": [
-     "night-boarders-foe-9"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-20.webp",
-   "file": "encounter-actor-20.webp",
-   "sha256": "9c69d59fee5cce231623cf967d0fa53a22e0eb329b5be9467daba3926150c8a0",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 7. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-1"
-    ],
-    "4-players": [
-     "net-deck-foe-1"
-    ],
-    "5-players": [
-     "net-deck-foe-1"
-    ],
-    "6-players": [
-     "net-deck-foe-1"
-    ],
-    "7-players": [
-     "net-deck-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-20.webp",
-   "file": "encounter-actor-20--figure.webp",
-   "sha256": "9c69d59fee5cce231623cf967d0fa53a22e0eb329b5be9467daba3926150c8a0",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 7. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-20.webp",
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-1"
-    ],
-    "4-players": [
-     "net-deck-foe-1"
-    ],
-    "5-players": [
-     "net-deck-foe-1"
-    ],
-    "6-players": [
-     "net-deck-foe-1"
-    ],
-    "7-players": [
-     "net-deck-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21.webp",
-   "sha256": "ea05bf1ad42f86ac3b5e45c0bf2669e68c9c269aedb81340c61c262f254f148e",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 8. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-2"
-    ],
-    "4-players": [
-     "net-deck-foe-2"
-    ],
-    "5-players": [
-     "net-deck-foe-2"
-    ],
-    "6-players": [
-     "net-deck-foe-2"
-    ],
-    "7-players": [
-     "net-deck-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21--figure.webp",
-   "sha256": "ea05bf1ad42f86ac3b5e45c0bf2669e68c9c269aedb81340c61c262f254f148e",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 8. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-21.webp",
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-2"
-    ],
-    "4-players": [
-     "net-deck-foe-2"
-    ],
-    "5-players": [
-     "net-deck-foe-2"
-    ],
-    "6-players": [
-     "net-deck-foe-2"
-    ],
-    "7-players": [
-     "net-deck-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22.webp",
-   "sha256": "1e2ba703b75059545edc6e97175718c9a94d6bca1d1ead4656850dbf25d7c640",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 10. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "net-deck-foe-3"
-    ],
-    "6-players": [
-     "net-deck-foe-3"
-    ],
-    "7-players": [
-     "net-deck-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22--figure.webp",
-   "sha256": "1e2ba703b75059545edc6e97175718c9a94d6bca1d1ead4656850dbf25d7c640",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 10. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-22.webp",
-   "subjects": {
-    "5-players": [
-     "net-deck-foe-3"
-    ],
-    "6-players": [
-     "net-deck-foe-3"
-    ],
-    "7-players": [
-     "net-deck-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23.webp",
-   "sha256": "fff082a44981706e49361f4a83db732dce2a29b4a800d66e3fb6518bc2e6f869",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 10. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "net-deck-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23--figure.webp",
-   "sha256": "fff082a44981706e49361f4a83db732dce2a29b4a800d66e3fb6518bc2e6f869",
-   "originalSha256": "4d2c401c81030dc01318a07f37740c52daadc2339bb15989b8050e33b8a744dd",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-3, cell 10. Сортировщик «Чёрной Сети»",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-23.webp",
-   "subjects": {
-    "7-players": [
-     "net-deck-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-24.webp",
-   "file": "encounter-actor-24.webp",
-   "sha256": "4785bf609f394c4319df8431f0bc601225a1016e26b7f2ba57e555e29d7300ca",
-   "originalSha256": "27d6aaa875a2a266151f5023762f68735a46e5dd285d56ea04804ba45005b00f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-3"
-    ],
-    "4-players": [
-     "net-deck-foe-3"
-    ],
-    "5-players": [
-     "net-deck-foe-4"
-    ],
-    "6-players": [
-     "net-deck-foe-4"
-    ],
-    "7-players": [
-     "net-deck-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-24.webp",
-   "file": "encounter-actor-24--figure.webp",
-   "sha256": "4785bf609f394c4319df8431f0bc601225a1016e26b7f2ba57e555e29d7300ca",
-   "originalSha256": "27d6aaa875a2a266151f5023762f68735a46e5dd285d56ea04804ba45005b00f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-24.webp",
-   "subjects": {
-    "3-players": [
-     "net-deck-foe-3"
-    ],
-    "4-players": [
-     "net-deck-foe-3"
-    ],
-    "5-players": [
-     "net-deck-foe-4"
-    ],
-    "6-players": [
-     "net-deck-foe-4"
-    ],
-    "7-players": [
-     "net-deck-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-25.webp",
-   "file": "encounter-actor-25.webp",
-   "sha256": "e999ddc41ea17944b4e7617d904591fcbf64d3fb357917977f0036ca6c864f67",
-   "originalSha256": "e91c76604a36fe07b42b081c3dfb85b20a9a764fdc6f25b15a534a30c89ac515",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте 2: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "net-deck-foe-5"
-    ],
-    "7-players": [
-     "net-deck-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/encounter-art/actor-25.webp",
-   "file": "encounter-actor-25--figure.webp",
-   "sha256": "e999ddc41ea17944b4e7617d904591fcbf64d3fb357917977f0036ca6c864f67",
-   "originalSha256": "e91c76604a36fe07b42b081c3dfb85b20a9a764fdc6f25b15a534a30c89ac515",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as net-deck-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте 2: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-25.webp",
-   "subjects": {
-    "6-players": [
-     "net-deck-foe-5"
-    ],
-    "7-players": [
-     "net-deck-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-leviathan.webp",
-   "sha256": "a1570213760522de992b10c56d93d9436e43ec9d42ad75fcecd644ca844e4f73",
-   "originalSha256": "6a387ec8377c54f483dfd0dc7bb5b656ab229d4b9190cd5d6e88c9d4b638e1a0",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-leviathan.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. The salt leviathan Belorez breaching from salt crust, a colossal pale head and back plated with black molt shards, an old seam scar along its flank.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "empty-kitchen.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "widows-line-hunt-boss"
-    ],
-    "4-players": [
-     "widows-line-hunt-boss"
-    ],
-    "5-players": [
-     "widows-line-hunt-boss"
-    ],
-    "6-players": [
-     "widows-line-hunt-boss"
-    ],
-    "7-players": [
-     "widows-line-hunt-boss"
-    ]
-   },
-   "file": "encounter-actor-26.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/token-leviathan.webp",
-   "sha256": "a1570213760522de992b10c56d93d9436e43ec9d42ad75fcecd644ca844e4f73",
-   "originalSha256": "6a387ec8377c54f483dfd0dc7bb5b656ab229d4b9190cd5d6e88c9d4b638e1a0",
-   "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as token-leviathan.png in the current directory.\nGame token figure on a fully transparent background, top three-quarter view, no ground shadow. The salt leviathan Belorez breaching from salt crust, a colossal pale head and back plated with black molt shards, an old seam scar along its flank.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png",
-    "empty-kitchen.png"
-   ],
-   "subjects": {
-    "3-players": [
-     "widows-line-hunt-boss"
-    ],
-    "4-players": [
-     "widows-line-hunt-boss"
-    ],
-    "5-players": [
-     "widows-line-hunt-boss"
-    ],
-    "6-players": [
-     "widows-line-hunt-boss"
-    ],
-    "7-players": [
-     "widows-line-hunt-boss"
-    ]
-   },
-   "file": "encounter-actor-26--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-26.webp"
   },
   {
    "file": "world-map.webp",

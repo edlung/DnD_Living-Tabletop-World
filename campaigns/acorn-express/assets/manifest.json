@@ -567,15 +567,7 @@
       "source": "built-in imagegen",
       "originalFile": "exec-630e8890-718a-4756-8f26-de6b5928e55c.png",
       "revealFromEvening": 1,
-      "subjects": [
-        "porter-a",
-        "porter-b",
-        "gardener-a",
-        "gardener-b",
-        "gardener-c",
-        "repair-a",
-        "repair-b"
-      ],
+      "subjects": [],
       "purpose": "image",
       "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical maintenance garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers for carrying plant pots, a tiny folded watering spout. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text.\nOriginal premium family tabletop adventure illustration. Lush hand-painted gouache and colored-pencil grain on subtly textured paper, cinematic depth, exquisite tactile wood, leaves, wool and glass. A distinctive woodland railway world: chestnut red, jade green, soft cream, honey amber and misty lilac. Richly layered, elegant and emotionally warm, adventurous for children and adults; believable construction and expressive natural forms. No existing franchise, no lettering, no text, no logo, no watermark, no UI, no horror, no violence."
     },
@@ -688,6 +680,160 @@
       ],
       "purpose": "image",
       "prompt": "Square 1:1 object illustration. A hollow polished wooden acorn-shaped letterbox keepsake, palm-sized, hinged copper cap open to show a folded blank cream letter tied with a jade thread. Beside it a tiny red wax seal with a leaf impression. Rich chestnut grain, tactile delicate craft, pale cream paper background, no writing or numerals.\nOriginal premium family tabletop adventure illustration. Lush hand-painted gouache and colored-pencil grain on subtly textured paper, cinematic depth, exquisite tactile wood, leaves, wool and glass. A distinctive woodland railway world: chestnut red, jade green, soft cream, honey amber and misty lilac. Richly layered, elegant and emotionally warm, adventurous for children and adults; believable construction and expressive natural forms. No existing franchise, no lettering, no text, no logo, no watermark, no UI, no horror, no violence."
+    },
+    {
+      "id": "porter-a",
+      "title": "Багажный садовник 1",
+      "file": "porter-a.png",
+      "runtimeFile": "runtime/porter-a.webp",
+      "sha256": "fdad0fa6a8738f0d8a99e3dc7ad621922cf5311c61001d98c7fbfb62bdd69b94",
+      "runtimeSha256": "a4c5f89e83e228aeabb250f507f5e14b4fa3ee0065c5e6fed307d8b9f34fb02a",
+      "bytes": 2518616,
+      "runtimeBytes": 361898,
+      "width": 1198,
+      "height": 1198,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "garden-porter-automaton.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "porter-a"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer larger and reinforced for lifting, a small woven wicker pannier basket strapped across its back, a tiny blank luggage tag swinging from one claw. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "porter-b",
+      "title": "Багажный садовник 2",
+      "file": "porter-b.png",
+      "runtimeFile": "runtime/porter-b.webp",
+      "sha256": "2536fe1d87081dbbb2e3c3a1fde396cfb426f4a65e1a1a55503802c402901d58",
+      "runtimeSha256": "33895aa4e985ab720f31fe7fa6dccaed49873e0df757c7e8eb77beffbe14531a",
+      "bytes": 2531423,
+      "runtimeBytes": 289582,
+      "width": 1131,
+      "height": 1131,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "woodland-baggage-porter-v2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "porter-b"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical baggage-porter garden automaton for a woodland railway, smaller and more compact than its partner: a round beetle-shaped copper shell, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a rolled canvas carrying-strap wound across its shell, a tiny brass bell hanging from a twig-antenna on its head. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "gardener-a",
+      "title": "Садовник оранжереи 1",
+      "file": "gardener-a.png",
+      "runtimeFile": "runtime/gardener-a.webp",
+      "sha256": "878e63a2d5fc38ea1a3cf1a4d3f71ddead8231961f3d107a9937e703c14b34b1",
+      "runtimeSha256": "75952e21049b14164cb92cf71e34c896a1af1d2057dddf23c7a8085e302128e8",
+      "bytes": 1697358,
+      "runtimeBytes": 255082,
+      "width": 1008,
+      "height": 1008,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "greenhouse-garden-automaton.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "gardener-a"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, pale jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny potted fern growing from a socket on its back, two small curled leaf-shaped antennae. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "gardener-b",
+      "title": "Садовник оранжереи 2",
+      "file": "gardener-b.png",
+      "runtimeFile": "runtime/gardener-b.webp",
+      "sha256": "238ccc8e25aaca645b6a70c6dbb8a4545c98000a09902ff7bfce33d9f156d067",
+      "runtimeSha256": "c9c565083059d13d0fcff645af774ccf20317b8cfcef6dd2f889ab541e61afc4",
+      "bytes": 1492233,
+      "runtimeBytes": 220510,
+      "width": 994,
+      "height": 994,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "greenhouse-garden-automaton-v2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "gardener-b"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway: a round beetle-shaped copper shell, deeper jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, one pincer holding a small brass watering can instead of a folded spout, a single flower bud sprouting from the top of its shell. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "gardener-c",
+      "title": "Садовник оранжереи 3",
+      "file": "gardener-c.png",
+      "runtimeFile": "runtime/gardener-c.webp",
+      "sha256": "1230d234a8c5b568d8ef18c50cd73e41bc3483e8a6e63ac0a2b6dc17e3eccf17",
+      "runtimeSha256": "3e9d545b33a0687c9b3c2744542989cd4d65f7c338ce85af3529076f00989830",
+      "bytes": 2751725,
+      "runtimeBytes": 408166,
+      "width": 1225,
+      "height": 1225,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "weathered-greenhouse-automaton-01a22ddf.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "gardener-c"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical greenhouse garden automaton for a woodland railway, older and more weathered than the others: a round beetle-shaped copper shell with a mossy green patina, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny woven basket of acorns carried on its back. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "repair-a",
+      "title": "Ремонтный садовник 1",
+      "file": "repair-a.png",
+      "runtimeFile": "runtime/repair-a.webp",
+      "sha256": "5b2ebcc4c8cbc334a36aa1ce43cc27eff29d994ae2fea0bbfd6c0e67de0d836c",
+      "runtimeSha256": "a51b802e8829b7cefd6c28d2b5eb4b59a3e343776d2fe2bd8e64f0628734bf7c",
+      "bytes": 2739507,
+      "runtimeBytes": 338780,
+      "width": 1191,
+      "height": 1191,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "bridge-repair-garden-automaton-v2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "repair-a"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway: a round beetle-shaped copper shell with a neatly patched panel, jade ceramic trim, six short wooden articulated legs, two gentle amber lens eyes, one pincer replaced with a small soft-padded wrench-shaped tool tip. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
+    },
+    {
+      "id": "repair-b",
+      "title": "Ремонтный садовник 2",
+      "file": "repair-b.png",
+      "runtimeFile": "runtime/repair-b.webp",
+      "sha256": "9fd7348cf52b7e2889400f480ec2691f469bb8acd38cb4f9bb19a6c9c263cc8b",
+      "runtimeSha256": "164bd84302437e59d3da5af2fe25d235e341105d91c4fbc78f4e615954c0a703",
+      "bytes": 2684117,
+      "runtimeBytes": 350152,
+      "width": 1222,
+      "height": 1222,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "bridge-repair-garden-automaton.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "repair-b"
+      ],
+      "purpose": "image",
+      "prompt": "Square 1:1 full-body cutout on a truly transparent background. A whimsical bridge-repair garden automaton for a woodland railway, visibly well-used: a round beetle-shaped copper shell with a bent twig-antenna and several small dents, jade ceramic panels, six short wooden articulated legs, two gentle amber lens eyes, small padded pincers, a tiny wooden pot of tree resin carried under its chin. A practical benign machine that can get confused, not a military robot. Original charming design, entire silhouette, no ground, no shadow plate, no text."
     }
   ]
 }

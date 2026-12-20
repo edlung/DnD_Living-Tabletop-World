@@ -687,15 +687,102 @@
       "source": "built-in imagegen",
       "originalFile": "exec-084b08aa-cb37-4124-b239-6353cb3a9eab.png",
       "revealFromEvening": 1,
+      "subjects": [],
+      "purpose": "image",
+      "editOf": null,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "dock-keeper-a",
+      "title": "Смотритель причала",
+      "file": "dock-keeper-a.png",
+      "runtimeFile": "runtime/dock-keeper-a.webp",
+      "sha256": "9993f2c170fe1490c79bf18c6d15b8377470107b49861c24c9994c5ddfd50d32",
+      "runtimeSha256": "48202b0dbbb30646c457de7cd876912d390b89136c003430bb3b75ca761fa521",
+      "bytes": 1396731,
+      "runtimeBytes": 172130,
+      "width": 921,
+      "height": 921,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "harbour-dock-warden.png",
+      "revealFromEvening": 1,
       "subjects": [
-        "dock-keeper-a",
-        "dock-keeper-b",
-        "repairer",
+        "dock-keeper-a"
+      ],
+      "purpose": "image",
+      "editOf": null,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: a harbour dock warden model. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, a tall peaked copper cap with a small brass harbour-master badge, a brass ticket-punch clipped to its side, a coil of teal rope slung over one shoulder, visible removable template plate on its side but no symbols or text. Built for checking tickets and minding the dock, upright attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "dock-keeper-b",
+      "title": "Помощник смотрителя",
+      "file": "dock-keeper-b.png",
+      "runtimeFile": "runtime/dock-keeper-b.webp",
+      "sha256": "e62413497617bfd86a37f1ebc9ae5ff7c2647876945c3f647738be913b5a4b68",
+      "runtimeSha256": "10e02a9dfe8783a2d01c114e604bfcd0c92211fe06097d798d092a739e8236f9",
+      "bytes": 840430,
+      "runtimeBytes": 115882,
+      "width": 793,
+      "height": 793,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "dock-warden-assistant.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-keeper-b"
+      ],
+      "purpose": "image",
+      "editOf": null,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: the dock warden's smaller assistant model. Slimmer rounded brass body, shorter than a harbour warden automaton, two sturdy feet, two arms ending in smaller padded leather bumpers, two round turquoise glass eyes set closer together, a small flat copper cap, a lantern hook holding a tiny amber lamp at its hip, visible removable template plate on its side but no symbols or text. Built for running errands and signalling, slightly eager leaning-forward posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "repairer",
+      "title": "Латунный ремонтник",
+      "file": "repairer.png",
+      "runtimeFile": "runtime/repairer.webp",
+      "sha256": "87d053fa813fed5d40c3a51d9f74015080fe5a60e55d341e8c2c7dee46901dd2",
+      "runtimeSha256": "67cfe448eb9b04349ffafbba84b19192e22d631469bd2603b85dc134692fa5b9",
+      "bytes": 983778,
+      "runtimeBytes": 126938,
+      "width": 750,
+      "height": 750,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "workshop-repairer.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "repairer"
+      ],
+      "purpose": "image",
+      "editOf": null,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: a workshop repairer model. Stocky rounded brass body with a scuffed leather tool-apron plate riveted across its front, two sturdy feet, one arm ending in a padded leather bumper and the other ending in a soft cloth-wrapped wrench-shaped tool tip, two round turquoise glass eyes (one lens faintly cracked but still glowing), a small dented copper cap, a canvas tool satchel slung at its hip, visible removable template plate on its side but no symbols or text. Built for mending bridges and machinery, slightly stooped tinkering posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and worn leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "repeat-guardian",
+      "title": "Страж повторения",
+      "file": "repeat-guardian.png",
+      "runtimeFile": "runtime/repeat-guardian.webp",
+      "sha256": "bc4b4181e842135a480797386e47f8c1d5b226c745c96921091611d4c3694824",
+      "runtimeSha256": "e830b830a57091e072415cbdbe6f7be7b8474aada1ef69352c871afb3bf7ce0d",
+      "bytes": 1442194,
+      "runtimeBytes": 175568,
+      "width": 988,
+      "height": 988,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "patient-guardian-automaton.png",
+      "revealFromEvening": 1,
+      "subjects": [
         "repeat-guardian"
       ],
       "purpose": "image",
       "editOf": null,
-      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+      "prompt": "Single original friendly-but-stubborn fantasy maintenance automaton, full body centered on transparent background: an old guardian model that has stood through many repeated days. Taller broader brass body with faint verdigris patina, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes glowing a touch brighter and steadier than usual, a tall antique copper cap ringed with a faint warm amber glow echoing the lighthouse's rings, dozens of tiny hand-scratched tally marks etched into its side template plate (no readable symbols or text, just worn scratches), planted wide watchful stance. No weapon, no threatening spikes, calm patient guardian presence rather than menace. Premium painterly gouache illustration with tactile aged brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
     }
   ]
 }

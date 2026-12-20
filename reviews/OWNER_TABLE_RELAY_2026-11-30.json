@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "source": "The owner's words typed in one local Claude Code session on 2026-11-30; this record is written by the same session, which saw every word below typed.",
+  "context": "After the offline table's static build went live on ltw.vardahei.tech (main 3eef0329) and the old online stack was stopped, the owner asked whether players' rolls could reach the TV. The session offered three ways: 1 a small relay on the VPS (internet at the table, rolls fall back to being said aloud without it), 2 the LTW DM app as a relay on the home Wi-Fi (LTW Player needed on phones), 3 the DM typing the number in the book.",
+  "words": [
+    "давай выложим новую версию на VPS",
+    "Да, остановить",
+    "можно сделать чтобы броски игрока попадали на телевизор?",
+    "вариант 1"
+  ],
+  "decision": "Variant 1: a stateless relay on the VPS carries a player's roll from the hero card to the DM's book, which throws it on the TV. Overrules the session's recommendation (S) of plan §11.2 and ADR 0076 §1.2 for this one feature; everything else stays offline. Recorded in ADR 0077 and work order OFFLINE_RELAY."
+}

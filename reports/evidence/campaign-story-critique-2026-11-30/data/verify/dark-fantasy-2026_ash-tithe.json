@@ -1,0 +1,139 @@
+{
+  "id": "dark-fantasy-2026/ash-tithe",
+  "checked": 19,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть (handouts.json#[5].text). Дыра реальна: жаровня стоит на помосте у края его же поля (clues.json#[13].appearance, cast.json#.npcs[6].knows[2]), и нигде не сказано, почему Верал не может забрать её сам. Но смысл знака объяснён (clues.json#[13].statement «сохранив лицо перед отрядом», реплика в sessions-3.json#[1].scenes[0].play «чтобы увести отряд и остаться для него командиром»), а настоящим условием сделки остаётся показ открытой ладони. Поэтому это логическая дыра в сделке, а не крах финала: major, не critical."
+    },
+    {
+      "finding": "F02",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Основная цитата есть (world.json#.opening). Эскалации действительно нет: долг ни разу не растёт, охота идёт только по следу, а dmNote прямо запрещают таймеры и кары (sessions-4.json#[0].dmNote, sessions-3.json#[0].dmNote). Но приведённая в находке реплика «Не отменяйте заработанное соглашение внезапным предательством ради мрачного тона» в пакете не найдена. Кроме того, отряд действует и сам: сборщик тянется к хлебу (sessions-1.json#[0].scenes[0].play), а охота выходит в вечере 5, даже если герои избегали помех (sessions-3.json#[0].scenes[0].play)."
+    },
+    {
+      "finding": "F03",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "«Сведение» встречается только в pitch, truth[1], endings и служебных строках (sessions-3.json#[0].scenes[2].choices[1], sessions-3.json#[1].scenes[0].choices[0], sessions-4.json#[0].consequences[2]). Ни в одном чтении вслух, реплике или раздатке его нет. Раздатка handouts.json#[1].text и clues.json#[14] прямо говорят, что недостающие ладони можно раскрыть «в следующую паузу», так что срока у героев нет."
+    },
+    {
+      "finding": "F04",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Шов есть: раздатка handouts.json#[1].text называет «задолго до рыцарей» знание о ладонях и белой паузе, а Радом говорит «Я лепил её по приказу» (sessions-1.json#[1].scenes[0].play). Однако сам гостевой обычай действительно старый (world.json#.opening, pocket.json#.rumours[4]), а ответ на вопрос «почему раньше не применили» у ведущего есть в world.json#.truth[7]. Достаточно правки одной фразы."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Ладонь отгоняет доспехи без каких-либо пределов: cast.json#.npcs[3].knows[3], sessions-1.json#[1].scenes[1].play («Один рыцарский панцирь отступает от жара»), sessions-2.json#[1].scenes[1].play, sessions-4.json#[0].scenes[0].play. В вечере 5 (строки sessions-3.json#[0]) нет ни одного упоминания ладони, хотя игроки неизбежно спросят, почему не показать её ловчим."
+    },
+    {
+      "finding": "F06",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Стадо Зорны и её «пропавшие соседи» есть только в cast.json#.heroes[4]. У Дани один прожектор в вечере 8 (sessions-4.json#[1].spotlight[6]), а вечера 6–7 у основной тройки безымянные (sessions-4.json#[0].spotlight[0]). Деталь неверна: у Зорны есть прожектор и в вечере 5 (sessions-3.json#[0].spotlight[1]), а у Оста — в вечерах 2 и 7."
+    },
+    {
+      "finding": "F07",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Нестыковка реальна: в вечере 2 Тара выходит и ложится у двери приюта (sessions-1.json#[1].scenes[2].play), а реплика вечера 7 «Я ухожу» не оговорена условием. Но текст сам допускает, что Тара не вышла: «Тара, если свободна» (sessions-2.json#[0].scenes[0].play), «если она здесь», «если все уже вышли» (sessions-4.json#[0].scenes[0].play). Нужна одна условная оговорка, а не major."
+    },
+    {
+      "finding": "F08",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Вечер 8 (sessions-4.json#[1]) — это жильё, пересчёт мер и эпилоги. Ставки, противника и срока нет; проверки не меняют результат («Без броска совместная работа даёт тот же результат»), а эпилогам отданы только последние 35 минут (dmNote). Исход определён в вечере 7."
+    },
+    {
+      "finding": "F09",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "В sessions-1.json#[0].scenes[2].play стоит «Сразу выдайте полный способ…», а во втором вечере способ полностью объясняют ещё дважды: Радом (sessions-1.json#[1].scenes[0].play) и Тара (sessions-1.json#[1].scenes[1].play). Это задумано (truth[1]: три независимых пути), но после вечера 2 открывать по главной загадке действительно нечего."
+    },
+    {
+      "finding": "F10",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Образ живого командора в sessions-3.json#[1].readAloud и cast.json#.npcs[7].look ничем не подготовлен: в слухе pocket.json#.rumours[7] о его человечности ни слова, и дальше этот факт не разыгрывается. Однако это не противоречие прологу («под их доспехами нет людей» сказано о рыцарях), а мотив сделки у ведущего есть в truth[4] и cast.json#.npcs[7].secret. Это упущенная возможность, а не major."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть (world.json#.endings[1].outcome). Сделка не запрещает размыкать ладони, а sessions-4.json#[1].scenes[2].play допускает «сочетание сезонного отхода и частичного разрыва». Плата героев ограничена жаровней, которая и так принадлежит Вералу. Лута действительно нет среди участников вечера 6 (sessions-3.json#[1].participants), а предложение стража дано одной строкой в sessions-4.json#[0].scenes[0].play."
+    },
+    {
+      "finding": "F12",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Проверил все 24 строки check. Каждая решает удобство (нести одному или вдвоём, одеяла, тележка, ручки) или то, когда откроется факт, и почти в каждой есть «Без броска … тот же результат». Исключения мелкие: скорлупа (sessions-2.json#[1].scenes[1].check), покрывала, сухие лежанки."
+    },
+    {
+      "finding": "F13",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Ветка в тексте ведущего прописана. При уплаченной мере «новая охота из этой сцены не возникает» (sessions-2.json#[1].consequences[2]), а в вечере 5 «отряд ищет жар ушедшего соседнего двора, и вмешательство остаётся выбором» (sessions-3.json#[0].scenes[0].play: «корзине, принесённой героями или соседями»). Взысканные припасы введены раньше, в sessions-2.json#[1].scenes[2].play. Реально только то, что чтения вслух вечера 5 написаны под одну ветку."
+    },
+    {
+      "finding": "F14",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Лут прямо предлагает удар по командору (sessions-2.json#[0].scenes[2].play), а Верал ждёт на пороге один (sessions-3.json#[1].readAloud). При этом нигде нет ни встречи на Пепельном дворе, ни последствий нападения или убийства: в encounters только хлебный двор, охота и поле, а failForward описывает лишь грубый отказ."
+    },
+    {
+      "finding": "F15",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "table-routes.json чужеродны книге. Маршрут открытия в главе 2 ведёт к Вералу у Белой печи с «печатью», хотя Верал появляется в вечере 6 на Пепельном дворе, а жаровня пуста (clues.json#[13]). Поражение предлагает «просить рыцарей о помощи», в отказе «десятину собирать» не станут, а рыцари «приезжают», хотя лошадей нет."
+    },
+    {
+      "finding": "F16",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Верно: во всех восьми строках ending (sessions-*.json ending) посреди описания стоят указания ведущему («Назовите вслух», «Положите на стол», «Запишите на виду», «Попросите каждого игрока»). Последнее завершение (sessions-4.json#[1].ending) почти целиком состоит из указаний, но образ поющих у огня в нём есть. Это редакторская правка формата, сюжет она не ломает."
+    },
+    {
+      "finding": "F17",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Повтор подтверждён: sessions-1.json#[0].readAloud пересказывает ту же минуту, что world.json#.opening (дым и нити, три доспеха, последний общий хлеб и десять корзин), а сборщик в сцене 1 повторяет «Сегодняшняя доля принята. Вчерашняя ещё нет». Достаточно сократить один из двух текстов, поэтому minor."
+    },
+    {
+      "finding": "F18",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Героиня Марта Тихолист и НИП Мирта Круч действуют вместе уже в вечере 1 (sessions-1.json#[0].spotlight[2]). Фамилии Круча / Круч / Крута (cast.json#.heroes[4], npcs[2], npcs[1]) на слух почти неразличимы."
+    },
+    {
+      "finding": "F19",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Все приведённые формулировки найдены (sessions-1.json#[0].scenes[0].choices[0], sessions-2.json#[0].scenes[0].choices[2], sessions-1.json#[1].scenes[0].failForward, sessions-3.json#[1].scenes[0].play, cast.json#.heroes[2].spotlight и др.). Канцелярит в выборах и failForward сплошной, по всей книге."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "lada-kray": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "tim-ren": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "sana-sling": {
+      "gender": "f",
+      "build": "cleric-pilgrim",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "ilia-ton": {
+      "gender": "m",
+      "build": "warlock-hexer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "bor-sail": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "mira-ash": {
+      "gender": "f",
+      "build": "ranger-archer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "ost-lumen": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "vera-cup": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

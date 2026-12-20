@@ -1180,6 +1180,405 @@
         "denis-vetr.png"
       ],
       "subject": "denis-vetr"
+    },
+    {
+      "id": "chain-rock-battle-foe-2",
+      "title": "Сторож цепи 2",
+      "file": "chain-rock-battle-foe-2.png",
+      "runtimeFile": "runtime/chain-rock-battle-foe-2.webp",
+      "sha256": "320d975db1f8d7e1d19b7d73a319f1e88c19d2dc23747966e6e9cf30a53ab4b3",
+      "runtimeSha256": "866a82e7fd65f1c5eac465a3f6910bd6e4a10ca8cdfd437948e31351c87248e5",
+      "width": 911,
+      "height": 911,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/chain-rock-battle-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "chain-rock-battle-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as chain-rock-battle-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сторож цепи 2: Фонарь на шесте, багор, траурная лента на рукаве; мокрый плащ белеет от ила. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "chain-rock-battle-foe-3",
+      "title": "Абордажник флагмана",
+      "file": "chain-rock-battle-foe-3.png",
+      "runtimeFile": "runtime/chain-rock-battle-foe-3.webp",
+      "sha256": "590b79b342924018a473b447b7e599a74e882d76081cebc2433ef3f0aa6ef37d",
+      "runtimeSha256": "94aad9cb3bc4c75d2f4089df74595bbd194728e8e80dae07580758d2d405c0aa",
+      "width": 828,
+      "height": 828,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/chain-rock-battle-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "chain-rock-battle-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as chain-rock-battle-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Абордажник флагмана: Матрос Кречета в просоленной куртке с вымпелом «Ста Вымпелов» на рукаве; багор и тесак, на абордаже первым прыгает на камень. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "chain-rock-battle-foe-5",
+      "title": "Рифовый воин",
+      "file": "chain-rock-battle-foe-5.png",
+      "runtimeFile": "runtime/chain-rock-battle-foe-5.webp",
+      "sha256": "5137caa23f2983c392bb64633b6398eb3013beeee8bd5f77ddf5eed8b8808647",
+      "runtimeSha256": "cc4c7ddfa4c67394daf22756a0c484ea2fbf82f108e36e4bd8eb9c523ca93414",
+      "width": 870,
+      "height": 870,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/chain-rock-battle-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "chain-rock-battle-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as chain-rock-battle-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Рифовый воин: Серо-зелёная чешуя, гребень, обломок коралла в руке. Поднимается из протоки молча; только при вражде. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "chain-rock-battle-foe-6",
+      "title": "Рифовый воин 2",
+      "file": "chain-rock-battle-foe-6.png",
+      "runtimeFile": "runtime/chain-rock-battle-foe-6.webp",
+      "sha256": "88d739bf998c7a936657c23febcdf28e4a855bf0ce9a5342c698a15388194223",
+      "runtimeSha256": "0f19f94be1434dc36c772a922a58b1cd99124991807f9eaf0468a1482ad331ad",
+      "width": 925,
+      "height": 925,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/chain-rock-battle-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "chain-rock-battle-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as chain-rock-battle-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Рифовый воин 2: Серо-зелёная чешуя, гребень, обломок коралла в руке. Поднимается из протоки молча; только при вражде. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "knot-pier-foe-2",
+      "title": "Часовой флотилии 2",
+      "file": "knot-pier-foe-2.png",
+      "runtimeFile": "runtime/knot-pier-foe-2.webp",
+      "sha256": "34ca7a76e5872674a2c70e34276b3185d92342538712ffa582f2d5d30ef8098c",
+      "runtimeSha256": "bf17eb13fad073576142a79c3db6990fa2ef615c217a3d56c38b797a41e1bc19",
+      "width": 928,
+      "height": 928,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/knot-pier-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "knot-pier-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as knot-pier-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Часовой флотилии 2: Траурная лента на рукаве, копьё, свинцовые пломбы на шнуре и свисток. Исполняет приказ и ждёт смены. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "knot-pier-foe-3",
+      "title": "Часовой флотилии 3",
+      "file": "knot-pier-foe-3.png",
+      "runtimeFile": "runtime/knot-pier-foe-3.webp",
+      "sha256": "ceeae6a65207e09c7104ff9aa6cd6cb4f96c403884c7b66b28c6c4b222aef9f3",
+      "runtimeSha256": "2aa70db54ba754a129f4216c6bae309a344a23b3efcef6f6107a51adf6c09f8e",
+      "width": 898,
+      "height": 898,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/knot-pier-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "knot-pier-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as knot-pier-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Часовой флотилии 3: Траурная лента на рукаве, копьё, свинцовые пломбы на шнуре и свисток. Исполняет приказ и ждёт смены. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "knot-pier-foe-4",
+      "title": "Часовой флотилии 4",
+      "file": "knot-pier-foe-4.png",
+      "runtimeFile": "runtime/knot-pier-foe-4.webp",
+      "sha256": "1ab15c49a500348a4939203cc7729fceda7b169933620635ff5cad2ccae0b1d4",
+      "runtimeSha256": "3dc8e17d53bc8453cadef394c542661ad45bf58e62996ae82a5fdc7ac3220058",
+      "width": 801,
+      "height": 801,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/knot-pier-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "knot-pier-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as knot-pier-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Часовой флотилии 4: Траурная лента на рукаве, копьё, свинцовые пломбы на шнуре и свисток. Исполняет приказ и ждёт смены. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "knot-pier-foe-5",
+      "title": "Часовой флотилии 5",
+      "file": "knot-pier-foe-5.png",
+      "runtimeFile": "runtime/knot-pier-foe-5.webp",
+      "sha256": "8468fc917ab50d2d4075bf971792583a4981983ad3e2faec315083b2c9dcb6d7",
+      "runtimeSha256": "47190c5cf67431954de1451c410286ed0f8e2964e634c303e567c2d107f7d49b",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/knot-pier-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "knot-pier-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as knot-pier-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Часовой флотилии 5: Траурная лента на рукаве, копьё, свинцовые пломбы на шнуре и свисток. Исполняет приказ и ждёт смены. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "knot-pier-foe-6",
+      "title": "Часовой флотилии 6",
+      "file": "knot-pier-foe-6.png",
+      "runtimeFile": "runtime/knot-pier-foe-6.webp",
+      "sha256": "2c4260b816cb9c08ebdad4ea9a2d63c02f3a86022e9e5989e9f42f72d4365c1b",
+      "runtimeSha256": "4fc0c125368c5f79cf22566e0e3d60f9dd2e3627d54ee763bedd31009b79de13",
+      "width": 849,
+      "height": 849,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/knot-pier-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "knot-pier-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as knot-pier-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Часовой флотилии 6: Траурная лента на рукаве, копьё, свинцовые пломбы на шнуре и свисток. Исполняет приказ и ждёт смены. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "laska-boarding-foe-2",
+      "title": "Матрос «Ласки» 2",
+      "file": "laska-boarding-foe-2.png",
+      "runtimeFile": "runtime/laska-boarding-foe-2.webp",
+      "sha256": "5054ed83194099c39f45d0e6aa808090353b7ebaf031af75ead150eb09569717",
+      "runtimeSha256": "6491bb5c1a4b5dff8e35228e16b281d43526fe6baa8f33f992ff9c3075896593",
+      "width": 898,
+      "height": 898,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/laska-boarding-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "laska-boarding-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as laska-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Матрос «Ласки» 2: Куртка в смоле, траурная лента, тесак и абордажный крюк. Дозорный, которому давно не платили. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "laska-boarding-foe-3",
+      "title": "Матрос «Ласки» 3",
+      "file": "laska-boarding-foe-3.png",
+      "runtimeFile": "runtime/laska-boarding-foe-3.webp",
+      "sha256": "b375828a3621a789d74e0f53716de4900b901a5ea0b5921ea6ccaf3bd7885c03",
+      "runtimeSha256": "fe74c2a126cef8eeb8b7b456bbd4c6eefaa7fa5b17c1a69f3eaa1e5f6479e2e6",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/laska-boarding-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "laska-boarding-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as laska-boarding-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Матрос «Ласки» 3: Куртка в смоле, траурная лента, тесак и абордажный крюк. Дозорный, которому давно не платили. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "laska-boarding-foe-4",
+      "title": "Матрос «Ласки» 4",
+      "file": "laska-boarding-foe-4.png",
+      "runtimeFile": "runtime/laska-boarding-foe-4.webp",
+      "sha256": "f089aed1a720c69fc7a8ea5d3562812849f52b817462920939406279838359e4",
+      "runtimeSha256": "5944f9bcd027e4384a5b38125b4c52ea9d2187f2f4295fec16508d17396466a0",
+      "width": 835,
+      "height": 835,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/laska-boarding-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "laska-boarding-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as laska-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Матрос «Ласки» 4: Куртка в смоле, траурная лента, тесак и абордажный крюк. Дозорный, которому давно не платили. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "laska-boarding-foe-5",
+      "title": "Шкипер «Ласки»",
+      "file": "laska-boarding-foe-5.png",
+      "runtimeFile": "runtime/laska-boarding-foe-5.webp",
+      "sha256": "d6e5563f38e5368123d322947506fd6c8394c93346850e7c47bda9b03224fb04",
+      "runtimeSha256": "a214109ab2c526cddaf6b976bca7479e6cc9962d14553448d27ec3517878d528",
+      "width": 963,
+      "height": 963,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/laska-boarding-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "laska-boarding-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as laska-boarding-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Шкипер «Ласки»: Два ножа, свисток на шнуре, дозорный вымпел заткнут за пояс. Командует коротко и знает, когда сказать «Хватит». This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "laska-boarding-foe-7",
+      "title": "Шкипер «Ласки»",
+      "file": "laska-boarding-foe-7.png",
+      "runtimeFile": "runtime/laska-boarding-foe-7.webp",
+      "sha256": "3c62f1516f0913f428a05be8862288c23215ec4d5d78c7abf5cd560027f1d158",
+      "runtimeSha256": "337855eab6cb349b7f93231278fd871ca974d8f02bd22b589e79bd00f9cc32aa",
+      "width": 920,
+      "height": 920,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/laska-boarding-foe-7.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "laska-boarding-foe-7"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as laska-boarding-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Шкипер «Ласки»: Два ножа, свисток на шнуре, дозорный вымпел заткнут за пояс. Командует коротко и знает, когда сказать «Хватит». This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "pennants-alongside-foe-2",
+      "title": "Абордажник флагмана 2",
+      "file": "pennants-alongside-foe-2.png",
+      "runtimeFile": "runtime/pennants-alongside-foe-2.webp",
+      "sha256": "4472f3d21ded736ca18109d14931864e351531675366089b898d4917c91d097d",
+      "runtimeSha256": "f7bd073f6d278ed979b3787029d3f47f1e19a28f4e0cf57fae745d3604d4b296",
+      "width": 928,
+      "height": 928,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/pennants-alongside-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "pennants-alongside-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as pennants-alongside-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Абордажник флагмана 2: Куртка в смоле, траурная лента, тесак и абордажная кошка на лине. Первым прыгает с высокого борта флагмана — и первым прыгает назад. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "pennants-alongside-foe-3",
+      "title": "Абордажник флагмана 3",
+      "file": "pennants-alongside-foe-3.png",
+      "runtimeFile": "runtime/pennants-alongside-foe-3.webp",
+      "sha256": "3b5984ff0030144e454d97a964ffa63c4c4e076463c5d64c6851f743f65ed168",
+      "runtimeSha256": "ac451acdf45542e922d115214adddb8dc7b9e926907864dd0d39cf7fd72d6197",
+      "width": 885,
+      "height": 885,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/pennants-alongside-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "pennants-alongside-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as pennants-alongside-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Абордажник флагмана 3: Куртка в смоле, траурная лента, тесак и абордажная кошка на лине. Первым прыгает с высокого борта флагмана — и первым прыгает назад. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "reef-lanterns-foe-2",
+      "title": "Рифовый воин 2",
+      "file": "reef-lanterns-foe-2.png",
+      "runtimeFile": "runtime/reef-lanterns-foe-2.webp",
+      "sha256": "a1961272b4f95456c75fd5911d40946d25ca7b3929bdd3e108e09b4e26d8a7c0",
+      "runtimeSha256": "8d0541ee9dff93906e5882d97c6f4f86355ef7eab8f56a57d9ba23f7d1482990",
+      "width": 945,
+      "height": 945,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/reef-lanterns-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "reef-lanterns-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as reef-lanterns-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Рифовый воин 2: Серо-зелёная чешуя, гребень от затылка до лопаток, обломок коралла в руке. Соль блестит на чешуе под фонарём. Молчит. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "reef-lanterns-foe-3",
+      "title": "Рифовый воин 3",
+      "file": "reef-lanterns-foe-3.png",
+      "runtimeFile": "runtime/reef-lanterns-foe-3.webp",
+      "sha256": "239145a5ea5949fbb6d9c5de64fdc4d9134cbc1e640ac9ba4f9d529dae79e5ca",
+      "runtimeSha256": "0f376df6b89bbfe32c1310b0d0d322a45d917d5a2462172194fb4255e9e7c8fa",
+      "width": 1032,
+      "height": 1032,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/reef-lanterns-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "reef-lanterns-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as reef-lanterns-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Рифовый воин 3: Серо-зелёная чешуя, гребень от затылка до лопаток, обломок коралла в руке. Соль блестит на чешуе под фонарём. Молчит. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "reef-lanterns-foe-4",
+      "title": "Рифовый воин 4",
+      "file": "reef-lanterns-foe-4.png",
+      "runtimeFile": "runtime/reef-lanterns-foe-4.webp",
+      "sha256": "ed51879f8ccf15b399ffaa1c9aa3799ab60d7976eea12f3acb55c0a453b145fb",
+      "runtimeSha256": "c5c2461dc34f0e98a2c820accebc010b6920f69eb480435f560f653e6cffb820",
+      "width": 822,
+      "height": 822,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-meridian/out/reef-lanterns-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "reef-lanterns-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as reef-lanterns-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Рифовый воин 4: Серо-зелёная чешуя, гребень от затылка до лопаток, обломок коралла в руке. Соль блестит на чешуе под фонарём. Молчит. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

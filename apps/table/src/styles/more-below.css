@@ -1,0 +1,69 @@
+/*
+ * A page with more below (`dm/more-below.ts`): its last lines fade into the folio, and the folio
+ * carries a soft shadow of the paper above it. Also the title page's way into the evening, and
+ * the shelf's «nothing found» line.
+ */
+.page[data-more] > .page-body {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 34px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 34px), transparent);
+}
+.page[data-more] > .folio {
+  box-shadow: 0 -12px 12px -12px rgb(70 45 20 / 45%);
+}
+.dm[data-night='on'] .page[data-more] > .folio {
+  box-shadow: 0 -12px 12px -12px rgb(0 0 0 / 70%);
+}
+.title-start {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+.find-none {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+.find-none[hidden] {
+  display: none;
+}
+/* The table's agreements on the title page: a list of their own, without the crosses. */
+.agreed-list {
+  margin: 0;
+  padding-left: 1.2em;
+}
+.agreed-list li {
+  margin-bottom: 0.45em;
+}
+.agreed-list li::marker {
+  content: '\25C6\00A0\00A0';
+  color: var(--accent-ink);
+  font-size: 0.7em;
+}
+/*
+ * Who holds what, above the books (finding 20): a compact row, so the books stay near — the icon
+ * beside the name, the line in small type.
+ */
+.start .devices {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 8px;
+}
+.start .devices li {
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 10px;
+  row-gap: 2px;
+  align-items: center;
+  padding: 10px 12px;
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+.start .devices .device-icon {
+  grid-row: 1 / span 2;
+  align-self: start;
+  font-size: 1.25rem;
+}
+.start .devices b {
+  font-size: 1rem;
+}

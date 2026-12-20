@@ -7,7 +7,7 @@ import { spawnSync } from 'node:child_process';
  * everything the named ones leave, so nothing is skipped when a folder is added. Arguments are
  * passed to every part (`pnpm run lint -- --fix`).
  */
-const PARTS = ['apps/web', 'apps/server', 'packages', 'scripts'];
+const PARTS = ['apps/table', 'packages', 'scripts'];
 const rest = ['.', ...PARTS.flatMap((part) => ['--ignore-pattern', `${part}/**`])];
 const extra = process.argv.slice(2);
 

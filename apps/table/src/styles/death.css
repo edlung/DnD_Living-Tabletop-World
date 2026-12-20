@@ -1,0 +1,65 @@
+/* The hero's card at 0 hit points: death saving throws (ADR 0078 §3). */
+.death {
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--danger) 55%, transparent);
+  border-radius: 8px;
+  background: rgb(40 10 6 / 55%);
+}
+.death h2 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+}
+.death-rows {
+  display: grid;
+  gap: 6px;
+}
+.death-row {
+  display: grid;
+  grid-template-columns: 6.5em repeat(3, 26px);
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+}
+.death-mark {
+  width: 22px;
+  height: 22px;
+  border: 2px solid rgb(255 255 255 / 45%);
+  border-radius: 50%;
+}
+.death-mark.is-ok.is-on {
+  border-color: var(--ok);
+  background: var(--ok);
+}
+.death-mark.is-fail.is-on {
+  border-color: var(--danger);
+  background: var(--danger);
+}
+.death-word {
+  margin: 10px 0;
+  color: var(--muted-d);
+  font-size: 0.86rem;
+}
+.death[data-state='dead'] .death-word {
+  color: #f0b3a4;
+}
+.death[data-state='stable'] .death-word {
+  color: #bfe0b0;
+}
+.death-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.death-actions button {
+  min-height: 44px;
+}
+/* On the panel's dark ground the outlined pill takes light ink and a visible edge. */
+.death-actions .roll-pill.is-damage {
+  border-color: color-mix(in srgb, var(--danger) 70%, white);
+  color: #f6d9cf;
+}
+.death-actions button:disabled {
+  opacity: 0.45;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@ltw/table",
+  "version": "0.0.0",
+  "private": true,
+  "description": "The local client for play at one table (offline Stages 1210-1260): the DM's book, the TV and the player's card. No server, no account, no network at the table.",
+  "type": "module",
+  "scripts": {
+    "packs": "node ../../scripts/table-packs/build.ts",
+    "dev": "node ../../scripts/table-packs/build.ts --books lighthouse && vite",
+    "build": "node ../../scripts/table-packs/build.ts --books lighthouse && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/bad-script": "5.3.0",
+    "@ltw/dice": "workspace:*",
+    "@ltw/sound": "workspace:*",
+    "qrcode-generator": "1.4.4",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/three": "0.186.0"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "naya-vek": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "mark-ru": {
+      "gender": "m",
+      "build": "rogue-charmer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "eli-den": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "sana-lis": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "vets-om": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "ora-tal": {
+      "gender": "f",
+      "build": "bard-minstrel",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "gero-is": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

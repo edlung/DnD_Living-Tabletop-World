@@ -1,0 +1,14 @@
+{
+  "//": "Type-checks the local client on its own (`pnpm run typecheck` runs it after the repository's program): its ambient types (Vite's ?url and glob imports) must not mix with the online client's.",
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "lib": ["es2024", "dom", "dom.iterable"],
+    "types": ["node"],
+    "customConditions": ["@ltw/source"],
+    "resolveJsonModule": true,
+    "declaration": false,
+    "declarationMap": false
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "vite.config.ts"]
+}

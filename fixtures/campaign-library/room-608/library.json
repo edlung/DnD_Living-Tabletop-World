@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "6d3e9b89ee7f0ac7e175d4f396d7f92a3e5c2a15b995604cb8bfb41578314a81"
+   "digest": "1df38096a9421127a920e75004b946f056433f65f855322746f4684d048c74fe"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3b6ca0789eb2804a787eb4b6e32cab6ced702c76855c280f7cc18a0bf356b27b"
+   "digest": "f9ca36f2a72111e5ae69d68d62b3b8b9aeb31ce4b1257e5ab7745b497bdc117c"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "03512ea068bb78aa8481097bc60a6495dddaad66aa6f4933f433ab8b6d184fe2"
+   "digest": "94e94b8016a38641e4cfe3fd8cebcbb729ec78b297b5d81f54e070223c7573c0"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "d5cd8972cb2b88be8c39b14e97d0ffc556117fee8641f8cb38b42603b41dfe91"
+   "digest": "155542c3bb1229578ce24c77ceab69665ddf83cbd788478c0e8cc3a5fbba067b"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "75f2ab6f255f66ef4d0c79a49a5b193d13bd286a72ee9e2bb41bd47ea81202c5"
+   "digest": "dfb987ea1eeea60a426dac797d80e6dc1ed4f903a9a4b342595ee72b32a50e67"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2c0f3378e54e064c9b4b2f8c4ed462e6406ecb0d27adde2054e68f9fd4e972c0"
+   "digest": "742d6d5f7a62d988727a6b1c2b9803c277529b60b7e9bbe9db8e7baf55d28b81"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "62be8cbee914e3b9f6ebc7031b315535da6cc16456ed14ca144952ca31152f7f",
-  "illustrations": "campaigns/noir-2026/room-608/assets/story-art/"
+  "sha256": "bcfc93f2a91b04e579267cafd0eaffeefb094852db54327096fba623c06f2f74"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1215,6 +1214,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-5578771f57.webp",
+   "sha256": "7f4cc31766f7674b030e1022c966b1b5aa1983498fb9349af3a05f26c88eb245",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Испуганный взрослый работник",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2"
+    ],
+    "4-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3"
+    ],
+    "5-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3"
+    ],
+    "6-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4"
+    ],
+    "7-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4",
+     "linen-dispute-foe-5"
+    ],
+    "8-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4",
+     "linen-dispute-foe-5",
+     "linen-dispute-foe-6"
+    ]
+   },
+   "file": "foe-5578771f57.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-5578771f57.webp",
+   "sha256": "7f4cc31766f7674b030e1022c966b1b5aa1983498fb9349af3a05f26c88eb245",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Испуганный взрослый работник",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2"
+    ],
+    "4-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3"
+    ],
+    "5-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3"
+    ],
+    "6-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4"
+    ],
+    "7-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4",
+     "linen-dispute-foe-5"
+    ],
+    "8-players": [
+     "linen-dispute-foe-1",
+     "linen-dispute-foe-2",
+     "linen-dispute-foe-3",
+     "linen-dispute-foe-4",
+     "linen-dispute-foe-5",
+     "linen-dispute-foe-6"
+    ]
+   },
+   "file": "foe-5578771f57--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-5578771f57.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-403dcc39be.webp",
+   "sha256": "0f58df475f2fea0da8b0ebcf2b525578c5c03e53dd681cca44d68e057c749be0",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Гостиничный охранник",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2"
+    ],
+    "4-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3"
+    ],
+    "5-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3"
+    ],
+    "6-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4"
+    ],
+    "7-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4",
+     "cabinet-pressure-foe-5"
+    ],
+    "8-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4",
+     "cabinet-pressure-foe-5",
+     "cabinet-pressure-foe-6"
+    ]
+   },
+   "file": "foe-403dcc39be.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-403dcc39be.webp",
+   "sha256": "0f58df475f2fea0da8b0ebcf2b525578c5c03e53dd681cca44d68e057c749be0",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Гостиничный охранник",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2"
+    ],
+    "4-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3"
+    ],
+    "5-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3"
+    ],
+    "6-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4"
+    ],
+    "7-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4",
+     "cabinet-pressure-foe-5"
+    ],
+    "8-players": [
+     "cabinet-pressure-foe-1",
+     "cabinet-pressure-foe-2",
+     "cabinet-pressure-foe-3",
+     "cabinet-pressure-foe-4",
+     "cabinet-pressure-foe-5",
+     "cabinet-pressure-foe-6"
+    ]
+   },
+   "file": "foe-403dcc39be--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-403dcc39be.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-4705deb096.webp",
+   "sha256": "1f8339080a3e378f6c50f5066b01f6de96c328ac22d6427edb5aad7676eb7d48",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Возбуждённый взрослый слушатель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2"
+    ],
+    "4-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3"
+    ],
+    "5-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3"
+    ],
+    "6-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4"
+    ],
+    "7-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4",
+     "audience-exit-foe-5"
+    ],
+    "8-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4",
+     "audience-exit-foe-5",
+     "audience-exit-foe-6"
+    ]
+   },
+   "file": "foe-4705deb096.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-4705deb096.webp",
+   "sha256": "1f8339080a3e378f6c50f5066b01f6de96c328ac22d6427edb5aad7676eb7d48",
+   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Возбуждённый взрослый слушатель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2"
+    ],
+    "4-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3"
+    ],
+    "5-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3"
+    ],
+    "6-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4"
+    ],
+    "7-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4",
+     "audience-exit-foe-5"
+    ],
+    "8-players": [
+     "audience-exit-foe-1",
+     "audience-exit-foe-2",
+     "audience-exit-foe-3",
+     "audience-exit-foe-4",
+     "audience-exit-foe-5",
+     "audience-exit-foe-6"
+    ]
+   },
+   "file": "foe-4705deb096--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-4705deb096.webp"
+  },
+  {
    "source": "campaigns/noir-2026/room-608/assets/table/npcs-zinaida-tal.webp",
    "sha256": "93e4707496267a8504b8e227b26ff0fcd4bf6f2687a951d0265140aea70de1d2",
    "originalSha256": "d304441f9055a63bb00ee5ca39cd9a1956c91a54cf179d7251ed9bb737814218",
@@ -1673,960 +1972,6 @@
     ],
     "8-players": [
      "assembly-room"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-5578771f57.webp",
-   "sha256": "7f4cc31766f7674b030e1022c966b1b5aa1983498fb9349af3a05f26c88eb245",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Испуганный взрослый работник",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "linen-dispute-foe-1"
-    ],
-    "4-players": [
-     "linen-dispute-foe-1"
-    ],
-    "5-players": [
-     "linen-dispute-foe-1"
-    ],
-    "6-players": [
-     "linen-dispute-foe-1"
-    ],
-    "7-players": [
-     "linen-dispute-foe-1"
-    ],
-    "8-players": [
-     "linen-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-5578771f57.webp",
-   "sha256": "7f4cc31766f7674b030e1022c966b1b5aa1983498fb9349af3a05f26c88eb245",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Испуганный взрослый работник",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "linen-dispute-foe-1"
-    ],
-    "4-players": [
-     "linen-dispute-foe-1"
-    ],
-    "5-players": [
-     "linen-dispute-foe-1"
-    ],
-    "6-players": [
-     "linen-dispute-foe-1"
-    ],
-    "7-players": [
-     "linen-dispute-foe-1"
-    ],
-    "8-players": [
-     "linen-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "cb5ecbc12497f86498d02088cbdbe02b8a1ae54bbd185272ac9b0db645de12f5",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 1. Испуганный взрослый работник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "linen-dispute-foe-2"
-    ],
-    "4-players": [
-     "linen-dispute-foe-2"
-    ],
-    "5-players": [
-     "linen-dispute-foe-2"
-    ],
-    "6-players": [
-     "linen-dispute-foe-2"
-    ],
-    "7-players": [
-     "linen-dispute-foe-2"
-    ],
-    "8-players": [
-     "linen-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "cb5ecbc12497f86498d02088cbdbe02b8a1ae54bbd185272ac9b0db645de12f5",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 1. Испуганный взрослый работник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "linen-dispute-foe-2"
-    ],
-    "4-players": [
-     "linen-dispute-foe-2"
-    ],
-    "5-players": [
-     "linen-dispute-foe-2"
-    ],
-    "6-players": [
-     "linen-dispute-foe-2"
-    ],
-    "7-players": [
-     "linen-dispute-foe-2"
-    ],
-    "8-players": [
-     "linen-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "37af24d769d23113367a63f7dc511cf719f43f8800a21f7953c5a5b77e4e3803",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 2. Испуганный взрослый работник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "linen-dispute-foe-3"
-    ],
-    "5-players": [
-     "linen-dispute-foe-3"
-    ],
-    "6-players": [
-     "linen-dispute-foe-3"
-    ],
-    "7-players": [
-     "linen-dispute-foe-3"
-    ],
-    "8-players": [
-     "linen-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "37af24d769d23113367a63f7dc511cf719f43f8800a21f7953c5a5b77e4e3803",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 2. Испуганный взрослый работник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "linen-dispute-foe-3"
-    ],
-    "5-players": [
-     "linen-dispute-foe-3"
-    ],
-    "6-players": [
-     "linen-dispute-foe-3"
-    ],
-    "7-players": [
-     "linen-dispute-foe-3"
-    ],
-    "8-players": [
-     "linen-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "ba9bcb49f179a311ff4b7e8ff70aa8baef09c37e24eb8520c255d2821a837cda",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 3. Испуганный взрослый работник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "linen-dispute-foe-4"
-    ],
-    "7-players": [
-     "linen-dispute-foe-4"
-    ],
-    "8-players": [
-     "linen-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "ba9bcb49f179a311ff4b7e8ff70aa8baef09c37e24eb8520c255d2821a837cda",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 3. Испуганный взрослый работник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "linen-dispute-foe-4"
-    ],
-    "7-players": [
-     "linen-dispute-foe-4"
-    ],
-    "8-players": [
-     "linen-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "de6e260302908f6a06b6b6c0926eea347fa552c733f6731b7aacaa3fd711c960",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 4. Испуганный взрослый работник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "linen-dispute-foe-5"
-    ],
-    "8-players": [
-     "linen-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "de6e260302908f6a06b6b6c0926eea347fa552c733f6731b7aacaa3fd711c960",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 4. Испуганный взрослый работник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "linen-dispute-foe-5"
-    ],
-    "8-players": [
-     "linen-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "9fc6f500de7e48c6f1f653629fdaad205399c1a90192a373d1e762b94e51b82f",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 5. Испуганный взрослый работник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "linen-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "9fc6f500de7e48c6f1f653629fdaad205399c1a90192a373d1e762b94e51b82f",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 5. Испуганный взрослый работник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "linen-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-403dcc39be.webp",
-   "sha256": "0f58df475f2fea0da8b0ebcf2b525578c5c03e53dd681cca44d68e057c749be0",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Гостиничный охранник",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "4-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-403dcc39be.webp",
-   "sha256": "0f58df475f2fea0da8b0ebcf2b525578c5c03e53dd681cca44d68e057c749be0",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Гостиничный охранник",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "4-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-1"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "9ccdb915531a9ae7ae42a00a3a529a961c8c63988357812c1e97aa029d325d5d",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 6. Гостиничный охранник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "4-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "9ccdb915531a9ae7ae42a00a3a529a961c8c63988357812c1e97aa029d325d5d",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 6. Гостиничный охранник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "4-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-2"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "69122369ff45a95a27f377f252b476ce512dcd01612dc09cd03a0c2c014de19a",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 7. Гостиничный охранник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "69122369ff45a95a27f377f252b476ce512dcd01612dc09cd03a0c2c014de19a",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 7. Гостиничный охранник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "5-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "6-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-3"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "71f17bb6625c426e1800e754c4b8d514f42900e553c0efe4063017107c01d575",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 8. Гостиничный охранник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "cabinet-pressure-foe-4"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-4"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "71f17bb6625c426e1800e754c4b8d514f42900e553c0efe4063017107c01d575",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 8. Гостиничный охранник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "cabinet-pressure-foe-4"
-    ],
-    "7-players": [
-     "cabinet-pressure-foe-4"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "4d65fcffb9c3da90440157ae02a70ce03dd59b9166f31c1472052951d1f4bee5",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 9. Гостиничный охранник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "cabinet-pressure-foe-5"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "4d65fcffb9c3da90440157ae02a70ce03dd59b9166f31c1472052951d1f4bee5",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 9. Гостиничный охранник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "cabinet-pressure-foe-5"
-    ],
-    "8-players": [
-     "cabinet-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "5cf5e2d12bc59460db00c14b91d36aca661de5679a85c5f854338ee86f4ce54b",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 10. Гостиничный охранник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "cabinet-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "5cf5e2d12bc59460db00c14b91d36aca661de5679a85c5f854338ee86f4ce54b",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 10. Гостиничный охранник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "cabinet-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-4705deb096.webp",
-   "sha256": "1f8339080a3e378f6c50f5066b01f6de96c328ac22d6427edb5aad7676eb7d48",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Возбуждённый взрослый слушатель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "audience-exit-foe-1"
-    ],
-    "4-players": [
-     "audience-exit-foe-1"
-    ],
-    "5-players": [
-     "audience-exit-foe-1"
-    ],
-    "6-players": [
-     "audience-exit-foe-1"
-    ],
-    "7-players": [
-     "audience-exit-foe-1"
-    ],
-    "8-players": [
-     "audience-exit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/table/foes-foe-4705deb096.webp",
-   "sha256": "1f8339080a3e378f6c50f5066b01f6de96c328ac22d6427edb5aad7676eb7d48",
-   "originalSha256": "0b982775c9bfc723f94ec11744933728df28e05e91aa4f222ad5553bf558139d",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Возбуждённый взрослый слушатель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "audience-exit-foe-1"
-    ],
-    "4-players": [
-     "audience-exit-foe-1"
-    ],
-    "5-players": [
-     "audience-exit-foe-1"
-    ],
-    "6-players": [
-     "audience-exit-foe-1"
-    ],
-    "7-players": [
-     "audience-exit-foe-1"
-    ],
-    "8-players": [
-     "audience-exit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "18e97e51d60514323ba5f46e960ba7e17b936d0abf334dd5200352a600dc8e7a",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 11. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "audience-exit-foe-2"
-    ],
-    "4-players": [
-     "audience-exit-foe-2"
-    ],
-    "5-players": [
-     "audience-exit-foe-2"
-    ],
-    "6-players": [
-     "audience-exit-foe-2"
-    ],
-    "7-players": [
-     "audience-exit-foe-2"
-    ],
-    "8-players": [
-     "audience-exit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "18e97e51d60514323ba5f46e960ba7e17b936d0abf334dd5200352a600dc8e7a",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 11. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "audience-exit-foe-2"
-    ],
-    "4-players": [
-     "audience-exit-foe-2"
-    ],
-    "5-players": [
-     "audience-exit-foe-2"
-    ],
-    "6-players": [
-     "audience-exit-foe-2"
-    ],
-    "7-players": [
-     "audience-exit-foe-2"
-    ],
-    "8-players": [
-     "audience-exit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "2c7d3dc514ad7811d62c0a2f16b0dbb8dcf6b87307c28dc11e51925b7ee200f1",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 12. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "audience-exit-foe-3"
-    ],
-    "5-players": [
-     "audience-exit-foe-3"
-    ],
-    "6-players": [
-     "audience-exit-foe-3"
-    ],
-    "7-players": [
-     "audience-exit-foe-3"
-    ],
-    "8-players": [
-     "audience-exit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "2c7d3dc514ad7811d62c0a2f16b0dbb8dcf6b87307c28dc11e51925b7ee200f1",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 12. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "audience-exit-foe-3"
-    ],
-    "5-players": [
-     "audience-exit-foe-3"
-    ],
-    "6-players": [
-     "audience-exit-foe-3"
-    ],
-    "7-players": [
-     "audience-exit-foe-3"
-    ],
-    "8-players": [
-     "audience-exit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "ed29bbcf6f086f6920d0b281b71aeb0843c8f95ec946b82ee4a793b741456662",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 13. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "audience-exit-foe-4"
-    ],
-    "7-players": [
-     "audience-exit-foe-4"
-    ],
-    "8-players": [
-     "audience-exit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "ed29bbcf6f086f6920d0b281b71aeb0843c8f95ec946b82ee4a793b741456662",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 13. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "audience-exit-foe-4"
-    ],
-    "7-players": [
-     "audience-exit-foe-4"
-    ],
-    "8-players": [
-     "audience-exit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "3854ec8ea75a77975b4504483ecf1bece13fe78cefbf2e20d79b76ab44a99cae",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 14. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "audience-exit-foe-5"
-    ],
-    "8-players": [
-     "audience-exit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "3854ec8ea75a77975b4504483ecf1bece13fe78cefbf2e20d79b76ab44a99cae",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 14. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "audience-exit-foe-5"
-    ],
-    "8-players": [
-     "audience-exit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "ab15f729bb4b9056dea29621b61ef2432d4e141b0582d0637db99fd699ce729e",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 15. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "audience-exit-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/room-608/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "ab15f729bb4b9056dea29621b61ef2432d4e141b0582d0637db99fd699ce729e",
-   "originalSha256": "cc443598b3338e9c097b002f6c00b3633e6804bb67dfafbb2386db14770ae054",
-   "generated": "2026-12-12",
-   "prompt": "Sheet room-608, cell 15. Возбуждённый взрослый слушатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "audience-exit-foe-6"
     ]
    }
   },

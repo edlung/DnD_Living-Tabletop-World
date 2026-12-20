@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "hero-dara": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "hero-ilmar": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "hero-sana": {
+      "gender": "f",
+      "build": "cleric-pilgrim"
+    },
+    "hero-esta": {
+      "gender": "f",
+      "build": "wizard-scholar"
+    },
+    "hero-orren": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "shield": true
+    },
+    "hero-tiva": {
+      "gender": "f",
+      "build": "bard-minstrel"
+    },
+    "hero-ren": {
+      "gender": "m",
+      "build": "warlock-hexer"
+    },
+    "hero-fenna": {
+      "gender": "f",
+      "build": "druid-keeper"
+    }
+  }
+}

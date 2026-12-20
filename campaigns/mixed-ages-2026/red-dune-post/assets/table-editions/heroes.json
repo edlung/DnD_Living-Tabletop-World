@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "asya-krug": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "tim-nero": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "rada-vey": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "mir-sol": {
+      "gender": "m",
+      "build": "wizard-sage"
+    },
+    "nika-ott": {
+      "gender": "f",
+      "build": "druid-keeper"
+    },
+    "fedya-lan": {
+      "gender": "m",
+      "build": "ranger-archer"
+    },
+    "levi-ar": {
+      "gender": "m",
+      "build": "warlock-hexer"
+    }
+  }
+}

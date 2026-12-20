@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "irma-skol": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "fedor-nev": {
+      "gender": "m",
+      "build": "rogue-scout",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "lada-vey": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nika-torn": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yar-osok": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "sana-mel": {
+      "gender": "f",
+      "build": "monk-open-hand",
+      "weapons": [
+        "unarmed",
+        "quarterstaff"
+      ]
+    },
+    "oles-kray": {
+      "gender": "m",
+      "build": "paladin-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

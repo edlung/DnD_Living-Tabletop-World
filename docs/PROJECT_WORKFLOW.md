@@ -2,9 +2,11 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
-## Current request — offline tabletop demo, updated 2026-12-20
+## Request — the portable Lighthouse for three, 2026-12-17 to 2026-12-20
 
-The owner's current brief centres play on a local campaign book, a second display for the table, private and public 3D dice, and a player's illustrated character sheet. The playable demonstration uses the complete Lighthouse campaign. Scope and verification are in `work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md`. The desktop web build includes a file-only edition and an optional local network launcher.
+Branch `claude/offline-lighthouse-table`, pull request 245, **not merged, not deployed**. The work was
+done on the layout before 2026-12-13 and moved to `editions/lighthouse/` when main was merged in.
+Scope `work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md`.
 
 On 2026-12-20 the owner requested a usability check, automatic tracking, synchronization and a retest for [temporary spell effects](design/offline-table/README.md#эффекты-заклинаний) in the portable Lighthouse edition. The DM confirms player proposals. The book owns targets, duration, concentration links, combat adjustments and the v34 save. The DM may share the remaining round count on the display. See the [local report](../reports/OFFLINE_SPELL_EFFECTS_2026-12-20.md).
 
@@ -78,27 +80,480 @@ On 2026-12-17 the owner also requested a phone usability check of the player she
 
 On 2026-12-17 the owner asked to fix the usability findings in the DM book and add quick scene controls. The [repeat assessment](../reports/OFFLINE_QUICK_SCENE_2026-12-17.md) covers the search preview, island route, council, handouts and an optional reading mode under the same offline work order. Physical table acceptance remains with the owner.
 
-On 2026-12-12 the owner requested the motion-first interface as the default offline edition for all three windows. The [portable packages](design/offline-table/README.md) use the existing offline saves. The earlier design preview keeps a separate storage prefix.
+## Website integration, 2026-12-13
 
-The owner requested all 17 items of the [offline repair plan](OFFLINE_FIX_PLAN_2026-12-12.md). The current work order includes the local backup format and the separate network build for tests and the proxy. No publication or deployment is included.
+The owner requested the merge into main and deployment to the existing VPS.
+See `work-orders/LIGHTHOUSE_SITE_2026-12-13.md`. The site build is `pnpm run table:site`.
+It includes the published Lighthouse fixes from PR 242, the offline shelf and its current packs.
+The three-hero game and illustrated references live under `editions/` with separate state.
 
-The follow-up [interface review](../reports/OFFLINE_INTERFACE_REVIEW_2026-12-12.md) covers the book, sheet and TV. The same offline work order includes all four groups of changes. See [checks and remaining physical trials](../reports/OFFLINE_INTERFACE_UPDATE_2026-12-12.md).
+## Request — the rest of the list, 2026-12-10
 
-The owner requested a complete simulated playthrough with the DM and three players, fixes and another run. The [session record](../reports/OFFLINE_PLAYTHROUGH_2026-12-12.md) distinguishes browser results from human play acceptance. The scope remains the two portable editions.
+- Owner: «Давай сделаем все что еще осталось в работе»
+  (`reviews/OWNER_LIBRARY_REST_2026-12-10.json`): the two text passes over the library, the 13
+  weak books of the story critique, the owner's decisions on the Warlock's age and the few Bards
+  and Druids, and the site.
+- Part 1, the books written the table's way — work order
+  `work-orders/LIBRARY_TABLE_WORDS_2026-12-10.md`, branch `claude/library-text-passes` from main
+  47555c86, **merged 2026-12-11**: dice as «1к6 + 3» (238 places in 48 books' sources, 2 963
+  with every copy) and a fight's card named «на странице «Стол», с кнопкой «Начать бой»» (178
+  steps in 54 books); `scripts/campaign-text/table_words.py` on `copies.py`; the standard, the
+  audit (`dice-latin`, `fight-card-page`), `apply.py` and `fix_terms.py` hold both. Report
+  `reports/LIBRARY_TABLE_WORDS_2026-12-10.md`.
+- Part 2, Bards and Druids widely and a Warlock for any age — the owner's answers «без
+  ограничений по возрасту» and «Добавить широко» (`reviews/OWNER_LIBRARY_CLASSES_2026-12-10.json`),
+  ADR 0113 (proposed), work order `work-orders/LIBRARY_CLASSES_2026-12-10.md`, branch
+  `claude/library-classes` on part 1, **merged 2026-12-11**: 42 heroes changed class (13 by
+  their trade, 29 by lot from Paladins and Barbarians); Bards in 27 books, Druids in 31; eleven
+  books stop calling every hero one of the four base classes. Report
+  `reports/LIBRARY_CLASSES_2026-12-10.md`. The owner: deploy everything together at the end.
+- Parts 1–3 merged 2026-12-11 after green hosted CI as pull requests 239, 240 and 241 (main
+  d68f22fe). On the owner's «Да, выкладывай» and «сделай чтобы ничего не пропало» the Lighthouse
+  fixes below (live as `bbfb89e6`, never merged) were merged with main on
+  `claude/lighthouse-fixes-main` and published together.
+- Part 3, the twelve remaining weak books — work order
+  `work-orders/CAMPAIGN_WEAK_BOOKS_2026-12-10.md`, branch `claude/weak-books-2` on part 2, **merged
+  2026-12-11**: the 13 weak books of the story critique less Hollowmere (not on the
+  shelf), rebuilt in their existing fields as stage B was (2 825 fields), critiqued again by fresh
+  critics with a fact-check (average 4,7 → 6,0, confirmed majors 147 → 66, no critical left), then
+  three rounds of local fixes (629, 205 and 83 fields), the first two each read by independent
+  checkers for claims and new contradictions. The audit's `dm-abbrev` now holds «мастер» against
+  «ДМ». Report `reports/CAMPAIGN_WEAK_BOOKS_2026-12-10.md` with the owner's questions (numbers in
+  «Турнир под Кедровой Луной», an ending's title, a new death rule, the endings' requirements in
+  «Почта Красной Дюны», two scene titles the first round changed) and what is left.
 
-The follow-up to the simulated game covers [shared rolls](../reports/OFFLINE_SHARED_ROLLS_2026-12-12.md) under the same work order. A displayed sheet check can be used once in the current scene with explicit DM confirmation. Private throws, difficulty and the decision remain local to their respective windows.
+## Request — the DM is «мастер» in the books, 2026-12-09
 
-The [offline hero paths](../reports/OFFLINE_HERO_PATHS_2026-12-13.md) of 2026-12-13 add optional character arcs, choices earned through play and agreements within the crew under the same offline work order. Personal moves and agreements use version 6 of the respective role's backup. The party stays at level 3.
+- Owner: «Да, начинай» to «Начинать проход «ведущий» → «мастер» по библиотеке?»
+  (`reviews/OWNER_LIBRARY_MASTER_WORD_2026-12-09.json`); work order
+  `work-orders/LIBRARY_MASTER_WORD_2026-12-09.md`.
+- Status: branch `claude/library-master-word` from main 36c10e96, pull request 238, **merged
+  2026-12-10** on the owner's «Да» to «Сливать запрос 238 в main?» (main 47555c86); not deployed. `scripts/campaign-text/dm_word.py` renames the DM's «ведущий» in the sources and
+  every copy (848 places in 52 DM books, 32 505 in 2 188 files), keeps the story's own «ведущий»
+  and names the craftsmen who stood as a bare «мастер» beside the DM's text; the audit's
+  `dm-word` and `docs/CAMPAIGN_TEXT_STANDARD.md` §1 hold the rule. Completion report
+  `reports/LIBRARY_MASTER_WORD_2026-12-09.md` with the kept places, the session's choices and what
+  was not checked. Still open: «NdN» dice in seven books' prose, the steps' «на странице стола».
 
-The [offline council pass](../reports/OFFLINE_COUNCIL_2026-12-12.md) of 2026-12-12 links proposals, trials and personal consequences in chapters IX–XII. Book version 5 contains a DM-recorded plan. Confirmed standard endings reuse the existing chapter XI link. Earlier saves without a plan and player editions keep their formats. Table acceptance remains with the owner.
+## Lighthouse campaign playtest follow-up, 2026-12-09
 
-The [offline campaign follow-up](../reports/OFFLINE_DEPTH_2026-12-12.md) of 2026-12-12 continues the [same work order](../work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md). The DM confirms every consequence and keeps route, party, relationship and duration notes locally. Player sheets can exchange inventory in one profile. Version 4 adds role-specific records and accepts earlier formats for each role. Human table acceptance remains pending.
+The owner requested fixes for the eleven findings in the playtest of published `21c57d4e`, starting with zero-hit-point attacks, isolation of group TVs and late damage confirmations. The corrective work is on `codex/lighthouse-playtest-fixes`, based on `36c10e96f`. That revision adds the previous release record to `21c57d4e`. The playthrough uses the local client, book packs and relay. The owner retains publication and deployment.
 
-The owner requested all ten [live table improvements](../reports/OFFLINE_EVENING_2026-12-12.md) after the health pass. The same offline work order covers the DM desk, evenings, player notebooks, public display and recovery. Version 3 keeps the new role-specific records. Existing copies still open.
+The [work order](../work-orders/LIGHTHOUSE_PLAYTEST_2026-12-09.md) records the scope. The [verification report](../reports/LIGHTHOUSE_PLAYTEST_FIXES_2026-12-09.md) records both player roles, TV evidence, automated journeys and limits.
 
-The [health follow-up](../reports/OFFLINE_HEALTH_2026-12-12.md) adds DM-only encounter records and per-actor undo to the offline demo. Book backups use version 2 when they contain changed encounter health and version 1 otherwise. Player backups still use version 1. A zero total leaves the turn and its consequences to the DM.
+Published on the owner's request on 2026-12-09, from the branch, not from main; merged with main on 2026-12-11 (see the request above). The site serves `bbfb89e6` from the corrective branch, including the updated relay. All eleven scenarios passed on the public site in Chromium and iPad WebKit. The [live verification report](../reports/LIGHTHOUSE_LIVE_2026-12-09.md) includes the public file hashes, browser results and screenshots.
 
-## Earlier request — the DM's book, 2026-11-22
+## Request — the playtest's second part, 2026-12-09
+
+- Owner: «дальше по плану» (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`). The session read it
+  as section B of `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`, findings 12–28, each as the
+  report proposed; work order `work-orders/TABLE_PLAYTEST_FIXES_B_2026-12-09.md`; ADR 0112.
+- Status: four pull requests stacked from main 097db17a — 232 `claude/playtest-b-fight` (12, 19,
+  25), 233 `claude/playtest-b-evening` (13–17, 23), 234 `claude/playtest-b-screens` (18, 21, 24,
+  26), 235 `claude/playtest-b-shelf` (20, 22, 27, 28) — all green on CI and **merged 2026-12-09**
+  on the owner's «Да, сливай» (main 81e4a8c9), in order, each pointed at main before its merge.
+  The record, pull request 236, merged on «Да, сливай 236» (main 21c57d4e). Completion report
+  `reports/PLAYTEST_FIXES_B_2026-12-09.md` with what was checked, what CI found before the merge,
+  the session's own choices and what waits for the owner (the books' word «ведущий», the steps'
+  «на странице стола»).
+- Deployed 2026-12-09 on the owner's «Да» to «Выкладывать main на сайт?»: the client and all 55
+  books built from main 21c57d4e (`pnpm run table:library`), static release `21c57d4e` on the site
+  (the previous one, `f3b12c8e`, kept beside it); the relay was not touched (no change in
+  `apps/relay` since that release). Checked on the site in a clean Chromium and iPad WebKit with
+  `LTW_TABLE_BASE_URL` set to the site: the four `tests/table/playtest-b-*.spec.ts` journeys, 26
+  of 26 — the fight's damage to a phone over the site's own relay among them — and the five
+  journeys of findings 1–11, 26 of 26. Hosted CI on main 21c57d4e was still running at the
+  switch; its tree is the one pull request 235 passed, plus documents. Not checked: a real tablet,
+  phone or TV. A browser that opened the site before needs a second open for the new build.
+
+## Request — playtest fixes, 2026-12-09
+
+- Owner: «Проверь игровой опыт мастера и игрока как человек…», then «Чини 1–11»
+  (`reviews/OWNER_TABLE_PLAYTEST_2026-12-09.json`). The playtest's 28 findings are in
+  `reports/PLAYTEST_BROKEN_WHEEL_2026-12-09.md`; work order
+  `work-orders/TABLE_PLAYTEST_FIXES_2026-12-09.md`; ADR 0111.
+- Status: findings 1–11 fixed in four pull requests — 227 `claude/playtest-phone` (1, 3, 4), 228
+  `claude/playtest-fight` (2, 10), 229 `claude/playtest-scene` (5, 6, 9, 11), 230
+  `claude/playtest-frame` (8, 7) — all green on CI and **merged 2026-12-09** on the owner's «Да,
+  сливай» (main f3b12c8e). Completion report `reports/PLAYTEST_FIXES_2026-12-09.md`.
+- Deployed 2026-12-09 on the owner's «Да, выкатывай»: the client and all 55 books built from main
+  f3b12c8e (`pnpm run table:library`), static release `f3b12c8e` on the site (the previous one,
+  `4ea5747e`, kept beside it); the relay was not touched. Checked on the site in a clean Chromium
+  and iPad WebKit: the five `tests/table/playtest-*.spec.ts` journeys with `LTW_TABLE_BASE_URL` set
+  to the site, 26 of 26, the phone's damage and pause among them over the site's own relay; the
+  DM's book of «Сломанное колесо» opened from the shelf with every picture, and a hero's card of
+  that book at 0 hit points shows «Без сознания» and rises with 1. Not checked: a real tablet,
+  phone or TV. A browser that opened the site before needs a second open for the new build.
+- Findings 12–28: see the request above («дальше по плану»).
+
+## Request — a scene as a script, 2026-12-06
+
+- Owner: the DM's book does not say where to read a person's description, what they say, when a
+  talk starts; «не понимаешь как сценарно вести кампанию». Answers «Сценарий по шагам», «Сначала
+  образец» (`reviews/OWNER_SCENE_SCRIPT_2026-12-06.json`, ADR 0110).
+- Status: sample on `claude/book-scene-steps` from main: evening one of the lighthouse (opening and
+  three scenes) as numbered steps in the book. The owner then accepted the format and chose all
+  four additions (played marks, «по ситуации», «Спросили о другом», the step the table is on),
+  built on the same branch (PR 211). Every evening of the lighthouse on
+  `claude/book-steps-lighthouse`, stacked on it (report `reports/SCENE_SCRIPT_LIGHTHOUSE_2026-12-06.md`).
+  Next: the other books in batches, each its own pull request. Merging and deploying stay the owner's.
+
+## Request — comfort at the table, 2026-12-03
+
+- Owner: «да и подготовь следующие этапы для комфортной игры», then «1,2,3,4,5,6»
+  (`reviews/OWNER_TABLE_COMFORT_2026-12-03.json`): offline Stages 1730 a class reaches an open
+  phone, 1740 the table saved to the server at an evening's end, 1750 the phones' diaries
+  gathered, 1760 the fights counted for the table's heroes, 1770 the Druid's beast forms, 1780 the
+  one-evening book brought to the others' level. Items 7–10 are not authorized. Merging and
+  deploying stay the owner's.
+- Status: Stage 1730 done on `claude/offline-1730-class-told` from main (ADR 0107 §5, report
+  `reports/OFFLINE_1730_COMPLETION.md`); Stage 1740 on `claude/offline-1740-autosave`, stacked on
+  it (ADR 0109 §5, report `reports/OFFLINE_1740_COMPLETION.md`); Stage 1750 on
+  `claude/offline-1750-phone-diaries`, stacked on it (ADR 0106 §7, report
+  `reports/OFFLINE_1750_COMPLETION.md`); Stage 1760 on `claude/offline-1760-fights-recounted`,
+  stacked on it (ADR 0104 amended, report `reports/OFFLINE_1760_COMPLETION.md`); Stage 1770 on
+  `claude/offline-1770-beast-forms`, stacked on it (ADR 0108 §3, report
+  `reports/OFFLINE_1770_COMPLETION.md`); Stage 1780 on `claude/offline-1780-book-look`, stacked
+  on it (report `reports/OFFLINE_1780_COMPLETION.md`: `broken-wheel`'s own look and a critic's
+  reading). Merged on the owner's «Да, слить и выложить» (PRs 204–209, main `a786dfa3`, each with CI
+  green; 209's first runs were cancelled by GitHub and run again) and deployed the same evening:
+  the static release `/opt/ltw-table/releases/a786dfa3` with the library built again, and the
+  relay's source (`src.bak-20261203-comfort` kept); its compose file and tables folder unchanged.
+  Item 7 done after it on his «Да, делай 7»: every journey run against the live site in Chromium
+  and in WebKit as an iPad — 232 passed, 9 skipped, 9 failed, all nine expectations of the
+  journeys' own build (a shelf of one or two books where the site has 54; a phone «without the
+  book» where the site ships it), none a fault of the product. The tables the journeys put on the
+  server were removed after.
+
+## Request — campaign texts, stage A (local fixes) and stage B (six weakest books), 2026-12-03
+
+- Owner: «Local fixes, then 6 weakest» (`reviews/OWNER_CAMPAIGN_TEXT_STAGES_AB_2026-12-03.json`);
+  work order `work-orders/CAMPAIGN_TEXT_FIXES_AB_2026-12-03.md`.
+- Status: stage A (`claude/campaign-local-fixes`, #202) and stage B (`claude/campaign-weak-books`,
+  #203) merged on the owner's «Merge both»; not deployed. Report `reports/CAMPAIGN_TEXT_FIXES_AB_2026-12-03.md` with the six
+  books' scores before and after a fresh critique. The other 13 weak books and stages C and D wait
+  for the owner.
+
+## Request — five more stages before the merge, 2026-12-03
+
+- Owner: «продолжить этапы, потом сливаем и выкладываем», «3–7», «Новая короткая книга»
+  (`reviews/OWNER_TABLE_MORE_STAGES_2026-12-03.json`): offline Stages 1680 a class chosen at the
+  table, 1690 the spellcasters' comforts, 1700 journeys for the four casting classes, 1710 the
+  table kept by a code on the relay, 1720 a one-evening book; then the merge and the deployment.
+  Items 8 and 9 are not authorized.
+- Status: Stage 1680 done on `claude/offline-1680-class-at-table`, stacked on 1670's (ADR 0107,
+  report `reports/OFFLINE_1680_COMPLETION.md`); Stage 1690 on `claude/offline-1690-casters`,
+  stacked on it (ADR 0108, report `reports/OFFLINE_1690_COMPLETION.md`; the Druid's beast forms
+  left out); Stage 1700 on `claude/offline-1700-class-journeys`, stacked on it (report
+  `reports/OFFLINE_1700_COMPLETION.md`: journeys for the four casting classes); Stage 1710 on
+  `claude/offline-1710-table-by-code`, stacked on it (ADR 0109, report
+  `reports/OFFLINE_1710_COMPLETION.md`; the relay keeps tables' ciphertext); Stage 1720 on
+  `claude/offline-1720-one-evening`, stacked on it (report `reports/OFFLINE_1720_COMPLETION.md`:
+  `broken-wheel`, «Ночь в «Сломанном колесе»», the library's 54th book, for one evening). Merged on the owner's «Да» with PRs 191 and 192 below (PRs 191, 192, 195–198, 200; main
+  `40b3edda`, each with CI green) and deployed the same morning: the static release
+  `/opt/ltw-table/releases/40b3edda` with the library built again (54 books), and the relay's
+  `hub.ts`, `server.ts`, `main.ts`, `tables.ts` with its compose file (`RELAY_TABLES`, the folder
+  `/opt/ltw-relay/tables` owned by uid 1000; the old source kept as `src.bak-20261203-tables` and
+  `compose.yaml.bak-20261203`). Live: 54 books on the shelf, «Ночь в «Сломанном колесе»» opens as
+  the DM's book and a Bard's card, `#check` says all three screens will do, and 19 journeys of the
+  new stages passed against the site — a table put under a code and taken back on another device
+  among them (its test table removed from the server after).
+
+## Request — what a device tells of an evening, 2026-12-03
+
+- Owner: «предложи следущие этапы улучшений…» and, of the nine the session proposed, «Делай 1 и 2»
+  (`reviews/OWNER_TABLE_DIARY_CHECK_2026-12-03.json`): offline Stage 1660, the evening's diary,
+  and offline Stage 1670, a page that checks a device. Items 3–9 are not authorized. Merging and
+  deploying stay the owner's.
+- Status: Stage 1660 done on `claude/offline-1660-evening-log` from main (ADR 0106, report
+  `reports/OFFLINE_1660_COMPLETION.md`); Stage 1670 done on `claude/offline-1670-device-check`,
+  stacked on it (report `reports/OFFLINE_1670_COMPLETION.md`). Merged (PRs 191, 192) and deployed with release `40b3edda` — see the request above.
+
+## Request — campaign texts after the critique, stages 1–3, 2026-12-03
+
+- Owner: «начни с 1-3 подряд» (`reviews/OWNER_CAMPAIGN_TEXT_STAGES_2026-12-03.json`), answering the
+  session's six stages; work order `work-orders/CAMPAIGN_TEXT_FIXES_2026-12-03.md`.
+- Status: merged on «Merge all three» (main 475ec355), not deployed: stage 1 the rehearsed routes of all 53
+  books (#193, `claude/campaign-routes`, audit checks in `scripts/campaign-text/routes.py`), stage 2
+  early secrets in six books (#194, `claude/campaign-leaks`), stage 3 the critics' language findings
+  and the read-aloud direction check (`claude/campaign-language`). Report
+  `reports/CAMPAIGN_TEXT_FIXES_2026-12-03.md`. Stages 4–6 wait for the owner.
+
+## Request — critics over the campaigns' stories, 2026-11-30
+
+- Owner: «задача - запустить критиков для анализа сюжетов, сюжетный поворотов, описаний, диалогов,
+  развилок всех кампаний проекта», then «Fix the nine» (`reviews/OWNER_CAMPAIGN_CRITICS_2026-11-30.json`).
+  Analysis of all 55 books, then the nine critical findings fixed in the texts; the rest of the
+  report's plan is not authorized.
+- Status: merged on the owner's «Надо. Давай» and «Сливай и выкладывай» (PR 188, main `e31497ad`,
+  CI 4/4) and deployed 2026-12-03 on his answer «Весь main»: static release
+  `/opt/ltw-table/releases/e31497ad`. Another session had put main `60159ec4` and the relay's
+  current source on the VPS minutes earlier; this release differs from it in seven books'
+  `book.json` and `packs/index.json` only, so the relay was not touched. Live: 53 books on the
+  shelf, the repaired texts in the seven books, no console errors. Report
+  `reports/CAMPAIGN_STORY_CRITIQUE_2026-11-30.md` (scores, the library's repetitions, the plan, a
+  page per book under `reports/evidence/campaign-story-critique-2026-11-30/`). The nine findings
+  are fixed in eight books (basalt-bloom, dragon-retirement, copper-canyon, museum-midnight,
+  quiet-exchange, room-608, strike-fund, Ravenford); each repair was read again by an independent
+  reader. New tool `scripts/campaign-text/spread.py`: since the studio's builders left, it is how
+  a text changes in the source and in every copy the table reads.
+
+## Request — queue 3, the game inside the books, 2026-12-02
+
+- Owner: «приступаем к очереди 3» and four answers (`reviews/OWNER_TABLE_QUEUE_3_2026-12-02.json`):
+  new classes beyond the four; fights medium with a hard final; heroes start at level 3 and grow by
+  milestones; never a table of two — the least is three, two men and a woman. The one-evening
+  adventure is not authorized. Merging and deploying stay the owner's.
+- Order of work (the session's): 1630 who plays; 1631 the heroes' builds within the four classes;
+  1632–1639 one new class each (barbarian, monk, paladin, ranger, bard, druid, sorcerer, warlock);
+  1640 the fights; 1650 the levels.
+- Status: Stages 1600–1620 merged (main, PRs 172–174). Stage 1630 done on
+  `claude/offline-1630-hero-builds` (PR 175, ADR 0101, report
+  `reports/OFFLINE_1630_COMPLETION.md`). Stage 1631 done on `claude/offline-1631-builds`, stacked on
+  it (PR 176, ADR 0102, report `reports/OFFLINE_1631_COMPLETION.md`). The owner then answered:
+  the new classes go into all 53 books, all eight of them, and the levels and the fights come
+  first. Stage 1650 done on `claude/offline-1650-levels`, stacked on 1631's (ADR 0103, report
+  `reports/OFFLINE_1650_COMPLETION.md`, PR 177). A fault of Stage 1630 found on the way — a fight
+  seated the heroes the book wrote it with, not the ones at the table — is mended on
+  `claude/offline-1630-seats` (PR 178). Stage 1640 done on `claude/offline-1640-fights`, stacked on
+  1650's with the mend merged in (ADR 0104, report `reports/OFFLINE_1640_COMPLETION.md`, PR 179).
+  PRs 176, 177 and 178 merged on the owner's «да». The classes: Stage 1632, the Barbarian, done on
+  `claude/offline-1632-barbarian`, stacked on 1640's (ADR 0105, report
+  `reports/OFFLINE_1632_COMPLETION.md`, PR 180); Stage 1633, the Monk, done on
+  `claude/offline-1633-monk` (report `reports/OFFLINE_1633_COMPLETION.md`, PR 181); Stage 1634,
+  the Paladin, done on `claude/offline-1634-paladin`, stacked on it (report
+  `reports/OFFLINE_1634_COMPLETION.md`, PR 182); Stage 1635, the Ranger, done on
+  `claude/offline-1635-ranger`, stacked on it (report `reports/OFFLINE_1635_COMPLETION.md`, PR
+  183); Stage 1636, the Bard, done on `claude/offline-1636-bard`, stacked on it (report
+  `reports/OFFLINE_1636_COMPLETION.md`, PR 184); Stage 1637, the Druid, done on
+  `claude/offline-1637-druid`, stacked on it (report `reports/OFFLINE_1637_COMPLETION.md`, PR
+  185); Stage 1638, the Sorcerer, done on `claude/offline-1638-sorcerer`, stacked on it (report
+  `reports/OFFLINE_1638_COMPLETION.md`, PR 186); Stage 1639, the Warlock, done on
+  `claude/offline-1639-warlock`, stacked on it (report `reports/OFFLINE_1639_COMPLETION.md`, PR
+  187): all eight classes are written. PRs 182–187 merged bottom-up on the owner's «Да, слить»
+  (main `60159ec4`, each with CI green; PR 187 after its journeys' limit on GitHub was raised from
+  15 to 25 minutes — its first run stopped at the limit with none failed). Deployed on his «Да»
+  in the night to 2026-12-03: the static release `/opt/ltw-table/releases/60159ec4` with the library built
+  again, and the relay's `hub.ts` and `server.ts` (the old source kept beside it as
+  `src.bak-20261202-classes`). This deploy carries everything merged since release `8d9c90eb`:
+  queue 1 (Stages 1550–1590), queue 2 (1600–1620) and queue 3 (1630–1650 with the eight
+  classes). Checked on the live site: 53 books on the shelf, the cards of a Paladin, a Bard, a
+  Druid, a Sorcerer and a Warlock open from the library with no console error, and 23 journeys
+  passed against it — a player's roll reaching the TV through the new relay among them.
+
+## Request — older TVs and iOS 15, 2026-12-02
+
+- Owner: «следующий этап?» (`reviews/OWNER_TABLE_OLDER_SCREENS_2026-12-02.json`): offline Stage
+  1620, finding 16, the last of queue 2 — the card, the shelf and the TV open in Safari 15.4 and
+  Chromium 94; the DM's book is led on a current browser. Queue 3 and finding 17 are not
+  authorized. Merging and deploying stay the owner's.
+- Status: Stage 1620 done on `claude/offline-1620-older-screens`, stacked on
+  `claude/offline-1610-evening-for-players` (ADR 0100, report
+  `reports/OFFLINE_1620_COMPLETION.md`). Not run on a real old engine. Merged (PR 174) and
+  deployed with release `60159ec4`.
+
+## Request — the players' start and end of an evening, 2026-12-02
+
+- Owner: «Да, слить и дальше» to «Слить #172 и перейти к этапу 1610?»
+  (`reviews/OWNER_TABLE_PLAYERS_EVENING_2026-12-02.json`): offline Stage 1610, finding 15 — the
+  table is told «в прошлый раз», an evening's end and the story's end on the TV, and the journal
+  prints as a chronicle. Stage 1620, queue 3 and finding 17 are not authorized. Merging and
+  deploying stay the owner's.
+- Status: Stage 1610 done on `claude/offline-1610-evening-for-players`, stacked on
+  `claude/offline-1600-groups` (ADR 0099, report `reports/OFFLINE_1610_COMPLETION.md`). Merged
+  (PR 173) and deployed with release `60159ec4`.
+
+## Request — several groups for one book, 2026-12-02
+
+- Owner: «Да, слить и выложить» for queue 1, then «давай не выкладывай, а приступай к следующему
+  этапу» (`reviews/OWNER_TABLE_BETWEEN_EVENINGS_2026-12-02.json`): the merge stands, the
+  deployment is called off, and the next stage begins — offline 1600, several groups of players for
+  one book (finding 13), the first of queue 2. Stages 1610 and 1620, queue 3 and finding 17 are
+  not authorized. Merging and deploying stay the owner's.
+- Status: Stage 1600 done on `claude/offline-1600-groups` from main fb2fdd63 (ADR 0098, report
+  `reports/OFFLINE_1600_COMPLETION.md`). Merged (PR 172) and deployed with release `60159ec4`.
+
+## Request — at the table (queue 1), 2026-12-02
+
+- Owner: «Да, и предложи дальнейшие этапы», then «Да» to queue 1
+  (`reviews/OWNER_TABLE_AT_THE_TABLE_2026-12-02.json`): five stages, each its own pull request
+  stacked on the one before — offline 1550 a card says whose turn it is (finding 8), 1560 a
+  shorter card (9), 1570 the DM hands a player things and asks a phone for a roll (10), 1580 a rest
+  for all, damage to several, a hero's saving throw (11), 1590 handing the heroes out (12). Queues
+  2 and 3 and finding 17 are not authorized. Merging and deploying stay the owner's.
+- Status: Stages 1550–1590 done, each on its own branch stacked on the one before
+  (`claude/offline-1550-your-turn`, `claude/offline-1560-shorter-card`,
+  `claude/offline-1570-hand-to-a-player`, `claude/offline-1580-rest-area-saves`,
+  `claude/offline-1590-handing-heroes-out`); ADRs 0095–0097; reports
+  `reports/OFFLINE_1550_COMPLETION.md` … `reports/OFFLINE_1590_COMPLETION.md` (the last holds the
+  stack's validation and the layout audit). Merged 2026-12-02 on the owner's «Да, слить и
+  выложить» as PRs 167–171 (main fb2fdd63); the deployment was called off by his next word, so the
+  VPS stayed on release 8d9c90eb. Deployed with release `60159ec4` and the relay's `hub.ts` and
+  `server.ts` (the route `tell`, a status's `device`) — see queue 3 above.
+
+## Request — the second readiness pass, 2026-12-02
+
+- Owner: «Давай может еще хорошенько подумаем, чего нам не хватает для комфортной игры», then
+  «Делай 5, 6, 7, 14» (`reviews/OWNER_TABLE_SECOND_PASS_2026-12-02.json`, which lists all seventeen
+  findings): four stages, each its own pull request stacked on the one before — offline 1510 a
+  fight stands on its own scene, 1520 the book shows what its pack already says, 1530 reading
+  ahead is not playing, 1540 saving from the book, copies on the device and a word about an
+  update. The other findings are not authorized. Merging and deploying stay the owner's.
+- Status: Stages 1510–1540 merged on the owner's «Да, слить и выложить» as PRs 162–165 in order
+  (main `8d9c90eb`, each with CI green) and deployed the same day: the static release
+  `/opt/ltw-table/releases/8d9c90eb` with the library built again; the relay untouched. ADRs 0093
+  and 0094; reports `reports/OFFLINE_1510_COMPLETION.md` … `reports/OFFLINE_1540_COMPLETION.md`
+  (the last holds the stack's validation, the layout audit and the deploy). Left of the seventeen
+  findings, none authorized: 1–4, 8–13, 15–17.
+
+## Request — the rest of the weak places, 2026-12-02
+
+- Owner: «продолжаем работать над списком "Что мешает игре"»
+  (`reviews/OWNER_TABLE_WEAK_PLACES_2026-12-02.json`): the six weak places left by the readiness
+  check, each its own stage and pull request — offline 1450 the age on the shelf, 1460 mistakes in
+  a fight, 1470 spells for clerics and wizards, 1480 «Как играть» for newcomers, 1490 the hero's
+  name and the level from the DM, 1500 the TV on another device. New campaign content (a
+  one-evening adventure, a party of two) is put to the owner, not started. Merging and deploying
+  stay the owner's.
+- Status: Stages 1450–1500 merged on the owner's «Да, слить и выложить» as PRs 155–160 in order
+  (main `2a368d8f`, each with CI green) and deployed the same day: the static release
+  `/opt/ltw-table/releases/2a368d8f` and the relay's `hub.ts` and `server.ts` (routes `table`, `tv`,
+  `screen`). ADRs 0089–0092; reports `reports/OFFLINE_1450_COMPLETION.md` …
+  `reports/OFFLINE_1500_COMPLETION.md` (the last holds the stack's validation and the deploy). Left
+  of the list: the new campaign content put to the owner — a one-evening adventure for newcomers
+  and editions for a party of two.
+
+## Request — the evening holds, 2026-12-02
+
+- Owner: a check that the table is ready for comfortable offline play with family and friends, then
+  «Да, делай 1, 2, 3, 10» to the first four of ten weak places
+  (`reviews/OWNER_TABLE_EVENING_HOLDS_2026-12-02.json`): offline 1440 — a book that does not open
+  says why and is kept when the DM opens it, the DM keeps the hit points of a hero with no phone,
+  the table's book keeps a copy of each hero's state (ADR 0088), the fight's slip on a narrow screen.
+  One pull request. Merging and deploying (the client and the relay's `hub.ts`, `server.ts`) stay
+  the owner's. Not authorized: spells for casters, a newcomer's way in and short adventures, the
+  age rating on the shelf, undo in a fight, hero creation, a TV on another device.
+- Status: Stage 1440 merged on the owner's «Да, слить и выложить» as PR 153 (main `7cbcf9f9`, CI
+  green) and deployed the same day: the static release `/opt/ltw-table/releases/7cbcf9f9` and the
+  relay's `hub.ts` and `server.ts`. Work order `work-orders/OFFLINE_1440.md`, report
+  `reports/OFFLINE_1440_COMPLETION.md` (its last section is the deploy).
+
+## Request — three more stages for the table, 2026-12-02
+
+- Owner: «дальше что по плану?», «выполняй 1-3» (`reviews/OWNER_TABLE_THREE_MORE_2026-12-02.json`):
+  offline 1410 (the SRD subclass on the card, ADR 0085), 1420 (the path through the evenings, ADR
+  0086), 1430 (printing to paper, ADR 0087), each its own pull request. Merging and deploying stay
+  the owner's.
+- Status: Stage 1410 PR 149, Stage 1420 PR 150 (stacked on 149); Stage 1430 on
+  `claude/offline-1430-print` stacked on 1420, report `reports/OFFLINE_1430_COMPLETION.md`.
+
+## Request — four more stages for the table, 2026-12-01
+
+- Owner: «в планаз было еще что-то? для игрока или мастера», «Следующий этап» and his choice of all
+  four (`reviews/OWNER_TABLE_NEXT_STAGES_2026-12-01.json`): offline 1370 (search and notes, ADR
+  0081), 1380 (log, last time, pace), 1390 (night page, type, TV sound), 1400 (the DM's conditions
+  on the phone), each its own pull request. PR 143 merged (main 590336da) and deployed with the
+  relay before them.
+- Status: PRs 144–148 (with the fix PR 147) merged as main 6fb4d031 and deployed 2026-12-02 with the
+  relay's new routes; live-checked.
+
+## Request — belongings, conditions and the pause, 2026-12-01
+
+- Owner: «продолжаем», then «И то и другое» (`reviews/OWNER_TABLE_COMFORT_NEXT_2026-12-01.json`):
+  PR 142 merged (main 63ec95fc) and deployed; then Stage 1360. ADR 0080, work order
+  `work-orders/OFFLINE_1360.md`.
+- Status: Stage 1360 on `claude/offline-1360-table-comfort`, report
+  `reports/OFFLINE_1360_COMPLETION.md`. Merging and deploying (the client and the relay's new
+  route) stay the owner's.
+
+## Request — the hero's card at the table, 2026-12-01
+
+- Owner: «Что мы еще не учли для комфортной игры?», then «Делать сейчас» to the session's first
+  group (`reviews/OWNER_TABLE_COMFORT_2026-12-01.json`). ADR 0079, work order
+  `work-orders/OFFLINE_1350.md`.
+- Status: Stage 1350 on `claude/offline-1350-player-comfort`, report
+  `reports/OFFLINE_1350_COMPLETION.md`. Merging and deploying (the static client only) stay the
+  owner's.
+
+## Request — the fight at the table, 2026-12-01
+
+- Owner: «Проверь, текущая версия с книжным интерфейсом имеет проработанную боевку?», then
+  «Делать сейчас» and his answers in a question card («Книга подсказывает», «С телефонов игроков»,
+  all four additions) (`reviews/OWNER_TABLE_FIGHT_2026-12-01.json`). ADR 0078, work order
+  `work-orders/OFFLINE_1340.md`.
+- Status: Stage 1340 on `claude/offline-1340-fight`, report `reports/OFFLINE_1340_COMPLETION.md`.
+  Merging, deploying the client and the relay (it gains `POST …/status`) stay the owner's.
+
+## Current request — the offline table, 2026-11-29
+
+- Owner, in one working session: «Цель проекта меняется. Убираем все элементы, которые относятся
+  онлайн режиму. Оставляем только оффлайн возможность игры.» — the project becomes the DM's book
+  (the whole campaign; the interface is the book; its design the session's to propose), the TV as
+  the DM's second screen, dice for the DM and for everyone on the TV, and the player's card with
+  dice; «Сделай демо для мастера и игрока.» (`reviews/OWNER_OFFLINE_TABLE_2026-11-29.json`).
+  Program `docs/OFFLINE_TABLE_PLAN.md` (Stages 1200–1290), ADR 0076 (accepted 2026-11-29).
+- Authorized: Stages 1200–1260. Stage 1200 (the plan, the ADR, the demo) ended with the owner's
+  look; then «Приступай к интеграции в проект» and his answers to §11 (record `integration`): the
+  local client `apps/table` beside the online product, Stages 1210–1260 back to back, each its own
+  pull request, documents `work-orders/OFFLINE_<stage>.md` and `reports/OFFLINE_<stage>_COMPLETION.md`
+  (another program uses `STAGE_1200`/`STAGE_1210`). Removing the online product (1270) and later
+  stages wait for his word; merging, deployment and switching off the VPS stay his.
+- Status 2026-11-29: Stage 1200 done (`claude/brave-lovelace-m57zme`, the demo's corrections on
+  `claude/offline-table-astra-dice-all`, page https://claude.ai/artifact/Uw9UDiSFZbdgq87J8vb1Hg);
+  Stage 1210 (the frame: `packages/dice`, `packages/sound`, `apps/table`, book packs, offline) on
+  `claude/offline-1210-frame`, report `reports/OFFLINE_1210_COMPLETION.md`; Stage 1220 (every library
+  book a pack, all 2,985 spreads walked) on `claude/offline-1220-books`; Stage 1230 (LTW DM's
+  external screen shows the book's TV) on `claude/offline-1230-tv`; Stage 1240 (fair dice tested, limits,
+  the table's roll on the TV) on `claude/offline-1240-dice`; Stage 1250 (the fight; all 175 fights
+  walked) on `claude/offline-1250-fight`; Stage 1260 (the hero by QR code carrying the sheet; all 227
+  heroes opened) on `claude/offline-1260-player`. Stages 1210-1260 done.
+- Owner 2026-11-29: «Делай слияние. Удаляй онлайн части. Приступай к этапу 1280. И сделай
+  адаптивную веб-версию для всех экранов чтобы не зависеть от приложений, если что-то пойдет не
+  так.», and to the question about the studio's scripts: "Remove everything" (record `removal`).
+  PRs 115–121 merged (main `194ca2ae`). Authorized: Stage 1270 (remove the online product, the
+  studio's scripts with it; the 53 books stay as data and keep turning into packs), Stage 1280 (the
+  native apps as offline shells with the bundled client) and the responsive web version for every
+  screen (phone, tablet, laptop, TV) as the fallback without the apps; each its own pull request.
+  Deployment, hosting the web version and switching off the VPS stay the owner's.
+- Status: Stage 1270 on `claude/offline-1270-remove-online` (PR 122, `reports/OFFLINE_1270_COMPLETION.md`);
+  Stage 1280 on `claude/offline-1280-native` (PR 123, stacked, `reports/OFFLINE_1280_COMPLETION.md`);
+  the web version on every screen on `claude/offline-web-every-screen` (stacked,
+  `reports/OFFLINE_WEB_COMPLETION.md`). All three merged on the owner's «Yes, merge all» (main
+  `7ab7cf6c`). Stage 1290 («выполняй весь этап 1290») on `claude/offline-1290-closing`
+  (`reports/OFFLINE_1290_COMPLETION.md`, the program's report `reports/OFFLINE_TABLE_PROGRAM.md`):
+  painted controls for all 53 books, every book
+  walked, release builds, `docs/OFFLINE_RELEASE.md`, `docs/OFFLINE_EVENING_RU.md`. Open: the owner's
+  evening at a real table, uploads, hosting, the VPS.
+
+## Request — the whole interface as a book, 2026-11-23
+
+- Owner, in one working session: «Задача - сделать план для преобразования всего интерфейса проекта
+  в книгу. Чтобы все шло через книжный интерфейс.»; three choices in a question card («Заменять
+  сразу», «Сначала демо всех книг», «Полностью как рукопись»); then «Да, открываем. Для генераций
+  красивых книжных ассетов интерфейса обращаемся к Codex CLI.»
+  (`reviews/OWNER_BOOK_INTERFACE_2026-11-23.json`). Program `docs/BOOK_INTERFACE_PLAN.md` (Stages
+  1000–1140, ADR 0075), the acceptance map `docs/BOOK_INTERFACE_MAP.md`.
+- Authorized: Stages 1000–1140. The demo (Stage 1010) was accepted with «Принимаю, дальше»; the
+  stages follow one another, each on its own branch and pull request stacked on the one before.
+  Merging, deployment and the rehearsal on the owner's tablet before Stage 1030 is deployed stay
+  the owner's.
+- Status 2026-11-23: Stages 1000–1140 implemented, pull requests 78–81 and 84–94 stacked in order;
+  the closing report `reports/STAGE_1140_COMPLETION.md` holds the acceptance table, what each
+  stage left and the order to merge.
+- Merged 2026-11-24 on the owner's «делаем слияние» and «Yes, merge when green»: pull requests
+  78–94 in order (83, the campaign texts, among them), `main` at `644e35ed`; CI on that commit
+  green (Chromium, iPad, WebKit); locally typecheck, lint, format, context budget and 5,125 unit
+  tests pass.
+- Deployed to the VPS on 2026-11-24 on the owner's «Выкатывай», without the rehearsal on his
+  tablet (his choice): git bundle `850cfcd1..644e35ed`, tag `644e35ed0168` (previous
+  `850cfcd1b7d9`), protected dump `ltw-predeploy-20261124T063249Z.dump`, no new migration; every
+  service healthy, `readyz` 200, no errors in the server's log; the site's bundle holds the shelf
+  and the desk, and the product's book materials (`/book-materials/ltw/…`) are served. Looked at
+  signed in, in the owner's browser: a campaign opens as the DM's book with its bookmarks, and
+  "My campaigns" is the shelf of bound books. Pull request 95 (merged after 644e35ed) is not in
+  this deployment.
+
+## Request — the DM's book, 2026-11-22
 
 - Owner, in one working session: the brief of a book as the DM's screen; «Да, развиваем» to the
   demo; «мне для всех компаний книжный формат нужен … 55 кампаний» to a plan that began with one

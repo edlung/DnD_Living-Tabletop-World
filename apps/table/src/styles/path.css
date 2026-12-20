@@ -1,0 +1,128 @@
+/*
+ * The path through the evenings, offline Stage 1420 (ADR 0086): the hints on the contents page,
+ * «сыгран» beside each evening, the evening's own mark at its end and «стол нашёл» on a clue.
+ */
+.path-sum {
+  margin: 0 0 8px;
+  font: 0.86rem/1.4 var(--font-ui);
+  color: var(--ink-soft);
+}
+.path-sum b {
+  color: var(--ink);
+}
+.toc.path .path-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 8px;
+  border-bottom: 1px dotted var(--rule);
+}
+.toc.path .path-go {
+  grid-template-areas: 'num title page' 'meta meta meta' 'hint hint hint';
+  border-bottom: 0;
+  padding-left: 10px;
+}
+.toc.path .path-row.is-here .path-go {
+  box-shadow: inset 3px 0 var(--accent);
+}
+.toc.path .path-row.is-played:not(.is-here) .toc-title {
+  color: var(--ink-soft);
+}
+.path-hint {
+  grid-area: hint;
+  margin-top: 2px;
+  font: 600 0.8rem/1.3 var(--font-ui);
+  color: var(--ink-soft);
+}
+.path-row:is(.is-here, .is-next) .path-hint {
+  color: var(--accent-ink);
+}
+.toc.path .played-toggle,
+.found-toggle,
+.tag.is-found {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.toc.path .played-toggle {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+}
+.toc.path .played-toggle .icon {
+  width: 20px;
+  height: 20px;
+}
+.toc.path .played-toggle:hover {
+  border-color: var(--accent-ink);
+  color: var(--accent-ink);
+}
+.toc.path .played-toggle[aria-pressed='true'],
+.found-toggle[aria-pressed='true'] {
+  border-color: var(--accent-ink);
+  background: var(--accent-ink);
+  color: var(--paper-c, #fff);
+}
+.found-toggle {
+  min-height: 32px;
+  margin: 2px 0 6px;
+  padding: 4px 12px 4px 8px;
+  border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: 600 0.8rem/1.2 var(--font-ui);
+}
+.clue-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25em;
+}
+.clue-actions .found-toggle,
+.step-head .found-toggle {
+  margin: 0;
+}
+.own-outcome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+.own-outcome label {
+  display: grid;
+  gap: 0.25rem;
+}
+.own-outcome input {
+  font: inherit;
+  max-width: 100%;
+}
+.found-toggle .icon,
+.tag.is-found .icon {
+  width: 16px;
+  height: 16px;
+}
+.tag.is-found {
+  border-style: solid;
+  border-color: var(--accent-ink);
+  color: var(--accent-ink);
+}
+.played-mark[aria-pressed='true'] {
+  border-color: var(--accent-ink);
+  color: var(--accent-ink);
+}
+
+/* A phone: the evening's number above its title, so the title keeps the row's width. */
+@media (max-width: 480px) {
+  .toc.path .path-go {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: 'num page' 'title title' 'meta meta' 'hint hint';
+    row-gap: 2px;
+  }
+}

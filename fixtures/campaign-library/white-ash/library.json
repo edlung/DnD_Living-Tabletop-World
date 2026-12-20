@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "5c380f9b0fde56f6444b134e447f4c5e73c16145a8f6959ed7a65ff61dac78af"
+   "digest": "314dbf2f1291bf8bc038a4c4f819c988a310531074d4f46ce68d2d318e2d9e65"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "0f13afc0619e58c2678a7af965aa648c56353ea6430435f3e2036897197665ad"
+   "digest": "f1ce012ecb034d4b86308e75de620d8195ccff93e0a0093543c90bf1bb06949b"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "3241c7c5237a9f37abd77c3dc8f1980d0155e3b944cb32e2e8367fbe13107baf"
+   "digest": "0186d909463b652311c13a1821639472a7984658b7a1b4d693b521d43c57d4f2"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "c45b78c76ef8c6097f1ee2e1c4bc2b614416181f7aba99f37681dc150baa9e93"
+   "digest": "8b2b69602492555fc28dbc355e197ecb83cfc2b7c8412dac9c5ad8440ea1a446"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "89bc2ddc423642c680f89e51bfe554fc8cf46712c7da3dc63b6acad74b61f1fa"
+   "digest": "1d1144295bd2f8af463e3353f64ea0179a5f8c693706da8f151f201e50118c4b"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "d5ac58c6c6ac8e66c5e4b681956a15805a4531aa4c08a6276a890be83c9f7ecc"
+   "digest": "01792777e0993fed9f46883ac091d9ec4c3d5405f47a5d8a73d1dfccc9bd9645"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "6c1abf8f7a6b3c5ecabbea0e74457abc70e18adc6d8df33160eb115d789dc78d",
-  "illustrations": "campaigns/noir-2026/white-ash/assets/story-art/"
+  "sha256": "c72d0a25e5d074293b5a4b773f5fb1b97c51ea869aedcff579ac5681c7bc0c5c"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1281,6 +1280,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-82a068a527.webp",
+   "sha256": "045997a1cf17887c7ae4af0de69f4d6d8dcedbee8a0156e466fc196b8bb9b18d",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Заводской сторож, взрослый 35 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2"
+    ],
+    "4-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3"
+    ],
+    "5-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3"
+    ],
+    "6-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4"
+    ],
+    "7-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4",
+     "threshold-keepers-foe-5"
+    ],
+    "8-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4",
+     "threshold-keepers-foe-5",
+     "threshold-keepers-foe-6"
+    ]
+   },
+   "file": "foe-82a068a527.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-82a068a527.webp",
+   "sha256": "045997a1cf17887c7ae4af0de69f4d6d8dcedbee8a0156e466fc196b8bb9b18d",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Заводской сторож, взрослый 35 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2"
+    ],
+    "4-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3"
+    ],
+    "5-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3"
+    ],
+    "6-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4"
+    ],
+    "7-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4",
+     "threshold-keepers-foe-5"
+    ],
+    "8-players": [
+     "threshold-keepers-foe-1",
+     "threshold-keepers-foe-2",
+     "threshold-keepers-foe-3",
+     "threshold-keepers-foe-4",
+     "threshold-keepers-foe-5",
+     "threshold-keepers-foe-6"
+    ]
+   },
+   "file": "foe-82a068a527--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-82a068a527.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-a640efcdab.webp",
+   "sha256": "c589788d88a1f0970352a155c4696b1cc682a4940b512fcee7fe9cbd7438e272",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Заводской сопровождающий, взрослый 39 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2"
+    ],
+    "4-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3"
+    ],
+    "5-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3"
+    ],
+    "6-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4"
+    ],
+    "7-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4",
+     "custody-pressure-foe-5"
+    ],
+    "8-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4",
+     "custody-pressure-foe-5",
+     "custody-pressure-foe-6"
+    ]
+   },
+   "file": "foe-a640efcdab.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-a640efcdab.webp",
+   "sha256": "c589788d88a1f0970352a155c4696b1cc682a4940b512fcee7fe9cbd7438e272",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Заводской сопровождающий, взрослый 39 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2"
+    ],
+    "4-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3"
+    ],
+    "5-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3"
+    ],
+    "6-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4"
+    ],
+    "7-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4",
+     "custody-pressure-foe-5"
+    ],
+    "8-players": [
+     "custody-pressure-foe-1",
+     "custody-pressure-foe-2",
+     "custody-pressure-foe-3",
+     "custody-pressure-foe-4",
+     "custody-pressure-foe-5",
+     "custody-pressure-foe-6"
+    ]
+   },
+   "file": "foe-a640efcdab--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-a640efcdab.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-8867e38e45.webp",
+   "sha256": "4f2842c5e2b198721ce59feefd5a5570e4d5b0f1cfc3b0c37c6574693b4cd9ed",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий, взрослый 42 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2"
+    ],
+    "4-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3"
+    ],
+    "5-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3"
+    ],
+    "6-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4"
+    ],
+    "7-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4",
+     "gallery-pressure-foe-5"
+    ],
+    "8-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4",
+     "gallery-pressure-foe-5",
+     "gallery-pressure-foe-6"
+    ]
+   },
+   "file": "foe-8867e38e45.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-8867e38e45.webp",
+   "sha256": "4f2842c5e2b198721ce59feefd5a5570e4d5b0f1cfc3b0c37c6574693b4cd9ed",
+   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий, взрослый 42 лет",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2"
+    ],
+    "4-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3"
+    ],
+    "5-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3"
+    ],
+    "6-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4"
+    ],
+    "7-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4",
+     "gallery-pressure-foe-5"
+    ],
+    "8-players": [
+     "gallery-pressure-foe-1",
+     "gallery-pressure-foe-2",
+     "gallery-pressure-foe-3",
+     "gallery-pressure-foe-4",
+     "gallery-pressure-foe-5",
+     "gallery-pressure-foe-6"
+    ]
+   },
+   "file": "foe-8867e38e45--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-8867e38e45.webp"
+  },
+  {
    "source": "campaigns/noir-2026/white-ash/assets/table/npcs-nelli-vekshina.webp",
    "sha256": "0d7f209a6895ac98334562f9b852feec6d500b10fc49c4e21b01837539a88401",
    "originalSha256": "9a1eebdc65258b7d35a938ad322672e4701d8d8c3decc8cbd7e90d0ab83a1569",
@@ -1805,960 +2104,6 @@
     ],
     "8-players": [
      "commission-hall"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-82a068a527.webp",
-   "sha256": "045997a1cf17887c7ae4af0de69f4d6d8dcedbee8a0156e466fc196b8bb9b18d",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "4-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-82a068a527.webp",
-   "sha256": "045997a1cf17887c7ae4af0de69f4d6d8dcedbee8a0156e466fc196b8bb9b18d",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "4-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-1"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "e9f80f71c166ea92310e337e663f6ae859e1ce691f423817193e6b129e8fdf39",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 1. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "4-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "e9f80f71c166ea92310e337e663f6ae859e1ce691f423817193e6b129e8fdf39",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 1. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "4-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-2"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "7cf399e20d12ef83e519875fe0919ee34c0d491eea04e2342be6d6af325724ed",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 2. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "7cf399e20d12ef83e519875fe0919ee34c0d491eea04e2342be6d6af325724ed",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 2. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "5-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "6-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-3"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "ea587078bcb7540014f23f21d13fe1cfdb160bb1c0a39a0dfa32c0b1767c520a",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 3. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "threshold-keepers-foe-4"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-4"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "ea587078bcb7540014f23f21d13fe1cfdb160bb1c0a39a0dfa32c0b1767c520a",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 3. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "threshold-keepers-foe-4"
-    ],
-    "7-players": [
-     "threshold-keepers-foe-4"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "db8e7abbb56d9bb1b4227954efb5e12cbe64aa6704a7490932032bf34a2a2d7d",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 9. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "threshold-keepers-foe-5"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "db8e7abbb56d9bb1b4227954efb5e12cbe64aa6704a7490932032bf34a2a2d7d",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 9. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "threshold-keepers-foe-5"
-    ],
-    "8-players": [
-     "threshold-keepers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "49796c5cac4d232f2f6375eb5bd5b3919a96e4f556ba1480e424dd44a316aaca",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 6. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "threshold-keepers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "49796c5cac4d232f2f6375eb5bd5b3919a96e4f556ba1480e424dd44a316aaca",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 6. Заводской сторож, взрослый 35 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "threshold-keepers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-a640efcdab.webp",
-   "sha256": "c589788d88a1f0970352a155c4696b1cc682a4940b512fcee7fe9cbd7438e272",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "custody-pressure-foe-1"
-    ],
-    "4-players": [
-     "custody-pressure-foe-1"
-    ],
-    "5-players": [
-     "custody-pressure-foe-1"
-    ],
-    "6-players": [
-     "custody-pressure-foe-1"
-    ],
-    "7-players": [
-     "custody-pressure-foe-1"
-    ],
-    "8-players": [
-     "custody-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-a640efcdab.webp",
-   "sha256": "c589788d88a1f0970352a155c4696b1cc682a4940b512fcee7fe9cbd7438e272",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "custody-pressure-foe-1"
-    ],
-    "4-players": [
-     "custody-pressure-foe-1"
-    ],
-    "5-players": [
-     "custody-pressure-foe-1"
-    ],
-    "6-players": [
-     "custody-pressure-foe-1"
-    ],
-    "7-players": [
-     "custody-pressure-foe-1"
-    ],
-    "8-players": [
-     "custody-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "e9d41c7ed1a965f3cbb5962f3c942e103dc54f6e344e687a820659495eaeceb4",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 6. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "custody-pressure-foe-2"
-    ],
-    "4-players": [
-     "custody-pressure-foe-2"
-    ],
-    "5-players": [
-     "custody-pressure-foe-2"
-    ],
-    "6-players": [
-     "custody-pressure-foe-2"
-    ],
-    "7-players": [
-     "custody-pressure-foe-2"
-    ],
-    "8-players": [
-     "custody-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "e9d41c7ed1a965f3cbb5962f3c942e103dc54f6e344e687a820659495eaeceb4",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 6. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "custody-pressure-foe-2"
-    ],
-    "4-players": [
-     "custody-pressure-foe-2"
-    ],
-    "5-players": [
-     "custody-pressure-foe-2"
-    ],
-    "6-players": [
-     "custody-pressure-foe-2"
-    ],
-    "7-players": [
-     "custody-pressure-foe-2"
-    ],
-    "8-players": [
-     "custody-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "b5aa568e961d0f3fd2c873d068c5242952b97c57f38ff68f3249e556358b6aa4",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 7. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "custody-pressure-foe-3"
-    ],
-    "5-players": [
-     "custody-pressure-foe-3"
-    ],
-    "6-players": [
-     "custody-pressure-foe-3"
-    ],
-    "7-players": [
-     "custody-pressure-foe-3"
-    ],
-    "8-players": [
-     "custody-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "b5aa568e961d0f3fd2c873d068c5242952b97c57f38ff68f3249e556358b6aa4",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 7. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "custody-pressure-foe-3"
-    ],
-    "5-players": [
-     "custody-pressure-foe-3"
-    ],
-    "6-players": [
-     "custody-pressure-foe-3"
-    ],
-    "7-players": [
-     "custody-pressure-foe-3"
-    ],
-    "8-players": [
-     "custody-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "86258c1e52d7f1285f15c2d0590955ade75209396ecd09af65f77c607a7c7d8b",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 8. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "custody-pressure-foe-4"
-    ],
-    "7-players": [
-     "custody-pressure-foe-4"
-    ],
-    "8-players": [
-     "custody-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "86258c1e52d7f1285f15c2d0590955ade75209396ecd09af65f77c607a7c7d8b",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 8. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "custody-pressure-foe-4"
-    ],
-    "7-players": [
-     "custody-pressure-foe-4"
-    ],
-    "8-players": [
-     "custody-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "387e1900b50ef5c57330a7e4a904ca61b7f5833586dfe90051b1aa3c116648bc",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 9. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "custody-pressure-foe-5"
-    ],
-    "8-players": [
-     "custody-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "387e1900b50ef5c57330a7e4a904ca61b7f5833586dfe90051b1aa3c116648bc",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 9. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "custody-pressure-foe-5"
-    ],
-    "8-players": [
-     "custody-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "50dddaddc41238a1a92717a5ebf325752cbc2593c1dcb0472a4bfcd8bb0c3afa",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 10. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "custody-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "50dddaddc41238a1a92717a5ebf325752cbc2593c1dcb0472a4bfcd8bb0c3afa",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 10. Заводской сопровождающий, взрослый 39 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "custody-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-8867e38e45.webp",
-   "sha256": "4f2842c5e2b198721ce59feefd5a5570e4d5b0f1cfc3b0c37c6574693b4cd9ed",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "4-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/table/foes-foe-8867e38e45.webp",
-   "sha256": "4f2842c5e2b198721ce59feefd5a5570e4d5b0f1cfc3b0c37c6574693b4cd9ed",
-   "originalSha256": "af1a0001117258da12d2c436d890a3df7ddf9ce7067e71c2547a1d0e9c1088e4",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "4-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-1"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "360a1116d0db2346b8698907f915370e6c5223245f985af4fd500a8c9f891dd3",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 11. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "4-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "360a1116d0db2346b8698907f915370e6c5223245f985af4fd500a8c9f891dd3",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 11. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "4-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-2"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "1f93c01714563bc9fb584cd934067af72d38486858820b8a795b88bdc057bb97",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 12. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "1f93c01714563bc9fb584cd934067af72d38486858820b8a795b88bdc057bb97",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 12. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "5-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "6-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-3"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "c68b29d8f44e760a2dcc26bc3c142813259d3a5519e089d938d0eeeb63bc6240",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 13. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "gallery-pressure-foe-4"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-4"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "c68b29d8f44e760a2dcc26bc3c142813259d3a5519e089d938d0eeeb63bc6240",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 13. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "gallery-pressure-foe-4"
-    ],
-    "7-players": [
-     "gallery-pressure-foe-4"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "1b4074eb33267715a022cd891dc80629a3ea1f675651645b88bbec63c3a5d1c0",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 14. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "gallery-pressure-foe-5"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "1b4074eb33267715a022cd891dc80629a3ea1f675651645b88bbec63c3a5d1c0",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 14. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "gallery-pressure-foe-5"
-    ],
-    "8-players": [
-     "gallery-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "ee32f5c67b2aa4df8fc91b20d159442ad08048d5a8b55598f2961adb0b2a6f4e",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 15. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "gallery-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/white-ash/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "ee32f5c67b2aa4df8fc91b20d159442ad08048d5a8b55598f2961adb0b2a6f4e",
-   "originalSha256": "8f4adfb60c76b2e25ffd17da1720d9525ae120b38a7e3f8b68970d0e6e3289e4",
-   "generated": "2026-12-12",
-   "prompt": "Sheet white-ash, cell 15. Наёмный сопровождающий, взрослый 42 лет",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "gallery-pressure-foe-6"
     ]
    }
   },

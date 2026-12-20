@@ -1,0 +1,96 @@
+/* Offline Stage 1610: the table's own evenings told on the TV, from the journal and on paper. */
+.tv-told .tv-shade.deep {
+  background: radial-gradient(ellipse at center, rgb(0 0 0 / 66%), rgb(0 0 0 / 88%));
+}
+.tv-told-block {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1.8cqh;
+  padding: 4cqh 9cqw;
+  text-align: center;
+  animation: title-in 1.6s ease-out both;
+}
+.tv-told-block h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: max(12px, 7.4cqh);
+  font-weight: 700;
+  line-height: 1.02;
+  color: #fff3dc;
+  text-shadow: 0 0.6cqh 3cqh rgb(0 0 0 / 85%);
+  text-wrap: balance;
+}
+.tv-told-block ul {
+  display: grid;
+  gap: 1.6cqh;
+  max-width: 76cqw;
+  margin: 1cqh 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-body);
+  font-size: max(9px, 4.1cqh);
+  line-height: 1.22;
+  color: #f4e8d2;
+  text-shadow: 0 0.3cqh 1.6cqh rgb(0 0 0 / 90%);
+  text-wrap: balance;
+}
+.tv-told-block li b {
+  display: block;
+  margin-bottom: 0.3cqh;
+  font-family: var(--font-ui);
+  font-size: 0.56em;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-bright);
+}
+
+/* In the journal's slip. */
+.last-time-acts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.last-time-acts .cast,
+.journal-now .cast {
+  min-height: 44px;
+}
+.told-hint {
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+/* On paper: larger than the DM's memo — the sheet is read by the whole table. */
+.chronicle-evening {
+  break-inside: avoid;
+  margin-top: 12pt;
+}
+.chronicle-evening h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 12pt;
+  margin: 0;
+  font-size: 12pt;
+}
+.chronicle-evening h3 small {
+  font-size: 10pt;
+  font-weight: 400;
+}
+.chronicle-where {
+  margin: 4pt 0;
+  font-size: 11pt;
+  font-style: italic;
+}
+.chronicle-evening ul {
+  display: grid;
+  gap: 3pt;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 11pt;
+  line-height: 1.35;
+}

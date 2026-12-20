@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Stages 1410–1430 and the print fix were merged (main fd3ed9db) and deployed. The owner asked for a check that the project is ready for comfortable offline play with family and friends, with what is missing, the weak places and solutions. The session ran the full validation (green), walked the table live and without a network, audited the client's rules and the 53 books, and listed ten weak places: 1) a book that was not kept hangs on «Открываем книгу…» without a network (reproduced); 2) phones reach the book only over the internet and the DM cannot keep a hero's hit points by hand; 3) a hero's state lives only on the player's phone, which Safari clears after seven days; 4) casters have three spells in the whole library; 5) no way in for newcomers, no short adventure, no party of two; 6) the age rating is not on the shelf; 7) no undo in a fight; 8) only ready heroes of four classes; 9) the TV is only a second window of the same browser; 10) on a narrow screen a figure's slip opens out of view. It advised 1, 2 (hit points by hand), 3 and 10 first.",
+  "words": [
+    "Проверь чтобы проект был готов на 100% для комфортной игры оффлайн в кругу семьи и друзей. Сделай анализ чего не хватает. Выяви слабые места и предложи решения.",
+    "Да, делай 1, 2, 3, 10"
+  ],
+  "decision": "One stage, one pull request: offline 1440 — a book that does not open says why and the shelf marks it, a book the DM opens with a network is kept; the DM keeps the hit points of a hero with no phone; the table's book keeps a copy of each hero's state from the phone and gives it back (ADR 0088, the relay's two new routes); on a narrow screen the fight's slip comes into view. Items 4–9 are not authorized. Merging and deploying stay the owner's."
+}

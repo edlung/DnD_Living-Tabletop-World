@@ -1065,6 +1065,111 @@
         "cover.png",
         "copper-till.png"
       ]
+    },
+    {
+      "id": "rubezh-step-foe-2",
+      "title": "Ловец Сачок 2",
+      "file": "rubezh-step-foe-2.png",
+      "runtimeFile": "runtime/rubezh-step-foe-2.webp",
+      "sha256": "a595e088849268b5f758ec82986092f8cb3bb83cb9b2e673c013a4efa11c824d",
+      "runtimeSha256": "a659359bd904d1ab5ce78fe6eea1b2ceabc6cbea9bdcdaee4ef2c78798576103",
+      "width": 809,
+      "height": 809,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/clockwork-carnival/out/rubezh-step-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "rubezh-step-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as rubezh-step-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ловец Сачок 2: Крепкий ловец в стёганой куртке с сотней карманов, сачок на длинной ручке, на поясе бирки «экземпляр №…». Работает молча и вежливо: встаёт рядом с носильщиком и ждёт, когда ступня встанет за Рубежом. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated comic-fantasy caper for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, lively theatrical staging like a stage play caught mid-scene, warm festive lantern light; palette of polished copper and brass, lacquer goose red, carnival teal and mint, cream masks and ivory ribbons, with deep plum-brown shadows. Recurring details: gears and cogs, festive half-masks. Show a red clockwork goose only when the prompt asks for it. Mischief, wit and warm humanity; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "shin-nets-foe-2",
+      "title": "Ловец Сачок 2",
+      "file": "shin-nets-foe-2.png",
+      "runtimeFile": "runtime/shin-nets-foe-2.webp",
+      "sha256": "d1082be484f5b0fa31619064ca17b4a72c7679135eb443731d114001ad2e858f",
+      "runtimeSha256": "d17184c104c09b9d9f92434d7d14069255ccd51082c372b479c89f13e7cf6a68",
+      "width": 872,
+      "height": 872,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/clockwork-carnival/out/shin-nets-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "shin-nets-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as shin-nets-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ловец Сачок 2: Крепкий ловец в стёганой куртке с сотней карманов. Длинный сачок, на поясе латунные бирки «экземпляр №…». Говорит тихо и любезно: «Не дёргайтесь, вы же не бабочка». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated comic-fantasy caper for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, lively theatrical staging like a stage play caught mid-scene, warm festive lantern light; palette of polished copper and brass, lacquer goose red, carnival teal and mint, cream masks and ivory ribbons, with deep plum-brown shadows. Recurring details: gears and cogs, festive half-masks. Show a red clockwork goose only when the prompt asks for it. Mischief, wit and warm humanity; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "shin-nets-foe-3",
+      "title": "Ловец Сачок 3",
+      "file": "shin-nets-foe-3.png",
+      "runtimeFile": "runtime/shin-nets-foe-3.webp",
+      "sha256": "e1e96a475b4b1dfa76d62faf1f8ab2069c41875c537232492bab8d2bf9c75a97",
+      "runtimeSha256": "c0f2cb0bab1e2e1d22982fc7a0c2174f5a976e6e710c447ad884b5084db92ad1",
+      "width": 883,
+      "height": 883,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/clockwork-carnival/out/shin-nets-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "shin-nets-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as shin-nets-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ловец Сачок 3: Крепкий ловец в стёганой куртке с сотней карманов. Длинный сачок, на поясе латунные бирки «экземпляр №…». Говорит тихо и любезно: «Не дёргайтесь, вы же не бабочка». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated comic-fantasy caper for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, lively theatrical staging like a stage play caught mid-scene, warm festive lantern light; palette of polished copper and brass, lacquer goose red, carnival teal and mint, cream masks and ivory ribbons, with deep plum-brown shadows. Recurring details: gears and cogs, festive half-masks. Show a red clockwork goose only when the prompt asks for it. Mischief, wit and warm humanity; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "shin-nets-foe-4",
+      "title": "Ловец Сачок 4",
+      "file": "shin-nets-foe-4.png",
+      "runtimeFile": "runtime/shin-nets-foe-4.webp",
+      "sha256": "5c809b508b48501e14e270dd2d91885f3359fdc18d7313823fbe83f9e602eca5",
+      "runtimeSha256": "a6b2d7bef992d08bc9c4b6b26e9c2fb8adcd18d14c66b5ac18b53b3adcb83ab2",
+      "width": 907,
+      "height": 907,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/clockwork-carnival/out/shin-nets-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "shin-nets-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as shin-nets-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ловец Сачок 4: Крепкий ловец в стёганой куртке с сотней карманов. Длинный сачок, на поясе латунные бирки «экземпляр №…». Говорит тихо и любезно: «Не дёргайтесь, вы же не бабочка». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated comic-fantasy caper for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, lively theatrical staging like a stage play caught mid-scene, warm festive lantern light; palette of polished copper and brass, lacquer goose red, carnival teal and mint, cream masks and ivory ribbons, with deep plum-brown shadows. Recurring details: gears and cogs, festive half-masks. Show a red clockwork goose only when the prompt asks for it. Mischief, wit and warm humanity; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "wound-ushers-foe-2",
+      "title": "Латный распорядитель 2",
+      "file": "wound-ushers-foe-2.png",
+      "runtimeFile": "runtime/wound-ushers-foe-2.webp",
+      "sha256": "f07413a5208ee91acbe417c163fb31d02d7e26e39012ea909b183fe4c2730947",
+      "runtimeSha256": "60a36d3575630d2ce468c7e29861bdae76810bc96cb1f51d768c7b773e134e72",
+      "width": 889,
+      "height": 889,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/clockwork-carnival/out/wound-ushers-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "wound-ushers-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as wound-ushers-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Латный распорядитель 2: Пустые парадные доспехи в ливрее с галунами. На груди латунная шестерёнка с гусиным профилем, забрало вежливо приоткрыто. Перед каждым ударом кланяются и говорят пустым голосом: «Позвольте проводить». If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated comic-fantasy caper for ages 12 and up, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, lively theatrical staging like a stage play caught mid-scene, warm festive lantern light; palette of polished copper and brass, lacquer goose red, carnival teal and mint, cream masks and ivory ribbons, with deep plum-brown shadows. Recurring details: gears and cogs, festive half-masks. Show a red clockwork goose only when the prompt asks for it. Mischief, wit and warm humanity; no horror, no gore, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

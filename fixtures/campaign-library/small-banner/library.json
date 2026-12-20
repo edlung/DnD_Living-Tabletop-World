@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "26a08dab11805bd744c507edc168b423e1a8ad03bc488131f9212b153501ae5e"
+   "digest": "6073cbf20525d2b5f63f8cfa600197a4dbff5d94c3014403eadc5eaf8f1783a8"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "a1070e90e43b2b2edf61940fbcafce8fa21e85aed964b6f76aec77f3802c0e10"
+   "digest": "8253b7b6eead4dd1eb08c6af10ea0e988b20b0a8401924cb06dbf8b9c07524db"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "f55dae30f72d4c86bb3ecf4ed4081722ffafbbb22a1e3b0997d508774acef6c8"
+   "digest": "476e809be126b6ba2f2f81d178b44ad6eadab568a7b221b919d38639cfd18adf"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "0fbed72a80359b637f768a745dd018ecdc5d0129dce79b6c7f94bf25f9a72f3f"
+   "digest": "11a8fed5cae5e355ac151b7d1cfc5aed49667359a1df92b3bbd4c9db0010b73f"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "976d0aae2885e191f4b5039c192793ce8a87be63993a98228419adf06f6d5f8f"
+   "digest": "300514debf15a2b19c9eb280b4d387f3a1fdde43410fe1576be26a66ba8b9900"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "0e8d1d224fc4865c50522daebc59d7787d1ad67c817b190e985a11ce574e7192"
+   "digest": "e8bfc1691a4ceaa84324b451ffd3474c39baf6eb953389d79201967354a6f635"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "04f0ff270aaa2b4538b9eff779c73633612d67077bcd3dc2826cf64ea65e8f12",
-  "illustrations": "campaigns/fantasy-2026/small-banner/assets/story-art/"
+  "sha256": "fbf3a44a74b0aafd94371cf66e735808c8d5d011cbec8599475a86886f2d6a24"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1182,6 +1181,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-1db18a0b74.webp",
+   "sha256": "fc4959202a7ecf49210ccb3a9070e8ced4338864ef0f879ff1bfa88224e5b611",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ленточный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2"
+    ],
+    "4-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3"
+    ],
+    "5-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3"
+    ],
+    "6-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4"
+    ],
+    "7-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4",
+     "ribbon-holders-foe-5"
+    ],
+    "8-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4",
+     "ribbon-holders-foe-5",
+     "ribbon-holders-foe-6"
+    ]
+   },
+   "file": "foe-1db18a0b74.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-1db18a0b74.webp",
+   "sha256": "fc4959202a7ecf49210ccb3a9070e8ced4338864ef0f879ff1bfa88224e5b611",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Ленточный сторож",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2"
+    ],
+    "4-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3"
+    ],
+    "5-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3"
+    ],
+    "6-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4"
+    ],
+    "7-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4",
+     "ribbon-holders-foe-5"
+    ],
+    "8-players": [
+     "ribbon-holders-foe-1",
+     "ribbon-holders-foe-2",
+     "ribbon-holders-foe-3",
+     "ribbon-holders-foe-4",
+     "ribbon-holders-foe-5",
+     "ribbon-holders-foe-6"
+    ]
+   },
+   "file": "foe-1db18a0b74--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-1db18a0b74.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-ffb6c053fc.webp",
+   "sha256": "7597bdd56bf4ad377a4c3e7262517c48dbdca50a190b9430e990c71a0f8bbf58",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Тележечный спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2"
+    ],
+    "4-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3"
+    ],
+    "5-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3"
+    ],
+    "6-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4"
+    ],
+    "7-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4",
+     "lid-dispute-foe-5"
+    ],
+    "8-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4",
+     "lid-dispute-foe-5",
+     "lid-dispute-foe-6"
+    ]
+   },
+   "file": "foe-ffb6c053fc.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-ffb6c053fc.webp",
+   "sha256": "7597bdd56bf4ad377a4c3e7262517c48dbdca50a190b9430e990c71a0f8bbf58",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Тележечный спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2"
+    ],
+    "4-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3"
+    ],
+    "5-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3"
+    ],
+    "6-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4"
+    ],
+    "7-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4",
+     "lid-dispute-foe-5"
+    ],
+    "8-players": [
+     "lid-dispute-foe-1",
+     "lid-dispute-foe-2",
+     "lid-dispute-foe-3",
+     "lid-dispute-foe-4",
+     "lid-dispute-foe-5",
+     "lid-dispute-foe-6"
+    ]
+   },
+   "file": "foe-ffb6c053fc--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-ffb6c053fc.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-69fb7800f2.webp",
+   "sha256": "ce95e2f185d700455fcb369250c0aa08fa8f4855c9b27ce5589a1133f46c584a",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щипач",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2"
+    ],
+    "4-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3"
+    ],
+    "5-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3"
+    ],
+    "6-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4"
+    ],
+    "7-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4",
+     "paper-crabs-foe-5"
+    ],
+    "8-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4",
+     "paper-crabs-foe-5",
+     "paper-crabs-foe-6"
+    ]
+   },
+   "file": "foe-69fb7800f2.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-69fb7800f2.webp",
+   "sha256": "ce95e2f185d700455fcb369250c0aa08fa8f4855c9b27ce5589a1133f46c584a",
+   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щипач",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2"
+    ],
+    "4-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3"
+    ],
+    "5-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3"
+    ],
+    "6-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4"
+    ],
+    "7-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4",
+     "paper-crabs-foe-5"
+    ],
+    "8-players": [
+     "paper-crabs-foe-1",
+     "paper-crabs-foe-2",
+     "paper-crabs-foe-3",
+     "paper-crabs-foe-4",
+     "paper-crabs-foe-5",
+     "paper-crabs-foe-6"
+    ]
+   },
+   "file": "foe-69fb7800f2--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-69fb7800f2.webp"
+  },
+  {
    "source": "campaigns/fantasy-2026/small-banner/assets/table/npcs-arda-spool.webp",
    "sha256": "4b6e383d5fdd34337ef3d716a0d0eebcf8b2a2f911b651b230cad88d9c86f3a5",
    "originalSha256": "e35f08d1434c554effd3b3b538e73ef8ec1339d6355a14b848e4f052f803d8cc",
@@ -1640,960 +1939,6 @@
     ],
     "8-players": [
      "packing-table"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-1db18a0b74.webp",
-   "sha256": "fc4959202a7ecf49210ccb3a9070e8ced4338864ef0f879ff1bfa88224e5b611",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ленточный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "4-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-1db18a0b74.webp",
-   "sha256": "fc4959202a7ecf49210ccb3a9070e8ced4338864ef0f879ff1bfa88224e5b611",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Ленточный сторож",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "4-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-1"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "d0fc5ed245adf7d18696d90806413e32d686b92d0aa034830fe935cea772c3a7",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 1. Ленточный сторож",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "4-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "d0fc5ed245adf7d18696d90806413e32d686b92d0aa034830fe935cea772c3a7",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 1. Ленточный сторож",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "4-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-2"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "54201738dad39a6a389481022b5e93801f7064d701fff125435d106b2b695bf6",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 2. Ленточный сторож",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "54201738dad39a6a389481022b5e93801f7064d701fff125435d106b2b695bf6",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 2. Ленточный сторож",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "5-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "6-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-3"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "47beca7eff4361f148466edc0d32e5f8c1838cfac54915a4cce4327fe2fdb298",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 3. Ленточный сторож",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "ribbon-holders-foe-4"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-4"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "47beca7eff4361f148466edc0d32e5f8c1838cfac54915a4cce4327fe2fdb298",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 3. Ленточный сторож",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "ribbon-holders-foe-4"
-    ],
-    "7-players": [
-     "ribbon-holders-foe-4"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "ca6ed8cb2d9324515a734f3abe26d24ce0191a5e087ff404c105b6080fdd3ca6",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 4. Ленточный сторож",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "ribbon-holders-foe-5"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "ca6ed8cb2d9324515a734f3abe26d24ce0191a5e087ff404c105b6080fdd3ca6",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 4. Ленточный сторож",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "ribbon-holders-foe-5"
-    ],
-    "8-players": [
-     "ribbon-holders-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "98d486e68a6bfad586ed9e7b271bf8ae2e34c7baa241bd621fbb0a2090638044",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 5. Ленточный сторож",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "ribbon-holders-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "98d486e68a6bfad586ed9e7b271bf8ae2e34c7baa241bd621fbb0a2090638044",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 5. Ленточный сторож",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "ribbon-holders-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-ffb6c053fc.webp",
-   "sha256": "7597bdd56bf4ad377a4c3e7262517c48dbdca50a190b9430e990c71a0f8bbf58",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Тележечный спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "lid-dispute-foe-1"
-    ],
-    "4-players": [
-     "lid-dispute-foe-1"
-    ],
-    "5-players": [
-     "lid-dispute-foe-1"
-    ],
-    "6-players": [
-     "lid-dispute-foe-1"
-    ],
-    "7-players": [
-     "lid-dispute-foe-1"
-    ],
-    "8-players": [
-     "lid-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-ffb6c053fc.webp",
-   "sha256": "7597bdd56bf4ad377a4c3e7262517c48dbdca50a190b9430e990c71a0f8bbf58",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Тележечный спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "lid-dispute-foe-1"
-    ],
-    "4-players": [
-     "lid-dispute-foe-1"
-    ],
-    "5-players": [
-     "lid-dispute-foe-1"
-    ],
-    "6-players": [
-     "lid-dispute-foe-1"
-    ],
-    "7-players": [
-     "lid-dispute-foe-1"
-    ],
-    "8-players": [
-     "lid-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "e8e8ef631a9915cff953f94187fd93df51c580ad4f9d069e1515e679778442e3",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 6. Тележечный спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "lid-dispute-foe-2"
-    ],
-    "4-players": [
-     "lid-dispute-foe-2"
-    ],
-    "5-players": [
-     "lid-dispute-foe-2"
-    ],
-    "6-players": [
-     "lid-dispute-foe-2"
-    ],
-    "7-players": [
-     "lid-dispute-foe-2"
-    ],
-    "8-players": [
-     "lid-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "e8e8ef631a9915cff953f94187fd93df51c580ad4f9d069e1515e679778442e3",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 6. Тележечный спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "lid-dispute-foe-2"
-    ],
-    "4-players": [
-     "lid-dispute-foe-2"
-    ],
-    "5-players": [
-     "lid-dispute-foe-2"
-    ],
-    "6-players": [
-     "lid-dispute-foe-2"
-    ],
-    "7-players": [
-     "lid-dispute-foe-2"
-    ],
-    "8-players": [
-     "lid-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "78781eac503f8911f2d2a8bd1ade54d920b01f918b509a9ff84361fe5a66b075",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 7. Тележечный спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "lid-dispute-foe-3"
-    ],
-    "5-players": [
-     "lid-dispute-foe-3"
-    ],
-    "6-players": [
-     "lid-dispute-foe-3"
-    ],
-    "7-players": [
-     "lid-dispute-foe-3"
-    ],
-    "8-players": [
-     "lid-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "78781eac503f8911f2d2a8bd1ade54d920b01f918b509a9ff84361fe5a66b075",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 7. Тележечный спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "lid-dispute-foe-3"
-    ],
-    "5-players": [
-     "lid-dispute-foe-3"
-    ],
-    "6-players": [
-     "lid-dispute-foe-3"
-    ],
-    "7-players": [
-     "lid-dispute-foe-3"
-    ],
-    "8-players": [
-     "lid-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "1a48a4191aa400a6c9763897defff9dd30289b507c05c6566378c30c8c6d6807",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 8. Тележечный спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "lid-dispute-foe-4"
-    ],
-    "7-players": [
-     "lid-dispute-foe-4"
-    ],
-    "8-players": [
-     "lid-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "1a48a4191aa400a6c9763897defff9dd30289b507c05c6566378c30c8c6d6807",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 8. Тележечный спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "lid-dispute-foe-4"
-    ],
-    "7-players": [
-     "lid-dispute-foe-4"
-    ],
-    "8-players": [
-     "lid-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "0bcaa91f56cb0a8353256e4fcd75b4dbdb4f8965fe1ad34d45ea0adf7c8f7e6d",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 9. Тележечный спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "lid-dispute-foe-5"
-    ],
-    "8-players": [
-     "lid-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "0bcaa91f56cb0a8353256e4fcd75b4dbdb4f8965fe1ad34d45ea0adf7c8f7e6d",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 9. Тележечный спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "lid-dispute-foe-5"
-    ],
-    "8-players": [
-     "lid-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "126656bcf6e0413c37afc1db1d80089698e26c072cf30e454ea87f56609dc36e",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 10. Тележечный спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "lid-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "126656bcf6e0413c37afc1db1d80089698e26c072cf30e454ea87f56609dc36e",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 10. Тележечный спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "lid-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-69fb7800f2.webp",
-   "sha256": "ce95e2f185d700455fcb369250c0aa08fa8f4855c9b27ce5589a1133f46c584a",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щипач",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "paper-crabs-foe-1"
-    ],
-    "4-players": [
-     "paper-crabs-foe-1"
-    ],
-    "5-players": [
-     "paper-crabs-foe-1"
-    ],
-    "6-players": [
-     "paper-crabs-foe-1"
-    ],
-    "7-players": [
-     "paper-crabs-foe-1"
-    ],
-    "8-players": [
-     "paper-crabs-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/table/foes-foe-69fb7800f2.webp",
-   "sha256": "ce95e2f185d700455fcb369250c0aa08fa8f4855c9b27ce5589a1133f46c584a",
-   "originalSha256": "51372d83123b87148148d1fc9efff8714aa6582d905a2f4557ab630d2b842248",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щипач",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "paper-crabs-foe-1"
-    ],
-    "4-players": [
-     "paper-crabs-foe-1"
-    ],
-    "5-players": [
-     "paper-crabs-foe-1"
-    ],
-    "6-players": [
-     "paper-crabs-foe-1"
-    ],
-    "7-players": [
-     "paper-crabs-foe-1"
-    ],
-    "8-players": [
-     "paper-crabs-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "9985a171d85ab1eb368c52cc0bafccf04cf4ef14eda6cca29431c52261a01cb5",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 11. Бумажный щипач",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "paper-crabs-foe-2"
-    ],
-    "4-players": [
-     "paper-crabs-foe-2"
-    ],
-    "5-players": [
-     "paper-crabs-foe-2"
-    ],
-    "6-players": [
-     "paper-crabs-foe-2"
-    ],
-    "7-players": [
-     "paper-crabs-foe-2"
-    ],
-    "8-players": [
-     "paper-crabs-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "9985a171d85ab1eb368c52cc0bafccf04cf4ef14eda6cca29431c52261a01cb5",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 11. Бумажный щипач",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "paper-crabs-foe-2"
-    ],
-    "4-players": [
-     "paper-crabs-foe-2"
-    ],
-    "5-players": [
-     "paper-crabs-foe-2"
-    ],
-    "6-players": [
-     "paper-crabs-foe-2"
-    ],
-    "7-players": [
-     "paper-crabs-foe-2"
-    ],
-    "8-players": [
-     "paper-crabs-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "9a6b9725c12239f259fd47c14355676bc49a87a6b27b6fecf522e584771bd843",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 12. Бумажный щипач",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "paper-crabs-foe-3"
-    ],
-    "5-players": [
-     "paper-crabs-foe-3"
-    ],
-    "6-players": [
-     "paper-crabs-foe-3"
-    ],
-    "7-players": [
-     "paper-crabs-foe-3"
-    ],
-    "8-players": [
-     "paper-crabs-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "9a6b9725c12239f259fd47c14355676bc49a87a6b27b6fecf522e584771bd843",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 12. Бумажный щипач",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "paper-crabs-foe-3"
-    ],
-    "5-players": [
-     "paper-crabs-foe-3"
-    ],
-    "6-players": [
-     "paper-crabs-foe-3"
-    ],
-    "7-players": [
-     "paper-crabs-foe-3"
-    ],
-    "8-players": [
-     "paper-crabs-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "881a840b38f9e261a8e5fbdcaaa7b4a02af8fe6cdaf7d7af992460ce11011d21",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 13. Бумажный щипач",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "paper-crabs-foe-4"
-    ],
-    "7-players": [
-     "paper-crabs-foe-4"
-    ],
-    "8-players": [
-     "paper-crabs-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "881a840b38f9e261a8e5fbdcaaa7b4a02af8fe6cdaf7d7af992460ce11011d21",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 13. Бумажный щипач",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "paper-crabs-foe-4"
-    ],
-    "7-players": [
-     "paper-crabs-foe-4"
-    ],
-    "8-players": [
-     "paper-crabs-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "f3be25ad458a59ca907b18e452ea31d557a4315d957dab3376fd6997695f81f5",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 14. Бумажный щипач",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "paper-crabs-foe-5"
-    ],
-    "8-players": [
-     "paper-crabs-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "f3be25ad458a59ca907b18e452ea31d557a4315d957dab3376fd6997695f81f5",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 14. Бумажный щипач",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "paper-crabs-foe-5"
-    ],
-    "8-players": [
-     "paper-crabs-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "c36fecf1932823ba6ad206ed5752c7623da73d3a4811134eb062d43ad7bee7eb",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 15. Бумажный щипач",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "paper-crabs-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/small-banner/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "c36fecf1932823ba6ad206ed5752c7623da73d3a4811134eb062d43ad7bee7eb",
-   "originalSha256": "3168c14c12457c2e9401a7f22b26f6903215719c80d110b270288396cb414fe9",
-   "generated": "2026-12-12",
-   "prompt": "Sheet small-banner, cell 15. Бумажный щипач",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "paper-crabs-foe-6"
     ]
    }
   },

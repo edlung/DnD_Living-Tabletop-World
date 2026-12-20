@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "taya": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "grigory": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "lina": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "danya": {
+      "gender": "m",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "rada": {
+      "gender": "f",
+      "build": "bard-storyteller",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "seva": {
+      "gender": "m",
+      "build": "warlock-hexer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "mila": {
+      "gender": "f",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

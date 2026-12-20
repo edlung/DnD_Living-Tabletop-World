@@ -967,7 +967,7 @@
         "empty-kitchen.png"
       ],
       "figureFile": "runtime/token-predator--figure.webp",
-   "figureSha256": "c574ea687de66e47f542a03397f69b5f2b372bb94b88f7d166b743d44390acee"
+      "figureSha256": "c574ea687de66e47f542a03397f69b5f2b372bb94b88f7d166b743d44390acee"
     },
     {
       "id": "token-raider",
@@ -1049,6 +1049,426 @@
         "cover.png",
         "empty-kitchen.png"
       ]
+    },
+    {
+      "id": "brine-break-foe-2",
+      "title": "Резун 2",
+      "file": "brine-break-foe-2.png",
+      "runtimeFile": "runtime/brine-break-foe-2.webp",
+      "sha256": "35061b732081373dcde5f109e9a407c73a9e784406f1189ca9be6e52ae610486",
+      "runtimeSha256": "00a5641891bc4caf5e1c67422f349f9aae1c98746c38229b84d0270d41fa6213",
+      "width": 952,
+      "height": 952,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/brine-break-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "brine-break-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as brine-break-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "brine-break-foe-3",
+      "title": "Резун 3",
+      "file": "brine-break-foe-3.png",
+      "runtimeFile": "runtime/brine-break-foe-3.webp",
+      "sha256": "9657d615497a0d774c086777edf7eb3ed97b870dc9f739762087c2e4c85eea75",
+      "runtimeSha256": "621901feff49545af1dc96b77408ff206b3a12d928f81a21cfb45391f1f78c53",
+      "width": 889,
+      "height": 889,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/brine-break-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "brine-break-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as brine-break-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "brine-break-foe-4",
+      "title": "Резун 4",
+      "file": "brine-break-foe-4.png",
+      "runtimeFile": "runtime/brine-break-foe-4.webp",
+      "sha256": "7bce0b5e6e03a817a3459db462001e5c3002fcfbe5fce11c18b613fd048be576",
+      "runtimeSha256": "9da5415e37cf814fa8c8838cf97ae5c7583e317eef6777af146da64f424af324",
+      "width": 882,
+      "height": 882,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/brine-break-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "brine-break-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as brine-break-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "brine-break-foe-5",
+      "title": "Резун 5",
+      "file": "brine-break-foe-5.png",
+      "runtimeFile": "runtime/brine-break-foe-5.webp",
+      "sha256": "b7b419bce2bdb8504d32e78cb7b06a03ba6bf09eb57c4ae25d5c6f49775a07a0",
+      "runtimeSha256": "1dc526a4d3dd2add680de3c85cf2fcea644498744661ccef421c75ad7f51fc04",
+      "width": 994,
+      "height": 994,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/brine-break-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "brine-break-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as brine-break-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Соляной хищник длиной в человека, белый, слепой, с тонким гребнем, как у ножа. Идёт под коркой на дрожь и кровь, всплывает и кусает; на корке остаётся мокрый след рассола. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "net-deck-foe-2",
+      "title": "Сортировщик «Чёрной Сети» 2",
+      "file": "net-deck-foe-2.png",
+      "runtimeFile": "runtime/net-deck-foe-2.webp",
+      "sha256": "c64eb935b2a1633574ab12efdf43778cecbca5da1a64ecbae25926aea747fe43",
+      "runtimeSha256": "40598cc0bb424a1208767607bc71cb980397129267a74ad7cbd46ab39d552a25",
+      "width": 908,
+      "height": 908,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/net-deck-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "net-deck-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as net-deck-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в кожаном фартуке, задубевшем от соли, с двумя короткими ножами для пластин; на шее вдовий платок. Бросает нож, как гарпун. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "net-deck-foe-4",
+      "title": "Гарпунщик на мачте",
+      "file": "net-deck-foe-4.png",
+      "runtimeFile": "runtime/net-deck-foe-4.webp",
+      "sha256": "27d6aaa875a2a266151f5023762f68735a46e5dd285d56ea04804ba45005b00f",
+      "runtimeSha256": "4785bf609f394c4319df8431f0bc601225a1016e26b7f2ba57e555e29d7300ca",
+      "width": 919,
+      "height": 919,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/net-deck-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "net-deck-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as net-deck-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "net-deck-foe-5",
+      "title": "Гарпунщик на мачте 2",
+      "file": "net-deck-foe-5.png",
+      "runtimeFile": "runtime/net-deck-foe-5.webp",
+      "sha256": "e91c76604a36fe07b42b081c3dfb85b20a9a764fdc6f25b15a534a30c89ac515",
+      "runtimeSha256": "e999ddc41ea17944b4e7617d904591fcbf64d3fb357917977f0036ca6c864f67",
+      "width": 960,
+      "height": 960,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/net-deck-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "net-deck-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as net-deck-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте 2: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "net-deck-foe-6",
+      "title": "Гарпунщик на мачте 2",
+      "file": "net-deck-foe-6.png",
+      "runtimeFile": "runtime/net-deck-foe-6.webp",
+      "sha256": "d22d0c63e68cf6eb51b086ae265846449060edcd92851ce9eaac599a2d174ea7",
+      "runtimeSha256": "f748475d422259099deab4aa1380fb1f0e5d496cb81dedfa72f81cd59cc71269",
+      "width": 920,
+      "height": 920,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/net-deck-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "net-deck-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as net-deck-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Гарпунщик на мачте 2: Лёгкий стрелок «Чёрной Сети» с коротким гарпунным луком на мачте, вдовий платок на запястье. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-2",
+      "title": "Сортировщик «Чёрной Сети» 2",
+      "file": "night-boarders-foe-2.png",
+      "runtimeFile": "runtime/night-boarders-foe-2.webp",
+      "sha256": "dd9619ac58f6f4b3d3a016f06912ec0e2c5e9335065c962e96afa02996522ac5",
+      "runtimeSha256": "57e7e1772219af61d6ff502fbc43eccb1267612d8c420f0d39805b6835d6ba1f",
+      "width": 931,
+      "height": 931,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 2: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-3",
+      "title": "Сортировщик «Чёрной Сети» 3",
+      "file": "night-boarders-foe-3.png",
+      "runtimeFile": "runtime/night-boarders-foe-3.webp",
+      "sha256": "3fa0f77eab2022e85e9d32178f86f8127f55c563a18f55850a53be7cc45685fe",
+      "runtimeSha256": "7b1503c7c5dc45eae81a074b6730d925c2d591cc665fae558608daea2eb285de",
+      "width": 928,
+      "height": 928,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 3: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-4",
+      "title": "Сортировщик «Чёрной Сети» 4",
+      "file": "night-boarders-foe-4.png",
+      "runtimeFile": "runtime/night-boarders-foe-4.webp",
+      "sha256": "c81f3f8fe2c05ac50391e68dd105218c95bbf1b3f65f6cf7aaebdf422c2ed28e",
+      "runtimeSha256": "0c6ddfa86cb278a40525eefeba9711818d4f1814fd499a695030d1b1b60c1f95",
+      "width": 897,
+      "height": 897,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 4: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-5",
+      "title": "Сортировщик «Чёрной Сети» 5",
+      "file": "night-boarders-foe-5.png",
+      "runtimeFile": "runtime/night-boarders-foe-5.webp",
+      "sha256": "ed05682fb44c6518e284812df678293a87923a1e6dd5b8988d5a73461640d9db",
+      "runtimeSha256": "1795ad85f1c05d61d3e97a0a00c25bf92cb73f3681e3a089a9fefafc1a9dbba8",
+      "width": 962,
+      "height": 962,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 5: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-6",
+      "title": "Сортировщик «Чёрной Сети» 6",
+      "file": "night-boarders-foe-6.png",
+      "runtimeFile": "runtime/night-boarders-foe-6.webp",
+      "sha256": "a29382341e0f488890139408367575baf41cac6fedbbe2c90d4c15206d53db9a",
+      "runtimeSha256": "27a25ce10ed6add0425bf21c63ae209e67d5a979e054da3980c7605bcd6bde28",
+      "width": 738,
+      "height": 738,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 6: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-7",
+      "title": "Сортировщик «Чёрной Сети» 7",
+      "file": "night-boarders-foe-7.png",
+      "runtimeFile": "runtime/night-boarders-foe-7.webp",
+      "sha256": "e2f7f192dd2aa5921d6e0f987892ad8de8cc85be21e733d7683278bf24bd0075",
+      "runtimeSha256": "0ab8c0bb4ca51783866ff7c60a71b574745f340bd2a7a3161927c88ed4c26691",
+      "width": 846,
+      "height": 846,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-7.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-7"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 7: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-8",
+      "title": "Сортировщик «Чёрной Сети» 8",
+      "file": "night-boarders-foe-8.png",
+      "runtimeFile": "runtime/night-boarders-foe-8.webp",
+      "sha256": "923a2e4e4b81574a4696944cf3515b85a6e3248cff82fe83b2dbbbd309612c41",
+      "runtimeSha256": "6eda05d6667c869cbb474c01d052dbf8a3d84432827b6a19934fc03cb098721a",
+      "width": 1027,
+      "height": 1027,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-8.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-8"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 8: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "night-boarders-foe-9",
+      "title": "Сортировщик «Чёрной Сети» 9",
+      "file": "night-boarders-foe-9.png",
+      "runtimeFile": "runtime/night-boarders-foe-9.webp",
+      "sha256": "1a8403c6b1c891f8ccc1642d92bddcfaef35c9ec38fe52d35e0643c5cf1d9424",
+      "runtimeSha256": "f60358630bc2da86a3c06ea715595e947dee5ead1244c6489694f6f768d96c1d",
+      "width": 905,
+      "height": 905,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/night-boarders-foe-9.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "night-boarders-foe-9"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as night-boarders-foe-9.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Сортировщик «Чёрной Сети» 9: Взрослый охотник в соляном фартуке, лицо замотано платком, в руках два коротких ножа для пластин; ходит тихо, ножи бросает, как гарпуны. This figure is one of 9 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "radan-in-brine-foe-2",
+      "title": "Резун 2",
+      "file": "radan-in-brine-foe-2.png",
+      "runtimeFile": "runtime/radan-in-brine-foe-2.webp",
+      "sha256": "428f2919151d76cf5cb64b674a1827e456055fd97caac4cbac5de7831b01a1c0",
+      "runtimeSha256": "2d33338154dc7a13dea2064857d0005da937c2e4617cebd28fc55950f911aa5d",
+      "width": 926,
+      "height": 926,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/radan-in-brine-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "radan-in-brine-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as radan-in-brine-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 2: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "radan-in-brine-foe-3",
+      "title": "Резун 3",
+      "file": "radan-in-brine-foe-3.png",
+      "runtimeFile": "runtime/radan-in-brine-foe-3.webp",
+      "sha256": "0477efef73d6bcd344180cb9e8846ae355d729b7f67439623f995062d02c31ce",
+      "runtimeSha256": "df624e667cb304c64963136f348f0f484e69a5274dcc515fdc34ab91d0062245",
+      "width": 835,
+      "height": 835,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/radan-in-brine-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "radan-in-brine-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as radan-in-brine-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 3: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "radan-in-brine-foe-4",
+      "title": "Резун 4",
+      "file": "radan-in-brine-foe-4.png",
+      "runtimeFile": "runtime/radan-in-brine-foe-4.webp",
+      "sha256": "96a9305dc55c0c342e4d35a5a719e2457a3e7096b3b50ec60b89f8dba97e40f0",
+      "runtimeSha256": "c85ed3618aa61b4a33c7dd98d09ef138602bfe8456f9b1270928db02bd21157e",
+      "width": 829,
+      "height": 829,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/radan-in-brine-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "radan-in-brine-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as radan-in-brine-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 4: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "radan-in-brine-foe-5",
+      "title": "Резун 5",
+      "file": "radan-in-brine-foe-5.png",
+      "runtimeFile": "runtime/radan-in-brine-foe-5.webp",
+      "sha256": "44a92568b451bb995438bc80885c96a6d5799bb2db0e083758af9adb87d998a8",
+      "runtimeSha256": "ca68179d096ecf92654a17e074034c34e3e6214d20e19360089ba532bf16dcbf",
+      "width": 857,
+      "height": 857,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/salt-widows/out/radan-in-brine-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "radan-in-brine-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as radan-in-brine-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Резун 5: Белый слепой хищник длиной в человека, с гребнем, как у ножа; идёт под коркой на дрожь, всплывает вплотную и кусает, после чего уходит в рассол. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and fine ink lines, crisp readable silhouettes, vast empty horizons, harsh white glare and long blue shadows; palette of blinding salt white and bone grey, bleached driftwood tan, rust red, deep indigo night and dusty teal, with black widow-scarf accents. Desolation, grief, obsession and hard-won courage; no gore, no open wounds, no corpses in detail, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

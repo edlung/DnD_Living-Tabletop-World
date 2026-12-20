@@ -1,0 +1,31 @@
+# dark-fantasy-2026/last-ferryman — маршруты стола
+
+Ссылки (refs.json): `discovery.chapter` 2 → 3 (календарь Урса впервые лежит на столе в вечер 3, sessions-2.json#[0].clues; улики те же: обломок киля и календарь); `defeat.followup.location` Лагерь второго конца → Безмолвная полка (после потери лодки партия уходит на карниз и собирается на полке, sessions-3.json#[0].scenes[2].play, sessions-3.json#[0].ending). Проверено: `routes.py --check` — 0 проблем; `spread.py --check` — 0 ошибок, 3 WARN о минимуме 45 слов для `ending` (бриф требует ≤ 40 слов, оставлено намеренно).
+
+- table-routes.json#.decision — личный выбор у черты на камне перед Устьем, без лодки и «другого берега»: один солнечный год или остаться в Низовье; согласие одного не связывает остальных (world.json#.truth[2]; world.json#.locations[10].description; world.json#.endings[0–2].requires; clues.json#[15].statement).
+- table-routes.json#.refusal.choice — отказ: остаться на Берегу крушения и помогать прибывающим (sessions-1.json#[0].scenes[2].choices[2]; sessions-1.json#[0].scenes[2].play).
+- table-routes.json#.refusal.ending — отказ без наказания, кампания может закончиться раньше; запрет Ильмы остаётся, её люди держат лодку Остена в эллинге (sessions-1.json#[0].consequences[2].then; world.json#.truth[7]; world.json#.endings[2]; cast.json#.npcs[1].secret; cast.json#.npcs[0].knows[0]).
+- table-routes.json#.refusal.followup.choice — при общем отказе книга предлагает добровольную экспедицию ради права других выбирать (world.json#.truth[7]; sessions-1.json#[0].scenes[2].play «продолжить разведку ради новых умерших»).
+- table-routes.json#.discovery.choice — стол сверяет обломок киля с календарём Урса; вопрос Ильме убран — она появляется только в вечер 5 и сроков не предлагает (clues.json#[0]; clues.json#[4]; sessions-3.json#[0].participants).
+- table-routes.json#.discovery.inference — крушение настоящее и остаётся прошлым; возвращение — один солнечный год, вторая смерть, второго перехода нет (clues.json#[0].statement; clues.json#[4].statement; world.json#.truth[1]).
+- table-routes.json#.discovery.ending — год не отменяет крушения и не обязывает; решение личное у последней кромки, до неё отказ без платы; «садиться в лодку» убрано (world.json#.truth[2]; clues.json#[15].statement).
+- table-routes.json#.discovery.followup.choice — в лагере Урс отдаёт копию пешего пути, группа решает, что понесёт вниз и что оставит под навесом (cast.json#.npcs[2].reveal; sessions-2.json#[0].goal; sessions-2.json#[0].scenes[2].play).
+- table-routes.json#.defeat.cost — проигранный бой «Удержать спуск»: лодка остаётся у Ильмы или уходит пустой по внутреннему спуску; задержание продолжает мешать другим путникам (sessions-3.json#[0].scenes[1].failForward; sessions-3.json#[0].consequences[2].then; encounters.json#[0].objective).
+- table-routes.json#.defeat.ending — отход наружным обходом на карниз, дальше пеший путь Урса; правила и финалы те же; Ильма догоняет только по известному маршруту (encounters.json#[0].objective; sessions-3.json#[0].consequences[1].then; sessions-3.json#[0].consequences[2].then; clues.json#[5].statement).
+- table-routes.json#.defeat.followup.choice — сбор на Безмолвной полке (она есть в маршруте Урса) и три сигнала перед карнизом (sessions-3.json#[0].ending; clues.json#[5].statement; sessions-3.json#[1].scenes[0].play; clues.json#[12].statement).
+- table-routes.json#.chapters[0].choice — вывести людей с оседающей пристани и идти широкими ступенями к Пробному уступу (sessions-1.json#[0].scenes[0].play; sessions-1.json#[0].scenes[2].choices[0]).
+- table-routes.json#.chapters[0].result — общий шаг без отдачи права на личное решение (sessions-1.json#[0].ending).
+- table-routes.json#.chapters[1].choice — условия малой кромки читают вслух, проба только добровольная (sessions-1.json#[1].scenes[1].play; sessions-1.json#[1].scenes[1].choices[0]).
+- table-routes.json#.chapters[1].result — у партии всё правило и весь маршрут; Ильма узнаёт только то, что услышали дежурные (sessions-1.json#[1].ending; sessions-1.json#[1].scenes[2].failForward).
+- table-routes.json#.chapters[2].choice — помощь лагерю с осыпью и чтение открытых записей Урса (sessions-2.json#[0].scenes[0].play; sessions-2.json#[0].scenes[1].play).
+- table-routes.json#.chapters[2].result — полный пеший маршрут, право не разделять выбор Урса, вещи на хранении под навесом (sessions-2.json#[0].ending; sessions-2.json#[0].scenes[2].readAloud).
+- table-routes.json#.chapters[3].choice — помочь Эмме так, как она согласится (sessions-2.json#[1].scenes[1].play; sessions-2.json#[1].scenes[1].choices[0]).
+- table-routes.json#.chapters[3].result — Эмма возвращается к лагерю своими ногами; надпись под водосливом и стрелка дают путь к Устью без лодки (cast.json#.npcs[7].want; sessions-2.json#[1].consequences[0].then; clues.json#[8].statement; sessions-2.json#[1].consequences[1].then).
+- table-routes.json#.chapters[4].choice — предложить Ильме прекратить задержание, сохранив её право считать возвращение ошибкой (sessions-3.json#[0].scenes[1].choices[0]).
+- table-routes.json#.chapters[4].result — отозвала людей — погоня кончена насовсем; отказала — наружный пеший обход (sessions-3.json#[0].scenes[1].play).
+- table-routes.json#.chapters[5].choice — три сигнала с плиты и внешняя дуга короткими отрезками (sessions-3.json#[1].scenes[0].play; sessions-3.json#[1].scenes[1].choices[0]).
+- table-routes.json#.chapters[5].result — никто не отделён, общий подход к Последней высадке (sessions-3.json#[1].scenes[2].play; sessions-3.json#[1].ending).
+- table-routes.json#.chapters[6].choice — убрать переносной заслон с пешего спуска, оставив противникам путь отступления (sessions-4.json#[0].scenes[1].play; sessions-4.json#[0].scenes[1].choices[0]).
+- table-routes.json#.chapters[6].result — дорога к кромке свободна для каждого, включая несогласных с героями (sessions-4.json#[0].ending; sessions-4.json#[0].consequences[0].then).
+- table-routes.json#.chapters[7].choice — сначала общее дело, потом каждый отдельно отвечает у черты (sessions-4.json#[1].scenes[1].play).
+- table-routes.json#.chapters[7].result — согласившийся пересекает черту сам, остающиеся провожают; решения не голосуются (sessions-4.json#[1].scenes[1].play; sessions-4.json#[1].scenes[1].choices[1]; world.json#.endings[1].outcome).

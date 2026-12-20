@@ -1,0 +1,139 @@
+{
+  "id": "noir-2026/absent-voters",
+  "checked": 19,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-1.json#[0].scenes[1].play; там же Нель говорит, что обложку принёс Крам. sessions-1.json#[1].dmNote (вечер 2) прямо велит не скрывать успех, sessions-2.json#[0].ending (вечер 3): «может быть уже достаточно оснований против Крама». Это намеренный замысел, но как детектив кампания действительно теряет загадку личности рано."
+    },
+    {
+      "finding": "F02",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-3.json#[1].consequences[1].then. По всем упоминаниям Крама в sessions-1..4 он не делает ни одного ответного хода до полудня третьего дня; «сторонники посредника» в sessions-2.json#[1].scenes[0].play появляются без объяснения, а в encounters.json#[0].foeDescription названы «работниками собраний»."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Арифметика в sessions-4.json#[1].dmNote есть, ставка правда тонкая. Но критика её занижает: clues.json#[9].statement говорит, что результат проверки после акта «не обещан», а для Мати, который возвращается к пяти (sessions-2.json#[1].scenes[1].play), эти 30 минут решают дело. Встречу у Эриды назначают на утро третьего дня прямо в sessions-2.json#[1].scenes[2].play, хотя почему не раньше, действительно не объяснено."
+    },
+    {
+      "finding": "F04",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Пробел подтверждается: case.json#.timeline[7].event, clues.json#[6] и sessions-2.json#[0].scenes[2].play говорят о «печатных экземплярах», но нигде не сказано, что это было. Только table-routes.json#.discovery.inference упоминает «девять писем», и это ничего не проясняет. Это дыра в логике, но ведущий может её закрыть одной репликой, поэтому серьёзность major, а не critical."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "handouts.json#[4].text содержит оба соседних предложения ответа. Крам сам подписал ведомость и расписку (handouts.json#[1].text, clues.json#[3]), а Бран говорит, что Крам «шёл за мной по двору» (sessions-2.json#[0].scenes[2].play). Опытный посредник, сам себя изобличающий в ответе, выглядит неправдоподобно."
+    },
+    {
+      "finding": "F07",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Страх Венца, стыд Леи и тревога Эриды (cast.json#.npcs[4/0/5].secret) в сценах не встречаются. Но фактическая часть секрета Фарена, обещание должности, раскрывается в игре (sessions-3.json#[1].scenes[0].play, «Да, я обещал ему место…»), не звучит только его стыд. Кроме того, Нель в sessions-3.json#[0].scenes[1].play признаёт свою ошибку, так что эмоциональные признания в кампании не единственные."
+    },
+    {
+      "finding": "F08",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Отказ Тады звучит первой репликой в sessions-2.json#[1].readAloud, а sessions-2.json#[1].dmNote и README называют его поворотом. Ложный след case.json#.redHerrings[1] никто из персонажей не выдвигает, в pocket.json такого слуха нет, и ни один из трёх путей (case.json#.routes) не требует Тады."
+    },
+    {
+      "finding": "F09",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Ложный след о Дине разводит Нель уже в sessions-1.json#[0].scenes[1].play («подпись Дины — к внутренним переходам»), версию с литерой печатник опровергает сам в sessions-2.json#[0].scenes[0].play. Ни у одного ложного следа нет опоры, которую надо было бы проверять отдельно."
+    },
+    {
+      "finding": "F10",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "cast.json#.heroes[0-7]: зацепки сводятся к «Лея попросила / оказался за столом», ни у кого из героев нет связи с Крамом, двором или Фареном. В sessions-1.json#[0].spotlight[1] стоит «любой товарищ может её заменить». Роль Иры «бывшая разносчица» не связана с делом."
+    },
+    {
+      "finding": "F11",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Метка в world.json#.genre есть, и в тексте в самом деле нет давления на свидетелей, угрозы героям и морального компромисса. Но тон «мокрого камня», ночные сцены у канала (sessions-1.json#[1].ending и другие) и корыстный посредник дают нуарную фактуру, а «все персонажи благонамеренны» неверно применительно к Краму. Претензия по сути совпадает с F02."
+    },
+    {
+      "finding": "F12",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-1.json#[1].scenes[1].play. Формулы «один участник… другой…», «Попросите/Предложите участникам» есть в 19 из 24 полей scenes[].play. У NPC есть живые реплики, но каркас сцен действительно построен как упражнение для стола."
+    },
+    {
+      "finding": "F13",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Одна и та же картина трижды: world.json#.opening (коробка, квитанция между чашками, копчёный чай и мокрая шерсть), sessions-1.json#[0].readAloud (те же коробка, квитанция и запахи) и sessions-1.json#[0].scenes[0].readAloud (снова коробка и квитанция посреди стола)."
+    },
+    {
+      "finding": "F14",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Поля sessions-*.ending содержат «Запишите…» (вечера 1, 3, 5, 7), «Решите вместе…» (2, 6), «Завершите вечер вопросом…» (3), «Выберите условное окончание…» (8) и готовые выводы («Место и смысл перехода установлены», «может быть уже достаточно оснований»). Без указаний обходится только вечер 4, и то с наставлением в конце."
+    },
+    {
+      "finding": "F19",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Тезис действительно повторяют многие: Мати (sessions-1.json#[1].scenes[2].play), Тада («рядом, а не вместо»), Нель («рядом, но не вместо», sessions-4.json#[1].scenes[1].readAloud), Венц, Эрида. Однако конструкция «X — одно, Y — другое» дословно звучит только у Мати, а собственная забота Мати о смене и заработке, которую предлагает исправление, в тексте уже есть (sessions-2.json#[1].scenes[1].play, sessions-4.json#[0].scenes[0].play)."
+    },
+    {
+      "finding": "F20",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "У Крама пять реплик: четыре в sessions-3.json#[1].scenes[1] и одна в sessions-4.json#[1].scenes[0].play. Встреча с ним необязательна (sessions-3.json#[0].scenes[2].choices), торга или угрозы нет, в финале он только ставит портфель и даёт одну реплику."
+    },
+    {
+      "finding": "F22",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "В sessions-4.json#[0].scenes[2].play обход стоит 15 минут при прибытии в 10:30 и сроке в полдень (sessions-4.json#[0].dmNote). В sessions-1.json#[0].scenes[2].play сказано «поменяйте визиты местами», в sessions-1.json#[1].scenes[0].play «весь существенный маршрут виден с общего двора». Некоторую цену несёт только выбор окна для Мати."
+    },
+    {
+      "finding": "F23",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.endings[1] и [3] требуют опоздания или отсутствия основания. Но прибытие к 10:30 закреплено, скрытых таймеров нет (sessions-4.json#[0].dmNote), три независимых комплекта сохраняются при любом исходе проверок, а failForward ничего не отнимает. Механизма, который довёл бы до опоздания, в сессиях нет."
+    },
+    {
+      "finding": "F24",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Маршрут table-routes.json#.defeat (глава 4, стычка утром второго дня) задерживает «до закрытия приёма», хотя срок наступает в полдень третьего дня. Маршрут discovery (глава 1) использует client-correction из вечера 3. В inference говорится о «девяти письмах», а в refusal — о «списке отсутствующих», который в сюжете никто не просит собирать."
+    },
+    {
+      "finding": "F25",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Имя «Она Телл» (cast.json#.heroes[2].name) делает двусмысленными bond героев 1, 3 и 6 («Она умеет…», «Она однажды помогла…», «Она не позволила…»). Служащая Нель и герой Аврен Нелл звучат одинаково, Сель, Селт и Соль тоже близки."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "bran": {
+      "gender": "m",
+      "build": "fighter-defender"
+    },
+    "leta": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "ivar": {
+      "gender": "m",
+      "build": "bard-minstrel"
+    },
+    "oma": {
+      "gender": "f",
+      "build": "wizard-scholar"
+    },
+    "taras": {
+      "gender": "m",
+      "build": "ranger-archer"
+    }
+  }
+}

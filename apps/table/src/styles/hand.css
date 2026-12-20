@@ -1,0 +1,389 @@
+/* Offline Stage 1570: the DM's slips for handing a player something and asking a phone for a roll. */
+.hand-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.hand-form .note-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+}
+.hand-form .note-field > span,
+.hand-group > span:first-child {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.hand-form .note-field textarea {
+  min-height: 84px;
+}
+.hand-form .note-field select {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 36px 8px 12px;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent);
+  border-radius: 8px;
+  background:
+    linear-gradient(45deg, transparent 50%, var(--ink) 50%) calc(100% - 20px) 55% / 6px 6px
+      no-repeat,
+    linear-gradient(135deg, var(--ink) 50%, transparent 50%) calc(100% - 14px) 55% / 6px 6px
+      no-repeat,
+    rgb(255 255 255 / 55%);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  appearance: none;
+}
+.hand-coins {
+  display: grid;
+  grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
+  align-items: end;
+  gap: 10px;
+}
+.hand-group {
+  display: grid;
+  gap: 6px;
+}
+.hand-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hand-picks button {
+  min-width: 48px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 40%);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.hand-picks button[aria-pressed='true'] {
+  border-color: var(--accent-ink);
+  background: var(--accent-ink);
+  color: var(--paper-c);
+  font-weight: 700;
+}
+.hand-one {
+  margin: 0;
+  font-family: var(--font-ui);
+}
+.hand-said {
+  min-height: 1.4em;
+  margin: 10px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+.hand-said:empty {
+  min-height: 0;
+  margin: 0;
+}
+
+/* On the player's card: the notice in the head, and «От мастера». */
+.hand-notice,
+.hurt-notice {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  background: rgb(8 6 5 / 96%);
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.hand-notice[hidden],
+.hurt-notice[hidden] {
+  display: none;
+}
+.hand-notice p,
+.hurt-notice p {
+  margin: 0;
+}
+.hand-notice-row,
+.hurt-notice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hand-notice button,
+.hurt-notice button {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid color-mix(in srgb, var(--accent) 60%, transparent);
+  border-radius: 999px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.hand-notice button.is-main,
+.hurt-notice button.is-main {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #14100c;
+}
+.from-dm ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.from-dm li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 18%, transparent);
+}
+.from-dm li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.from-dm h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+.from-dm p {
+  margin: 0;
+  white-space: pre-line;
+}
+.letter-drop {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+/* The fight's «По области» (offline Stage 1580): who is caught, whole or by half. */
+.area-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin: 8px 0 12px;
+  padding: 0;
+  list-style: none;
+}
+.area-pick {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  min-height: 44px;
+  padding: 4px 10px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: rgb(255 255 255 / 30%);
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  line-height: 1.15;
+  text-align: left;
+  cursor: pointer;
+}
+.area-pick span {
+  min-width: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.area-pick b {
+  flex: none;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.area-pick.is-full {
+  border-color: var(--danger, #a3402a);
+  background: color-mix(in srgb, var(--danger, #a3402a) 14%, transparent);
+}
+.area-pick.is-half {
+  border-color: var(--accent-ink);
+  background: color-mix(in srgb, var(--accent-ink) 12%, transparent);
+}
+.area-pick.is-full b,
+.area-pick.is-half b {
+  color: var(--ink);
+}
+.area-ask,
+.area-next {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+/* Offline Stage 1590: whose phone holds a hero (the DM's Heroes page), «Мои герои» on the shelf. */
+.hero-seat {
+  margin: 10px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.hero-seat::before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--ink) 30%, transparent);
+}
+.hero-seat[data-seat='1'] {
+  color: var(--ink);
+}
+.hero-seat[data-seat='1']::before {
+  background: #3f7d4e;
+}
+.hero-seat[data-seat='2'] {
+  color: var(--danger, #a3402a);
+  font-weight: 700;
+}
+.hero-seat[data-seat='2']::before {
+  background: var(--danger, #a3402a);
+}
+.my-heroes {
+  margin: 0 0 22px;
+}
+.my-heroes h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+}
+.my-heroes ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.my-heroes li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 10px;
+  background: rgb(0 0 0 / 30%);
+}
+.my-hero {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 12px;
+  color: inherit;
+  text-decoration: none;
+}
+.my-hero span {
+  display: grid;
+  min-width: 0;
+}
+.my-hero b,
+.my-hero small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.my-hero small {
+  opacity: 0.75;
+}
+.my-hero-drop {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-right: 4px;
+  border: 0;
+  background: none;
+  color: inherit;
+  opacity: 0.7;
+  cursor: pointer;
+}
+/* The hero's code is larger where the page has the room, so a phone's camera reads it at once. */
+.handoff {
+  grid-template-columns: 200px 1fr;
+}
+.handoff .qr:not(.is-big) {
+  width: 200px;
+  height: 200px;
+}
+@media (max-width: 900px), (max-height: 500px) {
+  .handoff {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  .handoff .qr:not(.is-big) {
+    width: min(260px, 70vw);
+    height: min(260px, 70vw);
+  }
+}
+
+/* Damage from the DM's fight (playtest 2026-12-09, finding 3): its own notice, louder than a gift. */
+.hurt-notice {
+  border-width: 2px;
+  border-color: #d9694f;
+}
+.hurt-notice b {
+  font-size: 1.1rem;
+}
+
+/* The hero's code from the head of the page (playtest 2026-12-09, finding 21). */
+.face-code {
+  position: relative;
+  flex: none;
+  align-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+.face-code .person-face {
+  display: block;
+}
+.face-code i {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 45%);
+}
+.face-code i .icon {
+  width: 22px;
+  height: 22px;
+}
+.qr-overlay .qr-close {
+  min-width: 160px;
+  min-height: 48px;
+  padding: 10px 24px;
+  border: 0;
+  border-radius: 6px;
+  background: #16120e;
+  color: #fff;
+  font: 700 1rem/1.2 var(--font-ui);
+}
+.qr-overlay .qr-close:hover {
+  background: #33291f;
+}

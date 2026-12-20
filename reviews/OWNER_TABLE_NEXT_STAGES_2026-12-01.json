@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-01 and his answer in a question card in the same session; this record is written by that session.",
+  "context": "PR 143 (Stage 1360) was being merged and deployed on the owner's «Да, слить и выложить». The owner asked «в планаз было еще что-то? для игрока или мастера»; the session listed what docs/OFFLINE_TABLE_PLAN.md §2.4 and its own list leave: search in the book, notes in the margins, the evening's log and «last time», the pace, a night page and large type, background sound on the TV, the DM's conditions reaching the player's card, subclass features, the path through the evenings, printing, store uploads, the evening at a real table. The owner answered «Следующий этап»; the session asked in a card which to take.",
+  "words": ["в планаз было еще что-то? для игрока или мастера", "Следующий этап"],
+  "answers": {
+    "scope": [
+      "Поиск и заметки (Recommended): search in the DM's book and the DM's notes in the margins",
+      "Журнал и «в прошлый раз»: the book writes what was shown, rolled and fought; a short «last time» at the start of an evening; the pace from the scenes' minutes",
+      "Ночная страница и шрифт: a dark book for a dim room, large type; background sound on the TV",
+      "Состояния от мастера: what the DM puts on a hero in a fight reaches the hero's phone (a channel from the book to the phone over the relay)"
+    ]
+  },
+  "decision": "Four stages, each its own pull request in this order: offline 1370 (search and notes, ADR 0081), 1380 (log, last time, pace), 1390 (night page, type, TV sound), 1400 (the DM's conditions on the phone). Merging and deploying stay the owner's."
+}

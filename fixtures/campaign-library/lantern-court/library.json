@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "0c8d3943147eb3ce76cadaa632e4e54746bc24179b771fefca7d726b75b47ece"
+   "digest": "23b99185cf5c6f92461c6bdf1bc027dfba3b2dcba8e5bcbb681502ffce161a31"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "fcdd9dc79cad15d9a198d0166029d95fb621f29b1a2da3d85d7ed4b9ad4aa6e1"
+   "digest": "fb043f251e6f419bbb980697379f95e4dba7c7f5abd63f33f94bf058a93c699b"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "e29fce07cf247b454660682185b383e890d72de988162eb89f320a99dc346046"
+   "digest": "ec3164d48f29195a0e4f5d974b171dc1b819eb8139f7670a6f5cc1bbca8092bf"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "b6f66a325152a6510103d0999c7092cb3bfd751f4cecc08066d0480bda8cc6d8"
+   "digest": "115fed073e47d055ef10e6d7d5727789b249d5d57b1f3d2c6346ca8e3515558c"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "d60bbca320d53e1e2b415182f1201343764a6d16c2a2a4518f3b9aa74273fdb5"
+   "digest": "e9bf835f2611e6a500d79228bb269a258b5ac145532f822f66ce2cb3d8461564"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "d0cd800a868ab65049b5f0987767af4fefd5bbf4bfa33cc803d02c85ff89393a",
-  "illustrations": "campaigns/mixed-ages-2026/lantern-court/assets/story-art/"
+  "sha256": "7cb6474f9e44f98baa34634060d1db938afdcd3d73a33e1bd25e4894da5d2059"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1083,6 +1082,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-22a62ae5c5.webp",
+   "sha256": "1aa0fd91bc863b50e8023427b07b66f6c025527ef475f6bc1a6913674b784bff",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Угольный задира",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2"
+    ],
+    "4-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3"
+    ],
+    "5-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3"
+    ],
+    "6-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3",
+     "coal-pickets-foe-4"
+    ],
+    "7-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3",
+     "coal-pickets-foe-4",
+     "coal-pickets-foe-5"
+    ]
+   },
+   "file": "foe-22a62ae5c5.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-22a62ae5c5.webp",
+   "sha256": "1aa0fd91bc863b50e8023427b07b66f6c025527ef475f6bc1a6913674b784bff",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Угольный задира",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2"
+    ],
+    "4-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3"
+    ],
+    "5-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3"
+    ],
+    "6-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3",
+     "coal-pickets-foe-4"
+    ],
+    "7-players": [
+     "coal-pickets-foe-1",
+     "coal-pickets-foe-2",
+     "coal-pickets-foe-3",
+     "coal-pickets-foe-4",
+     "coal-pickets-foe-5"
+    ]
+   },
+   "file": "foe-22a62ae5c5--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-22a62ae5c5.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-01f06f1739.webp",
+   "sha256": "9594572d1da2fdd396de3ae84a70c2d705a9c751aa6e224e99f7e3344ce238e3",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Свечной мотылёк",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2"
+    ],
+    "4-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3"
+    ],
+    "5-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3"
+    ],
+    "6-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3",
+     "glass-moths-foe-4"
+    ],
+    "7-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3",
+     "glass-moths-foe-4",
+     "glass-moths-foe-5"
+    ]
+   },
+   "file": "foe-01f06f1739.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-01f06f1739.webp",
+   "sha256": "9594572d1da2fdd396de3ae84a70c2d705a9c751aa6e224e99f7e3344ce238e3",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Свечной мотылёк",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2"
+    ],
+    "4-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3"
+    ],
+    "5-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3"
+    ],
+    "6-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3",
+     "glass-moths-foe-4"
+    ],
+    "7-players": [
+     "glass-moths-foe-1",
+     "glass-moths-foe-2",
+     "glass-moths-foe-3",
+     "glass-moths-foe-4",
+     "glass-moths-foe-5"
+    ]
+   },
+   "file": "foe-01f06f1739--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-01f06f1739.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-6012381db5.webp",
+   "sha256": "36f3fb3d60f43002c98d8017dcde1df967333373bd002dea0b0102236feb2d4f",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Восковой спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2"
+    ],
+    "4-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3"
+    ],
+    "5-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3"
+    ],
+    "6-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3",
+     "wax-arguments-foe-4"
+    ],
+    "7-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3",
+     "wax-arguments-foe-4",
+     "wax-arguments-foe-5"
+    ]
+   },
+   "file": "foe-6012381db5.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-6012381db5.webp",
+   "sha256": "36f3fb3d60f43002c98d8017dcde1df967333373bd002dea0b0102236feb2d4f",
+   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Восковой спорщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2"
+    ],
+    "4-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3"
+    ],
+    "5-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3"
+    ],
+    "6-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3",
+     "wax-arguments-foe-4"
+    ],
+    "7-players": [
+     "wax-arguments-foe-1",
+     "wax-arguments-foe-2",
+     "wax-arguments-foe-3",
+     "wax-arguments-foe-4",
+     "wax-arguments-foe-5"
+    ]
+   },
+   "file": "foe-6012381db5--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-6012381db5.webp"
+  },
+  {
    "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/npcs-eira.webp",
    "sha256": "0dfae6bccd8e6df88014250789f0976366d7eeecd566d5a74466b50dbdc6b62f",
    "originalSha256": "c5c6a35a44985cad208e97bd8df27537acabf65e68be29b2f17850b5cef46202",
@@ -1499,762 +1750,6 @@
     ],
     "7-players": [
      "wax-yard"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-22a62ae5c5.webp",
-   "sha256": "1aa0fd91bc863b50e8023427b07b66f6c025527ef475f6bc1a6913674b784bff",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Угольный задира",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "coal-pickets-foe-1"
-    ],
-    "4-players": [
-     "coal-pickets-foe-1"
-    ],
-    "5-players": [
-     "coal-pickets-foe-1"
-    ],
-    "6-players": [
-     "coal-pickets-foe-1"
-    ],
-    "7-players": [
-     "coal-pickets-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-22a62ae5c5.webp",
-   "sha256": "1aa0fd91bc863b50e8023427b07b66f6c025527ef475f6bc1a6913674b784bff",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Угольный задира",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "coal-pickets-foe-1"
-    ],
-    "4-players": [
-     "coal-pickets-foe-1"
-    ],
-    "5-players": [
-     "coal-pickets-foe-1"
-    ],
-    "6-players": [
-     "coal-pickets-foe-1"
-    ],
-    "7-players": [
-     "coal-pickets-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "390c74d118a28211e57b1b0287312e6b4ce6cce5274d2606743585c071c0dec3",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 1. Угольный задира",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "coal-pickets-foe-2"
-    ],
-    "4-players": [
-     "coal-pickets-foe-2"
-    ],
-    "5-players": [
-     "coal-pickets-foe-2"
-    ],
-    "6-players": [
-     "coal-pickets-foe-2"
-    ],
-    "7-players": [
-     "coal-pickets-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "390c74d118a28211e57b1b0287312e6b4ce6cce5274d2606743585c071c0dec3",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 1. Угольный задира",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "coal-pickets-foe-2"
-    ],
-    "4-players": [
-     "coal-pickets-foe-2"
-    ],
-    "5-players": [
-     "coal-pickets-foe-2"
-    ],
-    "6-players": [
-     "coal-pickets-foe-2"
-    ],
-    "7-players": [
-     "coal-pickets-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "695312c7bbd1761baf385ccd33e7b95267dc009d487afc506d2ea6bba54dd694",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 2. Угольный задира",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "coal-pickets-foe-3"
-    ],
-    "5-players": [
-     "coal-pickets-foe-3"
-    ],
-    "6-players": [
-     "coal-pickets-foe-3"
-    ],
-    "7-players": [
-     "coal-pickets-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "695312c7bbd1761baf385ccd33e7b95267dc009d487afc506d2ea6bba54dd694",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 2. Угольный задира",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "coal-pickets-foe-3"
-    ],
-    "5-players": [
-     "coal-pickets-foe-3"
-    ],
-    "6-players": [
-     "coal-pickets-foe-3"
-    ],
-    "7-players": [
-     "coal-pickets-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "398a0612e668993ce775fa674c278b6485de19a112a8001ba9ba4c593af3126d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 3. Угольный задира",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "coal-pickets-foe-4"
-    ],
-    "7-players": [
-     "coal-pickets-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "398a0612e668993ce775fa674c278b6485de19a112a8001ba9ba4c593af3126d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 3. Угольный задира",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "coal-pickets-foe-4"
-    ],
-    "7-players": [
-     "coal-pickets-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "430b799356f1280178636bba290eb7b16365abc56b8ec92aa2fc8333b0f3858c",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 4. Угольный задира",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "coal-pickets-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "430b799356f1280178636bba290eb7b16365abc56b8ec92aa2fc8333b0f3858c",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 4. Угольный задира",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "coal-pickets-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-01f06f1739.webp",
-   "sha256": "9594572d1da2fdd396de3ae84a70c2d705a9c751aa6e224e99f7e3344ce238e3",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Свечной мотылёк",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "glass-moths-foe-1"
-    ],
-    "4-players": [
-     "glass-moths-foe-1"
-    ],
-    "5-players": [
-     "glass-moths-foe-1"
-    ],
-    "6-players": [
-     "glass-moths-foe-1"
-    ],
-    "7-players": [
-     "glass-moths-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-01f06f1739.webp",
-   "sha256": "9594572d1da2fdd396de3ae84a70c2d705a9c751aa6e224e99f7e3344ce238e3",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Свечной мотылёк",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "glass-moths-foe-1"
-    ],
-    "4-players": [
-     "glass-moths-foe-1"
-    ],
-    "5-players": [
-     "glass-moths-foe-1"
-    ],
-    "6-players": [
-     "glass-moths-foe-1"
-    ],
-    "7-players": [
-     "glass-moths-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "ea7e19402757f4f21f96500143247ef4d86daf8b61d280b79b2b712bfb4564e4",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 5. Свечной мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "glass-moths-foe-2"
-    ],
-    "4-players": [
-     "glass-moths-foe-2"
-    ],
-    "5-players": [
-     "glass-moths-foe-2"
-    ],
-    "6-players": [
-     "glass-moths-foe-2"
-    ],
-    "7-players": [
-     "glass-moths-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "ea7e19402757f4f21f96500143247ef4d86daf8b61d280b79b2b712bfb4564e4",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 5. Свечной мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "glass-moths-foe-2"
-    ],
-    "4-players": [
-     "glass-moths-foe-2"
-    ],
-    "5-players": [
-     "glass-moths-foe-2"
-    ],
-    "6-players": [
-     "glass-moths-foe-2"
-    ],
-    "7-players": [
-     "glass-moths-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "9b504073e03f46889dda995c9e134f2920555a9b063dcf93df629c7334b36c4d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 6. Свечной мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "glass-moths-foe-3"
-    ],
-    "5-players": [
-     "glass-moths-foe-3"
-    ],
-    "6-players": [
-     "glass-moths-foe-3"
-    ],
-    "7-players": [
-     "glass-moths-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "9b504073e03f46889dda995c9e134f2920555a9b063dcf93df629c7334b36c4d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 6. Свечной мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "glass-moths-foe-3"
-    ],
-    "5-players": [
-     "glass-moths-foe-3"
-    ],
-    "6-players": [
-     "glass-moths-foe-3"
-    ],
-    "7-players": [
-     "glass-moths-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "8e3720e8a7322d663cd690fc8198c66ca246329d4da458e73749732384ad7e2f",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 7. Свечной мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "glass-moths-foe-4"
-    ],
-    "7-players": [
-     "glass-moths-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "8e3720e8a7322d663cd690fc8198c66ca246329d4da458e73749732384ad7e2f",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 7. Свечной мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "glass-moths-foe-4"
-    ],
-    "7-players": [
-     "glass-moths-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "57c87be214d4cec1a2e2f7a2c065efbd65455b6eceb6a3b832c86b9469f9262e",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 8. Свечной мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "glass-moths-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "57c87be214d4cec1a2e2f7a2c065efbd65455b6eceb6a3b832c86b9469f9262e",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 8. Свечной мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "glass-moths-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-6012381db5.webp",
-   "sha256": "36f3fb3d60f43002c98d8017dcde1df967333373bd002dea0b0102236feb2d4f",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Восковой спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "wax-arguments-foe-1"
-    ],
-    "4-players": [
-     "wax-arguments-foe-1"
-    ],
-    "5-players": [
-     "wax-arguments-foe-1"
-    ],
-    "6-players": [
-     "wax-arguments-foe-1"
-    ],
-    "7-players": [
-     "wax-arguments-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/table/foes-foe-6012381db5.webp",
-   "sha256": "36f3fb3d60f43002c98d8017dcde1df967333373bd002dea0b0102236feb2d4f",
-   "originalSha256": "8a56203989752397a10c9547fbb639942c60e412491c9d1fd7ee53a7d1c5e1c8",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Восковой спорщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "wax-arguments-foe-1"
-    ],
-    "4-players": [
-     "wax-arguments-foe-1"
-    ],
-    "5-players": [
-     "wax-arguments-foe-1"
-    ],
-    "6-players": [
-     "wax-arguments-foe-1"
-    ],
-    "7-players": [
-     "wax-arguments-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "5f1f0bb27956e8e6d5921097d9828240536bfdd6cb7906ba05e1b1465efc8510",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 9. Восковой спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "wax-arguments-foe-2"
-    ],
-    "4-players": [
-     "wax-arguments-foe-2"
-    ],
-    "5-players": [
-     "wax-arguments-foe-2"
-    ],
-    "6-players": [
-     "wax-arguments-foe-2"
-    ],
-    "7-players": [
-     "wax-arguments-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "5f1f0bb27956e8e6d5921097d9828240536bfdd6cb7906ba05e1b1465efc8510",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 9. Восковой спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "wax-arguments-foe-2"
-    ],
-    "4-players": [
-     "wax-arguments-foe-2"
-    ],
-    "5-players": [
-     "wax-arguments-foe-2"
-    ],
-    "6-players": [
-     "wax-arguments-foe-2"
-    ],
-    "7-players": [
-     "wax-arguments-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "6fd947c48a3e60420f42c2e6a1ac7d29d51e0c858fd7b1f9551a756dca075fe7",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 10. Восковой спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "wax-arguments-foe-3"
-    ],
-    "5-players": [
-     "wax-arguments-foe-3"
-    ],
-    "6-players": [
-     "wax-arguments-foe-3"
-    ],
-    "7-players": [
-     "wax-arguments-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "6fd947c48a3e60420f42c2e6a1ac7d29d51e0c858fd7b1f9551a756dca075fe7",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 10. Восковой спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "wax-arguments-foe-3"
-    ],
-    "5-players": [
-     "wax-arguments-foe-3"
-    ],
-    "6-players": [
-     "wax-arguments-foe-3"
-    ],
-    "7-players": [
-     "wax-arguments-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "f773548538390b8b620db72fe5949031fde1854c55c403a316c8fab390d23c4d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 11. Восковой спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "wax-arguments-foe-4"
-    ],
-    "7-players": [
-     "wax-arguments-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "f773548538390b8b620db72fe5949031fde1854c55c403a316c8fab390d23c4d",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 11. Восковой спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "wax-arguments-foe-4"
-    ],
-    "7-players": [
-     "wax-arguments-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "5ce285b11c5dc27db15a2dda85b44468a0608ef4a69ace36f87820d652e61fa9",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 12. Восковой спорщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "wax-arguments-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/lantern-court/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "5ce285b11c5dc27db15a2dda85b44468a0608ef4a69ace36f87820d652e61fa9",
-   "originalSha256": "cd84ddf7191723515bef2a7a2e22a823ad91aa7db6d43ef691b9319ee5100229",
-   "generated": "2026-12-12",
-   "prompt": "Sheet lantern-court, cell 12. Восковой спорщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "wax-arguments-foe-5"
     ]
    }
   },

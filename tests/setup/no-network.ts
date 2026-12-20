@@ -1,14 +1,9 @@
 import { afterEach } from 'vitest';
 
 /**
- * Every Vitest project (unit and integration) runs with this setup file (`vitest.config.ts`):
- * the global `fetch` is a trap that never reaches the network. Provider adapters resolve the
- * global per call (`apps/server/src/ai/raw-provider.ts`), so a test that forgot to inject a fake
- * transport cannot send a paid request, even with keys, a stored approval and the verified Sonnet
- * 5.5 catalog entry (docs/adr/0032-live-ai.md, checkpoint C). A swallowed attempt (an adapter
- * classifying the rejection as provider failure) still fails the test that made it, here.
- * Tests inject `fetch` (`apps/server/src/testing/fake-fetch.ts`); PostgreSQL uses sockets, not
- * `fetch`, and is unaffected.
+ * Every unit test runs with this setup file (`vitest.config.ts`): the global `fetch` is a trap
+ * that never reaches the network (ADR 0032, C, kept for the table client after offline Stage
+ * 1270: a test that reaches for the network fails instead of depending on it).
  */
 // Recognized by the architecture tests through the symbol registry, without importing this file.
 const TRAP = Symbol.for('ltw.tests.blockedFetch');

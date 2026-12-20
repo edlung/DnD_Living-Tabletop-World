@@ -1,0 +1,293 @@
+/*
+ * The DM's book, offline Stage 1370 (ADR 0081): the search slip over the book, the note slip, the
+ * note at the top of the left page and «Заметка» in the folio.
+ */
+.book-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: start center;
+  padding: max(24px, env(safe-area-inset-top, 0px)) 16px 24px;
+  background: rgb(10 8 6 / 55%);
+}
+.book-slip {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+  gap: 10px;
+  width: min(640px, 100%);
+  max-height: calc(100dvh - 48px);
+  padding: 16px 18px 18px;
+  border-radius: 10px;
+  background:
+    var(--paper) center / 360px,
+    var(--paper-c);
+  color: var(--ink);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent),
+    0 24px 60px -20px #000;
+}
+.note-editor .book-slip {
+  grid-template-rows: none;
+}
+.slip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.slip-top h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+.slip-top .eyebrow {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+.slip-x {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -8px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+}
+.slip-x:hover {
+  background: var(--rule);
+}
+.book-find-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 55%);
+}
+.book-find-field:focus-within {
+  outline: 2px solid var(--accent-ink, var(--ink));
+  outline-offset: 1px;
+}
+.book-find-field input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.05rem;
+  outline: none;
+}
+.book-find-count {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.find-results {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-height: 0;
+  margin: 0;
+  padding: 0 2px 2px 0;
+  overflow-y: auto;
+  list-style: none;
+}
+.find-hit {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 10px;
+  row-gap: 2px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 35%);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.find-hit:hover,
+.find-hit:focus-visible {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.find-kind {
+  grid-row: span 3;
+  align-self: start;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper-c);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.find-hit b {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+.find-hit small {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.find-snippet {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+.find-snippet mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--accent) 70%, transparent);
+  color: inherit;
+}
+
+/* The note slip */
+.note-field textarea {
+  width: 100%;
+  min-height: 160px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 55%);
+  color: var(--ink);
+  /* Typed text in the book's upright type (playtest 2026-12-09, finding 28); the note on the page
+     keeps the hand. */
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.45;
+  resize: vertical;
+}
+/* A hero's name is typed on the same slip (offline Stage 1490). */
+.note-field input {
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, transparent);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 55%);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+}
+.note-field input:focus-visible,
+.note-field textarea:focus-visible {
+  outline: 2px solid var(--accent-ink, var(--ink));
+  outline-offset: 1px;
+}
+.note-hint {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.slip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+.slip-actions .paper-btn {
+  min-height: 44px;
+}
+.slip-actions .is-hurt {
+  margin-right: auto;
+}
+
+/* The note on the page */
+.margin-note {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 10px 44px 10px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  font-family: var(--font-hand);
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--ink);
+  transform: rotate(-0.4deg);
+}
+.margin-note p {
+  margin: 0;
+}
+.margin-note p + p {
+  margin-top: 4px;
+}
+.margin-edit {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--ink-soft);
+}
+.margin-edit:hover {
+  background: var(--rule);
+}
+.margin-edit .icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* «Заметка» in the folio */
+.folio-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper-c) 60%, transparent);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+}
+.folio-note:hover {
+  background: var(--accent);
+}
+.folio-note .icon {
+  width: 15px;
+  height: 15px;
+}
+/* The browser's own clear button in the field: the book's field draws none. */
+.book-find-field input::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+/* «Телевизор на другом устройстве» (offline Stage 1500): the address as a code and in words. */
+.far-code {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+}
+.far-code .qr {
+  width: 132px;
+  height: 132px;
+}
+.far-address {
+  margin: 0 0 6px;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+@media (max-width: 480px) {
+  .far-code {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+  }
+}

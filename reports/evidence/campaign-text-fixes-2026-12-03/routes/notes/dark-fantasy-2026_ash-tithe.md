@@ -1,0 +1,35 @@
+# Маршруты стола: dark-fantasy-2026/ash-tithe
+
+Ссылки (refs.json): `discovery.chapter` 2 → 1 (открытие о раннем моменте: все три улики находятся в вечер 1; прежняя «Пустая командная жаровня» появляется только в вечер 6); `discovery.clues` open-baskets + empty-brazier → open-baskets, guest-cup, severed-thread (sessions-1.json#[0].clues); `refusal.followup.location` fox-ford → split-chapel (продолжение отказа — опыт Боривея в Расколотой часовне). `discovery.followup.location` white-kiln, `defeat.*` (вечер 1, «Доспехи у хлебного двора», fox-ford) оставлены.
+
+- table-routes.json#.decision — исходы книги расходятся по выбору в белую минуту: три ладони гостевыми углями, целая жаровня Вералу за отход до весны, вывод людей прежде обряда; исходы можно сочетать, весна остаётся неизвестной (world.json#.endings[0–3].requires; sessions-3.json#[1].scenes[2].choices; sessions-4.json#[1].scenes[2].play).
+- table-routes.json#.refusal.choice — дело первого вечера: решить, где этой ночью останется огонь и кого пустят к печам; отказ — не встревать (world.json#.opening; sessions-1.json#[0].scenes[1].play).
+- table-routes.json#.refusal.ending — «Принятое не отменяет требованного», требование повторится завтра, долг растёт быстрее, чем его отдают, неплативших уводят на Чёрную борозду; без героев деревни остаются связанными — «Неоконченная борозда» (handouts.json#[0].text; sessions-1.json#[0].scenes[0].play; world.json#.opening; world.json#.truth[0]; world.json#.endings[4].outcome).
+- table-routes.json#.refusal.followup.choice — Боривей не предлагает восстания и показывает опыт без клятвы и платы; знание даётся свободно (sessions-1.json#[0].scenes[2].play; cast.json#.npcs[5].reveal; world.json#.truth[7]).
+- table-routes.json#.discovery.choice — три улики вечера 1: «Принятые корзины», «Чашка гостевого жара», «Холодная нить» (clues.json#[0], #[1], #[2]; sessions-1.json#[0].clues).
+- table-routes.json#.discovery.inference — повторное требование: десятина держит деревню в подчинении, расчёта нет; связь держат пустые ладони, не жизнь пленника; три гостевых угля в белую паузу размыкают ладони до весны (clues.json#[0].statement; clues.json#[1].statement; clues.json#[2].statement; world.json#.truth[0–2]).
+- table-routes.json#.discovery.ending — нужны три взрослых хозяйства, добровольно принявших гостевой уголь; пробный опыт не делает разрыв совершённым, деревни пока связаны (world.json#.truth[2]; sessions-1.json#[0].dmNote).
+- table-routes.json#.discovery.followup.choice — проверить способ у Белой печи; учебную ладонь лепил Радом (sessions-1.json#[0].scenes[2].choices[1]; sessions-1.json#[0].ending; sessions-1.json#[1].readAloud; clues.json#[3]).
+- table-routes.json#.defeat.cost — сборщики стоят между корзинами и дверью, при отходе героев занимают двор и не преследуют, людей автоматически не хватают; цель героев — удержать хотя бы одну корзину; хлеб на козлах (encounters.json#[0].objective; encounters.json#[0].tactics; sessions-1.json#[0].readAloud).
+- table-routes.json#.defeat.ending — когда запасов нет, Мирта предлагает погасить пекарню и ночевать в одной комнате, двор опустевший до возвращения топлива; первый уголь она отдаст и после потери пекарни (sessions-1.json#[0].scenes[1].play; sessions-1.json#[0].consequences[1]; cast.json#.npcs[2].secret).
+- table-routes.json#.defeat.followup.choice — спросить соседнего хозяина или принять путь к приюту Ольха; каждая группа выбирает (sessions-1.json#[0].scenes[1].choices[1]).
+- table-routes.json#.chapters[0].choice — спросить согласия принимающих хозяев (sessions-1.json#[0].consequences[2].if; cast.json#.heroes[0].spotlight).
+- table-routes.json#.chapters[0].result — Мирта готова дать первый уголь во встрече 4, это не обещание участия в бою (sessions-1.json#[0].consequences[2].then).
+- table-routes.json#.chapters[1].choice — взять Радома с формой; Радому дали отдельный безопасный выход (sessions-1.json#[1].scenes[0].choices[0]; sessions-1.json#[1].consequences[2].if).
+- table-routes.json#.chapters[1].result — он готов восстановить повреждённую жаровню во встрече 6 за материал, а не за прощение (sessions-1.json#[1].consequences[2].then).
+- table-routes.json#.chapters[2].choice — унести последний целый мешок от сырой стены и привести согласного хозяина к людям, которым Сава обещал приют (sessions-2.json#[0].scenes[0].play; sessions-2.json#[0].scenes[1].play; sessions-2.json#[0].scenes[1].choices[0]).
+- table-routes.json#.chapters[2].result — доверие Муки: два добровольца у внешнего прохода; доверие Межи: Сава организует добровольный выход из навеса (sessions-2.json#[0].consequences[1]; sessions-2.json#[0].consequences[2]).
+- table-routes.json#.chapters[3].choice — принять пределы трёх хозяев без обещания их участия в сопротивлении (sessions-2.json#[1].scenes[0].choices[0]).
+- table-routes.json#.chapters[3].result — три разных хозяйства приняли жар: три гостевых угля (sessions-2.json#[1].consequences[0]).
+- table-routes.json#.chapters[4].choice — договориться с ловчими о передаче отмеченной вещи и свободном выходе (sessions-3.json#[0].scenes[1].choices[1]; sessions-3.json#[0].scenes[1].play).
+- table-routes.json#.chapters[4].result — мера уходит, охота прекращает этот след и не получает адреса прочих укрытий (sessions-3.json#[0].consequences[0]; sessions-3.json#[0].consequences[1]).
+- table-routes.json#.chapters[5].choice — показать Вералу открытую ладонь и предварительно принять сезонный отход (sessions-3.json#[1].scenes[0].choices[0]; sessions-3.json#[1].consequences[0].if).
+- table-routes.json#.chapters[5].result — соглашение предварительное, отход начинается после передачи целой жаровни во встрече 7 (sessions-3.json#[1].consequences[0].then).
+- table-routes.json#.chapters[6].choice — три гостевых угля удержаны в трёх ладонях в одной белой паузе (sessions-4.json#[0].consequences[0].if; sessions-4.json#[0].scenes[1].choices[0]).
+- table-routes.json#.chapters[6].result — связь трёх деревень разорвана до весны, дома и запас это не восстанавливает (sessions-4.json#[0].consequences[0].then).
+- table-routes.json#.chapters[7].choice — при двух и более мерах общий приют с добровольно распределённой работой (sessions-4.json#[1].scenes[1].play; sessions-4.json#[1].scenes[1].choices[0]).
+- table-routes.json#.chapters[7].result — устойчивая первая стоянка и выбранная ближайшая работа; дальнейшая зима потребует усилий (sessions-4.json#[1].consequences[0]).
+
+Убрано как чужое книге: рыцари «приезжают» (лошадей нет, sessions-3.json#[1].readAloud), «недоимка», «пай», «печать» Верала и его «поручение», Верал у Белой печи (он появляется в вечер 6 на Пепельном дворе), «содержимое командной жаровни» (она пуста и холодна, clues.json#[13].appearance), «просить рыцарей о помощи», «вечное тепло», «ключи», «утварь».
+
+Проверка: `spread.py … --check` — 0 ошибок, 6 предупреждений. Три — «минимум 45 слов» для ending (бриф требует не больше 40 слов, оставлено компактно). «Names gone: Верал» в discovery.inference и discovery.followup.choice — намеренно: Верала в вечер 1 и у Белой печи в книге нет. «Names gone: Ост» в chapters[4].choice — ложное совпадение с прежним словом «Оставляем», героя Оста там не было.

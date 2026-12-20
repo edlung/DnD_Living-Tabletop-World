@@ -1,0 +1,1829 @@
+{
+ "schemaVersion": 1,
+ "brief": {
+  "intent": "Ливень запирает путников в придорожной корчме «Сломанное колесо». Среди ночи в ворота влетает раненая баронская гонщица с письмом под красной печатью: в нём доказательство, что управляющий барона продал пошлину Ольхового моста разбойникам Кривого Вальда. Разбойники хотят вернуть письмо до рассвета, а один из гостей корчмы — их шпион. Одна ночь, один зал, пять незнакомцев у очага — и рассвет, до которого нужно дожить.",
+  "setting": "Баронство Велмор, Королевский тракт, Ольховая переправа: каменный мост через реку Ольшанку, Ольховый лес за ней и корчма «Сломанное колесо» у развилки. Обычный мир классического фэнтези: бароны, пошлины, храмы Светлой Дороги, разбойники в лесу. Герои — путники третьего уровня, которых гроза застала в дороге.",
+  "tone": "Тёплый очаг и холодный дождь, подозрения за общим столом, немного опасности и много живых голосов; без жестокости и крови напоказ.",
+  "duration": "Один вечер, 2–3 часа: знакомство 25 минут, письмо и поиск шпиона 50, бой в погребе 25, разоблачение 15, подготовка 20, бой во дворе 30, рассвет 10.",
+  "partySize": 5,
+  "partyLevel": 3,
+  "include": [
+   "5 игрока + мастер",
+   "Аудитория 12+",
+   "Детектив за общим столом: у каждого гостя свой секрет",
+   "Два боя: короткий в погребе и трудный во дворе",
+   "У каждого врага есть выход без смерти"
+  ],
+  "exclude": [
+   "12+: драки и ранения без подробностей, никто из гостей корчмы не погибает, если герои не решат иначе сами.",
+   "Спасброски от смерти в этой книге не бросают: герой на нуле хитов падает без сознания и приходит в себя после боя с 1 хитом (лечение поднимает его сразу), если бой выигран или кончился сделкой.",
+   "Пауза, пропуск и смена описания доступны без объяснений."
+  ]
+ },
+ "world": {
+  "name": "Ночь в «Сломанном колесе»",
+  "worldName": "Ольховая переправа",
+  "language": "ru",
+  "startsAt": 75600,
+  "startLocation": "common-room",
+  "weather": "storm",
+  "opening": "Королевский тракт баронства Велмор весь день шёл под низким серым небом, а к вечеру небо легло на землю. Гроза пришла с запада, из-за Ольхового леса, и за час превратила дорогу в реку глины. Река Ольшанка у старого каменного моста поднялась так, что мостовые стражники закрыли проезд до утра, и всем, кто был в пути, осталась одна крыша на полдня вокруг — корчма «Сломанное колесо» у развилки.\n\nКорчму двадцать лет назад построил Гуннар Колесник. Говорят, он вёз на ярмарку свою лучшую работу, телегу на дубовых колёсах, и на этом самом месте колесо лопнуло пополам. Пока Гуннар его чинил, проезжие просили у него воды, потом хлеба, потом ночлега, и колесо он так и не дочинил. Теперь оно висит над очагом, а путники на счастье вешают на его спицы ленточки.\n\nВ этот вечер в общем зале тесно и тепло. Пахнет мокрой шерстью, луковой похлёбкой и дымом. За окнами грохочет, ставни дрожат, а в очаге трещат ольховые поленья. Вы — путники, которых гроза застала на тракте: кто-то вёл обоз, кто-то шёл в храм, кто-то в баронский архив, кто-то просто туда, где поют. Вы сидите за одним длинным столом, потому что другие заняты: у стены — молчаливая охотница с арбалетом, у очага — весёлый разносчик с лотком пуговиц, в углу — бледный юноша, который всё время прячет руку. Хозяин несёт к вашему столу кувшин горячего сидра, а гроза за стенами только набирает силу."
+ },
+ "entities": [
+  {
+   "key": "bran",
+   "kind": "character",
+   "name": "Бран Дубовый Щит",
+   "description": "Широкоплечий бывший мостовой стражник с круглым дубовым щитом, на котором нарисовано тележное колесо; кольчуга, длинный меч и топорик на поясе. Ведёт обозы по Королевскому тракту и знает Ольховый мост с тех пор, как сам брал на нём пошлину. Воин третьего уровня.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   },
+   "sheet": {
+    "speedFt": 30,
+    "attacksPerAction": 1,
+    "spellSlots": {
+     "max": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "expended": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "spellcasting": [],
+    "conditions": [],
+    "concentration": null,
+    "classes": [
+     {
+      "classId": "fighter",
+      "level": 3
+     }
+    ],
+    "abilities": {
+     "str": 16,
+     "dex": 12,
+     "con": 15,
+     "int": 10,
+     "wis": 12,
+     "cha": 10
+    },
+    "hitPoints": {
+     "max": 28,
+     "current": 28
+    },
+    "armorClass": 18,
+    "savingThrows": [
+     "str",
+     "con"
+    ],
+    "skills": {
+     "proficient": [
+      "athletics",
+      "perception",
+      "intimidation"
+     ],
+     "expertise": []
+    },
+    "weapons": [
+     "longsword",
+     "handaxe"
+    ]
+   }
+  },
+  {
+   "key": "leta",
+   "kind": "character",
+   "name": "Лета Ясная",
+   "description": "Жрица Светлой Дороги, что лечит путников: каштановая коса, кольчужная рубаха под бело-охристой накидкой, бронзовое колесо с солнцем на ступице — её святой символ, — булава и небольшой щит, сумка с бинтами. Жрица третьего уровня.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   },
+   "sheet": {
+    "speedFt": 30,
+    "attacksPerAction": 1,
+    "spellSlots": {
+     "max": [
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "expended": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "spellcasting": [
+     {
+      "source": "cleric",
+      "ability": "wis",
+      "spells": [
+       "sacred-flame",
+       "guidance",
+       "healing-word",
+       "bless",
+       "cure-wounds"
+      ]
+     }
+    ],
+    "conditions": [],
+    "concentration": null,
+    "classes": [
+     {
+      "classId": "cleric",
+      "level": 3
+     }
+    ],
+    "abilities": {
+     "str": 12,
+     "dex": 10,
+     "con": 14,
+     "int": 10,
+     "wis": 16,
+     "cha": 13
+    },
+    "hitPoints": {
+     "max": 24,
+     "current": 24
+    },
+    "armorClass": 16,
+    "savingThrows": [
+     "wis",
+     "cha"
+    ],
+    "skills": {
+     "proficient": [
+      "medicine",
+      "insight",
+      "religion"
+     ],
+     "expertise": []
+    },
+    "weapons": [
+     "mace"
+    ]
+   }
+  },
+  {
+   "key": "ivar",
+   "kind": "character",
+   "name": "Ивар Звонкая Струна",
+   "description": "Странствующий певец с лютней за спиной: кудрявый, в шляпе с пером и винно-красном дублете поверх кожаного доспеха, с рапирой на боку. Знает песню про каждый трактир тракта и половину сплетен про его хозяев. Бард третьего уровня.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   },
+   "sheet": {
+    "speedFt": 30,
+    "attacksPerAction": 1,
+    "spellSlots": {
+     "max": [
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "expended": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "spellcasting": [
+     {
+      "source": "bard",
+      "ability": "cha",
+      "spells": [
+       "vicious-mockery",
+       "healing-word",
+       "faerie-fire",
+       "sleep"
+      ]
+     }
+    ],
+    "conditions": [],
+    "concentration": null,
+    "classes": [
+     {
+      "classId": "bard",
+      "level": 3
+     }
+    ],
+    "abilities": {
+     "str": 8,
+     "dex": 14,
+     "con": 12,
+     "int": 12,
+     "wis": 10,
+     "cha": 16
+    },
+    "hitPoints": {
+     "max": 21,
+     "current": 21
+    },
+    "armorClass": 13,
+    "savingThrows": [
+     "dex",
+     "cha"
+    ],
+    "skills": {
+     "proficient": [
+      "performance",
+      "persuasion",
+      "deception",
+      "insight"
+     ],
+     "expertise": []
+    },
+    "weapons": [
+     "rapier",
+     "dagger"
+    ]
+   }
+  },
+  {
+   "key": "oma",
+   "kind": "character",
+   "name": "Ома Чернильные Пальцы",
+   "description": "Странствующая волшебница и архивариус в круглых очках, с пальцами в чернилах и толстой книгой заклинаний на медных застёжках, прикованной цепочкой к поясу; в руке простой посох. Едет в баронский архив разбирать старые грамоты. Волшебница третьего уровня.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   },
+   "sheet": {
+    "speedFt": 30,
+    "attacksPerAction": 1,
+    "spellSlots": {
+     "max": [
+      4,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "expended": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "spellcasting": [
+     {
+      "source": "wizard",
+      "ability": "int",
+      "spells": [
+       "fire-bolt",
+       "mage-hand",
+       "magic-missile",
+       "shield",
+       "sleep"
+      ]
+     }
+    ],
+    "conditions": [],
+    "concentration": null,
+    "classes": [
+     {
+      "classId": "wizard",
+      "level": 3
+     }
+    ],
+    "abilities": {
+     "str": 8,
+     "dex": 14,
+     "con": 14,
+     "int": 16,
+     "wis": 12,
+     "cha": 10
+    },
+    "hitPoints": {
+     "max": 20,
+     "current": 20
+    },
+    "armorClass": 12,
+    "savingThrows": [
+     "int",
+     "wis"
+    ],
+    "skills": {
+     "proficient": [
+      "arcana",
+      "investigation",
+      "history"
+     ],
+     "expertise": []
+    },
+    "weapons": [
+     "quarterstaff"
+    ]
+   }
+  },
+  {
+   "key": "taras",
+   "kind": "character",
+   "name": "Тарас Зоркий",
+   "description": "Следопыт Ольхового леса в серо-зелёном плаще с ястребиным пером на капюшоне, в клёпаной коже, с длинным луком и колчаном, с коротким мечом у бедра. Читает следы на мокрой глине, как другие читают письма. Следопыт третьего уровня.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   },
+   "sheet": {
+    "speedFt": 30,
+    "attacksPerAction": 1,
+    "spellSlots": {
+     "max": [
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "expended": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "spellcasting": [
+     {
+      "source": "ranger",
+      "ability": "wis",
+      "spells": [
+       "hunters-mark",
+       "cure-wounds"
+      ]
+     }
+    ],
+    "conditions": [],
+    "concentration": null,
+    "classes": [
+     {
+      "classId": "ranger",
+      "level": 3
+     }
+    ],
+    "abilities": {
+     "str": 12,
+     "dex": 16,
+     "con": 14,
+     "int": 10,
+     "wis": 14,
+     "cha": 8
+    },
+    "hitPoints": {
+     "max": 28,
+     "current": 28
+    },
+    "armorClass": 15,
+    "savingThrows": [
+     "str",
+     "dex"
+    ],
+    "skills": {
+     "proficient": [
+      "survival",
+      "perception",
+      "stealth",
+      "nature"
+     ],
+     "expertise": []
+    },
+    "weapons": [
+     "longbow",
+     "shortsword"
+    ]
+   }
+  },
+  {
+   "key": "gunnar",
+   "kind": "npc",
+   "name": "Гуннар Колесник",
+   "description": "Хозяин «Сломанного колеса», крупный лысый старик с седыми усами, в кожаном фартуке; на поясе висит деревянная киянка колёсного мастера. Двадцать лет назад сломал на этом месте колесо, остался чинить — и построил корчму.",
+   "manner": "Говорит неторопливо и всё сводит к колёсам и дорогам. «Колесо ломается не сразу, сначала оно скрипит. Вот и я скриплю».",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   }
+  },
+  {
+   "key": "nika",
+   "kind": "npc",
+   "name": "Ника Ветрогонка",
+   "description": "Баронская гонщица лет двадцати, промокшая до нитки, в синем курьерском кафтане с медным знаком скачущей лошади; левая рука перевязана, через плечо — сумка с письмом под красной печатью.",
+   "manner": "Коротко, рублеными фразами, будто ещё в седле. «Письмо — барону. В руки. До рассвета. Остальное потом».",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   }
+  },
+  {
+   "key": "savva",
+   "kind": "npc",
+   "name": "Савва Пуговичник",
+   "description": "Весёлый круглолицый разносчик с аккуратной бородкой, в лоскутном кафтане, усыпанном десятками разных пуговиц; на ремне лоток с пуговицами и лентами, у пояса маленький латунный фонарь со шторкой.",
+   "manner": "Сыплет прибаутками и называет всех «голубчик». «Пуговица, голубчик, держит больше, чем кажется: и штаны, и честь».",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   }
+  },
+  {
+   "key": "hedda",
+   "kind": "npc",
+   "name": "Хедда Ворона",
+   "description": "Мрачная охотница в тёмном промасленном плаще с волчьим воротником, со шрамом на подбородке и ручным арбалетом у пояса. Сидит спиной к стене и смотрит на дверь.",
+   "manner": "Говорит мало и тихо, отвечает вопросом на вопрос. «Кто спрашивает, тот уже что-то знает. Что знаешь ты?»",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   }
+  },
+  {
+   "key": "lorenz",
+   "kind": "npc",
+   "name": "Лоренц",
+   "description": "Бледный юноша лет восемнадцати в простом сером плаще, под которым виден тонкий вышитый дублет; на пальце золотой перстень с печаткой, который он то и дело прячет в кулак.",
+   "manner": "Вежливо до неловкости, сбивается и поправляет сам себя. «Я… студент. Еду учиться. То есть… ну да, студент».",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "common-room",
+    "since": null
+   }
+  },
+  {
+   "key": "alder-crossing",
+   "kind": "location",
+   "name": "Ольховая переправа",
+   "description": "Развилка Королевского тракта в баронстве Велмор, где дорога спускается к реке Ольшанке и старому каменному мосту. Мост держит пошлину барона, за рекой начинается Ольховый лес, а у развилки уже двадцать лет стоит единственная на полдня пути корчма — «Сломанное колесо».",
+   "status": "active",
+   "existsSince": null,
+   "location": {
+    "type": "region",
+    "parent": null
+   }
+  },
+  {
+   "key": "common-room",
+   "kind": "location",
+   "name": "Общий зал «Сломанного колеса»",
+   "description": "Низкий зал с закопчёнными балками, длинными дубовыми столами и огромным каменным очагом. Над очагом висит то самое сломанное колесо, с которого всё началось; путники вешают на его спицы ленточки на удачу. Лестница ведёт к комнатам наверху, дверь за стойкой — на кухню.",
+   "status": "active",
+   "existsSince": null,
+   "location": {
+    "type": "room",
+    "parent": "alder-crossing"
+   }
+  },
+  {
+   "key": "kitchen-cellar",
+   "kind": "location",
+   "name": "Кухня и погреб",
+   "description": "Тёплая кухня с хлебной печью, медными котлами и окороками под потолком. Люк в полу открывает погреб: бочки сидра, мешки с мукой и старый водосток к оврагу, которым когда-то пользовались контрабандисты. Задняя дверь кухни выходит во двор.",
+   "status": "active",
+   "existsSince": null,
+   "location": {
+    "type": "room",
+    "parent": "alder-crossing"
+   }
+  },
+  {
+   "key": "upper-rooms",
+   "kind": "location",
+   "name": "Комнаты наверху",
+   "description": "Узкий скрипучий коридор второго этажа: пять гостевых дверей, фонарь на железном крюке и лестница на чердак, где сушат сено. Чердачное окно смотрит на тракт и на тёмную кромку Ольхового леса.",
+   "status": "active",
+   "existsSince": null,
+   "location": {
+    "type": "room",
+    "parent": "alder-crossing"
+   }
+  },
+  {
+   "key": "stable-yard",
+   "kind": "location",
+   "name": "Двор и конюшня",
+   "description": "Двор, раскисший от ливня: колодец под навесом, телега со сломанным колесом, длинная конюшня с открытыми стойлами и ворота на тракт. Под навесом заднего крыльца горят фонари, а за воротами дорога тонет в темноте.",
+   "status": "active",
+   "existsSince": null,
+   "location": {
+    "type": "room",
+    "parent": "alder-crossing"
+   }
+  },
+  {
+   "key": "cellar-raid-scout-1",
+   "kind": "creature",
+   "name": "Лазутчик 1",
+   "description": "Гибкий лазутчик в сером, перемазанный глиной и сажей водостока; короткий лук в руке, короткий меч у бедра. Бьёт издалека и прячется за бочками. На половине хитов пытается уйти тем же путём, каким пришёл.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "kitchen-cellar",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 13,
+    "hitPoints": {
+     "max": 16,
+     "current": 16
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 14,
+     "con": 12,
+     "int": 11,
+     "wis": 13,
+     "cha": 11
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 2,
+     "con": 1,
+     "int": 0,
+     "wis": 1,
+     "cha": 0
+    },
+    "initiativeBonus": 2,
+    "attacksPerAction": 2,
+    "attacks": [
+     {
+      "attackId": "shortsword",
+      "name": "Короткий меч",
+      "kind": "melee",
+      "bonus": 4,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "piercing"
+      }
+     },
+     {
+      "attackId": "shortbow",
+      "name": "Короткий лук",
+      "kind": "ranged",
+      "bonus": 4,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "cellar-raid-scout-2",
+   "kind": "creature",
+   "name": "Лазутчик 2",
+   "description": "Гибкий лазутчик в сером, перемазанный глиной и сажей водостока; короткий лук в руке, короткий меч у бедра. Бьёт издалека и прячется за бочками. На половине хитов пытается уйти тем же путём, каким пришёл.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "kitchen-cellar",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 13,
+    "hitPoints": {
+     "max": 16,
+     "current": 16
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 14,
+     "con": 12,
+     "int": 11,
+     "wis": 13,
+     "cha": 11
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 2,
+     "con": 1,
+     "int": 0,
+     "wis": 1,
+     "cha": 0
+    },
+    "initiativeBonus": 2,
+    "attacksPerAction": 2,
+    "attacks": [
+     {
+      "attackId": "shortsword",
+      "name": "Короткий меч",
+      "kind": "melee",
+      "bonus": 4,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "piercing"
+      }
+     },
+     {
+      "attackId": "shortbow",
+      "name": "Короткий лук",
+      "kind": "ranged",
+      "bonus": 4,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "cellar-raid-bandit-1",
+   "kind": "creature",
+   "name": "Разбойник 1",
+   "description": "Разбойник Кривого Вальда в мокром шерстяном капюшоне и латаной кожаной куртке, лицо замотано шарфом; ятаган в руке, лёгкий арбалет за спиной. Дерётся, пока за спиной товарищи; оставшись один, бросает оружие и просит пощады. На нуле хитов падает без сознания.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "kitchen-cellar",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 11,
+     "current": 11
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 12,
+     "con": 12,
+     "int": 10,
+     "wis": 10,
+     "cha": 10
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 1,
+     "con": 1,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 1,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "light-crossbow",
+      "name": "Лёгкий арбалет",
+      "kind": "ranged",
+      "bonus": 3,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 8,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "cellar-raid-bandit-2",
+   "kind": "creature",
+   "name": "Разбойник 2",
+   "description": "Разбойник Кривого Вальда в мокром шерстяном капюшоне и латаной кожаной куртке, лицо замотано шарфом; ятаган в руке, лёгкий арбалет за спиной. Дерётся, пока за спиной товарищи; оставшись один, бросает оружие и просит пощады. На нуле хитов падает без сознания.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "kitchen-cellar",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 11,
+     "current": 11
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 12,
+     "con": 12,
+     "int": 10,
+     "wis": 10,
+     "cha": 10
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 1,
+     "con": 1,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 1,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "light-crossbow",
+      "name": "Лёгкий арбалет",
+      "kind": "ranged",
+      "bonus": 3,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 8,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "cellar-raid-bandit-3",
+   "kind": "creature",
+   "name": "Разбойник 3",
+   "description": "Разбойник Кривого Вальда в мокром шерстяном капюшоне и латаной кожаной куртке, лицо замотано шарфом; ятаган в руке, лёгкий арбалет за спиной. Дерётся, пока за спиной товарищи; оставшись один, бросает оружие и просит пощады. На нуле хитов падает без сознания.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "kitchen-cellar",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 11,
+     "current": 11
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 12,
+     "con": 12,
+     "int": 10,
+     "wis": 10,
+     "cha": 10
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 1,
+     "con": 1,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 1,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "light-crossbow",
+      "name": "Лёгкий арбалет",
+      "kind": "ranged",
+      "bonus": 3,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 8,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "vald",
+   "kind": "creature",
+   "name": "Кривой Вальд",
+   "description": "Капитан разбойников Ольхового леса: поджарый, с перебитым кривым носом и хитрой усмешкой, в длинном чёрном кожаном плаще, широкополой шляпе и с золотой серьгой; ятаган в одной руке, кинжал в другой. Торгуется до последнего. Когда у него остаётся меньше половины хитов, он предлагает сделку; при четверти — сдаётся или бежит к воротам.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 15,
+    "hitPoints": {
+     "max": 52,
+     "current": 52
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 15,
+     "dex": 16,
+     "con": 14,
+     "int": 14,
+     "wis": 11,
+     "cha": 14
+    },
+    "savingThrows": {
+     "str": 4,
+     "dex": 5,
+     "con": 2,
+     "int": 2,
+     "wis": 2,
+     "cha": 2
+    },
+    "initiativeBonus": 3,
+    "attacksPerAction": 2,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 5,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 3,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "dagger",
+      "name": "Кинжал",
+      "kind": "melee",
+      "bonus": 5,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 4,
+       "bonus": 3,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "yard-stand-tough-1",
+   "kind": "creature",
+   "name": "Громила 1",
+   "description": "Огромный бритоголовый разбойник в стёганой куртке, с тяжёлой железной булавой на плече. Любит ломать двери и не любит, когда над ним смеются. Сдаётся, если капитан сдался или бежал.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 32,
+     "current": 32
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 15,
+     "dex": 11,
+     "con": 14,
+     "int": 10,
+     "wis": 10,
+     "cha": 11
+    },
+    "savingThrows": {
+     "str": 2,
+     "dex": 0,
+     "con": 2,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 0,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "mace",
+      "name": "Булава",
+      "kind": "melee",
+      "bonus": 4,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "bludgeoning"
+      }
+     },
+     {
+      "attackId": "heavy-crossbow",
+      "name": "Тяжёлый арбалет",
+      "kind": "ranged",
+      "bonus": 2,
+      "normalRangeFt": 100,
+      "longRangeFt": 400,
+      "damage": {
+       "count": 1,
+       "sides": 10,
+       "bonus": 0,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "yard-stand-tough-2",
+   "kind": "creature",
+   "name": "Громила 2",
+   "description": "Огромный бритоголовый разбойник в стёганой куртке, с тяжёлой железной булавой на плече. Любит ломать двери и не любит, когда над ним смеются. Сдаётся, если капитан сдался или бежал.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 32,
+     "current": 32
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 15,
+     "dex": 11,
+     "con": 14,
+     "int": 10,
+     "wis": 10,
+     "cha": 11
+    },
+    "savingThrows": {
+     "str": 2,
+     "dex": 0,
+     "con": 2,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 0,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "mace",
+      "name": "Булава",
+      "kind": "melee",
+      "bonus": 4,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 2,
+       "type": "bludgeoning"
+      }
+     },
+     {
+      "attackId": "heavy-crossbow",
+      "name": "Тяжёлый арбалет",
+      "kind": "ranged",
+      "bonus": 2,
+      "normalRangeFt": 100,
+      "longRangeFt": 400,
+      "damage": {
+       "count": 1,
+       "sides": 10,
+       "bonus": 0,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "yard-stand-bandit-1",
+   "kind": "creature",
+   "name": "Разбойник 1",
+   "description": "Разбойник Кривого Вальда в мокром шерстяном капюшоне и латаной кожаной куртке, лицо замотано шарфом; ятаган в руке, лёгкий арбалет за спиной. Дерётся, пока за спиной товарищи; оставшись один, бросает оружие и просит пощады. На нуле хитов падает без сознания.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 11,
+     "current": 11
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 12,
+     "con": 12,
+     "int": 10,
+     "wis": 10,
+     "cha": 10
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 1,
+     "con": 1,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 1,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "light-crossbow",
+      "name": "Лёгкий арбалет",
+      "kind": "ranged",
+      "bonus": 3,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 8,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "yard-stand-bandit-2",
+   "kind": "creature",
+   "name": "Разбойник 2",
+   "description": "Разбойник Кривого Вальда в мокром шерстяном капюшоне и латаной кожаной куртке, лицо замотано шарфом; ятаган в руке, лёгкий арбалет за спиной. Дерётся, пока за спиной товарищи; оставшись один, бросает оружие и просит пощады. На нуле хитов падает без сознания.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 11,
+     "current": 11
+    },
+    "speedFt": 30,
+    "abilities": {
+     "str": 11,
+     "dex": 12,
+     "con": 12,
+     "int": 10,
+     "wis": 10,
+     "cha": 10
+    },
+    "savingThrows": {
+     "str": 0,
+     "dex": 1,
+     "con": 1,
+     "int": 0,
+     "wis": 0,
+     "cha": 0
+    },
+    "initiativeBonus": 1,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "scimitar",
+      "name": "Ятаган",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "slashing"
+      }
+     },
+     {
+      "attackId": "light-crossbow",
+      "name": "Лёгкий арбалет",
+      "kind": "ranged",
+      "bonus": 3,
+      "normalRangeFt": 80,
+      "longRangeFt": 320,
+      "damage": {
+       "count": 1,
+       "sides": 8,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "yard-stand-mastiff-1",
+   "kind": "creature",
+   "name": "Мастиф",
+   "description": "Крупный бурый пёс разбойников в ошейнике с шипами. Рычит, кидается на того, кто ближе к хозяину. Кусок окорока или сильный удар по носу — и он поджимает хвост и уходит в конюшню.",
+   "status": "active",
+   "existsSince": null,
+   "placement": {
+    "location": "stable-yard",
+    "since": null
+   },
+   "statBlock": {
+    "armorClass": 12,
+    "hitPoints": {
+     "max": 5,
+     "current": 5
+    },
+    "speedFt": 40,
+    "abilities": {
+     "str": 13,
+     "dex": 14,
+     "con": 12,
+     "int": 3,
+     "wis": 12,
+     "cha": 7
+    },
+    "savingThrows": {
+     "str": 1,
+     "dex": 2,
+     "con": 1,
+     "int": -4,
+     "wis": 1,
+     "cha": -2
+    },
+    "initiativeBonus": 2,
+    "attacksPerAction": 1,
+    "attacks": [
+     {
+      "attackId": "bite",
+      "name": "Укус",
+      "kind": "melee",
+      "bonus": 3,
+      "reachFt": 5,
+      "damage": {
+       "count": 1,
+       "sides": 6,
+       "bonus": 1,
+       "type": "piercing"
+      }
+     }
+    ],
+    "spells": [],
+    "conditions": []
+   }
+  },
+  {
+   "key": "sealed-letter",
+   "kind": "item",
+   "name": "Письмо под красной печатью",
+   "description": "Сложенный лист плотной бумаги под печатью управляющего Велмора и с кривым крестом вместо подписи второй стороны. Ника везёт его барону.",
+   "status": "active",
+   "existsSince": null
+  },
+  {
+   "key": "bran-shield",
+   "kind": "item",
+   "name": "Дубовый щит с колесом",
+   "description": "Круглый щит мостовой стражи с железным ободом; колесо на нём Бран нарисовал сам, когда ушёл со службы.",
+   "status": "active",
+   "existsSince": null
+  },
+  {
+   "key": "leta-satchel",
+   "kind": "item",
+   "name": "Сумка путевой лекарки",
+   "description": "Бинты, корпия, травяной бальзам и иголка с шёлковой нитью: всё, чтобы залатать путника до ближайшего храма.",
+   "status": "active",
+   "existsSince": null
+  },
+  {
+   "key": "ivar-coin",
+   "kind": "item",
+   "name": "Серебряная марка за песню",
+   "description": "Монета, которую трактирщица из Велмора дала Ивару за балладу о мосте. Ивар бережёт её на удачу.",
+   "status": "active",
+   "existsSince": null
+  },
+  {
+   "key": "oma-ledger",
+   "kind": "item",
+   "name": "Тетрадь архивариуса",
+   "description": "Тетрадь с выписками из баронских грамот: печати управляющих за двадцать лет, их подписи и почерки.",
+   "status": "active",
+   "existsSince": null
+  },
+  {
+   "key": "taras-rope",
+   "kind": "item",
+   "name": "Моток верёвки",
+   "description": "Пятьдесят футов пеньковой верёвки. Тарас вяжет на ней узлы, которыми отмечает пройденные мили.",
+   "status": "active",
+   "existsSince": null
+  }
+ ],
+ "party": [
+  "bran",
+  "leta",
+  "ivar",
+  "oma",
+  "taras"
+ ],
+ "possessions": [
+  {
+   "item": "sealed-letter",
+   "holder": "nika",
+   "quantity": 1,
+   "catalog": "wax-seal-kit"
+  },
+  {
+   "item": "bran-shield",
+   "holder": "bran",
+   "quantity": 1,
+   "catalog": "oak-buckler"
+  },
+  {
+   "item": "leta-satchel",
+   "holder": "leta",
+   "quantity": 1,
+   "catalog": "herbalist-pouch"
+  },
+  {
+   "item": "ivar-coin",
+   "holder": "ivar",
+   "quantity": 1,
+   "catalog": "silver-mark"
+  },
+  {
+   "item": "oma-ledger",
+   "holder": "oma",
+   "quantity": 1,
+   "catalog": "merchant-ledger"
+  },
+  {
+   "item": "taras-rope",
+   "holder": "taras",
+   "quantity": 1,
+   "catalog": "hemp-rope"
+  }
+ ],
+ "encounters": [
+  {
+   "key": "cellar-raid",
+   "title": "Гости из погреба",
+   "location": "kitchen-cellar",
+   "trigger": "Вечер 1, сцена 4. Лазутчики Вальда поднимаются из старого водостока в погреб и лезут через люк на кухню, чтобы забрать письмо, пока все в зале. Бой начинается, когда кто-то из героев входит на кухню, услышав грохот кастрюль или крик кухарки, или когда разбойники выбегают в зал. Цель разбойников — сумка Ники: если один из них схватит её (действие рядом с Никой или её сумкой), он бежит обратно к люку. Сумку можно отбить: схватившего достаточно сбить с ног, схватить или уронить до нуля хитов. Мирный путь: тот, кто громко назовёт капитана по имени и скажет, что в корчме знают о шпионе (проверка Харизмы (Запугивание) Сл 13), заставляет последнего лазутчика бросить оружие и уйти в погреб. Тактика: лазутчики стреляют из-за бочек и котлов, разбойники лезут к двери в зал. Разбойник, оставшийся один, бросает ятаган и просит пощады. Пойманный разбойник может рассказать, сколько людей у капитана и что сигнал им подали фонарём с чердака.",
+   "battlefield": {
+    "width": 16,
+    "height": 12,
+    "difficult": [
+     {
+      "x": 10,
+      "y": 4
+     },
+     {
+      "x": 10,
+      "y": 5
+     },
+     {
+      "x": 10,
+      "y": 6
+     },
+     {
+      "x": 10,
+      "y": 7
+     },
+     {
+      "x": 11,
+      "y": 5
+     },
+     {
+      "x": 11,
+      "y": 6
+     },
+     {
+      "x": 3,
+      "y": 10
+     },
+     {
+      "x": 4,
+      "y": 10
+     }
+    ],
+    "cover": [
+     {
+      "x": 5,
+      "y": 5,
+      "level": "half"
+     },
+     {
+      "x": 6,
+      "y": 5,
+      "level": "half"
+     },
+     {
+      "x": 7,
+      "y": 5,
+      "level": "half"
+     },
+     {
+      "x": 5,
+      "y": 0,
+      "level": "three-quarters"
+     },
+     {
+      "x": 6,
+      "y": 0,
+      "level": "three-quarters"
+     },
+     {
+      "x": 13,
+      "y": 2,
+      "level": "half"
+     },
+     {
+      "x": 14,
+      "y": 2,
+      "level": "half"
+     },
+     {
+      "x": 13,
+      "y": 9,
+      "level": "half"
+     },
+     {
+      "x": 14,
+      "y": 9,
+      "level": "half"
+     },
+     {
+      "x": 12,
+      "y": 6,
+      "level": "half"
+     }
+    ]
+   },
+   "combatants": [
+    {
+     "entity": "bran",
+     "side": "party",
+     "position": {
+      "x": 1,
+      "y": 5
+     }
+    },
+    {
+     "entity": "leta",
+     "side": "party",
+     "position": {
+      "x": 1,
+      "y": 6
+     }
+    },
+    {
+     "entity": "ivar",
+     "side": "party",
+     "position": {
+      "x": 2,
+      "y": 4
+     }
+    },
+    {
+     "entity": "oma",
+     "side": "party",
+     "position": {
+      "x": 2,
+      "y": 7
+     }
+    },
+    {
+     "entity": "taras",
+     "side": "party",
+     "position": {
+      "x": 0,
+      "y": 6
+     }
+    },
+    {
+     "entity": "cellar-raid-scout-1",
+     "side": "hostile",
+     "position": {
+      "x": 13,
+      "y": 5
+     }
+    },
+    {
+     "entity": "cellar-raid-scout-2",
+     "side": "hostile",
+     "position": {
+      "x": 14,
+      "y": 7
+     }
+    },
+    {
+     "entity": "cellar-raid-bandit-1",
+     "side": "hostile",
+     "position": {
+      "x": 12,
+      "y": 4
+     }
+    },
+    {
+     "entity": "cellar-raid-bandit-2",
+     "side": "hostile",
+     "position": {
+      "x": 12,
+      "y": 8
+     }
+    },
+    {
+     "entity": "cellar-raid-bandit-3",
+     "side": "hostile",
+     "position": {
+      "x": 15,
+      "y": 6
+     }
+    }
+   ]
+  },
+  {
+   "key": "yard-stand",
+   "title": "Двор под дождём",
+   "location": "stable-yard",
+   "trigger": "Вечер 1, сцена 7. Перед рассветом Кривой Вальд выходит со своими людьми из темноты к воротам и требует письмо. Бой начинается, когда разговор у ворот кончается ничем, когда срабатывает ловушка героев или когда разбойники бросаются к крыльцу. Двор раскис: лужи — труднопроходимая местность, телега и колодец дают укрытие. Цель Вальда — письмо и Ника; он не хочет терять людей. Выход без смерти: когда у Вальда остаётся меньше половины хитов, он кричит «Хватит!» и предлагает сделку — его люди уходят, письмо остаётся у героев, но Савву он забирает с собой. Когда у него остаётся четверть хитов или меньше, он сдаётся, если его окружили, или бежит к воротам и в лес. Если Вальд сдался или бежал, громилы и разбойники бросают оружие или разбегаются. Мастиф уходит в конюшню, если ему бросить окорок или попасть по нему атакой ближнего боя (одно действие). Тактика: громилы идут на того, кто ближе к Нике; разбойники стреляют из-за телеги; Вальд держится у ворот, пока его люди не связали героев боем, и сам вступает во второй раунд.",
+   "battlefield": {
+    "width": 18,
+    "height": 12,
+    "difficult": [
+     {
+      "x": 5,
+      "y": 4
+     },
+     {
+      "x": 6,
+      "y": 4
+     },
+     {
+      "x": 6,
+      "y": 5
+     },
+     {
+      "x": 7,
+      "y": 5
+     },
+     {
+      "x": 9,
+      "y": 8
+     },
+     {
+      "x": 10,
+      "y": 8
+     },
+     {
+      "x": 10,
+      "y": 9
+     },
+     {
+      "x": 11,
+      "y": 9
+     },
+     {
+      "x": 12,
+      "y": 3
+     },
+     {
+      "x": 13,
+      "y": 3
+     },
+     {
+      "x": 4,
+      "y": 9
+     },
+     {
+      "x": 5,
+      "y": 9
+     }
+    ],
+    "cover": [
+     {
+      "x": 8,
+      "y": 6,
+      "level": "half"
+     },
+     {
+      "x": 9,
+      "y": 6,
+      "level": "half"
+     },
+     {
+      "x": 10,
+      "y": 6,
+      "level": "half"
+     },
+     {
+      "x": 14,
+      "y": 8,
+      "level": "three-quarters"
+     },
+     {
+      "x": 3,
+      "y": 1,
+      "level": "half"
+     },
+     {
+      "x": 7,
+      "y": 1,
+      "level": "half"
+     },
+     {
+      "x": 11,
+      "y": 1,
+      "level": "half"
+     },
+     {
+      "x": 15,
+      "y": 1,
+      "level": "half"
+     }
+    ]
+   },
+   "combatants": [
+    {
+     "entity": "bran",
+     "side": "party",
+     "position": {
+      "x": 1,
+      "y": 5
+     }
+    },
+    {
+     "entity": "leta",
+     "side": "party",
+     "position": {
+      "x": 1,
+      "y": 6
+     }
+    },
+    {
+     "entity": "ivar",
+     "side": "party",
+     "position": {
+      "x": 2,
+      "y": 4
+     }
+    },
+    {
+     "entity": "oma",
+     "side": "party",
+     "position": {
+      "x": 2,
+      "y": 7
+     }
+    },
+    {
+     "entity": "taras",
+     "side": "party",
+     "position": {
+      "x": 0,
+      "y": 6
+     }
+    },
+    {
+     "entity": "vald",
+     "side": "hostile",
+     "position": {
+      "x": 16,
+      "y": 6
+     }
+    },
+    {
+     "entity": "yard-stand-tough-1",
+     "side": "hostile",
+     "position": {
+      "x": 15,
+      "y": 5
+     }
+    },
+    {
+     "entity": "yard-stand-tough-2",
+     "side": "hostile",
+     "position": {
+      "x": 15,
+      "y": 7
+     }
+    },
+    {
+     "entity": "yard-stand-bandit-1",
+     "side": "hostile",
+     "position": {
+      "x": 14,
+      "y": 4
+     }
+    },
+    {
+     "entity": "yard-stand-bandit-2",
+     "side": "hostile",
+     "position": {
+      "x": 14,
+      "y": 8
+     }
+    },
+    {
+     "entity": "yard-stand-mastiff-1",
+     "side": "hostile",
+     "position": {
+      "x": 13,
+      "y": 6
+     }
+    }
+   ]
+  }
+ ],
+ "maps": [
+  {
+   "region": "world-map",
+   "pins": [
+    {
+     "place": "upper-rooms",
+     "x": 0.42,
+     "y": 0.38
+    },
+    {
+     "place": "common-room",
+     "x": 0.33,
+     "y": 0.63
+    },
+    {
+     "place": "kitchen-cellar",
+     "x": 0.62,
+     "y": 0.62
+    },
+    {
+     "place": "stable-yard",
+     "x": 0.88,
+     "y": 0.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,472 @@
+/*
+ * The started fight as one sheet across the book (ADR 0078 §1): the pages give way to one sheet of
+ * paper; its head holds the round, the faces in order and the tools, the battle map takes the rest
+ * with the chosen figure's slip beside it (under it on a narrow screen), the foot the last line.
+ */
+.spread.is-sheet > .page {
+  display: none;
+}
+/* One page at a time: the fight starts from the page the bookmark opens, not only from «Стол». */
+.is-narrow-start {
+  display: none;
+}
+@media (max-width: 900px), (max-height: 500px) {
+  .is-narrow-start {
+    display: flex;
+    margin: 4px 0 12px;
+  }
+}
+.sheet-layer {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 4px;
+  background:
+    var(--paper) center / 420px,
+    var(--paper-c);
+  color: var(--ink);
+  box-shadow: inset 0 0 60px -20px rgb(70 45 20 / 45%);
+}
+.fsheet {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 8px;
+  padding: 8px 14px 8px;
+}
+
+/* The head: title, round, faces, tools */
+.fsheet-head {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.fsheet-title {
+  min-width: 0;
+  max-width: 260px;
+}
+.fsheet-title .eyebrow {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+}
+.fsheet-title h2 {
+  margin: 2px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.05;
+}
+.round-label {
+  display: grid;
+  justify-items: center;
+  min-width: 56px;
+  padding: 3px 10px 4px;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--paper-c) 70%, var(--accent));
+  box-shadow: 0 2px 0 rgb(0 0 0 / 12%);
+}
+.round-label small {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.round-label b {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.faces {
+  display: flex;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  padding: 20px 6px 4px;
+  position: relative;
+  overflow-x: auto;
+  list-style: none;
+  scrollbar-width: thin;
+  /* A shadow at a side with more faces beyond it; the paper covers it at the end. */
+  background:
+    linear-gradient(to right, var(--paper-c) 30%, transparent) left center / 28px 100% no-repeat
+      local,
+    linear-gradient(to left, var(--paper-c) 30%, transparent) right center / 28px 100% no-repeat
+      local,
+    radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / 22%), transparent) left center / 12px 100%
+      no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / 22%), transparent) right center / 12px
+      100% no-repeat scroll;
+}
+.faces li {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  width: 64px;
+}
+.face {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 2px solid var(--accent-ink);
+  border-radius: 50%;
+  background: #15100c;
+  color: var(--paper-c);
+  cursor: pointer;
+}
+.face img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+}
+.face-letter {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+.faces .side-hostile .face {
+  border-color: var(--danger);
+}
+.faces .is-turn .face {
+  box-shadow:
+    0 0 0 3px var(--accent),
+    0 0 14px 2px var(--accent);
+}
+.faces .is-picked .face {
+  outline: 2px dashed var(--ink);
+  outline-offset: 3px;
+}
+.faces .is-down {
+  opacity: 0.45;
+  filter: grayscale(1);
+}
+.face-flag {
+  position: absolute;
+  top: -19px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 6px;
+  border-radius: 3px;
+  background: var(--ink);
+  color: var(--paper-c);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.face-init {
+  position: absolute;
+  right: -8px;
+  bottom: -5px;
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 3px;
+  border: 1px solid var(--rule);
+  border-radius: 11px;
+  background: var(--paper-c);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.face-cond {
+  position: absolute;
+  left: -6px;
+  top: -4px;
+  display: grid;
+  place-items: center;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: var(--speech);
+  color: #fff;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+}
+.face-bar,
+.slip-bar {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: -9px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgb(0 0 0 / 22%);
+  overflow: hidden;
+}
+.face-bar::before,
+.slip-bar::before,
+.token-bar::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--hp) * 100%);
+  background: color-mix(in srgb, var(--ok) calc(var(--hp) * 100%), var(--danger));
+}
+.face-name {
+  max-width: 64px;
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.fsheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  max-width: 300px;
+}
+
+/* The body: the map and the slip */
+.fsheet-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(270px, 26vw, 370px);
+  gap: 14px;
+  min-height: 0;
+}
+.fsheet-board {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.fsheet-board .board {
+  width: min(100cqw, calc(100cqh * var(--gw) / var(--gh)));
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 55%),
+    0 10px 26px -10px rgb(0 0 0 / 60%);
+}
+.fsheet-board .token {
+  cursor: grab;
+}
+.fsheet.is-targeting .fsheet-board .token:not(.is-target, .is-picked) {
+  opacity: 0.55;
+}
+
+/* The foot */
+.fsheet-foot {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+.fsheet-event {
+  margin: 0;
+  overflow: hidden;
+  color: var(--ink-soft);
+  font-family: var(--font-body);
+  font-style: italic;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.next-turn {
+  min-height: 44px;
+}
+
+/* The summary after the fight */
+.fsheet.is-summary {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.summary {
+  min-height: 0;
+  overflow-y: auto;
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 6px 4px 12px;
+}
+.summary-lead {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+.summary-said {
+  margin-left: 0.4em;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  white-space: nowrap;
+}
+.summary-note {
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+}
+.summary-table th,
+.summary-table td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+}
+.summary-table th {
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.summary-table tr.side-hostile td:first-child {
+  box-shadow: inset 3px 0 0 var(--danger);
+}
+.summary-log {
+  margin-top: 16px;
+}
+
+/* A narrow screen: the book is one page; the slip goes under the map and the sheet scrolls. */
+@media (max-width: 900px), (max-height: 500px) {
+  .fsheet {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding: 8px 10px 0;
+  }
+  .fsheet > * {
+    flex: none;
+  }
+  .fsheet-body {
+    min-height: auto;
+  }
+  .slip {
+    overflow: visible;
+    /* Brought into view by a press (`fight-view.ts`): clear of the head above and the foot below. */
+    scroll-margin: 8px 0 64px;
+  }
+  .slip:empty {
+    display: none;
+  }
+  .fsheet-head {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      'title round'
+      'faces tools';
+    gap: 4px 10px;
+  }
+  .fsheet-title {
+    grid-area: title;
+    max-width: none;
+  }
+  .round-label {
+    grid-area: round;
+  }
+  .faces {
+    grid-area: faces;
+  }
+  .fsheet-tools {
+    grid-area: tools;
+  }
+  .fsheet-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fsheet-board {
+    container-type: inline-size;
+  }
+  .fsheet-board .board {
+    width: 100%;
+  }
+  .fsheet-foot {
+    position: sticky;
+    z-index: 6;
+    bottom: -8px;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    padding: 6px 0;
+    background: var(--paper-c);
+  }
+  .fsheet-event {
+    display: none;
+  }
+}
+
+/* Below a wide desk the tools are a square of icons with short words: the faces and the map get the room. */
+@media (max-width: 1280px) {
+  .fsheet-tools {
+    display: grid;
+    /* Five tools since «По области» (offline Stage 1580): three and two, not a third row. */
+    grid-template-columns: repeat(3, 76px);
+    gap: 4px;
+    align-self: center;
+    max-width: none;
+  }
+  .fsheet-tools .tool-tag {
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 1px;
+    width: 76px;
+    min-height: 44px;
+    padding: 3px 2px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    line-height: 1.1;
+  }
+  .fsheet-tools .tool-tag .icon {
+    width: 18px;
+    height: 18px;
+  }
+  .fsheet-tools .tool-tag span {
+    white-space: nowrap;
+  }
+}
+
+/* A phone: the faces take the width, the tools one row under them. */
+@media (max-width: 480px) {
+  .fsheet-head {
+    grid-template-areas:
+      'title round'
+      'faces faces'
+      'tools tools';
+  }
+  .fsheet-title h2 {
+    font-size: 1.15rem;
+  }
+  .round-label {
+    min-width: 48px;
+    padding: 2px 8px;
+  }
+  .round-label b {
+    font-size: 1.3rem;
+  }
+  .fsheet-tools {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .fsheet-tools .tool-tag {
+    width: auto;
+  }
+  /* The foot's three buttons on a phone: the quiet pair keeps its icons, the words go. */
+  .foot-tags .end-tag {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  .foot-tags .end-tag span {
+    display: none;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-01; this record is written by the same session, which saw every word below typed and his answers in a question card.",
+  "context": "The owner asked whether the current version (main 14a43766, the offline table, deployed) has a worked-out fight. The session checked the code and the live site and answered no: initiative, turns, foes' hit points by ±1/−5/−10 and the board with figures, but no attack against armour class, no conditions, no death saves, no way to add a creature, heroes' hit points only on the phones, the fight a half of a spread. Asked whether to make a stage of it now or after the evening at a real table.",
+  "words": [
+    "Проверь, текущая версия с книжным интерфейсом имеет проработанную боевку?",
+    "Делать сейчас"
+  ],
+  "answers": {
+    "automation": "Книга подсказывает (Recommended): the DM picks who strikes and whom; the attack is rolled and compared with the armour class by the book (hit / miss / critical); the damage is applied with one press; the DM can correct it.",
+    "heroes_hit_points": "С телефонов игроков: a player's phone sends the hero's hit points to the DM's book over the relay (internet needed); without the network the DM does not see them. Chosen against the session's recommendation (the DM keeps them in the book).",
+    "scope": [
+      "Состояния и смерть: the 5e conditions with a duration in rounds, concentration, death saving throws for a hero (and on the player's card)",
+      "Участники по ходу: reinforcements or an NPC added in the middle of a fight, a creature removed, a turn delayed",
+      "Поле боя: speed and the attack's reach from a figure, difficult ground and cover from the book on the board",
+      "Журнал и итог: the fight's log and a summary after it (who fell, how many rounds; experience was offered but the books carry no challenge rating)"
+    ],
+    "known_before": "«Бой не должен быть мелким. Сделай его на весь экран.» (2026-11-25, reviews/OWNER_BOOK_LOOSE_ENDS_2026-11-25.json): applied to the table's fight without asking again."
+  },
+  "decision": "Offline Stage 1340 «the fight, worked through», work order OFFLINE_1340, ADR 0078 (amends ADR 0077: the relay carries a hero's status besides rolls). Merging, deployment of the client and of the relay stay the owner's."
+}

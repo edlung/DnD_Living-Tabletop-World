@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "tao": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "mira": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "oren": {
+      "gender": "m",
+      "build": "cleric-pilgrim",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "seya": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "ryu": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "nala": {
+      "gender": "f",
+      "build": "ranger-archer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "eido": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

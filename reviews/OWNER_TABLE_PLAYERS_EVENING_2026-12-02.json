@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Offline Stage 1600 (several groups of players for one book) stood as pull request 172, validated locally. The session asked «Слить #172 и перейти к этапу 1610 (начало и конец вечера для игроков)?». Stage 1610 is finding 15 of the second readiness pass (`reviews/OWNER_TABLE_SECOND_PASS_2026-12-02.json`): nothing for the players at an evening's start and end — no «в прошлый раз» on the TV, the journal not printable, no view of the story's end.",
+  "words": ["Да, слить и дальше"],
+  "decision": "Pull request 172 is to be merged and offline Stage 1610 is authorized as its own pull request. GitHub Actions had an outage when the word came, so no check ran on pull request 172; the session held the merge until the checks run or the owner says to merge without them, and built Stage 1610 on top of Stage 1600's branch meanwhile. The session read «и дальше» as the stage it had named, 1610; Stage 1620, queue 3 and finding 17 stay unauthorized. The stage's details (ADR 0099: what the table is told and what it is not) are the session's and the owner's to overrule. Deploying stays the owner's."
+}

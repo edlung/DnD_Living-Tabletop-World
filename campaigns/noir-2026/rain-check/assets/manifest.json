@@ -1110,6 +1110,258 @@
       "references": [
         "cover.png"
       ]
+    },
+    {
+      "id": "depot-shot-foe-2",
+      "title": "Наёмный ловец 2",
+      "file": "depot-shot-foe-2.png",
+      "runtimeFile": "runtime/depot-shot-foe-2.webp",
+      "sha256": "6973c080c7b03d3ebdbb017c6395b14cfcd392a9e070b7b77feea16537f4c522",
+      "runtimeSha256": "28f9b0afffc14fc3362d235513b9788bfa244ea5944c76ddf5c36158b9aa63b3",
+      "width": 954,
+      "height": 954,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/depot-shot-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "depot-shot-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as depot-shot-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "depot-shot-foe-3",
+      "title": "Наёмный ловец 3",
+      "file": "depot-shot-foe-3.png",
+      "runtimeFile": "runtime/depot-shot-foe-3.webp",
+      "sha256": "018531cecf0afe233c21254abc55003bdc05dd4aceae3982da4a28550ef2ff29",
+      "runtimeSha256": "d78d40dd786a772fcd7140ffb027da2fb35a606ec811f15665aad07bf0d69b83",
+      "width": 882,
+      "height": 882,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/depot-shot-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "depot-shot-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as depot-shot-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "depot-shot-foe-4",
+      "title": "Наёмный ловец 4",
+      "file": "depot-shot-foe-4.png",
+      "runtimeFile": "runtime/depot-shot-foe-4.webp",
+      "sha256": "ae409b09bc3e65b7b3942a47c5ef2e2faa82a3336780fd3644b078b85a377f67",
+      "runtimeSha256": "343cc2cfc95ec97dd2322cd5c6460f3646b0ac4c702eadc5632117ca5046136c",
+      "width": 950,
+      "height": 950,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/depot-shot-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "depot-shot-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as depot-shot-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "depot-shot-foe-5",
+      "title": "Наёмный ловец 5",
+      "file": "depot-shot-foe-5.png",
+      "runtimeFile": "runtime/depot-shot-foe-5.webp",
+      "sha256": "b37cf902a3839eea4c8b021df244ed95a0e8540532bb12c13647f635000b37e4",
+      "runtimeSha256": "8543c00192d058744d16ba99f0a2ca7870fa193cadd653fd4202e5be9e652c0c",
+      "width": 967,
+      "height": 967,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/depot-shot-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "depot-shot-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as depot-shot-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 5: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "depot-shot-foe-6",
+      "title": "Наёмный ловец 6",
+      "file": "depot-shot-foe-6.png",
+      "runtimeFile": "runtime/depot-shot-foe-6.webp",
+      "sha256": "6e46fd28450505690ee12087405bb90bb0a24dd970e13a231e7a94f732542305",
+      "runtimeSha256": "cd9361aee23915ed96f031d42fa9e8521bb13d03022fc40ec818ec5574125e79",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/depot-shot-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "depot-shot-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as depot-shot-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 6: Мокрая кепка, нож и самострел под полой; пришёл по анонимному звонку за двадцатью кронами и не спрашивает, кто платит. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "dock-catchers-foe-2",
+      "title": "Наёмный ловец 1",
+      "file": "dock-catchers-foe-2.png",
+      "runtimeFile": "runtime/dock-catchers-foe-2.webp",
+      "sha256": "dee75e0ca9c35275610e5a5e8e116aee67ff1c300b5ff290a7cbc83ab57a61b7",
+      "runtimeSha256": "906a9405609fe3a1e2270c30d656218c60236c9a9e3808b1191a60eb56b40e4c",
+      "width": 887,
+      "height": 887,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/dock-catchers-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-catchers-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as dock-catchers-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 1: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "dock-catchers-foe-3",
+      "title": "Наёмный ловец 2",
+      "file": "dock-catchers-foe-3.png",
+      "runtimeFile": "runtime/dock-catchers-foe-3.webp",
+      "sha256": "caa4b0f87e08ba4b4360c20e8fbc6832f273e3219dad9a52f105f0eb4f3e09aa",
+      "runtimeSha256": "a006ee101b1589d918979b9cf4adc3e8982dd3b5e4ef01248d4bb4d9dde177c9",
+      "width": 929,
+      "height": 929,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/dock-catchers-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-catchers-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as dock-catchers-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "dock-catchers-foe-4",
+      "title": "Наёмный ловец 3",
+      "file": "dock-catchers-foe-4.png",
+      "runtimeFile": "runtime/dock-catchers-foe-4.webp",
+      "sha256": "a8f7cc34c4cef32d7ea412a3afeb44b0ee5ad866aa950a26943a50fca5ea1dc3",
+      "runtimeSha256": "4ecb62d400f34c243f54c8fe4a2c0f1631a57e2ce43fa3ada43a7f9f46aea322",
+      "width": 958,
+      "height": 958,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/dock-catchers-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-catchers-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as dock-catchers-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "dock-catchers-foe-5",
+      "title": "Наёмный ловец 3",
+      "file": "dock-catchers-foe-5.png",
+      "runtimeFile": "runtime/dock-catchers-foe-5.webp",
+      "sha256": "07a689a6c9166b5f57d7fb1c9cc76f5f426576a886956dfa62f6c31bb63882d2",
+      "runtimeSha256": "0f54671805fe4070ec83bd8371d4c419d7204b8d3ae263d485ab707fb28fdf58",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/dock-catchers-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-catchers-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as dock-catchers-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 3: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "dock-catchers-foe-6",
+      "title": "Наёмный ловец 4",
+      "file": "dock-catchers-foe-6.png",
+      "runtimeFile": "runtime/dock-catchers-foe-6.webp",
+      "sha256": "c35edef6426bb2c997665780d7584902ed56eb27cc546d4949132deeb24964ee",
+      "runtimeSha256": "2548d478b8fc687a257b4dfc2419382bb61dadc2da598c537412ccaa0b9b4ba0",
+      "width": 984,
+      "height": 984,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/dock-catchers-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "dock-catchers-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as dock-catchers-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 4: Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an indigo scarf over the lower face, thick gloves, a long coil of rope or chain at the hip; walking forward; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "market-scouts-foe-3",
+      "title": "Наёмный ловец 1",
+      "file": "market-scouts-foe-3.png",
+      "runtimeFile": "runtime/market-scouts-foe-3.webp",
+      "sha256": "efb14e615d952de60a25b91e597762477174f5dc5eb2141cbb991e302973576c",
+      "runtimeSha256": "f4cd733811c5c739e1b89d5405034631cb1e6ff9ffde4c0077e842211f92c40c",
+      "width": 938,
+      "height": 938,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/market-scouts-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "market-scouts-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as market-scouts-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 1: Мокрая кепка, нож за голенищем, самострел под полой; часовщики наняли его на один вечер, и за чужое пальто он держится, пока платят. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "market-scouts-foe-4",
+      "title": "Наёмный ловец 2",
+      "file": "market-scouts-foe-4.png",
+      "runtimeFile": "runtime/market-scouts-foe-4.webp",
+      "sha256": "742119a800b95f8bcd42fc58b40d4002d6a6e9f85bcbd71eb0e49ab1fa1018e8",
+      "runtimeSha256": "2497cc2ff103daf97fe80a23bd6046992aa366672d4133aa4f4c0c8afbd8d3eb",
+      "width": 1249,
+      "height": 1249,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/rain-check/out/market-scouts-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "market-scouts-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as market-scouts-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Наёмный ловец 2: Мокрая кепка, нож за голенищем, самострел под полой; часовщики наняли его на один вечер, и за чужое пальто он держится, пока платят. This figure is one of 12 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated noir for adults, painterly gouache and oil with confident ink lines and crisp readable silhouettes, a fictional rain-soaked 1930s-inspired European city of trams, dial telephones, paper insurance policies and hat brims; perpetual rain, wet cobbles and slate roofs, neon signs reflected in puddles; palette of wet asphalt black, slate blue and graphite, sodium-lamp amber, with a single accent of neon red and one of cold teal; melancholy, tension and grief, film-noir light and shadow. No gore, no blood, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

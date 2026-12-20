@@ -1,0 +1,12 @@
+{
+  "file": "opening.webp",
+  "location": "alder-crossing",
+  "reveal": "opening",
+  "generator": "OpenAI imagegen (Codex CLI)",
+  "generatedOn": "2026-12-03",
+  "original": "cover.png",
+  "originalSha256": "3e3741273f5b214621b265e352336f08afc2fe57338bf5c928f433bf3cdfc260",
+  "sha256": "1303482c0acd869d4d35aa49a8e8c77ea49484d65604c4612cbf76d446e6ae19",
+  "prompt": "Landscape 3:2 (1536x1024) book opening illustration. A lonely two-storey timber roadside inn named the Broken Wheel at night in a violent thunderstorm on a muddy royal road; warm golden light in its windows, a broken cart wheel hanging as the inn sign and swinging in the wind, rain sheeting down; a lone courier on a lathered horse arriving at the yard gate, hunched in the saddle; far behind, lightning shows an old stone toll bridge over a swollen river and an alder forest. Mood: shelter, mystery, a hint of danger. Style: painterly storybook fantasy illustration in the same hand-painted technique as the attached reference image (match only its painting technique, brushwork and finish, NOT its subject, characters or palette): gouache and oil glazes, soft edges, warm candle-amber light against rain-blue night shadows, classic medieval high-fantasy roadside inn on a stormy night, cosy with a little danger, no gore, no blood. No text, letters, runes, captions, logos, borders, frames or watermarks anywhere.",
+  "alt": "Корчма «Сломанное колесо» в грозовую ночь — Ночь в «Сломанном колесе»"
+}

@@ -1,0 +1,132 @@
+{
+  "id": "mixed-ages-2026/silent-frequency",
+  "checked": 18,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть в sessions-1.json#[1].scenes[1].play; там же «Марк признаёт, что ящик взял Олег», а sessions-1.json#[1].dmNote прямо называет это главным раскрытием второго вечера. Дорожки Розы и Ады по world.json#.truth[4] дают новое (распоряжение, бирку, ведомость), но кто получил ящик и что итог ложный, стол знает уже со второго из восьми вечеров."
+    },
+    {
+      "finding": "F02",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.truth[6] и sessions-4.json#[0].scenes[1].play подтверждают: Эльза принимает заявку без разбирательства и шлёт сухие вещи всем. Но вывод «вечера 2, 4 и 6 — побочный спор» преувеличен: от разбора зависят единственные светокапсулы ночи (sessions-2.json#[1].scenes[2].play), вина кинотеатра и судьба Марка; без расследования док остаётся без капсул (table-routes.json#.refusal.ending)."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в world.json#.truth[2]. Мотив у приписки в тексте есть: отвести вопросы и измотать Юрия, чтобы он подписал ящик (sessions-2.json#[1].dmNote), так что план не совсем необъясним. Но он шаткий: Юрий из-за той же приписки уже знает о «чужом ящике» (sessions-2.json#[0].scenes[1].play). Ветвящаяся бухгалтерия в sessions-4.json#[1].scenes[2].play действительно тяжела для ведущего."
+    },
+    {
+      "finding": "F04",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Реплика Марка стоит в sessions-1.json#[1].readAloud. Уже в sessions-1.json#[0].scenes[1].play Тим называет Марка тем, кому отдал обложки. Ни один поворот (почерк, записка Юрия, ведомость) не переворачивает ролей: все НИП в итоге те, кем кажутся."
+    },
+    {
+      "finding": "F05",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Фраза «Работникам передано» есть только в world.json#.opening: такого документа в студии нигде нет, а ложный итог везде звучит иначе (handouts.json#[1].text). «На двух полосках один адрес» спорит с sessions-1.json#[0].scenes[0].readAloud и handouts.json#[0].text, где адрес стоит на общей обложке. Ошибки реальны, но это локальная правка двух фраз пролога, как и похожий F22, который критик отнёс к мелким."
+    },
+    {
+      "finding": "F06",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "В sessions-1.json пост не упомянут, а первый прописанный контакт с Эльзой — только sessions-4.json#[0].scenes[1].play, хотя пост подсказывается и раньше (sessions-2.json#[0].scenes[2].play, sessions-3.json#[0].scenes[2].play). Но ведущий не «без текста»: у него карточка cast.json#.npcs[3] без привязки ко времени, world.json#.truth[6] и оговорка о ранней заявке (sessions-4.json#[0].consequences[0]). Звонок Марка в первый вечер раскрыться не может: он случается только после вечера 6."
+    },
+    {
+      "finding": "F07",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "То, что проводник один, впервые звучит в sessions-4.json#[0].scenes[1].play, а в handouts.json#[0].text «человек» — это собеседник для согласования. Но потребность в проводнике для четвёрки посеяна уже в вечере 5: «согласованного сопровождающего… дорогу вниз в такую ночь знает не каждый» (sessions-3.json#[0].scenes[2].play). Цена для невыбранной группы — только открытая строка (world.json#.endings[0].cost)."
+    },
+    {
+      "finding": "F08",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Рисунок «один/одна пара делает X, другой Y, третий Z» есть в плане 13 сцен из 24: sessions-1.json#[0].scenes[2], [1].scenes[0–1]; sessions-2.json#[0].scenes[0], [1].scenes[0–1]; sessions-3.json#[0].scenes[0], [0].scenes[2], [1].scenes[0], [1].scenes[2]; sessions-4.json#[0].scenes[0–2]. Вечер 7 действительно почти целиком — репетиция и согласование заявки."
+    },
+    {
+      "finding": "F09",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "У Аси нет НИП-связки и заданной ошибки (cast.json#.heroes[2]), а финал спрашивает «что исправила Ася» (sessions-4.json#[1].scenes[2].play). Однако она не обязательна («можно выбрать любых троих», README), получает внимание в вечерах 1, 2 и 6 (sessions-1.json#[0].spotlight[1], sessions-1.json#[1].scenes[0].play, sessions-3.json#[1].spotlight[2]) и может исправлять общие ошибки стола; Тимур получает две сцены, а не одну."
+    },
+    {
+      "finding": "F10",
+      "verdict": "refuted",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Критик неверно читает world.json#.tone: там «нет сверхъестественной угрозы», а не «нет сверхъестественного». world.json#.setting прямо накладывает мир на классы D&D: способности сохраняют правила и описываются сценическими эффектами, а героя и класс выбирают игроки (world.json#.tableGuidance[0]). Названия заклинаний стоят только в тексте ведущего (sessions-3.json#[0].scenes[1].play, encounters.json#[1].peaceful), не в тексте для чтения вслух; остаётся мелочь: нет готового сценического описания этих эффектов."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Первое упоминание комиссии в сценах — sessions-3.json#[1].scenes[0].play, в речи Ады. Раньше в тексте для игроков есть только «до рассвета» у людей Марка (sessions-2.json#[1].scenes[2].play) и в карманных слухах комиссии тоже нет, так что мотив сообщается, а не складывается."
+    },
+    {
+      "finding": "F12",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Все названные реплики на месте (sessions-3.json#[1].scenes[2].play, sessions-4.json#[0].readAloud, handouts.json#[4].text, handouts.json#[2].text, sessions-4.json#[1].scenes[1].readAloud), и тема действительно звучит часто. Но каждая фраза идёт через ремесло говорящего (учётчица, редактор, актёр на репетиции, координатор), и сам критик в npcVoices признаёт голоса различимыми, так что «сходятся в один авторский» — преувеличение."
+    },
+    {
+      "finding": "F13",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Правила действительно подаются репликами Ады (sessions-3.json#[1].scenes[0].play, около 50 слов) и Эльзы (sessions-4.json#[0].scenes[1].play, две фразы). Это не длинные абзацы и не «как вы знаете»: НИП сообщают новое. Реальная проблема — сложность самих правил, она уже учтена в F03."
+    },
+    {
+      "finding": "F14",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Подсказывающие пометки есть примерно в 6 из 24 троек выборов: sessions-1.json#[0].scenes[0].choices[1], [0].scenes[1].choices[2], [1].scenes[1].choices[2], [1].scenes[2].choices[2]; sessions-3.json#[1].scenes[1].choices[2], [1].scenes[2].choices[2]. Это не «большинство»: остальные варианты — нейтральные «сделать / частично / отложить». У сделки Марка выгода в плане сцены прописана («настоящий соблазн», sessions-3.json#[1].scenes[1].play), её портит лишь формулировка выбора."
+    },
+    {
+      "finding": "F15",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Запрет на поломку и гарантированную встречу подтверждают sessions-4.json#[1].scenes[1].play и sessions-4.json#[1].dmNote, неизвестного исхода в финале нет. Но «нет момента, где исход зависит от действия героев» неверно: в sessions-4.json#[1].scenes[0].play стол решает, кому отдать проводника, отдать ли микрофон Лиде или Севу и отвечает на последний ход Марка, и от этого зависят квитанции и судьба Марка."
+    },
+    {
+      "finding": "F16",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.endings[0–4] действительно различаются статусом квитанций. Судьба Ады, публикация Норы и подробности о Марке в финалах не описаны: вторая ось — только правило в sessions-4.json#[1].scenes[2].play. Но финал «Четверо нашли ответ» достижим не только при «беспричинном» исключении дока: его requires допускает и отказ Лиды от помощи, на который у неё есть право (cast.json#.npcs[1].boundary)."
+    },
+    {
+      "finding": "F17",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "sessions-2.json#[0].readAloud предполагает, что первый эфир был, хотя sessions-1.json#[0].scenes[2].choices[2] и consequences[2] допускают отказ. sessions-2.json#[1].readAloud ставит ящик у Олега, хотя sessions-1.json#[1].scenes[2].play разрешает начать дело на складе раньше. Расхождение реально, но касается двух фраз и боковых веток, а план сцены сам их оговаривает."
+    },
+    {
+      "finding": "F18",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Тим Серев (cast.json#.npcs[7]) и Тимур Рай (cast.json#.heroes[3]) — ученик и наставник, которые говорят друг с другом в одних сценах (sessions-1.json#[0].scenes[0].play, sessions-4.json#[0].scenes[0].play). Эльза Пах и Роза Пахт различаются одной буквой, Ася/Ада и Нора/Нина тоже близки; для стола, где все голоса озвучивает ведущий, это настоящая путаница. Пара Сев/Серев слабее остальных."
+    }
+  ]
+}

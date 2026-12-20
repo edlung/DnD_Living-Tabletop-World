@@ -17,7 +17,7 @@ const boundaries = /** @type {Boundaries} */ (
   JSON.parse(readFileSync(new URL('./workspace-boundaries.json', import.meta.url), 'utf8'))
 );
 const workspacePackages = Object.keys(boundaries.packages);
-/** The further public entry points ("@ltw/contracts/srd-items"): for server-side packages only. */
+/** Further public entry points a package declares (none since offline Stage 1270). */
 const furtherEntryPoints = Object.entries(boundaries.packages).flatMap(([name, rule]) =>
   Object.keys(rule.entryPoints ?? {}).map((subpath) => `${name}/${subpath.replace(/^\.\//, '')}`),
 );
@@ -76,11 +76,9 @@ export default defineConfig(
     name: 'ltw/ignores',
     ignores: [
       '**/node_modules/**',
+      'editions/lighthouse/runtime/*.js',
       '**/dist/**',
       '**/build/**',
-      'apps/web/build-server/**',
-      'output/playtest-*/**',
-      'docs/design/lighthouse-shelf/runtime/dice3d.min.js',
       '**/coverage/**',
       'playwright-report/**',
       'test-results/**',
@@ -133,12 +131,7 @@ export default defineConfig(
     // Standalone browser pages run classic scripts directly, outside the TypeScript program.
     ...tseslint.configs.disableTypeChecked,
     name: 'ltw/standalone-browser-pages',
-    files: [
-      'deploy/proxy/trust/**/*.js',
-      'apps/web/offline/*.js',
-      'docs/design/dm-book/*.js',
-      'docs/design/lighthouse-shelf/**/*.js',
-    ],
+    files: ['docs/design/dm-book/*.js', 'editions/lighthouse/**/*.js'],
     languageOptions: {
       ...tseslint.configs.disableTypeChecked.languageOptions,
       sourceType: 'script',
@@ -146,35 +139,16 @@ export default defineConfig(
     },
   },
   {
-    name: 'ltw/lighthouse-dice-modules',
-    files: ['docs/design/lighthouse-shelf/dice-3d/*.js'],
-    languageOptions: { sourceType: 'module' },
-  },
-  {
-    // Local mode's terminal helpers (deploy/local/): plain Node modules the launcher runs.
     ...tseslint.configs.disableTypeChecked,
-    name: 'ltw/standalone-node-tools',
-    files: [
-      'deploy/local/**/*.mjs',
-      'scripts/offline-table/**/*.mjs',
-      'apps/web/build-server.mjs',
-      'apps/web/vite.config.mjs',
-      'docs/design/lighthouse-shelf/*.mjs',
-      'scripts/campaign-library/*.mjs',
-      'scripts/campaign-rehearsal/*.mjs',
-      'scripts/campaign-balance/*.mjs',
-      'scripts/campaign-endurance/*.mjs',
-      'scripts/campaign-defeats/*.mjs',
-    ],
+    name: 'ltw/portable-book-tests',
+    files: ['scripts/offline-table/*.mjs', 'editions/lighthouse/*.mjs'],
   },
   {
     name: 'ltw/cli-entry-points',
     files: [
       'scripts/**/cli.ts',
       'scripts/offline-table/verify.mjs',
-      'scripts/offline-table/lan/lighthouse.mjs',
-      'apps/server/src/**/*-cli.ts',
-      'apps/server/src/main.ts',
+      'editions/lighthouse/lighthouse.mjs',
     ],
     rules: { 'no-console': 'off' },
   },

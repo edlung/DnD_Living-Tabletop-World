@@ -27,13 +27,21 @@ sealed interface PageMessage {
     /** LTW DM's page sets its TV's sound (0–100); read here as on iOS, and nothing follows. */
     data class TvSound(val on: Boolean, val volume: Int) : PageMessage
 
+    /** The local table client (offline Stage 1230): its book on the TV; read as on iOS, LTW DM's. */
+    data class TableTv(val book: String) : PageMessage
+
+    /** A table client's message between the DM's book and its TV, passed on unread. */
+    data class TableState(val data: String) : PageMessage
+
     companion object {
         private const val MAX_LENGTH = 1024
+        private const val TABLE_LIMIT = 65_536
+        private val BOOK_ID = Regex("^[a-z0-9][a-z0-9-]{0,63}$")
         private val PAIRING_CODE = Regex("^[A-HJKMNP-Z2-9]{8}$")
         private val CAMPAIGN_ID = Regex("^[A-Za-z0-9._:-]{1,128}$")
 
         fun parse(text: String): PageMessage? {
-            if (text.isEmpty() || text.length > MAX_LENGTH) return null
+            if (text.isEmpty() || text.length > TABLE_LIMIT) return null
             val tokener = JSONTokener(text)
             val json = try {
                 tokener.nextValue().also { if (tokener.nextClean() != 0.toChar()) return null }
@@ -41,6 +49,7 @@ sealed interface PageMessage {
                 return null
             }
             if (json !is JSONObject) return null
+            if (json.opt("type") != "table-state" && text.length > MAX_LENGTH) return null
             return when (json.opt("type")) {
                 "ready" -> Ready
                 "haptic" -> when (json.opt("kind")) {
@@ -66,6 +75,8 @@ sealed interface PageMessage {
                     val volume = whole(json.opt("volume"), 0..100)
                     if (on != null && volume != null) TvSound(on, volume) else null
                 }
+                "table-tv" -> (json.opt("book") as? String)?.takeIf(BOOK_ID::matches)?.let(::TableTv)
+                "table-state" -> (json.opt("data") as? String)?.takeIf { it.isNotEmpty() }?.let(::TableState)
                 else -> null
             }
         }

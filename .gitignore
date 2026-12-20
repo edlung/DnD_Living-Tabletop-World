@@ -5,10 +5,6 @@ node_modules/
 # Build output
 dist/
 build/
-apps/web/build-server/
-output/playtest-*/
-output/playtest-*.zip
-docs/design/offline-table/.packing-*/
 coverage/
 *.tsbuildinfo
 playwright-report/
@@ -31,6 +27,9 @@ test-results/
 # Logs
 *.log
 
+# Python bytecode (the campaign scripts run with `python3 -B`; a run without it leaves this)
+__pycache__/
+
 # Native apps (docs/adr/0070-native-apps.md §8): tool state and the owner's own signing
 .gradle/
 .kotlin/
@@ -46,3 +45,13 @@ Signing.local.xcconfig
 # root certificate is fetched for trust-here.
 deploy/local/moves/
 deploy/local/*.crt
+
+# The offline table demo (docs/design/offline-table): data and pictures cut from the repository by its tool
+docs/design/offline-table/generated/
+
+# The local client (apps/table): book packs made by scripts/table-packs/build.ts from the repository
+apps/table/public/packs/
+apps/table/packs-out/
+
+# SwiftPM build output (swift test in apps/ios/LTWShell)
+apps/ios/LTWShell/.build/

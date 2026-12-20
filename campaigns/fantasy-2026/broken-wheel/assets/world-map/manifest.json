@@ -1,0 +1,12 @@
+{
+  "about": "A cutaway of the inn, unlabelled. Pin positions in the table editions.",
+  "map": {
+    "file": "world-map.webp",
+    "sha256": "b2e79f5d8d874a054be3c9a7a32f61a29f275f0ea34884ecc14b39039d09e97f",
+    "originalSha256": "3fb8b8c7ee059ddd277fe4b4abe7ee31be0719e6696dc0a8bd7c01afefc31fb0",
+    "originalFile": "world-map.png",
+    "generated": "2026-12-03",
+    "prompt": "One beautifully illustrated cutaway view of a two-storey timber roadside inn, landscape 4:3 (1536x1152), front wall removed like a doll's house so all rooms are visible: upper floor with a corridor of small guest rooms (upper left and centre), ground floor with a big common room with a hearth (lower left and centre), a kitchen on the lower right with a cellar of barrels beneath it, and to the far right outside a rainy yard with a stable. Night, storm outside, warm light inside. No people, no writing, no labels, no numbers, no legend, no border; leave open readable space in every room for interactive pins. Style: painterly storybook fantasy illustration in the same hand-painted technique as the attached reference image (match only its painting technique, brushwork and finish, NOT its subject, characters or palette): gouache and oil glazes, soft edges, warm candle-amber light against rain-blue night shadows, classic medieval high-fantasy roadside inn on a stormy night, cosy with a little danger, no gore, no blood. No text, letters, runes, captions, logos, borders, frames or watermarks anywhere.",
+    "references": []
+  }
+}

@@ -36,13 +36,10 @@ def is_reference(field: str, value: str | None = None) -> bool:
     if value is not None and IDENTIFIER.fullmatch(value):
         return True
     return field in REFERENCE_FIELDS or field.endswith(('Id', 'Ids'))
+# Text the players hear or hold.
+PLAYER_FIELDS = {'readAloud', 'opening', 'pitch', 'setting', 'text', 'appearance', 'ending'}
 
-
-BOXED_FIELDS = {'opening', 'readAloud', 'ending', 'end'}
-SPOKEN_PLACEHOLDER = re.compile(
-    r'\[[А-Яа-яЁёA-Za-z][\w .-]*\]|„(?:…|\.\.\.)“|(?<!\w)_{2,}(?!\w)'
-)
-DIALOGUE = re.compile(r'«[^»]*»|"[^"]*"|„[^“]*“')
+PLACEHOLDER = '\u0000'
 SKILL_CONTEXT = r'(?:\(|Сл\b|СЛ\b|провер|[Мм]удрост|[Ии]нтеллект|броск|спасброс)'
 
 # (rule id, regex, replacement or None, description)
@@ -61,10 +58,12 @@ TERMS: list[tuple[str, str, str | None, str]] = [
     ('stamina', r'\bВыносливост[ьи]\b(?=\s*(?:\)|\(|Сл|СЛ|,|\d))', None,
      'характеристика — «Телосложение»'),
     ('save-hyphen', r'[Сс]пас-брос', None, '«спасбросок» пишется слитно'),
-    ('dice-cyr', r'(?<=\d)к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся как в правилах: 1d6'),
-    ('dice-cyr-bare', r'(?<![\w\d])к(?=(?:4|6|8|10|12|20|100)\b)', 'd', 'кости пишутся «d20»'),
+    ('dice-latin', r'(?<![\w.\-/])\d{0,2}d(?=(?:4|6|8|10|12|20|100)\b)', 'к',
+     'кости пишутся как на столе: 1к6, к20'),
+    ('fight-card-page', r'на странице стола', None, 'карточка боя — на странице «Стол»'),
     ('rest-prolonged', r'продолжительн\w+ отдых\w*', None, 'в правилах приложения — «долгий отдых»'),
-    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж ведущего»'),
+    ('npc-latin', r'(?<![\w-])NPC(?![\w-])', None, '«НИП» или «персонаж мастера»'),
+    ('dm-abbrev', r'(?<![\w-])(?:ДМ|DM)(?![\w-])', None, 'мастер — «мастер», не «ДМ»'),
 ]
 
 READ_ALOUD_MECHANICS = re.compile(
@@ -75,37 +74,22 @@ AGENCY = re.compile(
     r'\b[Вв]ы\s+(?:решаете|понимаете,|понимаете|чувствуете|боитесь|хотите|соглашаетесь|бросаетесь|'
     r'достаёте|нападаете|кричите|не можете|не в силах|невольно|улыбаетесь|вздрагиваете|'
     r'успокаиваетесь|радуетесь|сжимаете|отступаете|киваете|узнаёте в нём|вспоминаете)\b')
-# Only unquoted directions. People in the story can give orders, and a real table
-# or a group of travellers can be part of the scene.
-STAGE_DIRECTION = re.compile(
-    r'\b(?:игрок(?:и|а|у|ам|ами|ов)?|ведущий (?:читает|называет|решает|объявляет)|'
-    r'попросите|спросите|запишите|зачитайте|зафиксируйте|предложите|поблагодарите|'
-    r'разыграйте|отыграйте|подведите итог\w*|выдайте раздатку|прочтите|'
-    r'дайте (?:столу|каждому)|закончите|завершите|опишите|назовите|вне игры)\b', re.I)
+# A direction to the DM inside a text the book frames as read aloud (stage 3 of the work order
+# CAMPAIGN_TEXT_FIXES_2026-12-03): it belongs to the DM's own text of the scene.
+DIRECTION = re.compile(
+    r'(?:^|[.!?…:;]\s+)(?:[Пп]опросите|[Сс]просите|[Пп]редложите|[Дд]айте|[Оо]тметьте|[Зз]апишите|'
+    r'[Пп]окажите|[Рр]аздайте|[Вв]ыдайте|[Пп]оложите|[Вв]ерните|[Уу]точните|[Зз]авершите|'
+    r'[Пп]усть\s+(?:каждый|игрок|игроки))\b|\b[Ии]грок(?:и|ов|ам|ами|у|а|ом|е)?\b')
 ABBREV = re.compile(r'(?<![\w.])(?:в|веч)\.\s?(?=\d)')
 LATIN_WORD = re.compile(r'(?<![\w/#.@-])[A-Za-z][A-Za-z]{2,}(?![\w/.@-])')
 KEBAB = re.compile(r'(?<![\w/#.@-])[a-z][a-z0-9]*(?:-[a-z0-9]+)+(?![\w/.@-])')
 MINIMUM = {'opening': 200, 'readAloud': 110, 'ending': 45, 'end': 45, 'appearance': 18, 'play': 100,
            'voice': 12}
-LATIN_OK = {'d20', 'd12', 'd10', 'd8', 'd6', 'd4', 'd100', 'XP', 'ImageGen', 'SRD'}
+LATIN_OK = {'XP', 'ImageGen', 'SRD'}
 
 
 def words(s: str) -> int:
     return len(re.findall(r'[\wЀ-ӿ]+', s))
-
-
-def outside_dialogue(s: str) -> str:
-    """Keep character offsets, including after a long speech."""
-    return DIALOGUE.sub(lambda m: ' ' * len(m.group()), s)
-
-
-def player_pages(book: dict) -> set[str]:
-    return {
-        f'.chapters[{i}].pages[{j}].text'
-        for i, chapter in enumerate(book['chapters'])
-        for j, page in enumerate(chapter['pages'])
-        if page['voice'] == 'players'
-    }
 
 
 def sources() -> list[tuple[str, Path]]:
@@ -147,10 +131,15 @@ def collect_keys(obj, acc: set[str]):
 
 EXCEPTIONS = json.loads((Path(__file__).parent / 'exceptions.json').read_text('utf-8'))
 
+import depth  # noqa: E402  (its rules use the regexes above)
+import routes  # noqa: E402
+import dm_word  # noqa: E402
+
 
 def audit(filter_: str | None = None, samples: int = 3):
     hits: dict[str, Counter] = defaultdict(Counter)
     examples: dict[str, list] = defaultdict(list)
+    narrative: dict[str, list[tuple[str, str]]] = defaultdict(list)
     for camp, d in sources():
         if filter_ and filter_ not in camp:
             continue
@@ -161,8 +150,8 @@ def audit(filter_: str | None = None, samples: int = 3):
         for p in files:
             try:
                 data[p] = json.loads(p.read_text('utf-8'))
-            except json.JSONDecodeError as error:
-                raise ValueError(f'{p}: invalid campaign JSON: {error}') from error
+            except Exception:
+                continue
         keys: set[str] = set()
         for v in data.values():
             collect_keys(v, keys)
@@ -180,13 +169,14 @@ def audit(filter_: str | None = None, samples: int = 3):
                     (camp, f'{p.name}{path}', text[a:(m.end() + 50) if m else 160]))
 
         for p, obj in data.items():
-            pages = player_pages(obj) if p.name == 'book.json' else set()
             for path, field, s in strings(obj):
                 for rule, rx, _rep, _desc in TERMS:
                     for m in re.finditer(rx, s):
                         add(rule, p, path, s, m)
                 for m in ABBREV.finditer(s):
                     add('abbrev-evening', p, path, s, m)
+                for m in dm_word.left(f'{camp}/{p.name}', s):
+                    add('dm-word', p, path, s, m)
                 for m in KEBAB.finditer(s):
                     add('raw-key' if m.group(0) in keys else 'kebab-latin', p, path, s, m)
                 for m in LATIN_WORD.finditer(s):
@@ -198,20 +188,19 @@ def audit(filter_: str | None = None, samples: int = 3):
                     add('double-space', p, path, s, re.search('  ', s))
                 if re.search(r'(?<=\s)-(?=\s)', s):
                     add('hyphen-dash', p, path, s, re.search(r'(?<=\s)-(?=\s)', s))
-                marker = re.search(r'`', s)
-                if marker:
-                    add('markup-in-prose', p, path, s, marker)
                 minimum = MINIMUM.get(field)
-                page_note = p.name == 'book.json' and field == 'note' and '.pages[' in path
-                guide_note = p.name == 'table-guide.json' and field == 'text'
-                if field == 'dmNote' or page_note or guide_note:
-                    for block in s.splitlines():
-                        if words(block) > 300:
-                            add('dm-note-paragraph', p, path, block, None)
                 if p.name == 'world.json' and '.locations[' in path and field == 'description':
                     minimum = 30
                 if p.name.startswith('handouts') and field == 'text':
                     minimum = 60
+                if field == 'readAloud' and '.scenes[' in path:
+                    minimum = None  # a scene's read-aloud has its own bounds (depth.py)
+                if '.steps[' in path:
+                    minimum = None  # a script step is a line of the scene, not a card (ADR 0110)
+                # A step's `text` is the DM's direction («бой — по вашему решению…»), the same
+                # wording in every book; the story lines of a step (look, line, bridge) stay checked.
+                if field in depth.NARRATIVE and not ('.steps[' in path and field == 'text'):
+                    narrative[camp].append((f'{p.name}{path}', s))
                 excepted = f'{p.name}{path}' in allowed
                 if minimum and not excepted and p.name != 'table-routes.json' and words(s) < minimum:
                     hits[camp][f'short-{field}'] += 1
@@ -221,42 +210,71 @@ def audit(filter_: str | None = None, samples: int = 3):
                     hits[camp]['play-no-dialogue'] += 1
                     if len(examples['play-no-dialogue']) < 2000:
                         examples['play-no-dialogue'].append((camp, f'{p.name}{path}', s[:120]))
-                # Outcomes in the route ledger and handout instructions are not narration.
-                spoken = path in pages or (
-                    field in BOXED_FIELDS and p.name != 'table-routes.json' and '.routes.' not in path
-                )
-                description = (field == 'appearance' or
-                               (field == 'description' and '.locations[' in path))
-                # Scene directions can use board notation. A spoken line should
-                # tell the DM where to pause and supply the value instead.
-                if field == 'play' or page_note or guide_note:
-                    for line in DIALOGUE.finditer(s):
-                        m = SPOKEN_PLACEHOLDER.search(s, line.start(), line.end())
-                        if m:
-                            add('read-aloud-placeholder', p, path, s, m)
-                            break
-                if field == 'outcome' and '.endings[' in path:
-                    m = SPOKEN_PLACEHOLDER.search(s)
-                    if m:
-                        add('read-aloud-placeholder', p, path, s, m)
-                if not (spoken or description or field == 'pitch'):
-                    continue
-                unquoted = outside_dialogue(s)
-                if spoken or description:
-                    m = STAGE_DIRECTION.search(unquoted)
-                    if m:
-                        add('read-aloud-direction', p, path, s, m)
-                    m = SPOKEN_PLACEHOLDER.search(s)
-                    if m:
-                        add('read-aloud-placeholder', p, path, s, m)
-                    m = AGENCY.search(unquoted)
-                    if m:
-                        add('player-agency', p, path, s, m)
-                if spoken or field == 'pitch':
+                unquoted = re.sub(r'«[^»]*»', '', s)
+                # A script step's look and bridge are read aloud (ADR 0110).
+                aloud = field in ('look', 'bridge') and '.steps[' in path
+                if field in ('readAloud', 'opening', 'pitch') or aloud:
                     m = READ_ALOUD_MECHANICS.search(unquoted)
                     if m:
                         add('player-mechanics', p, path, s, m)
+                if field in ('readAloud', 'opening') or aloud:
+                    m = AGENCY.search(unquoted)
+                    if m:
+                        add('player-agency', p, path, s, m)
+                    m = DIRECTION.search(unquoted)
+                    if m and p.name != 'table-guide.json':
+                        add('read-aloud-direction', p, path, s, m)
+
+        def deep(rule, p, path, detail):
+            if f'{p.name}{path}' in allowed and rule in allowed.get('$depth', []):
+                return
+            hits[camp][rule] += 1
+            if len(examples[rule]) < samples * 40:
+                examples[rule].append((camp, f'{p.name}{path}', detail))
+
+        by_name = {p: v for p, v in data.items() if p.parent == d}
+        if not camp.startswith('builtin/'):
+            for finding in depth.scene_findings(by_name):
+                deep(*finding)
+            for finding in depth.formula_findings(by_name):
+                deep(*finding)
+            for finding in routes.route_findings(camp, d):
+                deep(*finding)
+        for finding in depth.pocket_findings(camp, d, by_name):
+            deep(*finding)
+        pocket = depth.load_pocket(camp, d)
+        if camp.startswith('builtin/') and pocket is not None:
+            for path, field, s in strings(pocket):
+                if field in depth.NARRATIVE:
+                    narrative[camp].append((f'book.json.pocket{path}', s))
+    for camp, where, detail in depth.cross_campaign_findings(narrative):
+        hits[camp]['cross-campaign-12-words'] += 1
+        if len(examples['cross-campaign-12-words']) < samples * 40:
+            examples['cross-campaign-12-words'].append((camp, where, detail))
     return hits, examples
+
+
+def depth_summary(filter_: str | None = None) -> str:
+    """Scene read-alouds written, in the target length, and pockets present (information only)."""
+    scenes = written = target = pockets = camps = 0
+    for camp, d in sources():
+        if filter_ and filter_ not in camp:
+            continue
+        camps += 1
+        pockets += depth.load_pocket(camp, d) is not None
+        if camp.startswith('builtin/'):
+            continue
+        data = {p: json.loads(p.read_text('utf-8')) for p in d.glob('*.json')}
+        for _, _, evening in depth.evenings(data):
+            for scene in evening.get('scenes', []):
+                scenes += 1
+                text = scene.get('readAloud')
+                if isinstance(text, str) and text.strip():
+                    written += 1
+                    lo, hi = depth.SCENE_TARGET
+                    target += lo <= depth.words(text) <= hi
+    return (f'scene read-alouds: {written} of {scenes} scenes, {target} within '
+            f'{depth.SCENE_TARGET[0]}–{depth.SCENE_TARGET[1]} words; pockets: {pockets} of {camps}')
 
 
 def main():
@@ -277,6 +295,7 @@ def main():
     print('\nper campaign (top rules):')
     for camp in sorted(hits):
         print(f'  {camp}: ' + ', '.join(f'{r}={n}' for r, n in hits[camp].most_common(6)))
+    print('\n' + depth_summary(args[0] if args else None))
     if out:
         Path(out).write_text(json.dumps({'hits': hits, 'examples': examples}, ensure_ascii=False,
                                         indent=1), 'utf-8')

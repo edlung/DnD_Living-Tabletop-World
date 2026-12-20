@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "vera-reed": {
+      "gender": "f",
+      "build": "fighter-striker"
+    },
+    "anton-grey": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "mara-elm": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "ilya-fenn": {
+      "gender": "m",
+      "build": "wizard-sage"
+    },
+    "roza-flint": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "nina-slate": {
+      "gender": "f",
+      "build": "monk-wanderer"
+    },
+    "david-ash": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "sofia-mere": {
+      "gender": "f",
+      "build": "sorcerer-flame"
+    }
+  }
+}

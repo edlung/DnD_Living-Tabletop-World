@@ -25,28 +25,12 @@ async function restrictedImports(filePath: string, source: string): Promise<stri
 
 describe('ESLint module-boundary enforcement', () => {
   it.each([
-    ['packages/domain/src/probe.ts', "import '@ltw/server';", /may depend only on/],
-    ['packages/domain/src/probe.ts', "import '@ltw/rules';", /may depend only on/],
-    ['packages/domain/src/probe.ts', "import 'pg';", /persistence-drivers/],
-    ['packages/domain/src/probe.ts', "import '@anthropic-ai/sdk';", /ai-providers/],
-    ['packages/domain/src/probe.ts', "import 'node:fs';", /server-io/],
-    ['packages/rules/src/probe.ts', "import 'openai';", /ai-providers/],
-    ['packages/contracts/src/probe.ts', "import '@ltw/domain';", /may depend only on/],
-    ['packages/ui/src/probe.ts', "import '@ltw/domain';", /may depend only on/],
-    ['apps/web/src/probe.ts', "import 'openai';", /ai-providers/],
-    ['apps/web/src/probe.ts', "import '@ltw/server';", /may depend only on/],
-    ['apps/server/src/probe.ts', "import '@ltw/domain/src/internal';", /public entry point/],
-    ['apps/web/src/probe.ts', "import '@ltw/contracts/srd-items';", /main entry point only/],
-    ['packages/ui/src/probe.ts', "import '@ltw/contracts/srd-items';", /main entry point only/],
-    ['packages/ai/src/probe.ts', "import { WorldEngine } from '@ltw/domain';", /outside tests/],
-    ['packages/ai/src/probe.ts', "import { evolve } from '@ltw/domain';", /outside tests/],
-    ['packages/ai/src/probe.ts', "import '@anthropic-ai/sdk';", /ai-providers/],
-    ['packages/ai/src/probe.ts', "import 'node:fs';", /server-io/],
-    ['packages/ai/src/probe.ts', "import 'pg';", /persistence-drivers/],
-    ['packages/ai/src/probe.ts', "import '@ltw/server';", /may depend only on/],
-    ['packages/ai/src/probe.ts', "import '@ltw/rules';", /may depend only on/],
-    ['packages/domain/src/probe.ts', "import '@ltw/ai';", /may depend only on/],
-    ['apps/web/src/probe.ts', "import '@ltw/ai';", /may depend only on/],
+    ['packages/dice/src/probe.ts', "import '@ltw/sound';", /may depend only on/],
+    ['packages/sound/src/probe.ts', "import '@ltw/dice';", /may depend only on/],
+    ['packages/dice/src/probe.ts', "import 'openai';", /ai-providers/],
+    ['apps/table/src/probe.ts', "import 'node:fs';", /server-io/],
+    ['apps/table/src/probe.ts', "import 'pg';", /persistence-drivers/],
+    ['apps/table/src/probe.ts', "import '@anthropic-ai/sdk';", /ai-providers/],
   ])('%s rejects %s', async (filePath, source, expected) => {
     const messages = await restrictedImports(filePath, source);
 
@@ -57,15 +41,9 @@ describe('ESLint module-boundary enforcement', () => {
   });
 
   it.each([
-    ['packages/rules/src/probe.ts', "import '@ltw/domain';"],
-    ['packages/domain/src/probe.ts', "import '@ltw/contracts';"],
-    ['apps/web/src/probe.ts', "import '@ltw/ui';"],
-    ['apps/server/src/probe.ts', "import 'pg';"],
-    ['apps/server/src/probe.ts', "import '@ltw/rules';"],
-    ['apps/server/src/probe.ts', "import '@ltw/ai';"],
-    ['packages/ai/src/probe.ts', "import { knownEntities, type WorldState } from '@ltw/domain';"],
-    ['packages/ai/src/testing/probe.ts', "import { WorldEngine } from '@ltw/domain';"],
-    ['packages/ai/src/probe.test.ts', "import { WorldEngine } from '@ltw/domain';"],
+    ['apps/table/src/probe.ts', "import '@ltw/dice';"],
+    ['apps/table/src/probe.ts', "import '@ltw/sound';"],
+    ['apps/table/src/probe.ts', "import 'qrcode-generator';"],
   ])('%s allows %s', async (filePath, source) => {
     expect(await restrictedImports(filePath, source)).toEqual([]);
   });

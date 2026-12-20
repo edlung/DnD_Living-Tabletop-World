@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "boris": {
+      "gender": "m",
+      "build": "fighter-defender"
+    },
+    "nika": {
+      "gender": "f",
+      "build": "rogue-duelist"
+    },
+    "yara": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "oren": {
+      "gender": "m",
+      "build": "wizard-sage"
+    }
+  }
+}

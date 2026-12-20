@@ -1,0 +1,497 @@
+/* The dice tray, sunk into the binding's lower margin under both pages, with the sound and the
+   TV's miniature at its right end. */
+.tray {
+  grid-column: 1 / -1;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 8px 0 9px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  /* Felt only: the tray picture's wooden ends would sit on the first and last die. */
+  background:
+    radial-gradient(ellipse 60% 140% at 50% 0%, rgb(255 255 255 / 5%), transparent 70%),
+    linear-gradient(180deg, rgb(0 0 0 / 50%), rgb(0 0 0 / 68%)),
+    color-mix(in srgb, var(--bind) 70%, #0b0a09);
+  box-shadow:
+    inset 0 2px 6px rgb(0 0 0 / 70%),
+    inset 0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent),
+    0 1px 0 rgb(255 255 255 / 6%);
+}
+.tray-side {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+.tray-sound {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 30%);
+}
+.tray-dice {
+  display: flex;
+  gap: 6px;
+}
+.die-button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.die-shape {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(160deg, #fbf3e2, #d8c6a2);
+  color: #2a1e14;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 55%));
+  transition: transform 0.15s;
+}
+.die-shape.d4 {
+  clip-path: polygon(50% 4%, 97% 92%, 3% 92%);
+  padding-top: 12px;
+}
+.die-shape.d6 {
+  clip-path: inset(8% round 6px);
+}
+.die-shape.d8 {
+  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+}
+.die-shape.d10 {
+  clip-path: polygon(50% 0, 98% 42%, 50% 100%, 2% 42%);
+  padding-bottom: 6px;
+}
+.die-shape.d12 {
+  clip-path: polygon(50% 2%, 98% 38%, 80% 96%, 20% 96%, 2% 38%);
+}
+.die-shape.d20 {
+  clip-path: polygon(50% 0, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+}
+.die-shape.d100 {
+  clip-path: circle(48%);
+}
+/* The campaign's painted dice (src/dm/dice-art/): the numeral printed over the blank front face. */
+.die-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  filter: drop-shadow(0 3px 3px rgb(0 0 0 / 65%));
+  transition:
+    transform 0.15s,
+    filter 0.15s;
+}
+.die-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.die-n {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font:
+    700 0.95rem/1 'Cormorant Garamond',
+    Georgia,
+    serif;
+  color: #f8e6b4;
+  text-shadow:
+    0 1px 2px #000,
+    0 0 5px rgb(0 0 0 / 80%);
+  pointer-events: none;
+}
+/* The numeral on the face that looks at the player: a d4's lies low, a d6's front face is lower left. */
+.die-art.d4 .die-n {
+  padding-top: 24%;
+}
+.die-art.d6 .die-n {
+  padding: 16% 10% 0 0;
+}
+.die-art.d100 .die-n {
+  padding: 18% 0 0 26%;
+}
+.die-button:hover .die-art {
+  transform: translateY(-2px) rotate(-6deg);
+}
+.die-button.is-in .die-art {
+  transform: translateY(-3px);
+  filter: drop-shadow(0 0 6px var(--accent-bright)) drop-shadow(0 3px 3px rgb(0 0 0 / 65%));
+}
+.die-button:hover .die-shape {
+  transform: translateY(-2px) rotate(-6deg);
+}
+.die-button.is-in .die-shape {
+  background: linear-gradient(160deg, var(--accent-bright), var(--accent));
+}
+.die-count {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  background: var(--danger);
+  color: #fff;
+  font-size: 0.72rem;
+  line-height: 20px;
+  text-align: center;
+}
+.tray-mod,
+.tray-mode {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgb(0 0 0 / 30%);
+}
+.tray-mod button,
+.tray-mode button {
+  display: grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  font-size: 0.8rem;
+}
+.tray-mode button[aria-pressed='true'] {
+  background: var(--accent);
+  color: #1b130d;
+}
+.tray-mod-value {
+  min-width: 2.6em;
+  text-align: center;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.tray-formula {
+  min-width: 7em;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-bright);
+  text-align: center;
+}
+.tray-clear,
+.tray-log-toggle {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 50%;
+  background: rgb(0 0 0 / 30%);
+}
+.tray-go {
+  display: inline-flex;
+  gap: 6px;
+}
+.tray-go button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+.tray-self {
+  border: 1px solid #d8c6a2;
+  background: linear-gradient(180deg, #f4ead6, #d5c3a0);
+  color: #2a1e14;
+}
+.tray-table {
+  border: 1px solid color-mix(in srgb, var(--accent) 70%, white);
+  background: linear-gradient(180deg, var(--accent-bright), var(--accent));
+  color: #1b130d;
+  box-shadow: 0 0 18px -4px color-mix(in srgb, var(--accent) 80%, transparent);
+}
+.tray-log {
+  position: absolute;
+  right: 14px;
+  bottom: calc(100% + 8px);
+  width: min(380px, calc(100vw - 28px));
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: rgb(16 12 9 / 96%);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  box-shadow: 0 20px 40px -16px #000;
+  z-index: 40;
+}
+.tray-log h4 {
+  margin: 0 0 6px;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-d);
+}
+.tray-log ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.tray-log li {
+  display: grid;
+  grid-template-columns: 3.4em 2.4em 1fr;
+  gap: 8px;
+  align-items: baseline;
+  font-size: 0.82rem;
+}
+.tray-log li b {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--accent-bright);
+}
+.tray-log li.table span:first-child {
+  color: var(--accent);
+}
+
+/* The TV's miniature */
+.monitor {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.monitor-screen {
+  position: relative;
+  width: 84px;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: 3px solid #030303;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #000;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 12%),
+    0 6px 14px -6px #000;
+}
+.monitor .monitor-tv {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+}
+.monitor-roll {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 55%);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-bright);
+}
+.monitor-text {
+  display: grid;
+  max-width: 150px;
+  font-size: 0.74rem;
+  line-height: 1.3;
+}
+.monitor-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted-d);
+}
+.monitor-status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #6d655b;
+}
+.monitor.is-live .monitor-status i {
+  background: #7bd36b;
+  box-shadow: 0 0 8px #7bd36b;
+}
+.monitor-label {
+  color: var(--cream);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.monitor-menu {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  right: 0;
+  width: 300px;
+  padding: 8px;
+  border-radius: 8px;
+  background: rgb(16 12 9 / 97%);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  box-shadow: 0 20px 40px -16px #000;
+  z-index: 45;
+}
+.monitor-menu button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: 5px;
+  background: none;
+  font-size: 0.88rem;
+  text-align: left;
+}
+.monitor-menu button:hover {
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.monitor-menu hr {
+  border: 0;
+  border-top: 1px solid rgb(255 255 255 / 10%);
+  margin: 6px 0;
+}
+.monitor-help {
+  margin: 4px 8px 8px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--muted-d);
+}
+
+@media (max-width: 1500px) {
+  .monitor-text {
+    display: none;
+  }
+}
+@media (max-width: 1240px) {
+  .tray-formula {
+    display: none;
+  }
+  .tray-dice {
+    gap: 0;
+  }
+}
+@media (max-width: 900px), (max-height: 500px) {
+  .tray {
+    margin: 6px 0 5px;
+    gap: 6px 8px;
+    justify-content: space-between;
+  }
+  .tray-dice {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .die-button {
+    width: 44px;
+    height: 44px;
+  }
+  .die-art {
+    width: 42px;
+    height: 42px;
+  }
+  .die-shape {
+    width: 34px;
+    height: 34px;
+    font-size: 0.95rem;
+  }
+  .tray-side {
+    margin-left: 0;
+  }
+  .monitor-screen {
+    width: 68px;
+  }
+}
+@media (max-width: 600px) {
+  .tray-mode button {
+    padding: 0 8px;
+  }
+  .tray-go button {
+    padding: 0 10px;
+  }
+  .tray-side {
+    gap: 6px;
+  }
+  .monitor-screen {
+    width: 56px;
+  }
+}
+
+/* On a phone, or a phone held wide, the tray folds to one row (offline Stage 1280's responsive
+   pass): the dice, the modifier and advantage open from «Кубики», whose word shows the roll
+   gathered; «Себе» and «На стол» stay at hand. */
+.tray-fold {
+  display: none;
+}
+@media (max-width: 900px), (max-height: 500px) {
+  .tray {
+    flex-wrap: nowrap;
+  }
+  .tray[data-open] {
+    flex-wrap: wrap;
+  }
+  .tray-fold {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 0 12px;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    border-radius: 999px;
+    background: rgb(0 0 0 / 30%);
+    color: var(--cream);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .tray-fold svg {
+    width: 18px;
+    height: 18px;
+  }
+  .tray[data-open] .tray-fold {
+    background: var(--accent);
+    color: #1b130d;
+  }
+  .tray:not([data-open]) :is(.tray-dice, .tray-mod, .tray-mode, .tray-clear, .tray-log-toggle) {
+    display: none;
+  }
+  .tray:not([data-open]) .tray-go {
+    margin-left: auto;
+  }
+  .tray-go button {
+    white-space: nowrap;
+  }
+}
+/* A phone's row keeps the dice, the two throws and the sound; the TV's miniature waits for a
+   wider screen (the TV's menu is the bookmarks' and the TV's own window). */
+@media (max-width: 480px) {
+  .tray:not([data-open]) .tray-side .monitor {
+    display: none;
+  }
+  .tray:not([data-open]) {
+    gap: 6px;
+    padding: 6px;
+  }
+}
+@media (max-width: 360px) {
+  .tray-go svg,
+  .tray-fold svg {
+    display: none;
+  }
+}

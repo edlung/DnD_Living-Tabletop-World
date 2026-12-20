@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "rada-tes": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "leven-ker": {
+      "gender": "m",
+      "build": "rogue-scout"
+    },
+    "mara-il": {
+      "gender": "f",
+      "build": "cleric-pilgrim",
+      "shield": true
+    },
+    "ennor-sai": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "tava-orn": {
+      "gender": "f",
+      "build": "druid-keeper"
+    },
+    "darel-vey": {
+      "gender": "m",
+      "build": "monk-open-hand"
+    },
+    "sera-nem": {
+      "gender": "f",
+      "build": "paladin-guardian"
+    }
+  }
+}

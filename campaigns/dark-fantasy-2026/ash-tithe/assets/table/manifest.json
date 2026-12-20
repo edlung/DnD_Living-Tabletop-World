@@ -526,7 +526,7 @@
     },
     {
       "key": "sava-turn",
-      "title": "Сава Крута",
+      "title": "Сава Гать",
       "kind": "npc",
       "subjects": [
         "sava-turn"
@@ -546,7 +546,7 @@
     },
     {
       "key": "mirtha-ridge",
-      "title": "Мирта Круч",
+      "title": "Аксинья Подовая",
       "kind": "npc",
       "subjects": [
         "mirtha-ridge"

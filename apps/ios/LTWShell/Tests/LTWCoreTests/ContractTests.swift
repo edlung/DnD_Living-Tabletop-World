@@ -6,19 +6,14 @@ import Testing
 /// The bridge's contract as the shared case table (`apps/native-shim/cases.json`, ADR 0070 §9): the
 /// same cases the web client's and the Android app's tests read.
 struct Cases: Decodable {
-    struct OriginCase: Decodable {
-        let input: String
-        let debug: String?
-        let release: String?
+    struct HeroCase: Decodable {
+        let text: String
+        let url: String?
     }
 
-    struct ScanCase: Decodable {
-        let text: String
-        let current: String
-        let build: String
-        let outcome: String
-        let origin: String?
-        let url: String?
+    struct NavigationCase: Decodable {
+        let url: String
+        let `where`: String
     }
 
     struct PageCase: Decodable {
@@ -26,9 +21,9 @@ struct Cases: Decodable {
         let valid: Bool
     }
 
-    let token: String
-    let origins: [OriginCase]
-    let scans: [ScanCase]
+    let code: String
+    let heroes: [HeroCase]
+    let navigations: [NavigationCase]
     let pageMessages: [PageCase]
 
     static let shared: Cases = {
@@ -38,44 +33,32 @@ struct Cases: Decodable {
         return try! JSONDecoder().decode(Cases.self, from: Data(contentsOf: file))
     }()
 
-    func withToken(_ text: String) -> String { text.replacingOccurrences(of: "TOKEN", with: token) }
+    func withCode(_ text: String) -> String { text.replacingOccurrences(of: "CODE", with: code) }
 }
 
 @Suite("The bridge's shared cases")
 struct ContractTests {
     let cases = Cases.shared
 
-    @Test("Typed servers become origins")
-    func origins() {
-        for entry in cases.origins {
-            let input = cases.withToken(entry.input)
-            #expect(Origins.normalize(input, debug: true) == entry.debug, "debug: \(input)")
-            #expect(Origins.normalize(input, debug: false) == entry.release, "release: \(input)")
+    @Test("Scanned or opened texts open a hero's card, or nothing")
+    func heroes() {
+        for entry in cases.heroes {
+            let text = cases.withCode(entry.text)
+            #expect(Origins.hero(text) == entry.url.map(cases.withCode), "\(text)")
         }
     }
 
-    @Test("Scanned codes open, move to another server, or are refused")
-    func scans() {
-        for entry in cases.scans {
-            let text = cases.withToken(entry.text)
-            let builds: [Bool] =
-                switch entry.build {
-                case "debug": [true]
-                case "release": [false]
-                default: [true, false]
+    @Test("The game's view stays in the bundled client")
+    func navigation() {
+        for entry in cases.navigations {
+            let url = cases.withCode(entry.url)
+            let want: Origins.Navigation =
+                switch entry.where {
+                case "inside": .inside
+                case "outside": .outside
+                default: .refuse
                 }
-            for debug in builds {
-                let want: Origins.Link =
-                    switch entry.outcome {
-                    case "open": .open(url: cases.withToken(entry.url ?? ""))
-                    case "switch":
-                        .switchServer(origin: entry.origin ?? "", url: cases.withToken(entry.url ?? ""))
-                    default: .reject
-                    }
-                #expect(
-                    Origins.classify(text, current: entry.current, debug: debug) == want,
-                    "\(text) (debug: \(debug))")
-            }
+            #expect(Origins.navigation(url) == want, "\(url)")
         }
     }
 
@@ -84,19 +67,6 @@ struct ContractTests {
         for entry in cases.pageMessages {
             #expect((PageMessage.parse(entry.json) != nil) == entry.valid, "\(entry.json)")
         }
-    }
-
-    @Test("The game's view stays on its server")
-    func navigation() {
-        let current = "https://ltw.vardahei.tech"
-        #expect(Origins.navigation("https://ltw.vardahei.tech/table", current: current, debug: false) == .inside)
-        #expect(
-            Origins.navigation("https://creativecommons.org/licenses/by/4.0/", current: current, debug: false)
-                == .outside)
-        #expect(Origins.navigation("http://ltw.vardahei.tech/", current: current, debug: false) == .outside)
-        #expect(Origins.navigation("javascript:alert(1)", current: current, debug: false) == .refuse)
-        #expect(Origins.navigation("about:blank", current: current, debug: false) == .refuse)
-        #expect(Origins.navigation("file:///etc/hosts", current: current, debug: false) == .refuse)
     }
 
     @Test("The shell's messages are the JSON the page's parser reads")

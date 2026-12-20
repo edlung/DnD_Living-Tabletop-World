@@ -14,27 +14,26 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "d26e47fb04c700be682d7bd6204cb02ced8633f8a6347aa87d8c3be0842b6b80"
+   "digest": "265430eaed52d6156c32c0bcc93e69e2df7406c4d24d5714df74e2c8ffae3715"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "e47f2309d73731bf2b39191847ec692d483989318ab1edf463d11439b76c1451"
+   "digest": "200df73d5af61035c5a095541a6404f3484696edaa10ecc1c563de0f50e2847c"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "b4f62418787a2027b9f2223d38ee23f0cf2d7591038db1b167d9ae488e1a0f63"
+   "digest": "738d3d6609029b7baeff80ba53c0a96d2b54bb464a4b025343f6101523cafac2"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "b57b3fd1ed84648fa8a98326009b4f46cff6185d245536559e93734cdb0888d0",
-  "illustrations": "campaigns/collection-2026/velvet-ledger/assets/story-art/"
+  "sha256": "4d19885e8309c72cbf488dd998e162e0c03df757d26d374e5a82ec35d3e14405"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1181,6 +1180,168 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-tough.webp",
+   "sha256": "6705910e6e063592516aeb63b034c9c866ea20415b731ad40e9483a520c6193b",
+   "originalSha256": "44629a605cd874742cc3757bd02488c0e405f441037322f2b0148145e072fd0d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-tough.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A heavy-set debt collector of a banking house in a grey coat with a velvet armband, a lowered cudgel in one hand and a lantern with a velvet shutter in the other, a ring of blank tags at the belt; stern.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3"
+    ],
+    "7-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "bank-doors-foe-4",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3",
+     "cord-row-night-foe-4"
+    ],
+    "8-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "bank-doors-foe-4",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3",
+     "cord-row-night-foe-4"
+    ]
+   },
+   "file": "token-tough.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-tough.webp",
+   "sha256": "6705910e6e063592516aeb63b034c9c866ea20415b731ad40e9483a520c6193b",
+   "originalSha256": "44629a605cd874742cc3757bd02488c0e405f441037322f2b0148145e072fd0d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-tough.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A heavy-set debt collector of a banking house in a grey coat with a velvet armband, a lowered cudgel in one hand and a lantern with a velvet shutter in the other, a ring of blank tags at the belt; stern.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3"
+    ],
+    "7-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "bank-doors-foe-4",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3",
+     "cord-row-night-foe-4"
+    ],
+    "8-players": [
+     "bank-doors-foe-1",
+     "bank-doors-foe-2",
+     "bank-doors-foe-3",
+     "bank-doors-foe-4",
+     "cord-row-night-foe-1",
+     "cord-row-night-foe-2",
+     "cord-row-night-foe-3",
+     "cord-row-night-foe-4"
+    ]
+   },
+   "file": "token-tough--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-tough.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-spy.webp",
+   "sha256": "6d6ef474a7bc83f068303db47ac4d98af3f1e52678cea44e95bc763d8c611460",
+   "originalSha256": "c630304be9f342fe7042959bb3fe00fa49b1b9c8ba89792edb7e6f0406338606",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-spy.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean, quiet agent of a banking house in a dark cloak and a black velvet half-mask, grey gloves, a slim blade sheathed at the hip and a small hand crossbow holstered under the cloak, a velvet cord around the wrist; poised and watchful.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ],
+    "7-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "velvet-waltz-foe-4",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ],
+    "8-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "velvet-waltz-foe-4",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ]
+   },
+   "file": "token-spy.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-spy.webp",
+   "sha256": "6d6ef474a7bc83f068303db47ac4d98af3f1e52678cea44e95bc763d8c611460",
+   "originalSha256": "c630304be9f342fe7042959bb3fe00fa49b1b9c8ba89792edb7e6f0406338606",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-spy.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean, quiet agent of a banking house in a dark cloak and a black velvet half-mask, grey gloves, a slim blade sheathed at the hip and a small hand crossbow holstered under the cloak, a velvet cord around the wrist; poised and watchful.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ],
+    "7-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "velvet-waltz-foe-4",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ],
+    "8-players": [
+     "velvet-waltz-foe-1",
+     "velvet-waltz-foe-2",
+     "velvet-waltz-foe-3",
+     "velvet-waltz-foe-4",
+     "bank-doors-boss",
+     "cord-row-night-boss"
+    ]
+   },
+   "file": "token-spy--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-spy.webp"
+  },
+  {
    "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/vera-shtal--figure.webp",
    "sha256": "c61935e51067a262353654a3cf098e2e61a385a8fde13124dbf57ddcb5d47879",
    "originalSha256": "30c8fc55e629688282f789b5f24b154f672145d8ec0c0899bfcf2a256115539f",
@@ -1862,662 +2023,6 @@
     ],
     "8-players": [
      "cord-row"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-tough.webp",
-   "sha256": "6705910e6e063592516aeb63b034c9c866ea20415b731ad40e9483a520c6193b",
-   "originalSha256": "44629a605cd874742cc3757bd02488c0e405f441037322f2b0148145e072fd0d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-tough.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A heavy-set debt collector of a banking house in a grey coat with a velvet armband, a lowered cudgel in one hand and a lantern with a velvet shutter in the other, a ring of blank tags at the belt; stern.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-1"
-    ],
-    "7-players": [
-     "bank-doors-foe-1"
-    ],
-    "8-players": [
-     "bank-doors-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-tough.webp",
-   "sha256": "6705910e6e063592516aeb63b034c9c866ea20415b731ad40e9483a520c6193b",
-   "originalSha256": "44629a605cd874742cc3757bd02488c0e405f441037322f2b0148145e072fd0d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-tough.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A heavy-set debt collector of a banking house in a grey coat with a velvet armband, a lowered cudgel in one hand and a lantern with a velvet shutter in the other, a ring of blank tags at the belt; stern.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-1"
-    ],
-    "7-players": [
-     "bank-doors-foe-1"
-    ],
-    "8-players": [
-     "bank-doors-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "3119706aa448e40058a74b69c81cb02db4eb7f35b33d53b59cb7f6e114f67012",
-   "originalSha256": "9992a0927ac3c25212e85b31c5566f7d00ec37e0c948f4bcfa588f8ad420eb89",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 2: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-2"
-    ],
-    "7-players": [
-     "bank-doors-foe-2"
-    ],
-    "8-players": [
-     "bank-doors-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "3119706aa448e40058a74b69c81cb02db4eb7f35b33d53b59cb7f6e114f67012",
-   "originalSha256": "9992a0927ac3c25212e85b31c5566f7d00ec37e0c948f4bcfa588f8ad420eb89",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 2: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-2"
-    ],
-    "7-players": [
-     "bank-doors-foe-2"
-    ],
-    "8-players": [
-     "bank-doors-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "df3485af7840a7ecc4383acb064da193feb3ff7a3d815f540cee9cb2e00c8b3f",
-   "originalSha256": "1103f22406ccd9af2d08d072b461e217c8cd55760c5cb0dc2fc7d167d00b9ad2",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 3: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-3"
-    ],
-    "7-players": [
-     "bank-doors-foe-3"
-    ],
-    "8-players": [
-     "bank-doors-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "df3485af7840a7ecc4383acb064da193feb3ff7a3d815f540cee9cb2e00c8b3f",
-   "originalSha256": "1103f22406ccd9af2d08d072b461e217c8cd55760c5cb0dc2fc7d167d00b9ad2",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 3: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "6-players": [
-     "bank-doors-foe-3"
-    ],
-    "7-players": [
-     "bank-doors-foe-3"
-    ],
-    "8-players": [
-     "bank-doors-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "cc3c72a762409b72abc66bd63773df64a79443f48ef5cc19e101cbb2f695dc2c",
-   "originalSha256": "22003b98bb5c637e6da01e4217acd9ab2f4d4181541f2d1af98757a18db0008e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 4: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "bank-doors-foe-4"
-    ],
-    "8-players": [
-     "bank-doors-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "cc3c72a762409b72abc66bd63773df64a79443f48ef5cc19e101cbb2f695dc2c",
-   "originalSha256": "22003b98bb5c637e6da01e4217acd9ab2f4d4181541f2d1af98757a18db0008e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as bank-doors-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Вышибала банка 4: Серое пальто, бархатная повязка Дома на рукаве, дубинка в руке; один держит тяжёлый арбалет на галерее. Говорит одно: «В обеспечение». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "7-players": [
-     "bank-doors-foe-4"
-    ],
-    "8-players": [
-     "bank-doors-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "d4d89c05213453dc6fd478179f53a145163ba4f506d8416902a7afaf2bfc7761",
-   "originalSha256": "6a604ca045898c2cb314f4eab53cd3329d190285552f5023fa9dea26627a3c7d",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 2: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-1"
-    ],
-    "7-players": [
-     "cord-row-night-foe-1"
-    ],
-    "8-players": [
-     "cord-row-night-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "d4d89c05213453dc6fd478179f53a145163ba4f506d8416902a7afaf2bfc7761",
-   "originalSha256": "6a604ca045898c2cb314f4eab53cd3329d190285552f5023fa9dea26627a3c7d",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 2: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-1"
-    ],
-    "7-players": [
-     "cord-row-night-foe-1"
-    ],
-    "8-players": [
-     "cord-row-night-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "bee058eb020064656b26fc729bb87c6049701cd67334ee07e62acfa7aedf9459",
-   "originalSha256": "3535a35449235c7f078900f7f44c97c4a3a16eca5193763b240b5813d8a8cc6e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 3: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-2"
-    ],
-    "7-players": [
-     "cord-row-night-foe-2"
-    ],
-    "8-players": [
-     "cord-row-night-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "bee058eb020064656b26fc729bb87c6049701cd67334ee07e62acfa7aedf9459",
-   "originalSha256": "3535a35449235c7f078900f7f44c97c4a3a16eca5193763b240b5813d8a8cc6e",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 3: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-2"
-    ],
-    "7-players": [
-     "cord-row-night-foe-2"
-    ],
-    "8-players": [
-     "cord-row-night-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "fe4c86f142c94dc884ac1481568ee147c1f8002250433576e969c3a5e0717677",
-   "originalSha256": "415695a2ec41771f1b345bff832e9c1b5a11764786689bd85533ebdf3edd7f75",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 4: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-3"
-    ],
-    "7-players": [
-     "cord-row-night-foe-3"
-    ],
-    "8-players": [
-     "cord-row-night-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "fe4c86f142c94dc884ac1481568ee147c1f8002250433576e969c3a5e0717677",
-   "originalSha256": "415695a2ec41771f1b345bff832e9c1b5a11764786689bd85533ebdf3edd7f75",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as cord-row-night-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной взыскатель 4: Фонарь с бархатной шторкой, дубинка, связка ярлыков на кольце. Держится у плеча резчицы и светит в лицо тому, кто подходит. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "6-players": [
-     "cord-row-night-foe-3"
-    ],
-    "7-players": [
-     "cord-row-night-foe-3"
-    ],
-    "8-players": [
-     "cord-row-night-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "5166447a19f75d9bfd6bafd48801d3e886af7f7ff22c360f1261467597588c0a",
-   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-2, cell 5. Ночной взыскатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "cord-row-night-foe-4"
-    ],
-    "8-players": [
-     "cord-row-night-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "5166447a19f75d9bfd6bafd48801d3e886af7f7ff22c360f1261467597588c0a",
-   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-2, cell 5. Ночной взыскатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "7-players": [
-     "cord-row-night-foe-4"
-    ],
-    "8-players": [
-     "cord-row-night-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-spy.webp",
-   "sha256": "6d6ef474a7bc83f068303db47ac4d98af3f1e52678cea44e95bc763d8c611460",
-   "originalSha256": "c630304be9f342fe7042959bb3fe00fa49b1b9c8ba89792edb7e6f0406338606",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-spy.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean, quiet agent of a banking house in a dark cloak and a black velvet half-mask, grey gloves, a slim blade sheathed at the hip and a small hand crossbow holstered under the cloak, a velvet cord around the wrist; poised and watchful.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-1"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-1"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-1"
-    ]
-   },
-   "file": "encounter-actor-9.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/token-spy.webp",
-   "sha256": "6d6ef474a7bc83f068303db47ac4d98af3f1e52678cea44e95bc763d8c611460",
-   "originalSha256": "c630304be9f342fe7042959bb3fe00fa49b1b9c8ba89792edb7e6f0406338606",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-spy.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean, quiet agent of a banking house in a dark cloak and a black velvet half-mask, grey gloves, a slim blade sheathed at the hip and a small hand crossbow holstered under the cloak, a velvet cord around the wrist; poised and watchful.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-1"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-1"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-1"
-    ]
-   },
-   "file": "encounter-actor-9--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "39703eb0c0b60d481ba277c39097324a3105ff49585ee97dbddc218ffc94cbe7",
-   "originalSha256": "d911416f4af0335adb3ee23e42992e28ac229d9fd2496f1a6e79873dccb1f696",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 2: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-2"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-2"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "39703eb0c0b60d481ba277c39097324a3105ff49585ee97dbddc218ffc94cbe7",
-   "originalSha256": "d911416f4af0335adb3ee23e42992e28ac229d9fd2496f1a6e79873dccb1f696",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 2: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-2"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-2"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "f2fb60251f092810079852f8fdaab6d7035b9a5d1e9bc607e9059abc65831ee6",
-   "originalSha256": "57a6f9f9bca6dfe894cc0f66ddab247344127e456a1d658ef97c16cec2211ee4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 3: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-3"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-3"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "f2fb60251f092810079852f8fdaab6d7035b9a5d1e9bc607e9059abc65831ee6",
-   "originalSha256": "57a6f9f9bca6dfe894cc0f66ddab247344127e456a1d658ef97c16cec2211ee4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 3: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "6-players": [
-     "velvet-waltz-foe-3"
-    ],
-    "7-players": [
-     "velvet-waltz-foe-3"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "48548fa4acd1e5afaca7dd18f4c843acf0db56c04d0a2b44bf53eaa1e02db94d",
-   "originalSha256": "ce41cc253a487a5790f1988f64d30d004350a6cbe7be784b450425008a8992f7",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 4: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "velvet-waltz-foe-4"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "48548fa4acd1e5afaca7dd18f4c843acf0db56c04d0a2b44bf53eaa1e02db94d",
-   "originalSha256": "ce41cc253a487a5790f1988f64d30d004350a6cbe7be784b450425008a8992f7",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as velvet-waltz-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Маска Дома 4: Чёрная бархатная полумаска, перчатки, тонкий клинок под манжетой, ручной арбалет в футляре веера. Говорит шёпотом и вежливо: «Гостей провожают к выходу». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "7-players": [
-     "velvet-waltz-foe-4"
-    ],
-    "8-players": [
-     "velvet-waltz-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/runtime/viktor-dorn.webp",
-   "sha256": "27b86ab1baab53cfbb1ab3fb4b27e1f2011d40b6b69a535317e1e9d7feccbfaa",
-   "originalSha256": "9d68682f96bdaa459f75d9cede45f1fb85824ee4a65346cdfca52a7433abbdf4",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as viktor-dorn.png in the current directory.\nCharacter portrait, vertical 2:3, waist-up. Viktor Dorn, a 38-year-old man, inventory agent of a banking house: grey gloves, a velvet cord around his wrist in place of a bracelet, quiet shoes, a ring of blank inventory tags; coldly polite. Behind him, a doorway on a wet street of cord-makers' awnings at dawn.\n\nMatch one consistent house style: original premium illustrated occult-industrial noir for adult players, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the city of Velten in dark brick and wet brass, steaming heat pipes, trams drawn along enchanted chains, gaslight on rain-slick cobbles; textures of crushed velvet, damp hemp cord and black ink that never quite dries; palette of soot black and charcoal, deep wine and oxblood velvet, tarnished brass gold, ink violet, pale gaslight amber and a cold dawn grey-blue; quiet tension and dry wit; every person shown is clearly an adult over 21. Tags, papers, plaques and boards carry only blank or illegible marks. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [
-    "cover.png"
-   ],
-   "subjects": {
-    "6-players": [
-     "bank-doors-boss"
-    ],
-    "7-players": [
-     "bank-doors-boss"
-    ],
-    "8-players": [
-     "bank-doors-boss"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/table/npcs-viktor-dorn.webp",
-   "sha256": "9ded7ecfb8c093fff97acee1433dbfa43813e6f7dc2b393988ed535c8e4dd553",
-   "originalSha256": "77dda9607c4b0167c6e4cef583347da249d197b430cfcbc51f55b5d8ef9cb6bb",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Виктор Дорн",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "bank-doors-boss"
-    ],
-    "7-players": [
-     "bank-doors-boss"
-    ],
-    "8-players": [
-     "bank-doors-boss"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "6758e2a7abe1ade283a8bec2046f80ac29ca099f8cf4dc32dfc112093dd85bfd",
-   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-2, cell 6. Резчица ярлыков",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "cord-row-night-boss"
-    ],
-    "7-players": [
-     "cord-row-night-boss"
-    ],
-    "8-players": [
-     "cord-row-night-boss"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/velvet-ledger/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "6758e2a7abe1ade283a8bec2046f80ac29ca099f8cf4dc32dfc112093dd85bfd",
-   "originalSha256": "32c9ea40342b65d62b54f772f709400fe9fec3cd3ace85f4bf120f091c46ac22",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-2, cell 6. Резчица ярлыков",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "cord-row-night-boss"
-    ],
-    "7-players": [
-     "cord-row-night-boss"
-    ],
-    "8-players": [
-     "cord-row-night-boss"
     ]
    }
   },

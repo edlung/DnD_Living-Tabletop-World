@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-01 and his answer in a question card in the same session; this record is written by that session.",
+  "context": "PR 142 (offline Stage 1350, the hero's card at the table) had green CI. The owner wrote «продолжаем»; the session asked in a card what to do next: merge and deploy 142, the next group of comfort gaps (money and found things, conditions on the player's card, a pause signal, screens that do not go dark), both, or wait for the evening at a real table.",
+  "words": ["продолжаем"],
+  "answers": {
+    "next": "И то и другое: merge and deploy PR 142 first, then the next group as its own pull request."
+  },
+  "done_before": "PR 142 merged as main 63ec95fc and deployed the same day: static release /opt/ltw-table/releases/63ec95fc (current; 77c8f1b3 kept), live-checked.",
+  "decision": "Offline Stage 1360 «belongings, conditions and the table's pause», work order OFFLINE_1360, ADR 0080. The relay gains `POST …/pause`: deploying it is the owner's, with the client."
+}

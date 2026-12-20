@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "tamara-lesk": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yakov-rutov": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nina-chek": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "sava-melin": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "elina-gran": {
+      "gender": "f",
+      "build": "monk-open-hand",
+      "weapons": [
+        "unarmed",
+        "quarterstaff"
+      ]
+    },
+    "gleb-ostrin": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "dina-rat": {
+      "gender": "f",
+      "build": "paladin-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "osip-verst": {
+      "gender": "m",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

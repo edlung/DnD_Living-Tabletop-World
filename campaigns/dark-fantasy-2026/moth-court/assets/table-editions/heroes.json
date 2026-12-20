@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "agnia-vet": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "borey-nit": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "sava-rem": {
+      "gender": "m",
+      "build": "cleric-pilgrim",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "leta-ols": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "fadey-kel": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "mirra-stok": {
+      "gender": "f",
+      "build": "ranger-archer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "yust-vern": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

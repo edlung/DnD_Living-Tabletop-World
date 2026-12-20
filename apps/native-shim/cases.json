@@ -1,331 +1,172 @@
 {
-  "$comment": "The bridge's contract as cases (docs/adr/0070-native-apps.md §2–4, §9), read by the web client's tests (shellMessages), the Swift package's and the Android app's tests (origins, scans, pageMessages). A case's build is 'debug' or 'release'; 'any' holds for both. TOKEN stands for a well-formed 43-character token.",
-  "token": "AbCdEfGhIjKlMnOpQrStUvWxYz0123456789_-AbCde",
-  "origins": [
+  "$comment": "The bridge's contract as cases (docs/adr/0070-native-apps.md §2–4, §9; offline Stage 1280), read by the Swift package's and the Android app's tests. 'heroes': a scanned or opened text and the bundled client's address it opens (null: not a hero's code). 'navigations': where the game's view may go (inside the bundled client, outside to the browser, or refused). CODE stands for a well-formed hero code; `.<level>` after it is the table's level (offline Stage 1310).",
+  "code": "q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA",
+  "heroes": [
     {
-      "input": "https://ltw.vardahei.tech",
-      "debug": "https://ltw.vardahei.tech",
-      "release": "https://ltw.vardahei.tech"
+      "text": "ltwplayer://table/#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "ltw.vardahei.tech",
-      "debug": "https://ltw.vardahei.tech",
-      "release": "https://ltw.vardahei.tech"
+      "text": "  ltwplayer://table/#hero-CODE\n",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "  https://LTW.Vardahei.TECH/  ",
-      "debug": "https://ltw.vardahei.tech",
-      "release": "https://ltw.vardahei.tech"
+      "text": "LTWPLAYER://TABLE/#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "HTTPS://Example.COM/path?q=1",
-      "debug": "https://example.com",
-      "release": "https://example.com"
+      "text": "ltwplayer://hero#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "https://ltw.vardahei.tech/table#TOKEN",
-      "debug": "https://ltw.vardahei.tech",
-      "release": "https://ltw.vardahei.tech"
+      "text": "https://table.example.org/#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "https://ltw.vardahei.tech:443",
-      "debug": "https://ltw.vardahei.tech",
-      "release": "https://ltw.vardahei.tech"
+      "text": "https://table.example.org/ltw/index.html#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "https://192.168.1.20:8443",
-      "debug": "https://192.168.1.20:8443",
-      "release": "https://192.168.1.20:8443"
+      "text": "http://192.168.1.20:4173/#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "https://dm-laptop.local:8443/",
-      "debug": "https://dm-laptop.local:8443",
-      "release": "https://dm-laptop.local:8443"
+      "text": "ltw://table/#hero-CODE",
+      "url": "ltw://table/#hero-q1ZKzs8tyM9LzSvRSU4syszPU7JSKi1OLVKqBQA"
     },
     {
-      "input": "http://ltw.vardahei.tech",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/?x=1#hero-CODE",
+      "url": null
     },
     {
-      "input": "http://localhost:8080",
-      "debug": "http://localhost:8080",
-      "release": null
+      "text": "https://user@table.example.org/#hero-CODE",
+      "url": null
     },
     {
-      "input": "http://127.0.0.1:3000/",
-      "debug": "http://127.0.0.1:3000",
-      "release": null
+      "text": "https://table.example.org/#player-lighthouse-mira",
+      "url": null
     },
     {
-      "input": "http://localhost",
-      "debug": "http://localhost",
-      "release": null
+      "text": "https://table.example.org/#hero-",
+      "url": null
     },
     {
-      "input": "http://10.0.2.2:8080",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/#hero-CO DE",
+      "url": null
     },
     {
-      "input": "ftp://example.com",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/#hero-CODE<script>",
+      "url": null
     },
     {
-      "input": "javascript:alert(1)",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/#hero-CODE#x",
+      "url": null
     },
     {
-      "input": "",
-      "debug": null,
-      "release": null
+      "text": "javascript:alert(1)#hero-CODE",
+      "url": null
     },
     {
-      "input": "https://user:secret@example.com",
-      "debug": null,
-      "release": null
+      "text": "file:///etc/hosts#hero-CODE",
+      "url": null
     },
     {
-      "input": "https://exa mple.com",
-      "debug": null,
-      "release": null
+      "text": "ftp://table.example.org/#hero-CODE",
+      "url": null
     },
     {
-      "input": "https://",
-      "debug": null,
-      "release": null
+      "text": "hero-CODE",
+      "url": null
     },
     {
-      "input": "https://ltw.vardahei.tech:8443",
-      "debug": "https://ltw.vardahei.tech:8443",
-      "release": "https://ltw.vardahei.tech:8443"
+      "text": "",
+      "url": null
     },
     {
-      "input": "https://ltw.vardahei.tech:65536",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/#hero-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "url": null
     },
     {
-      "input": "https://ltw.vardahei.tech:0",
-      "debug": null,
-      "release": null
+      "text": "ltwplayer://table/#hero-CODE.5",
+      "url": "ltw://table/#hero-CODE.5"
     },
     {
-      "input": "https://ltw.vardahei.tech:",
-      "debug": null,
-      "release": null
+      "text": "https://table.example.org/#hero-CODE.12",
+      "url": "ltw://table/#hero-CODE.12"
     },
     {
-      "input": "https://ltw.vardahei.tech.",
-      "debug": null,
-      "release": null
+      "text": "ltwplayer://table/#hero-CODE.",
+      "url": null
     },
     {
-      "input": "https://[::1]:8443",
-      "debug": null,
-      "release": null
+      "text": "ltwplayer://table/#hero-CODE.123",
+      "url": null
+    },
+    {
+      "text": "ltwplayer://table/#hero-CODE.5.6",
+      "url": null
+    },
+    {
+      "text": "ltwplayer://table/#hero-CODE.x",
+      "url": null
     }
   ],
-  "scans": [
+  "navigations": [
     {
-      "text": "https://ltw.vardahei.tech/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/table#TOKEN"
+      "url": "ltw://table/",
+      "where": "inside"
     },
     {
-      "text": "  https://ltw.vardahei.tech/table#TOKEN\n",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/table#TOKEN"
+      "url": "ltw://table/#dm-lighthouse",
+      "where": "inside"
     },
     {
-      "text": "https://LTW.VARDAHEI.TECH/table/#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/table/#TOKEN"
+      "url": "ltw://table/display",
+      "where": "inside"
     },
     {
-      "text": "https://ltw.vardahei.tech/table",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/table"
+      "url": "ltw://table/packs/lighthouse/book.json",
+      "where": "inside"
     },
     {
-      "text": "https://ltw.vardahei.tech/join#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/join#TOKEN"
+      "url": "LTW://TABLE/",
+      "where": "inside"
     },
     {
-      "text": "https://ltw.vardahei.tech/reset#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/reset#TOKEN"
+      "url": "ltw://other/",
+      "where": "refuse"
     },
     {
-      "text": "https://ltw.vardahei.tech/",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/"
+      "url": "ltw://table:8080/",
+      "where": "refuse"
     },
     {
-      "text": "https://ltw.vardahei.tech",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/"
+      "url": "ltw://user@table/",
+      "where": "refuse"
     },
     {
-      "text": "https://dm-laptop.local:8443/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "switch",
-      "origin": "https://dm-laptop.local:8443",
-      "url": "https://dm-laptop.local:8443/table#TOKEN"
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "where": "outside"
     },
     {
-      "text": "https://dm-laptop.local:8443",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "switch",
-      "origin": "https://dm-laptop.local:8443",
-      "url": "https://dm-laptop.local:8443/"
+      "url": "http://example.org/",
+      "where": "outside"
     },
     {
-      "text": "https://ltw.vardahei.tech/join",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
+      "url": "javascript:alert(1)",
+      "where": "refuse"
     },
     {
-      "text": "https://ltw.vardahei.tech/join#short",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
+      "url": "about:blank",
+      "where": "refuse"
     },
     {
-      "text": "https://ltw.vardahei.tech/table#short",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
+      "url": "file:///etc/hosts",
+      "where": "refuse"
     },
     {
-      "text": "https://ltw.vardahei.tech/#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/display",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/table?x=1#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "http://ltw.vardahei.tech/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://user:pw@ltw.vardahei.tech/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "Hello, world",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "WIFI:S:home;T:WPA;P:secret;;",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "http://localhost:5173/table#TOKEN",
-      "current": "http://localhost:5173",
-      "build": "debug",
-      "outcome": "open",
-      "url": "http://localhost:5173/table#TOKEN"
-    },
-    {
-      "text": "http://localhost:9999/table#TOKEN",
-      "current": "http://localhost:5173",
-      "build": "debug",
-      "outcome": "switch",
-      "origin": "http://localhost:9999",
-      "url": "http://localhost:9999/table#TOKEN"
-    },
-    {
-      "text": "http://localhost:5173/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "release",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech:65536/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech\\@evil.example/table#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/workshop/join#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "open",
-      "url": "https://ltw.vardahei.tech/workshop/join#TOKEN"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/workshop/join",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/workshop/join#short",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://ltw.vardahei.tech/workshop/drafts#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "reject"
-    },
-    {
-      "text": "https://dm-laptop.local:8443/workshop/join#TOKEN",
-      "current": "https://ltw.vardahei.tech",
-      "build": "any",
-      "outcome": "switch",
-      "origin": "https://dm-laptop.local:8443",
-      "url": "https://dm-laptop.local:8443/workshop/join#TOKEN"
+      "url": "ltwplayer://table/#hero-CODE",
+      "where": "refuse"
     }
   ],
   "pageMessages": [
@@ -524,6 +365,38 @@
     {
       "json": "{\"type\":\"tv-sound\",\"on\":true,\"volume\":\"60\"}",
       "valid": false
+    },
+    {
+      "json": "{\"type\":\"table-tv\",\"book\":\"marrow-crown\"}",
+      "valid": true
+    },
+    {
+      "json": "{\"type\":\"table-tv\",\"book\":\"Marrow Crown\"}",
+      "valid": false
+    },
+    {
+      "json": "{\"type\":\"table-tv\"}",
+      "valid": false
+    },
+    {
+      "json": "{\"type\":\"table-state\",\"data\":\"{\\\"ltw\\\":\\\"offline-table\\\",\\\"type\\\":\\\"hello\\\"}\"}",
+      "valid": true
+    },
+    {
+      "json": "{\"type\":\"table-state\",\"data\":\"\"}",
+      "valid": false
+    },
+    {
+      "json": "{\"type\":\"table-state\",\"data\":7}",
+      "valid": false
+    },
+    {
+      "json": "{\"type\":\"table-state\",\"data\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+      "valid": true
+    },
+    {
+      "json": "{\"type\":\"tv-sound\",\"on\":true,\"volume\":60,\"pad\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+      "valid": false
     }
   ],
   "shellMessages": [
@@ -678,6 +551,26 @@
         "type": "sound",
         "on": true,
         "volume": 1.5
+      },
+      "valid": false
+    },
+    {
+      "message": {
+        "type": "table",
+        "data": "{\"ltw\":\"offline-table\",\"type\":\"beat\"}"
+      },
+      "valid": true
+    },
+    {
+      "message": {
+        "type": "table",
+        "data": ""
+      },
+      "valid": false
+    },
+    {
+      "message": {
+        "type": "table"
       },
       "valid": false
     }

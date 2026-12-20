@@ -3,7 +3,7 @@
  "title": "Пансион Медного Каньона",
  "genre": "Романтическая комедия псевдонимов и взрослой дружбы",
  "audience": "16+",
- "pitch": "На встрече бывших друзей в пансионе всякий узнаёт знакомое прозвище и совсем другого человека. Помогите разобраться с двумя Капитанами, четырьмя посетителями свидания и кольцом размером с браслет; к последнему фуникулёру каждый должен забрать свой багаж и выбрать собственное продолжение.",
+ "pitch": "На встрече бывших друзей в пансионе всякий узнаёт знакомое прозвище и совсем другого человека. Помогите разобраться с двумя Капитанами, четырьмя участниками свиданий и кольцом размером с браслет; к последнему фуникулёру каждый должен забрать свой багаж и выбрать собственное продолжение.",
  "tone": "Тёплый фарс с настоящей неловкостью: смеются над огромным плащом и буквальным исполнением метафоры, а не над возрастом, телом, отказом или неопытностью человека.",
  "duration": "8 сессий; 2 часа 40 минут: 10 минут открытия и повтора, три сцены по 40 минут, перерыв 15 минут, завершение 15 минут.",
  "cover": "campaigns/mixed-ages-2026/copper-canyon/illustrations/opening.webp",
@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "b9adfd2bb226fed188ffc9d5001286bb448d9a4feee4ba0976cc69ff959b0639"
+   "digest": "a9d36f89bc8392ee8148071deb7fffe1761b9f7101d52a49dccebd01ebf77f22"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3b93684445a44822f1968ab35efb9e65265039ad2d0aa5b1eec8e087c548473c"
+   "digest": "4fa5d6ef3bfafba88f66e2c0e2fd4e9fdb3a9ef7da86592408f3165cc8a06ac0"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "97ee0667b98ecb43f9dbbe585712c8a3b1a227ac3fde42f2e4750b3279c637ac"
+   "digest": "c2d6c62e5631b9d34c460c76fe07847c5cbb291289c430fcf3349553df0f50a0"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "28d08798d055c02da9c6e1b0fe2c663f3874935317792cbf79dc7d36d61b3d1a"
+   "digest": "03423c048caf9fcd58f1f6133f3d97f65d1180a92d290e43267ed4c36fcdf5fe"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "6c4ba93511bd76dd4660411bc10e017315b035c52e53ec85669bc4d57fcb2284"
+   "digest": "49f33aac87e3fc517c8126417df81a357ccf33c25ac6b500f4366a3165ab8151"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "72b23cdd10fa590928c7ef3a6604969455e7b53ca9bf968550716b23f1449b48",
-  "illustrations": "campaigns/mixed-ages-2026/copper-canyon/assets/story-art/"
+  "sha256": "7d47e578c60a2a70994341cab2b0af647e2b5fa91b1764ddce5471aad82c381e"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1023,6 +1022,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-b813bb99a0.webp",
+   "sha256": "2460822e665f3bdc8b2620fee0ba26e2cb99f8997994275fea222726afcc6e43",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плюшевый покоритель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2"
+    ],
+    "4-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3"
+    ],
+    "5-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3"
+    ],
+    "6-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3",
+     "plush-summit-foe-4"
+    ],
+    "7-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3",
+     "plush-summit-foe-4",
+     "plush-summit-foe-5"
+    ]
+   },
+   "file": "foe-b813bb99a0.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-b813bb99a0.webp",
+   "sha256": "2460822e665f3bdc8b2620fee0ba26e2cb99f8997994275fea222726afcc6e43",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плюшевый покоритель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2"
+    ],
+    "4-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3"
+    ],
+    "5-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3"
+    ],
+    "6-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3",
+     "plush-summit-foe-4"
+    ],
+    "7-players": [
+     "plush-summit-foe-1",
+     "plush-summit-foe-2",
+     "plush-summit-foe-3",
+     "plush-summit-foe-4",
+     "plush-summit-foe-5"
+    ]
+   },
+   "file": "foe-b813bb99a0--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-b813bb99a0.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-fb5b2cc416.webp",
+   "sha256": "1b06e346b0f7ba518b5588ee89820bb75693fae772bf1323edfdc8bedf056695",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Мягкий кольценосец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2"
+    ],
+    "4-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3"
+    ],
+    "5-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3"
+    ],
+    "6-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3",
+     "ring-bearer-dance-foe-4"
+    ],
+    "7-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3",
+     "ring-bearer-dance-foe-4",
+     "ring-bearer-dance-foe-5"
+    ]
+   },
+   "file": "foe-fb5b2cc416.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-fb5b2cc416.webp",
+   "sha256": "1b06e346b0f7ba518b5588ee89820bb75693fae772bf1323edfdc8bedf056695",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Мягкий кольценосец",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2"
+    ],
+    "4-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3"
+    ],
+    "5-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3"
+    ],
+    "6-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3",
+     "ring-bearer-dance-foe-4"
+    ],
+    "7-players": [
+     "ring-bearer-dance-foe-1",
+     "ring-bearer-dance-foe-2",
+     "ring-bearer-dance-foe-3",
+     "ring-bearer-dance-foe-4",
+     "ring-bearer-dance-foe-5"
+    ]
+   },
+   "file": "foe-fb5b2cc416--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-fb5b2cc416.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-11b2c3f893.webp",
+   "sha256": "ca69ede2c1293423dc6b8dd3d033ac986dc2c62f297f59bad113787fa2c507e8",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плюшевый гусь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2"
+    ],
+    "4-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3"
+    ],
+    "5-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3"
+    ],
+    "6-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3",
+     "goose-guard-foe-4"
+    ],
+    "7-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3",
+     "goose-guard-foe-4",
+     "goose-guard-foe-5"
+    ]
+   },
+   "file": "foe-11b2c3f893.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-11b2c3f893.webp",
+   "sha256": "ca69ede2c1293423dc6b8dd3d033ac986dc2c62f297f59bad113787fa2c507e8",
+   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Плюшевый гусь",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2"
+    ],
+    "4-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3"
+    ],
+    "5-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3"
+    ],
+    "6-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3",
+     "goose-guard-foe-4"
+    ],
+    "7-players": [
+     "goose-guard-foe-1",
+     "goose-guard-foe-2",
+     "goose-guard-foe-3",
+     "goose-guard-foe-4",
+     "goose-guard-foe-5"
+    ]
+   },
+   "file": "foe-11b2c3f893--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-11b2c3f893.webp"
+  },
+  {
    "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/npcs-vera-solm.webp",
    "sha256": "d3d15b5bd5fecdf3744fb8438a782ea90deecc08035bbc00bc833b50fddbd083",
    "originalSha256": "827a64fa466594afe6e065543b07e65b63dde9b75bc060162ba545a0290e6c1f",
@@ -1409,762 +1660,6 @@
     ],
     "7-players": [
      "goose-court"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-b813bb99a0.webp",
-   "sha256": "2460822e665f3bdc8b2620fee0ba26e2cb99f8997994275fea222726afcc6e43",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плюшевый покоритель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "plush-summit-foe-1"
-    ],
-    "4-players": [
-     "plush-summit-foe-1"
-    ],
-    "5-players": [
-     "plush-summit-foe-1"
-    ],
-    "6-players": [
-     "plush-summit-foe-1"
-    ],
-    "7-players": [
-     "plush-summit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-b813bb99a0.webp",
-   "sha256": "2460822e665f3bdc8b2620fee0ba26e2cb99f8997994275fea222726afcc6e43",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плюшевый покоритель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "plush-summit-foe-1"
-    ],
-    "4-players": [
-     "plush-summit-foe-1"
-    ],
-    "5-players": [
-     "plush-summit-foe-1"
-    ],
-    "6-players": [
-     "plush-summit-foe-1"
-    ],
-    "7-players": [
-     "plush-summit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "7fcb2ddd1a3e9a73ae32a3257a2361ae570fe28a95be6b3e31e5707bbb666e57",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 1. Плюшевый покоритель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "plush-summit-foe-2"
-    ],
-    "4-players": [
-     "plush-summit-foe-2"
-    ],
-    "5-players": [
-     "plush-summit-foe-2"
-    ],
-    "6-players": [
-     "plush-summit-foe-2"
-    ],
-    "7-players": [
-     "plush-summit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "7fcb2ddd1a3e9a73ae32a3257a2361ae570fe28a95be6b3e31e5707bbb666e57",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 1. Плюшевый покоритель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "plush-summit-foe-2"
-    ],
-    "4-players": [
-     "plush-summit-foe-2"
-    ],
-    "5-players": [
-     "plush-summit-foe-2"
-    ],
-    "6-players": [
-     "plush-summit-foe-2"
-    ],
-    "7-players": [
-     "plush-summit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "15630850205a46538ce650403976075979aa775b60264c91af3305b1b87e6cca",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 2. Плюшевый покоритель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "plush-summit-foe-3"
-    ],
-    "5-players": [
-     "plush-summit-foe-3"
-    ],
-    "6-players": [
-     "plush-summit-foe-3"
-    ],
-    "7-players": [
-     "plush-summit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "15630850205a46538ce650403976075979aa775b60264c91af3305b1b87e6cca",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 2. Плюшевый покоритель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "plush-summit-foe-3"
-    ],
-    "5-players": [
-     "plush-summit-foe-3"
-    ],
-    "6-players": [
-     "plush-summit-foe-3"
-    ],
-    "7-players": [
-     "plush-summit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "25991cacd7972b2d5ab6769cfcb09330bd7251d84f5bff99a99226fe7a853ddc",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 3. Плюшевый покоритель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "plush-summit-foe-4"
-    ],
-    "7-players": [
-     "plush-summit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "25991cacd7972b2d5ab6769cfcb09330bd7251d84f5bff99a99226fe7a853ddc",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 3. Плюшевый покоритель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "plush-summit-foe-4"
-    ],
-    "7-players": [
-     "plush-summit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "6fba02ba404568afc4e6aef0bc8b756f89c22ef9fb98b1dad12aea889ae36525",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 4. Плюшевый покоритель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "plush-summit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "6fba02ba404568afc4e6aef0bc8b756f89c22ef9fb98b1dad12aea889ae36525",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 4. Плюшевый покоритель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "plush-summit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-fb5b2cc416.webp",
-   "sha256": "1b06e346b0f7ba518b5588ee89820bb75693fae772bf1323edfdc8bedf056695",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Мягкий кольценосец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "4-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-fb5b2cc416.webp",
-   "sha256": "1b06e346b0f7ba518b5588ee89820bb75693fae772bf1323edfdc8bedf056695",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Мягкий кольценосец",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "4-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-1"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "65414eccf17db3f36b491d58bf5ed8f33ac6d12b4995c05e2a1871bebc6d4150",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 5. Мягкий кольценосец",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "4-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "65414eccf17db3f36b491d58bf5ed8f33ac6d12b4995c05e2a1871bebc6d4150",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 5. Мягкий кольценосец",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "4-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-2"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "07c1bfe0404c6e477e177fb0e5f3abed89d5921716394f666e0c09c8e68499d0",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 6. Мягкий кольценосец",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "07c1bfe0404c6e477e177fb0e5f3abed89d5921716394f666e0c09c8e68499d0",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 6. Мягкий кольценосец",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "5-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "6-players": [
-     "ring-bearer-dance-foe-3"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "5c90ff36c5e09e4200d99441c919b5637ab5df96668ec63c26d5135817ad581e",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 7. Мягкий кольценосец",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "ring-bearer-dance-foe-4"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "5c90ff36c5e09e4200d99441c919b5637ab5df96668ec63c26d5135817ad581e",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 7. Мягкий кольценосец",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "ring-bearer-dance-foe-4"
-    ],
-    "7-players": [
-     "ring-bearer-dance-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "8c5f753ec1d6a5d231e3e38b5ab618840995d786d40788cc991558eeb5bd573b",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 8. Мягкий кольценосец",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "ring-bearer-dance-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "8c5f753ec1d6a5d231e3e38b5ab618840995d786d40788cc991558eeb5bd573b",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 8. Мягкий кольценосец",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "ring-bearer-dance-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-11b2c3f893.webp",
-   "sha256": "ca69ede2c1293423dc6b8dd3d033ac986dc2c62f297f59bad113787fa2c507e8",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плюшевый гусь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "goose-guard-foe-1"
-    ],
-    "4-players": [
-     "goose-guard-foe-1"
-    ],
-    "5-players": [
-     "goose-guard-foe-1"
-    ],
-    "6-players": [
-     "goose-guard-foe-1"
-    ],
-    "7-players": [
-     "goose-guard-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/table/foes-foe-11b2c3f893.webp",
-   "sha256": "ca69ede2c1293423dc6b8dd3d033ac986dc2c62f297f59bad113787fa2c507e8",
-   "originalSha256": "5e1838d6ab576c496ce806599a31c5033f9d776528b8cc091c2df9a7effd9c3a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Плюшевый гусь",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "goose-guard-foe-1"
-    ],
-    "4-players": [
-     "goose-guard-foe-1"
-    ],
-    "5-players": [
-     "goose-guard-foe-1"
-    ],
-    "6-players": [
-     "goose-guard-foe-1"
-    ],
-    "7-players": [
-     "goose-guard-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "1f760b1fff8afa9825bb454f6b24c4716d29351dcc682b0b3f338abd10f83226",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 9. Плюшевый гусь",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "goose-guard-foe-2"
-    ],
-    "4-players": [
-     "goose-guard-foe-2"
-    ],
-    "5-players": [
-     "goose-guard-foe-2"
-    ],
-    "6-players": [
-     "goose-guard-foe-2"
-    ],
-    "7-players": [
-     "goose-guard-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "1f760b1fff8afa9825bb454f6b24c4716d29351dcc682b0b3f338abd10f83226",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 9. Плюшевый гусь",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "goose-guard-foe-2"
-    ],
-    "4-players": [
-     "goose-guard-foe-2"
-    ],
-    "5-players": [
-     "goose-guard-foe-2"
-    ],
-    "6-players": [
-     "goose-guard-foe-2"
-    ],
-    "7-players": [
-     "goose-guard-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "cd783e145634d0a4ff0051cd9c559b11b7da317b20853795d0b49140651a916f",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 10. Плюшевый гусь",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "goose-guard-foe-3"
-    ],
-    "5-players": [
-     "goose-guard-foe-3"
-    ],
-    "6-players": [
-     "goose-guard-foe-3"
-    ],
-    "7-players": [
-     "goose-guard-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "cd783e145634d0a4ff0051cd9c559b11b7da317b20853795d0b49140651a916f",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 10. Плюшевый гусь",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "goose-guard-foe-3"
-    ],
-    "5-players": [
-     "goose-guard-foe-3"
-    ],
-    "6-players": [
-     "goose-guard-foe-3"
-    ],
-    "7-players": [
-     "goose-guard-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "0e25b4143e78736be7db77173025409cc785e6fd035be222ab6dc776327ab288",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 11. Плюшевый гусь",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "goose-guard-foe-4"
-    ],
-    "7-players": [
-     "goose-guard-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "0e25b4143e78736be7db77173025409cc785e6fd035be222ab6dc776327ab288",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 11. Плюшевый гусь",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "goose-guard-foe-4"
-    ],
-    "7-players": [
-     "goose-guard-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "c340389a4be5097646f57438c70cc925bd5984b37a02245fbc2a6ef93065ce5c",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 12. Плюшевый гусь",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "goose-guard-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/copper-canyon/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "c340389a4be5097646f57438c70cc925bd5984b37a02245fbc2a6ef93065ce5c",
-   "originalSha256": "4c145b41ef286721993d593b3443e77a2e448f001f0a99bccd29bcbef5a471a1",
-   "generated": "2026-12-12",
-   "prompt": "Sheet copper-canyon, cell 12. Плюшевый гусь",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "goose-guard-foe-5"
     ]
    }
   },

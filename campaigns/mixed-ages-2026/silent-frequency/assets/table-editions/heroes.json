@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "vera-nemova": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "danil-korin": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "asya-mel": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "timur-ray": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nina-lisk": {
+      "gender": "f",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "ilya-tesh": {
+      "gender": "m",
+      "build": "warlock-hexer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "maya-fen": {
+      "gender": "f",
+      "build": "bard-storyteller",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    }
+  }
+}

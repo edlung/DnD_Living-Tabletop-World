@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "lidia-orlova": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "timur-savin": {
+      "gender": "m",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "marta-kedrova": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "oleg-berest": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "adina-gorina": {
+      "gender": "f",
+      "build": "monk-open-hand",
+      "weapons": [
+        "unarmed",
+        "quarterstaff"
+      ]
+    },
+    "roman-sedov": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "zoya-krestova": {
+      "gender": "f",
+      "build": "paladin-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yan-luzhin": {
+      "gender": "m",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

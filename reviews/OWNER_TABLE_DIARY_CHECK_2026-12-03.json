@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-03",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-03; this record is written by that session.",
+  "context": "After queue 3 was merged and deployed (release 60159ec4), the owner asked for the next improvements and whether the static, serverless table had been a mistake. The session answered that it was right for one family at one table, named what it costs — the table lives on one device, the DM's book is not locked, nothing tells how an evening went, phones need the internet once — and proposed nine stages: 1 a diary of the evening for a look afterwards, 2 a page that checks a device, 3 the table kept by a code on the relay, 4 a class chosen at the table, 5 a one-evening adventure, 6 spellcasters' comforts, 7 journeys for the four new casting classes, 8 play without the internet, 9 a lock on the DM's book. Its advice: 1 and 2 first, then a real evening, then 3–6.",
+  "words": [
+    "предложи следущие этапы улучшений. а также хотелось бы понять, у нас на сколько я знаю статический проект сейчас. не было ли это решение ошибкой?",
+    "Делай 1 и 2"
+  ],
+  "decision": "Items 1 and 2 are authorized: offline Stage 1660, the evening's diary — each device writes down the pages opened, the presses and the failures, never what was typed or a hero's code, keeps it on the device only, and the shelf saves it to a file with the DM's notes; offline Stage 1670, a page that checks a device (`#check`) — what this browser can do for the DM's book, the TV and a player's card, in words, with its result in the diary. Each stage its own pull request, stacked. Items 3–9 are not authorized. Merging and deploying stay the owner's."
+}

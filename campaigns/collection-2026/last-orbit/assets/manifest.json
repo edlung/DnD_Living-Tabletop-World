@@ -1105,6 +1105,447 @@
         "cover.png",
         "transit-deck.png"
       ]
+    },
+    {
+      "id": "block-search-foe-2",
+      "title": "Охранник смены Штерн 2",
+      "file": "block-search-foe-2.png",
+      "runtimeFile": "runtime/block-search-foe-2.webp",
+      "sha256": "cae3b50cb06b30816aca88aabc78c2f1a8373efd1f6b6500c231b83eadcb5e94",
+      "runtimeSha256": "71ea83dcb750908c2b24f2db67c196232ec44a38a015b2c12956424ff75928f1",
+      "width": 858,
+      "height": 858,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/block-search-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "block-search-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as block-search-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник смены Штерн 2: Серая форма, щиток на предплечье, лучевое копьё за спиной, номер смены на плече. Держится по двое и смотрит на дощечку Каи. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "block-search-foe-3",
+      "title": "Охранник смены Штерн 3",
+      "file": "block-search-foe-3.png",
+      "runtimeFile": "runtime/block-search-foe-3.webp",
+      "sha256": "b9570b7598cb57e184f07e66eb6246f603fdf788895733f676de667e14000e04",
+      "runtimeSha256": "1253a4a88ddb7b630293ddf82ec3f5fd47dc8f17c67ed8dd9c1bc2fcf8b4912d",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/block-search-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "block-search-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as block-search-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник смены Штерн 3: Серая форма, щиток на предплечье, лучевое копьё за спиной, номер смены на плече. Держится по двое и смотрит на дощечку Каи. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "block-search-foe-4",
+      "title": "Охранник смены Штерн 4",
+      "file": "block-search-foe-4.png",
+      "runtimeFile": "runtime/block-search-foe-4.webp",
+      "sha256": "f87f33423bd372d5153598e2a6a60158ab2d8ceb3ceb55fa1a426810587483bc",
+      "runtimeSha256": "e99bed479d75389f6df019b8a06ec1b1d9be669f53e82e039a27783fd8620ed0",
+      "width": 868,
+      "height": 868,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/block-search-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "block-search-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as block-search-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник смены Штерн 4: Серая форма, щиток на предплечье, лучевое копьё за спиной, номер смены на плече. Держится по двое и смотрит на дощечку Каи. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "block-search-foe-5",
+      "title": "Охранник смены Штерн 5",
+      "file": "block-search-foe-5.png",
+      "runtimeFile": "runtime/block-search-foe-5.webp",
+      "sha256": "7efedce4bcd0b312e2ed85bd776c031a96441515da42443e6b2801bd7e47b905",
+      "runtimeSha256": "30028c6cc4a06b4ab3cd82bd58f22f3932a08112efbe46af715c753957687480",
+      "width": 978,
+      "height": 978,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/block-search-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "block-search-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as block-search-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник смены Штерн 5: Серая форма, щиток на предплечье, лучевое копьё за спиной, номер смены на плече. Держится по двое и смотрит на дощечку Каи. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "block-search-foe-6",
+      "title": "Охранник смены Штерн 6",
+      "file": "block-search-foe-6.png",
+      "runtimeFile": "runtime/block-search-foe-6.webp",
+      "sha256": "6a7a7a4ecd507ca7d39bd028b52def1d8a8df6fb058f55b02427c487e2600e67",
+      "runtimeSha256": "a92ab8c3a0ea170e5a5a663c7706c993b9a0a2f39dbc26e60aa4b8c627889488",
+      "width": 939,
+      "height": 939,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/block-search-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "block-search-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as block-search-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник смены Штерн 6: Серая форма, щиток на предплечье, лучевое копьё за спиной, номер смены на плече. Держится по двое и смотрит на дощечку Каи. This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "hull-walk-foe-2",
+      "title": "Конвоир Службы переводов в скафандре 2",
+      "file": "hull-walk-foe-2.png",
+      "runtimeFile": "runtime/hull-walk-foe-2.webp",
+      "sha256": "6e7a6be9c8478189e0dd5a66436265e480839ba010be03a3786fe0bfd25ccbc8",
+      "runtimeSha256": "9c96945d73256a44a079de4241f893952e71a824ea478f57663ac9bfb53e223c",
+      "width": 913,
+      "height": 913,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/hull-walk-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "hull-walk-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as hull-walk-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов в скафандре 2: Тёмно-синий скафандр, магнитные подошвы, карабин на поясе, лучевое копьё. Движется шаг за шагом от кольца к кольцу и считает вслух: «Раз. Два. Пристегнулся». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "hull-walk-foe-3",
+      "title": "Конвоир Службы переводов в скафандре 3",
+      "file": "hull-walk-foe-3.png",
+      "runtimeFile": "runtime/hull-walk-foe-3.webp",
+      "sha256": "60ba8dc84c91e3858640418b247af2a21697625be0f42f3860e3bb96fd0e5b18",
+      "runtimeSha256": "473daff7feac271beed605d0803b18e69577449933cf00e99e84de0f7f529e27",
+      "width": 907,
+      "height": 907,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/hull-walk-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "hull-walk-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as hull-walk-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов в скафандре 3: Тёмно-синий скафандр, магнитные подошвы, карабин на поясе, лучевое копьё. Движется шаг за шагом от кольца к кольцу и считает вслух: «Раз. Два. Пристегнулся». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "hull-walk-foe-4",
+      "title": "Конвоир Службы переводов в скафандре 4",
+      "file": "hull-walk-foe-4.png",
+      "runtimeFile": "runtime/hull-walk-foe-4.webp",
+      "sha256": "0eee82eeb1bd175ae81f5a4ac12db18e4604a63e03f788bed912fce6c0362e9e",
+      "runtimeSha256": "c80cbb6a01f87fccec3fa53e9caba523ad60e95d150555571690321fa1b99145",
+      "width": 857,
+      "height": 857,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/hull-walk-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "hull-walk-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as hull-walk-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов в скафандре 4: Тёмно-синий скафандр, магнитные подошвы, карабин на поясе, лучевое копьё. Движется шаг за шагом от кольца к кольцу и считает вслух: «Раз. Два. Пристегнулся». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-2",
+      "title": "Конвоир Службы переводов 2",
+      "file": "line-one-foe-2.png",
+      "runtimeFile": "runtime/line-one-foe-2.webp",
+      "sha256": "2b38a393846d2c864d2b0ea4188220a2be170db5a5cfc7347286ba8c5f1fdc3c",
+      "runtimeSha256": "281b961fa221728b92ca208c8ed5762cf961223a6fbb27a0318c2942762d3b82",
+      "width": 903,
+      "height": 903,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 2: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-3",
+      "title": "Конвоир Службы переводов 3",
+      "file": "line-one-foe-3.png",
+      "runtimeFile": "runtime/line-one-foe-3.webp",
+      "sha256": "2acd09d10781af57dad5ea560fec4410ec26f14935717da6df11abfd33519573",
+      "runtimeSha256": "06bd72bc66e91c943caf7cf27d7f553f7e7935a1f032e70741c1442f63ca447b",
+      "width": 920,
+      "height": 920,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 3: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-4",
+      "title": "Конвоир Службы переводов 4",
+      "file": "line-one-foe-4.png",
+      "runtimeFile": "runtime/line-one-foe-4.webp",
+      "sha256": "9968bd814d13aed82a5eb510d2d5ba5526b5307c358fdd01a56fe66ca6b820de",
+      "runtimeSha256": "1fb07489931030cf199275d076e775b7df9375a688b4974b7e002d06eec86ad9",
+      "width": 959,
+      "height": 959,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 4: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-5",
+      "title": "Конвоир Службы переводов 5",
+      "file": "line-one-foe-5.png",
+      "runtimeFile": "runtime/line-one-foe-5.webp",
+      "sha256": "f5c4b8b4db8cdbce079ab2ab8ba062b2f67c7be80c9014debb0b9fe7b765d06d",
+      "runtimeSha256": "28684b92fbd1152353ef2cd0a6340baa3c1cca24392322eb72d5a11dce7eb4f8",
+      "width": 902,
+      "height": 902,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 5: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-6",
+      "title": "Конвоир Службы переводов 6",
+      "file": "line-one-foe-6.png",
+      "runtimeFile": "runtime/line-one-foe-6.webp",
+      "sha256": "8756d1285e1fb88339357119178a0d53325e62fb6a5baf8e89a9fb4266fca5ef",
+      "runtimeSha256": "1c962f75412b905436837259b00336e4b9d471b647bf375a82c0daae937a8c34",
+      "width": 861,
+      "height": 861,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 6: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-7",
+      "title": "Конвоир Службы переводов 7",
+      "file": "line-one-foe-7.png",
+      "runtimeFile": "runtime/line-one-foe-7.webp",
+      "sha256": "abedc7ecd29e5e9dc4c0c6ee6e92901ebf712ee6b61d207cb493c25be929cc56",
+      "runtimeSha256": "b26a305d1253a1b74e1a83949f015ff36df348873682a9e69def7cecc883ab86",
+      "width": 933,
+      "height": 933,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-7.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-7"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 7: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-8",
+      "title": "Конвоир Службы переводов 8",
+      "file": "line-one-foe-8.png",
+      "runtimeFile": "runtime/line-one-foe-8.webp",
+      "sha256": "33a73ac5c8841bd4caa13814ec19a55e1504cfacc041e5a4249ab7a6766113de",
+      "runtimeSha256": "65b5e0070dd0b00c2ebcad5501b865f8868868f179d520eba38e301fe461c632",
+      "width": 936,
+      "height": 936,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-8.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-8"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 8: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "line-one-foe-9",
+      "title": "Конвоир Службы переводов 9",
+      "file": "line-one-foe-9.png",
+      "runtimeFile": "runtime/line-one-foe-9.webp",
+      "sha256": "eed76df1014f333130aa97badbe778651766febd7d89d6adf882edb8fc478e3e",
+      "runtimeSha256": "7da7e5fe545bbf36892323ead06ed19a12f1544cd5a28636a676595bcb32468f",
+      "width": 946,
+      "height": 946,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/line-one-foe-9.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "line-one-foe-9"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as line-one-foe-9.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Конвоир Службы переводов 9: Тёмно-синяя форма чужой службы, шлем с прозрачным забралом, лучевое копьё, на рукаве номер парома. Говорит коротко и без злобы: ему приказано исполнять написанное. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "locker-three-foe-2",
+      "title": "Охранник шлюзовой смены 2",
+      "file": "locker-three-foe-2.png",
+      "runtimeFile": "runtime/locker-three-foe-2.webp",
+      "sha256": "34d62056c84a3f3a7517a5eeeb718cf8f786f5a42a1bad9dbf1f88ebdabac142",
+      "runtimeSha256": "bbedce0066274aeda325e8de0f3cf266198a209dd7074af9d472de55e280a969",
+      "width": 745,
+      "height": 745,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/locker-three-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "locker-three-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as locker-three-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник шлюзовой смены 2: Оранжевые нашивки шлюза, перчатки с магнитными пластинами, лучевое копьё. Стоит у шкафчиков плечом к плечу и повторяет: «Выход только по разрешению». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "locker-three-foe-3",
+      "title": "Охранник шлюзовой смены 3",
+      "file": "locker-three-foe-3.png",
+      "runtimeFile": "runtime/locker-three-foe-3.webp",
+      "sha256": "61f3210dcbc46c185b84a9913c698d90f9ec5b581121d391d219e377f59403f1",
+      "runtimeSha256": "431b3eb6de4cb9aadfc23f46577aa5a36c804391bc888cf146bee8ccdfe48085",
+      "width": 935,
+      "height": 935,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/locker-three-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "locker-three-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as locker-three-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник шлюзовой смены 3: Оранжевые нашивки шлюза, перчатки с магнитными пластинами, лучевое копьё. Стоит у шкафчиков плечом к плечу и повторяет: «Выход только по разрешению». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "locker-three-foe-4",
+      "title": "Охранник шлюзовой смены 4",
+      "file": "locker-three-foe-4.png",
+      "runtimeFile": "runtime/locker-three-foe-4.webp",
+      "sha256": "792c7337f20e02cfcc9c2122989ddc78c2d7ed3b7a5035c7fdf34e44c14044bd",
+      "runtimeSha256": "968af2ba1bbd782455b62a4da064152cbf6d326fe08a9cf7f618e4a84d56dd0c",
+      "width": 875,
+      "height": 875,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/locker-three-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "locker-three-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as locker-three-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник шлюзовой смены 4: Оранжевые нашивки шлюза, перчатки с магнитными пластинами, лучевое копьё. Стоит у шкафчиков плечом к плечу и повторяет: «Выход только по разрешению». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "locker-three-foe-5",
+      "title": "Охранник шлюзовой смены 5",
+      "file": "locker-three-foe-5.png",
+      "runtimeFile": "runtime/locker-three-foe-5.webp",
+      "sha256": "d346819ab5021251e2364458afddeed227b3f0d359908956c5c1862b4ef5cd44",
+      "runtimeSha256": "907227c34ab1e8da51de50070c5b202864ff1127e6d45f0db07a790cc64a1d9a",
+      "width": 927,
+      "height": 927,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/locker-three-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "locker-three-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as locker-three-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник шлюзовой смены 5: Оранжевые нашивки шлюза, перчатки с магнитными пластинами, лучевое копьё. Стоит у шкафчиков плечом к плечу и повторяет: «Выход только по разрешению». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "locker-three-foe-6",
+      "title": "Охранник шлюзовой смены 6",
+      "file": "locker-three-foe-6.png",
+      "runtimeFile": "runtime/locker-three-foe-6.webp",
+      "sha256": "a52a45bb3e44a613ff87824326341cd0f2360f8fc86567d0ed84e388a2e5f057",
+      "runtimeSha256": "e0174e307cbf47c25d1142940407ac4e19f90239d8c7550587af244a4000ccaf",
+      "width": 900,
+      "height": 900,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/last-orbit/out/locker-three-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "locker-three-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as locker-three-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Охранник шлюзовой смены 6: Оранжевые нашивки шлюза, перчатки с магнитными пластинами, лучевое копьё. Стоит у шкафчиков плечом к плечу и повторяет: «Выход только по разрешению». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

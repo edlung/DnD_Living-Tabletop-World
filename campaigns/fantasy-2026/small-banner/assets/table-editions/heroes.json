@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "yara-corin": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "lis-ovst": {
+      "gender": "m",
+      "build": "rogue-scout"
+    },
+    "neda-seam": {
+      "gender": "f",
+      "build": "cleric-guardian"
+    },
+    "em-rast": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "tavr-linden": {
+      "gender": "m",
+      "build": "barbarian-berserker"
+    },
+    "seya-fold": {
+      "gender": "f",
+      "build": "bard-minstrel"
+    },
+    "ven-ash": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "dorna-amber": {
+      "gender": "f",
+      "build": "sorcerer-storm"
+    }
+  }
+}

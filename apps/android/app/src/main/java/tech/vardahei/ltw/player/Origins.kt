@@ -1,97 +1,96 @@
 package tech.vardahei.ltw.player
 
-import java.net.URI
-import java.net.URISyntaxException
 import java.util.Locale
 
 /**
- * The server the app plays on and the links it opens (docs/adr/0070-native-apps.md §1, §4); the
- * cases are `apps/native-shim/cases.json`. Debug builds also play on a loopback `http` server,
- * the only one whose cookie the server sets without `Secure`.
+ * Where the game's view may go and which codes it opens (docs/adr/0070-native-apps.md §1, §4, as
+ * amended by offline Stage 1280): the table client is bundled in the app's assets and served at
+ * [TABLE] by [TableAssets]; nothing is fetched from a server. The cases are
+ * `apps/native-shim/cases.json`, read by the Swift tests too (their `ltw://table` is this app's
+ * [TABLE]). The reading of an address is the Swift shell's, line for line.
  */
 object Origins {
-    private val TOKEN = Regex("^[A-Za-z0-9_-]{43}$")
+    /** The bundled table client's origin: WebView's own address for files the app answers. */
+    const val TABLE = "https://appassets.androidplatform.net"
+    private const val TABLE_HOST = "appassets.androidplatform.net"
+
+    /** The scheme LTW Player opens from a phone's camera: a hero's code from LTW DM. */
+    const val PLAYER_SCHEME = "ltwplayer"
+
     private val HOST = Regex("^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)*$")
-    private val LOOPBACK = setOf("localhost", "127.0.0.1")
-
-    /**
-     * The start page, a table's code, and the links that carry a token: a player's invitation, a
-     * password reset, and the workshop's invitation of a co-author.
-     */
-    private val LINK_PATHS = setOf(
-        "", "/", "/table", "/table/", "/join", "/join/", "/reset", "/reset/",
-        "/workshop/join", "/workshop/join/",
-    )
-
-    /** What a scanned code or an opened link asks for. */
-    sealed interface Link {
-        /** A link of the server the app plays on: open it in the game. */
-        data class Open(val url: String) : Link
-
-        /** A link of another server: ask first, then play there. */
-        data class Switch(val origin: String, val url: String) : Link
-
-        /** Not a table's code. */
-        data object Reject : Link
-    }
+    private val SCHEME = Regex("^[a-z][a-z0-9+.-]*$")
+    private val HERO = Regex("^hero-[A-Za-z0-9_-]{1,4000}(\\.[0-9]{1,2})?$")
+    private const val FORBIDDEN = "<>\"{}|\\^`"
 
     /** Where a navigation of the game's view may go. */
     enum class Navigation { INSIDE, OUTSIDE, REFUSE }
 
-    /** A typed server as its origin, `https://host[:port]`, or null. */
-    fun normalize(input: String, debug: Boolean): String? {
-        val text = input.trim()
-        if (text.isEmpty()) return null
-        val uri = parse(if (text.contains("://")) text else "https://$text") ?: return null
-        return originOf(uri, debug)
-    }
-
-    /** A scanned code or an opened link, against the server the app plays on. */
-    fun classify(text: String, current: String, debug: Boolean): Link {
-        val uri = parse(text.trim()) ?: return Link.Reject
-        if (uri.rawQuery != null) return Link.Reject
-        val origin = originOf(uri, debug) ?: return Link.Reject
-        val path = uri.rawPath ?: ""
-        if (path !in LINK_PATHS) return Link.Reject
-        val fragment = uri.rawFragment
-        val wellFormed = when (path.trimEnd('/')) {
-            "" -> fragment == null
-            "/table" -> fragment == null || TOKEN.matches(fragment)
-            else -> fragment != null && TOKEN.matches(fragment)
-        }
-        if (!wellFormed) return Link.Reject
-        val url = origin + path.ifEmpty { "/" } + (fragment?.let { "#$it" } ?: "")
-        return if (origin == current) Link.Open(url) else Link.Switch(origin, url)
-    }
-
-    /** The game's view stays on its server; other web addresses open outside; nothing else. */
-    fun navigation(url: String, current: String, debug: Boolean): Navigation {
-        val uri = parse(url) ?: return Navigation.REFUSE
-        return when (uri.scheme?.lowercase(Locale.ROOT)) {
-            "http", "https" ->
-                if (originOf(uri, debug) == current) Navigation.INSIDE else Navigation.OUTSIDE
+    /** The bundled client stays in the game's view; web addresses open outside; nothing else. */
+    fun navigation(url: String): Navigation {
+        val parts = split(url) ?: return Navigation.REFUSE
+        return when (parts.scheme) {
+            "https", "http" -> when {
+                parts.host != TABLE_HOST -> Navigation.OUTSIDE
+                parts.scheme == "https" && parts.port == null && !parts.hasUserInfo -> Navigation.INSIDE
+                else -> Navigation.REFUSE
+            }
             else -> Navigation.REFUSE
         }
     }
 
-    private fun parse(text: String): URI? = try {
-        URI(text)
-    } catch (_: URISyntaxException) {
-        null
+    /**
+     * A scanned or opened text as the bundled client's address of the hero's card it carries
+     * (offline Stage 1260: the whole sheet rides in the fragment), or null when it carries none.
+     */
+    fun hero(text: String): String? {
+        val parts = split(text.trim()) ?: return null
+        if (parts.scheme !in setOf("https", "http", "ltw", PLAYER_SCHEME)) return null
+        if (parts.hasUserInfo || parts.query != null) return null
+        val fragment = parts.fragment ?: return null
+        return if (HERO.matches(fragment)) "$TABLE/#$fragment" else null
     }
 
-    private fun originOf(uri: URI, debug: Boolean): String? {
-        val scheme = uri.scheme?.lowercase(Locale.ROOT) ?: return null
-        if (uri.rawUserInfo != null) return null
-        // The same hosts and ports as the Swift parser: names and IPv4 only, a port of 1–65535.
-        val host = uri.host?.lowercase(Locale.ROOT)?.takeIf(HOST::matches) ?: return null
-        val port = uri.port
-        if (uri.rawAuthority?.endsWith(":") == true || port == 0 || port > 65535) return null
-        return when {
-            scheme == "https" -> "https://$host" + if (port == -1 || port == 443) "" else ":$port"
-            scheme == "http" && debug && host in LOOPBACK ->
-                "http://$host" + if (port == -1 || port == 80) "" else ":$port"
-            else -> null
+    private data class Parts(
+        val scheme: String,
+        val hasUserInfo: Boolean,
+        val host: String,
+        val port: Int?,
+        val query: String?,
+        val fragment: String?,
+    )
+
+    /** `scheme://authority/path?query#fragment`, read strictly; `about:` and `javascript:` are none. */
+    private fun split(text: String): Parts? {
+        if (text.any { it.code < 0x21 || it.code == 0x7F || it in FORBIDDEN }) return null
+        val marker = text.indexOf("://")
+        if (marker < 0) return null
+        val scheme = text.substring(0, marker).lowercase(Locale.ROOT)
+        if (!SCHEME.matches(scheme)) return null
+        var rest = text.substring(marker + 3)
+        var fragment: String? = null
+        rest.indexOf('#').takeIf { it >= 0 }?.let {
+            fragment = rest.substring(it + 1)
+            rest = rest.substring(0, it)
         }
+        var query: String? = null
+        rest.indexOf('?').takeIf { it >= 0 }?.let {
+            query = rest.substring(it + 1)
+            rest = rest.substring(0, it)
+        }
+        var authority = rest.substringBefore('/')
+        val hasUserInfo = '@' in authority
+        authority = authority.substringAfterLast('@')
+        var host = authority
+        var port: Int? = null
+        val colon = authority.lastIndexOf(':')
+        if (colon >= 0) {
+            host = authority.substring(0, colon)
+            val digits = authority.substring(colon + 1)
+            if (digits.isEmpty() || !digits.all { it in '0'..'9' }) return null
+            port = digits.toIntOrNull()?.takeIf { it in 1..65535 } ?: return null
+        }
+        val name = host.lowercase(Locale.ROOT)
+        if (!HOST.matches(name)) return null
+        return Parts(scheme, hasUserInfo, name, port, query, fragment)
     }
 }

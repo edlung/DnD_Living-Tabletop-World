@@ -995,7 +995,7 @@
         "cradle-crown.png"
       ],
       "figureFile": "runtime/token-follower--figure.webp",
-   "figureSha256": "f366d6a08a79d5158b9041d47cba02ee9443f667462f02767f1172153688ce97"
+      "figureSha256": "f366d6a08a79d5158b9041d47cba02ee9443f667462f02767f1172153688ce97"
     },
     {
       "id": "token-nest",
@@ -1021,6 +1021,258 @@
         "cover.png",
         "cradle-crown.png"
       ]
+    },
+    {
+      "id": "camp-spinners-foe-2",
+      "title": "Пряха 2",
+      "file": "camp-spinners-foe-2.png",
+      "runtimeFile": "runtime/camp-spinners-foe-2.webp",
+      "sha256": "390caf1e0535ba80da4de21dbcc4620c7728f1f4a64ad2c3ab548e3091822eef",
+      "runtimeSha256": "97a67fe5e881d41148f00336de754912565ff02f1faba66074a34f8c194adc4c",
+      "width": 909,
+      "height": 909,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/camp-spinners-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "camp-spinners-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as camp-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "camp-spinners-foe-3",
+      "title": "Пряха 3",
+      "file": "camp-spinners-foe-3.png",
+      "runtimeFile": "runtime/camp-spinners-foe-3.webp",
+      "sha256": "314a0156abf43b55d8b924da23d937624708f3c713b2952e4013b721d149ee46",
+      "runtimeSha256": "21b566a791495500defb0514a4f8a3acb3cc75a34d3664958eef62acf87f4249",
+      "width": 891,
+      "height": 891,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/camp-spinners-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "camp-spinners-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as camp-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "camp-spinners-foe-4",
+      "title": "Пряха 4",
+      "file": "camp-spinners-foe-4.png",
+      "runtimeFile": "runtime/camp-spinners-foe-4.webp",
+      "sha256": "75d61d314e6bfd6d496f77929256cb5ff2076b658cc8815be35e777556ac3dff",
+      "runtimeSha256": "ac2139b2d74088525189803357c378467ee46b33f67c0d0446b7b1293245c220",
+      "width": 1014,
+      "height": 1014,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/camp-spinners-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "camp-spinners-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as camp-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони из мозговых полостей Олома. Брюхо пахнет салом, паутина жирная и липкая. Боится открытого огня и любит запах сала. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "fissure-spinners-foe-2",
+      "title": "Пряха 2",
+      "file": "fissure-spinners-foe-2.png",
+      "runtimeFile": "runtime/fissure-spinners-foe-2.webp",
+      "sha256": "00c8506210f1a597f1be8bea04bd1a97c46fb77ab0e3f448e6bee15ab46ba920",
+      "runtimeSha256": "22b5c6b99b999220ee54c193faa8fbafa278ee7bc032ad961a8a948d681e2c0d",
+      "width": 845,
+      "height": 845,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/fissure-spinners-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "fissure-spinners-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as fissure-spinners-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 2: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "fissure-spinners-foe-3",
+      "title": "Пряха 3",
+      "file": "fissure-spinners-foe-3.png",
+      "runtimeFile": "runtime/fissure-spinners-foe-3.webp",
+      "sha256": "5e9ff3b745dd571ea4da78b884a406f9eedc3312ec096137124b5233a921309d",
+      "runtimeSha256": "cd55986bad5444e55c459b024a619373a881a04ce896aeb250497201c1c949ff",
+      "width": 833,
+      "height": 833,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/fissure-spinners-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "fissure-spinners-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as fissure-spinners-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 3: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "fissure-spinners-foe-4",
+      "title": "Пряха 4",
+      "file": "fissure-spinners-foe-4.png",
+      "runtimeFile": "runtime/fissure-spinners-foe-4.webp",
+      "sha256": "343746c34ae84929ec20e1b9f3c513d8b89df079b50df7262e532b9adbe79277",
+      "runtimeSha256": "d1b76412a263a6a7f06703ccb4723cc66602152d1aa4c43c959a36a9f726083a",
+      "width": 881,
+      "height": 881,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/fissure-spinners-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "fissure-spinners-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as fissure-spinners-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Пряха 4: Бледная длиннолапая тварь величиной с пони. Брюхо пахнет салом, паутина жирная и липкая. Бежит вверх от нитей гнезда и боится открытого огня. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "forest-hollowed-foe-2",
+      "title": "Выеденный 2",
+      "file": "forest-hollowed-foe-2.png",
+      "runtimeFile": "runtime/forest-hollowed-foe-2.webp",
+      "sha256": "19080e25c3ea9355c74da13d9c9527ec3478519172a529a8e0c529f486f76c44",
+      "runtimeSha256": "322de919d69b11f257f4bfbd5c201753f14be4b52e649474c13d9100029985d4",
+      "width": 991,
+      "height": 991,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/forest-hollowed-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "forest-hollowed-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as forest-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "forest-hollowed-foe-3",
+      "title": "Выеденный 3",
+      "file": "forest-hollowed-foe-3.png",
+      "runtimeFile": "runtime/forest-hollowed-foe-3.webp",
+      "sha256": "dac27e2043078acede08596c17af1e67e64934d6d38b7fb9d22e1019703708a0",
+      "runtimeSha256": "578e4827b8e5691a2d9ba72852868eaaa57ca2b04b95df9ae33c68c97a245138",
+      "width": 921,
+      "height": 921,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/forest-hollowed-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "forest-hollowed-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as forest-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "forest-hollowed-foe-4",
+      "title": "Выеденный 4",
+      "file": "forest-hollowed-foe-4.png",
+      "runtimeFile": "runtime/forest-hollowed-foe-4.webp",
+      "sha256": "225a27dee6a3180b2dc485bd6b178978645b94a3db40bd38651f7420f3f4eac6",
+      "runtimeSha256": "29943ed3ea1ff3559b28d9fe01d600585292a137d3e44293cc6f9082c64910ec",
+      "width": 990,
+      "height": 990,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/forest-hollowed-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "forest-hollowed-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as forest-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый человек Марка, Ждан или Ольха, в тёмной дорожной куртке, сухой и лёгкий. На запястье у Ждана короткий шнур Тихона; в швах одежды белые нити, глаза закрыты. Двигается рывками. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "teeth-hollowed-foe-2",
+      "title": "Выеденный 2",
+      "file": "teeth-hollowed-foe-2.png",
+      "runtimeFile": "runtime/teeth-hollowed-foe-2.webp",
+      "sha256": "4474096b8306d26dbb93cb7c06d22658f44e874ed9f09514c568c66b645f1c5c",
+      "runtimeSha256": "ef64f2e47680cf762298a762b7337381fdf4a156b06e3128f52beda13f38c923",
+      "width": 914,
+      "height": 914,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/teeth-hollowed-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "teeth-hollowed-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as teeth-hollowed-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 2: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "teeth-hollowed-foe-3",
+      "title": "Выеденный 3",
+      "file": "teeth-hollowed-foe-3.png",
+      "runtimeFile": "runtime/teeth-hollowed-foe-3.webp",
+      "sha256": "04f7afdef03e1c7d7b43395db9e07afba39d2462d5317676041afbbf0a10dfc8",
+      "runtimeSha256": "79c8b14728c8f2ff4fbac3de4332e655e1aa615467e78ac55e817d5d91a8a9f4",
+      "width": 848,
+      "height": 848,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/teeth-hollowed-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "teeth-hollowed-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as teeth-hollowed-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 3: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "teeth-hollowed-foe-4",
+      "title": "Выеденный 4",
+      "file": "teeth-hollowed-foe-4.png",
+      "runtimeFile": "runtime/teeth-hollowed-foe-4.webp",
+      "sha256": "a9b8a9a9e8097d598bb25267d77af3d5763e61e76962ad9c5e755758062ef768",
+      "runtimeSha256": "9083f47543f0a19ccaa110b7d524a21e45690a344c67e57d7da095121dd78f5e",
+      "width": 929,
+      "height": 929,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/marrow-crown/out/teeth-hollowed-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "teeth-hollowed-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as teeth-hollowed-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Выеденный 4: Мёртвый искатель экспедиции Эрны в старой экспедиционной куртке, сухой и лёгкий; в швах одежды белые нити, глаза закрыты. Двигается рывками, как на верёвках, челюсть сухо стучит. Один из них — Гнат, Освин узнаёт его по куртке. This figure is one of 6 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated dark fantasy for adults, painterly gouache and oil with heavy textured brushwork and charcoal ink lines, crisp readable silhouettes, deep chiaroscuro lit by torches and bioluminescent marrow glow; palette of bone ivory and old yellowed white, salt grey, dried-blood rust and deep marrow red, torch amber, with near-black umber shadows. Dread, awe and endurance; unsettling organic architecture of bone and sinew but no gore, no open wounds, no corpses shown in detail, no horror-movie jump scare, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

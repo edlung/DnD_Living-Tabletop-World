@@ -103,40 +103,24 @@ describe('workspace boundaries', () => {
     });
   });
 
-  it('keeps clients and pure layers off the server and each other', () => {
+  it('keeps the table client and its packages off any network or storage driver', () => {
     for (const [name, rule] of entries) {
+      // The one server part: the stateless relay for players' rolls (ADR 0077), with no storage.
+      if (name === '@ltw/relay') {
+        expect(rule.mayDependOn, name).toEqual([]);
+        expect(rule.forbiddenGroups.sort(), name).toEqual(['ai-providers', 'persistence-drivers']);
+        expect(rule.browser, name).toBe(false);
+        continue;
+      }
       expect(rule.mayDependOn.filter((dep) => dep.startsWith('@ltw/') && dep !== name)).toEqual(
         rule.mayDependOn,
       );
-      if (name !== '@ltw/server') expect(rule.mayDependOn).not.toContain('@ltw/server');
-    }
-    for (const client of ['@ltw/web', '@ltw/ui']) {
-      expect(boundaries.packages[client]?.mayDependOn).not.toContain('@ltw/domain');
-      expect(boundaries.packages[client]?.mayDependOn).not.toContain('@ltw/rules');
-      expect(boundaries.packages[client]?.mayDependOn).not.toContain('@ltw/context');
-      expect(boundaries.packages[client]?.mayDependOn).not.toContain('@ltw/combat');
-      expect(boundaries.packages[client]?.mayDependOn).not.toContain('@ltw/ai');
-      expect(boundaries.packages[client]?.forbiddenGroups).toContain('ai-providers');
-    }
-  });
-
-  it('keeps the AI gateway pure and off the World Engine (ADR 0017 §1)', () => {
-    const ai = boundaries.packages['@ltw/ai'];
-    expect(ai?.mayDependOn.sort()).toEqual(['@ltw/contracts', '@ltw/domain']);
-    expect(ai?.forbiddenGroups.sort()).toEqual([
-      'ai-providers',
-      'persistence-drivers',
-      'server-io',
-    ]);
-    expect(ai?.forbiddenNames?.['@ltw/domain']).toEqual(
-      expect.arrayContaining(['WorldEngine', 'InMemoryEventStore', 'evolve', 'replay']),
-    );
-    for (const [name, rule] of entries) {
-      for (const [module] of Object.entries(rule.forbiddenNames ?? {})) {
-        expect(rule.mayDependOn, `${name} forbiddenNames on undeclared ${module}`).toContain(
-          module,
-        );
-      }
+      expect(rule.forbiddenGroups.sort(), name).toEqual([
+        'ai-providers',
+        'persistence-drivers',
+        'server-io',
+      ]);
+      expect(rule.browser, name).toBe(true);
     }
   });
 

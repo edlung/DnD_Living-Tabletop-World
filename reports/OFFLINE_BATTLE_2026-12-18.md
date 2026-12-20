@@ -50,7 +50,7 @@
 
 ## Код и воспроизведение
 
-- В [книге](../apps/web/index.html) подключены [управление боем](../apps/web/offline/combat-desk.js) и [его стили](../apps/web/offline/combat-desk.css). В `apps/web/offline/` изменились `cast-panel.js`, `projector.js`, `initiative.js`, `round-notes.js`, `encounter-health.js`, `rolls.js`, `battle.js` и `session.css`. Вывод поля собран в `frames.js`, `tv.js` и `battle-display.css`. Версии сохранений и правила игры прежние.
+- В [книге](../editions/lighthouse/index.html) подключены [управление боем](../editions/lighthouse/combat-desk.js) и [его стили](../editions/lighthouse/combat-desk.css). В `apps/web/offline/` изменились `cast-panel.js`, `projector.js`, `initiative.js`, `round-notes.js`, `encounter-health.js`, `rolls.js`, `battle.js` и `session.css`. Вывод поля собран в `frames.js`, `tv.js` и `battle-display.css`. Версии сохранений и правила игры прежние.
 - В `scripts/offline-table/` добавлена [проверка боя](../scripts/offline-table/verify-battle.mjs), изменены `verify.mjs`, `checks.json`, `files.json` и инструкции в `package.py`. Обновлены задание, карта кода, рабочий регламент, руководство и оба архива.
 - `pnpm --filter @ltw/web run build`, `pnpm run typecheck`, проверка размеров файлов и 175 профильных тестов прошли. На затронутых файлах отдельно проверены ESLint, Prettier и `git diff --check`.
 - Общая `pnpm validate` остановилась на проверке форматирования 53 ранее существовавших файлов `campaigns/**/assets/encounter-art/manifest.json`. В рабочем дереве нет изменений этих манифестов. Последующие этапы общей команды не запускались.

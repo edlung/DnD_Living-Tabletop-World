@@ -1147,6 +1147,258 @@
         "cover.png",
         "port-helium.png"
       ]
+    },
+    {
+      "id": "barge-boarding-foe-2",
+      "title": "Облачный налётчик с «Сороки» 2",
+      "file": "barge-boarding-foe-2.png",
+      "runtimeFile": "runtime/barge-boarding-foe-2.webp",
+      "sha256": "edf9d1a2d348217587915056cb8a805d541b6d08bc50115a4812e2732a13e38d",
+      "runtimeSha256": "7291b290d28bd22aebf92b2ae19b1fae205b9f9f87ee87dec5e83c170e14772c",
+      "width": 982,
+      "height": 982,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/barge-boarding-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "barge-boarding-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as barge-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "barge-boarding-foe-3",
+      "title": "Облачный налётчик с «Сороки» 3",
+      "file": "barge-boarding-foe-3.png",
+      "runtimeFile": "runtime/barge-boarding-foe-3.webp",
+      "sha256": "c5cdee0c00c7a36d218379d294fdcd8d1ed7444d0055ae30eda85fbcec9d748b",
+      "runtimeSha256": "f6f6c7565ee772ea597b93ed7c57dc1e1c85e04782c74a65c6bce8cafc1c9be9",
+      "width": 915,
+      "height": 915,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/barge-boarding-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "barge-boarding-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as barge-boarding-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "barge-boarding-foe-4",
+      "title": "Облачный налётчик с «Сороки» 4",
+      "file": "barge-boarding-foe-4.png",
+      "runtimeFile": "runtime/barge-boarding-foe-4.webp",
+      "sha256": "c57e46b102c99f031daf1fb40e6103c396655fbed3f0ad78d8e7f97325cd8bbd",
+      "runtimeSha256": "fa1aac5831d7ea91f6cbb451edb477b5441dceedb47561d5a17cfe9e1ebfbd6a",
+      "width": 926,
+      "height": 926,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/barge-boarding-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "barge-boarding-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as barge-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Одни держат канаты, другие рвутся к Весте и книге в белой меловой пыли. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "eagle-aerie-foe-2",
+      "title": "Скальный облачный орёл 2",
+      "file": "eagle-aerie-foe-2.png",
+      "runtimeFile": "runtime/eagle-aerie-foe-2.webp",
+      "sha256": "b82e340e0569b84e398e642b2c83e4a0877849bc229bcf1b24b483b7f2fd8f07",
+      "runtimeSha256": "6e5b068dc516037158fb77b790f5c482020e3bbf09da04c3b1db34a171bb593e",
+      "width": 946,
+      "height": 946,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/eagle-aerie-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "eagle-aerie-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as eagle-aerie-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 2: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "eagle-aerie-foe-3",
+      "title": "Скальный облачный орёл 3",
+      "file": "eagle-aerie-foe-3.png",
+      "runtimeFile": "runtime/eagle-aerie-foe-3.webp",
+      "sha256": "b02e53541569eaf308702de6f603bd136d5051beb88cdc2543a36f713d69ddfc",
+      "runtimeSha256": "1a069b4d6e0a8b5afe8009597fc8958fb89abc5264c492e38ae5b2b002dd8b19",
+      "width": 865,
+      "height": 865,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/eagle-aerie-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "eagle-aerie-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as eagle-aerie-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 3: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "eagle-aerie-foe-4",
+      "title": "Скальный облачный орёл 4",
+      "file": "eagle-aerie-foe-4.png",
+      "runtimeFile": "runtime/eagle-aerie-foe-4.webp",
+      "sha256": "da6def618a62be3d18e8a01060552d649556667982e4783c6f39a8ea81338124",
+      "runtimeSha256": "c3d3cee252c307de40864fe6b13fe12c216659fa1d24026dd51ba040a9c886b1",
+      "width": 874,
+      "height": 874,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/eagle-aerie-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "eagle-aerie-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as eagle-aerie-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Скальный облачный орёл 4: Размах крыльев больше паруса «Стрижа», серые перья с голубой каймой, крик похож на рвущийся холст. Защищает гнездо до первой крови, потом ищет повод улететь. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-2",
+      "title": "Дозорный «Сороки» 2",
+      "file": "white-gyrfalcon-boarding-foe-2.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-2.webp",
+      "sha256": "56b259c561aa75dc18b34bd32403d6e3b375ddb40eaf1bbb23e81c0b6a729bd2",
+      "runtimeSha256": "5f80ad4a0454cb61b4426a3ccbd5aef7724c9561f88402ced99345df1aa99cf0",
+      "width": 946,
+      "height": 946,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный «Сороки» 2: Худой налётчик с длинным луком на рее ялика; первым видит, кто идёт к кошкам. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-4",
+      "title": "Облачный налётчик с «Сороки» 2",
+      "file": "white-gyrfalcon-boarding-foe-4.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-4.webp",
+      "sha256": "8bf44ff8baeabb3b5dcdac47f606b070e5a71842848ae136415a6b6416d3c8d9",
+      "runtimeSha256": "f6facdf91845be963e7be1d126200cc0ee33ac928d7db162d73849e64b830862",
+      "width": 1009,
+      "height": 1009,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 2: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-5",
+      "title": "Облачный налётчик с «Сороки» 3",
+      "file": "white-gyrfalcon-boarding-foe-5.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-5.webp",
+      "sha256": "bcffeaab0d2c3ddb0c31df8fcb51e118efe95c725b72c0ada48d07e55c1dfc38",
+      "runtimeSha256": "e5459d7c0a9ab88c70047579ac1245fca0d392b8afb9a4281d589a66686dc630",
+      "width": 885,
+      "height": 885,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 3: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-6",
+      "title": "Облачный налётчик с «Сороки» 4",
+      "file": "white-gyrfalcon-boarding-foe-6.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-6.webp",
+      "sha256": "f6bc257a856d02c6316c46c38e4f87a70ee052446cffe404fd638e18ae0722b2",
+      "runtimeSha256": "ec6da50f920b782e72280c564dff7ba85d440430c040460a13c2f8beeb65d08a",
+      "width": 893,
+      "height": 893,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 4: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-7",
+      "title": "Облачный налётчик с «Сороки» 5",
+      "file": "white-gyrfalcon-boarding-foe-7.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-7.webp",
+      "sha256": "37cab743a48ac96d9d3c7ae32f807dd8e5dd9605eb56b250fb0de2a67898b84c",
+      "runtimeSha256": "7e8a5fb6bd2f5682b956ed67f8598697fee0bdfb768d1b53bfd62c0b3783eae4",
+      "width": 952,
+      "height": 952,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-7.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-7"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 5: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-gyrfalcon-boarding-foe-8",
+      "title": "Облачный налётчик с «Сороки» 6",
+      "file": "white-gyrfalcon-boarding-foe-8.png",
+      "runtimeFile": "runtime/white-gyrfalcon-boarding-foe-8.webp",
+      "sha256": "744ebe429cfcd71dc1af1ed2c62e6c16a8813e62630cff43c78f8781c3f6771c",
+      "runtimeSha256": "6b6fa75a67ba015023b8e829a21d5d78fbe800a20dc56d2d57a109c213dba676",
+      "width": 1072,
+      "height": 1072,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/sky-archipelago/out/white-gyrfalcon-boarding-foe-8.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-gyrfalcon-boarding-foe-8"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-gyrfalcon-boarding-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Облачный налётчик с «Сороки» 6: Кожаный жилет с заплатами из чужих парусов, кинжалы на перевязи, страховочный трос на поясе. Двигается по палубе легко, будто родился на планере. This figure is one of 8 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated adventure fantasy for teenagers and adults, painterly gouache and ink with confident visible brushwork, crisp readable silhouettes and subtle paper grain, airy cinematic composition with strong sense of height, wind and motion; palette of luminous sky azure and cerulean, cloud white and pale gold sunlight, sail cream, signal coral red, chalk white and warm brass, with deep slate-blue shadows. Wonder, competitive excitement and warm humanity; no horror, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "8bd94c93f756918b0474c81dd99c467b4a1cca0bc6e61e7c68a348621cc81bcb"
+   "digest": "5730008bc9e02b43b9f18ee1cd23773da1420d117e90e69f1812b34cc74f63da"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "9b8e57acd8b6b124a668e958eef09d35dbfd98fb2e88e6110ba7b97a1c92dbb6"
+   "digest": "d64631bc2d01773f8d30e6a7cb83a344c7169884cbfe37ee5b8e3bb8c5d39b23"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "c263f48b6e082903a8a4bd018da453dc635efdf42a5145110847668dacae8572"
+   "digest": "dfec37a2f3ea3f33b2da747c966ce1aff23353092c5e235b66833c75d68e3a1f"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "4e94700a1ba53fcc46bd50e5da1ce7769caa646e7c36507f9ecedc1ddca1cc8d"
+   "digest": "bc52918398318a7383650d42aabb96455bc89c18391fe45022c8024b3ada7698"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "a0282fd42e252202ba314c9622e3ecf89c5a81c71646d2a75caa71cab840d130"
+   "digest": "7788a3611dd1134fc30f3a0a03db6f440c45b7bc82960c55fc36a5a11e5d5b8e"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "d1b5e29658d8a25536cb7e782302038d4b5c30df3b4544b203856adf712b2749"
+   "digest": "e5b854a42b9051d98c60440b74fac2af2e34cf8abbf5c5863ce390402c60e003"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "eddcbb395b21a649d0d58d86554b93916b64d0354b7e214a3b70ed0bf925033e",
-  "illustrations": "campaigns/noir-2026/quiet-exchange/assets/story-art/"
+  "sha256": "2f55ef16bc17d3fce5687673f41b217d5a7f65598e2aaba10c42b4753fc2496f"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1116,6 +1115,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-64916bc070.webp",
+   "sha256": "946946d0634c7208d8f8802f612680afd47c484ae8a24193394935a34f79fef8",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взыскатель мастерской",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2"
+    ],
+    "4-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3"
+    ],
+    "5-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3"
+    ],
+    "6-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4"
+    ],
+    "7-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4",
+     "narrow-aisle-foe-5"
+    ],
+    "8-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4",
+     "narrow-aisle-foe-5",
+     "narrow-aisle-foe-6"
+    ]
+   },
+   "file": "foe-64916bc070.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-64916bc070.webp",
+   "sha256": "946946d0634c7208d8f8802f612680afd47c484ae8a24193394935a34f79fef8",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взыскатель мастерской",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2"
+    ],
+    "4-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3"
+    ],
+    "5-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3"
+    ],
+    "6-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4"
+    ],
+    "7-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4",
+     "narrow-aisle-foe-5"
+    ],
+    "8-players": [
+     "narrow-aisle-foe-1",
+     "narrow-aisle-foe-2",
+     "narrow-aisle-foe-3",
+     "narrow-aisle-foe-4",
+     "narrow-aisle-foe-5",
+     "narrow-aisle-foe-6"
+    ]
+   },
+   "file": "foe-64916bc070--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-64916bc070.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-d5e7ad6ee5.webp",
+   "sha256": "fd0d5b27793434d9d8c3c3fc2205365e02e6ff60ae56838df9d6df825bb5178f",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Помощник доставки",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2"
+    ],
+    "4-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3"
+    ],
+    "5-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3"
+    ],
+    "6-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4"
+    ],
+    "7-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4",
+     "held-parcel-foe-5"
+    ],
+    "8-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4",
+     "held-parcel-foe-5",
+     "held-parcel-foe-6"
+    ]
+   },
+   "file": "foe-d5e7ad6ee5.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-d5e7ad6ee5.webp",
+   "sha256": "fd0d5b27793434d9d8c3c3fc2205365e02e6ff60ae56838df9d6df825bb5178f",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Помощник доставки",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2"
+    ],
+    "4-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3"
+    ],
+    "5-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3"
+    ],
+    "6-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4"
+    ],
+    "7-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4",
+     "held-parcel-foe-5"
+    ],
+    "8-players": [
+     "held-parcel-foe-1",
+     "held-parcel-foe-2",
+     "held-parcel-foe-3",
+     "held-parcel-foe-4",
+     "held-parcel-foe-5",
+     "held-parcel-foe-6"
+    ]
+   },
+   "file": "foe-d5e7ad6ee5--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-d5e7ad6ee5.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-9da886c42d.webp",
+   "sha256": "267546a2b7aa6c60c037e48a78f64328c14402d7d8e9b04ad16201e361b14675",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Навязчивый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2"
+    ],
+    "4-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3"
+    ],
+    "5-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3"
+    ],
+    "6-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4"
+    ],
+    "7-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4",
+     "uninvited-listeners-foe-5"
+    ],
+    "8-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4",
+     "uninvited-listeners-foe-5",
+     "uninvited-listeners-foe-6"
+    ]
+   },
+   "file": "foe-9da886c42d.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-9da886c42d.webp",
+   "sha256": "267546a2b7aa6c60c037e48a78f64328c14402d7d8e9b04ad16201e361b14675",
+   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Навязчивый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2"
+    ],
+    "4-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3"
+    ],
+    "5-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3"
+    ],
+    "6-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4"
+    ],
+    "7-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4",
+     "uninvited-listeners-foe-5"
+    ],
+    "8-players": [
+     "uninvited-listeners-foe-1",
+     "uninvited-listeners-foe-2",
+     "uninvited-listeners-foe-3",
+     "uninvited-listeners-foe-4",
+     "uninvited-listeners-foe-5",
+     "uninvited-listeners-foe-6"
+    ]
+   },
+   "file": "foe-9da886c42d--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-9da886c42d.webp"
+  },
+  {
    "source": "campaigns/noir-2026/quiet-exchange/assets/table/npcs-taisiya-korshun.webp",
    "sha256": "30d4f5c7bd50610b83ab0943d5178b435fb5bf93c7904e3084b0364441d8985e",
    "originalSha256": "40663882848a3491615894a676f272c6dac0b57acd4f67a8a918890ed797f2ef",
@@ -1508,960 +1807,6 @@
     ],
     "8-players": [
      "roof-garden"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-64916bc070.webp",
-   "sha256": "946946d0634c7208d8f8802f612680afd47c484ae8a24193394935a34f79fef8",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взыскатель мастерской",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "4-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-64916bc070.webp",
-   "sha256": "946946d0634c7208d8f8802f612680afd47c484ae8a24193394935a34f79fef8",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взыскатель мастерской",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "4-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-1"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "7c86f8cdd4384145e3537aa5bd2476e24ab6113fff28eb3114e17b91e191c568",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 1. Взыскатель мастерской",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "4-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "7c86f8cdd4384145e3537aa5bd2476e24ab6113fff28eb3114e17b91e191c568",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 1. Взыскатель мастерской",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "4-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-2"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "e5f3c8a1968d3b4d67b2e3f33cf8159583d78900a9afa95daeb37d22a5158b28",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 2. Взыскатель мастерской",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "e5f3c8a1968d3b4d67b2e3f33cf8159583d78900a9afa95daeb37d22a5158b28",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 2. Взыскатель мастерской",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "5-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "6-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-3"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "cd11d04af2159de303293499f09e55c97ed75e75c22290397f319546840517d4",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 3. Взыскатель мастерской",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "narrow-aisle-foe-4"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-4"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "cd11d04af2159de303293499f09e55c97ed75e75c22290397f319546840517d4",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 3. Взыскатель мастерской",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "narrow-aisle-foe-4"
-    ],
-    "7-players": [
-     "narrow-aisle-foe-4"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "a7aa2a30ccc4a66ce4ea859a2eaea3bc97e74206e9a85eab13e3806d23a045aa",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 4. Взыскатель мастерской",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "narrow-aisle-foe-5"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "a7aa2a30ccc4a66ce4ea859a2eaea3bc97e74206e9a85eab13e3806d23a045aa",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 4. Взыскатель мастерской",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "narrow-aisle-foe-5"
-    ],
-    "8-players": [
-     "narrow-aisle-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "0e52dd2424492fc6bc45957ba69e745aa1b1f5f7615bcf5d522df5674e5a7928",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 5. Взыскатель мастерской",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "narrow-aisle-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "0e52dd2424492fc6bc45957ba69e745aa1b1f5f7615bcf5d522df5674e5a7928",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 5. Взыскатель мастерской",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "narrow-aisle-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-d5e7ad6ee5.webp",
-   "sha256": "fd0d5b27793434d9d8c3c3fc2205365e02e6ff60ae56838df9d6df825bb5178f",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Помощник доставки",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "held-parcel-foe-1"
-    ],
-    "4-players": [
-     "held-parcel-foe-1"
-    ],
-    "5-players": [
-     "held-parcel-foe-1"
-    ],
-    "6-players": [
-     "held-parcel-foe-1"
-    ],
-    "7-players": [
-     "held-parcel-foe-1"
-    ],
-    "8-players": [
-     "held-parcel-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-d5e7ad6ee5.webp",
-   "sha256": "fd0d5b27793434d9d8c3c3fc2205365e02e6ff60ae56838df9d6df825bb5178f",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Помощник доставки",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "held-parcel-foe-1"
-    ],
-    "4-players": [
-     "held-parcel-foe-1"
-    ],
-    "5-players": [
-     "held-parcel-foe-1"
-    ],
-    "6-players": [
-     "held-parcel-foe-1"
-    ],
-    "7-players": [
-     "held-parcel-foe-1"
-    ],
-    "8-players": [
-     "held-parcel-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "41b2d62bf12f872036e4a1f3220a874d6d3352868b03a8df933bb62df0adec89",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 6. Помощник доставки",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "held-parcel-foe-2"
-    ],
-    "4-players": [
-     "held-parcel-foe-2"
-    ],
-    "5-players": [
-     "held-parcel-foe-2"
-    ],
-    "6-players": [
-     "held-parcel-foe-2"
-    ],
-    "7-players": [
-     "held-parcel-foe-2"
-    ],
-    "8-players": [
-     "held-parcel-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "41b2d62bf12f872036e4a1f3220a874d6d3352868b03a8df933bb62df0adec89",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 6. Помощник доставки",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "held-parcel-foe-2"
-    ],
-    "4-players": [
-     "held-parcel-foe-2"
-    ],
-    "5-players": [
-     "held-parcel-foe-2"
-    ],
-    "6-players": [
-     "held-parcel-foe-2"
-    ],
-    "7-players": [
-     "held-parcel-foe-2"
-    ],
-    "8-players": [
-     "held-parcel-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "f83672d0c664292594f5629742a14440032fba77ddced6aac058723cb363ca7d",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 7. Помощник доставки",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "held-parcel-foe-3"
-    ],
-    "5-players": [
-     "held-parcel-foe-3"
-    ],
-    "6-players": [
-     "held-parcel-foe-3"
-    ],
-    "7-players": [
-     "held-parcel-foe-3"
-    ],
-    "8-players": [
-     "held-parcel-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "f83672d0c664292594f5629742a14440032fba77ddced6aac058723cb363ca7d",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 7. Помощник доставки",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "held-parcel-foe-3"
-    ],
-    "5-players": [
-     "held-parcel-foe-3"
-    ],
-    "6-players": [
-     "held-parcel-foe-3"
-    ],
-    "7-players": [
-     "held-parcel-foe-3"
-    ],
-    "8-players": [
-     "held-parcel-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "6724a72e4cd4bddbab490199433c954651a8c13bc61f8a763248c3ded02a127e",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 8. Помощник доставки",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "held-parcel-foe-4"
-    ],
-    "7-players": [
-     "held-parcel-foe-4"
-    ],
-    "8-players": [
-     "held-parcel-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "6724a72e4cd4bddbab490199433c954651a8c13bc61f8a763248c3ded02a127e",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 8. Помощник доставки",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "held-parcel-foe-4"
-    ],
-    "7-players": [
-     "held-parcel-foe-4"
-    ],
-    "8-players": [
-     "held-parcel-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "80a2971e7f1ce6869ea7204d886814a4910d115993f73af318622af0e312bfd1",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 9. Помощник доставки",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "held-parcel-foe-5"
-    ],
-    "8-players": [
-     "held-parcel-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "80a2971e7f1ce6869ea7204d886814a4910d115993f73af318622af0e312bfd1",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 9. Помощник доставки",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "held-parcel-foe-5"
-    ],
-    "8-players": [
-     "held-parcel-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "f7a5168190e78bfcd6da6ee6398d84b4083ac61cdabfa2d35c2b2d0a4dd976d1",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 10. Помощник доставки",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "held-parcel-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "f7a5168190e78bfcd6da6ee6398d84b4083ac61cdabfa2d35c2b2d0a4dd976d1",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 10. Помощник доставки",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "held-parcel-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-9da886c42d.webp",
-   "sha256": "267546a2b7aa6c60c037e48a78f64328c14402d7d8e9b04ad16201e361b14675",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Навязчивый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "4-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/table/foes-foe-9da886c42d.webp",
-   "sha256": "267546a2b7aa6c60c037e48a78f64328c14402d7d8e9b04ad16201e361b14675",
-   "originalSha256": "e44eaa04aaae9a1cd0d9afc5684b236575a987954e96c4962dbea7c60c283730",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Навязчивый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "4-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-1"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "64302c97d4e5a26e04adbac39030eb0431a826dcccc21ecddef2f6788ccfb8fe",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 11. Навязчивый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "4-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "64302c97d4e5a26e04adbac39030eb0431a826dcccc21ecddef2f6788ccfb8fe",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 11. Навязчивый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "4-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-2"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "80c72bb0cc294b24ecda07460409e9d76570d06b0b2d9e6e67ff30f3c65dc8be",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 12. Навязчивый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "80c72bb0cc294b24ecda07460409e9d76570d06b0b2d9e6e67ff30f3c65dc8be",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 12. Навязчивый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "5-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "6-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-3"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "39e021d24447e47c40746ba72426004ee8c0c1478fd799257015ed4162e59be4",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 13. Навязчивый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "uninvited-listeners-foe-4"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-4"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "39e021d24447e47c40746ba72426004ee8c0c1478fd799257015ed4162e59be4",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 13. Навязчивый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "uninvited-listeners-foe-4"
-    ],
-    "7-players": [
-     "uninvited-listeners-foe-4"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "41f3aeb574685f238eeec5fa7cda9d93880ce7927e58bbf4a67aa04be1bf839a",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 7. Навязчивый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "uninvited-listeners-foe-5"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "41f3aeb574685f238eeec5fa7cda9d93880ce7927e58bbf4a67aa04be1bf839a",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 7. Навязчивый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "uninvited-listeners-foe-5"
-    ],
-    "8-players": [
-     "uninvited-listeners-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "d580a089d1ac7797e11f825b1fd200fd48ddcac88568b82e1d844e3050cfc275",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 15. Навязчивый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "uninvited-listeners-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/quiet-exchange/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "d580a089d1ac7797e11f825b1fd200fd48ddcac88568b82e1d844e3050cfc275",
-   "originalSha256": "55be8532551ae82040a7f519759bf30fb1701474763bfab3ded2d060f975452d",
-   "generated": "2026-12-12",
-   "prompt": "Sheet quiet-exchange, cell 15. Навязчивый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "uninvited-listeners-foe-6"
     ]
    }
   },

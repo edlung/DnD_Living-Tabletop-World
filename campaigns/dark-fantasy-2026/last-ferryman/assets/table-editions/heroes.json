@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "aren-tal": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "mara-sel": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "savra-ein": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "elden-roi": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "rada-vek": {
+      "gender": "f",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "nim-veres": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "leya-rush": {
+      "gender": "f",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

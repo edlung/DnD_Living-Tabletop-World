@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-06 and his answers to that session's two questions; this record is written by that session.",
+  "context": "The owner leafed through the DM's book: «Когда мастер читает вечер, непонятно откуда читать описание персонажей, что они говорят, когда начинать диалог и так далее. В целом не понимаешь как сценарно вести кампанию.» The session found that every scene shows a read-aloud frame and then one block «Как вести сцену» in which directions, people's lines, finds and the roll are mixed; when a person comes in, how they look, how they speak and when the scene is over are not said. People's cards (look, voice, what they know, their secret) exist but sit behind a chip.",
+  "words": ["Сценарий по шагам (Recommended)", "Сначала образец (Recommended)"],
+  "decision": "A scene becomes a script of numbered steps: the read-aloud, a person coming in (how they look, read aloud; how they speak; the first line), a talk (what they answer if asked, what they keep back), a find, a roll, a direction, and the scene's end with what is read on the way to the next one. First a sample: evening one of «Маяк Между Ветрами» in the new form in the real book, for the owner to look at and correct; the other campaigns after his word. Merging and deploying stay the owner's.",
+  "followUp": {
+    "words": [
+      "вроде бы подходит формат. если есть идеи получше, предлагай",
+      "Отметка «сыграно», Обязательно и «если…», «Спросили о другом», Режим «за столом»",
+      "Весь «Маяк», потом все"
+    ],
+    "decision": "The format is accepted. Four additions before the rollout, all chosen: a step's number marks it played; steps played only when the table goes there are set apart («по ситуации»); under a person's prepared answers, what their card says they want and know («Спросили о другом»); played steps fold and the book opens on the step the table is on. Rollout: first every evening of «Маяк Между Ветрами», then the other books in batches, each batch its own pull request. Merging and deploying stay the owner's."
+  }
+}

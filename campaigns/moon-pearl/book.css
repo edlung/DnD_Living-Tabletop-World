@@ -317,9 +317,6 @@ summary,
 .note strong {
   color: var(--gold);
 }
-.note p {
-  white-space: pre-line;
-}
 .scene {
   border-top: 1px solid var(--line);
   padding-top: 32px;

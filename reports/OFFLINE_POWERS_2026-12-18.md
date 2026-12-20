@@ -39,7 +39,7 @@
 
 ## Изменённые файлы
 
-- В [клиенте](../apps/web/offline/) добавлены `power-rules.js`, `power-view.js`, `power-book.js`, `power-sheet.js` и `powers.css`. Обновлены [вход книги](../apps/web/index.html), `player.html`, `player.js`, `phone-sheet.js`, `phone-sheet.css`, `desk.js`, `combat-desk.js`, `satchel.js`, `cargo-view.js`, `trade-rules.js`, `inventory-book.js`, `inventory-client.js`, `lan-guest.js`, `comparison.js`, `vault.js` и `AGENTS.md`.
+- В [клиенте](../editions/lighthouse/) добавлены `power-rules.js`, `power-view.js`, `power-book.js`, `power-sheet.js` и `powers.css`. Обновлены [вход книги](../editions/lighthouse/index.html), `player.html`, `player.js`, `phone-sheet.js`, `phone-sheet.css`, `desk.js`, `combat-desk.js`, `satchel.js`, `cargo-view.js`, `trade-rules.js`, `inventory-book.js`, `inventory-client.js`, `lan-guest.js`, `comparison.js`, `vault.js` и `AGENTS.md`.
 - В [сборке](../scripts/offline-table/) изменены `lan/lan-trade.mjs`, `files.json`, `package.py`, `verify.mjs`, `checks.json`, `verify-phone-sheet.mjs` и `verify-inventory.mjs`. Добавлены [проверка способностей](../scripts/offline-table/verify-powers.mjs) и [общий запуск тестовых устройств](../scripts/offline-table/verify-devices.mjs).
 - Обновлены [рабочее задание](../work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md), [карта проекта](../docs/AI_CONTEXT_MAP.md), [описание работы](../docs/PROJECT_WORKFLOW.md) и [инструкция](../docs/design/offline-table/README.md). [Материалы проверки](evidence/offline-powers-2026-12-18/AGENTS.md) содержат снимки и обезличенные результаты.
 

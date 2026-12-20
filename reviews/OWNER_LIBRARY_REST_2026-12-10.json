@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-10",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-09 and 2026-12-10; this record is written by that session.",
+  "context": "The rename of the DM's word was merged on the owner's «Да» to «Сливать запрос 238 в main?» (main 47555c86). Asked whether the project is ready for a game, the session answered and listed what is left in work: the rename not yet on the site; «NdN» dice in the books' prose; the steps' phrase «карточка боя — на странице стола»; the 13 weak books of the story critique; the owner's decisions on the Warlock's age and on the few Bards and Druids.",
+  "words": ["Да", "Давай сделаем все что еще осталось в работе"],
+  "decision": "The session takes the list in order: the two text passes over the library first (one pull request), then the 13 weak books, then puts the two product decisions to the owner. How the dice and the phrase are written is the session's reading, given in `reports/LIBRARY_TABLE_WORDS_2026-12-10.md`: dice the way the table's own buttons write them («1к6 + 3»), the fight's card named by its page and button. Merging and deploying stay the owner's and are asked by name."
+}

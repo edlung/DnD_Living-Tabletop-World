@@ -24,9 +24,7 @@
    method but GET and HEAD from it (403). On another campaign it is the same nobody as a non-member
    (ADR 0009 order). It is not a person: `/auth/session` answers it as signed out. A browser that
    also holds a person's session uses the person's (ADR 0036) credential first; the TV page reads
-   the PARTY perspective either way. The paired window requests its cast with `receiver=screen`.
-   That read uses its verified `ltw_display` credential even when a player or the DM shares the
-   browser, so the TV receives the device's public presentation.
+   the PARTY perspective either way.
 3. **What the TV shows is the DM's cast**, presentation state outside the world (like the table's
    rolls, ADR 0040), one per campaign with a growing revision: a place's scene (one the DM picks, or
    by default where the party is: the first party character with a place, else the active scene's
@@ -40,20 +38,14 @@
    anyone but the DM only when the party knows it (otherwise a scene without a place, a dark
    screen, or whoever acts), so not even its ID leaves the server. A place without an approved picture shows the mist and says so,
    as the world screen does; the UI kit's key art appears only behind title cards. The cast follows
-   the live signal; a display that restarts reads it again. The board is an inert picture.
-   The Lighthouse can use WebGL to replay public dice. A quiet corner (the screen's name, full screen, unpair after a question) shows while the
+   the live signal; a display that restarts reads it again. The page has no world controls and no
+   WebGL; the board is a picture there (inert: nothing on it is pressed); a quiet corner (the screen's name, full screen, unpair after a question) shows while the
    pointer moves or a key is pressed and fades after four seconds; focus inside keeps it.
    _Amendment to ADR 0015 §6:_ the PARTY perspective sees an encounter while one of its members
    takes part: what such a member sees (battlefield, turn order, squares, sides, conditions, up,
    down or dead; names the party knows; hit points of party characters), without initiative rolls
    and without anything of one character's own (no reaction window). The public, NPCs and a
    character not in the fight still see none.
-   In the Lighthouse, the DM can select a player at any point in a scene or battle. The paired
-   TV identifies the hero taking the action, names a target when the party can see it and plays
-   new public rolls made by that player. Each selection starts a fresh stream. Changing player or
-   returning to the shared screen interrupts the current animation. Returning restores the DM's
-   previous choice, including battlefield zoom and focus. The same controls offer the hero
-   creation page or its six ability rolls.
 4. **The DM manages displays**: list (name, when paired, last seen, coarse to a minute), rename,
    unpair one, or unpair all at once; the device can unpair itself too (its cookie is cleared).
    Unpairing revokes the credential; the device's next read or its live stream answers 401 and the

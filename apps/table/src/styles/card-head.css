@@ -1,0 +1,213 @@
+/* The card's head (offline Stage 1560): the header, the jumps and the turn's line stay in view. */
+.player-head {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  margin: 0 -14px 10px;
+  padding: 0 14px 2px;
+  background: linear-gradient(180deg, rgb(8 6 5 / 96%) 82%, rgb(8 6 5 / 0%));
+}
+.player-head .player-top {
+  position: static;
+  background: none;
+}
+.card-jumps {
+  display: flex;
+  gap: 4px;
+  padding: 0 0 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.card-jumps::-webkit-scrollbar {
+  display: none;
+}
+.card-jumps button {
+  flex: 1 0 auto;
+  min-height: 40px;
+  padding: 0 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 5%);
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.card-jumps button[hidden] {
+  display: none;
+}
+.card-jumps button:hover,
+.card-jumps button:focus-visible {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.player-head .turn-line {
+  position: static;
+  margin: 0 0 10px;
+}
+/* A part lands under the head, not behind it. */
+.player .panel,
+.player .vitals {
+  scroll-margin-top: calc(var(--head-h, 124px) + 6px);
+}
+/* On a phone the portrait is a banner: the hit points and the attacks are on the first screen. */
+@media (max-width: 959px) {
+  .hero-plate {
+    aspect-ratio: 16 / 10;
+    max-height: min(30svh, 260px);
+  }
+  .hero-name-plate {
+    padding: 36px 16px 12px;
+  }
+  .hero-name-plate h1 {
+    font-size: clamp(1.6rem, 7vw, 2.2rem);
+  }
+}
+/* The abilities stand in a panel now: their names keep their room, the note takes the paper's ink. */
+.panel.checks {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.panel.checks h2 {
+  padding: 0 6px;
+}
+.panel.checks .abilities {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+.panel.checks .ability-name {
+  font-size: 0.66rem;
+  letter-spacing: 0;
+}
+@media (max-width: 350px) {
+  .panel.checks .abilities {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.panel.checks .player-note {
+  margin: 10px 6px 0;
+  color: var(--ink-soft);
+}
+/* On a wide screen the jumps are pills at the left, and the hero's side stays beside the long column. */
+@media (min-width: 960px) {
+  .card-jumps {
+    gap: 8px;
+  }
+  .card-jumps button {
+    flex: 0 0 auto;
+    padding: 0 18px;
+  }
+  .sheet-side {
+    position: sticky;
+    top: calc(var(--head-h, 124px) + 8px);
+  }
+}
+
+@media (min-width: 960px) and (max-height: 800px) {
+  .sheet-side {
+    display: flex;
+    flex-direction: column;
+  }
+  .sheet-side .vitals {
+    order: -2;
+    margin-top: 0;
+  }
+  .sheet-side .death-slot {
+    order: -1;
+  }
+  .sheet-side .hero-plate {
+    max-height: min(24vh, 170px);
+  }
+}
+
+/* The last roll, kept in the head after its throw went by itself (playtest 2026-12-09, finding 1). */
+.last-roll {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 10px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: 10px;
+  background: rgb(8 6 5 / 94%);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+.last-roll[hidden] {
+  display: none;
+}
+.last-roll span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.last-roll b {
+  flex: none;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+.last-roll small {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.78rem;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.8;
+}
+.last-roll[data-natural='twenty'] b {
+  color: #ffe08a;
+}
+.last-roll[data-natural='one'] b {
+  color: #f0907a;
+}
+
+/*
+ * The head's tools with their names under the icons (playtest 2026-12-09, finding 24: the pause
+ * and the sound were bare icons), and the attacks of a hero at 0 hit points dimmed.
+ */
+.player-tools .tool {
+  display: inline-grid;
+  justify-items: center;
+  align-content: center;
+  gap: 1px;
+  min-width: 46px;
+  min-height: 44px;
+  padding: 3px 6px;
+  font-size: 0.75rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.player-tools .tool .icon {
+  width: 18px;
+  height: 18px;
+}
+button.dm-home {
+  padding: 0;
+  cursor: pointer;
+}
+.attacks-down {
+  display: none;
+  margin: 0 0 8px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: rgb(0 0 0 / 28%);
+  color: var(--cream);
+  font-size: 0.86rem;
+}
+.player.is-down .attacks-down {
+  display: block;
+}
+.player.is-down .attacks .weapon {
+  opacity: 0.62;
+}
+.player-sheet a.paper-btn {
+  text-decoration: none;
+}

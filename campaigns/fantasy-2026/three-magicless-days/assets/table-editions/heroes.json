@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "hero-marta": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "hero-sava": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "hero-olna": {
+      "gender": "f",
+      "build": "cleric-pilgrim",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "hero-vet": {
+      "gender": "m",
+      "build": "wizard-sage",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "hero-rema": {
+      "gender": "f",
+      "build": "bard-storyteller",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "hero-din": {
+      "gender": "m",
+      "build": "ranger-archer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "hero-ilva": {
+      "gender": "f",
+      "build": "paladin-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "hero-teo": {
+      "gender": "m",
+      "build": "sorcerer-storm",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

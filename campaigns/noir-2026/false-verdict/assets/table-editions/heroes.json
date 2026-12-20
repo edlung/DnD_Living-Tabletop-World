@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "vera-ilina": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "gleb-ten": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "asya-bel": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "roman-vek": {
+      "gender": "m",
+      "build": "barbarian-bulwark",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nina-veld": {
+      "gender": "f",
+      "build": "ranger-archer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "oskar-lin": {
+      "gender": "m",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "maya-rud": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "denis-brom": {
+      "gender": "m",
+      "build": "fighter-striker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

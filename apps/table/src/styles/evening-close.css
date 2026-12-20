@@ -1,0 +1,68 @@
+/*
+ * The end of an evening (playtest 2026-12-09, findings 13–16): one press to close it, what the
+ * table gains with «Выдать столу», how it ended with «Так вышло», a rest where the book offers it,
+ * and the longer card of words on the TV.
+ */
+.close-evening .close-press {
+  justify-self: start;
+  min-height: 44px;
+}
+.close-evening .close-done {
+  font-size: 0.95em;
+}
+.close-apart .cast-row {
+  margin: 0;
+}
+.close-apart summary {
+  cursor: pointer;
+}
+
+/* What the table gains: the line, and its press at the line's end. */
+.reward-lines li > span {
+  display: block;
+}
+.reward-give {
+  min-height: 32px;
+  margin-top: 4px;
+}
+.reward-give.is-given {
+  border-color: var(--ok);
+}
+
+/* How it ended: «Так вышло» under each «если — то». */
+.outcome-toggle {
+  margin: 6px 0 0 1em;
+}
+.ifthen div.is-so dt {
+  color: var(--accent-ink);
+}
+
+/* «Объявить отдых» under a step that offers a rest. */
+.step-rest {
+  margin: 6px 0 0;
+}
+
+/*
+ * On the TV: more than four lines stand in two columns under a smaller title, so a full evening
+ * (six lines, the longest of them in four rows) stays on a 16:9 screen.
+ */
+.tv-told-block.is-many {
+  gap: 1.2cqh;
+  padding: 3cqh 4cqw;
+}
+.tv-told-block.is-many h1 {
+  font-size: max(12px, 5.6cqh);
+}
+.tv-told-block.is-many ul {
+  grid-template-columns: 1fr 1fr;
+  gap: 1.6cqh 4cqw;
+  max-width: 92cqw;
+  margin-top: 0.4cqh;
+  text-align: left;
+  font-size: max(9px, 3.8cqh);
+  line-height: 1.18;
+}
+.tv-told-block.is-many li:first-child:nth-last-child(odd) {
+  grid-column: 1 / -1;
+  text-align: center;
+}

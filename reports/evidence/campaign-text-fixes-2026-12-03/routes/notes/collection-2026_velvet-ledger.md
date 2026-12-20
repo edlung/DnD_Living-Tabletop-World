@@ -1,0 +1,33 @@
+# collection-2026/velvet-ledger — маршруты стола
+
+Ссылки (refs.json): refusal.followup.location cord-row → night-ledger-office (Левна читает должникам их счета в конторе «Последний час», туда же ведёт сцена 3 вечера 1: world.json#.locations[1].description, sessions-1.json#[0].scenes[2].play); defeat.followup.location velvet-exchange → velvet-hall (после «Масок на вальсе» вечер продолжается в Бархатном зале: Восс на лестнице и у дверей, sessions-2.json#[1].scenes[2].play). discovery.chapter 2 и улики one-hand-line (вечер 1) + old-witness (вечер 2) верны; defeat.chapter 4 = вечер встречи velvet-waltz. Суда, «выписок», «возражений» и «свидетеля на торгах» в книге нет — убраны.
+
+- table-routes.json#.decision — исход решает двенадцатый удар: Касса не меньше Долга; «Перевёртыш» — если колокольчик с целым ярлыком в руке Яна и строка Отека прочитана; хозяин «может сказать» формулу; цена — все тени Книги на пороге Яна; иначе «Свой порог» (world.json#.truth[5], world.json#.endings[0].requires, world.json#.endings[0].outcome, world.json#.endings[1].outcome)
+- table-routes.json#.refusal.choice — отказ стола торговаться за лот; ответ утреннего колокола — «держу», «беру» или молчание (world.json#.tableGuidance[1], README «Как устроена игра»)
+- table-routes.json#.refusal.ending — молчание по лоту = согласие, Долг +2 утром, пеня +3 вечером; Касса меньше Долга — лот продан Бархатному дому, с лотом к покупателю переходит Ключ, Дом — хозяин Книги без срока (world.json#.tableGuidance[1], world.json#.tableGuidance[2], world.json#.truth[3], world.json#.endings[2].outcome, world.json#.endings[2].cost)
+- table-routes.json#.refusal.followup.choice — в конторе «Последний час» Левна за колокол читает должникам их счета; у каждого героя в той же Книге своя строка (world.json#.locations[1].description, world.json#.opening, sessions-1.json#[0].scenes[2].play)
+- table-routes.json#.discovery.choice — строка 241 без второй руки, Ян не подписывал; Лукаш тридцать один год назад расписался вторым под бумагой Ирены в погребе биржи (clues.json#[1].statement, clues.json#[2].statement)
+- table-routes.json#.discovery.inference — строку вписала рука Дома; Ирена связана с биржей бумагой из погреба и оставила записку «если дом станут описывать»; это доверенность, вписанная в Книгу (clues.json#[1].statement, clues.json#[2].statement, world.json#.truth[1], world.json#.locations[12].description)
+- table-routes.json#.discovery.ending — в вечер 5 записка Ирены открывает у Восс копию доверенности без броска; путь А — с Корнелем по праву должника (items.json#[3].use, clues.json#[7].discovery, sessions-3.json#[0].scenes[0].choices[1])
+- table-routes.json#.discovery.followup.choice — Корнель знает право должника раз в квартал видеть свою строку при судье; он на полу биржи (cast.json#.npcs[9].knows[3], handouts.json#[2].text п. 10)
+- table-routes.json#.defeat.cost — вальс шесть раундов, маски уводят отмеченных гостей к восточной галерее; не вышедший за западные двери отмечен; бой — Долг +2 и +1 за каждого отмеченного (encounters.json#[0].objective, encounters.json#[0].trigger, sessions-2.json#[1].consequences[2].then)
+- table-routes.json#.defeat.ending — упавшие оглушены, никто не умирает; после шестого раунда входит стража дома; «Раздел квартала» выдаётся в любом случае; сцена 3 — Восс у дверей (encounters.json#[0].objective, encounters.json#[0].tactics, sessions-2.json#[1].scenes[1].failForward, sessions-2.json#[1].scenes[2].play)
+- table-routes.json#.defeat.followup.choice — «Спросить Восс, о каком сроке она говорит» («Сорок дней — обычный срок») (sessions-2.json#[1].scenes[2].choices[0], sessions-2.json#[1].scenes[2].play)
+- table-routes.json#.chapters[0].choice — «Купить на ряду строки Лукаша и Луизы» (sessions-1.json#[0].scenes[1].choices[2])
+- table-routes.json#.chapters[0].result — оба в артели (А 2), в вечер 2 Лукаш сам приходит с запиской Ирены, не дожидаясь вопроса (sessions-1.json#[0].consequences[0].then)
+- table-routes.json#.chapters[1].choice — строки Ткацкой улицы и смены, договор артели и шкатулка Агнии (sessions-1.json#[1].scenes[0].choices[1], sessions-1.json#[1].scenes[0].choices[3])
+- table-routes.json#.chapters[1].result — шесть строк и больше: доход Касса +3 уже с этого колокола, артель заметна на полу (sessions-1.json#[1].consequences[0].then)
+- table-routes.json#.chapters[2].choice — «Держать бумагу: судья «на крючке»» (sessions-2.json#[0].scenes[2].choices[0])
+- table-routes.json#.chapters[2].result — в последнем колоколе Корнель отменяет любой один ход Дома, Издержки +2; в вечере 5 ведёт к Книге без Дорна (sessions-2.json#[0].consequences[1].then)
+- table-routes.json#.chapters[3].choice — сорвать раздел, показав Сурьме срисованную карту (sessions-2.json#[1].scenes[1].choices[2], sessions-2.json#[1].scenes[1].check)
+- table-routes.json#.chapters[3].result — Сурьма признаёт паи Дома, Касса +2, Курс −1; как союзник отменяет одну «Скупку» (sessions-2.json#[1].consequences[0].then)
+- table-routes.json#.chapters[4].choice — снять колокольчик с двери и взять с собой (sessions-3.json#[0].scenes[0].choices[5], sessions-3.json#[0].scenes[2].choices[0])
+- table-routes.json#.chapters[4].result — «Вывоз» колокольчик не трогает; Рука агента в последнем колоколе идёт к Яну, нужен сторож ярлыка (sessions-3.json#[0].consequences[0].then)
+- table-routes.json#.chapters[5].choice — вынести шкатулку через западную дверь до конца раунда 5, пока не упала штора (encounters.json#[1].objective, sessions-3.json#[1].scenes[1].play)
+- table-routes.json#.chapters[5].result — вклады Касса +2, отзыв −1 за строку, «Голос артели» до трёх раз (sessions-3.json#[1].consequences[0].then)
+- table-routes.json#.chapters[6].choice — «Перекупить расписку союза: Касса −5»; глашатай: «Расписка союза — пять» (sessions-4.json#[0].scenes[1].choices[0], sessions-4.json#[0].scenes[1].play)
+- table-routes.json#.chapters[6].result — Инга не продаёт и остаётся с отрядом; «Союз держит пай» отменяет одну Скупку, Опровержение или Отзыв (sessions-4.json#[0].scenes[1].choices[0], sessions-4.json#[0].consequences[1].then)
+- table-routes.json#.chapters[7].choice — Ян звонит у кафедры, Книга читает строку 241 на весь пол (sessions-4.json#[1].scenes[1].play, sessions-4.json#[1].scenes[0].play)
+- table-routes.json#.chapters[7].result — Касса не меньше Долга, целый ярлык в руке Яна, строка Отека прочитана — «Перевёртыш», прочитанные строки одной рукой переходят на Бархатный дом (sessions-4.json#[1].consequences[0].if, sessions-4.json#[1].consequences[0].then)
+
+Проверка: `spread.py … --check` — 0 ошибок; 3 WARN о длине (ending/cost меньше 45 слов по стандарту) — намеренно, бриф ограничивает их 40 словами; потерянных имён и чисел нет.

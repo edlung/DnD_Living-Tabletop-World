@@ -1,0 +1,29 @@
+# Маршруты стола: collection-2026/hollow-choir
+
+Ссылки (refs.json): `discovery.chapter` 3 → 2 (обе улики, «Тарелок на одну меньше» и «Тёплые обои», открываются в вечер 2; clues.json#[3].discovery, clues.json#[5].discovery); `refusal.followup.location` arrival-hall → quiet-parlor (в час все двери ведут в гостиную, забранного ищут по голосу у северной стены; sessions-1.json#[0].scenes[4].play, encounters.json#[0].peaceful); `defeat.followup.location` arrival-hall → quiet-parlor (после трапезы упавших поднимают и круг к двум собирают у камина гостиной; sessions-1.json#[1].scenes[3].play, sessions-1.json#[1].scenes[4].play).
+
+- table-routes.json#.decision — бегство по Лестнице Счёта до шестой метки: вести, нести, вырывать забранных этой ночью полным именем; исход решает число прошедших ворота, и один из вышедших всегда выходит не собой (README «Бегство вниз по Лестнице Счёта»; world.json#.truth[7]; world.json#.endings[0–2].requires; encounters.json#[3].objective).
+- table-routes.json#.refusal.choice — герои могут не расписаться в Книге порога и не бороться за свет (sessions-1.json#[0].scenes[0].choices[2]; sessions-1.json#[0].consequences[2]; encounters.json#[0].peaceful).
+- table-routes.json#.refusal.ending — в час все двери ведут в гостиную; в 01:30 дом ест всегда и берёт первого гостя по очереди, без трёх (четырёх) свечей в руках — ещё первого незащищённого; кто после шестой метки в доме, остаётся навсегда (sessions-1.json#[0].scenes[4].play; world.json#.truth[2]; world.json#.truth[5]).
+- table-routes.json#.refusal.followup.choice — «исчезнувшего можно разыскивать по голосу после двух»; у стены дышит забранный; полное имя берут из Книги (encounters.json#[0].peaceful; clues.json#[5].statement; sessions-1.json#[1].ending).
+- table-routes.json#.discovery.choice — посчитать тарелки и людей в сцене 1 и приложить ухо к тёплой стене в сцене 4 вечера 2 (clues.json#[3].discovery; clues.json#[5].discovery).
+- table-routes.json#.discovery.inference — Гаспар велел накрыть на одну тарелку меньше: дом заранее знает, что в 01:30 одного не станет; забранные не мертвы, дышат в стене, с двух стена говорит голосом забранного (clues.json#[3].statement; clues.json#[5].statement).
+- table-routes.json#.discovery.ending — на ударе в два стена говорит голосом забранного; отозваться стене как живому — отметка «ответ Хору»; стол просят запомнить полное имя по Книге порога (sessions-1.json#[1].scenes[4].play; sessions-1.json#[1].scenes[4].check; sessions-1.json#[1].ending).
+- table-routes.json#.discovery.followup.choice — у решётки галереи голос забранного; назвать его полным именем — не ответ, и он говорит правду (sessions-2.json#[0].scenes[0].choices[1]; clues.json#[7].statement; sessions-1.json#[1].scenes[4].check).
+- table-routes.json#.defeat.cost — проигранная «Первая трапеза»: забран второй человек — дотащенный слугой, а если такого нет, первый незащищённый по очереди; не больше одного (sessions-1.json#[1].consequences[1]; encounters.json#[0].objective).
+- table-routes.json#.defeat.ending — упавшие оглушены, лежачих не добивают; с 02:00 поют двое, каждый своей живой фразой; забранных этой ночью вырывают из Хора на лестнице полным именем (encounters.json#[0].tactics; sessions-1.json#[1].consequences[1]; world.json#.truth[7]).
+- table-routes.json#.defeat.followup.choice — после боя Эвелина и Божена поднимают упавших, стол пересчитывает горящие, холодные и мёртвые свечи и к 02:00 собирает круг у камина (sessions-1.json#[1].scenes[3].play; sessions-1.json#[1].scenes[3].choices[3]; sessions-1.json#[1].scenes[4].choices[0]).
+- table-routes.json#.chapters[0].choice — взять Тадеуша за руку, когда он бьёт в стену (sessions-1.json#[0].scenes[0].play; sessions-1.json#[0].scenes[0].choices[0]).
+- table-routes.json#.chapters[0].result — иначе он кричит — отметка «шум»; на 01:30 он кричит, если никто не объявил, что держит его (sessions-1.json#[0].scenes[0].choices[0]; sessions-1.json#[1].dmNote).
+- table-routes.json#.chapters[1].choice — запасные держать холодными, в темноте зажечь их и собраться у камина (sessions-1.json#[1].scenes[1].choices[2]; sessions-1.json#[1].scenes[2].choices[0]).
+- table-routes.json#.chapters[1].result — цель трапезы выполнена и слуга никого не дотащил — второго забранного нет (sessions-1.json#[1].consequences[0]).
+- table-routes.json#.chapters[2].choice — назвать первого забранного полным именем вместо ответа (sessions-2.json#[0].scenes[3].choices[1]; clues.json#[7].statement).
+- table-routes.json#.chapters[2].result — стол знает, что спуск в часах и встанет в шесть; в вечере 4 ищет в склепе имя Гаспара (sessions-2.json#[0].consequences[1]).
+- table-routes.json#.chapters[3].choice — назвать сторожей по табличкам и вынести ящик свечей Урмов (sessions-2.json#[1].scenes[1].choices[0]; encounters.json#[1].peaceful).
+- table-routes.json#.chapters[3].result — восемь свечей Урмов: дом гасит их последними, каждая держит держателя и одного (sessions-2.json#[1].consequences[0]).
+- table-routes.json#.chapters[4].choice — забрать ключ сейчас: на ударе пяти мастерская исчезнет со всем, что на верстаке (sessions-3.json#[0].scenes[3].choices[0]).
+- table-routes.json#.chapters[4].result — ключ у отряда: шкаф открыт на ударе шести, люди ходят с раунда 1 (sessions-3.json#[1].consequences[0]).
+- table-routes.json#.chapters[5].choice — Ирина отдаёт огарок только тому, кто пообещает идти последним; до шести не зажигать (sessions-3.json#[1].scenes[1].choices[1]; sessions-3.json#[1].scenes[1].check; items.json#[7].use).
+- table-routes.json#.chapters[5].result — огарок Хор не задувает и троих с ним не хватает; слуги и Привратник гасят его (items.json#[7].use; encounters.json#[3].tactics).
+
+Проверка `spread.py --check`: 0 ошибок; 3 предупреждения о длине завершений (меньше 45 слов) — намеренно, бриф ограничивает их 40 словами.

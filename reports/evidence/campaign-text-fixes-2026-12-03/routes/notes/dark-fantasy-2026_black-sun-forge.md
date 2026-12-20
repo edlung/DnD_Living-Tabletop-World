@@ -1,0 +1,33 @@
+# dark-fantasy-2026/black-sun-forge — маршруты стола
+
+Ссылки (refs.json): `discovery.chapter` 2 → 3 (дужка крепления, улика «Дужка общего крепления», появляется только в вечер 3); `discovery.clues` → «Кромка разрушенного образца», «Удар без возврата», «Дужка общего крепления» (вечера 2, 2, 3; вторая улика добавлена, потому что именно она показывает, что без соединения зубец не растёт); `discovery.followup.location` Колодец свидетеля → Галерея возврата (вечер 3 кончается у дужки, там и следующий шаг). `defeat` не менялся: бой «Стражи соединения» книга ставит в вечер 3, к нему относится и отступление в лагерь. Проверка ссылок после правки: проблем нет, кроме ожидаемого расхождения копии книги до применения.
+
+Убраны чужие для книги «семьи на нижних ступенях», «эвакуированные», «отмеченная площадка», «линия наведения», «список ушедших», «предупреждаем Отту до удара» (Отта ударила давно), «наблюдатель у чаши проверяет кромку».
+
+- table-routes.json#.decision — финалы различаются способом не ударить сердце при целой нити: разрыв прежде удара (гаснет крепление короткой лестницы), проклятие собственной чаши (плавятся трофеи, закрываются переходы), невыкованный груз (медленный перенос, опасная заготовка) (world.json#.endings[0–2].requires/cost; world.json#.tableGuidance[7]; sessions-3.json#[1].scenes[2].choices).
+- table-routes.json#.refusal.choice — отказ от дела: не идти по приглашению Вейры «приходите и разбейте сердце» (world.json#.opening; handouts «Приглашение у обломка», sessions-1.json#[0].scenes[0].play).
+- table-routes.json#.refusal.ending — при отказе гостей Вейра открывает путь запасному противнику, пленному Ивену Мору, с ложной инструкцией ударить сердце, оставив нить целой; ведущий сначала показывает её действие, героям приходит весть о движении (world.json#.truth[5]; clues.json#[11].statement; sessions-2.json#[1].consequences[2]; sessions-2.json#[1].scenes[1].play).
+- table-routes.json#.refusal.followup.choice — герои могут вернуться и перехватить Ивена до удара; лагерь у последней ступени — вершина лестницы и точка возвращения (sessions-2.json#[1].consequences[2].then; sessions-2.json#[1].scenes[1].failForward; world.json#.locations[1]).
+- table-routes.json#.discovery.choice — третий зубец появляется от удара при целой нити, дужку размыкают вручную (clues.json#[2].statement; clues.json#[8].statement).
+- table-routes.json#.discovery.inference — честная попытка разрушить образец при соединённой нити создаёт третий зубец; если вынуть соединение до удара, зубец не возникает; дужку в Галерее возврата можно разомкнуть руками, концы рядом оставлять опасно (clues.json#[2].statement; clues.json#[4].statement; clues.json#[8].statement; world.json#.truth[1]).
+- table-routes.json#.discovery.ending — размыкание возможно уже в вечер 3; если связь удержана и сердце обезврежено, победа раньше финала; цена разрыва — погасшие верхние ступени и долгий нижний пеший выход через Безлучный зев (sessions-2.json#[0].scenes[2].play; sessions-2.json#[0].ending; world.json#.endings[0].cost).
+- table-routes.json#.discovery.followup.choice — у дужки: удержать участок, унести конец или оставить наблюдателя, потому что Вейра посылает носильщиков соединить концы (sessions-2.json#[0].scenes[2].play; sessions-2.json#[0].scenes[2].failForward).
+- table-routes.json#.defeat.cost — стражи защищают нить и оставляют открытым путь к сердцу; удар при соединённой нити завершает третью кромку, которой ждёт Вейра (encounters.json#[0].tactics; clues.json#[7].statement; world.json#.truth[1]).
+- table-routes.json#.defeat.ending — после боя можно отступить в лагерь, стражи не преследуют; разъём останется на месте и в следующий раз (encounters.json#[0].objective; encounters.json#[0].tactics; sessions-2.json#[0].scenes[2].play; ставка боя — раны, table-routes.json#.defeat.stakes).
+- table-routes.json#.defeat.followup.choice — Тейр за безопасный уход готов оставить пост; к разъёму можно вернуться незаметно (encounters.json#[0].peaceful; sessions-1.json#[0].scenes[1].check; sessions-2.json#[0].scenes[2].choices[1]).
+- table-routes.json#.chapters[0].choice — приблизить руку к молоту и отложить действие (clues.json#[0].discovery).
+- table-routes.json#.chapters[0].result — трещина в пустой чашке исчезает через шесть вдохов; след не обязан стать событием (clues.json#[0].statement; sessions-1.json#[0].consequences[0]).
+- table-routes.json#.chapters[1].choice — удар по малому образцу при целой нити, затем повтор с вынутым соединением (sessions-1.json#[1].scenes[1].play).
+- table-routes.json#.chapters[1].result — третий зубец только при целой нити; ловушка раскрыта физическим путём (sessions-1.json#[1].consequences[0]; clues.json#[2], [4]).
+- table-routes.json#.chapters[2].choice — вывести работников из Колодца свидетеля (sessions-2.json#[0].scenes[1].play; sessions-2.json#[0].scenes[1].choices).
+- table-routes.json#.chapters[2].result — работники вышли с припасами: у лагеря своя помощь с грузом и отдыхом (sessions-2.json#[0].consequences[0]).
+- table-routes.json#.chapters[3].choice — освободить Ивена и проверить с ним малый образец (sessions-2.json#[1].scenes[1].choices[0]).
+- table-routes.json#.chapters[3].result — увидев доказательство, Ивен сам отказывается от удара при целой нити и помогает нести безопасный груз (sessions-2.json#[1].consequences[0]).
+- table-routes.json#.chapters[4].choice — показать ходоку пустой свёрток как перенос сердечника (sessions-3.json#[0].scenes[0].choices[0]).
+- table-routes.json#.chapters[4].result — Вейра направляет носильщиков по ложному пути, у другой группы открывается окно доступа (sessions-3.json#[0].consequences[0]).
+- table-routes.json#.chapters[5].choice — снять метки наведения со стойки у наковальни (sessions-3.json#[1].scenes[0].choices[0]; clues.json#[13]).
+- table-routes.json#.chapters[5].result — даже завершённое сердце нельзя навести по готовой схеме; это задержка, не вечная гарантия (sessions-3.json#[1].consequences[0]; clues.json#[13].statement).
+- table-routes.json#.chapters[6].choice — разомкнуть нить первым действием, затем обезвредить сердце (sessions-3.json#[1].scenes[2].choices[0]; sessions-4.json#[0].scenes[1].play).
+- table-routes.json#.chapters[6].result — ковка этого сердечника сорвана; предупреждённый Ивен сам не бьёт; верхняя лестница гаснет, выход нижним путём (sessions-4.json#[0].consequences[0]; sessions-4.json#[0].scenes[0].play; sessions-4.json#[0].scenes[1].choices[0]).
+- table-routes.json#.chapters[7].choice — оставить тяжёлые трофеи, чтобы все люди прошли нижней дорогой одним движением (sessions-4.json#[1].scenes[0].choices[0]; sessions-4.json#[1].scenes[0].play).
+- table-routes.json#.chapters[7].result — Соррен: «Привезу командирам не форму, а людей» (sessions-4.json#[1].scenes[2].play).

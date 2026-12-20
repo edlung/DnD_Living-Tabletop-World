@@ -2,18 +2,17 @@
 import LTWCore
 import SwiftUI
 
-/// What the start screen says (docs/adr/0070-native-apps.md §1).
+/// What the start screen says while the bundled table client opens, or when it cannot
+/// (docs/adr/0070-native-apps.md §1, offline Stage 1280: there is no server to reach).
 @MainActor
 final class StartModel: ObservableObject {
     enum State: Equatable {
-        case connecting(host: String)
-        case failed(host: String)
+        case opening
+        case failed
     }
 
-    @Published var state: State = .connecting(host: "")
+    @Published var state: State = .opening
     var retry: () -> Void = {}
-    var scan: () -> Void = {}
-    var server: () -> Void = {}
 }
 
 /// The shell's start screen in the client's look: the GPT key art full-bleed behind a glass panel
@@ -59,26 +58,20 @@ struct StartView: View {
                 .multilineTextAlignment(.center)
                 .accessibilityAddTraits(.isHeader)
             switch model.state {
-            case .connecting(let host):
-                Text(L("start.connecting", host))
-                    .foregroundStyle(Theme.text)
-                    .multilineTextAlignment(.center)
+            case .opening:
                 ProgressView()
                     .tint(Theme.gold)
                     .controlSize(.large)
                     .padding(.top, 4)
-            case .failed(let host):
-                Text(L("start.unreachable", host))
+                    .accessibilityLabel(L("start.opening"))
+            case .failed:
+                Text(L("start.failed"))
                     .foregroundStyle(Theme.text)
                     .multilineTextAlignment(.center)
                     .accessibilityAddTraits(.updatesFrequently)
                 Button(L("start.retry"), action: model.retry)
                     .buttonStyle(ShellButtonStyle(kind: .primary))
                     .padding(.top, 6)
-                Button(L("start.scan"), action: model.scan)
-                    .buttonStyle(ShellButtonStyle(kind: .plain))
-                Button(L("start.server"), action: model.server)
-                    .buttonStyle(ShellButtonStyle(kind: .quiet))
             }
         }
         .padding(24)
@@ -87,66 +80,6 @@ struct StartView: View {
     }
 }
 
-/// Which server to play on (§1): typed, chosen before, or the default one.
-struct ServerSheet: View {
-    let current: String
-    let recent: [String]
-    let choose: (String) -> Void
-    let cancel: () -> Void
-    @State private var text = ""
-    @State private var invalid = false
-
-    var body: some View {
-        NavigationStack {
-            Form {
-                Section {
-                    TextField(L("server.placeholder"), text: $text)
-                        .keyboardType(.URL)
-                        .textContentType(.URL)
-                        .textInputAutocapitalization(.never)
-                        .autocorrectionDisabled()
-                        .submitLabel(.go)
-                        .onSubmit(connect)
-                        .accessibilityLabel(L("server.title"))
-                } footer: {
-                    if invalid {
-                        Text(L("server.invalid")).foregroundStyle(Theme.danger)
-                    } else {
-                        Text(L("server.hint"))
-                    }
-                }
-                let others = recent.filter { $0 != current }
-                if !others.isEmpty {
-                    Section(L("server.recent")) {
-                        ForEach(others, id: \.self) { origin in
-                            Button(Shell.host(of: origin)) { choose(origin) }
-                        }
-                    }
-                }
-                Section {
-                    Button(L("server.default")) { choose(Shell.defaultServer) }
-                }
-            }
-            .navigationTitle(L("server.title"))
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) { Button(L("cancel"), action: cancel) }
-                ToolbarItem(placement: .confirmationAction) { Button(L("server.connect"), action: connect) }
-            }
-        }
-        .tint(Theme.teal)
-        .preferredColorScheme(.dark)
-        .onAppear { text = current }
-    }
-
-    private func connect() {
-        guard let origin = Origins.normalize(text, debug: Shell.debug) else {
-            invalid = true
-            return
-        }
-        choose(origin)
-    }
-}
 /// What the TV and the app switcher see while LTW DM is away: the GPT key art and emblem, no page.
 struct PrivacyCover: View {
     var body: some View {

@@ -1,0 +1,34 @@
+{
+  "maps": [
+    {
+      "file": "kitchen-cellar.webp",
+      "sha256": "69be4ac8a72a1d5da19d26f7a0054655b307bc2d1f04aeb39f83f5de8c6a7bec",
+      "originalSha256": "d7e4f3ccc4ff45bead52cec2761bb1777f4f99f2c9c26243a094c6630f88cf09",
+      "originalFile": "battle-kitchen-cellar.png",
+      "generated": "2026-12-03",
+      "prompt": "Single detailed overhead battle map painting for a tabletop RPG, orthographic from directly above, no perspective tilt, no characters, no grid, no numbers, no labels, no icons, no border. Textured continuous playable floor to every edge; centre and approaches readable at phone scale. The table draws its own grid separately. Landscape 4:3. Seen from above: the inn kitchen floor on the left two thirds (flagstones, a long work table, a bread oven against the top wall, shelves, sacks of flour) and on the right third a lower cellar floor of packed earth with barrels and crates, joined by an open trapdoor with steps; a back door on the bottom edge of the kitchen. Style: painterly storybook fantasy illustration in the same hand-painted technique as the attached reference image (match only its painting technique, brushwork and finish, NOT its subject, characters or palette): gouache and oil glazes, soft edges, warm candle-amber light against rain-blue night shadows, classic medieval high-fantasy roadside inn on a stormy night, cosy with a little danger, no gore, no blood. No text, letters, runes, captions, logos, borders, frames or watermarks anywhere.",
+      "references": [],
+      "location": "kitchen-cellar",
+      "encounter": "cellar-raid",
+      "grid": [
+        16,
+        12
+      ]
+    },
+    {
+      "file": "stable-yard.webp",
+      "sha256": "52371a6ed514e31ba7a63677619fe008af50875906260b903dd58d2bd45c83a0",
+      "originalSha256": "8068d8f217b2c394339e964e6b4447dc775183618cac12d146785640b92f2f68",
+      "originalFile": "battle-stable-yard.png",
+      "generated": "2026-12-03",
+      "prompt": "Single detailed overhead battle map painting for a tabletop RPG, orthographic from directly above, no perspective tilt, no characters, no grid, no numbers, no labels, no icons, no border. Textured continuous playable floor to every edge; centre and approaches readable at phone scale. The table draws its own grid separately. Landscape 3:2. Seen from above in heavy rain at night: a muddy inn yard with puddles, a long stable with open stalls along the top edge, a cart with a broken wheel in the middle, a stone well on the right, a wooden gate on the right edge, the inn's back porch along the left edge lit by lanterns. Style: painterly storybook fantasy illustration in the same hand-painted technique as the attached reference image (match only its painting technique, brushwork and finish, NOT its subject, characters or palette): gouache and oil glazes, soft edges, warm candle-amber light against rain-blue night shadows, classic medieval high-fantasy roadside inn on a stormy night, cosy with a little danger, no gore, no blood. No text, letters, runes, captions, logos, borders, frames or watermarks anywhere.",
+      "references": [],
+      "location": "stable-yard",
+      "encounter": "yard-stand",
+      "grid": [
+        18,
+        12
+      ]
+    }
+  ]
+}

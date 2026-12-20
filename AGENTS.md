@@ -8,6 +8,22 @@ The model selected in the session does the work. `EFFORT_MATRIX.md` and work-ord
 
 # Living Tabletop World Agent Instructions
 
+Owner request 2026-11-29 (`reviews/OWNER_OFFLINE_TABLE_2026-11-29.json`): the project's goal changed
+to offline play only — the DM's book, the TV as the DM's second screen, dice for the DM and for the
+table, the player's card with dice (`docs/OFFLINE_TABLE_PLAN.md`, ADR 0076 accepted). Stages
+1200–1260 done and merged; then (record `removal`): Stage 1270 removes the online product and the
+studio's scripts ("Remove everything"), Stage 1280 makes the native apps offline shells, and the
+table client becomes a responsive web version for every screen; each its own pull request.
+Deployment, hosting and switching off the VPS stay the owner's. **Since Stage 1270 the product is
+`apps/table` alone**: no server, database, AI or deployment. Many older entries below and in
+`docs/` name code that is now only in git history (up to `194ca2ae`).
+
+Owner request 2026-11-23 (`reviews/OWNER_BOOK_INTERFACE_2026-11-23.json`): the whole interface as
+a book (`docs/BOOK_INTERFACE_PLAN.md`, ADR 0075, acceptance map `docs/BOOK_INTERFACE_MAP.md`);
+the demo accepted («Принимаю, дальше»), Stages 1000–1140 authorized, each in its own pull request
+stacked on the one before; replaced at once, the workshop fully as a manuscript; every book in its
+own campaign's style, book pictures by Codex CLI; merges and deployment stay the owner's.
+
 Owner request 2026-11-22 (`reviews/OWNER_DM_BOOK_2026-11-22.json`): the DM's book — a campaign's
 story as a book on the DM's screen, for all 55 campaigns (Stages 900–930, `docs/DM_BOOK_PLAN.md`,
 ADR 0074), each stage in its own pull request, without stops between them, a report at the end of

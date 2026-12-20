@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "dfee294531bbf256f6d7198bce9047c38243a59aa019ca9fb521ef72cc9d7f14"
+   "digest": "29b8144358c118a49c6b9fca2e6b373cf7480fe21242c809dfb74248c7bb20ce"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "8d7a4c78527f79299b670cd3efb451afaddeeaf051420e999810f972e9111ce2"
+   "digest": "7c519aa550f3991a5258941ea030aac83e8c914919f5e098b8135b57c463e47a"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "e81b28889db0440952449051fee153097d89f6154b804a64c650cc9ac45f676b"
+   "digest": "39b1bb80ab38eb1b2db104dd25f3ed7533516d5fe31c52b52f98de35148f707d"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "7157b45fc5cb7708c8030e6ba018bcc41759d1cc95c6d8d194ade4bb762c76f1"
+   "digest": "831dfb60ff2a1fd29994a7a79156e1bbd3100034dbcd91f2ff5b00fac99c82aa"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "9ddae5bbaf9a2218ab898c6c812e67962848421509fc2991bfbe000703b5da32"
+   "digest": "f5a74b53d210325f0e48bd223c656973223c59d12f26858c1da60727c8ef225c"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "e66116280ae1fac8a8a25bc7c6e358851adf5f842f44c72fa96826b864567a3d"
+   "digest": "7167771ce204c1e8f877cb9fddc2237a419a81cd4af5045502ddf0c63d63f535"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "405d7ace7b83a0e7cd3f2b9aeff66c824e50eaa621cfe332a3f2c282da70d1b3",
-  "illustrations": "campaigns/noir-2026/last-round/assets/story-art/"
+  "sha256": "50a16b00a969dc7008eafccfe292102de6305ba47e0a5c6f7ddd37ecb430a18e"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1116,6 +1115,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-b9410fdf17.webp",
+   "sha256": "e9847438d1a864a8b2487ea656a588327db760575e060293e70a122414b38089",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сторож залов",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2"
+    ],
+    "4-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "5-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "6-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4"
+    ],
+    "7-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5"
+    ],
+    "8-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5",
+     "yard-pressure-foe-6"
+    ]
+   },
+   "file": "foe-b9410fdf17.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-b9410fdf17.webp",
+   "sha256": "e9847438d1a864a8b2487ea656a588327db760575e060293e70a122414b38089",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сторож залов",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2"
+    ],
+    "4-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "5-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "6-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4"
+    ],
+    "7-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5"
+    ],
+    "8-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5",
+     "yard-pressure-foe-6"
+    ]
+   },
+   "file": "foe-b9410fdf17--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-b9410fdf17.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-2b5e1d94e3.webp",
+   "sha256": "775279cecc8fb55f6d2ccbba61f78a2bb4879ddc68aa93d1fe4f92646b67b25e",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый переносчик заказов",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2"
+    ],
+    "4-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3"
+    ],
+    "5-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3"
+    ],
+    "6-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4"
+    ],
+    "7-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4",
+     "repair-dispute-foe-5"
+    ],
+    "8-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4",
+     "repair-dispute-foe-5",
+     "repair-dispute-foe-6"
+    ]
+   },
+   "file": "foe-2b5e1d94e3.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-2b5e1d94e3.webp",
+   "sha256": "775279cecc8fb55f6d2ccbba61f78a2bb4879ddc68aa93d1fe4f92646b67b25e",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый переносчик заказов",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2"
+    ],
+    "4-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3"
+    ],
+    "5-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3"
+    ],
+    "6-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4"
+    ],
+    "7-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4",
+     "repair-dispute-foe-5"
+    ],
+    "8-players": [
+     "repair-dispute-foe-1",
+     "repair-dispute-foe-2",
+     "repair-dispute-foe-3",
+     "repair-dispute-foe-4",
+     "repair-dispute-foe-5",
+     "repair-dispute-foe-6"
+    ]
+   },
+   "file": "foe-2b5e1d94e3--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-2b5e1d94e3.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-c9473052f4.webp",
+   "sha256": "e1e3c22d3a91e7b82d01b6a1902aec170449d48947601f1c69f9c8e3e2d5620a",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сопровождающий кабинета",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2"
+    ],
+    "4-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3"
+    ],
+    "5-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3"
+    ],
+    "6-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4"
+    ],
+    "7-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4",
+     "pavilion-push-foe-5"
+    ],
+    "8-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4",
+     "pavilion-push-foe-5",
+     "pavilion-push-foe-6"
+    ]
+   },
+   "file": "foe-c9473052f4.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-c9473052f4.webp",
+   "sha256": "e1e3c22d3a91e7b82d01b6a1902aec170449d48947601f1c69f9c8e3e2d5620a",
+   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Взрослый сопровождающий кабинета",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2"
+    ],
+    "4-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3"
+    ],
+    "5-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3"
+    ],
+    "6-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4"
+    ],
+    "7-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4",
+     "pavilion-push-foe-5"
+    ],
+    "8-players": [
+     "pavilion-push-foe-1",
+     "pavilion-push-foe-2",
+     "pavilion-push-foe-3",
+     "pavilion-push-foe-4",
+     "pavilion-push-foe-5",
+     "pavilion-push-foe-6"
+    ]
+   },
+   "file": "foe-c9473052f4--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-c9473052f4.webp"
+  },
+  {
    "source": "campaigns/noir-2026/last-round/assets/table/npcs-matvey-klin.webp",
    "sha256": "6d8f149f052607d588f9bb770470571facd0e770e0e51c0dba0c3d748b622a21",
    "originalSha256": "882939f8ddb4077fa8159090759a3549c8f47827665cfd51b78156e4e567f9c3",
@@ -1508,960 +1807,6 @@
     ],
     "8-players": [
      "river-pavilion"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-b9410fdf17.webp",
-   "sha256": "e9847438d1a864a8b2487ea656a588327db760575e060293e70a122414b38089",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож залов",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-1"
-    ],
-    "4-players": [
-     "yard-pressure-foe-1"
-    ],
-    "5-players": [
-     "yard-pressure-foe-1"
-    ],
-    "6-players": [
-     "yard-pressure-foe-1"
-    ],
-    "7-players": [
-     "yard-pressure-foe-1"
-    ],
-    "8-players": [
-     "yard-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-b9410fdf17.webp",
-   "sha256": "e9847438d1a864a8b2487ea656a588327db760575e060293e70a122414b38089",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож залов",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-1"
-    ],
-    "4-players": [
-     "yard-pressure-foe-1"
-    ],
-    "5-players": [
-     "yard-pressure-foe-1"
-    ],
-    "6-players": [
-     "yard-pressure-foe-1"
-    ],
-    "7-players": [
-     "yard-pressure-foe-1"
-    ],
-    "8-players": [
-     "yard-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "37870d96ebd6b6c4900de009b933c928e57a7488a48021ef2691b1037e0526b6",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 1. Взрослый сторож залов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-2"
-    ],
-    "4-players": [
-     "yard-pressure-foe-2"
-    ],
-    "5-players": [
-     "yard-pressure-foe-2"
-    ],
-    "6-players": [
-     "yard-pressure-foe-2"
-    ],
-    "7-players": [
-     "yard-pressure-foe-2"
-    ],
-    "8-players": [
-     "yard-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "37870d96ebd6b6c4900de009b933c928e57a7488a48021ef2691b1037e0526b6",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 1. Взрослый сторож залов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-2"
-    ],
-    "4-players": [
-     "yard-pressure-foe-2"
-    ],
-    "5-players": [
-     "yard-pressure-foe-2"
-    ],
-    "6-players": [
-     "yard-pressure-foe-2"
-    ],
-    "7-players": [
-     "yard-pressure-foe-2"
-    ],
-    "8-players": [
-     "yard-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "2a8eb78d35aac6d1f11fe953ab00336fc01b213b5058378db6a59d38425c6c76",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 2. Взрослый сторож залов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "yard-pressure-foe-3"
-    ],
-    "5-players": [
-     "yard-pressure-foe-3"
-    ],
-    "6-players": [
-     "yard-pressure-foe-3"
-    ],
-    "7-players": [
-     "yard-pressure-foe-3"
-    ],
-    "8-players": [
-     "yard-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "2a8eb78d35aac6d1f11fe953ab00336fc01b213b5058378db6a59d38425c6c76",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 2. Взрослый сторож залов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "yard-pressure-foe-3"
-    ],
-    "5-players": [
-     "yard-pressure-foe-3"
-    ],
-    "6-players": [
-     "yard-pressure-foe-3"
-    ],
-    "7-players": [
-     "yard-pressure-foe-3"
-    ],
-    "8-players": [
-     "yard-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "5d41eacbe0f45b7fda07c22db1940fa96bba5cd8484602ff44e347368bc44a1f",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 3. Взрослый сторож залов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "yard-pressure-foe-4"
-    ],
-    "7-players": [
-     "yard-pressure-foe-4"
-    ],
-    "8-players": [
-     "yard-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "5d41eacbe0f45b7fda07c22db1940fa96bba5cd8484602ff44e347368bc44a1f",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 3. Взрослый сторож залов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "yard-pressure-foe-4"
-    ],
-    "7-players": [
-     "yard-pressure-foe-4"
-    ],
-    "8-players": [
-     "yard-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "7859814de655ef303377a2d63a6ffe834674c861c9527f1821998b4a226cb8d9",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 4. Взрослый сторож залов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "yard-pressure-foe-5"
-    ],
-    "8-players": [
-     "yard-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "7859814de655ef303377a2d63a6ffe834674c861c9527f1821998b4a226cb8d9",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 4. Взрослый сторож залов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "yard-pressure-foe-5"
-    ],
-    "8-players": [
-     "yard-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "6320a1088aecb730f198026ecb8d6d992689430be913671e6d7de2b62a865012",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 5. Взрослый сторож залов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "yard-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "6320a1088aecb730f198026ecb8d6d992689430be913671e6d7de2b62a865012",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 5. Взрослый сторож залов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "yard-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-2b5e1d94e3.webp",
-   "sha256": "775279cecc8fb55f6d2ccbba61f78a2bb4879ddc68aa93d1fe4f92646b67b25e",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый переносчик заказов",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "repair-dispute-foe-1"
-    ],
-    "4-players": [
-     "repair-dispute-foe-1"
-    ],
-    "5-players": [
-     "repair-dispute-foe-1"
-    ],
-    "6-players": [
-     "repair-dispute-foe-1"
-    ],
-    "7-players": [
-     "repair-dispute-foe-1"
-    ],
-    "8-players": [
-     "repair-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-2b5e1d94e3.webp",
-   "sha256": "775279cecc8fb55f6d2ccbba61f78a2bb4879ddc68aa93d1fe4f92646b67b25e",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый переносчик заказов",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "repair-dispute-foe-1"
-    ],
-    "4-players": [
-     "repair-dispute-foe-1"
-    ],
-    "5-players": [
-     "repair-dispute-foe-1"
-    ],
-    "6-players": [
-     "repair-dispute-foe-1"
-    ],
-    "7-players": [
-     "repair-dispute-foe-1"
-    ],
-    "8-players": [
-     "repair-dispute-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "856074d5919cf429f312366562bba3d8f7cc01e3a7653d0e7d589d108533168b",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 6. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "repair-dispute-foe-2"
-    ],
-    "4-players": [
-     "repair-dispute-foe-2"
-    ],
-    "5-players": [
-     "repair-dispute-foe-2"
-    ],
-    "6-players": [
-     "repair-dispute-foe-2"
-    ],
-    "7-players": [
-     "repair-dispute-foe-2"
-    ],
-    "8-players": [
-     "repair-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "856074d5919cf429f312366562bba3d8f7cc01e3a7653d0e7d589d108533168b",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 6. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "repair-dispute-foe-2"
-    ],
-    "4-players": [
-     "repair-dispute-foe-2"
-    ],
-    "5-players": [
-     "repair-dispute-foe-2"
-    ],
-    "6-players": [
-     "repair-dispute-foe-2"
-    ],
-    "7-players": [
-     "repair-dispute-foe-2"
-    ],
-    "8-players": [
-     "repair-dispute-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "7eab7ede92cd1b8fa2612ba78944ff417a5448c5a1a49761573d0f246f69bdca",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 7. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "repair-dispute-foe-3"
-    ],
-    "5-players": [
-     "repair-dispute-foe-3"
-    ],
-    "6-players": [
-     "repair-dispute-foe-3"
-    ],
-    "7-players": [
-     "repair-dispute-foe-3"
-    ],
-    "8-players": [
-     "repair-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "7eab7ede92cd1b8fa2612ba78944ff417a5448c5a1a49761573d0f246f69bdca",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 7. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "repair-dispute-foe-3"
-    ],
-    "5-players": [
-     "repair-dispute-foe-3"
-    ],
-    "6-players": [
-     "repair-dispute-foe-3"
-    ],
-    "7-players": [
-     "repair-dispute-foe-3"
-    ],
-    "8-players": [
-     "repair-dispute-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "564d6dc16505a88c695c75c6a1870f4e905615c04797a5ff06cc5edb875e094a",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 8. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "repair-dispute-foe-4"
-    ],
-    "7-players": [
-     "repair-dispute-foe-4"
-    ],
-    "8-players": [
-     "repair-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "564d6dc16505a88c695c75c6a1870f4e905615c04797a5ff06cc5edb875e094a",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 8. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "repair-dispute-foe-4"
-    ],
-    "7-players": [
-     "repair-dispute-foe-4"
-    ],
-    "8-players": [
-     "repair-dispute-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "ca44f81a2b547a162ec1a7925b57ed810b118b861c8b9035953a41b799ca6d13",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 9. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "repair-dispute-foe-5"
-    ],
-    "8-players": [
-     "repair-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "ca44f81a2b547a162ec1a7925b57ed810b118b861c8b9035953a41b799ca6d13",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 9. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "repair-dispute-foe-5"
-    ],
-    "8-players": [
-     "repair-dispute-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "13068941e74695b34ab16222c5403ac14584bfc07a865868bad1ffd8eab51e5a",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 10. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "repair-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "13068941e74695b34ab16222c5403ac14584bfc07a865868bad1ffd8eab51e5a",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 10. Взрослый переносчик заказов",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "repair-dispute-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-c9473052f4.webp",
-   "sha256": "e1e3c22d3a91e7b82d01b6a1902aec170449d48947601f1c69f9c8e3e2d5620a",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сопровождающий кабинета",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "pavilion-push-foe-1"
-    ],
-    "4-players": [
-     "pavilion-push-foe-1"
-    ],
-    "5-players": [
-     "pavilion-push-foe-1"
-    ],
-    "6-players": [
-     "pavilion-push-foe-1"
-    ],
-    "7-players": [
-     "pavilion-push-foe-1"
-    ],
-    "8-players": [
-     "pavilion-push-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/table/foes-foe-c9473052f4.webp",
-   "sha256": "e1e3c22d3a91e7b82d01b6a1902aec170449d48947601f1c69f9c8e3e2d5620a",
-   "originalSha256": "0f9986ae053f7fc0716689ddedffb2c10c44ad16aa0c5d8566c1475a27f6f170",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сопровождающий кабинета",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "pavilion-push-foe-1"
-    ],
-    "4-players": [
-     "pavilion-push-foe-1"
-    ],
-    "5-players": [
-     "pavilion-push-foe-1"
-    ],
-    "6-players": [
-     "pavilion-push-foe-1"
-    ],
-    "7-players": [
-     "pavilion-push-foe-1"
-    ],
-    "8-players": [
-     "pavilion-push-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "7b55d779c7e82fb7bea56cdbfb9cb3ed4124efa84d117ae7fd846158c59a5bf2",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 5. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "pavilion-push-foe-2"
-    ],
-    "4-players": [
-     "pavilion-push-foe-2"
-    ],
-    "5-players": [
-     "pavilion-push-foe-2"
-    ],
-    "6-players": [
-     "pavilion-push-foe-2"
-    ],
-    "7-players": [
-     "pavilion-push-foe-2"
-    ],
-    "8-players": [
-     "pavilion-push-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "7b55d779c7e82fb7bea56cdbfb9cb3ed4124efa84d117ae7fd846158c59a5bf2",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 5. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "pavilion-push-foe-2"
-    ],
-    "4-players": [
-     "pavilion-push-foe-2"
-    ],
-    "5-players": [
-     "pavilion-push-foe-2"
-    ],
-    "6-players": [
-     "pavilion-push-foe-2"
-    ],
-    "7-players": [
-     "pavilion-push-foe-2"
-    ],
-    "8-players": [
-     "pavilion-push-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "5d72e09bc433a5a1a7b87164772ecbcbe14cc76be87b1e8b1cadf394aa76608c",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 12. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "pavilion-push-foe-3"
-    ],
-    "5-players": [
-     "pavilion-push-foe-3"
-    ],
-    "6-players": [
-     "pavilion-push-foe-3"
-    ],
-    "7-players": [
-     "pavilion-push-foe-3"
-    ],
-    "8-players": [
-     "pavilion-push-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "5d72e09bc433a5a1a7b87164772ecbcbe14cc76be87b1e8b1cadf394aa76608c",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 12. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "pavilion-push-foe-3"
-    ],
-    "5-players": [
-     "pavilion-push-foe-3"
-    ],
-    "6-players": [
-     "pavilion-push-foe-3"
-    ],
-    "7-players": [
-     "pavilion-push-foe-3"
-    ],
-    "8-players": [
-     "pavilion-push-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "71ab56bcf8953af2e01985ed52738819fa7ed43400b706f5db761fdfe6c86cad",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 13. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pavilion-push-foe-4"
-    ],
-    "7-players": [
-     "pavilion-push-foe-4"
-    ],
-    "8-players": [
-     "pavilion-push-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "71ab56bcf8953af2e01985ed52738819fa7ed43400b706f5db761fdfe6c86cad",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 13. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "pavilion-push-foe-4"
-    ],
-    "7-players": [
-     "pavilion-push-foe-4"
-    ],
-    "8-players": [
-     "pavilion-push-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "e4588ec9b581e22938b81d37cc2834fe6108e93a6e2c1374bcbb9a323d55f5cf",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 14. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "pavilion-push-foe-5"
-    ],
-    "8-players": [
-     "pavilion-push-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "e4588ec9b581e22938b81d37cc2834fe6108e93a6e2c1374bcbb9a323d55f5cf",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 14. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "pavilion-push-foe-5"
-    ],
-    "8-players": [
-     "pavilion-push-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "f83b4673554cc9e20f9cdec246ce5e6c638528c01e54a66024ec5a5507ee7db6",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 15. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "pavilion-push-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/last-round/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "f83b4673554cc9e20f9cdec246ce5e6c638528c01e54a66024ec5a5507ee7db6",
-   "originalSha256": "d7655a25e059900eb9aa4163c4d92173f9f33b4afbde9e41045ab1f2b756847b",
-   "generated": "2026-12-12",
-   "prompt": "Sheet last-round, cell 15. Взрослый сопровождающий кабинета",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "pavilion-push-foe-6"
     ]
    }
   },

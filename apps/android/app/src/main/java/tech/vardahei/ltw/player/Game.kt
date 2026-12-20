@@ -23,12 +23,13 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /**
- * The game's WebView (docs/adr/0070-native-apps.md §1, §2, §7): it opens the chosen server's
- * client, keeps every navigation of the main frame on that origin (other web addresses open
- * outside, anything else is refused), and holds the bridge — a document-start shim and a message
- * listener, both restricted to that origin and to messages of its main frame.
+ * The game's WebView (docs/adr/0070-native-apps.md §1, §2, §7; offline Stage 1280): it opens the
+ * table client bundled in the app ([TableAssets] at [Origins.TABLE]), keeps every navigation of the
+ * main frame there (web addresses open outside, anything else is refused), and holds the bridge — a
+ * document-start shim and a message listener, both restricted to that origin and to messages of its
+ * main frame.
  */
-class Game(private val host: Host, val view: WebView) {
+class Game(private val host: Host, val view: WebView, private val assets: TableAssets) {
     /** What the game asks of the activity around it. */
     interface Host {
         fun onPage(message: PageMessage)
@@ -38,20 +39,13 @@ class Game(private val host: Host, val view: WebView) {
         fun onGameGone()
         fun route(url: String): Boolean
         fun chooseFiles(callback: ValueCallback<Array<Uri>>, params: WebChromeClient.FileChooserParams): Boolean
-
-        /** Whether the app may record: asks the person when Android has not been told yet. */
-        fun askMicrophone(decide: (Boolean) -> Unit)
         fun shim(): String
     }
 
-    var origin: String = ""
-        private set
+    private var bound = false
     private var script: ScriptHandler? = null
     private var reply: JavaScriptReplyProxy? = null
     private var failed = false
-
-    /** The page's request for the microphone that waits for the person's answer. */
-    private var microphone: PermissionRequest? = null
 
     @SuppressLint("SetJavaScriptEnabled")
     fun configure() {
@@ -76,11 +70,11 @@ class Game(private val host: Host, val view: WebView) {
         view.webChromeClient = Chrome()
     }
 
-    /** Opens a URL of `origin`, binding the bridge to it first when the server changed. */
-    fun open(origin: String, url: String) {
+    /** Opens an address of the bundled client, binding the bridge to it first. */
+    fun open(url: String) {
         failed = false
-        if (origin != this.origin) bind(origin)
-        if (this.origin != origin) {
+        if (!bound) bind()
+        if (!bound || !assets.bundled()) {
             host.onGameFailed()
             return
         }
@@ -92,10 +86,8 @@ class Game(private val host: Host, val view: WebView) {
         view.reload()
     }
 
-    /** The activity is going: a request still waiting is refused, and the view ends. */
+    /** The activity is going: the view ends. */
     fun close() {
-        microphone?.deny()
-        microphone = null
         view.destroy()
     }
 
@@ -108,7 +100,7 @@ class Game(private val host: Host, val view: WebView) {
     }
 
     @SuppressLint("RequiresFeature") // Both features are checked first, below.
-    private fun bind(origin: String) {
+    private fun bind() {
         // The activity never makes a game without both features (`supported`); checked here again,
         // since the bridge must never exist unrestricted.
         if (!WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER) ||
@@ -116,30 +108,23 @@ class Game(private val host: Host, val view: WebView) {
         ) {
             return
         }
-        script?.remove()
-        script = null
-        if (this.origin.isNotEmpty()) WebViewCompat.removeWebMessageListener(view, BRIDGE)
-        reply = null
-        this.origin = origin
-        val rules = setOf(origin)
-        try {
-            WebViewCompat.addWebMessageListener(view, BRIDGE, rules) { _, message, source, isMainFrame, proxy ->
-                val fromServer = Origins.normalize(source.toString(), BuildConfig.DEBUG) == this.origin
-                val parsed = message.data?.let(PageMessage::parse)
-                if (isMainFrame && fromServer && parsed != null) {
-                    reply = proxy
-                    host.onPage(parsed)
-                }
+        val rules = setOf(Origins.TABLE)
+        WebViewCompat.addWebMessageListener(view, BRIDGE, rules) { _, message, source, isMainFrame, proxy ->
+            val fromTable = Origins.navigation(source.toString()) == Origins.Navigation.INSIDE
+            val parsed = message.data?.let(PageMessage::parse)
+            if (isMainFrame && fromTable && parsed != null) {
+                reply = proxy
+                host.onPage(parsed)
             }
-            script = WebViewCompat.addDocumentStartJavaScript(view, host.shim(), rules)
-        } catch (_: IllegalArgumentException) {
-            // An origin the WebView refuses as a rule: no bridge, and no page either.
-            this.origin = ""
-            failed = true
         }
+        script = WebViewCompat.addDocumentStartJavaScript(view, host.shim(), rules)
+        bound = true
     }
 
     private inner class Client : WebViewClient() {
+        override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? =
+            assets.answer(request.url.toString(), request.url.path)
+
         override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean =
             request.isForMainFrame && host.route(request.url.toString())
 
@@ -149,7 +134,7 @@ class Game(private val host: Host, val view: WebView) {
         }
 
         override fun onPageFinished(view: WebView, url: String) {
-            val inside = Origins.navigation(url, origin, BuildConfig.DEBUG) == Origins.Navigation.INSIDE
+            val inside = Origins.navigation(url) == Origins.Navigation.INSIDE
             if (!failed && inside) host.onGameShown()
         }
 
@@ -160,7 +145,7 @@ class Game(private val host: Host, val view: WebView) {
         }
 
         override fun onReceivedHttpError(view: WebView, request: WebResourceRequest, response: WebResourceResponse) {
-            if (!request.isForMainFrame || response.statusCode < 500) return
+            if (!request.isForMainFrame || response.statusCode < 400) return
             failed = true
             host.onGameFailed()
         }
@@ -178,30 +163,9 @@ class Game(private val host: Host, val view: WebView) {
             fileChooserParams: FileChooserParams,
         ): Boolean = host.chooseFiles(filePathCallback, fileChooserParams)
 
-        // The table's voice chat (ADR 0060): the microphone alone, for the chosen server alone, once
-        // the person lets the app record. The camera, MIDI and protected media are refused.
-        override fun onPermissionRequest(request: PermissionRequest) {
-            val microphoneOnly = request.resources.contentEquals(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE))
-            val fromServer = origin.isNotEmpty() &&
-                Origins.normalize(request.origin.toString(), BuildConfig.DEBUG) == origin
-            if (!microphoneOnly || !fromServer) {
-                request.deny()
-                return
-            }
-            microphone?.deny()
-            microphone = request
-            host.askMicrophone { granted ->
-                // A request withdrawn or replaced meanwhile has had its answer.
-                if (microphone === request) {
-                    microphone = null
-                    if (granted) request.grant(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE)) else request.deny()
-                }
-            }
-        }
-
-        override fun onPermissionRequestCanceled(request: PermissionRequest) {
-            if (microphone === request) microphone = null
-        }
+        // The page gets no microphone, camera, MIDI or protected media: the camera is the shell's
+        // scanner's alone.
+        override fun onPermissionRequest(request: PermissionRequest) = request.deny()
 
         override fun onGeolocationPermissionsShowPrompt(origin: String, callback: GeolocationPermissions.Callback) =
             callback.invoke(origin, false, false)
@@ -211,7 +175,7 @@ class Game(private val host: Host, val view: WebView) {
         const val BRIDGE = "ltwNativeBridge"
 
         /** The features LTW Player offers the page. */
-        val FEATURES = listOf("haptics", "awake", "waiting", "scan", "server", "back")
+        val FEATURES = listOf("haptics", "awake", "scan", "back")
 
         /** Whether this WebView can hold the bridge restricted to one origin (ADR 0070 §2). */
         fun supported(): Boolean =

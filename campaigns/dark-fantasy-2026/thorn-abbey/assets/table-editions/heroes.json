@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "arina-klen": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "yar-glen": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "mira-siv": {
+      "gender": "f",
+      "build": "cleric-guardian"
+    },
+    "olta-renn": {
+      "gender": "f",
+      "build": "warlock-hexer"
+    },
+    "sava-tes": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "nika-ors": {
+      "gender": "f",
+      "build": "bard-storyteller"
+    },
+    "teren-yasen": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    }
+  }
+}

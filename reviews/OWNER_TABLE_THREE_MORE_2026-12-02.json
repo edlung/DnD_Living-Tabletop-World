@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Stages 1370–1400 and the fix PR 147 were merged (main 6fb4d031) and deployed with the relay on the owner's «Да». The owner asked «дальше что по плану?»; the session listed what is left: 1) subclass features on the card, 2) the path through the evenings in the DM's book (ADR 0074 §3), 3) printing to paper, 4) the evening at a real table and 5) the store uploads (both the owner's), and advised the evening at a real table first.",
+  "words": ["дальше что по плану?", "выполняй 1-3"],
+  "decision": "Three stages, each its own pull request in this order: offline 1410 (the SRD subclass of each hero on the card, ADR 0085), 1420 (the path through the evenings in the DM's book, ADR 0086), 1430 (printing to paper, ADR 0087). Merging and deploying stay the owner's."
+}

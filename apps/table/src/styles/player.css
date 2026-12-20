@@ -1,0 +1,493 @@
+/* The player's phone: the hero's card in the campaign's dress, and the dice under the thumb. */
+body[data-screen='player'] {
+  background: #0b0908;
+}
+.player,
+.picker {
+  position: relative;
+  min-height: 100dvh;
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 62%), rgb(0 0 0 / 86%)),
+    var(--ornament) center / 180px,
+    var(--table);
+}
+.player-scroll {
+  max-width: 640px;
+  margin: 0 auto;
+  padding-bottom: calc(130px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(14px, env(safe-area-inset-left, 0px));
+  padding-right: max(14px, env(safe-area-inset-right, 0px));
+}
+.player-top {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  background: linear-gradient(180deg, rgb(8 6 5 / 92%), rgb(8 6 5 / 0%));
+}
+.player-campaign {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--accent-bright);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hero-plate {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px 14px 6px 6px;
+  aspect-ratio: 4 / 5;
+  /* The portrait leaves room for the numbers below it on the first screen. */
+  max-height: min(62vh, 620px);
+  width: 100%;
+  background: var(--bind);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent),
+    0 0 0 6px rgb(0 0 0 / 50%),
+    0 0 0 7px color-mix(in srgb, var(--accent) 35%, transparent),
+    0 30px 50px -24px #000;
+}
+.hero-art {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  display: block;
+}
+.hero-name-plate {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 60px 20px 18px;
+  background: linear-gradient(180deg, transparent, rgb(0 0 0 / 70%) 40%, rgb(0 0 0 / 90%));
+}
+.hero-name-plate .eyebrow {
+  color: var(--accent);
+}
+.hero-name-plate h1 {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 9vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--accent-bright);
+}
+.player.is-down .hero-art {
+  filter: grayscale(1) brightness(0.6);
+}
+.vitals {
+  display: grid;
+  grid-template-columns: 0.8fr 1.5fr 0.8fr 1fr;
+  gap: 8px;
+  margin: 16px 0 12px;
+}
+.vital {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 2px;
+  min-height: 82px;
+  padding: 8px 4px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 10px;
+  background: rgb(0 0 0 / 45%);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted-d);
+  text-align: center;
+}
+.vital b {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--cream);
+}
+.vital.shield {
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 50% 100%, 0 62%);
+  border-radius: 0;
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 30%, black),
+    rgb(0 0 0 / 55%)
+  );
+  padding-bottom: 18px;
+}
+.vital.hp {
+  grid-template-columns: auto 1fr auto;
+  gap: 6px;
+}
+.vital.hp div {
+  display: grid;
+  justify-items: center;
+}
+.vital.hp small {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.vital.hp button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 6%);
+}
+.vital.is-roll {
+  cursor: pointer;
+}
+.vital.is-roll:hover,
+.ability-check:hover,
+.skills button:hover {
+  border-color: var(--accent);
+}
+.abilities {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.ability {
+  display: grid;
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-radius: 10px;
+  overflow: hidden;
+  background:
+    var(--paper) center / 300px,
+    var(--paper-c);
+  color: var(--ink);
+}
+.ability-check {
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  padding: 10px 4px 6px;
+  border: 0;
+  background: none;
+}
+.ability-name {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.ability-icon {
+  width: 38px;
+  height: 38px;
+  margin-bottom: 2px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 30%));
+}
+.ability-check b {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  line-height: 1.05;
+}
+.ability-check small {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+.ability-save {
+  padding: 6px 4px;
+  border: 0;
+  border-top: 1px solid var(--rule);
+  background: rgb(0 0 0 / 5%);
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+}
+.ability-save.is-proficient {
+  color: var(--ink);
+  font-weight: 700;
+  background: color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.player-note {
+  margin: 10px 2px 16px;
+  font-size: 0.8rem;
+  color: var(--muted-d);
+}
+.panel {
+  margin-bottom: 14px;
+  padding: 14px 16px 16px;
+  border-radius: 10px;
+  background:
+    var(--paper) center / 360px,
+    var(--paper-c);
+  color: var(--ink);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent);
+}
+.panel h2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+.panel h2 small {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.weapons,
+.spells,
+.items {
+  display: grid;
+  gap: 10px;
+}
+.weapon,
+.spell,
+.item {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 4px 12px;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.weapon:last-child,
+.spell:last-child,
+.item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.weapon img,
+.spell img,
+.item img {
+  grid-row: span 2;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: radial-gradient(circle, rgb(0 0 0 / 5%), rgb(0 0 0 / 18%));
+}
+.weapon h3,
+.spell h3,
+.item h3 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+}
+.weapon p,
+.spell p,
+.item p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.weapon {
+  grid-template-columns: 56px 1fr auto auto;
+}
+.weapon img {
+  grid-row: auto;
+}
+.roll-pill {
+  padding: 0.5em 0.8em;
+  border: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper-c);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.roll-pill.is-damage {
+  background: transparent;
+  color: var(--ink);
+}
+.spell .roll-pill {
+  grid-column: 2;
+  justify-self: start;
+  margin-top: 6px;
+}
+.slots {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.slot-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.slot-row span {
+  min-width: 4.5em;
+}
+.slot {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 2px solid var(--accent-ink);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent) 60%, white);
+}
+.slot.is-spent {
+  background: transparent;
+  opacity: 0.5;
+}
+.rest {
+  margin-top: 12px;
+  padding: 0.55em 0.9em;
+  border: 1px dashed var(--rule);
+  border-radius: 6px;
+  background: none;
+  font-size: 0.85rem;
+}
+.story p {
+  margin: 0 0 0.6em;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+.story p:first-of-type::first-letter {
+  float: left;
+  margin: 0.05em 0.08em 0 0;
+  font-family: var(--font-display);
+  font-size: 3em;
+  font-weight: 700;
+  line-height: 0.8;
+  color: var(--accent-ink);
+}
+.player-dice {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 8;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  padding-block: 10px calc(10px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(10px, env(safe-area-inset-left, 0px));
+  padding-right: max(10px, env(safe-area-inset-right, 0px));
+  border-top: 1px solid color-mix(in srgb, var(--accent) 30%, black);
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 55%), rgb(0 0 0 / 80%)),
+    var(--leather) center / 200px,
+    var(--bind);
+}
+.player-free {
+  display: flex;
+  gap: 4px;
+  max-width: 640px;
+  width: 100%;
+  justify-content: space-between;
+}
+.player-free .die-shape {
+  background: linear-gradient(160deg, #2a3038, #0d1116);
+  color: var(--accent-bright);
+}
+.player-mode {
+  display: inline-flex;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.player-mode button {
+  padding: 0.35em 1em;
+  border: 0;
+  background: none;
+  font-size: 0.8rem;
+}
+.player-mode button[aria-pressed='true'] {
+  background: var(--accent);
+  color: #1b130d;
+}
+
+/* A tablet or a laptop: the portrait and the numbers on the left, the rest beside them. */
+@media (min-width: 960px) {
+  .player-scroll {
+    max-width: 1240px;
+  }
+  .sheet {
+    display: grid;
+    grid-template-columns: minmax(340px, 420px) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+  .sheet-main {
+    padding-top: 2px;
+  }
+}
+@media (max-width: 420px) {
+  .vitals {
+    grid-template-columns: 1fr 1.6fr 1fr;
+  }
+  .vitals .vital:nth-child(3) {
+    display: none;
+  }
+  .weapon {
+    grid-template-columns: 48px 1fr;
+  }
+  .weapon .roll-pill {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+/* Seven dice share a small phone's width instead of running past its edge. */
+.player-dice {
+  grid-template-columns: minmax(0, 1fr);
+}
+.player-free > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.player-free .die-button {
+  width: auto;
+}
+.player-free .die-art {
+  width: min(46px, 100%);
+  height: auto;
+  aspect-ratio: 1;
+}
+/* A phone held wide: the portrait is a band, not the whole screen, and the advantage switch sits
+   beside the dice in one row. */
+@media (max-height: 500px) {
+  .hero-plate {
+    aspect-ratio: 21 / 9;
+    max-height: 56vh;
+  }
+  .hero-art {
+    object-position: 50% 6%;
+  }
+  .player-dice {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    padding-block: 6px calc(6px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Players' rolls on the TV (ADR 0077): «На ТВ» beside the sound, and what became of a roll. */
+.player-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.to-tv[aria-pressed='true'] {
+  border-color: color-mix(in srgb, var(--accent) 70%, transparent);
+  background: color-mix(in srgb, var(--accent) 22%, rgb(0 0 0 / 25%));
+}
+.to-tv[aria-pressed='false'] {
+  opacity: 0.7;
+}
+.tv-heard {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: var(--muted-d);
+}
+.tv-heard:empty {
+  display: none;
+}

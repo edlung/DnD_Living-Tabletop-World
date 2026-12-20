@@ -1,7 +1,6 @@
 /* global document, innerWidth -- disposable profiles in both offline engines. */
 import assert from 'node:assert/strict';
 import { expect } from '@playwright/test';
-import advancement from '../../packages/rules/src/srd/advancement.json' with { type: 'json' };
 import { withDevices } from './verify-devices.mjs';
 import { open, download, load } from './verify-backup.mjs';
 
@@ -9,7 +8,13 @@ function protocol() {
   const t = globalThis.TradeRules,
     g = globalThis.GrowthRules;
   const start = t.fresh(Object.fromEntries(g.ids.map((k) => [k, { keepsake: k }])));
-  for (const level of [3, 4, 5]) assert.equal(g.floors[level], advancement[level - 1].experience);
+  // SRD 5.2.1, Character Advancement.
+  for (const [level, experience] of [
+    [3, 900],
+    [4, 2700],
+    [5, 6500],
+  ])
+    assert.equal(g.floors[level], experience);
   const ticket = 'd'.repeat(32);
   const award = {
     type: 'growth',

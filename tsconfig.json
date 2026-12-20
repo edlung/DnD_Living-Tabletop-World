@@ -12,16 +12,13 @@
   "include": [
     "apps/*/src/**/*.ts",
     "apps/*/src/**/*.tsx",
-    "apps/web/vite.historical.config.ts",
     "packages/*/src/**/*.ts",
     "packages/*/src/**/*.tsx",
     "tests/**/*.ts",
     "scripts/**/*.ts",
     "vitest.config.ts",
-    "playwright.config.ts",
-    "playwright.campaign-readiness.config.ts",
-    "playwright.evidence.config.ts",
-    "playwright.deploy.config.ts"
+    "playwright.table.config.ts",
+    "playwright.library.config.ts"
   ],
-  "exclude": ["**/node_modules", "**/dist"]
+  "exclude": ["**/node_modules", "**/dist", "apps/table/**"]
 }

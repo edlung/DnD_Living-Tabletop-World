@@ -48,7 +48,6 @@ export const EXCLUDED_DIRECTORIES: ReadonlySet<string> = new Set([
   'node_modules',
   'dist',
   'build',
-  'build-server',
   'coverage',
   'generated',
   '__generated__',
@@ -95,12 +94,6 @@ async function* walk(root: string, directory: string): AsyncGenerator<string> {
   for (const entry of entries) {
     const path = join(directory, entry.name);
     if (entry.isDirectory()) {
-      // While E2E is running, Playwright copies compiled assets into each worker's trace.
-      if (
-        directory === join(root, 'test-results') &&
-        /^\.playwright-artifacts-\d+$/.test(entry.name)
-      )
-        continue;
       if (!EXCLUDED_DIRECTORIES.has(entry.name)) yield* walk(root, path);
     } else if (entry.isFile() && isActiveFile(entry.name)) {
       yield path;

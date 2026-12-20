@@ -14,27 +14,26 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "060d83917f57c24e303f55625c42163d145667170377c8b6b2c06c624e800397"
+   "digest": "6cf09f76425589e9b69e634184f766dd73b553b0894975386735aecac9a0d684"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "3cfbce0a9e627fc29421f5527c5b4b96a29b5f2161327e1e8ff13037e58f608d"
+   "digest": "f8b451e54ce85b515ed3bc038d6ab5bd520bd10941c677db232415acea73d67f"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a0e728257b0bd13b26abf9b0d0893a2c4b3867b6f57df28e86909a94eb570681"
+   "digest": "cc3de5f214bf25eeb89612374d9c5c51964de5db7b9584790c5d6a0ff6b3cb81"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "9745ef65debc0b23720b99ba0c8c687c1876cee26c346682d9ad9ca34483cacc",
-  "illustrations": "campaigns/collection-2026/winter-caravan/assets/story-art/"
+  "sha256": "2a700a5c6e3892115daab7d6922d1381a0032835c10ad07cbc1308c9d8d175d1"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -965,6 +964,268 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-wolf.webp",
+   "sha256": "cad660c44e990dd4f88bc966b1817837bfe6dafde90c7d2ae71d8536d5e21e14",
+   "originalSha256": "2deeb442aaea270e315ada346868dbdcc6d19f7e98f74a4e7acca495a45b2a7d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean grey mountain wolf with hoarfrost on its scruff, head low and tail low, trotting past with its eyes on something beyond the viewer; wary, hungry, not snarling.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3"
+    ],
+    "7-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "pack-on-the-ford-foe-7",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "strange-burrow-foe-6",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3",
+     "white-at-the-ledge-foe-4"
+    ],
+    "8-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "pack-on-the-ford-foe-7",
+     "pack-on-the-ford-foe-8",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "strange-burrow-foe-6",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "fire-on-the-tarn-foe-6",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3",
+     "white-at-the-ledge-foe-4"
+    ]
+   },
+   "file": "token-wolf.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-wolf.webp",
+   "sha256": "cad660c44e990dd4f88bc966b1817837bfe6dafde90c7d2ae71d8536d5e21e14",
+   "originalSha256": "2deeb442aaea270e315ada346868dbdcc6d19f7e98f74a4e7acca495a45b2a7d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean grey mountain wolf with hoarfrost on its scruff, head low and tail low, trotting past with its eyes on something beyond the viewer; wary, hungry, not snarling.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3"
+    ],
+    "7-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "pack-on-the-ford-foe-7",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "strange-burrow-foe-6",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3",
+     "white-at-the-ledge-foe-4"
+    ],
+    "8-players": [
+     "pack-on-the-ford-foe-1",
+     "pack-on-the-ford-foe-2",
+     "pack-on-the-ford-foe-3",
+     "pack-on-the-ford-foe-4",
+     "pack-on-the-ford-foe-5",
+     "pack-on-the-ford-foe-6",
+     "pack-on-the-ford-foe-7",
+     "pack-on-the-ford-foe-8",
+     "strange-burrow-foe-3",
+     "strange-burrow-foe-4",
+     "strange-burrow-foe-5",
+     "strange-burrow-foe-6",
+     "fire-on-the-tarn-foe-1",
+     "fire-on-the-tarn-foe-2",
+     "fire-on-the-tarn-foe-3",
+     "fire-on-the-tarn-foe-4",
+     "fire-on-the-tarn-foe-5",
+     "fire-on-the-tarn-foe-6",
+     "white-at-the-ledge-foe-1",
+     "white-at-the-ledge-foe-2",
+     "white-at-the-ledge-foe-3",
+     "white-at-the-ledge-foe-4"
+    ]
+   },
+   "file": "token-wolf--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-wolf.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-dire-wolf.webp",
+   "sha256": "3d364da24c52db84cea84598ac5e949fb62fd38f03455f53d32a51bc79f5753b",
+   "originalSha256": "1f4efcb6ba49e7aca489bddf14f37668d6e013ea45da40a3cebb4a88d6c3114c",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-dire-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A large grizzled grey wolf, a pack leader, broad chest white with frost, an old notch in one ear, standing square and steady with a level stare; formidable, protective of the young behind it.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ],
+    "7-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ],
+    "8-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ]
+   },
+   "file": "token-dire-wolf.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-dire-wolf.webp",
+   "sha256": "3d364da24c52db84cea84598ac5e949fb62fd38f03455f53d32a51bc79f5753b",
+   "originalSha256": "1f4efcb6ba49e7aca489bddf14f37668d6e013ea45da40a3cebb4a88d6c3114c",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-dire-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A large grizzled grey wolf, a pack leader, broad chest white with frost, an old notch in one ear, standing square and steady with a level stare; formidable, protective of the young behind it.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ],
+    "7-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ],
+    "8-players": [
+     "strange-burrow-foe-1",
+     "strange-burrow-foe-2"
+    ]
+   },
+   "file": "token-dire-wolf--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-dire-wolf.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-winter-wolf.webp",
+   "sha256": "fa3a2533c31baf5d220a874102db480c943a3b6df1c229b7e9f51f1b6fea798b",
+   "originalSha256": "a7557a6c21f29a608f8d40af7f477e4d22eb4b3a406fbb757df6e0e9789e9bcf",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-winter-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A huge old white she-wolf the size of a pony, white as crusted snow, pale blue eyes, walking low and deliberate with her mouth closed; a thin crust of ice forms on the snow around her paws. Silent, patient, ancient.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "white-at-the-ledge-boss"
+    ],
+    "7-players": [
+     "white-at-the-ledge-boss"
+    ],
+    "8-players": [
+     "white-at-the-ledge-boss"
+    ]
+   },
+   "file": "token-winter-wolf.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-winter-wolf.webp",
+   "sha256": "fa3a2533c31baf5d220a874102db480c943a3b6df1c229b7e9f51f1b6fea798b",
+   "originalSha256": "a7557a6c21f29a608f8d40af7f477e4d22eb4b3a406fbb757df6e0e9789e9bcf",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-winter-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A huge old white she-wolf the size of a pony, white as crusted snow, pale blue eyes, walking low and deliberate with her mouth closed; a thin crust of ice forms on the snow around her paws. Silent, patient, ancient.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "6-players": [
+     "white-at-the-ledge-boss"
+    ],
+    "7-players": [
+     "white-at-the-ledge-boss"
+    ],
+    "8-players": [
+     "white-at-the-ledge-boss"
+    ]
+   },
+   "file": "token-winter-wolf--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-winter-wolf.webp"
+  },
+  {
    "source": "campaigns/collection-2026/winter-caravan/assets/runtime/radan-seam--figure.webp",
    "sha256": "d7d87ca033b8a5f36c272a2025059b9c2bfb21382faaca1b43c34a4a457a2e22",
    "originalSha256": "ff35355ec053ea67cf8ac770a2afe1684017fb2b00a1f34024e26c5734ef6d16",
@@ -1555,1164 +1816,6 @@
      "last-ledge"
     ]
    }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1.webp",
-   "sha256": "932cdc2cb08e5e566b9f070310149458790e4221aebd9318ee6f477f95d83d16",
-   "originalSha256": "c54fc2d8dd8acb7b3f560ca25003617c716825cc062d0a6c3a46101bd43f9f1d",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-1"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-1"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1--figure.webp",
-   "sha256": "932cdc2cb08e5e566b9f070310149458790e4221aebd9318ee6f477f95d83d16",
-   "originalSha256": "c54fc2d8dd8acb7b3f560ca25003617c716825cc062d0a6c3a46101bd43f9f1d",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-1"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-1"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "14ba02cdc68ebdcefc751bdc9f0c5697b68b3b02f2d1c3669959d0c4ed2d57a0",
-   "originalSha256": "9975da3e6b1f43fd1542ee102ea1a733693080b1631ce0aa94bdf1f1b8978615",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-2"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-2"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "14ba02cdc68ebdcefc751bdc9f0c5697b68b3b02f2d1c3669959d0c4ed2d57a0",
-   "originalSha256": "9975da3e6b1f43fd1542ee102ea1a733693080b1631ce0aa94bdf1f1b8978615",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-2"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-2"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "d0ab610146d18faa74655423aa8bc2e0ae24002ae48b52a5e9ca4282736037b1",
-   "originalSha256": "a17fb74e259538af598120e34da483777dc09598f1a824a30faea8a78c62ecab",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-3"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-3"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "d0ab610146d18faa74655423aa8bc2e0ae24002ae48b52a5e9ca4282736037b1",
-   "originalSha256": "a17fb74e259538af598120e34da483777dc09598f1a824a30faea8a78c62ecab",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-3"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-3"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "e475eb5b8cb1b744438b0fca5e9154ceed1dee45157344b34482819eed31b03f",
-   "originalSha256": "cee7c049bd479f670bd4e26a109b9ece3f4f64acf8a9fd691a472a17d2611104",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 5: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-4"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-4"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "e475eb5b8cb1b744438b0fca5e9154ceed1dee45157344b34482819eed31b03f",
-   "originalSha256": "cee7c049bd479f670bd4e26a109b9ece3f4f64acf8a9fd691a472a17d2611104",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 5: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-4"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-4"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "69452e7d4347d1b967adf3798112d40617e3036971ab002e90a872e6c85d142a",
-   "originalSha256": "2affe7819fbdcc6a384fcf91b82f65ca86a68a889796a48f63e758730e77ef9f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 6: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-5"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-5"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "69452e7d4347d1b967adf3798112d40617e3036971ab002e90a872e6c85d142a",
-   "originalSha256": "2affe7819fbdcc6a384fcf91b82f65ca86a68a889796a48f63e758730e77ef9f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as fire-on-the-tarn-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 6: Серый волк, морда в инее; в свете костра глаза зелёные. Смотрит на мулов, а не на людей. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-5"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-5"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "b690ba1264792415ad482a1a873c6000b4b31b8e31af723511044506f5dbdbce",
-   "originalSha256": "d19fb0b7eabcd7cfb179ad8aa8e75ec61adc69e5bc7a26676354ff7465421413",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-6"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-6"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "b690ba1264792415ad482a1a873c6000b4b31b8e31af723511044506f5dbdbce",
-   "originalSha256": "d19fb0b7eabcd7cfb179ad8aa8e75ec61adc69e5bc7a26676354ff7465421413",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "6-players": [
-     "pack-on-the-ford-foe-6"
-    ],
-    "7-players": [
-     "pack-on-the-ford-foe-6"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "7723dfc8057c74ba746453837afbc3c7bfa1d3cbd8296f35659ae978e02daf00",
-   "originalSha256": "c0ab7e28fcee88a4c2ac71e0e789484c4db48ac802aa2f6f10bcbfed406216be",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "pack-on-the-ford-foe-7"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "7723dfc8057c74ba746453837afbc3c7bfa1d3cbd8296f35659ae978e02daf00",
-   "originalSha256": "c0ab7e28fcee88a4c2ac71e0e789484c4db48ac802aa2f6f10bcbfed406216be",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "7-players": [
-     "pack-on-the-ford-foe-7"
-    ],
-    "8-players": [
-     "pack-on-the-ford-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "e46a4fc0cf31d9061c97c378caec420efe3731a17ef0d0937945b37f6d599233",
-   "originalSha256": "bbdc56910f160eaf440a6f163040de99c09adbab770d69f8dd05d344a08a74fe",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "pack-on-the-ford-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "e46a4fc0cf31d9061c97c378caec420efe3731a17ef0d0937945b37f6d599233",
-   "originalSha256": "bbdc56910f160eaf440a6f163040de99c09adbab770d69f8dd05d344a08a74fe",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a moss-green cloak, a bone or wooden trinket on a cord, freckled and sunburnt; half-turned, glancing back; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "8-players": [
-     "pack-on-the-ford-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "3afe9fefd8eab7e2564261248e8667b47adda2f7796549ab111af2485fa72765",
-   "originalSha256": "907562edd4d88cce3f0993bc4df8d7a24709245dde790a93dde62b9e4ff411c1",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 5: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-1"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-1"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "3afe9fefd8eab7e2564261248e8667b47adda2f7796549ab111af2485fa72765",
-   "originalSha256": "907562edd4d88cce3f0993bc4df8d7a24709245dde790a93dde62b9e4ff411c1",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 5: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an ochre tabard, a dented buckler and a bandaged knee; kneeling on one knee, ready to spring; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-1"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-1"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "871009761d007b8d264223242867479e3a730cf0971c9ed86fb150265bfa9f78",
-   "originalSha256": "3381657c477f389a02c8e615e4cc9dc3bec97eb92624a87cbe77ae23f949793a",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 6: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an indigo scarf over the lower face, thick gloves, a long coil of rope or chain at the hip; walking forward; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-2"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-2"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "871009761d007b8d264223242867479e3a730cf0971c9ed86fb150265bfa9f78",
-   "originalSha256": "3381657c477f389a02c8e615e4cc9dc3bec97eb92624a87cbe77ae23f949793a",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 6: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: an indigo scarf over the lower face, thick gloves, a long coil of rope or chain at the hip; walking forward; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-2"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-2"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "250121ec1c65dd85af9789bfe50843b3e8c872f4f371c5e77004d7db2218bee1",
-   "originalSha256": "24029af4b6fc822f11c4467dff87cb3bba9bbdb6795926cbc73966acf1146fe3",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 7: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-3"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-3"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "250121ec1c65dd85af9789bfe50843b3e8c872f4f371c5e77004d7db2218bee1",
-   "originalSha256": "24029af4b6fc822f11c4467dff87cb3bba9bbdb6795926cbc73966acf1146fe3",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as pack-on-the-ford-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 7: Худой серый волк, иней на загривке, хвост поджат; впереди седой вожак. Бежит вскачь, голова низко, на мулов не смотрит. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-3"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-3"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "e612d6313ca86bb7b5903facbce4bc910e5e0292cf427b58bf8a9c51be10eace",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 11. Волк Трёх Чаш",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-4"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-4"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "e612d6313ca86bb7b5903facbce4bc910e5e0292cf427b58bf8a9c51be10eace",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 11. Волк Трёх Чаш",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-4"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-4"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "906c312a54ff345b0160fdaa6135f0f59d960b7c28b89125e593265663726426",
-   "originalSha256": "5018d523612e64501876471d1c3bdf10828c50340848903be971506b691b25c9",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-5"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-5"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "906c312a54ff345b0160fdaa6135f0f59d960b7c28b89125e593265663726426",
-   "originalSha256": "5018d523612e64501876471d1c3bdf10828c50340848903be971506b691b25c9",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 2: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "6-players": [
-     "fire-on-the-tarn-foe-5"
-    ],
-    "7-players": [
-     "fire-on-the-tarn-foe-5"
-    ],
-    "8-players": [
-     "fire-on-the-tarn-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "a25a6f138ad951d4cf6f09e3d7ae2321ac8c5dd803fc42be2ebba51f4d709727",
-   "originalSha256": "a477399830d9782cdd0dda9cdf880a7b50466b9d3bcdb956121353805576c2e4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "fire-on-the-tarn-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "a25a6f138ad951d4cf6f09e3d7ae2321ac8c5dd803fc42be2ebba51f4d709727",
-   "originalSha256": "a477399830d9782cdd0dda9cdf880a7b50466b9d3bcdb956121353805576c2e4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 3: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "8-players": [
-     "fire-on-the-tarn-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "fc0b7379bb9d7c313a20a684d04c59b152443f8360468b0ce9e1361ea3896764",
-   "originalSha256": "2b32b1e3a40ba05365c74af39734397beb2fdfc59c2893d736997e566cba5879",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-1"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-1"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "fc0b7379bb9d7c313a20a684d04c59b152443f8360468b0ce9e1361ea3896764",
-   "originalSha256": "2b32b1e3a40ba05365c74af39734397beb2fdfc59c2893d736997e566cba5879",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as white-at-the-ledge-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Волк Трёх Чаш 4: Серый, взъерошенный, без звука; бросается под ноги, чтобы открыть дорогу к мулам. This figure is one of 15 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour burnt orange. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-1"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-1"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "7384c2a67f3474018623bf65ea0904c9c5a32f74167cec14d110624f5c9a2924",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 5. Волк Трёх Чаш",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-2"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-2"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "7384c2a67f3474018623bf65ea0904c9c5a32f74167cec14d110624f5c9a2924",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 5. Волк Трёх Чаш",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-2"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-2"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "28395bbe80d231771336153f0d4e9072e25af60e22debc33252ba2aa87e6f54e",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 6. Волк Трёх Чаш",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-3"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-3"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "28395bbe80d231771336153f0d4e9072e25af60e22debc33252ba2aa87e6f54e",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 6. Волк Трёх Чаш",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-foe-3"
-    ],
-    "7-players": [
-     "white-at-the-ledge-foe-3"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "316e3e74914bf559863ca018a6bea68a8e57a52df1c1a395911c7dca1264860b",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 7. Волк Трёх Чаш",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "white-at-the-ledge-foe-4"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "316e3e74914bf559863ca018a6bea68a8e57a52df1c1a395911c7dca1264860b",
-   "originalSha256": "25eb390149e72735ca08b468ed3991d350669bc138348ee600153641a7a3a12f",
-   "generated": "2026-12-12",
-   "prompt": "Sheet troupe-1, cell 7. Волк Трёх Чаш",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "7-players": [
-     "white-at-the-ledge-foe-4"
-    ],
-    "8-players": [
-     "white-at-the-ledge-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19.webp",
-   "sha256": "95790b6c252380e93b835290599908a48defc5e011b5f2de59b16544c8ffc731",
-   "originalSha256": "7d2e41c5499bf9129cf920dd92c330e66117ace651622e393e88fc975bd571e8",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Переярок: Седой волк ростом с вожака, но не вожак: ходит за ним и бросается туда, куда тот смотрит. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-2"
-    ],
-    "7-players": [
-     "strange-burrow-foe-2"
-    ],
-    "8-players": [
-     "strange-burrow-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19--figure.webp",
-   "sha256": "95790b6c252380e93b835290599908a48defc5e011b5f2de59b16544c8ffc731",
-   "originalSha256": "7d2e41c5499bf9129cf920dd92c330e66117ace651622e393e88fc975bd571e8",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Переярок: Седой волк ростом с вожака, но не вожак: ходит за ним и бросается туда, куда тот смотрит. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-19.webp",
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-2"
-    ],
-    "7-players": [
-     "strange-burrow-foe-2"
-    ],
-    "8-players": [
-     "strange-burrow-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-wolf.webp",
-   "sha256": "cad660c44e990dd4f88bc966b1817837bfe6dafde90c7d2ae71d8536d5e21e14",
-   "originalSha256": "2deeb442aaea270e315ada346868dbdcc6d19f7e98f74a4e7acca495a45b2a7d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean grey mountain wolf with hoarfrost on its scruff, head low and tail low, trotting past with its eyes on something beyond the viewer; wary, hungry, not snarling.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-3"
-    ],
-    "7-players": [
-     "strange-burrow-foe-3"
-    ],
-    "8-players": [
-     "strange-burrow-foe-3"
-    ]
-   },
-   "file": "encounter-actor-20.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-wolf.webp",
-   "sha256": "cad660c44e990dd4f88bc966b1817837bfe6dafde90c7d2ae71d8536d5e21e14",
-   "originalSha256": "2deeb442aaea270e315ada346868dbdcc6d19f7e98f74a4e7acca495a45b2a7d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A lean grey mountain wolf with hoarfrost on its scruff, head low and tail low, trotting past with its eyes on something beyond the viewer; wary, hungry, not snarling.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-3"
-    ],
-    "7-players": [
-     "strange-burrow-foe-3"
-    ],
-    "8-players": [
-     "strange-burrow-foe-3"
-    ]
-   },
-   "file": "encounter-actor-20--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-20.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21.webp",
-   "sha256": "92a98fbed73222f39c56d4adccf35fa25518dd596ac6d542484fe25c7f7cf8d8",
-   "originalSha256": "3b85df44697dd1478e7a2ff45818750f4519c0d40ec95f39d5a26680502383eb",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 2: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-4"
-    ],
-    "7-players": [
-     "strange-burrow-foe-4"
-    ],
-    "8-players": [
-     "strange-burrow-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21--figure.webp",
-   "sha256": "92a98fbed73222f39c56d4adccf35fa25518dd596ac6d542484fe25c7f7cf8d8",
-   "originalSha256": "3b85df44697dd1478e7a2ff45818750f4519c0d40ec95f39d5a26680502383eb",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 2: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-21.webp",
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-4"
-    ],
-    "7-players": [
-     "strange-burrow-foe-4"
-    ],
-    "8-players": [
-     "strange-burrow-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22.webp",
-   "sha256": "b0b7a1be5486686facdd35201cc0c22d526003ac98bc577c887b60e640866caf",
-   "originalSha256": "512982b62a73313c68102d6f9c41b0e508273080ee2565b6e58b15d26ba52d92",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 3: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-5"
-    ],
-    "7-players": [
-     "strange-burrow-foe-5"
-    ],
-    "8-players": [
-     "strange-burrow-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22--figure.webp",
-   "sha256": "b0b7a1be5486686facdd35201cc0c22d526003ac98bc577c887b60e640866caf",
-   "originalSha256": "512982b62a73313c68102d6f9c41b0e508273080ee2565b6e58b15d26ba52d92",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 3: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-22.webp",
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-5"
-    ],
-    "7-players": [
-     "strange-burrow-foe-5"
-    ],
-    "8-players": [
-     "strange-burrow-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23.webp",
-   "sha256": "68d4ea4024c55baf2e303d1db660f4e3fbaf77bea8874bf8c48bcc9123aaaed2",
-   "originalSha256": "3b6838f3d4bf7bdf5b82f5e61ddd4af50f4929491ae5387f820640915167c54c",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 4: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "strange-burrow-foe-6"
-    ],
-    "8-players": [
-     "strange-burrow-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23--figure.webp",
-   "sha256": "68d4ea4024c55baf2e303d1db660f4e3fbaf77bea8874bf8c48bcc9123aaaed2",
-   "originalSha256": "3b6838f3d4bf7bdf5b82f5e61ddd4af50f4929491ae5387f820640915167c54c",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as strange-burrow-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Молодой волк 4: Поджарый молодой волк, рёбра под шерстью. Хватает мешок и бежит к лазу. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-23.webp",
-   "subjects": {
-    "7-players": [
-     "strange-burrow-foe-6"
-    ],
-    "8-players": [
-     "strange-burrow-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-winter-wolf.webp",
-   "sha256": "fa3a2533c31baf5d220a874102db480c943a3b6df1c229b7e9f51f1b6fea798b",
-   "originalSha256": "a7557a6c21f29a608f8d40af7f477e4d22eb4b3a406fbb757df6e0e9789e9bcf",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-winter-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A huge old white she-wolf the size of a pony, white as crusted snow, pale blue eyes, walking low and deliberate with her mouth closed; a thin crust of ice forms on the snow around her paws. Silent, patient, ancient.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-boss"
-    ],
-    "7-players": [
-     "white-at-the-ledge-boss"
-    ],
-    "8-players": [
-     "white-at-the-ledge-boss"
-    ]
-   },
-   "file": "encounter-actor-24.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-winter-wolf.webp",
-   "sha256": "fa3a2533c31baf5d220a874102db480c943a3b6df1c229b7e9f51f1b6fea798b",
-   "originalSha256": "a7557a6c21f29a608f8d40af7f477e4d22eb4b3a406fbb757df6e0e9789e9bcf",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-winter-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A huge old white she-wolf the size of a pony, white as crusted snow, pale blue eyes, walking low and deliberate with her mouth closed; a thin crust of ice forms on the snow around her paws. Silent, patient, ancient.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "white-at-the-ledge-boss"
-    ],
-    "7-players": [
-     "white-at-the-ledge-boss"
-    ],
-    "8-players": [
-     "white-at-the-ledge-boss"
-    ]
-   },
-   "file": "encounter-actor-24--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-24.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-dire-wolf.webp",
-   "sha256": "3d364da24c52db84cea84598ac5e949fb62fd38f03455f53d32a51bc79f5753b",
-   "originalSha256": "1f4efcb6ba49e7aca489bddf14f37668d6e013ea45da40a3cebb4a88d6c3114c",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-dire-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A large grizzled grey wolf, a pack leader, broad chest white with frost, an old notch in one ear, standing square and steady with a level stare; formidable, protective of the young behind it.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-1"
-    ],
-    "7-players": [
-     "strange-burrow-foe-1"
-    ],
-    "8-players": [
-     "strange-burrow-foe-1"
-    ]
-   },
-   "file": "encounter-actor-25.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/winter-caravan/assets/runtime/token-dire-wolf.webp",
-   "sha256": "3d364da24c52db84cea84598ac5e949fb62fd38f03455f53d32a51bc79f5753b",
-   "originalSha256": "1f4efcb6ba49e7aca489bddf14f37668d6e013ea45da40a3cebb4a88d6c3114c",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-dire-wolf.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A large grizzled grey wolf, a pack leader, broad chest white with frost, an old notch in one ear, standing square and steady with a level stare; formidable, protective of the young behind it.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "6-players": [
-     "strange-burrow-foe-1"
-    ],
-    "7-players": [
-     "strange-burrow-foe-1"
-    ],
-    "8-players": [
-     "strange-burrow-foe-1"
-    ]
-   },
-   "file": "encounter-actor-25--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-25.webp"
   },
   {
    "file": "world-map.webp",

@@ -1,12 +1,9 @@
 package tech.vardahei.ltw.player
 
-import android.Manifest
 import android.content.ActivityNotFoundException
 import android.content.Intent
-import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.net.Uri
-import android.os.Build
 import android.os.Bundle
 import android.view.View
 import android.view.WindowManager
@@ -27,27 +24,24 @@ import androidx.core.net.toUri
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.lifecycle.Lifecycle
 import org.json.JSONObject
 import kotlin.math.min
 
 /**
- * LTW Player (docs/adr/0070-native-apps.md): one activity holding the game's WebView and, over
- * it, the shell's start screen — connecting, unreachable, or a WebView too old for the bridge. It
- * answers the page's messages, keeps every navigation on the chosen server, opens scanned codes
- * and links, and turns the system Back into the page's Escape first.
+ * LTW Player (docs/adr/0070-native-apps.md; offline Stage 1280): one activity holding the game's
+ * WebView with the table client bundled in the app and, over it, the shell's start screen —
+ * opening, failed, or a WebView too old for the bridge. It answers the page's messages, keeps
+ * every navigation in the bundled client, opens a hero's scanned code or `ltwplayer://` link, and
+ * turns the system Back into the page's Escape first.
  */
 class MainActivity : ComponentActivity(), Game.Host {
-    private lateinit var store: ServerStore
     private lateinit var alerts: Alerts
-    private lateinit var dialogs: Dialogs
     private var game: Game? = null
     private lateinit var start: View
     private lateinit var status: TextView
     private lateinit var progress: ProgressBar
     private lateinit var retry: Button
     private lateinit var scanButton: Button
-    private lateinit var serverButton: Button
     private var shimSource: String? = null
     /** The Back press the page is asked about, numbered so a late answer never decides a later one. */
     private var backAsked: Long? = null
@@ -63,20 +57,6 @@ class MainActivity : ComponentActivity(), Game.Host {
         files?.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(result.resultCode, result.data))
         files = null
     }
-    private val notifications = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        // Android keeps no "not asked yet": a refusal is remembered here, so nobody is asked twice.
-        if (!granted) store.declinedNotifications = true
-    }
-    /** The question about notifications was put, or found needless, in this launch. */
-    private var notifyAsked = false
-    /** The page's request for the microphone that waits for the system's answer. */
-    private var microphoneAnswer: ((Boolean) -> Unit)? = null
-    private val microphone = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        // A recreated activity has no request left to answer: its new page asks again.
-        microphoneAnswer?.invoke(granted)
-        microphoneAnswer = null
-    }
-
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         enableEdgeToEdge(
@@ -85,10 +65,7 @@ class MainActivity : ComponentActivity(), Game.Host {
         )
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-        store = ServerStore(this)
         alerts = Alerts(this)
-        dialogs = Dialogs(this, store)
-        Alerts.createChannel(this)
         bindStart()
         fitInsets(findViewById(R.id.root))
         onBackPressedDispatcher.addCallback(
@@ -101,15 +78,22 @@ class MainActivity : ComponentActivity(), Game.Host {
             showOldWebView()
             return
         }
-        game = Game(this, findViewById(R.id.game)).also { it.configure() }
-        if (BuildConfig.DEBUG) {
-            intent.getStringExtra(EXTRA_SERVER)?.let { Origins.normalize(it, debug = true) }?.let(store::choose)
-        }
-        startGame()
+        val game = Game(this, findViewById(R.id.game), TableAssets(this)).also { it.configure() }
+        this.game = game
         // A link opens once: never again from a restored activity or a launch from Recents.
         val fresh = savedInstanceState == null &&
             (intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) == 0
-        if (fresh) linkOf(intent)?.let(::openLink)
+        val link = linkOf(intent)?.takeIf { fresh }
+        // A hero's link opens the card as the first page: loaded after the shelf, it would race the
+        // shelf's load and lose (offline Stage 1290, the release build on the emulator).
+        val hero = link?.let(Origins::hero)
+        if (hero != null) {
+            showOpening()
+            game.open(hero)
+        } else {
+            startGame()
+            link?.let(::openLink)
+        }
         consumeLink(intent)
     }
 
@@ -120,70 +104,50 @@ class MainActivity : ComponentActivity(), Game.Host {
         setIntent(intent)
     }
 
-    override fun onStart() {
-        super.onStart()
-        alerts.cameBack()
-    }
-
-    override fun onStop() {
-        alerts.leftView()
-        super.onStop()
-    }
-
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
         fitPanel()
     }
 
     override fun onDestroy() {
-        dialogs.close()
-        microphoneAnswer = null
         game?.close()
         super.onDestroy()
     }
 
-    /** Plays on the chosen server from its start page. */
+    /** Opens the bundled client at its shelf of books. */
     private fun startGame() {
-        val origin = store.current
-        showConnecting(origin)
-        game?.open(origin, "$origin/")
+        showOpening()
+        game?.open("${Origins.TABLE}/")
     }
 
-    /** A scanned code or an opened link (ADR 0070 §4): in the game, on another server, or neither. */
+    /** A scanned code or an opened link: the hero's card it carries, or a notice that it is none. */
     private fun openLink(text: String) {
         val game = game ?: return
-        when (val link = Origins.classify(text, game.origin, BuildConfig.DEBUG)) {
-            is Origins.Link.Open -> {
-                showConnecting(game.origin)
-                game.open(game.origin, link.url)
-            }
-            is Origins.Link.Switch -> dialogs.confirmSwitch(link.origin) {
-                store.choose(link.origin)
-                showConnecting(link.origin)
-                game.open(link.origin, link.url)
-            }
-            Origins.Link.Reject -> Toast.makeText(this, R.string.not_a_code, Toast.LENGTH_LONG).show()
+        val url = Origins.hero(text)
+        if (url == null) {
+            Toast.makeText(this, R.string.not_a_code, Toast.LENGTH_LONG).show()
+            return
         }
+        // Another hero while a page is shown changes only the fragment: no page load to wait for.
+        if (start.visibility == View.VISIBLE || game.view.url?.substringBefore('#') != url.substringBefore('#')) {
+            showOpening()
+        }
+        game.open(url)
     }
 
     override fun onPage(message: PageMessage) {
         when (message) {
             is PageMessage.Haptic -> alerts.haptic(message.kind)
             is PageMessage.Awake -> keepAwake(message.on)
-            is PageMessage.Waiting -> {
-                alerts.onWaiting(message.count)
-                if (message.count > 0) askToNotify()
-            }
             PageMessage.Scan -> scan()
-            PageMessage.Server -> dialogs.chooseServer { startGame() }
             is PageMessage.BackResult -> if (backAsked != null && message.id == backAsked) {
                 backAsked = null
                 start.removeCallbacks(backTimeout)
                 if (!message.handled) moveTaskToBack(true)
             }
-            // Ready needs no answer here; the TV's messages are LTW DM's alone.
-            PageMessage.Ready, is PageMessage.TvCode, is PageMessage.TvPaired, PageMessage.TvUnpaired,
-            PageMessage.TvForget, is PageMessage.TvSound -> Unit
+            // Ready needs no answer here; the TV's messages are LTW DM's alone; the rest were the
+            // online table's and are not offered (`Game.FEATURES`).
+            else -> Unit
         }
     }
 
@@ -193,26 +157,20 @@ class MainActivity : ComponentActivity(), Game.Host {
     }
 
     override fun onGameFailed() {
-        val origin = game?.origin ?: store.current
         start.visibility = View.VISIBLE
-        status.text = getString(R.string.unreachable, hostOf(origin))
+        status.setText(R.string.failed)
         progress.visibility = View.GONE
         retry.visibility = View.VISIBLE
         retry.setText(R.string.retry)
-        retry.setOnClickListener {
-            showConnecting(origin)
-            game?.reload()
-        }
+        retry.setOnClickListener { startGame() }
         scanButton.visibility = View.VISIBLE
-        serverButton.visibility = View.VISIBLE
     }
 
     /** The WebView's renderer ended: a fresh activity, which opens the game again. */
     override fun onGameGone() = recreate()
 
     override fun route(url: String): Boolean {
-        val origin = game?.origin ?: return true
-        return when (Origins.navigation(url, origin, BuildConfig.DEBUG)) {
+        return when (Origins.navigation(url)) {
             Origins.Navigation.INSIDE -> false
             Origins.Navigation.OUTSIDE -> {
                 openOutside(url.toUri())
@@ -232,38 +190,6 @@ class MainActivity : ComponentActivity(), Game.Host {
             files = null
             false
         }
-    }
-
-    /** The table's voice chat (ADR 0060): Android asks the person once; after that the answer stands. */
-    override fun askMicrophone(decide: (Boolean) -> Unit) {
-        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) {
-            decide(true)
-            return
-        }
-        // One system question at a time; a later request takes over its answer.
-        val asking = microphoneAnswer != null
-        microphoneAnswer = decide
-        if (!asking) microphone.launch(Manifest.permission.RECORD_AUDIO)
-    }
-
-    /**
-     * Notifications are asked for where they matter (ADR 0070 §5): when the table first waits for
-     * the person, in view, with the shell's own question before the system's. A permission already
-     * given or refused is left alone, and "No, thanks" is remembered for good. Before Android 13
-     * there is nothing to ask.
-     */
-    private fun askToNotify() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU || notifyAsked || store.declinedNotifications) return
-        if (!lifecycle.currentState.isAtLeast(Lifecycle.State.STARTED)) return
-        notifyAsked = true
-        val permission = Manifest.permission.POST_NOTIFICATIONS
-        val decided = checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED ||
-            shouldShowRequestPermissionRationale(permission)
-        if (decided) return
-        dialogs.askToNotify(
-            onContinue = { notifications.launch(permission) },
-            onLater = { store.declinedNotifications = true },
-        )
     }
 
     override fun shim(): String = shimSource
@@ -302,13 +228,12 @@ class MainActivity : ComponentActivity(), Game.Host {
         moveTaskToBack(true)
     }
 
-    /** A new page of the server: the last one's screen-on and count go with it (ADR 0070 §5). */
+    /** A new page: the last one's screen-on and count go with it (ADR 0070 §5). */
     override fun onPageReset() {
         window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-        alerts.forgetCount()
     }
 
-    /** The link's URL (its token in the fragment) does not stay in the activity's intent. */
+    /** The link's URL (a hero's sheet in the fragment) does not stay in the activity's intent. */
     private fun consumeLink(intent: Intent) {
         intent.data = null
         intent.removeExtra(EXTRA_LINK)
@@ -328,9 +253,7 @@ class MainActivity : ComponentActivity(), Game.Host {
         progress = findViewById(R.id.progress)
         retry = findViewById(R.id.retry)
         scanButton = findViewById(R.id.scan)
-        serverButton = findViewById(R.id.server)
         scanButton.setOnClickListener { scan() }
-        serverButton.setOnClickListener { dialogs.chooseServer { startGame() } }
         fitPanel()
     }
 
@@ -344,13 +267,12 @@ class MainActivity : ComponentActivity(), Game.Host {
         }
     }
 
-    private fun showConnecting(origin: String) {
+    private fun showOpening() {
         start.visibility = View.VISIBLE
-        status.text = getString(R.string.connecting, hostOf(origin))
+        status.setText(R.string.opening)
         progress.visibility = View.VISIBLE
         retry.visibility = View.GONE
         scanButton.visibility = View.GONE
-        serverButton.visibility = View.GONE
     }
 
     private fun showOldWebView() {
@@ -359,7 +281,6 @@ class MainActivity : ComponentActivity(), Game.Host {
         retry.setText(R.string.update_webview)
         retry.setOnClickListener { openOutside(WEBVIEW_STORE.toUri()) }
         scanButton.visibility = View.GONE
-        serverButton.visibility = View.GONE
     }
 
     /** An opened link; in debug builds also the emulator journeys' `--es link …`. */
@@ -367,14 +288,10 @@ class MainActivity : ComponentActivity(), Game.Host {
         ?: intent?.getStringExtra(EXTRA_LINK)?.takeIf { BuildConfig.DEBUG }
 
     companion object {
-        /** Debug builds only: the server to play on, for the emulator's journeys. */
-        const val EXTRA_SERVER = "server"
         const val EXTRA_LINK = "link"
         private const val BACK_WAIT_MS = 600L
         private const val PANEL_DP = 496
         private const val WEBVIEW_STORE = "https://play.google.com/store/apps/details?id=com.google.android.webview"
-
-        fun hostOf(origin: String): String = origin.toUri().authority ?: origin
 
         /** The views keep inside the system bars, the cutout and the keyboard (edge to edge). */
         fun fitInsets(root: View) {

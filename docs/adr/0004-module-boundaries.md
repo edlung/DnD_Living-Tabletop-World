@@ -60,6 +60,12 @@ Conventions inside a package:
   Browser packages (`@ltw/web`, `@ltw/ui`, `browser: true`) may import only a main entry point, so
   the browser's bundle never carries that data. Enforced by ESLint and `tests/architecture/`. No
   existing edge changed.
+- 2026-11-29 (offline Stage 1210, ADR 0076 proposed, `docs/OFFLINE_TABLE_PLAN.md` §8): two new browser
+  packages with no workspace dependencies, moved out of `apps/web` unchanged — `@ltw/dice` (the
+  solids, landing on a value, the mesh and the throw's physics) and `@ltw/sound` (the synthesized
+  knocks, the chime, the audio context). A new browser app `@ltw/table` (the local client) may depend
+  on both and on nothing else; `@ltw/web` may also depend on both. Same forbidden groups as
+  `@ltw/ui`. No existing edge changed.
 
 ## Invariants affected
 

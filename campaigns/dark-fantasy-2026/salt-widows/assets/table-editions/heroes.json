@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "derva-klin": {
+      "gender": "f",
+      "build": "fighter-marksman",
+      "shield": true
+    },
+    "taron-vekha": {
+      "gender": "m",
+      "build": "rogue-scout"
+    },
+    "selma-rov": {
+      "gender": "f",
+      "build": "cleric-pilgrim"
+    },
+    "eyran-list": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "nata-ugol": {
+      "gender": "f",
+      "build": "barbarian-bulwark"
+    },
+    "vosk-rez": {
+      "gender": "m",
+      "build": "ranger-warden"
+    },
+    "riva-noch": {
+      "gender": "f",
+      "build": "druid-keeper"
+    }
+  }
+}

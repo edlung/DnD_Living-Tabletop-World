@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "tara": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "miron": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "solvi": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "nika": {
+      "gender": "f",
+      "build": "wizard-scholar"
+    },
+    "dem": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "iva": {
+      "gender": "f",
+      "build": "ranger-archer"
+    },
+    "ari": {
+      "gender": "m",
+      "build": "sorcerer-storm"
+    }
+  }
+}

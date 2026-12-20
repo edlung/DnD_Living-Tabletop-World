@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "lada-mezen": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "il-vyaz": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "marta-quietleaf": {
+      "gender": "f",
+      "build": "cleric-guardian"
+    },
+    "teren-wedge": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "zorna-steep": {
+      "gender": "f",
+      "build": "barbarian-bulwark"
+    },
+    "ost-bast": {
+      "gender": "m",
+      "build": "ranger-archer"
+    },
+    "danya-lion": {
+      "gender": "m",
+      "build": "bard-minstrel"
+    }
+  }
+}

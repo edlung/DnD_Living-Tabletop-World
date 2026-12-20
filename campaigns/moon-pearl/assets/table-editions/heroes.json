@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "toren": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "leya": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "amalia": {
+      "gender": "f",
+      "build": "cleric-pilgrim",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "emil": {
+      "gender": "m",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

@@ -643,17 +643,7 @@
       "source": "built-in imagegen",
       "originalFile": "exec-fe643878-dfbc-47a9-9f1e-da8ec3c3585c.png",
       "revealFromEvening": 6,
-      "subjects": [
-        "paper-reception-foe-1",
-        "paper-reception-foe-2",
-        "quay-chase-foe-1",
-        "quay-chase-foe-2",
-        "quay-chase-foe-3",
-        "quay-chase-foe-4",
-        "quay-chase-foe-5",
-        "auction-hall-foe-1",
-        "auction-hall-foe-2"
-      ],
+      "subjects": [],
       "purpose": "image",
       "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, soft rounded folded pincers, brass split-pin joints, warm glass eyes, small blank permit slot. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace. Original premium illustrated family fantasy adventure, tactile gouache and coloured-pencil storybook painting with subtle paper grain, elegant cinematic composition, intricate believable handcrafted details, expressive humane faces, deep ultramarine and luminous teal water, pearl ivory, coral peach and restrained warm gold. Wonder, gentle wit and visual depth; no horror, no graphic injuries, no franchise references. No text, no lettering, no watermark, no border. Every architectural interior is a stable dry air space with ordinary breathable air, the seawater visible outside transparent vaults; characters inside are not swimming.",
       "references": []
@@ -950,6 +940,213 @@
         "leya.png",
         "bubo.png"
       ]
+    },
+    {
+      "id": "paper-reception-foe-1",
+      "title": "Краб приёмки 1",
+      "file": "paper-reception-foe-1.png",
+      "runtimeFile": "runtime/paper-reception-foe-1.webp",
+      "sha256": "aadada2eaa3936be50afd0868348be952076f326b6a8940b6688da7d7fa99564",
+      "runtimeSha256": "2cb2d9f7361a293be4432d2726cd8b6b7c2fbdd853feee89ed053d37e7555999",
+      "bytes": 1063281,
+      "runtimeBytes": 175788,
+      "width": 884,
+      "height": 884,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "nautical-chart-service-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "paper-reception-foe-1"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, one large folded pincer held open with a small blank permit tag flipped up and showing, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "paper-reception-foe-2",
+      "title": "Краб приёмки 2",
+      "file": "paper-reception-foe-2.png",
+      "runtimeFile": "runtime/paper-reception-foe-2.webp",
+      "sha256": "c53144360003a38592fb93b23c89e9371daf2ab7107769deec1317571fbf644e",
+      "runtimeSha256": "bbba2c30d520e6ed6bb120e735276ca9c4a24a7630de223531ac407da4fcbf0f",
+      "bytes": 1309739,
+      "runtimeBytes": 183366,
+      "width": 975,
+      "height": 975,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "chart-paper-service-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "paper-reception-foe-2"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical crab folded from thick ivory nautical chart paper, abstract blue contour lines with NO letters, smaller and more angular than its partner, pincers folded shut, an extra row of accordion paper creases along its back, brass split-pin joints, warm glass eyes. Entire creature and every leg comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-1",
+      "title": "Краб-грузчик 1",
+      "file": "quay-chase-foe-1.png",
+      "runtimeFile": "runtime/quay-chase-foe-1.webp",
+      "sha256": "8a4123e3dd104edbe73cc8391b928374fdc92315add7ca356d41c453a0eabbd0",
+      "runtimeSha256": "d26be70029da2ad900ededbdc5ada0d64c8b5aa78eeb9d93aaeed6267d8f4fc7",
+      "bytes": 1547288,
+      "runtimeBytes": 201970,
+      "width": 1024,
+      "height": 1024,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "dock-porter-crab-v3.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "quay-chase-foe-1"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab: polished brass shell, two little iron rollers in place of its back legs, front pincers wrapped in soft rope padding so they never scratch cargo, a tiny wooden crate lashed to its back with more rope, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-2",
+      "title": "Краб-грузчик 2",
+      "file": "quay-chase-foe-2.png",
+      "runtimeFile": "runtime/quay-chase-foe-2.webp",
+      "sha256": "08a7900a8d47381e6b818fc699150a3b1ca35e0440e61f9d22a7deb6628bd054",
+      "runtimeSha256": "5d22717944ecc5bbb9b79686b2535fea03698746de1d86626c73a7db0cd7d5e6",
+      "bytes": 1512874,
+      "runtimeBytes": 184082,
+      "width": 915,
+      "height": 915,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "dock-porter-crab-v2.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "quay-chase-foe-2"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical dock-porter crab, heavier-built than its partner: a dented brass shell, two sturdy iron rollers in place of its back legs, front pincers wrapped in soft rope padding, a neat coil of spare rope slung over one shoulder, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-3",
+      "title": "Крабик-подручный 1",
+      "file": "quay-chase-foe-3.png",
+      "runtimeFile": "runtime/quay-chase-foe-3.webp",
+      "sha256": "5f97f15ba67b616e76000f323135002a3cfeda7a56e24caaf8ed09ef087b99d8",
+      "runtimeSha256": "322f74a644cf81a34a975424e8f5bd1ee6288bdd9f662326cc9b87c2926f92ca",
+      "bytes": 1671650,
+      "runtimeBytes": 228750,
+      "width": 1159,
+      "height": 1159,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "receipt-paper-helper-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "quay-chase-foe-3"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded entirely from pale overlapping paper receipts, no legible marks, clinging low to the ground with small hooked paper claws, one antenna raised as if squeaking for help, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-4",
+      "title": "Крабик-подручный 2",
+      "file": "quay-chase-foe-4.png",
+      "runtimeFile": "runtime/quay-chase-foe-4.webp",
+      "sha256": "30c1963e1ed98831ec4b7a86770379c42baa3d658d5384da31e73a319de5776c",
+      "runtimeSha256": "aa325ae4d20c45b005197990e52157e0f32e55eadb0d9261128a77730ea82514",
+      "bytes": 1607813,
+      "runtimeBytes": 217504,
+      "width": 1166,
+      "height": 1166,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "weathered-receipt-service-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "quay-chase-foe-4"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from slightly crumpled, more weathered paper receipts than its sibling, no legible marks, perched up on its back legs reaching one small claw forward, warm glass eyes. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "quay-chase-foe-5",
+      "title": "Крабик-подручный 3",
+      "file": "quay-chase-foe-5.png",
+      "runtimeFile": "runtime/quay-chase-foe-5.webp",
+      "sha256": "cefa74bb247c442783f01da44c750c07feb965201c1d22e63add00ee96aee964",
+      "runtimeSha256": "23ec4b77014459efe61cdadb2f09a5af55ddf58a18a803e272bb552169df3168",
+      "bytes": 1326397,
+      "runtimeBytes": 160140,
+      "width": 1175,
+      "height": 1175,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "receipt-ticket-service-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "quay-chase-foe-5"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A tiny teacup-sized helper crab folded from pale paper receipts in a different accordion fold pattern than its siblings, clutching a small torn paper ticket stub (no legible marks) in one claw, warm glass eyes, scuttling sideways pose. Entire creature comfortably inside frame. Toylike and harmless, no weapons, no menace."
+    },
+    {
+      "id": "auction-hall-foe-1",
+      "title": "Складской краб 1",
+      "file": "auction-hall-foe-1.png",
+      "runtimeFile": "runtime/auction-hall-foe-1.webp",
+      "sha256": "7a0c14d9241204f26846fa8757d875e2982d0e037b4873d3ff8f702ea6edb888",
+      "runtimeSha256": "e0d26a2f6c66db1ee3842c63bbcfbe23ffdfd722a15b42f7e93bc03a5c828436",
+      "bytes": 993049,
+      "runtimeBytes": 131372,
+      "width": 805,
+      "height": 805,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "pearl-shell-service-crab-v2.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "auction-hall-foe-1"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with an iridescent pearly nautilus-shell back (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held open, brass split-pin joints, warm glass eyes, calm patient stance. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
+    },
+    {
+      "id": "auction-hall-foe-2",
+      "title": "Складской краб 2",
+      "file": "auction-hall-foe-2.png",
+      "runtimeFile": "runtime/auction-hall-foe-2.webp",
+      "sha256": "4622916deea2e46b706eac58d9352c544fc8f89ab2671d33c3daca603b832429",
+      "runtimeSha256": "986ea0f8e59f9f0c60f1726d2919d01977f44bcdffcd7f0f669360dc33d32d43",
+      "bytes": 2255296,
+      "runtimeBytes": 231062,
+      "width": 1151,
+      "height": 1151,
+      "alpha": true,
+      "generated": "2026-11-30",
+      "source": "Codex CLI",
+      "originalFile": "matte-nacre-service-crab.png",
+      "revealFromEvening": 6,
+      "subjects": [
+        "auction-hall-foe-2"
+      ],
+      "purpose": "image",
+      "references": [],
+      "prompt": "Use case: illustration-story. Asset: isolated full-body service automaton token, square canvas, genuinely transparent background, no floor, no shadow. A small charming mechanical warehouse crab with a duller, more matte nacre shell than its partner (no legible marks, just a smooth blank oval plate), wide soft clamp pincers held firmly closed around nothing, brass split-pin joints, warm glass eyes. Entire creature comfortably inside frame. Toylike and reparable, no weapons, no menace."
     }
   ]
 }

@@ -1,0 +1,33 @@
+# noir-2026/seventh-negative — маршруты стола: основания
+
+Ссылки. Находка остаётся на вечере 2 (дело о раннем моменте: стол сам понимает, что Лев умер до дубля и кто держал дверь), но улики заменены на найденные к этому вечеру: «Первичная запись в 16:17» (вечер 2), «Три отметки коммутатора» (вечер 2), «Одна выданная связка» (вечер 1); прежний «Непрерывный седьмой негатив» появляется только в вечер 5. Это путь первичных записей из README и case.json#.routes[2]. Продолжение находки — во двор реквизита (props-yard): вечер 2 кончается тележкой со старым порогом (sessions-1.json#[1].ending). Продолжение поражения — в осмотровую (medical-room), где Олег держит образцы (cast.json#.npcs[11].location). Бой «Тележка у служебного выхода» — вечер 3, defeat.chapter верен; место отказа guild-room верно.
+
+- table-routes.json#.decision — четыре окончания делятся так: цепочка против Веры бюро с защитой свидетелей, материалы через представителя без публичного показа, имена раскрыты без укрытия, обвинение не подписано без достаточной цепочки (world.json#.endings[0–3], sessions-4.json#[1].scenes[2].choices).
+- table-routes.json#.refusal.choice — Марина просит восстановить порядок съёмочного дня, а не назвать виновного (world.json#.opening, sessions-1.json#[0].scenes[0].play).
+- table-routes.json#.refusal.ending — без группы официальный рассказ становится единственной доступной версией (world.json#.pitch); сообщение о гибели при дубле — 16:44 (clues.json#[9].statement); старый порог уходит на разборку, если никто не назовёт место хранения (sessions-2.json#[0].scenes[0].play); Вера держит власть над сменами через подменённые продления (case.json#.motive, world.json#.truth[0]).
+- table-routes.json#.refusal.followup.choice — запасной ход вечера 1: Марина выдаёт расписание и разрешение на документы о гибели без доверенности на публикацию (sessions-1.json#[0].scenes[0].failForward).
+- table-routes.json#.discovery.choice — три записи к вечеру 2: запись Елены, лента Лидии, журнал Григория (clues.json#[8], clues.json#[9], clues.json#[10]; sessions-1.json#[0].scenes[1].play, sessions-1.json#[1].scenes[0–1].play).
+- table-routes.json#.discovery.inference — Елена в 16:17 застала Льва мёртвым в коридоре макетов, вызов передала Вера; в 16:15 кабинет Веры запросил врача, в 16:18 Вера сообщила о смерти; ключ у Веры с 16:05 до 16:19, второй в опечатанном ящике; записи не доказывают способ и авторство удара (clues.json#[8].statement, clues.json#[9].statement, clues.json#[10].statement, case.json#.routes[2].reasoning).
+- table-routes.json#.discovery.ending — раннее правильное раскрытие принимается сразу, дальше проверка, отделение пособничества от убийства; авторство усиливают порог, пломба или изображение; сокрытие — Антон, Дина, Раиса (README «Восемь встреч», world.json#.tableGuidance[6], case.json#.routes[1–2], world.json#.truth[3]).
+- table-routes.json#.discovery.followup.choice — Раиса находит тележку по номеру заявки, пакет сверяют с описью Олега (clues.json#[4].discovery, sessions-1.json#[1].ending).
+- table-routes.json#.defeat.cost — бой начинается, когда охрана пытается увезти тележку со спорным реквизитом; без целого порога наглядность финала теряется (encounters.json#[0].trigger, sessions-2.json#[0].scenes[2].play, case.json#.failureRecovery[2]).
+- table-routes.json#.defeat.ending — образцы, чертёж и подписанная опись у Олега независимо от детали; утрату объясняют в итоговом изложении (clues.json#[4].fallback, sessions-2.json#[0].scenes[0].failForward, encounters.json#[0].peaceful).
+- table-routes.json#.defeat.followup.choice — Олег при споре сверяет номер образца с описью (cast.json#.npcs[11].reveal, handouts.json#[4].text).
+- table-routes.json#.chapters[0].choice — строку о согласовании итога с договорным отделом можно вычеркнуть (sessions-1.json#[0].scenes[1].play).
+- table-routes.json#.chapters[0].result — посредничество артели даёт узкий допуск без обещания лояльности (sessions-1.json#[0].scenes[1].play).
+- table-routes.json#.chapters[1].choice — ограниченная выписка, участие Елены за закрытыми дверями (sessions-1.json#[1].scenes[0].choices[0]).
+- table-routes.json#.chapters[1].result — Елена и Лидия готовы участвовать через представителя, публичное согласие спрашивается отдельно (sessions-1.json#[1].consequences[0].then).
+- table-routes.json#.chapters[2].choice — сохранить порог целиком (sessions-2.json#[0].scenes[0].choices[0]) под описью и с хранителем (sessions-2.json#[0].consequences[0].if).
+- table-routes.json#.chapters[2].result — финальная демонстрация нагляднее, материальная ветка без нового спора о происхождении (sessions-2.json#[0].scenes[0].choices[0], sessions-2.json#[0].consequences[0].then).
+- table-routes.json#.chapters[3].choice — исправить сообщение о гибели, отделив сокрытие от авторства убийства (sessions-2.json#[1].scenes[2].choices[0]).
+- table-routes.json#.chapters[3].result — Дина и Раиса готовы к ограниченному сотрудничеству без автоматического прощения (sessions-2.json#[1].consequences[0].then).
+- table-routes.json#.chapters[4].choice — показать закрытому кругу только достаточный участок с согласованной паузой (sessions-3.json#[0].scenes[1].choices[1]).
+- table-routes.json#.chapters[4].result — закрытая реконструкция использует ту же договорённость, новая аудитория требует нового решения (sessions-3.json#[0].consequences[0].then).
+- table-routes.json#.chapters[5].choice — ограничить обещания сопровождением и хранением документов, признав отсутствие полной защиты (sessions-3.json#[1].scenes[2].choices[2]).
+- table-routes.json#.chapters[5].result — седьмая встреча начинается с выбранных форм участия без повторного завоевания доверия (sessions-3.json#[1].consequences[0].then).
+- table-routes.json#.chapters[6].choice — условия участия записаны отдельно от разрешения на документы (sessions-4.json#[0].consequences[0].if).
+- table-routes.json#.chapters[6].result — в финале личное выступление легко заменить письменным ответом без спора о нарушенном обещании (sessions-4.json#[0].consequences[0].then).
+- table-routes.json#.chapters[7].choice — минимальная достаточная цепочка, остальное бюро без публичного показа (sessions-4.json#[1].scenes[0].choices[0]).
+- table-routes.json#.chapters[7].result — смерть до дубля, действие Веры и позднее сокрытие разделены; расследование бюро и договорные споры остаются дальнейшими процессами (sessions-4.json#[1].scenes[0].play, sessions-4.json#[1].consequences[0].then).
+
+Проверка: `spread.py … --check` — 0 ошибок; три WARN о минимуме 45 слов для `ending` маршрутов ожидаемы (бриф ограничивает их 40 словами). Исчезли слова, которых в книге нет: «отдел» как заказчик, «уголовный», «отрезком», «границы декорации», «смена стены отдельно от приказа».

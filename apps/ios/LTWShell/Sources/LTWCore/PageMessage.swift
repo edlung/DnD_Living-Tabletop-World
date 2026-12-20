@@ -21,14 +21,22 @@ public enum PageMessage: Equatable, Sendable {
     case tvForget
     /// LTW DM's page: whether the TV plays the table's sound, and how loud (0–100).
     case tvSound(on: Bool, volume: Int)
+    /// The local table client (offline Stage 1230): show this book's TV screen on the TV.
+    case tableTv(book: String)
+    /// The local table client's message between the DM's book and its TV, passed on unread.
+    case tableState(String)
 
     private static let maxLength = 1024
+    /// A table message carries a fight's figures: larger than the others, still bounded.
+    static let tableLimit = 65_536
 
     public static func parse(_ text: String) -> PageMessage? {
-        guard !text.isEmpty, text.utf8.count <= maxLength, let data = text.data(using: .utf8),
+        guard !text.isEmpty, text.utf8.count <= tableLimit, let data = text.data(using: .utf8),
             let object = (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
         else { return nil }
-        switch object["type"] as? String {
+        let type = object["type"] as? String
+        if type != "table-state", text.utf8.count > maxLength { return nil }
+        switch type {
         case "ready": return .ready
         case "haptic": return (object["kind"] as? String).flatMap(HapticKind.init).map { .haptic($0) }
         case "awake": return boolean(object["on"]).map { .awake($0) }
@@ -46,6 +54,10 @@ public enum PageMessage: Equatable, Sendable {
             guard let on = boolean(object["on"]), let volume = whole(object["volume"], in: 0...100)
             else { return nil }
             return .tvSound(on: on, volume: volume)
+        case "table-tv": return (object["book"] as? String).flatMap(bookID).map { .tableTv(book: $0) }
+        case "table-state":
+            guard let data = object["data"] as? String, !data.isEmpty else { return nil }
+            return .tableState(data)
         default: return nil
         }
     }
@@ -54,6 +66,11 @@ public enum PageMessage: Equatable, Sendable {
         guard let handled = boolean(object["handled"]) else { return nil }
         guard let id = object["id"] else { return .backResult(handled: handled, id: nil) }
         return sequence(id).map { .backResult(handled: handled, id: $0) }
+    }
+
+    /// A book's id in the table client: lower-case words joined by hyphens, as its packs name it.
+    public static func bookID(_ text: String) -> String? {
+        text.range(of: "^[a-z0-9][a-z0-9-]{0,63}$", options: .regularExpression) != nil ? text : nil
     }
 
     /// A whole number of 0 or more, as the shell numbers its Back presses.
@@ -110,6 +127,8 @@ public enum ShellMessage: Equatable, Sendable {
     case tv(TvState)
     case forget
     case sound(on: Bool, volume: Int)
+    /// A table client's message from the other window (the DM's book or its TV), passed on unread.
+    case table(String)
 
     /// The JSON text the page's shim parses.
     public var json: String {
@@ -123,6 +142,7 @@ public enum ShellMessage: Equatable, Sendable {
         case .tv(.pairing(let code)): object = ["type": "tv", "state": "pairing", "code": code]
         case .forget: object = ["type": "forget"]
         case .sound(let on, let volume): object = ["type": "sound", "on": on, "volume": volume]
+        case .table(let data): object = ["type": "table", "data": data]
         }
         let data = (try? JSONSerialization.data(withJSONObject: object, options: [.sortedKeys])) ?? Data()
         return String(decoding: data, as: UTF8.self)

@@ -3,14 +3,9 @@
   "//": "Production build of every workspace project. Test files are excluded by each project's tsconfig.build.json.",
   "files": [],
   "references": [
-    { "path": "packages/contracts/tsconfig.build.json" },
-    { "path": "packages/domain/tsconfig.build.json" },
-    { "path": "packages/rules/tsconfig.build.json" },
-    { "path": "packages/combat/tsconfig.build.json" },
-    { "path": "packages/context/tsconfig.build.json" },
-    { "path": "packages/ai/tsconfig.build.json" },
-    { "path": "packages/ui/tsconfig.build.json" },
-    { "path": "apps/server/tsconfig.build.json" },
-    { "path": "apps/web/tsconfig.build.json" }
+    { "path": "packages/dice/tsconfig.build.json" },
+    { "path": "packages/sound/tsconfig.build.json" },
+    { "path": "apps/table/tsconfig.build.json" },
+    { "path": "apps/relay/tsconfig.build.json" }
   ]
 }

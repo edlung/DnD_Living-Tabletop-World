@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "mira-bowl": {
+      "gender": "f",
+      "build": "cleric-guardian"
+    },
+    "lev-measure": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "taren-rope": {
+      "gender": "m",
+      "build": "fighter-defender"
+    },
+    "hava-shade": {
+      "gender": "f",
+      "build": "wizard-scholar"
+    },
+    "demar-cart": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "seya-thread": {
+      "gender": "f",
+      "build": "paladin-guardian"
+    },
+    "var-snow": {
+      "gender": "m",
+      "build": "ranger-archer"
+    }
+  }
+}

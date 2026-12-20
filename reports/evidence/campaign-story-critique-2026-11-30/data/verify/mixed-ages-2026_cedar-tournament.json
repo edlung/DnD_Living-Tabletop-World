@@ -1,0 +1,97 @@
+{
+  "id": "mixed-ages-2026/cedar-tournament",
+  "checked": 13,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Заголовок sessions-3.json#[0].title и table-routes chapters[4].result обещают, что Камень меняет форму, но в предварительной встрече (sessions-3.json#[0].scenes[1].play: «не передумаем, даже если вы нас удивите») и в раздатке handouts.json#[6].text у Камня та же схема надёжно/смело/смело; программы Ленты и Чаши тоже не меняются (world.json#.truth[3]). Ни одной новости, меняющей расчёт, в тексте не найдено."
+    },
+    {
+      "finding": "F02",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть в sessions-4.json#[1].scenes[0].play. Оговорок «бонуса нет» около десяти (sessions-1.json#[1].consequences[1].then, sessions-2.json#[0].scenes[0].choices[2], clues.json#[7] и др.); финал считается той же шкалой 1 или 2/0 (sessions-4.json#[1].scenes[0].check), выученные стили на исход не влияют."
+    },
+    {
+      "finding": "F03",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.truth[2] разрешает обычную Помощь, соперники бросают +3 без преимущества (truth[3], handouts.json#[6]). Расчёт верен: при +5 смело 65% (1,3 очка), с преимуществом ~88%; «всё надёжно» (3 очка) берёт кубок единолично только если все три соперника провалят оба риска: 0,45²³ ≈ 0,8%. Даже при +3 смелый вариант не хуже надёжного, так что надёжный выбор доминирован."
+    },
+    {
+      "finding": "F04",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "clues.json#[0].statement и handouts.json#[6] подтверждают: предварительные очки дают только очередь выбора места, финал с нуля, порядок рисунков НИП фиксирован (sessions-4.json#[0].dmNote). Но «польза позднего выхода невелика» преувеличено: поздний выход в каждом из трёх кругов позволяет видеть все результаты до своей ставки (sessions-4.json#[0].consequences[1]), что при шкале 1 против 2/0 — заметное тактическое преимущество. Низкая ставка трёх вечеров при этом реальна."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Поиск по именам всех семи героев: вне cast.json они встречаются только в README-составе, world.json#.scaling[0] и прожекторах (sessions-*.spotlight); ни один НИП не узнаёт ленты Миры, значок чаши Орена или прошлое Рю. Оба прожектора Рю (sessions-2.json#[0].spotlight[3], sessions-4.json#[0].spotlight[0]) — про уступку роли."
+    },
+    {
+      "finding": "F06",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Тайна Ивы (cast.json#.npcs[0].secret, knows[2]) раскрывается только «если спросить» (npcs[0].reveal); в сценах есть лишь намёк в sessions-1.json#[1].scenes[2].play («спросите, сколько финалов он проиграл»). Ива участвует в шести вечерах. Усталость Даро от шуток есть только в cast.json#.npcs[3].secret и pocket.json#.rumours[2].note, а в сценах он подмигивает и шутит («Упадём — так красиво», sessions-4.json#[1].scenes[1].play)."
+    },
+    {
+      "finding": "F07",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Все приведённые места на месте: «вымышленные случаи» Руэ (sessions-1.json#[0].scenes[1].play), упражнение «сосед повторит» у Ами (sessions-3.json#[1].scenes[0].play), обсуждение «самого неприятного финала» (sessions-4.json#[0].scenes[2].play), просьба Ивы найти неуслышанную просьбу (sessions-3.json#[0].scenes[2].play), просьбы игроков в ending вечера 1. Сцены вокруг них содержат детали мира, но сами упражнения не имеют ставки НИП или последствий — оценка разумна."
+    },
+    {
+      "finding": "F08",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата есть (sessions-4.json#[0].scenes[0].check), встречи соперников действительно собраны разом в вечере 7, и событий, меняющих ситуацию, там нет. Но play прямо велит провести их «коротким общим монтажом», а 35 минут сцены включают и выбор очереди — «полчаса смотрят на чужие кости» преувеличено; отсутствие перелома уже покрыто F01."
+    },
+    {
+      "finding": "F09",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Ами сама заявляет амбицию в readAloud вечера 6 (sessions-3.json#[1].readAloud) и при вопросе в вечере 4 (sessions-2.json#[1].scenes[1].play: «Первого места»), что снимает слух pocket.json#.rumours[3]; Нэо и Сэн проговаривают свои мотивы сами. Все 15 знаний clues.json — правила и стили, а не находки; единственная маленькая находка — Уна на старом листе («это я», sessions-1.json#[1].scenes[2].play)."
+    },
+    {
+      "finding": "F10",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Повтор «хочу выиграть — и дружить» реален: Даро (sessions-2.json#[0].readAloud), Ами в вечерах 4, 6 (дважды) и 7, Сэн «Можно любить чужой стиль и выбирать свой»; оговорки «Это не X, а Y» найдены у Руэ, Сэна (дважды) и Ами. Но «реплики взаимозаменяемы» преувеличено: у капитанов есть свои образы (Сэн «быстрый ответ — чужой ответ», Даро «Упадём — так красиво», Ами и пустой круг Чаши); правка локальная."
+    },
+    {
+      "finding": "F11",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Указания ведущему действительно стоят в ending вечера 1 и вечера 8 (sessions-1.json#[0].ending, sessions-4.json#[1].ending, с оговоркой «или»), и по одной канцелярской фразе есть в sessions-3.json#[1].ending, sessions-4.json#[0].ending, sessions-2.json#[1].ending. Но остальные завершения в основном написаны образами (луна над кедром, гаснущие следы поклонов, карточка Сэна, приглашение Ами), так что «пересказывают итог канцеляритом» преувеличено; правка локальная."
+    },
+    {
+      "finding": "F12",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть (sessions-2.json#[1].scenes[0].play); концовки world.json#.endings не содержат условных строк о выборах, и большинство consequences — «вернитесь в эпилоге». Но «единственный след — вопрос в эпилоге» неверно в деталях: заимствование даёт подпись автора в программе (sessions-2.json#[1].consequences[1]), Сэн в вечере 5 спрашивает о сигнале (sessions-1.json#[1].consequences[0]), Даро после победы спрашивает о переходе (sessions-2.json#[0].consequences[0]). Следы есть, но они разговорные, а не видимые в мире."
+    },
+    {
+      "finding": "F13",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "table-routes.json#.refusal.ending («Четыре приглашённые школы всё равно играют финал») противоречит world.json#.endings[3].outcome («без героев»); «судьями у чаш» больше нигде нет. decision «Перед последним кругом сверяем пустую таблицу» не согласуется с финалом; defeat «наши очки у их чаши» в главе 2, где зачёта нет; chapters[5]–[7] (кубок друга, сокращение подготовки, «исполненные элементы») не находят опоры в вечерах 6–8 и в sessions-4.json#[0].consequences[0]."
+    }
+  ]
+}

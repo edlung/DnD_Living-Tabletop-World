@@ -60,12 +60,9 @@ backgrounds,species,feats}.json`, held to the SRD by tests (a features table's p
   `EquipItem` from the unarmored Armor Class (Unarmored Defense's for a Barbarian or a Monk), and
   its player — all or nothing. The species' gains come from its traits' words (size, Speed,
   Darkvision, resistances, a lineage's cantrips and spells).
-- The player casts 4d6 six times while building the character (owner amendment, 2026-11-27).
-  For each press the World Engine records the four faces in the roller's private set. One die
-  showing the minimum is dropped. The player assigns each throw once, and preview and creation
-  use the recorded totals plus background increases. A successful creation closes the set.
-  Earlier ranked choices and their recorded commands retain their original resolution: the
-  creation command rolls six groups and gives the highest score to the ability ranked first.
+- The World Engine rolls the scores of the "rolled" method from the command's own dice (4d6, the
+  lowest dropped, six times), the highest to the ability the player ranked first: no roll waits
+  between two commands. A preview uses average dice and draws none.
 - The DM makes a character on the Players sheet, for the player of a character or nobody's yet
   (an invitation then seats a player); a seated player makes one of their own from the character
   dialog. A player's actor never leaves the server. Each problem the builder finds is a sentence

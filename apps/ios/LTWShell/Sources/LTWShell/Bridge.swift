@@ -4,7 +4,7 @@ import WebKit
 
 /// The bridge's native side in one web view (docs/adr/0070-native-apps.md §2): the shim installed at
 /// document start in the main frame, and the `ltw` message handler that hears only the main frame of
-/// the chosen origin and hands on what parses.
+/// the bundled table client (`ltw://table`) and hands on what parses.
 @MainActor
 final class Bridge: NSObject, WKScriptMessageHandler {
     private let onMessage: (PageMessage) -> Void
@@ -38,11 +38,9 @@ final class Bridge: NSObject, WKScriptMessageHandler {
         onMessage(parsed)
     }
 
-    /// A frame's security origin as the shell writes origins, or nil when it is none a game has.
-    static func origin(of source: WKSecurityOrigin) -> String? {
-        Origins.normalize(
-            "\(source.protocol)://\(source.host)" + (source.port == 0 ? "" : ":\(source.port)"),
-            debug: Shell.debug)
+    /// A frame's security origin as the shell writes origins (`ltw://table`).
+    static func origin(of source: WKSecurityOrigin) -> String {
+        ("\(source.protocol)://\(source.host)" + (source.port == 0 ? "" : ":\(source.port)")).lowercased()
     }
 
     /// One message to the page, as an argument — never text spliced into script.

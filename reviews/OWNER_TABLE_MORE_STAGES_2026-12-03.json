@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-03",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-03 and his answers to two questions the session asked there; this record is written by that session.",
+  "context": "Stages 1660 (the evening's diary, PR 191) and 1670 (the check of a device, PR 192) were done. The session asked whether to merge and deploy them. Of the nine stages it had proposed (`reviews/OWNER_TABLE_DIARY_CHECK_2026-12-03.json`), items 3–9 were open.",
+  "words": [
+    "продолжить этапы, потом сливаем и выкладываем",
+    "Этапы: «3–7 (Recommended)»",
+    "Приключение: «Новая короткая книга»"
+  ],
+  "decision": "Items 3–7 are authorized before the merge and the deployment: offline Stage 1680, a class chosen at the table (item 4); Stage 1690, the spellcasters' comforts (item 6); Stage 1700, journeys for the Bard, the Druid, the Sorcerer and the Warlock (item 7); Stage 1710, the table kept by a code on the relay (item 3); Stage 1720, a one-evening adventure as a new short book — its own story for two or three hours, three to five heroes of level 3, pictures from the OpenAI image model as the other books have (item 5). The session's order. Items 8 (play without the internet through the DM's app) and 9 (a lock on the DM's book) are not authorized. Then PRs 191–192 and these stages are merged and deployed — his words say so; the session still confirms before the merge."
+}

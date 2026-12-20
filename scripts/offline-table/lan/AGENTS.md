@@ -1,3 +1,0 @@
-# Portable LAN mode
-
-This is the optional local transport of the Lighthouse demo. The DM explicitly launches it. The private book listener binds only to loopback. Keep the guest listener on one selected private interface, serve only the allowed public files and current projected artwork, validate roles and invalidate old invitations. No persistence of table data, external services or world commands. The Node modules here are packaged by ../edition.mjs alongside the edition. Use ../verify-lan.mjs on loopback with separate contexts and both browser engines. Preserve the file-only regression suite.

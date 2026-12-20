@@ -66,7 +66,7 @@ const throwDice = (page) => page.getByRole('button', { name: 'Бросить', e
 const masterFile = process.argv.indexOf('--book-file');
 const entry =
   masterFile < 0
-    ? new URL('../../apps/web/build/index.html', import.meta.url)
+    ? new URL('../../editions/lighthouse/index.html', import.meta.url)
     : pathToFileURL(process.argv[masterFile + 1]);
 const separate = process.argv.indexOf('--player-file');
 const playerEntry =

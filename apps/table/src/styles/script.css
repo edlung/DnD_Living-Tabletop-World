@@ -1,0 +1,282 @@
+/* A scene as a script (ADR 0110): numbered steps down the left page, in the order they are played. */
+.script {
+  counter-reset: step;
+  margin: 0.6em 0 0;
+  padding: 0;
+  list-style: none;
+}
+.step {
+  counter-increment: step;
+  position: relative;
+  margin: 0;
+  padding: 0.7em 0 0.8em 2.9em;
+  border-top: 1px solid var(--rule);
+}
+.step:first-child {
+  border-top: 0;
+}
+/* The step's number is its played mark (owner 2026-12-06): a press folds a played step. */
+.step-n {
+  position: absolute;
+  top: 0.55em;
+  left: -0.2em;
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  padding: 0;
+  border: 2px solid var(--accent-ink);
+  border-radius: 50%;
+  background: var(--accent-ink);
+  color: var(--paper-c);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+.step-n .icon {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+.step-n:hover {
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.step.is-done .step-n {
+  background: transparent;
+  color: var(--accent-ink);
+}
+.step.is-done .step-body {
+  display: none;
+}
+.step.is-done .step-head > :not(.found-toggle) {
+  opacity: 0.55;
+}
+.step.is-done {
+  padding-bottom: 0.5em;
+}
+/* The step the table is on, once it has played any. */
+.step.is-now {
+  margin: 0 -0.6em;
+  padding-right: 0.6em;
+  padding-left: 3.2em;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  box-shadow: inset 3px 0 0 var(--accent-ink);
+}
+.step.is-now .step-n {
+  left: 0.4em;
+}
+.step.is-now + .step {
+  border-top-color: transparent;
+}
+/* Played only when the table goes there. */
+.step.is-optional > .step-body {
+  padding-left: 0.7em;
+  border-left: 2px dashed color-mix(in srgb, var(--ink) 30%, transparent);
+}
+.step-if {
+  padding: 0 0.5em;
+  border: 1px dashed color-mix(in srgb, var(--ink) 40%, transparent);
+  border-radius: 999px;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+/* What the person's card says, for a question the script did not foresee. */
+.step .other {
+  margin: 0.6em 0 0.2em;
+}
+.step .other summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+.step .other[open] {
+  padding: 0.2em 0.8em 0.5em;
+  border-radius: 6px;
+  background: rgb(255 255 255 / 18%);
+}
+.step .knows {
+  margin: 0.2em 0 0.4em;
+  padding-left: 1.2em;
+}
+.step-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2em 0.6em;
+  min-height: 1.5rem;
+  font-size: 1.08em;
+}
+.step-kind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+.step-kind .icon {
+  width: 1.15em;
+  height: 1.15em;
+}
+.step .when {
+  margin: 0.2em 0 0.4em;
+  font-style: italic;
+  color: var(--ink-soft);
+}
+.step p {
+  margin: 0.35em 0;
+}
+.step .aloud.is-step {
+  margin: 0.5em 0 0.6em;
+  padding: 10px 14px 4px 16px;
+  font-size: 1.02em;
+}
+.step.is-aloud .aloud.is-step {
+  margin-top: 0.3em;
+  font-size: 1.08em;
+}
+.say {
+  padding-left: 0.8em;
+  border-left: 3px solid color-mix(in srgb, var(--speech) 55%, transparent);
+  color: var(--speech);
+  font-size: 1.05em;
+}
+.hint-label {
+  display: inline-block;
+  margin-right: 0.5em;
+  padding: 0 0.45em;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  text-transform: uppercase;
+  vertical-align: 0.1em;
+}
+.keep .hint-label {
+  background: color-mix(in srgb, var(--danger) 22%, transparent);
+}
+.topics {
+  margin: 0.2em 0 0.3em;
+}
+.topics > div {
+  margin: 0.35em 0 0 0.2em;
+}
+.topics dt {
+  font-weight: 700;
+}
+.topics dt::before {
+  content: '— ';
+  color: var(--accent-ink);
+}
+.topics dd {
+  margin: 0.1em 0 0;
+}
+.topics dd .say {
+  margin: 0;
+}
+.step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 0.4em;
+}
+.step-actions .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+.step .topics-label {
+  margin: 0.6em 0 0;
+}
+.step-actions:empty {
+  display: none;
+}
+.step-next {
+  margin-top: 0.5em;
+}
+
+/* The scene's last step keeps its way on when ticked (playtest 2026-12-09, finding 5): «Дальше»
+   and the words read on the way stay in view. */
+.step.is-end.is-done .step-body {
+  display: block;
+}
+/* The scene's check in its «Бросок» step (finding 9), and a player's roll heard there (finding 11). */
+.step-roll {
+  margin-top: 0.5em;
+}
+.step-dc {
+  margin: 0 0 0.4em;
+  font-family: var(--font-ui);
+  font-size: 0.85em;
+}
+.step-heard {
+  margin: 0.5em 0 0;
+  padding: 0.4em 0.7em;
+  border-left: 3px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  font-family: var(--font-ui);
+  font-size: 0.9em;
+  font-weight: 600;
+}
+.step-heard[hidden] {
+  display: none;
+}
+/* The way back to the story from a spread outside it (finding 6). */
+.back-to-story {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 36px;
+  margin: 0 0 0.6em;
+  padding: 0.3em 0.9em 0.3em 0.6em;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  border-radius: 999px;
+  background: var(--paper-c, #f4ead6);
+  color: inherit;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 10px -6px rgb(0 0 0 / 50%);
+  cursor: pointer;
+}
+.back-to-story:hover {
+  border-color: var(--accent);
+}
+/* The evening's scenes: played, and where the table stopped (finding 6). */
+.scene-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  margin-left: 0.4em;
+  font-family: var(--font-ui);
+  font-size: 0.72em;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--accent-ink, var(--accent));
+}
+.scene-list .is-played button span:first-child {
+  opacity: 0.7;
+}
+.scene-list .is-here button span:first-child {
+  font-weight: 700;
+}

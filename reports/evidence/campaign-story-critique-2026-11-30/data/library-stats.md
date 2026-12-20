@@ -1,0 +1,275 @@
+# Library repetition evidence (mechanical, 55 packs)
+
+## Phrases (3–4 words) in boxed text, dialogue and looks that recur in the most campaigns
+
+- «с тех пор» — 42 campaigns, 94 times
+- «отмечаются места известные группе» — 38 campaigns, 38 times
+- «на карте отмечаются места» — 38 campaigns, 38 times
+- «карте отмечаются места известные» — 38 campaigns, 38 times
+- «смотрит на вас» — 36 campaigns, 54 times
+- «до сих пор» — 35 campaigns, 93 times
+- «ни разу не» — 29 campaigns, 53 times
+- «попросите каждого игрока» — 29 campaigns, 41 times
+- «для тех кто» — 28 campaigns, 44 times
+- «тех пор как» — 26 campaigns, 35 times
+- «кладёт ладонь на» — 23 campaigns, 38 times
+- «при трёх игроках» — 23 campaigns, 33 times
+- «кладёт на стол» — 23 campaigns, 30 times
+- «и только потом» — 23 campaigns, 30 times
+- «спросите каждого игрока» — 22 campaigns, 33 times
+- «долго смотрит на» — 22 campaigns, 30 times
+- «не поднимая головы» — 21 campaigns, 24 times
+- «на краю стола» — 20 campaigns, 35 times
+- «оборачивается к вам» — 20 campaigns, 24 times
+- «чтобы никто не» — 19 campaigns, 31 times
+- «по старому обычаю» — 19 campaigns, 29 times
+- «друг на друга» — 19 campaigns, 26 times
+- «у самого края» — 19 campaigns, 20 times
+- «не поднимая глаз» — 18 campaigns, 39 times
+- «а между ними» — 17 campaigns, 26 times
+- «никто не обязан» — 17 campaigns, 25 times
+- «и между ними» — 17 campaigns, 25 times
+- «и ни разу» — 17 campaigns, 22 times
+- «рядом с ней» — 17 campaigns, 19 times
+- «не повышая голоса» — 17 campaigns, 19 times
+- «отступает на шаг» — 17 campaigns, 17 times
+- «положите на стол» — 16 campaigns, 23 times
+- «одной и той» — 16 campaigns, 21 times
+- «в последний раз» — 16 campaigns, 21 times
+- «каждого игрока назвать» — 16 campaigns, 20 times
+- «и поднимает глаза» — 16 campaigns, 18 times
+- «карандаш за ухом» — 16 campaigns, 17 times
+- «по обе стороны» — 15 campaigns, 23 times
+- «на стене висит» — 15 campaigns, 23 times
+- «друг к другу» — 15 campaigns, 22 times
+- «на столе лежат» — 15 campaigns, 20 times
+- «поднимает голову и» — 15 campaigns, 19 times
+- «поворачивается к вам» — 15 campaigns, 19 times
+- «кто из героев» — 15 campaigns, 18 times
+- «тихо что слышно» — 15 campaigns, 17 times
+- «с обеих сторон» — 14 campaigns, 19 times
+- «больше ничего не» — 14 campaigns, 18 times
+- «дайте каждому игроку» — 14 campaigns, 17 times
+- «говорит об этом» — 14 campaigns, 17 times
+- «поднимает на вас» — 14 campaigns, 16 times
+- «поднимает глаза на» — 14 campaigns, 16 times
+- «попросите каждого назвать» — 14 campaigns, 15 times
+- «на вас поверх» — 14 campaigns, 15 times
+- «сверху без подписей» — 14 campaigns, 14 times
+- «размером с ладонь» — 13 campaigns, 19 times
+- «рядом с ним» — 13 campaigns, 18 times
+- «переводит взгляд с» — 13 campaigns, 18 times
+- «на лицевой стороне» — 13 campaigns, 18 times
+- «лежит на столе» — 13 campaigns, 18 times
+- «время от времени» — 13 campaigns, 18 times
+- «в разные стороны» — 13 campaigns, 18 times
+- «слово в слово» — 13 campaigns, 17 times
+- «на плоском камне» — 13 campaigns, 17 times
+- «на край стола» — 13 campaigns, 17 times
+- «для того кто» — 13 campaigns, 16 times
+- «на вас глаза» — 13 campaigns, 14 times
+- «становится так тихо» — 13 campaigns, 13 times
+- «верните всех к» — 12 campaigns, 31 times
+- «с одной стороны» — 12 campaigns, 18 times
+- «и долго смотрит» — 12 campaigns, 18 times
+- «на самом деле» — 12 campaigns, 16 times
+- «тех кто не» — 12 campaigns, 15 times
+- «у стены стоит» — 12 campaigns, 14 times
+- «тишине слышно как» — 12 campaigns, 14 times
+- «садится на край» — 12 campaigns, 14 times
+- «ноги на ногу» — 12 campaigns, 14 times
+- «в двух шагах» — 12 campaigns, 14 times
+- «чистый лист и» — 12 campaigns, 13 times
+- «стоит у края» — 12 campaigns, 13 times
+- «при большом составе» — 11 campaigns, 29 times
+- «друг от друга» — 11 campaigns, 17 times
+- «ставит на стол» — 11 campaigns, 16 times
+- «прижимает к груди» — 11 campaigns, 15 times
+- «и мокрой шерстью» — 11 campaigns, 15 times
+- «достаёт из кармана» — 11 campaigns, 15 times
+- «кто не хочет» — 11 campaigns, 14 times
+- «и ни одного» — 11 campaigns, 14 times
+- «пусть каждый игрок» — 11 campaigns, 13 times
+- «пустое место для» — 11 campaigns, 13 times
+- «за много лет» — 11 campaigns, 13 times
+- «где-то в глубине» — 11 campaigns, 13 times
+- «слышно только как» — 11 campaigns, 12 times
+- «в конце каждый» — 11 campaigns, 12 times
+- «ни у кого» — 11 campaigns, 11 times
+- «на чистой странице» — 11 campaigns, 11 times
+- «которую никто не» — 11 campaigns, 11 times
+- «вытирает ладони о» — 11 campaigns, 11 times
+- «в углу стоит» — 11 campaigns, 11 times
+- «в одну сторону» — 10 campaigns, 25 times
+- «на большом столе» — 10 campaigns, 22 times
+- «оставлено место для» — 10 campaigns, 16 times
+- «чуть в стороне» — 10 campaigns, 13 times
+- «сидит на краю» — 10 campaigns, 13 times
+- «рук в руки» — 10 campaigns, 13 times
+- «на всякий случай» — 10 campaigns, 13 times
+- «в клеёнчатой обложке» — 10 campaigns, 13 times
+- «плечом к плечу» — 10 campaigns, 12 times
+- «оставлено пустое место» — 10 campaigns, 12 times
+- «каждый игрок выбирает» — 10 campaigns, 12 times
+- «друг о друга» — 10 campaigns, 12 times
+- «никто ничего не» — 10 campaigns, 11 times
+- «на столе рядом» — 10 campaigns, 11 times
+- «мокрой шерстью и» — 10 campaigns, 11 times
+- «к общему столу» — 10 campaigns, 11 times
+- «и того кто» — 10 campaigns, 11 times
+- «и кладёт рядом» — 10 campaigns, 11 times
+- «одну за другой» — 10 campaigns, 10 times
+- «в конце раунда» — 9 campaigns, 19 times
+- «с двух сторон» — 9 campaigns, 14 times
+- «и тех кто» — 9 campaigns, 14 times
+- «потом никто не» — 9 campaigns, 12 times
+- «очки на шнурке» — 9 campaigns, 12 times
+- «одну и ту» — 9 campaigns, 12 times
+- «на длинном столе» — 9 campaigns, 12 times
+- «и говорит негромко» — 9 campaigns, 12 times
+- «делают вид что» — 9 campaigns, 12 times
+- «стоит у двери» — 9 campaigns, 11 times
+- «со всех сторон» — 9 campaigns, 11 times
+- «с другой стороны» — 9 campaigns, 11 times
+- «потом на вас» — 9 campaigns, 11 times
+- «одну вещь которую» — 9 campaigns, 11 times
+- «на гвозде висит» — 9 campaigns, 11 times
+- «и ждёт кто» — 9 campaigns, 11 times
+- «говорит она только» — 9 campaigns, 11 times
+- «стоит у стола» — 9 campaigns, 10 times
+- «пододвигает к вам» — 9 campaigns, 10 times
+- «оглядывается на вас» — 9 campaigns, 10 times
+- «начнём с того» — 9 campaigns, 10 times
+- «на прямой вопрос» — 9 campaigns, 10 times
+- «молодая женщина в» — 9 campaigns, 10 times
+- «лист плотной бумаги» — 9 campaigns, 10 times
+- «камень под ногами» — 9 campaigns, 10 times
+- «каждого игрока какое» — 9 campaigns, 10 times
+- «и только тогда» — 9 campaigns, 10 times
+- «и складывает руки» — 9 campaigns, 10 times
+- «и предложите каждому» — 9 campaigns, 10 times
+- «и машет вам» — 9 campaigns, 10 times
+- «у нас всегда» — 9 campaigns, 9 times
+- «самостоятельный путь к» — 9 campaigns, 9 times
+- «никто не получает» — 9 campaigns, 9 times
+- «не означает согласия» — 9 campaigns, 9 times
+- «на столе лежит» — 9 campaigns, 9 times
+- «кто из вас» — 9 campaigns, 9 times
+- «каждый герой получает» — 9 campaigns, 9 times
+- «и протягивает вам» — 9 campaigns, 9 times
+- «и кладёт ладонь» — 9 campaigns, 9 times
+- «при большой группе» — 8 campaigns, 17 times
+- «в конце сцены» — 8 campaigns, 16 times
+- «на общем столе» — 8 campaigns, 15 times
+- «в соломенной шляпе» — 8 campaigns, 14 times
+- «у дальней стены» — 8 campaigns, 12 times
+- «тянет холодом и» — 8 campaigns, 12 times
+- «при большем составе» — 8 campaigns, 12 times
+- «отсюда видна вся» — 8 campaigns, 12 times
+- «проводит пальцем по» — 8 campaigns, 11 times
+- «ни о чём» — 8 campaigns, 11 times
+- «дополнительные участники проверяют» — 8 campaigns, 11 times
+- «делает вид что» — 8 campaigns, 11 times
+- «чтобы потом никто» — 8 campaigns, 10 times
+- «раскладывает на столе» — 8 campaigns, 10 times
+- «после того как» — 8 campaigns, 10 times
+- «попросите каждого героя» — 8 campaigns, 10 times
+- «пахнет мокрой шерстью» — 8 campaigns, 10 times
+- «пахнет воском и» — 8 campaigns, 10 times
+- «над входом висит» — 8 campaigns, 10 times
+- «на краю скамьи» — 8 campaigns, 10 times
+- «на внутренней стороне» — 8 campaigns, 10 times
+- «кто идёт к» — 8 campaigns, 10 times
+- «двух шагах от» — 8 campaigns, 10 times
+- «ведёт пальцем по» — 8 campaigns, 10 times
+- «в следующий раз» — 8 campaigns, 10 times
+- «в воздухе запах» — 8 campaigns, 10 times
+- «у вас есть» — 8 campaigns, 9 times
+- «стоит у самой» — 8 campaigns, 9 times
+- «становится слышно как» — 8 campaigns, 9 times
+- «спросите стол что» — 8 campaigns, 9 times
+- «соберите всех у» — 8 campaigns, 9 times
+- «смотрит на неё» — 8 campaigns, 9 times
+- «отсюда и название» — 8 campaigns, 9 times
+- «на своём месте» — 8 campaigns, 9 times
+- «кто стоит у» — 8 campaigns, 9 times
+- «здесь говорят что» — 8 campaigns, 9 times
+- «глаза на вас» — 8 campaigns, 9 times
+- «вытирает руки о» — 8 campaigns, 9 times
+- «висит доска с» — 8 campaigns, 9 times
+- «в тишине слышно» — 8 campaigns, 9 times
+- «в обоих случаях» — 8 campaigns, 9 times
+- «я двадцать лет» — 8 campaigns, 8 times
+- «стучит пальцем по» — 8 campaigns, 8 times
+- «стоит на краю» — 8 campaigns, 8 times
+- «складывает руки на» — 8 campaigns, 8 times
+- «рядом с каждой» — 8 campaigns, 8 times
+- «разложите на столе» — 8 campaigns, 8 times
+- «перед тем как» — 8 campaigns, 8 times
+- «никто не говорит» — 8 campaigns, 8 times
+- «ни один вариант» — 8 campaigns, 8 times
+- «на столе остаются» — 8 campaigns, 8 times
+- «лежит на краю» — 8 campaigns, 8 times
+- «каждый герой выбирает» — 8 campaigns, 8 times
+- «и смотрит вниз» — 8 campaigns, 8 times
+
+## First names used in three or more campaigns (heroes, NPCs, passers-by)
+
+- Вера: 11 — fantasy-2026_unwritten-god, mixed-ages-2026_copper-canyon, mixed-ages-2026_museum-midnight, mixed-ages-2026_rain-bureau, mixed-ages-2026_silent-frequency, noir-2026_false-verdict, noir-2026_last-round, noir-2026_quiet-exchange, noir-2026_seventh-negative, noir-2026_strike-fund, noir-2026_white-ash
+- Мира: 10 — dark-fantasy-2026_thorn-abbey, dark-fantasy-2026_winter-orchard, fantasy-2026_dragon-retirement, fantasy-2026_storm-kitchen, fantasy-2026_unwritten-god, mixed-ages-2026_cedar-tournament, mixed-ages-2026_dream-orchestra, mixed-ages-2026_museum-midnight, mixed-ages-2026_red-dune-post, noir-2026_counterfeit-spring
+- Сава: 8 — dark-fantasy-2026_ash-tithe, dark-fantasy-2026_moth-court, dark-fantasy-2026_thorn-abbey, fantasy-2026_basalt-bloom, fantasy-2026_dragon-retirement, fantasy-2026_three-magicless-days, mixed-ages-2026_museum-midnight, noir-2026_last-round
+- Рада: 8 — dark-fantasy-2026_black-sun-forge, dark-fantasy-2026_last-ferryman, dark-fantasy-2026_thorn-abbey, fantasy-2026_three-magicless-days, mixed-ages-2026_museum-midnight, mixed-ages-2026_rain-bureau, mixed-ages-2026_red-dune-post, noir-2026_strike-fund
+- Нина: 8 — mixed-ages-2026_copper-canyon, mixed-ages-2026_silent-frequency, noir-2026_counterfeit-spring, noir-2026_false-verdict, noir-2026_last-round, noir-2026_quiet-exchange, noir-2026_room-608, noir-2026_strike-fund
+- Борис: 7 — acorn-express, collection-2026_clockwork-carnival, mixed-ages-2026_copper-canyon, mixed-ages-2026_museum-midnight, mixed-ages-2026_red-dune-post, noir-2026_counterfeit-spring, noir-2026_strike-fund
+- Ася: 7 — collection-2026_salt-meridian, fantasy-2026_storm-kitchen, lighthouse, mixed-ages-2026_dream-orchestra, mixed-ages-2026_red-dune-post, mixed-ages-2026_silent-frequency, noir-2026_false-verdict
+- Павел: 7 — collection-2026_velvet-ledger, noir-2026_counterfeit-spring, noir-2026_last-round, noir-2026_quiet-exchange, noir-2026_room-608, noir-2026_seventh-negative, noir-2026_white-ash
+- Лев: 7 — dark-fantasy-2026_winter-orchard, mixed-ages-2026_copper-canyon, mixed-ages-2026_museum-midnight, mixed-ages-2026_rain-bureau, noir-2026_last-round, noir-2026_quiet-exchange, noir-2026_seventh-negative
+- Тамара: 7 — mixed-ages-2026_copper-canyon, noir-2026_counterfeit-spring, noir-2026_false-verdict, noir-2026_last-round, noir-2026_quiet-exchange, noir-2026_strike-fund, noir-2026_white-ash
+- Ника: 6 — acorn-express, dark-fantasy-2026_thorn-abbey, mixed-ages-2026_lantern-court, mixed-ages-2026_museum-midnight, mixed-ages-2026_red-dune-post, noir-2026_seventh-negative
+- Тим: 6 — collection-2026_clockwork-carnival, fantasy-2026_storm-kitchen, fantasy-2026_unwritten-god, mixed-ages-2026_red-dune-post, mixed-ages-2026_root-city, mixed-ages-2026_silent-frequency
+- Антон: 6 — collection-2026_hollow-choir, noir-2026_counterfeit-spring, noir-2026_false-verdict, noir-2026_room-608, noir-2026_seventh-negative, noir-2026_white-ash
+- Зоя: 6 — dark-fantasy-2026_bellwether-hollow, fantasy-2026_dragon-retirement, mixed-ages-2026_copper-canyon, noir-2026_false-verdict, noir-2026_rain-check, noir-2026_white-ash
+- Григорий: 6 — mixed-ages-2026_rain-bureau, noir-2026_counterfeit-spring, noir-2026_rain-check, noir-2026_room-608, noir-2026_seventh-negative, noir-2026_white-ash
+- Дина: 6 — mixed-ages-2026_root-city, noir-2026_absent-voters, noir-2026_false-verdict, noir-2026_last-round, noir-2026_room-608, noir-2026_seventh-negative
+- Лидия: 6 — noir-2026_counterfeit-spring, noir-2026_false-verdict, noir-2026_quiet-exchange, noir-2026_seventh-negative, noir-2026_strike-fund, noir-2026_white-ash
+- Глеб: 5 — collection-2026_clockwork-carnival, mixed-ages-2026_museum-midnight, noir-2026_false-verdict, noir-2026_last-round, noir-2026_strike-fund
+- Марта: 5 — collection-2026_clockwork-carnival, dark-fantasy-2026_ash-tithe, fantasy-2026_three-magicless-days, noir-2026_quiet-exchange, noir-2026_white-ash
+- Софья: 5 — collection-2026_velvet-ledger, noir-2026_counterfeit-spring, noir-2026_false-verdict, noir-2026_room-608, noir-2026_seventh-negative
+- Тимур: 5 — dark-fantasy-2026_lantern-mere, mixed-ages-2026_silent-frequency, noir-2026_room-608, noir-2026_seventh-negative, noir-2026_white-ash
+- Мила: 5 — fantasy-2026_familiar-school, mixed-ages-2026_rain-bureau, noir-2026_false-verdict, noir-2026_room-608, noir-2026_seventh-negative
+- Олег: 5 — mixed-ages-2026_copper-canyon, mixed-ages-2026_rain-bureau, mixed-ages-2026_silent-frequency, noir-2026_seventh-negative, noir-2026_white-ash
+- Яра: 4 — acorn-express, collection-2026_sky-archipelago, fantasy-2026_dragon-retirement, fantasy-2026_small-banner
+- Орен: 4 — acorn-express, collection-2026_glass-republic, mixed-ages-2026_cedar-tournament, mixed-ages-2026_red-dune-post
+- Семён: 4 — collection-2026_ash-testament, noir-2026_counterfeit-spring, noir-2026_quiet-exchange, noir-2026_strike-fund
+- Полина: 4 — collection-2026_clockwork-carnival, mixed-ages-2026_copper-canyon, mixed-ages-2026_rain-bureau, noir-2026_room-608
+- Илья: 4 — collection-2026_hollow-choir, mixed-ages-2026_silent-frequency, noir-2026_quiet-exchange, noir-2026_seventh-negative
+- Денис: 4 — collection-2026_salt-meridian, mixed-ages-2026_copper-canyon, noir-2026_false-verdict, noir-2026_seventh-negative
+- Рута: 4 — collection-2026_sky-archipelago, fantasy-2026_dungeon-sanctuary, fantasy-2026_storm-kitchen, mixed-ages-2026_paper-sea
+- Лада: 4 — dark-fantasy-2026_ash-tithe, dark-fantasy-2026_lantern-mere, fantasy-2026_unwritten-god, noir-2026_last-round
+- Мара: 4 — dark-fantasy-2026_black-sun-forge, dark-fantasy-2026_lantern-mere, dark-fantasy-2026_last-ferryman, fantasy-2026_familiar-school
+- Лея: 4 — dark-fantasy-2026_last-ferryman, mixed-ages-2026_red-dune-post, moon-pearl, noir-2026_absent-voters
+- Яр: 4 — dark-fantasy-2026_marrow-crown, dark-fantasy-2026_thorn-abbey, fantasy-2026_mountain-wedding, fantasy-2026_storm-kitchen
+- Сана: 4 — dark-fantasy-2026_marrow-crown, fantasy-2026_dungeon-sanctuary, fantasy-2026_unwritten-god, mixed-ages-2026_root-city
+- Дара: 4 — dark-fantasy-2026_marrow-crown, dark-fantasy-2026_winter-orchard, fantasy-2026_dungeon-sanctuary, fantasy-2026_impossible-fair
+- Марк: 4 — dark-fantasy-2026_marrow-crown, mixed-ages-2026_copper-canyon, mixed-ages-2026_root-city, mixed-ages-2026_silent-frequency
+- Ива: 4 — dark-fantasy-2026_salt-widows, mixed-ages-2026_cedar-tournament, mixed-ages-2026_copper-canyon, mixed-ages-2026_lantern-court
+- Тая: 4 — fantasy-2026_basalt-bloom, mixed-ages-2026_paper-sea, mixed-ages-2026_rain-bureau, mixed-ages-2026_red-dune-post
+- Яна: 4 — fantasy-2026_familiar-school, noir-2026_counterfeit-spring, noir-2026_rain-check, noir-2026_seventh-negative
+- Роман: 4 — noir-2026_false-verdict, noir-2026_quiet-exchange, noir-2026_rain-check, noir-2026_white-ash
+- Леон: 3 — collection-2026_ash-testament, mixed-ages-2026_red-dune-post, mixed-ages-2026_root-city
+- Ада: 3 — collection-2026_ash-testament, dark-fantasy-2026_bellwether-hollow, mixed-ages-2026_silent-frequency
+- Осип: 3 — collection-2026_ash-testament, mixed-ages-2026_museum-midnight, noir-2026_last-round
+- Арсен: 3 — collection-2026_ash-testament, mixed-ages-2026_copper-canyon, noir-2026_room-608
+- Сев: 3 — collection-2026_sky-archipelago, fantasy-2026_storm-kitchen, mixed-ages-2026_silent-frequency
+- Веста: 3 — collection-2026_sky-archipelago, fantasy-2026_dungeon-sanctuary, fantasy-2026_impossible-fair
+- Ольга: 3 — collection-2026_velvet-ledger, noir-2026_counterfeit-spring, noir-2026_strike-fund
+- Даниил: 3 — collection-2026_velvet-ledger, noir-2026_quiet-exchange, noir-2026_white-ash
+- Юст: 3 — collection-2026_winter-caravan, dark-fantasy-2026_moth-court, fantasy-2026_basalt-bloom
+- Мирта: 3 — dark-fantasy-2026_ash-tithe, dark-fantasy-2026_bellwether-hollow, noir-2026_absent-voters
+- Лисса: 3 — fantasy-2026_dragon-retirement, mixed-ages-2026_paper-sea, noir-2026_absent-voters
+- Руна: 3 — fantasy-2026_impossible-fair, fantasy-2026_mountain-wedding, fantasy-2026_unwritten-god
+- Сева: 3 — fantasy-2026_mountain-wedding, mixed-ages-2026_rain-bureau, mixed-ages-2026_red-dune-post
+- Эмиль: 3 — mixed-ages-2026_rain-bureau, moon-pearl, noir-2026_false-verdict
+- Елена: 3 — noir-2026_counterfeit-spring, noir-2026_seventh-negative, noir-2026_strike-fund
+- Раиса: 3 — noir-2026_counterfeit-spring, noir-2026_last-round, noir-2026_seventh-negative
+- Матвей: 3 — noir-2026_last-round, noir-2026_rain-check, noir-2026_room-608

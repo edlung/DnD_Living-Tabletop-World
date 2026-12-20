@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "iva-leden": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "arsen-lutek": {
+      "gender": "m",
+      "build": "rogue-charmer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "tamara-ven": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nina-otley": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "oleg-iskren": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "zoya-trell": {
+      "gender": "f",
+      "build": "bard-envoy",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "lev-norin": {
+      "gender": "m",
+      "build": "sorcerer-flame",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

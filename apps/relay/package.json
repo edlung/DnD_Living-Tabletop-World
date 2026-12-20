@@ -1,0 +1,10 @@
+{
+  "name": "@ltw/relay",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Players' rolls on the TV (ADR 0077): a stateless relay from a hero card to the DM's book. Node 24, no dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "asya-spoon": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "tim-seam": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "mira-threshold": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nel-steam": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yar-tray": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "ruta-ribbon": {
+      "gender": "f",
+      "build": "monk-open-hand",
+      "weapons": [
+        "unarmed",
+        "quarterstaff"
+      ]
+    },
+    "sev-bench": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "olsa-cup": {
+      "gender": "f",
+      "build": "warlock-hexer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

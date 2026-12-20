@@ -1,0 +1,50 @@
+/* Choosing a hero */
+.picker {
+  padding-bottom: 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.picker > * {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.picker h1 {
+  margin: 18px auto 6px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 2.8rem);
+  color: var(--accent-bright);
+}
+.picker-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+.picker-hero {
+  display: grid;
+  gap: 4px;
+  padding-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: rgb(0 0 0 / 50%);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent);
+  text-decoration: none;
+  text-align: center;
+}
+.picker-hero img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+}
+.picker-name {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--accent-bright);
+}
+.picker-class {
+  font-size: 0.8rem;
+  color: var(--muted-d);
+}

@@ -140,6 +140,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 72965C3BB1A429B35B6BAA23 /* Build configuration list for PBXNativeTarget "LTWDM" */;
 			buildPhases = (
+				ED02DABB35048D2000510904 /* Bundle the table client */,
 				F182B803F98E7ECC27FFA335 /* Sources */,
 				EC9038591C3DBDE1BE537ED4 /* Resources */,
 				6AF804302C779CF9E7910DEF /* Frameworks */,
@@ -160,6 +161,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = C98D3669A47C1C2E1EAAA66C /* Build configuration list for PBXNativeTarget "LTWPlayer" */;
 			buildPhases = (
+				E74F5C158102C125FB1EB250 /* Bundle the table client */,
 				9C83BF32288A786FA6B63424 /* Sources */,
 				29B41CE43FF5DB8977FA7587 /* Resources */,
 				3D0D505D51AD833FE3D683E0 /* Frameworks */,
@@ -239,6 +241,47 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E74F5C158102C125FB1EB250 /* Bundle the table client */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle the table client";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\nsource=\"$SRCROOT/../table/dist\"\nif [ ! -f \"$source/index.html\" ]; then\n  echo \"error: the table client is not built; run pnpm run table:build in the repository first\"\n  exit 1\nfi\ntarget=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/table\"\nmkdir -p \"$target\"\nrsync -a --delete --exclude sw.js \"$source/\" \"$target/\"\n# LTW Player carries only the starter books of a library build (offline Stage 1330): the\n# players' phones open heroes from their codes, the DM's iPad holds the library.\nif [ \"$PRODUCT_NAME\" = \"LTWPlayer\" ] && [ -f \"$target/packs/precache.json\" ]; then\n  /usr/bin/python3 - \"$target/packs\" <<'PY'\nimport json, shutil, sys, pathlib\npacks = pathlib.Path(sys.argv[1])\nkeep = set(json.loads((packs / \"precache.json\").read_text()))\nfor folder in packs.iterdir():\n    if folder.is_dir() and folder.name not in keep:\n        shutil.rmtree(folder)\nindex = [b for b in json.loads((packs / \"index.json\").read_text()) if b[\"id\"] in keep]\n(packs / \"index.json\").write_text(json.dumps(index, ensure_ascii=False))\nPY\nfi\n";
+		};
+		ED02DABB35048D2000510904 /* Bundle the table client */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle the table client";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\nsource=\"$SRCROOT/../table/dist\"\nif [ ! -f \"$source/index.html\" ]; then\n  echo \"error: the table client is not built; run pnpm run table:build in the repository first\"\n  exit 1\nfi\ntarget=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/table\"\nmkdir -p \"$target\"\nrsync -a --delete --exclude sw.js \"$source/\" \"$target/\"\n# LTW Player carries only the starter books of a library build (offline Stage 1330): the\n# players' phones open heroes from their codes, the DM's iPad holds the library.\nif [ \"$PRODUCT_NAME\" = \"LTWPlayer\" ] && [ -f \"$target/packs/precache.json\" ]; then\n  /usr/bin/python3 - \"$target/packs\" <<'PY'\nimport json, shutil, sys, pathlib\npacks = pathlib.Path(sys.argv[1])\nkeep = set(json.loads((packs / \"precache.json\").read_text()))\nfor folder in packs.iterdir():\n    if folder.is_dir() and folder.name not in keep:\n        shutil.rmtree(folder)\nindex = [b for b in json.loads((packs / \"index.json\").read_text()) if b[\"id\"] in keep]\n(packs / \"index.json\").write_text(json.dumps(index, ensure_ascii=False))\nPY\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		9C83BF32288A786FA6B63424 /* Sources */ = {
@@ -339,7 +382,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -461,7 +504,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;

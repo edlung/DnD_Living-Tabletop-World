@@ -1,0 +1,35 @@
+# The table relay on the VPS (ADR 0077; apps/relay/AGENTS.md). The source is mounted read-only and
+# run by Node 24 directly (type stripping, no dependencies). The site's edge proxy routes
+# /relay/* here; nothing else is published.
+name: ltw-relay
+services:
+  relay:
+    image: node:24-alpine
+    restart: unless-stopped
+    init: true
+    user: node
+    working_dir: /app
+    command: ['node', 'src/main.ts']
+    environment:
+      RELAY_ORIGINS: ${RELAY_ORIGINS:?set RELAY_ORIGINS, e.g. https://ltw.vardahei.tech}
+      PORT: '8080'
+      # Tables kept by a code (offline Stage 1710): ciphertext only, in ./tables owned by uid 1000.
+      RELAY_TABLES: /data/tables
+    ports: ['${RELAY_PUBLISH:-127.0.0.1:18482}:8080']
+    volumes:
+      - ./src:/app/src:ro
+      - ./package.json:/app/package.json:ro
+      - ./tables:/data/tables
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    mem_limit: 128m
+    pids_limit: 64
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:8080/relay/healthz']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: local
+      options: { max-size: 10m, max-file: '3' }

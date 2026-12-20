@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "mira": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "yar": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "seva": {
+      "gender": "m",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "lina": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "borin": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "tessa": {
+      "gender": "f",
+      "build": "monk-open-hand",
+      "weapons": [
+        "unarmed",
+        "quarterstaff"
+      ]
+    },
+    "odar": {
+      "gender": "m",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "niva": {
+      "gender": "f",
+      "build": "warlock-hexer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

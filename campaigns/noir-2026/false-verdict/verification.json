@@ -1,14 +1,14 @@
 {
   "modelRequested": "gpt-6-astra",
   "effortRequested": "max",
-  "sourceSha256": "a4e79ce70a74407a16832ba03d38ddf67f970e4bb9a128db84789e9485896302",
+  "sourceSha256": "5269d42517d0376b870e0dc1ebbbbc9b18ceec18b67fd1b55f79a208970be092",
   "sourceHashAlgorithm": "sorted source JSON filename + NUL + exact bytes + NUL",
   "humanPlaytest": "NOT_RUN",
   "validation": "isolated canonical compiler; no database or real activation",
   "variants": [
     {
       "size": 3,
-      "sha256": "776e7ead6bf023bae7ed1ddee168c8d29cfd1e76e4328ca490fd2331aa767e35",
+      "sha256": "3f9f4cff63948c9eb65a12e0d22108918fc06f77d30a309d4567cb2add151b4c",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -21,7 +21,7 @@
     },
     {
       "size": 4,
-      "sha256": "a3e7f0ab12c3bb583b464323a3b8b1e5fa48bdeb5e7623d446b4d45eb945ed16",
+      "sha256": "1ecfebbcfb68b1fd35ed49bd239977b60691b5b46be5c8309c9db7942ed1a853",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -34,7 +34,7 @@
     },
     {
       "size": 5,
-      "sha256": "c4ee6147f8894ed0e6fafad06bd2a43fce393c8922e16c60dd048b1dec274c26",
+      "sha256": "2091566e388349e117b747f9c26a90cb367d4856afcb043f965fc03e5f218ff2",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -47,7 +47,7 @@
     },
     {
       "size": 6,
-      "sha256": "781d6b65bccd5f92b500db88ce001ed07ebc048bb6ebcb580dd5a7d673cd5d7b",
+      "sha256": "5356c1eb843a78f12c58d12b69789a89781f826ec97f8254b3a53b3e00d105b7",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -60,7 +60,7 @@
     },
     {
       "size": 7,
-      "sha256": "e2ea9e8c21d45b0279b53f03db575c2f36cc51afd498d725449e164bfe663006",
+      "sha256": "a09aa0f5615c57ca7f9fd013de13e2b1c55576d2e40bca45ad1ca7b09c128560",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -73,7 +73,7 @@
     },
     {
       "size": 8,
-      "sha256": "a2ea97436b7cea6c61e5dad1bd28654e067e0d30dde4253d84ef2e1587064d44",
+      "sha256": "5a49c3987a378557a9b4eac7c8bb84e8c8f94ea4766e6693eebc9294de85ecf9",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],

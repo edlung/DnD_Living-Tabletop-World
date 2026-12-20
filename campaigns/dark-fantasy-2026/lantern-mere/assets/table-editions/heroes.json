@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "lada-roven": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "yarin-tale": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "meret-il": {
+      "gender": "f",
+      "build": "cleric-guardian"
+    },
+    "oden-sol": {
+      "gender": "m",
+      "build": "wizard-artificer"
+    },
+    "esta-niv": {
+      "gender": "f",
+      "build": "druid-keeper"
+    },
+    "rina-tess": {
+      "gender": "f",
+      "build": "warlock-seeker"
+    },
+    "korvin-lugov": {
+      "gender": "m",
+      "build": "monk-sage"
+    }
+  }
+}

@@ -5,7 +5,8 @@ practice so the DM reads and runs them easily and nothing gets in the players' w
 dialogue and narration are not short — players want good stories, facts and lore to get into the
 world. Texts are written by the session model itself, not through an API. Checked by
 `python3 -B scripts/campaign-text/audit.py`; mechanical terms are fixed by
-`python3 -B scripts/campaign-text/fix_terms.py`.
+`python3 -B scripts/campaign-text/fix_terms.py`. The second round of the same request (a read-aloud
+for every scene, the reading of every evening as the DM, the DM's pocket) is §5–8.
 
 ## 1. Rules language
 
@@ -16,10 +17,21 @@ Rules words follow the app's glossary `packages/rules/src/srd/ru/terms.json` (SR
 | `Мудрость (Внимательность) Сл 12`     | `СЛ 12`, `DC 12`, `Восприятие`    |
 | `Интеллект (Анализ)`                  | `Расследование` as the skill      |
 | `Уход за животными`, `Магия` (Arcana) | `Обращение с животными`, `Аркана` |
-| `КД 13`, `12 хитов`, `1d8 + 2`        | `КБ 13`, `12 HP`, `1к8+2`         |
+| `КД 13`, `12 хитов`, `1к8 + 2`        | `КБ 13`, `12 HP`, `1d8 + 2`       |
 | `спасбросок Ловкости Сл 13`           | `спас-бросок`                     |
 | `НИП` or the person's name            | `NPC`                             |
 | `вечер 2`                             | `в. 2`                            |
+| `мастер` (the DM)                     | `ведущий` as the DM, `ДМ`, `DM`   |
+
+Dice are written as the table writes them on its buttons and in its journal — `1к6 + 3`, `к20`
+(owner request 2026-12-10; the audit's `dice-latin`). A step that sends the DM to a fight names
+the page and the button its card carries: «карточка боя — на странице «Стол», с кнопкой «Начать
+бой»» (`fight-card-page`); `scripts/campaign-text/table_words.py` carries both into every copy.
+
+The DM is «мастер», as on the table's own pages (owner request 2026-12-09). «Ведущий» stays where
+it is someone of the story — a walker leading a mountain, a mule's driver, a host — or a
+participle; `scripts/campaign-text/dm_word.py` lists those places, and the audit refuses the word
+anywhere else (`dm-word`).
 
 A check line names the ability and skill, the difficulty, what success gives, what failure costs,
 and a no-roll path; the book reads it as fields (`scripts/campaign-library/book/check-line.ts`).
@@ -32,39 +44,23 @@ Conditions use the glossary names (`Схвачен`, `Сбит с ног`, `Ис
   person as the DM will say it — раздатка «Мачты Пепельной Межи», улика «Маршевый порядок».
 - Numbers carry units (минуты, клетки, футы, хиты); no private shorthand.
 - Secrets stay in DM fields (`truth`, `secret`, `dmNote`, `unlock`) and never in player text.
-- Put a playable alternative in `source/table-guide.json` under the session where the DM
-  needs it. Give it a distinct title within that chapter. Start with the condition, let
-  someone speak, offer a choice and say what remains unresolved. A witness may repeat
-  only what they heard. For the built-in adventures, use the private page note.
-- Trace an object through the offer, the actual handover and the next scene that
-  needs it. Check the choices and the no-roll wording together. A loan, a loss
-  and a refused exchange can leave three different options. For an optional
-  hero, read the scene once with the smallest party at the table.
-- For a personal story, offer a decision early, revisit its cost with someone who cares
-  and leave the last word to the player. Give each available hero a turn, including
-  optional roles. A missing hero or a private answer cannot block the party's route.
-  Chapter `spotlight` lines should suggest a concrete action or question. The DM can
-  also open these prompts from individual scenes. Keep them off the public screen.
-- Break a long `dmNote` or built-in page `note` into paragraphs by decision, timing or outcome. Give the first
-  instruction where the DM needs it. The audit flags any single line over 300 words.
-  Use a blank line between alternatives and keep the original thresholds and priorities.
 
 ## 3. What the players hear (boxed text)
 
-`opening`, `readAloud`, `ending` (also named `end`), location `description`, clue `appearance`, handout `text`.
+`opening`, `readAloud` (the evening's and each scene's), `ending`, location `description`, clue
+`appearance`, handout `text`.
 
 - Present tense; «вы» only for what the heroes perceive. Never decide what the heroes feel, think,
   say or do. No dice, difficulty, hit points, rounds or squares.
 - Two or three senses, concrete facts: what the place is, who lives there, what happened here
   before, what people say about it. A player who listens learns something true about the world.
 - End on an open situation — someone speaks, something moves, a choice is in front of them.
-- Read only what holds for the route the party took. Put conditions, alternative outcomes,
-  values to calculate and instructions for the DM in `dmNote`. Give a cue for skipping a scene
-  the party bypassed. Replace bracketed prompts in dialogue with words the character can say.
 - Original prose per campaign in its own voice and genre; no secrets the heroes cannot know yet.
-- When a later scene recalls a promise or a witness, check who was there, who heard it and
-  what became of the people and objects involved. Give the DM a playable response for a
-  refusal or an absence. Leave room for the players to supply their own words.
+- No direction to the DM inside a text the table's book frames as read aloud — the `opening` and
+  the evening's and each scene's `readAloud` («Прочтите вслух»): «Попросите…», «Спросите…»,
+  «Запишите…», «игроки» belong to the DM's text of the scene (`play`, `dmNote`). The audit refuses
+  them (`read-aloud-direction`). The book shows the evening's `ending` as the DM's text at its
+  close: its narration is read aloud, its round for the table is for the DM (§6.8 limits it).
 
 Length targets (Russian words), so the story is not cut short and still reads aloud in one breath:
 
@@ -72,6 +68,7 @@ Length targets (Russian words), so the story is not cut short and still reads al
 | ------------------------------------------------------------------------------- | ------- | ------: |
 | campaign `opening`                                                              | 220–360 |     200 |
 | session `readAloud`                                                             | 120–230 |     110 |
+| scene `readAloud` (§5; refused under 50 or over 130)                            | 60–120  |      50 |
 | session `ending`                                                                | 50–120  |      45 |
 | location `description`                                                          | 35–90   |      30 |
 | clue `appearance`                                                               | 20–55   |      18 |
@@ -89,7 +86,9 @@ world. A rules card handout may be shorter than 60 words.
    then `python3 -B scripts/campaign-text/dump.py <series>/<slug>` (or `--part sessions` etc.).
    Every line is an address: `sessions-1.json#[0].scenes[1].play`.
 2. Write a patch file `{address: new text}` and run
-   `python3 -B scripts/campaign-text/apply.py <series>/<slug> <patch.json>`. It refuses rules
+   `python3 -B scripts/campaign-text/spread.py <series>/<slug> <patch.json>` (`--check` first: it
+   validates and writes nothing). It runs `apply.py` on the sources and then carries each new text
+   into every copy of the old one. `apply.py` refuses rules
    shorthand, internal keys and rules words in player text; it warns when a person's name, a
    «title» or a number of the old text is gone, or a text is below the minimum. Fix the text, or
    pass `--force` only when the warning is intended (a rules-card handout, a deliberate rewording).
@@ -98,14 +97,98 @@ world. A rules card handout may be shorter than 60 words.
    local customs, rumours and NPC speech that fit `truth` without revealing it early. New colour
    (a neighbour, a song, an old saying) is welcome; new keys, mechanics or plot facts are not.
 4. Keep `check`, `choices`, `failForward` and `consequences` as they are unless they break §1–2.
-5. Build and render the campaign (its series' `build.ts` and `render.ts` with the slug) — every
-   variant must stay READY — and run `python3 -B scripts/campaign-text/audit.py <slug>`.
+5. Since offline Stage 1270 no builder regenerates a campaign: the table reads the DM book
+   (`fixtures/campaign-library/<id>/book.json`) and the party-size editions, which hold copies of
+   the source texts. `spread.py` changes them in place and refreshes the package and book digests;
+   read its report — a text it names NOT CARRIED stands in some copy in another shape (a check
+   line kept as fields) and is changed there by hand. Then run
+   `python3 -B scripts/campaign-text/audit.py <slug>` and `pnpm exec vitest run scripts/table-packs`.
 
 Reference rewrite: `dark-fantasy-2026/ash-tithe`, evening 1 (`sessions-1.json#[0]`).
 
-For the two built-in books, rebuild with `node --conditions=@ltw/source scripts/adventures/books/build.ts`
-before the audit. Run `python3 -B scripts/campaign-text/test_audit.py` to check the distinction
-between spoken text, character dialogue and private directions.
-
 Kept short or laid out on purpose (a form, a chart, a picture-card caption, a battle setup read as
 rules): listed with the reason in `scripts/campaign-text/exceptions.json`, which the audit honours.
+
+## 5. A read-aloud for every scene
+
+Owner request 2026-11-23, second round: the DM always has something to read when a scene begins.
+Every scene object has `readAloud`, placed before its `play`: what the heroes see, hear and smell
+as the scene opens, who is there, one concrete fact or detail of the place, and an open moment
+at the end (someone turns, speaks, something moves). §3 applies: present tense, «вы» only for
+what the heroes perceive, no decision for them, no rules words, no secret before the story
+reveals it.
+
+- It fits every branch that can lead into the scene. A state that depends on earlier choices (who
+  came along, whether a fight happened, what was paid) is left out or phrased so it holds either
+  way; a scene whose place depends on the party's choice describes the person or the thing, not
+  the room.
+- Scene 1 follows the evening's `readAloud` directly: it continues from there and repeats none of
+  its words (no five-word sequence in common; the tools refuse an echo).
+- No eight-word sequence repeats between scene read-alouds of one campaign, and no two-word
+  opening starts more than three of them.
+- It is the book's first passage of the scene page (quoted, to be read aloud) and the HTML
+  session page's read-aloud box. It never goes into a CampaignPackage: the largest variant is
+  near the server's package limit, and the package's situation already carries the scene's play.
+
+## 6. Reading an evening as the DM who runs it tonight
+
+Read every evening as the DM who runs it tonight for a noisy table, and fix what fails:
+
+1. The first minute of each scene: the DM can read or say something at once.
+2. The three questions players ask there — «кто это?», «что здесь случилось?», «куда это
+   ведёт?» — have answers in the text (the play, an NPC's `knows`, `public` or `voice`, a clue,
+   a place). A missing answer becomes an NPC line or a short note for the DM.
+3. Each scene says what changes if the heroes act and if they do not.
+4. DM prose is warm, clear and imperative: «Отметьте, кто открыл дверь» rather than «Зафиксируйте
+   принятую помощь и отказ, не оценивая их».
+5. Names, times, places, who knows what and the terms of the campaign's own tracks agree across
+   evenings.
+6. Each ending leaves a hook for the next evening.
+7. Every hero gets a spotlight.
+8. Formulas vary inside a campaign. The audit refuses: «Спросите/Попросите каждого…» in more than
+   a third of the endings; «пахнет» in more than 40% of the read-alouds, or more than two of them
+   starting with «Пахнет»; one two-word opening for three or more endings.
+
+The plot, keys, numbers, DCs, `check`, `choices`, `failForward`, `consequences`, `truth`, `secret`
+and encounter blocks stay exactly. Added facts are colour only: no new clue, solution or mechanic.
+The reader of a campaign is not the writer of its scene read-alouds.
+
+## 7. The DM's pocket
+
+Every campaign has `source/pocket.json`, the DM's material for improvising: what people say,
+places off the main road and passers-by. The two built-in adventures keep theirs beside their pages
+(`scripts/adventures/books/ravenford-pocket.json`, `hollowmere-pocket.json`). The book shows it to
+the DM only; it is never in a package, a player export or the players' page.
+
+| List      | Items | Each item                                                                                                                                    |
+| --------- | ----: | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `rumours` |  8–12 | `text` — how a local tells it, in «…»; `truth` — `true`, `false` or `partial`; `note` — for the DM only: what is behind it or where it leads |
+| `places`  |   5–6 | `name`; `text` — 35–80 words, read aloud or retold                                                                                           |
+| `people`  |   5–6 | `name`, `look`, `line` — a typical phrase in «…», `knows` — one small thing they can tell                                                    |
+
+- Consistent with `world.json` `truth` and the cast; at least one rumour of each kind.
+- A false rumour is harmless: it leads to no dead end, and in a mystery it never names an
+  innocent person of the cast as the culprit. A true one may point at what the story already
+  holds; it never gives a new clue, solution or mechanic.
+- Passers-by and places are new and minor: not a person of the cast, not a place of the world.
+  No new keys; age band and boundaries of the campaign apply.
+
+`python3 -B scripts/campaign-text/pocket.py <campaign> <draft.json>` checks a draft and writes it.
+
+## 8. Originality across campaigns
+
+No twelve-word sequence of narrative prose (read-alouds, play, endings, descriptions, handouts,
+the pocket) is shared by two campaigns; the audit reports it as `cross-campaign-12-words`.
+
+Reference for §5 and §7: `dark-fantasy-2026/ash-tithe`, the scenes of evening 1 and its
+`source/pocket.json`.
+
+## 9. The rehearsed routes
+
+`source/table-routes.json` holds the turns beside a book's main road, shown to the DM in closed
+notes (`apps/table/src/dm/forks.ts`): the refusal on the first evening, the early discovery on the
+ending of its evening, the lost fight beside its encounter, the decision on the last evening, and
+a rehearsed choice and result per evening («Мелочь на обратный путь» on its ending). Every statement names only people, places, things,
+times and consequences the book has. The discovery stands on an evening by which all its clues are
+found; the lost fight on its encounter's evening; a follow-up place is a place of the book. The
+audit checks the references; `scripts/campaign-text/routes.py` sets them, `spread.py` the prose.

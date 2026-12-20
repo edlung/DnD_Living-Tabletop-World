@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Queue 1 (offline Stages 1550–1590, `reviews/OWNER_TABLE_AT_THE_TABLE_2026-12-02.json`) stood as five open pull requests, 167–171, validated. The session asked whether to merge all five and deploy them with the relay. The owner answered «Да, слить и выложить»; while the merges were going on and before anything was deployed he wrote «давай не выкладывай,а приступай к следующему этапу». The next stage in the plan given to him earlier is the first of queue 2: offline Stage 1600, several groups of players for one book on one device (finding 13 of the second readiness pass, `reviews/OWNER_TABLE_SECOND_PASS_2026-12-02.json`).",
+  "words": ["Да, слить и выложить", "давай не выкладывай,а приступай к следующему этапу"],
+  "decision": "Pull requests 167–171 are merged (main fb2fdd63). Nothing is deployed: the VPS stays on release 8d9c90eb and its relay as it was. Offline Stage 1600 is authorized as its own pull request; the session read «следующему этапу» as that one stage, so Stages 1610 and 1620, queue 3 and finding 17 stay unauthorized. The stage's details (a group as the book under another name, ADR 0098; the word «группа игроков») are the session's and the owner's to overrule. Merging and deploying stay the owner's."
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "yara-knots": {
+      "gender": "f",
+      "build": "fighter-striker"
+    },
+    "nik-sidepath": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "eda-openhand": {
+      "gender": "f",
+      "build": "cleric-pilgrim"
+    },
+    "polin-margins": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "tam-secondstep": {
+      "gender": "m",
+      "build": "barbarian-bulwark"
+    },
+    "mira-ownvoice": {
+      "gender": "f",
+      "build": "bard-storyteller"
+    },
+    "sava-evening": {
+      "gender": "m",
+      "build": "paladin-guardian"
+    },
+    "es-clearline": {
+      "gender": "m",
+      "build": "warlock-seeker"
+    }
+  }
+}

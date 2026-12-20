@@ -3,7 +3,7 @@
  "title": "Почта Красной Дюны",
  "genre": "Оптимистичная планетарная научная фантастика / экспедиция",
  "audience": "12+",
- "pitch": "Накануне марсианского почтового состязания приходит посылка из оранжереи, закрытой девятнадцать лет назад. Внутри — фотографии пустого стола и письма людям, которым трудно сказать простые вещи. Каждый адресат вправе выбрать следующий адрес, прислать ответ или отказаться. Курьерам предстоит закончить цепь личных доставок и понять, какое обещание можно исполнить, если не все хотят встретиться.",
+ "pitch": "Накануне марсианского почтового состязания приходит посылка из оранжереи, закрытой девятнадцать лет назад. В ней — фотографии пустого стола, глиняная чашка и четыре личных конверта для тех, кому когда-то было трудно сказать простые вещи. Каждый адресат вправе выбрать следующий адрес, прислать ответ или отказаться. Курьерам предстоит закончить цепь личных доставок и понять, какое обещание можно исполнить, если не все хотят встретиться.",
  "tone": "Тёплая экспедиционная история: смешные почтовые привычки, серьёзные обещания, красота маленьких поселений и надежда, которая требует совместной работы.",
  "duration": "8 сессий; 2 часа 15 минут: 10 минут встречи и пересказа, сцены 30 + 40 + 35 минут, перерыв 10 минут после второй сцены, завершение 10 минут.",
  "cover": "campaigns/mixed-ages-2026/red-dune-post/illustrations/opening.webp",
@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "a10b7181978bb09ff9f268251f3e4ef10795f243beb098f40dd2726b3f1f71f0"
+   "digest": "678edd5ebd03acae26afc944d0d9ab2790864214a5e9e45284e4f768491ddf2a"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "40f50ba4246ef373ac50e6b7e8bd539f1157bf508f05191810347a741b219988"
+   "digest": "9209956a4f4e0054c4b35ddb0106440f581a202b9320500cdd6c85b35e44d658"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "623118d6c765f38952c4641a5f61c7034a39e25274e8263dc4939d1b3f739b5b"
+   "digest": "ec6fdde5a42cba85beb2df9b4d6c55338b01f95d544ae76915ba30349d6fcfb9"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "290026c50a2765ae03c85eafd50844921688f409a9c6c4db69bef8e83bd04e3e"
+   "digest": "ac170b04f0c4e9b59539815a9763de2ad2200308d44b8567a03e0f05eec1b025"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "7d716de4d6cb0345668ff765b54f845a26973e90a07be1f32be5c7202740ec7c"
+   "digest": "ba7648c5c0a15fd146cad19e25edea9442cfaaa2ecdb1aa9f02304f0d78e61aa"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "b40c612659c20bdb4b897683e8e1ed396856072c0a4ad4bffbcdc693e95640ce",
-  "illustrations": "campaigns/mixed-ages-2026/red-dune-post/assets/story-art/"
+  "sha256": "d578dc2bd7421ab2d6e2c0f053b08e71acaba537280a08c600e714abfec34d76"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1083,6 +1082,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-5137c30bb7.webp",
+   "sha256": "70dce873610385a0d0de91dd8cba36928832fd5a00ce2d625cd6d36b5178b2f5",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Тележка-сортировщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2"
+    ],
+    "4-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3"
+    ],
+    "5-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3"
+    ],
+    "6-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3",
+     "parcel-parade-foe-4"
+    ],
+    "7-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3",
+     "parcel-parade-foe-4",
+     "parcel-parade-foe-5"
+    ]
+   },
+   "file": "foe-5137c30bb7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-5137c30bb7.webp",
+   "sha256": "70dce873610385a0d0de91dd8cba36928832fd5a00ce2d625cd6d36b5178b2f5",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Тележка-сортировщик",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2"
+    ],
+    "4-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3"
+    ],
+    "5-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3"
+    ],
+    "6-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3",
+     "parcel-parade-foe-4"
+    ],
+    "7-players": [
+     "parcel-parade-foe-1",
+     "parcel-parade-foe-2",
+     "parcel-parade-foe-3",
+     "parcel-parade-foe-4",
+     "parcel-parade-foe-5"
+    ]
+   },
+   "file": "foe-5137c30bb7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-5137c30bb7.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-1d90e79079.webp",
+   "sha256": "8f088b21e1481d31ef592383273e2585028850c1ca515d159f5a6db3b574997e",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Лепестковый билетёр",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2"
+    ],
+    "4-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3"
+    ],
+    "5-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3"
+    ],
+    "6-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3",
+     "petal-ushers-foe-4"
+    ],
+    "7-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3",
+     "petal-ushers-foe-4",
+     "petal-ushers-foe-5"
+    ]
+   },
+   "file": "foe-1d90e79079.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-1d90e79079.webp",
+   "sha256": "8f088b21e1481d31ef592383273e2585028850c1ca515d159f5a6db3b574997e",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Лепестковый билетёр",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2"
+    ],
+    "4-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3"
+    ],
+    "5-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3"
+    ],
+    "6-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3",
+     "petal-ushers-foe-4"
+    ],
+    "7-players": [
+     "petal-ushers-foe-1",
+     "petal-ushers-foe-2",
+     "petal-ushers-foe-3",
+     "petal-ushers-foe-4",
+     "petal-ushers-foe-5"
+    ]
+   },
+   "file": "foe-1d90e79079--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-1d90e79079.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-badea26f19.webp",
+   "sha256": "73e63b5238b32a48431ba71c1a5467779c7b57595cfc922365225de96d628998",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Флажковый бегун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2"
+    ],
+    "4-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3"
+    ],
+    "5-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3"
+    ],
+    "6-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3",
+     "banner-runners-foe-4"
+    ],
+    "7-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3",
+     "banner-runners-foe-4",
+     "banner-runners-foe-5"
+    ]
+   },
+   "file": "foe-badea26f19.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-badea26f19.webp",
+   "sha256": "73e63b5238b32a48431ba71c1a5467779c7b57595cfc922365225de96d628998",
+   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Флажковый бегун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2"
+    ],
+    "4-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3"
+    ],
+    "5-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3"
+    ],
+    "6-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3",
+     "banner-runners-foe-4"
+    ],
+    "7-players": [
+     "banner-runners-foe-1",
+     "banner-runners-foe-2",
+     "banner-runners-foe-3",
+     "banner-runners-foe-4",
+     "banner-runners-foe-5"
+    ]
+   },
+   "file": "foe-badea26f19--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-badea26f19.webp"
+  },
+  {
    "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/npcs-mira-tess.webp",
    "sha256": "50688961eb086309ab553e5798582a7ddefa6708f1dadb04975883e4c0739beb",
    "originalSha256": "cd75065fdd02b00f1b0dc58e3a8ac2afb9ff066de40978d79cdf2910293900e8",
@@ -1499,762 +1750,6 @@
     ],
     "7-players": [
      "hanging-road"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-5137c30bb7.webp",
-   "sha256": "70dce873610385a0d0de91dd8cba36928832fd5a00ce2d625cd6d36b5178b2f5",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Тележка-сортировщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "parcel-parade-foe-1"
-    ],
-    "4-players": [
-     "parcel-parade-foe-1"
-    ],
-    "5-players": [
-     "parcel-parade-foe-1"
-    ],
-    "6-players": [
-     "parcel-parade-foe-1"
-    ],
-    "7-players": [
-     "parcel-parade-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-5137c30bb7.webp",
-   "sha256": "70dce873610385a0d0de91dd8cba36928832fd5a00ce2d625cd6d36b5178b2f5",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Тележка-сортировщик",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "parcel-parade-foe-1"
-    ],
-    "4-players": [
-     "parcel-parade-foe-1"
-    ],
-    "5-players": [
-     "parcel-parade-foe-1"
-    ],
-    "6-players": [
-     "parcel-parade-foe-1"
-    ],
-    "7-players": [
-     "parcel-parade-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "0c0276a9222da089c9348fe264c512aecd5c0dd66b442b0681c37e157636f5c4",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 1. Тележка-сортировщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "parcel-parade-foe-2"
-    ],
-    "4-players": [
-     "parcel-parade-foe-2"
-    ],
-    "5-players": [
-     "parcel-parade-foe-2"
-    ],
-    "6-players": [
-     "parcel-parade-foe-2"
-    ],
-    "7-players": [
-     "parcel-parade-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "0c0276a9222da089c9348fe264c512aecd5c0dd66b442b0681c37e157636f5c4",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 1. Тележка-сортировщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "parcel-parade-foe-2"
-    ],
-    "4-players": [
-     "parcel-parade-foe-2"
-    ],
-    "5-players": [
-     "parcel-parade-foe-2"
-    ],
-    "6-players": [
-     "parcel-parade-foe-2"
-    ],
-    "7-players": [
-     "parcel-parade-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "286da8f7cbf7bbf6c9371f06884308e11f2468b10709207d2288a270a0890589",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 2. Тележка-сортировщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "parcel-parade-foe-3"
-    ],
-    "5-players": [
-     "parcel-parade-foe-3"
-    ],
-    "6-players": [
-     "parcel-parade-foe-3"
-    ],
-    "7-players": [
-     "parcel-parade-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "286da8f7cbf7bbf6c9371f06884308e11f2468b10709207d2288a270a0890589",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 2. Тележка-сортировщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "parcel-parade-foe-3"
-    ],
-    "5-players": [
-     "parcel-parade-foe-3"
-    ],
-    "6-players": [
-     "parcel-parade-foe-3"
-    ],
-    "7-players": [
-     "parcel-parade-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "905284787bb62653bd8bc8c4df8f91603e5a87b9044177daf36c2146be851ab7",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 3. Тележка-сортировщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "parcel-parade-foe-4"
-    ],
-    "7-players": [
-     "parcel-parade-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "905284787bb62653bd8bc8c4df8f91603e5a87b9044177daf36c2146be851ab7",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 3. Тележка-сортировщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "parcel-parade-foe-4"
-    ],
-    "7-players": [
-     "parcel-parade-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "4afb0a626557c9ab21cb4a700bc1ec5ee1567e894c560b396ea5e78ef82b9dc6",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 4. Тележка-сортировщик",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "parcel-parade-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "4afb0a626557c9ab21cb4a700bc1ec5ee1567e894c560b396ea5e78ef82b9dc6",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 4. Тележка-сортировщик",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "parcel-parade-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-1d90e79079.webp",
-   "sha256": "8f088b21e1481d31ef592383273e2585028850c1ca515d159f5a6db3b574997e",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Лепестковый билетёр",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "petal-ushers-foe-1"
-    ],
-    "4-players": [
-     "petal-ushers-foe-1"
-    ],
-    "5-players": [
-     "petal-ushers-foe-1"
-    ],
-    "6-players": [
-     "petal-ushers-foe-1"
-    ],
-    "7-players": [
-     "petal-ushers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-1d90e79079.webp",
-   "sha256": "8f088b21e1481d31ef592383273e2585028850c1ca515d159f5a6db3b574997e",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Лепестковый билетёр",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "petal-ushers-foe-1"
-    ],
-    "4-players": [
-     "petal-ushers-foe-1"
-    ],
-    "5-players": [
-     "petal-ushers-foe-1"
-    ],
-    "6-players": [
-     "petal-ushers-foe-1"
-    ],
-    "7-players": [
-     "petal-ushers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "0c7d8d10034d00352ba7a9a87cded49dc7db2e85ac72e8ccb5d4bdc8ae026acf",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 5. Лепестковый билетёр",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "petal-ushers-foe-2"
-    ],
-    "4-players": [
-     "petal-ushers-foe-2"
-    ],
-    "5-players": [
-     "petal-ushers-foe-2"
-    ],
-    "6-players": [
-     "petal-ushers-foe-2"
-    ],
-    "7-players": [
-     "petal-ushers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "0c7d8d10034d00352ba7a9a87cded49dc7db2e85ac72e8ccb5d4bdc8ae026acf",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 5. Лепестковый билетёр",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "petal-ushers-foe-2"
-    ],
-    "4-players": [
-     "petal-ushers-foe-2"
-    ],
-    "5-players": [
-     "petal-ushers-foe-2"
-    ],
-    "6-players": [
-     "petal-ushers-foe-2"
-    ],
-    "7-players": [
-     "petal-ushers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "e377d0d3fd717734fc2f64b5d2be25ecb13eadb0387cf858178eddca6c21550c",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 6. Лепестковый билетёр",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "petal-ushers-foe-3"
-    ],
-    "5-players": [
-     "petal-ushers-foe-3"
-    ],
-    "6-players": [
-     "petal-ushers-foe-3"
-    ],
-    "7-players": [
-     "petal-ushers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "e377d0d3fd717734fc2f64b5d2be25ecb13eadb0387cf858178eddca6c21550c",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 6. Лепестковый билетёр",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "petal-ushers-foe-3"
-    ],
-    "5-players": [
-     "petal-ushers-foe-3"
-    ],
-    "6-players": [
-     "petal-ushers-foe-3"
-    ],
-    "7-players": [
-     "petal-ushers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "9ea0a78f9433db9a1e963cb3a4dd446c496d4be14d453f2cdda36f551cef8a54",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 7. Лепестковый билетёр",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "petal-ushers-foe-4"
-    ],
-    "7-players": [
-     "petal-ushers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "9ea0a78f9433db9a1e963cb3a4dd446c496d4be14d453f2cdda36f551cef8a54",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 7. Лепестковый билетёр",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "petal-ushers-foe-4"
-    ],
-    "7-players": [
-     "petal-ushers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "4148874ffc44892913b452f659ccb041f628aac449194801ec8f6a08be157ce0",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 8. Лепестковый билетёр",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "petal-ushers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "4148874ffc44892913b452f659ccb041f628aac449194801ec8f6a08be157ce0",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 8. Лепестковый билетёр",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "petal-ushers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-badea26f19.webp",
-   "sha256": "73e63b5238b32a48431ba71c1a5467779c7b57595cfc922365225de96d628998",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Флажковый бегун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "banner-runners-foe-1"
-    ],
-    "4-players": [
-     "banner-runners-foe-1"
-    ],
-    "5-players": [
-     "banner-runners-foe-1"
-    ],
-    "6-players": [
-     "banner-runners-foe-1"
-    ],
-    "7-players": [
-     "banner-runners-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/table/foes-foe-badea26f19.webp",
-   "sha256": "73e63b5238b32a48431ba71c1a5467779c7b57595cfc922365225de96d628998",
-   "originalSha256": "51de304129e6ebfe4699eab6dc8d7e109deb02e750f3c9f2b6a67679f69fbd65",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Флажковый бегун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "banner-runners-foe-1"
-    ],
-    "4-players": [
-     "banner-runners-foe-1"
-    ],
-    "5-players": [
-     "banner-runners-foe-1"
-    ],
-    "6-players": [
-     "banner-runners-foe-1"
-    ],
-    "7-players": [
-     "banner-runners-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "f3b97c5b2812550e44da6fe3ef7264f6f763e07bf7745578e3daa870e7671bb4",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 9. Флажковый бегун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "banner-runners-foe-2"
-    ],
-    "4-players": [
-     "banner-runners-foe-2"
-    ],
-    "5-players": [
-     "banner-runners-foe-2"
-    ],
-    "6-players": [
-     "banner-runners-foe-2"
-    ],
-    "7-players": [
-     "banner-runners-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "f3b97c5b2812550e44da6fe3ef7264f6f763e07bf7745578e3daa870e7671bb4",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 9. Флажковый бегун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "banner-runners-foe-2"
-    ],
-    "4-players": [
-     "banner-runners-foe-2"
-    ],
-    "5-players": [
-     "banner-runners-foe-2"
-    ],
-    "6-players": [
-     "banner-runners-foe-2"
-    ],
-    "7-players": [
-     "banner-runners-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "6af0355ad198751e9065fa67a95658dedbc99eba96fc02e20bad5dbd30a2133c",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 10. Флажковый бегун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "banner-runners-foe-3"
-    ],
-    "5-players": [
-     "banner-runners-foe-3"
-    ],
-    "6-players": [
-     "banner-runners-foe-3"
-    ],
-    "7-players": [
-     "banner-runners-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "6af0355ad198751e9065fa67a95658dedbc99eba96fc02e20bad5dbd30a2133c",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 10. Флажковый бегун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "banner-runners-foe-3"
-    ],
-    "5-players": [
-     "banner-runners-foe-3"
-    ],
-    "6-players": [
-     "banner-runners-foe-3"
-    ],
-    "7-players": [
-     "banner-runners-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "b4fc71d0bd85a3933872a2d653defc9aa38038b18b6f3a93eaf281a5b516247a",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 11. Флажковый бегун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "banner-runners-foe-4"
-    ],
-    "7-players": [
-     "banner-runners-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "b4fc71d0bd85a3933872a2d653defc9aa38038b18b6f3a93eaf281a5b516247a",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 11. Флажковый бегун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "banner-runners-foe-4"
-    ],
-    "7-players": [
-     "banner-runners-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "cbc65da9c3b4cfa9731ea9cc6f420dc18c62fb4aa8ee6939900ff05d76ee479a",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 12. Флажковый бегун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "banner-runners-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/red-dune-post/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "cbc65da9c3b4cfa9731ea9cc6f420dc18c62fb4aa8ee6939900ff05d76ee479a",
-   "originalSha256": "363ec2e047d78af4f704be8caadb0bc79413cac8e89c7e4a4b88dd6659299212",
-   "generated": "2026-12-12",
-   "prompt": "Sheet red-dune-post, cell 12. Флажковый бегун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "banner-runners-foe-5"
     ]
    }
   },

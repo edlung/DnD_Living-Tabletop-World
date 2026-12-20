@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "28a72044c86e36a15a13510788298e85ca1bfab6bb60d0cc8e660c4a7a84f680"
+   "digest": "87d3c42ecaa8c7d87db8aa4518358c840fc261c77a44b3789c6c66cedb41ad82"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "a5a75e981be811c8ddc315a32e6a9f3e10aa66738fb14f8a40fc1a93fb2a6534"
+   "digest": "22d5de670e9dadd0b8638209164be6815ade6a4b9bd602a198fa2a50a1e50700"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "84731e0732a5193fca8e38a08563be4182fed9fbdf5605de37fc15b916732b1b"
+   "digest": "6521d47a1948cd20a3c7690592e76c3f4afc2185d4d5f80d2b3b2197be11cddf"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "7c775134a775da6c92a31df23b1e1fc816b52960b2b1cee00572be6ee0b10d26"
+   "digest": "37a7ff6bd331f1b5c887bc697782b309ca3c48ee2f88810df8d135584ae30c09"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "a6fcbf38dceb523748b921bf20dad198544bbe8216dbc275dec2a0000873fcdd"
+   "digest": "cbd2034f0ab4219651629f95bf497720e30b2407fca41414680f5d8274cc79fb"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "7b6f991f9a51e7c4a59b29341d437d75a0f6b0071351725f9e607cd4bd59904f",
-  "illustrations": "campaigns/mixed-ages-2026/dream-orchestra/assets/story-art/"
+  "sha256": "4ca3f4f9477fb96837e8215d3ab85171bc3433fa6ef29f11a4ab4b180b3d5844"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1023,6 +1022,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-cd85772e81.webp",
+   "sha256": "fcf7c8119061118feab2e54b0c6e27c38234df2931748693ee6bf20b8bf8ff46",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Звучащий осколок",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2"
+    ],
+    "4-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3"
+    ],
+    "5-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3"
+    ],
+    "6-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3",
+     "quarry-echoes-foe-4"
+    ],
+    "7-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3",
+     "quarry-echoes-foe-4",
+     "quarry-echoes-foe-5"
+    ]
+   },
+   "file": "foe-cd85772e81.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-cd85772e81.webp",
+   "sha256": "fcf7c8119061118feab2e54b0c6e27c38234df2931748693ee6bf20b8bf8ff46",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Звучащий осколок",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2"
+    ],
+    "4-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3"
+    ],
+    "5-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3"
+    ],
+    "6-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3",
+     "quarry-echoes-foe-4"
+    ],
+    "7-players": [
+     "quarry-echoes-foe-1",
+     "quarry-echoes-foe-2",
+     "quarry-echoes-foe-3",
+     "quarry-echoes-foe-4",
+     "quarry-echoes-foe-5"
+    ]
+   },
+   "file": "foe-cd85772e81--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-cd85772e81.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-676c5659b7.webp",
+   "sha256": "7353164cf8f5e2311ab1b0baafe8b85c17d4715e8c913bc1909fe535ebe4152f",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Выпуклая брызга",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2"
+    ],
+    "4-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3"
+    ],
+    "5-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3"
+    ],
+    "6-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3",
+     "tide-splashes-foe-4"
+    ],
+    "7-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3",
+     "tide-splashes-foe-4",
+     "tide-splashes-foe-5"
+    ]
+   },
+   "file": "foe-676c5659b7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-676c5659b7.webp",
+   "sha256": "7353164cf8f5e2311ab1b0baafe8b85c17d4715e8c913bc1909fe535ebe4152f",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Выпуклая брызга",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2"
+    ],
+    "4-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3"
+    ],
+    "5-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3"
+    ],
+    "6-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3",
+     "tide-splashes-foe-4"
+    ],
+    "7-players": [
+     "tide-splashes-foe-1",
+     "tide-splashes-foe-2",
+     "tide-splashes-foe-3",
+     "tide-splashes-foe-4",
+     "tide-splashes-foe-5"
+    ]
+   },
+   "file": "foe-676c5659b7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-676c5659b7.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-8836f83178.webp",
+   "sha256": "a9acd2a4a599da6b337328ca0a0f3409787302d99219a38a607950ce8d6fc6cd",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямая дуга",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2"
+    ],
+    "4-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3"
+    ],
+    "5-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3"
+    ],
+    "6-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3",
+     "reprise-arcs-foe-4"
+    ],
+    "7-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3",
+     "reprise-arcs-foe-4",
+     "reprise-arcs-foe-5"
+    ]
+   },
+   "file": "foe-8836f83178.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-8836f83178.webp",
+   "sha256": "a9acd2a4a599da6b337328ca0a0f3409787302d99219a38a607950ce8d6fc6cd",
+   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Упрямая дуга",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2"
+    ],
+    "4-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3"
+    ],
+    "5-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3"
+    ],
+    "6-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3",
+     "reprise-arcs-foe-4"
+    ],
+    "7-players": [
+     "reprise-arcs-foe-1",
+     "reprise-arcs-foe-2",
+     "reprise-arcs-foe-3",
+     "reprise-arcs-foe-4",
+     "reprise-arcs-foe-5"
+    ]
+   },
+   "file": "foe-8836f83178--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-8836f83178.webp"
+  },
+  {
    "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/npcs-mira-ramp.webp",
    "sha256": "6be2985f1fbec58cffbad99515e0cd34b6fd628e387c20090cc34513fbd5f10b",
    "originalSha256": "97e190e9a079d88d2b4d974a9da769c9180b2b2b763ea77743b35d28fc31774e",
@@ -1409,762 +1660,6 @@
     ],
     "7-players": [
      "echo-yard"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-cd85772e81.webp",
-   "sha256": "fcf7c8119061118feab2e54b0c6e27c38234df2931748693ee6bf20b8bf8ff46",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Звучащий осколок",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "4-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-cd85772e81.webp",
-   "sha256": "fcf7c8119061118feab2e54b0c6e27c38234df2931748693ee6bf20b8bf8ff46",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Звучащий осколок",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "4-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-1"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "ba187f1a774cc1e257a5f24f33b4a799b15dc80b435e6a405f8a7f9ea01fecad",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 1. Звучащий осколок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "4-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "ba187f1a774cc1e257a5f24f33b4a799b15dc80b435e6a405f8a7f9ea01fecad",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 1. Звучащий осколок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "4-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-2"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "3f3900908030c4717dd03b54990d6f9a1b790f96197dc99073e2c97a4f2d1e06",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 2. Звучащий осколок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "3f3900908030c4717dd03b54990d6f9a1b790f96197dc99073e2c97a4f2d1e06",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 2. Звучащий осколок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "5-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "6-players": [
-     "quarry-echoes-foe-3"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "d6b701f08a1e4392fb4ebaecbed29712765acc61cfddef02debcd3716f91e6c7",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 3. Звучащий осколок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "quarry-echoes-foe-4"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "d6b701f08a1e4392fb4ebaecbed29712765acc61cfddef02debcd3716f91e6c7",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 3. Звучащий осколок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "quarry-echoes-foe-4"
-    ],
-    "7-players": [
-     "quarry-echoes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "f945f6b5647c4daf39a26aa5aeffc4362acd3e931cdf4b7c07963f2b83370b22",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 4. Звучащий осколок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "quarry-echoes-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "f945f6b5647c4daf39a26aa5aeffc4362acd3e931cdf4b7c07963f2b83370b22",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 4. Звучащий осколок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "quarry-echoes-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-676c5659b7.webp",
-   "sha256": "7353164cf8f5e2311ab1b0baafe8b85c17d4715e8c913bc1909fe535ebe4152f",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Выпуклая брызга",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "tide-splashes-foe-1"
-    ],
-    "4-players": [
-     "tide-splashes-foe-1"
-    ],
-    "5-players": [
-     "tide-splashes-foe-1"
-    ],
-    "6-players": [
-     "tide-splashes-foe-1"
-    ],
-    "7-players": [
-     "tide-splashes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-676c5659b7.webp",
-   "sha256": "7353164cf8f5e2311ab1b0baafe8b85c17d4715e8c913bc1909fe535ebe4152f",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Выпуклая брызга",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "tide-splashes-foe-1"
-    ],
-    "4-players": [
-     "tide-splashes-foe-1"
-    ],
-    "5-players": [
-     "tide-splashes-foe-1"
-    ],
-    "6-players": [
-     "tide-splashes-foe-1"
-    ],
-    "7-players": [
-     "tide-splashes-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "be1080b5cff813cc9e6fdc2258d0921bf3c217311201672cd1b5389b74e19537",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 5. Выпуклая брызга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "tide-splashes-foe-2"
-    ],
-    "4-players": [
-     "tide-splashes-foe-2"
-    ],
-    "5-players": [
-     "tide-splashes-foe-2"
-    ],
-    "6-players": [
-     "tide-splashes-foe-2"
-    ],
-    "7-players": [
-     "tide-splashes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "be1080b5cff813cc9e6fdc2258d0921bf3c217311201672cd1b5389b74e19537",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 5. Выпуклая брызга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "tide-splashes-foe-2"
-    ],
-    "4-players": [
-     "tide-splashes-foe-2"
-    ],
-    "5-players": [
-     "tide-splashes-foe-2"
-    ],
-    "6-players": [
-     "tide-splashes-foe-2"
-    ],
-    "7-players": [
-     "tide-splashes-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "d6880844139d62f2462b2a32ce9ec846f0107d6b3eb295c0fd8ec65a0e3316b1",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 6. Выпуклая брызга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "tide-splashes-foe-3"
-    ],
-    "5-players": [
-     "tide-splashes-foe-3"
-    ],
-    "6-players": [
-     "tide-splashes-foe-3"
-    ],
-    "7-players": [
-     "tide-splashes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "d6880844139d62f2462b2a32ce9ec846f0107d6b3eb295c0fd8ec65a0e3316b1",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 6. Выпуклая брызга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "tide-splashes-foe-3"
-    ],
-    "5-players": [
-     "tide-splashes-foe-3"
-    ],
-    "6-players": [
-     "tide-splashes-foe-3"
-    ],
-    "7-players": [
-     "tide-splashes-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "765f2d8a0eb6001a1858cf84df7adb2aef400c725f4d29e80f4c15ef10a1e28d",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 7. Выпуклая брызга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "tide-splashes-foe-4"
-    ],
-    "7-players": [
-     "tide-splashes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "765f2d8a0eb6001a1858cf84df7adb2aef400c725f4d29e80f4c15ef10a1e28d",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 7. Выпуклая брызга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "tide-splashes-foe-4"
-    ],
-    "7-players": [
-     "tide-splashes-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "047c66409fa8f80aa20e9f1f99af9cd8545db189f2c526e027e57a31f6f24918",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 8. Выпуклая брызга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "tide-splashes-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "047c66409fa8f80aa20e9f1f99af9cd8545db189f2c526e027e57a31f6f24918",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 8. Выпуклая брызга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "tide-splashes-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-8836f83178.webp",
-   "sha256": "a9acd2a4a599da6b337328ca0a0f3409787302d99219a38a607950ce8d6fc6cd",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямая дуга",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "4-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/table/foes-foe-8836f83178.webp",
-   "sha256": "a9acd2a4a599da6b337328ca0a0f3409787302d99219a38a607950ce8d6fc6cd",
-   "originalSha256": "4568095624190b5ff2c260503f14deed98dac3b2d13ec903cc6580945a994648",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Упрямая дуга",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "4-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-1"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "01a7b99187ec0d71eb76a0d026276bc6e8a76c72394a65458b07ec3fd266329a",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 9. Упрямая дуга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "4-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "01a7b99187ec0d71eb76a0d026276bc6e8a76c72394a65458b07ec3fd266329a",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 9. Упрямая дуга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "4-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-2"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "fe4a046babb15e4e4114ebddd1480fe201bf08c8de622d7900b70e30c4f3dbf9",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 10. Упрямая дуга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "fe4a046babb15e4e4114ebddd1480fe201bf08c8de622d7900b70e30c4f3dbf9",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 10. Упрямая дуга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "5-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "6-players": [
-     "reprise-arcs-foe-3"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "6aa902d7e15b92776e8466c037fa85d76af95875e9c93698d0ae7caa2412fff7",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 11. Упрямая дуга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "reprise-arcs-foe-4"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "6aa902d7e15b92776e8466c037fa85d76af95875e9c93698d0ae7caa2412fff7",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 11. Упрямая дуга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "reprise-arcs-foe-4"
-    ],
-    "7-players": [
-     "reprise-arcs-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "6295dcdf657291e5ad00927f1bcdb57a4e208b19771db228a1eda3453da18961",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 12. Упрямая дуга",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "reprise-arcs-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/dream-orchestra/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "6295dcdf657291e5ad00927f1bcdb57a4e208b19771db228a1eda3453da18961",
-   "originalSha256": "5c564433ee78f5f5a8cbc0522bf691798ec71be1a3bb6a76754995e5dffc852c",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dream-orchestra, cell 12. Упрямая дуга",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "reprise-arcs-foe-5"
     ]
    }
   },

@@ -4,18 +4,19 @@ import SafariServices
 import SwiftUI
 import WebKit
 
-/// The game window of LTW Player and LTW DM (docs/adr/0070-native-apps.md §1, §2, §7): one web view
-/// that opens the chosen server's client inside the safe area over the client's ink, keeps every
-/// navigation on that origin (other web addresses open in Safari's view, anything else is refused),
-/// answers the page's messages, and opens scanned codes and links. Over it, until the client has
-/// loaded or when it cannot, the shell's start screen.
+/// The game window of LTW Player and LTW DM (docs/adr/0070-native-apps.md §1, §2, §7; offline Stage
+/// 1280): one web view that opens the table client bundled in the app (`ltw://table`, served by
+/// `TableScheme`) inside the safe area over the client's ink, keeps every navigation in it (web
+/// addresses open in Safari's view, anything else is refused), answers the page's messages, and
+/// opens a hero's scanned code or link. Over it, until the client has loaded or when it cannot,
+/// the shell's start screen.
 @MainActor
-public final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDelegate {
-    private let store = ServerStore()
+public final class GameViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate {
     private let start = StartModel()
     private var webView: WKWebView!
+    private var loading: NSKeyValueObservation?
     private var startView: UIViewController!
-    private(set) var origin = ""
+    private let origin = Origins.table
     private var failed = false
     /// This window's own reason to keep the screen on, apart from any other window's.
     private lazy var awakeReason = "page-\(ObjectIdentifier(self).hashValue)"
@@ -28,9 +29,6 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         view.backgroundColor = Theme.inkUI
         makeWebView()
         makeStartView()
-        if let server = Shell.launchArgument("ltwServer").flatMap({ Origins.normalize($0, debug: true) }) {
-            store.choose(server)
-        }
         startGame()
         if let link = Shell.launchArgument("ltwLink") { open(link: link) }
         if Shell.kind == .dm { TVHub.shared.observe(self) }
@@ -38,41 +36,36 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
 
     // MARK: - The game
 
-    /// Plays on the chosen server from its start page.
+    /// Opens the bundled client at its shelf of books.
     func startGame() {
-        play(origin: store.current, url: store.current + "/")
+        play(url: origin + "/")
     }
 
-    private func play(origin: String, url: String) {
+    private func play(url: String) {
         guard let address = URL(string: url) else { return }
-        self.origin = origin
-        if Shell.kind == .dm { TVHub.shared.origin = origin }
+        // Another hero's code while a page is shown changes only the fragment: the page routes on
+        // it in place, and WebKit reports no finished load, so the start screen stays away.
+        let document = { (url: URL?) in url?.absoluteString.split(separator: "#").first }
+        if failed || webView.isHidden || document(webView.url) != document(address) { showStart(.opening) }
         failed = false
-        showStart(.connecting(host: Shell.host(of: origin)))
+        guard TableScheme.isBundled else {
+            shellLog.error("the table client is not in the app")
+            showFailed()
+            return
+        }
         webView.load(URLRequest(url: address))
     }
 
-    /// A scanned code or an opened link (ADR 0070 §4): in the game, on another server, or neither.
+    /// A scanned code or an opened link (`ltwplayer://…#hero-…`, or a browser's address of the
+    /// same): the hero's card in the bundled client, or a notice that it is none.
     func open(link text: String) {
-        switch Origins.classify(text, current: origin, debug: Shell.debug) {
-        case .open(let url):
-            play(origin: origin, url: url)
-        case .switchServer(let other, let url):
-            let question = UIAlertController(
-                title: L("switch.title", Shell.host(of: other)), message: L("switch.text"),
-                preferredStyle: .alert)
-            question.addAction(UIAlertAction(title: L("cancel"), style: .cancel))
-            question.addAction(
-                UIAlertAction(title: L("server.connect"), style: .default) { [weak self] _ in
-                    self?.store.choose(other)
-                    self?.play(origin: other, url: url)
-                })
-            present(question, animated: true)
-        case .reject:
-            let notice = UIAlertController(title: L("scan.notACode"), message: nil, preferredStyle: .alert)
-            notice.addAction(UIAlertAction(title: L("close"), style: .default))
-            present(notice, animated: true)
+        if let url = Origins.hero(text) {
+            play(url: url)
+            return
         }
+        let notice = UIAlertController(title: L("scan.notACode"), message: nil, preferredStyle: .alert)
+        notice.addAction(UIAlertAction(title: L("close"), style: .default))
+        topmost.present(notice, animated: true)
     }
 
     private func onPage(_ message: PageMessage) {
@@ -83,11 +76,12 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         case .awake(let on): Alerts.shared.keepAwake(on, reason: awakeReason)
         case .waiting(let count): Alerts.shared.onWaiting(count, in: self)
         case .scan: scan()
-        case .server: chooseServer()
-        case .tvForget: if Shell.kind == .dm { TVHub.shared.forget() }
-        case .tvSound(let on, let volume): if Shell.kind == .dm { TVHub.shared.setSound(on: on, volume: volume) }
-        // Back is Android's; the TV window speaks for itself (TVController).
-        case .backResult, .tvCode, .tvPaired, .tvUnpaired: break
+        // The table client (offline Stage 1230): its book's TV screen, and its messages.
+        case .tableTv(let book): if Shell.kind == .dm { TVHub.shared.showTable(book: book) }
+        case .tableState(let data): if Shell.kind == .dm { TVHub.shared.toTV(data) }
+        // Back is Android's; the TV window speaks for itself (TVController); the rest were the
+        // online table's and are not offered (`Shell.features`).
+        case .server, .tvForget, .tvSound, .backResult, .tvCode, .tvPaired, .tvUnpaired: break
         }
     }
 
@@ -100,6 +94,11 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         send(.tv(state))
     }
 
+    /// LTW DM: a message the table client's TV window sends its book (offline Stage 1230).
+    func fromTV(_ data: String) {
+        send(.table(data))
+    }
+
     private func scan() {
         let scanner = ScannerViewController()
         scanner.modalPresentationStyle = .fullScreen
@@ -107,20 +106,6 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
             if let text { self?.open(link: text) }
         }
         topmost.present(scanner, animated: true)
-    }
-
-    private func chooseServer() {
-        var sheet: UIViewController?
-        let view = ServerSheet(
-            current: store.current, recent: store.recent,
-            choose: { [weak self] origin in
-                sheet?.dismiss(animated: true)
-                self?.store.choose(origin)
-                self?.startGame()
-            },
-            cancel: { sheet?.dismiss(animated: true) })
-        sheet = UIHostingController(rootView: view)
-        if let sheet { topmost.present(sheet, animated: true) }
     }
 
     private var topmost: UIViewController {
@@ -134,6 +119,7 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
     private func makeWebView() {
         let configuration = WKWebViewConfiguration()
         configuration.websiteDataStore = .default()
+        TableScheme.install(into: configuration)
         configuration.allowsInlineMediaPlayback = true
         configuration.mediaTypesRequiringUserActionForPlayback = []
         configuration.applicationNameForUserAgent =
@@ -143,6 +129,16 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
             onMessage: { [weak self] message in self?.onPage(message) })
         bridge.install(into: configuration, app: Shell.kind.rawValue, features: Shell.features)
         webView = WKWebView(frame: .zero, configuration: configuration)
+        // A load that ends without `didFinish` (a fragment changed during the first load) still
+        // shows the game once nothing is loading.
+        loading = webView.observe(\.isLoading, options: [.new]) { [weak self] view, _ in
+            Task { @MainActor in
+                guard let self, !view.isLoading, !self.failed, let url = view.url,
+                    Origins.navigation(url.absoluteString) == .inside
+                else { return }
+                self.showGame()
+            }
+        }
         webView.navigationDelegate = self
         webView.uiDelegate = self
         webView.allowsBackForwardNavigationGestures = false
@@ -168,10 +164,8 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
     private func makeStartView() {
         start.retry = { [weak self] in
             guard let self else { return }
-            self.play(origin: self.origin, url: self.webView.url?.absoluteString ?? self.origin + "/")
+            self.play(url: self.webView.url?.absoluteString ?? self.origin + "/")
         }
-        start.scan = { [weak self] in self?.scan() }
-        start.server = { [weak self] in self?.chooseServer() }
         let host = UIHostingController(rootView: StartView(model: start))
         host.view.backgroundColor = Theme.inkUI
         addChild(host)
@@ -193,15 +187,15 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
     }
 
     private func showGame() {
-        shellLog.info("game shown on \(Shell.host(of: self.origin), privacy: .public)")
+        shellLog.info("game shown")
         webView.isHidden = false
         startView.view.isHidden = true
     }
 
     private func showFailed() {
-        shellLog.info("game failed to load from \(Shell.host(of: self.origin), privacy: .public)")
+        shellLog.info("game failed to open")
         failed = true
-        showStart(.failed(host: Shell.host(of: origin)))
+        showStart(.failed)
     }
 
     // MARK: - Navigation (§1)
@@ -210,8 +204,10 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         -> WKNavigationActionPolicy
     {
         guard let url = navigationAction.request.url else { return .cancel }
+        // The table's state saved to a file (a `blob:` link the page makes): the device keeps it.
+        if navigationAction.shouldPerformDownload, url.scheme == "blob" { return .download }
         let mainFrame = navigationAction.targetFrame?.isMainFrame ?? true
-        switch Origins.navigation(url.absoluteString, current: origin, debug: Shell.debug) {
+        switch Origins.navigation(url.absoluteString) {
         case .inside:
             return .allow
         case .outside:
@@ -226,7 +222,7 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         -> WKNavigationResponsePolicy
     {
         if navigationResponse.isForMainFrame, let response = navigationResponse.response as? HTTPURLResponse,
-            response.statusCode >= 500
+            response.statusCode >= 400
         {
             showFailed()
             return .cancel
@@ -236,7 +232,7 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
 
     public func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
         guard !failed, let url = webView.url,
-            Origins.navigation(url.absoluteString, current: origin, debug: Shell.debug) == .inside
+            Origins.navigation(url.absoluteString) == .inside
         else { return }
         showGame()
     }
@@ -255,7 +251,7 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         webView.reload()
     }
 
-    /// A new page of the server: the last one's screen-on and count go with it (ADR 0070 §5).
+    /// A new page: the last one's screen-on and count go with it (ADR 0070 §5).
     public func webView(_ webView: WKWebView, didCommit navigation: WKNavigation!) {
         Alerts.shared.keepAwake(false, reason: awakeReason)
         Alerts.shared.forgetCount()
@@ -275,6 +271,38 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         topmost.present(safari, animated: true)
     }
 
+    // MARK: - Files the page saves
+
+    /// Where the file being saved lands before the person chooses a place for it.
+    private var saved: URL?
+
+    public func webView(_ webView: WKWebView, navigationAction: WKNavigationAction, didBecome download: WKDownload) {
+        download.delegate = self
+    }
+
+    public func download(
+        _ download: WKDownload, decideDestinationUsing response: URLResponse, suggestedFilename: String
+    ) async -> URL? {
+        let name = suggestedFilename.isEmpty ? "table.json" : (suggestedFilename as NSString).lastPathComponent
+        let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let file = folder.appending(path: name)
+        saved = file
+        return file
+    }
+
+    /// The saved file goes where the person puts it (Files, iCloud Drive, another app).
+    public func downloadDidFinish(_ download: WKDownload) {
+        guard let file = saved else { return }
+        saved = nil
+        let picker = UIDocumentPickerViewController(forExporting: [file], asCopy: true)
+        topmost.present(picker, animated: true)
+    }
+
+    public func download(_ download: WKDownload, didFailWithError error: any Error, resumeData: Data?) {
+        saved = nil
+    }
+
     // MARK: - The page's windows and dialogs (§7)
 
     public func webView(
@@ -282,7 +310,7 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         for navigationAction: WKNavigationAction, windowFeatures: WKWindowFeatures
     ) -> WKWebView? {
         if let url = navigationAction.request.url {
-            switch Origins.navigation(url.absoluteString, current: origin, debug: Shell.debug) {
+            switch Origins.navigation(url.absoluteString) {
             case .inside: webView.load(URLRequest(url: url))
             case .outside: openOutside(url)
             case .refuse: break
@@ -328,18 +356,13 @@ public final class GameViewController: UIViewController, WKNavigationDelegate, W
         }
     }
 
-    /// The table's voice chat (ADR 0060): the microphone alone, and only for the main frame of the
-    /// chosen server — iOS then asks the person itself, the first time. The camera is the shell's
-    /// scanner's and never the page's.
+    /// The page hears no microphone and sees no camera (the camera is the shell's scanner's), and
+    /// nobody is asked.
     public func webView(
         _ webView: WKWebView, decideMediaCapturePermissionsFor origin: WKSecurityOrigin,
         initiatedBy frame: WKFrameInfo, type: WKMediaCaptureType
     ) async -> WKPermissionDecision {
-        guard type == .microphone, frame.isMainFrame, !self.origin.isEmpty,
-            Bridge.origin(of: origin) == self.origin,
-            Bridge.origin(of: frame.securityOrigin) == self.origin
-        else { return .deny }
-        return .grant
+        .deny
     }
 }
 #endif

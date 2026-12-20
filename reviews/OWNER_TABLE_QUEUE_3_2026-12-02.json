@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02 and his answers to four questions the session asked there; this record is written by that session.",
+  "context": "Queue 2 (offline Stages 1600–1620) was done. Queue 3 is the game inside the 53 books, from the second readiness pass (`reviews/OWNER_TABLE_SECOND_PASS_2026-12-02.json`): finding 1 — all 392 heroes are four identical sheets (fighter, rogue, cleric, wizard at level 3, no armour); finding 2 — 175 fights, 119 of which cost a party under 15 % of its hit points; finding 3 — no plan of levels in 50 books; finding 4 — no one-evening adventure and no party of two. The session asked how far the heroes should differ, how hard the fights should be, how the heroes should grow, and when to take up the short adventure and the party of two.",
+  "words": [
+    "приступаем к очереди 3",
+    "Герои: «Добавить новые классы»",
+    "Бои: «Средние, финал трудный»",
+    "Уровни: «С 3-го, рост по вехам»",
+    "я думаю что двое игроков никогда не будет. минимум три - два мужского пола, 1 женский. Ну и когда количество растет, то пол уже труднее предсказать.",
+    "Да (слить #173, #174 и #175 и идти к этапу 1631)",
+    "Где новые классы: «Во все 53 книги»",
+    "Какие классы: «Все восемь»",
+    "Порядок: «Сначала уровни и бои»"
+  ],
+  "decision": "Queue 3 is authorized. Heroes: new classes are added beyond the four — the option he chose over the session's advice, told that it is several times longer, a stage for each class. Fights: an ordinary fight spends the party's strength and a book's final fight is dangerous but passable, with foes counted for the party's size and level and given moves of their own. Levels: the heroes start at level 3 and the book says after which evening to raise the level — twice in a book of eight evenings, three times in a longer one. There will never be a table of two: the least is three, two men and a woman, and with more players their genders are not known in advance. He did not answer about a one-evening adventure, which stays unauthorized. The session's order of work, the owner's to overrule: Stage 1630 who plays (a hero's gender, two men and a woman offered for three, the DM's pick of heroes — ADR 0101); Stage 1631 the heroes' builds within the four classes (armour, weapons, skills, spells); Stages 1632–1639 one new class each (barbarian, monk, paladin, ranger, bard, druid, sorcerer, warlock); Stage 1640 the fights; Stage 1650 the levels. Merging and deploying stay the owner's. Later the same night he answered three more questions: the new classes go into all 53 books, the books without arms too, under their skins; all eight classes are added; and the levels (Stage 1650) and the fights (Stage 1640) come before the classes."
+}

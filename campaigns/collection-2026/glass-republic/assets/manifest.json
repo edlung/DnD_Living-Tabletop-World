@@ -1233,6 +1233,300 @@
         "h-ora.png"
       ],
       "subject": "h-ora"
+    },
+    {
+      "id": "banner-hall-list-foe-2",
+      "title": "Боец дверной команды 2",
+      "file": "banner-hall-list-foe-2.png",
+      "runtimeFile": "runtime/banner-hall-list-foe-2.webp",
+      "sha256": "f00de0aea2ef1714ce58445371e05e218a0196181dad712927912d81f233ab2f",
+      "runtimeSha256": "08ab3ea3f8dd69d3ed410f47bef80481b911c09dadb23d83a5fbc92ae612fe63",
+      "width": 799,
+      "height": 799,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/banner-hall-list-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "banner-hall-list-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as banner-hall-list-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Боец дверной команды 2: Парадный плащ почётной стражи поверх серого, короткий клинок, ручной арбалет. Молчит и слушает только майора. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "banner-hall-list-foe-4",
+      "title": "Караульный Палаты 2",
+      "file": "banner-hall-list-foe-4.png",
+      "runtimeFile": "runtime/banner-hall-list-foe-4.webp",
+      "sha256": "a542664e78f5e7456ceff40f4d2c3dffe26e72a0d12763080409e4cc7bbc421c",
+      "runtimeSha256": "e6b42305fb1cc74d3bdac7efae6c9bf24ca8bb8f97b266d54e2d5d5cf378223f",
+      "width": 912,
+      "height": 912,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/banner-hall-list-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "banner-hall-list-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as banner-hall-list-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Палаты 2: Латунная бляха караула Палаты, копьё, щит. В ночь праздника слушает почётную стражу, но на старую бляху оглядывается. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "banner-hall-list-foe-5",
+      "title": "Караульный Палаты 2",
+      "file": "banner-hall-list-foe-5.png",
+      "runtimeFile": "runtime/banner-hall-list-foe-5.webp",
+      "sha256": "ddf71031770a3592d9672bca6050912230b07d81a8373caeb95c2551fa922f0a",
+      "runtimeSha256": "4015dcbf50b7c76e8f03109008a9523776bd15ffaaa16c139ada8c3d5f5315a8",
+      "width": 866,
+      "height": 866,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/banner-hall-list-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "banner-hall-list-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as banner-hall-list-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Палаты 2: Латунная бляха караула Палаты, копьё, щит. В ночь праздника слушает почётную стражу, но на старую бляху оглядывается. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "banner-hall-list-foe-6",
+      "title": "Караульный Палаты 3",
+      "file": "banner-hall-list-foe-6.png",
+      "runtimeFile": "runtime/banner-hall-list-foe-6.webp",
+      "sha256": "bc605f510d2d1a4ffb88c92d4be260e1149168695bd0acdcc2fd6d800162bc57",
+      "runtimeSha256": "943640eadbd4b0dea44010e3a9ed3e9c168a102be16d9fdf940c52ceb3c34915",
+      "width": 977,
+      "height": 977,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/banner-hall-list-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "banner-hall-list-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as banner-hall-list-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Палаты 3: Латунная бляха караула Палаты, копьё, щит. В ночь праздника слушает почётную стражу, но на старую бляху оглядывается. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "copper-steps-snatch-foe-2",
+      "title": "Тихий Седьмой комнаты 2",
+      "file": "copper-steps-snatch-foe-2.png",
+      "runtimeFile": "runtime/copper-steps-snatch-foe-2.webp",
+      "sha256": "9310d279a3252d9b2aa0518af5bc43196ab9afb6adcfe2aa88314795ce3a7993",
+      "runtimeSha256": "8073c56960911db18f882b4dacbb962f2c6819defa90944967eb945a14ed8137",
+      "width": 852,
+      "height": 852,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/copper-steps-snatch-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "copper-steps-snatch-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as copper-steps-snatch-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Тихий Седьмой комнаты 2: Серый плащ без знаков, короткий клинок, ручной арбалет под полой. Говорит шёпотом и имени не называет. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "copper-steps-snatch-foe-3",
+      "title": "Тихий Седьмой комнаты 3",
+      "file": "copper-steps-snatch-foe-3.png",
+      "runtimeFile": "runtime/copper-steps-snatch-foe-3.webp",
+      "sha256": "3bdc7f8de5baeb5017f952fb6b5bfb20acdfbceb88034be7c2e8e4232a046ae3",
+      "runtimeSha256": "9ef4c6e61174a3dd63eb14342e89906deaf0821f94c582ee8c5ab971737906ce",
+      "width": 872,
+      "height": 872,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/copper-steps-snatch-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "copper-steps-snatch-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as copper-steps-snatch-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Тихий Седьмой комнаты 3: Серый плащ без знаков, короткий клинок, ручной арбалет под полой. Говорит шёпотом и имени не называет. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "copper-steps-snatch-foe-4",
+      "title": "Тихий Седьмой комнаты 4",
+      "file": "copper-steps-snatch-foe-4.png",
+      "runtimeFile": "runtime/copper-steps-snatch-foe-4.webp",
+      "sha256": "6edef5ffcb0a697931dfffb677f0d3f894e0a6606c81a7d6161157c854061949",
+      "runtimeSha256": "dbbefe944946f0c02e674e95c9e4a1e39ddfe97e9e1a88f7566cfd6593dea65b",
+      "width": 913,
+      "height": 913,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/copper-steps-snatch-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "copper-steps-snatch-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as copper-steps-snatch-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Тихий Седьмой комнаты 4: Серый плащ без знаков, короткий клинок, ручной арбалет под полой. Говорит шёпотом и имени не называет. This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-2",
+      "title": "Караульный Нити 2",
+      "file": "white-thread-cordon-foe-2.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-2.webp",
+      "sha256": "3be738685414e8e1d3e568bb3c9262e68a6f46f51c4e99c354d8894e872e9b65",
+      "runtimeSha256": "32f720c5b7040c0ca9b19681bc87e782dcced6b863442a55aff499d624e78761",
+      "width": 921,
+      "height": 921,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-2.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-2"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 2: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-3",
+      "title": "Караульный Нити 3",
+      "file": "white-thread-cordon-foe-3.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-3.webp",
+      "sha256": "bd5099a4e9dc1eaf1bf09bf7f036297b192916f154b820c8262d9f65ded4d831",
+      "runtimeSha256": "9032c99699524bcfab5b47333ccaf4029744111ffe1015dc0471441bd44d1666",
+      "width": 888,
+      "height": 888,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-3.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-3"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 3: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-4",
+      "title": "Караульный Нити 4",
+      "file": "white-thread-cordon-foe-4.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-4.webp",
+      "sha256": "7bfe2391f16f21150123b385f82a0c84cc5d6bc7e70c965a3cba4805c521ec2f",
+      "runtimeSha256": "750aaa57ac128ef40beb4459c268564f88edf1715b758e4e5be734341ee70ca3",
+      "width": 844,
+      "height": 844,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-4.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-4"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 4: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-5",
+      "title": "Караульный Нити 5",
+      "file": "white-thread-cordon-foe-5.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-5.webp",
+      "sha256": "37224e3982a96488b27abb60b1f021b56f87d152536117060fb0627f1510ca80",
+      "runtimeSha256": "e4842f3cbfdd6a235e9b0805621dd18df6779465da1df63e42873bdf151961fe",
+      "width": 946,
+      "height": 946,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-5.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-5"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 5: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-6",
+      "title": "Караульный Нити 6",
+      "file": "white-thread-cordon-foe-6.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-6.webp",
+      "sha256": "90c41c78c4e2d06530a67f5789ef56b03cf65108b567d952348f4a0e8e1910fe",
+      "runtimeSha256": "f22e3cb24a12a7221a530ab98a65468e90b2dea4839eb23f7430d361a7bbe0e5",
+      "width": 871,
+      "height": 871,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-6.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-6"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 6: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a young face under oversized borrowed gear, a satchel across the chest; nervous crouch, weapon held in both hands; accent colour faded teal. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-7",
+      "title": "Караульный Нити 7",
+      "file": "white-thread-cordon-foe-7.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-7.webp",
+      "sha256": "dea5b7d4537d3ad7af95db3b7aba85aca53aafb628ad8129fa859485c139c82d",
+      "runtimeSha256": "e4f295eeedaf851605a90541773bd0d3d77705a54964625d1e3ac34d57b9adc4",
+      "width": 866,
+      "height": 866,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-7.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-7"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 7: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a grizzled veteran with a grey moustache and a notched weapon; steady guard stance, shield or off-hand forward; accent colour plum purple. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
+    },
+    {
+      "id": "white-thread-cordon-foe-8",
+      "title": "Караульный Нити 8",
+      "file": "white-thread-cordon-foe-8.png",
+      "runtimeFile": "runtime/white-thread-cordon-foe-8.webp",
+      "sha256": "789281d566497a1a2a9c4c1be02515488bde298bc474ebef23d85b46e6e87872",
+      "runtimeSha256": "543b7e99e7ddf77afc47bd25f1361c16d909edd5e553c2476854f8226b671452",
+      "width": 1145,
+      "height": 1145,
+      "alpha": true,
+      "generated": "2026-12-01",
+      "source": "codex-cli imagegen",
+      "originalFile": "foe-art-all-2026-12-01/glass-republic/out/white-thread-cordon-foe-8.png",
+      "revealFromEvening": 1,
+      "subjects": [
+        "white-thread-cordon-foe-8"
+      ],
+      "kind": "token",
+      "prompt": "Generate one image and save it as white-thread-cordon-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Караульный Нити 8: Белая нитка на рукаве, копьё, круглый щит, жетон с молочным стеклом на груди. Говорит «по распоряжению» и не уточняет чьему. This figure is one of 7 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a rust-red sash and mismatched armour pieces, left-handed, a feather charm at the shoulder; side-on lunge; accent colour bone white. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated political-intrigue fantasy for adult audiences only (21+), painterly oil and gouache with restrained ink lines, crisp readable silhouettes and a muted, slightly desaturated finish; Vitrazh, a small city republic whose capital lives behind glass: tall double-paned windows, pale stone arcades and wrought-iron balconies over a wide parade square by a slow canal, a high gallery of signal frames holding large panes of coloured glass, stained-glass light falling in soft coloured patches across stone, parquet and faces, long regimental banners of plain colour fields hanging from poles and railings; palette of smoke grey and slate blue, cold window-glass silver, deep ink black, worn brass and copper, faded banner crimson, bottle green, cobalt blue and milky white glass, with warm candle-gold accents; the quiet tension of polite threats, watchful eyes and closed doors; every person shown is clearly a mature adult. Weapons are only blades, spears, axes and crossbows, kept lowered or sheathed; no firearms, no guns, no gunpowder, no cannons, none exist in this world. Banners and glass panes show only plain colour fields and simple geometric shapes; papers, letters, seals and notices carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no torture, no anatomy, no weapons pointed at the viewer. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
+      "references": []
     }
   ]
 }

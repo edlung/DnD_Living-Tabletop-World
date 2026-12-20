@@ -1,9 +1,8 @@
 import { defineConfig } from 'vitest/config';
 
 /**
- * Two projects:
- * - unit: fast, deterministic, no external services (`pnpm test`).
- * - integration: needs PostgreSQL from DATABASE_URL (`pnpm test:integration`).
+ * One project since offline Stage 1270 (`pnpm test`): fast, deterministic, no external services;
+ * the integration project left with the server and its database.
  * Workspace packages resolve to their TypeScript sources via the
  * `@ltw/source` export condition, so tests never depend on a prior build.
  */
@@ -20,19 +19,8 @@ export default defineConfig({
         test: {
           name: 'unit',
           include: ['**/*.test.ts'],
-          exclude: [...exclude, '**/*.integration.test.ts'],
-          environment: 'node',
-        },
-      },
-      {
-        extends: true,
-        test: {
-          name: 'integration',
-          include: ['**/*.integration.test.ts'],
           exclude,
           environment: 'node',
-          testTimeout: 30_000,
-          hookTimeout: 30_000,
         },
       },
     ],

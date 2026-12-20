@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ac0c3e542d74fdf3abbea7d5f8a2346b8448cc65296c0dd3dcd399f5d080aef3"
+   "digest": "4b9b6577d333e86ae6668537eafee61af582e56961373e1cfb52a26a322e23e0"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "57cb07fb27ad4838b81a947be75397b4599b58833bcef52016fbffbe636ea045"
+   "digest": "65568b0a283d87ad1bb9e631ddbfee53103a9a63548c5b6a824d4cb5497f60ef"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "5136de5a857e02db6a14639ac98441071d835b7605f97f610b60aff4eff52ea6"
+   "digest": "3412a266ac1e6108999ce38c2e13e12c19d080733f0d874c45d014e9c29a4673"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "b0ac895ab7deeb3d970435e1814762e4a9b19bd95c89fe29fd066da9bd459a70"
+   "digest": "2e6d2f8be3027f6f2e10439fee19f160559b6b3cd35164bf60747ca4ed0ef54a"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "6b51fce21cb0c0ef29f6fbc48ed6a7070a74e3a0239445ca25db9bf3d3c746f0"
+   "digest": "16ae00a6a50786ce15e5d31b15d409c2cd4ea2a57c25f5d15746c6d64eeeadfa"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "04cc65770aaf38ced82b01a6ec42d1cd8336c34f9ea3d8100c51c8f0119d9c54"
+   "digest": "a40ec8f49ddacd21f7d8ce47738684cae231f184c28f914a25acb265e735dc5a"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "573f3b3ab862dee4b39512e2c964387fdd9a1c7ea12cb235db8fcd9d66360f76",
-  "illustrations": "campaigns/noir-2026/strike-fund/assets/story-art/"
+  "sha256": "78e0b71a723eada251cb488aa8e83a138b16cd71f4ae08ffe93cb721e50c135e"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1116,6 +1115,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-c4d2df1e47.webp",
+   "sha256": "95b706b3523d9820488bda468f941d0ec044249eca9af2a1fca6e07461c72307",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2"
+    ],
+    "4-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "5-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "6-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4"
+    ],
+    "7-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5"
+    ],
+    "8-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5",
+     "yard-pressure-foe-6"
+    ]
+   },
+   "file": "foe-c4d2df1e47.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-c4d2df1e47.webp",
+   "sha256": "95b706b3523d9820488bda468f941d0ec044249eca9af2a1fca6e07461c72307",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Наёмный сопровождающий",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2"
+    ],
+    "4-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "5-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3"
+    ],
+    "6-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4"
+    ],
+    "7-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5"
+    ],
+    "8-players": [
+     "yard-pressure-foe-1",
+     "yard-pressure-foe-2",
+     "yard-pressure-foe-3",
+     "yard-pressure-foe-4",
+     "yard-pressure-foe-5",
+     "yard-pressure-foe-6"
+    ]
+   },
+   "file": "foe-c4d2df1e47--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-c4d2df1e47.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-3b19ad4605.webp",
+   "sha256": "4b57cc357c296c2b5f3aad720ed596e5dd8a298d2ffd2f347678d44de46ae9f2",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сторож заказчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2"
+    ],
+    "4-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3"
+    ],
+    "5-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3"
+    ],
+    "6-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4"
+    ],
+    "7-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4",
+     "press-doorway-foe-5"
+    ],
+    "8-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4",
+     "press-doorway-foe-5",
+     "press-doorway-foe-6"
+    ]
+   },
+   "file": "foe-3b19ad4605.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-3b19ad4605.webp",
+   "sha256": "4b57cc357c296c2b5f3aad720ed596e5dd8a298d2ffd2f347678d44de46ae9f2",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сторож заказчика",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2"
+    ],
+    "4-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3"
+    ],
+    "5-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3"
+    ],
+    "6-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4"
+    ],
+    "7-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4",
+     "press-doorway-foe-5"
+    ],
+    "8-players": [
+     "press-doorway-foe-1",
+     "press-doorway-foe-2",
+     "press-doorway-foe-3",
+     "press-doorway-foe-4",
+     "press-doorway-foe-5",
+     "press-doorway-foe-6"
+    ]
+   },
+   "file": "foe-3b19ad4605--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-3b19ad4605.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-a550a56ccc.webp",
+   "sha256": "ab2ee8783d5e01aa79b9f9b4bf90e2cce134422fedcdde497610cfaa3aa74776",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Складской сопровождающий",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2"
+    ],
+    "4-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3"
+    ],
+    "5-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3"
+    ],
+    "6-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4"
+    ],
+    "7-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4",
+     "store-exit-foe-5"
+    ],
+    "8-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4",
+     "store-exit-foe-5",
+     "store-exit-foe-6"
+    ]
+   },
+   "file": "foe-a550a56ccc.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-a550a56ccc.webp",
+   "sha256": "ab2ee8783d5e01aa79b9f9b4bf90e2cce134422fedcdde497610cfaa3aa74776",
+   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Складской сопровождающий",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2"
+    ],
+    "4-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3"
+    ],
+    "5-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3"
+    ],
+    "6-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4"
+    ],
+    "7-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4",
+     "store-exit-foe-5"
+    ],
+    "8-players": [
+     "store-exit-foe-1",
+     "store-exit-foe-2",
+     "store-exit-foe-3",
+     "store-exit-foe-4",
+     "store-exit-foe-5",
+     "store-exit-foe-6"
+    ]
+   },
+   "file": "foe-a550a56ccc--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-a550a56ccc.webp"
+  },
+  {
    "source": "campaigns/noir-2026/strike-fund/assets/table/npcs-lidia-ryabtseva.webp",
    "sha256": "a4cb064206a8c178278cd0eaa562a376bac64a13c31138a52bfcc82636df6fda",
    "originalSha256": "d2603f0be3ea288c20d13004973dfb8fe6f55116af31341cd4f88994ba48ca0a",
@@ -1508,960 +1807,6 @@
     ],
     "8-players": [
      "dry-store"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-c4d2df1e47.webp",
-   "sha256": "95b706b3523d9820488bda468f941d0ec044249eca9af2a1fca6e07461c72307",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-1"
-    ],
-    "4-players": [
-     "yard-pressure-foe-1"
-    ],
-    "5-players": [
-     "yard-pressure-foe-1"
-    ],
-    "6-players": [
-     "yard-pressure-foe-1"
-    ],
-    "7-players": [
-     "yard-pressure-foe-1"
-    ],
-    "8-players": [
-     "yard-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-c4d2df1e47.webp",
-   "sha256": "95b706b3523d9820488bda468f941d0ec044249eca9af2a1fca6e07461c72307",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Наёмный сопровождающий",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-1"
-    ],
-    "4-players": [
-     "yard-pressure-foe-1"
-    ],
-    "5-players": [
-     "yard-pressure-foe-1"
-    ],
-    "6-players": [
-     "yard-pressure-foe-1"
-    ],
-    "7-players": [
-     "yard-pressure-foe-1"
-    ],
-    "8-players": [
-     "yard-pressure-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "7a19e5546edace8d588f4ced64238f2aae5180ec49956f7186130010cbf37d0e",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 1. Наёмный сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-2"
-    ],
-    "4-players": [
-     "yard-pressure-foe-2"
-    ],
-    "5-players": [
-     "yard-pressure-foe-2"
-    ],
-    "6-players": [
-     "yard-pressure-foe-2"
-    ],
-    "7-players": [
-     "yard-pressure-foe-2"
-    ],
-    "8-players": [
-     "yard-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "7a19e5546edace8d588f4ced64238f2aae5180ec49956f7186130010cbf37d0e",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 1. Наёмный сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "yard-pressure-foe-2"
-    ],
-    "4-players": [
-     "yard-pressure-foe-2"
-    ],
-    "5-players": [
-     "yard-pressure-foe-2"
-    ],
-    "6-players": [
-     "yard-pressure-foe-2"
-    ],
-    "7-players": [
-     "yard-pressure-foe-2"
-    ],
-    "8-players": [
-     "yard-pressure-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "f85bcdbf8d3132d2a39b50284f93600387d238db6a77e9000b0d62510b940fce",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 2. Наёмный сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "yard-pressure-foe-3"
-    ],
-    "5-players": [
-     "yard-pressure-foe-3"
-    ],
-    "6-players": [
-     "yard-pressure-foe-3"
-    ],
-    "7-players": [
-     "yard-pressure-foe-3"
-    ],
-    "8-players": [
-     "yard-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "f85bcdbf8d3132d2a39b50284f93600387d238db6a77e9000b0d62510b940fce",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 2. Наёмный сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "yard-pressure-foe-3"
-    ],
-    "5-players": [
-     "yard-pressure-foe-3"
-    ],
-    "6-players": [
-     "yard-pressure-foe-3"
-    ],
-    "7-players": [
-     "yard-pressure-foe-3"
-    ],
-    "8-players": [
-     "yard-pressure-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "6c14c022e730f59a459d9c2c0bf54221c119642d923fb795a9970fbf13327be8",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 3. Наёмный сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "yard-pressure-foe-4"
-    ],
-    "7-players": [
-     "yard-pressure-foe-4"
-    ],
-    "8-players": [
-     "yard-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "6c14c022e730f59a459d9c2c0bf54221c119642d923fb795a9970fbf13327be8",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 3. Наёмный сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "yard-pressure-foe-4"
-    ],
-    "7-players": [
-     "yard-pressure-foe-4"
-    ],
-    "8-players": [
-     "yard-pressure-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "ebf5ab7c437369dd10bb7a25070267bcad4f8222bf8fe7a39ed0c5e4017bb15e",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 4. Наёмный сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "yard-pressure-foe-5"
-    ],
-    "8-players": [
-     "yard-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "ebf5ab7c437369dd10bb7a25070267bcad4f8222bf8fe7a39ed0c5e4017bb15e",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 4. Наёмный сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "yard-pressure-foe-5"
-    ],
-    "8-players": [
-     "yard-pressure-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "7e569942b76a3fc73c3833bb8607ed1dca0038ae373b3e128f93c100c03d8bfb",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 5. Наёмный сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "yard-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "7e569942b76a3fc73c3833bb8607ed1dca0038ae373b3e128f93c100c03d8bfb",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 5. Наёмный сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "yard-pressure-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-3b19ad4605.webp",
-   "sha256": "4b57cc357c296c2b5f3aad720ed596e5dd8a298d2ffd2f347678d44de46ae9f2",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сторож заказчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "press-doorway-foe-1"
-    ],
-    "4-players": [
-     "press-doorway-foe-1"
-    ],
-    "5-players": [
-     "press-doorway-foe-1"
-    ],
-    "6-players": [
-     "press-doorway-foe-1"
-    ],
-    "7-players": [
-     "press-doorway-foe-1"
-    ],
-    "8-players": [
-     "press-doorway-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-3b19ad4605.webp",
-   "sha256": "4b57cc357c296c2b5f3aad720ed596e5dd8a298d2ffd2f347678d44de46ae9f2",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сторож заказчика",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "press-doorway-foe-1"
-    ],
-    "4-players": [
-     "press-doorway-foe-1"
-    ],
-    "5-players": [
-     "press-doorway-foe-1"
-    ],
-    "6-players": [
-     "press-doorway-foe-1"
-    ],
-    "7-players": [
-     "press-doorway-foe-1"
-    ],
-    "8-players": [
-     "press-doorway-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "a427c6c64ad8502dd9b230c92ee8fb4c735512a05d9f61f4ce5ff62ef9da12f1",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 6. Сторож заказчика",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "press-doorway-foe-2"
-    ],
-    "4-players": [
-     "press-doorway-foe-2"
-    ],
-    "5-players": [
-     "press-doorway-foe-2"
-    ],
-    "6-players": [
-     "press-doorway-foe-2"
-    ],
-    "7-players": [
-     "press-doorway-foe-2"
-    ],
-    "8-players": [
-     "press-doorway-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "a427c6c64ad8502dd9b230c92ee8fb4c735512a05d9f61f4ce5ff62ef9da12f1",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 6. Сторож заказчика",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "press-doorway-foe-2"
-    ],
-    "4-players": [
-     "press-doorway-foe-2"
-    ],
-    "5-players": [
-     "press-doorway-foe-2"
-    ],
-    "6-players": [
-     "press-doorway-foe-2"
-    ],
-    "7-players": [
-     "press-doorway-foe-2"
-    ],
-    "8-players": [
-     "press-doorway-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "fbe9e8ee99dc25a38b7566fbca0c6588b6e0966567d93fed02b2b040edea3ef1",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 7. Сторож заказчика",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "press-doorway-foe-3"
-    ],
-    "5-players": [
-     "press-doorway-foe-3"
-    ],
-    "6-players": [
-     "press-doorway-foe-3"
-    ],
-    "7-players": [
-     "press-doorway-foe-3"
-    ],
-    "8-players": [
-     "press-doorway-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "fbe9e8ee99dc25a38b7566fbca0c6588b6e0966567d93fed02b2b040edea3ef1",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 7. Сторож заказчика",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "press-doorway-foe-3"
-    ],
-    "5-players": [
-     "press-doorway-foe-3"
-    ],
-    "6-players": [
-     "press-doorway-foe-3"
-    ],
-    "7-players": [
-     "press-doorway-foe-3"
-    ],
-    "8-players": [
-     "press-doorway-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "53155eadce944c2d55107666a5f5127e0864d4886edc763bd706c75c504f1c34",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 8. Сторож заказчика",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "press-doorway-foe-4"
-    ],
-    "7-players": [
-     "press-doorway-foe-4"
-    ],
-    "8-players": [
-     "press-doorway-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "53155eadce944c2d55107666a5f5127e0864d4886edc763bd706c75c504f1c34",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 8. Сторож заказчика",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "press-doorway-foe-4"
-    ],
-    "7-players": [
-     "press-doorway-foe-4"
-    ],
-    "8-players": [
-     "press-doorway-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "9c03af35d1b70259ec97ae091df0ec45ba499699ac513da603bfa0bfb46d328d",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 9. Сторож заказчика",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "press-doorway-foe-5"
-    ],
-    "8-players": [
-     "press-doorway-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "9c03af35d1b70259ec97ae091df0ec45ba499699ac513da603bfa0bfb46d328d",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 9. Сторож заказчика",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "press-doorway-foe-5"
-    ],
-    "8-players": [
-     "press-doorway-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "b5c3a846ea7cfaf8938a8afd278ffc449402c6dd0d626ce603b29be43366119f",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 4. Сторож заказчика",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "press-doorway-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "b5c3a846ea7cfaf8938a8afd278ffc449402c6dd0d626ce603b29be43366119f",
-   "originalSha256": "1d3f4766097851160515b2dc131a58c890a3c7b159697c193aec2a0d2c3aed58",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-2, cell 4. Сторож заказчика",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "press-doorway-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-a550a56ccc.webp",
-   "sha256": "ab2ee8783d5e01aa79b9f9b4bf90e2cce134422fedcdde497610cfaa3aa74776",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Складской сопровождающий",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "store-exit-foe-1"
-    ],
-    "4-players": [
-     "store-exit-foe-1"
-    ],
-    "5-players": [
-     "store-exit-foe-1"
-    ],
-    "6-players": [
-     "store-exit-foe-1"
-    ],
-    "7-players": [
-     "store-exit-foe-1"
-    ],
-    "8-players": [
-     "store-exit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/table/foes-foe-a550a56ccc.webp",
-   "sha256": "ab2ee8783d5e01aa79b9f9b4bf90e2cce134422fedcdde497610cfaa3aa74776",
-   "originalSha256": "2877e84229287b5c7b738b5513a39349d123272ec7effd067fc435126b500f1a",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Складской сопровождающий",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "store-exit-foe-1"
-    ],
-    "4-players": [
-     "store-exit-foe-1"
-    ],
-    "5-players": [
-     "store-exit-foe-1"
-    ],
-    "6-players": [
-     "store-exit-foe-1"
-    ],
-    "7-players": [
-     "store-exit-foe-1"
-    ],
-    "8-players": [
-     "store-exit-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "595791cd6479aee19891ec46c0d7a0696f36979332fc45ba7c82c45d5024a3e4",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 11. Складской сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "store-exit-foe-2"
-    ],
-    "4-players": [
-     "store-exit-foe-2"
-    ],
-    "5-players": [
-     "store-exit-foe-2"
-    ],
-    "6-players": [
-     "store-exit-foe-2"
-    ],
-    "7-players": [
-     "store-exit-foe-2"
-    ],
-    "8-players": [
-     "store-exit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "595791cd6479aee19891ec46c0d7a0696f36979332fc45ba7c82c45d5024a3e4",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 11. Складской сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "store-exit-foe-2"
-    ],
-    "4-players": [
-     "store-exit-foe-2"
-    ],
-    "5-players": [
-     "store-exit-foe-2"
-    ],
-    "6-players": [
-     "store-exit-foe-2"
-    ],
-    "7-players": [
-     "store-exit-foe-2"
-    ],
-    "8-players": [
-     "store-exit-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "161674487bee2377a2b75ff8758cbcd7e61ce49a3726c5ad4168c7501361040d",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 12. Складской сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "store-exit-foe-3"
-    ],
-    "5-players": [
-     "store-exit-foe-3"
-    ],
-    "6-players": [
-     "store-exit-foe-3"
-    ],
-    "7-players": [
-     "store-exit-foe-3"
-    ],
-    "8-players": [
-     "store-exit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "161674487bee2377a2b75ff8758cbcd7e61ce49a3726c5ad4168c7501361040d",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 12. Складской сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "store-exit-foe-3"
-    ],
-    "5-players": [
-     "store-exit-foe-3"
-    ],
-    "6-players": [
-     "store-exit-foe-3"
-    ],
-    "7-players": [
-     "store-exit-foe-3"
-    ],
-    "8-players": [
-     "store-exit-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "d79ad15ba49849924c5848a16e3e66a283266737dabf54beb01e2efbbdb09bcd",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 13. Складской сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "store-exit-foe-4"
-    ],
-    "7-players": [
-     "store-exit-foe-4"
-    ],
-    "8-players": [
-     "store-exit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "d79ad15ba49849924c5848a16e3e66a283266737dabf54beb01e2efbbdb09bcd",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 13. Складской сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "store-exit-foe-4"
-    ],
-    "7-players": [
-     "store-exit-foe-4"
-    ],
-    "8-players": [
-     "store-exit-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "119750aab37c861b8080a57eccf9cf993ba735937e6802e7f74616a0795b83bc",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 14. Складской сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "store-exit-foe-5"
-    ],
-    "8-players": [
-     "store-exit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "119750aab37c861b8080a57eccf9cf993ba735937e6802e7f74616a0795b83bc",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 14. Складской сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "store-exit-foe-5"
-    ],
-    "8-players": [
-     "store-exit-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "e75020beb53804d01999332856f429bc7489bf576643eb7c9b43b760ba2a7766",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 15. Складской сопровождающий",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "store-exit-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/strike-fund/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "e75020beb53804d01999332856f429bc7489bf576643eb7c9b43b760ba2a7766",
-   "originalSha256": "85bc8e362230c73f324b30074d7f0fa03dae56cd4d7b1c715e0f150250aeb367",
-   "generated": "2026-12-12",
-   "prompt": "Sheet strike-fund, cell 15. Складской сопровождающий",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "store-exit-foe-6"
     ]
    }
   },

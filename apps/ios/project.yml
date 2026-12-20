@@ -17,7 +17,8 @@ settings:
     SWIFT_VERSION: '5.0'
     TARGETED_DEVICE_FAMILY: '1,2'
     CODE_SIGN_STYLE: Automatic
-    ENABLE_USER_SCRIPT_SANDBOXING: true
+    # The table client's copy reads apps/table/dist, a folder Xcode does not know of.
+    ENABLE_USER_SCRIPT_SANDBOXING: false
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
   configs:
     Debug:
@@ -34,6 +35,36 @@ targetTemplates:
     dependencies:
       - package: LTWShell
         product: LTWShell
+    # The table client, built by `pnpm run table:build`, goes into the app as its `table` folder
+    # (offline Stage 1280); `TableScheme` serves it at ltw://table. Without a build the app fails
+    # here, not on the device.
+    preBuildScripts:
+      - name: Bundle the table client
+        basedOnDependencyAnalysis: false
+        script: |
+          set -euo pipefail
+          source="$SRCROOT/../table/dist"
+          if [ ! -f "$source/index.html" ]; then
+            echo "error: the table client is not built; run pnpm run table:build in the repository first"
+            exit 1
+          fi
+          target="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/table"
+          mkdir -p "$target"
+          rsync -a --delete --exclude sw.js "$source/" "$target/"
+          # LTW Player carries only the starter books of a library build (offline Stage 1330): the
+          # players' phones open heroes from their codes, the DM's iPad holds the library.
+          if [ "$PRODUCT_NAME" = "LTWPlayer" ] && [ -f "$target/packs/precache.json" ]; then
+            /usr/bin/python3 - "$target/packs" <<'PY'
+          import json, shutil, sys, pathlib
+          packs = pathlib.Path(sys.argv[1])
+          keep = set(json.loads((packs / "precache.json").read_text()))
+          for folder in packs.iterdir():
+              if folder.is_dir() and folder.name not in keep:
+                  shutil.rmtree(folder)
+          index = [b for b in json.loads((packs / "index.json").read_text()) if b["id"] in keep]
+          (packs / "index.json").write_text(json.dumps(index, ensure_ascii=False))
+          PY
+          fi
     info:
       properties:
         CFBundleDisplayName: $(PRODUCT_NAME)
@@ -42,14 +73,8 @@ targetTemplates:
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [en, ru]
         LSRequiresIPhoneOS: true
-        LTWDefaultServer: https://ltw.vardahei.tech
         LTWAllowsLoopback: $(LTW_ALLOWS_LOOPBACK)
         ITSAppUsesNonExemptEncryption: false
-        NSCameraUsageDescription: The camera scans the table’s QR code. Nothing it sees leaves the device.
-        NSMicrophoneUsageDescription: The microphone is for the table’s voice chat. Its sound goes only to the people at the table.
-        NSLocalNetworkUsageDescription: The app connects to the game’s server on your home network, such as the DM’s laptop.
-        NSAppTransportSecurity:
-          NSAllowsLocalNetworking: true
         UILaunchScreen:
           UIColorName: LaunchBackground
           UIImageName: LaunchEmblem
@@ -76,6 +101,11 @@ targets:
       path: Player/Info.plist
       properties:
         LTWAppKind: player
+        NSCameraUsageDescription: The camera scans a hero’s QR code. Nothing it sees leaves the device.
+        # A hero's QR code from LTW DM opens the hero's card here (offline Stage 1280).
+        CFBundleURLTypes:
+          - CFBundleURLName: tech.vardahei.ltw.player.hero
+            CFBundleURLSchemes: [ltwplayer]
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
           UISceneConfigurations:

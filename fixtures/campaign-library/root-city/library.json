@@ -3,7 +3,7 @@
  "title": "Город на спине Сада",
  "genre": "Соларпанк и первый контакт",
  "audience": "12+",
- "pitch": "К солнечным террасам города Листовой Мост подходит самостоятельный движущийся Сад. Его ветви отвечают на тени, но одинаковый изгиб бывает вопросом, приглашением или ещё не оконченным словом. Вам предстоит выработать первый проверенный разговор, узнать, кто именно говорит, и решить, хотите ли вы стать гостями на чьей-то живой спине.",
+ "pitch": "К солнечным террасам города Листовой Мост подходит самостоятельный движущийся Сад. Его ветви отвечают на тени, но одинаковый изгиб бывает вопросом, приглашением или ещё не оконченным словом. До праздника летнего света, после которого Сад уйдёт дальше по долине, меньше недели, а горожанам не терпится ответить ему всем Мостом разом. Вам предстоит выработать первый проверенный разговор и решить, хотите ли вы стать гостями на чьей-то живой спине.",
  "tone": "Удивление, осторожный юмор, исследовательская смелость и уважение к собеседнику, который вправе остаться непонятным.",
  "duration": "8 сессий; 180 минут: 15 минут начала и воспоминаний, три сцены по 45 минут, перерыв 15 минут после второй сцены, 15 минут завершения.",
  "cover": "campaigns/mixed-ages-2026/root-city/illustrations/opening.webp",
@@ -14,41 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "3a53db6759f803098538ff4f1181f77f7127064a398d89b489050fc1ffb46556"
+   "digest": "f2caadda56070ee8dd870b57ab7a3b29ceb2c071bc417dcb1790b416f7cb7809"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "6e3ec36988d7a35d8a0ecf3d4ac1705ad34e5adc2d342cbd2f7c06ccb0fbffc2"
+   "digest": "ff3376cfeaeaadc8c3fc35d166d6e9fce1e8bf54c0d7b799072d9e595091034f"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "17ebc48d1f201be8855645b3c141b23574a09675d081aaf7d48321e419101af7"
+   "digest": "9e253fbb139a7f21432ceeeac70b4770cc4df59415c847ecf2d4a7c81d3c8530"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "7b398f97a9655a28314dbaf09d3310ca3811a16e200c313ae591c044ac4e44a6"
+   "digest": "74fbb94d4b820f28374bd6e33fe7b1fceb05c221f82f720cf739a0469480f8ed"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "16c1fc12f236d4ba7317e1c29798f6976eb3ff5bb406188733dffc2a3b75007d"
+   "digest": "c122853f186048ad28fe1136e65ec3c6327ec9904f09a05228beda4bcd56192b"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "6588f08225c798ce5a7a3bcab7bf9799e03ad8a21d04cc40d960fd4144b88f1f",
-  "illustrations": "campaigns/mixed-ages-2026/root-city/assets/story-art/"
+  "sha256": "637fb3b2f4bb283272c676364a8fdfd6538d52e88f36932b094f3a52cf9fa44a"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1053,6 +1052,258 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-abc4bac753.webp",
+   "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2"
+    ],
+    "4-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3"
+    ],
+    "5-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3"
+    ],
+    "6-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3",
+     "screen-match-foe-4"
+    ],
+    "7-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3",
+     "screen-match-foe-4",
+     "screen-match-foe-5"
+    ]
+   },
+   "file": "foe-abc4bac753.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-abc4bac753.webp",
+   "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2"
+    ],
+    "4-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3"
+    ],
+    "5-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3"
+    ],
+    "6-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3",
+     "screen-match-foe-4"
+    ],
+    "7-players": [
+     "screen-match-foe-1",
+     "screen-match-foe-2",
+     "screen-match-foe-3",
+     "screen-match-foe-4",
+     "screen-match-foe-5"
+    ]
+   },
+   "file": "foe-abc4bac753--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-abc4bac753.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-d277c1fc8a.webp",
+   "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2"
+    ],
+    "4-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3"
+    ],
+    "5-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3"
+    ],
+    "6-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3",
+     "support-trial-foe-4"
+    ],
+    "7-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3",
+     "support-trial-foe-4",
+     "support-trial-foe-5"
+    ]
+   },
+   "file": "foe-d277c1fc8a.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-d277c1fc8a.webp",
+   "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2"
+    ],
+    "4-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3"
+    ],
+    "5-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3"
+    ],
+    "6-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3",
+     "support-trial-foe-4"
+    ],
+    "7-players": [
+     "support-trial-foe-1",
+     "support-trial-foe-2",
+     "support-trial-foe-3",
+     "support-trial-foe-4",
+     "support-trial-foe-5"
+    ]
+   },
+   "file": "foe-d277c1fc8a--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-d277c1fc8a.webp"
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-79b2dd8c63.webp",
+   "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пружинный испытатель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2"
+    ],
+    "4-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3"
+    ],
+    "5-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3"
+    ],
+    "6-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3",
+     "deck-rehearsal-foe-4"
+    ],
+    "7-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3",
+     "deck-rehearsal-foe-4",
+     "deck-rehearsal-foe-5"
+    ]
+   },
+   "file": "foe-79b2dd8c63.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-79b2dd8c63.webp",
+   "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
+   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Пружинный испытатель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2"
+    ],
+    "4-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3"
+    ],
+    "5-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3"
+    ],
+    "6-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3",
+     "deck-rehearsal-foe-4"
+    ],
+    "7-players": [
+     "deck-rehearsal-foe-1",
+     "deck-rehearsal-foe-2",
+     "deck-rehearsal-foe-3",
+     "deck-rehearsal-foe-4",
+     "deck-rehearsal-foe-5"
+    ]
+   },
+   "file": "foe-79b2dd8c63--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-79b2dd8c63.webp"
+  },
+  {
    "source": "campaigns/mixed-ages-2026/root-city/assets/table/npcs-ira-fen.webp",
    "sha256": "9a3e57b6ff120b9d10b2dba3e42c023ce9242d3e7b44af3a0d214516166e8a69",
    "originalSha256": "fd9f91fd8b54a84185c544358e0830a2320ab1210387f114146b2b8d58dbc60d",
@@ -1439,762 +1690,6 @@
     ],
     "7-players": [
      "low-deck"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-abc4bac753.webp",
-   "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "screen-match-foe-1"
-    ],
-    "4-players": [
-     "screen-match-foe-1"
-    ],
-    "5-players": [
-     "screen-match-foe-1"
-    ],
-    "6-players": [
-     "screen-match-foe-1"
-    ],
-    "7-players": [
-     "screen-match-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-abc4bac753.webp",
-   "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "screen-match-foe-1"
-    ],
-    "4-players": [
-     "screen-match-foe-1"
-    ],
-    "5-players": [
-     "screen-match-foe-1"
-    ],
-    "6-players": [
-     "screen-match-foe-1"
-    ],
-    "7-players": [
-     "screen-match-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "47ce7674b5d7d89f4e72c474fadb49e632d6326b6d026edf4c666b78d69a9094",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 1. Шагающая учебная ширма",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "screen-match-foe-2"
-    ],
-    "4-players": [
-     "screen-match-foe-2"
-    ],
-    "5-players": [
-     "screen-match-foe-2"
-    ],
-    "6-players": [
-     "screen-match-foe-2"
-    ],
-    "7-players": [
-     "screen-match-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "47ce7674b5d7d89f4e72c474fadb49e632d6326b6d026edf4c666b78d69a9094",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 1. Шагающая учебная ширма",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "screen-match-foe-2"
-    ],
-    "4-players": [
-     "screen-match-foe-2"
-    ],
-    "5-players": [
-     "screen-match-foe-2"
-    ],
-    "6-players": [
-     "screen-match-foe-2"
-    ],
-    "7-players": [
-     "screen-match-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "e726e7f7644aef3a03911fdf2bde0a35bbd022c498ac09e027c57a8f28b47910",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 2. Шагающая учебная ширма",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "screen-match-foe-3"
-    ],
-    "5-players": [
-     "screen-match-foe-3"
-    ],
-    "6-players": [
-     "screen-match-foe-3"
-    ],
-    "7-players": [
-     "screen-match-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "e726e7f7644aef3a03911fdf2bde0a35bbd022c498ac09e027c57a8f28b47910",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 2. Шагающая учебная ширма",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "screen-match-foe-3"
-    ],
-    "5-players": [
-     "screen-match-foe-3"
-    ],
-    "6-players": [
-     "screen-match-foe-3"
-    ],
-    "7-players": [
-     "screen-match-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "95bdf34d8ef3b2b06fb053c4c8bec8ebd03049374838e4dfa3a7461f8f9bbc2e",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 3. Шагающая учебная ширма",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "screen-match-foe-4"
-    ],
-    "7-players": [
-     "screen-match-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "95bdf34d8ef3b2b06fb053c4c8bec8ebd03049374838e4dfa3a7461f8f9bbc2e",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 3. Шагающая учебная ширма",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "screen-match-foe-4"
-    ],
-    "7-players": [
-     "screen-match-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "78d28670b1d1085e84f44fadaf5c01c0f9c0c377bc52b1f3d06a00b2a2e755c7",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 4. Шагающая учебная ширма",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "screen-match-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "78d28670b1d1085e84f44fadaf5c01c0f9c0c377bc52b1f3d06a00b2a2e755c7",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 4. Шагающая учебная ширма",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "screen-match-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-d277c1fc8a.webp",
-   "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "support-trial-foe-1"
-    ],
-    "4-players": [
-     "support-trial-foe-1"
-    ],
-    "5-players": [
-     "support-trial-foe-1"
-    ],
-    "6-players": [
-     "support-trial-foe-1"
-    ],
-    "7-players": [
-     "support-trial-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-d277c1fc8a.webp",
-   "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "support-trial-foe-1"
-    ],
-    "4-players": [
-     "support-trial-foe-1"
-    ],
-    "5-players": [
-     "support-trial-foe-1"
-    ],
-    "6-players": [
-     "support-trial-foe-1"
-    ],
-    "7-players": [
-     "support-trial-foe-1"
-    ]
-   },
-   "file": "encounter-actor-6--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7.webp",
-   "sha256": "7ff3a1c91aab4ed41018af2c7191586f34f3dbb4304cf8b37700455f141ad6f3",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 5. Учебная гибкая опора",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "support-trial-foe-2"
-    ],
-    "4-players": [
-     "support-trial-foe-2"
-    ],
-    "5-players": [
-     "support-trial-foe-2"
-    ],
-    "6-players": [
-     "support-trial-foe-2"
-    ],
-    "7-players": [
-     "support-trial-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-07.webp",
-   "file": "encounter-actor-7--figure.webp",
-   "sha256": "7ff3a1c91aab4ed41018af2c7191586f34f3dbb4304cf8b37700455f141ad6f3",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 5. Учебная гибкая опора",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp",
-   "subjects": {
-    "3-players": [
-     "support-trial-foe-2"
-    ],
-    "4-players": [
-     "support-trial-foe-2"
-    ],
-    "5-players": [
-     "support-trial-foe-2"
-    ],
-    "6-players": [
-     "support-trial-foe-2"
-    ],
-    "7-players": [
-     "support-trial-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "f850b0f700740e60cf656229b0f47f3106d67e07cd519b36cf5026c33411f6fd",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 6. Учебная гибкая опора",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "support-trial-foe-3"
-    ],
-    "5-players": [
-     "support-trial-foe-3"
-    ],
-    "6-players": [
-     "support-trial-foe-3"
-    ],
-    "7-players": [
-     "support-trial-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "f850b0f700740e60cf656229b0f47f3106d67e07cd519b36cf5026c33411f6fd",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 6. Учебная гибкая опора",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "4-players": [
-     "support-trial-foe-3"
-    ],
-    "5-players": [
-     "support-trial-foe-3"
-    ],
-    "6-players": [
-     "support-trial-foe-3"
-    ],
-    "7-players": [
-     "support-trial-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "9bef2ffe77bfd6c01c1c8d8a40f2b4b1b3a27f581b982c6d1099930833790f44",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 7. Учебная гибкая опора",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "support-trial-foe-4"
-    ],
-    "7-players": [
-     "support-trial-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "9bef2ffe77bfd6c01c1c8d8a40f2b4b1b3a27f581b982c6d1099930833790f44",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 7. Учебная гибкая опора",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "6-players": [
-     "support-trial-foe-4"
-    ],
-    "7-players": [
-     "support-trial-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "09b272c2219901dc1d16c4c26a9bad05eb36284975088daf60b4e341f799d186",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 8. Учебная гибкая опора",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "support-trial-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "09b272c2219901dc1d16c4c26a9bad05eb36284975088daf60b4e341f799d186",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 8. Учебная гибкая опора",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "support-trial-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-79b2dd8c63.webp",
-   "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "4-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/table/foes-foe-79b2dd8c63.webp",
-   "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
-   "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "4-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-1"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "4c31a940bc1be4177323a1c7668af215d6bcbd08690051ccee2f20fc7b251526",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 9. Пружинный испытатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "4-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "4c31a940bc1be4177323a1c7668af215d6bcbd08690051ccee2f20fc7b251526",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 9. Пружинный испытатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "3-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "4-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-2"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "3e85a5b19354afca42a8094e9ed0ea4a3ee673bac5f62151d8e30d4fa7a7709a",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 10. Пружинный испытатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "3e85a5b19354afca42a8094e9ed0ea4a3ee673bac5f62151d8e30d4fa7a7709a",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 10. Пружинный испытатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "4-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "5-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "6-players": [
-     "deck-rehearsal-foe-3"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "ad824aa73e4e3a4d51619c3aa6156ff3f1e7ae4657f1175571d4fbd0e95de61b",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 11. Пружинный испытатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "deck-rehearsal-foe-4"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "ad824aa73e4e3a4d51619c3aa6156ff3f1e7ae4657f1175571d4fbd0e95de61b",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 11. Пружинный испытатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "6-players": [
-     "deck-rehearsal-foe-4"
-    ],
-    "7-players": [
-     "deck-rehearsal-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "3f9d8096884484688366076096124b886bd604269acfe179256662135fe58c9e",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 12. Пружинный испытатель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "deck-rehearsal-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/mixed-ages-2026/root-city/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "3f9d8096884484688366076096124b886bd604269acfe179256662135fe58c9e",
-   "originalSha256": "9b137c7fb4d60a802cf081803d587b5269bc4c021f660d6c8b1332bba0f4c352",
-   "generated": "2026-12-12",
-   "prompt": "Sheet root-city, cell 12. Пружинный испытатель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "7-players": [
-     "deck-rehearsal-foe-5"
     ]
    }
   },

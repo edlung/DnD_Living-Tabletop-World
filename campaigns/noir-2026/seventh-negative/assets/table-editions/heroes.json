@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "nika-orl": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "timur-klen": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "sofya-lan": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yana-bruk": {
+      "gender": "f",
+      "build": "paladin-herald",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "arkady-res": {
+      "gender": "m",
+      "build": "bard-storyteller",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "mila-arzh": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "denis-vel": {
+      "gender": "m",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "ester-fon": {
+      "gender": "f",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-03",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-03 and his press of a button the session offered; this record is written by that session.",
+  "context": "Stages 1–3 of the campaign text fixes were merged (main 475ec355). Asked «есть дальнейшие этапы?», the session listed 510 major findings left and proposed: A local fixes of read-aloud text and dialogue (no decisions needed), B the weakest books' structure starting with six, C repeated twists within series, D the heroes' personal lines and style. It asked which stage first, offering «Local fixes, then 6 weakest» and «Six weakest books first».",
+  "words": ["есть дальнейшие этапы?", "Local fixes, then 6 weakest"],
+  "decision": "Stage A (local fixes) and then stage B on the six weakest books (museum-midnight, copper-canyon, storm-kitchen, dream-orchestra, silent-frequency, absent-voters) are authorized, each its own pull request (`work-orders/CAMPAIGN_TEXT_FIXES_AB_2026-12-03.md`). The other 13 weak books and stages C and D wait for his word. Deployment was not asked; merging and deploying stay the owner's."
+}

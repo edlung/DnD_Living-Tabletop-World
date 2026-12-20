@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "radan-seam": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "keya-larch": {
+      "gender": "f",
+      "build": "rogue-scout",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "olma-pack": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "sevar-pole": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "tirna-hearth": {
+      "gender": "f",
+      "build": "fighter-striker",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "levrin-slope": {
+      "gender": "m",
+      "build": "rogue-charmer",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "eyra-beam": {
+      "gender": "f",
+      "build": "druid-keeper",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yust-edge": {
+      "gender": "m",
+      "build": "sorcerer-flame",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

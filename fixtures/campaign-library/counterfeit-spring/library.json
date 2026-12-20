@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "276227d2a9315cc0ac8bd24c47b982a66f2342adfc5ab2ca46c93ae40d9effc2"
+   "digest": "9d554a19432c8ba2a60a036bcf4358f37ebce169d90453c817cb73004f805ce3"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "69daccdd2f75f118180dc032dd5b96e474c3ab2eebddc722dd010330e7e42bab"
+   "digest": "52fba8a4706e80085d363ee37ebf57ebbc97c702daa0fb649388319c7ee74dca"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "452b393588f294b8fa73b2aaba94c40dc942b4b95d383fff2a56171118ce0c47"
+   "digest": "475e54d4abefc32c5381ec92aec649f879ae5fcba4ca979937619ec367b6cc62"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "69e33c907e8dacd2c52ee9fb63e81abf9f5e169f004d5a49387b24d3f7a9b985"
+   "digest": "3764c001d8da5f58fac0d410910749a4ff30a6a71369ec19255435cd286d1432"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "de886ec4387efe4e88f7e8cddb1c9614a05875dfff6009ad634e583858110b07"
+   "digest": "efce70c4c8c701e78745f0f9b8a59d2a770d4aa03e86339f278e7564d437aefc"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a0ed73b61e8fc026f069b2e0b4d18d5a66082640d182188aa45f993bec43eb80"
+   "digest": "c6f9dd35a3cfd8f9d50ad7905fd597fa7d5bd539e0a18669b1e0746c5ec2121d"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "d7c1dec0f0d4f5de18a22b64d02ddc9d0b9595e6317798e6c20a7081b8d53c1c",
-  "illustrations": "campaigns/noir-2026/counterfeit-spring/assets/story-art/"
+  "sha256": "407d6e577cb5838141fa51079949775de57c6e65f2efc8277eb1acf0b595819e"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1215,6 +1214,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-a6757835b7.webp",
+   "sha256": "9e3ef53b62cdf4d1473c568c6fc46ecae51edbc1e71fe33666bc878c421d5992",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Раздражённый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2"
+    ],
+    "4-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3"
+    ],
+    "5-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3"
+    ],
+    "6-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4"
+    ],
+    "7-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4",
+     "crowded-doorway-foe-5"
+    ],
+    "8-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4",
+     "crowded-doorway-foe-5",
+     "crowded-doorway-foe-6"
+    ]
+   },
+   "file": "foe-a6757835b7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-a6757835b7.webp",
+   "sha256": "9e3ef53b62cdf4d1473c568c6fc46ecae51edbc1e71fe33666bc878c421d5992",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Раздражённый посетитель",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2"
+    ],
+    "4-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3"
+    ],
+    "5-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3"
+    ],
+    "6-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4"
+    ],
+    "7-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4",
+     "crowded-doorway-foe-5"
+    ],
+    "8-players": [
+     "crowded-doorway-foe-1",
+     "crowded-doorway-foe-2",
+     "crowded-doorway-foe-3",
+     "crowded-doorway-foe-4",
+     "crowded-doorway-foe-5",
+     "crowded-doorway-foe-6"
+    ]
+   },
+   "file": "foe-a6757835b7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-a6757835b7.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-95445d0ab7.webp",
+   "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Работник багетной",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2"
+    ],
+    "4-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3"
+    ],
+    "5-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3"
+    ],
+    "6-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4"
+    ],
+    "7-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4",
+     "frame-passage-foe-5"
+    ],
+    "8-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4",
+     "frame-passage-foe-5",
+     "frame-passage-foe-6"
+    ]
+   },
+   "file": "foe-95445d0ab7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-95445d0ab7.webp",
+   "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Работник багетной",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2"
+    ],
+    "4-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3"
+    ],
+    "5-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3"
+    ],
+    "6-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4"
+    ],
+    "7-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4",
+     "frame-passage-foe-5"
+    ],
+    "8-players": [
+     "frame-passage-foe-1",
+     "frame-passage-foe-2",
+     "frame-passage-foe-3",
+     "frame-passage-foe-4",
+     "frame-passage-foe-5",
+     "frame-passage-foe-6"
+    ]
+   },
+   "file": "foe-95445d0ab7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-95445d0ab7.webp"
+  },
+  {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-9a4352ee02.webp",
+   "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сотрудник частного показа",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2"
+    ],
+    "4-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3"
+    ],
+    "5-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3"
+    ],
+    "6-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4"
+    ],
+    "7-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4",
+     "closed-curtain-foe-5"
+    ],
+    "8-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4",
+     "closed-curtain-foe-5",
+     "closed-curtain-foe-6"
+    ]
+   },
+   "file": "foe-9a4352ee02.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-9a4352ee02.webp",
+   "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
+   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сотрудник частного показа",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2"
+    ],
+    "4-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3"
+    ],
+    "5-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3"
+    ],
+    "6-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4"
+    ],
+    "7-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4",
+     "closed-curtain-foe-5"
+    ],
+    "8-players": [
+     "closed-curtain-foe-1",
+     "closed-curtain-foe-2",
+     "closed-curtain-foe-3",
+     "closed-curtain-foe-4",
+     "closed-curtain-foe-5",
+     "closed-curtain-foe-6"
+    ]
+   },
+   "file": "foe-9a4352ee02--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-9a4352ee02.webp"
+  },
+  {
    "source": "campaigns/noir-2026/counterfeit-spring/assets/table/npcs-raisa-antipova.webp",
    "sha256": "967082d416f77750b8070582bf4ab753f778cc368ab10a1281afc32291f98c13",
    "originalSha256": "abf2ce5187d570acb8538cb709d647b8346eade32bc1f0e799d8ee2a34866735",
@@ -1640,960 +1939,6 @@
     ],
     "8-players": [
      "frame-workshop"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-a6757835b7.webp",
-   "sha256": "9e3ef53b62cdf4d1473c568c6fc46ecae51edbc1e71fe33666bc878c421d5992",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Раздражённый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "4-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-a6757835b7.webp",
-   "sha256": "9e3ef53b62cdf4d1473c568c6fc46ecae51edbc1e71fe33666bc878c421d5992",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Раздражённый посетитель",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "4-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-1"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "e4227a4fd7cc880e93267ea054f525c8267f943e758a57cd163ddd9d8d60f898",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 1. Раздражённый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "4-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "e4227a4fd7cc880e93267ea054f525c8267f943e758a57cd163ddd9d8d60f898",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 1. Раздражённый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "4-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-2"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "4923876a2679ba0a83a3f7c8f2dd725c1971aff891fe1d66923adbe60612a68b",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 2. Раздражённый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "4923876a2679ba0a83a3f7c8f2dd725c1971aff891fe1d66923adbe60612a68b",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 2. Раздражённый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "5-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "6-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-3"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "66da9613cb3430ad17f1910075fb97136c5647495f7e30cbfedc65f381084140",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 3. Раздражённый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "crowded-doorway-foe-4"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-4"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "66da9613cb3430ad17f1910075fb97136c5647495f7e30cbfedc65f381084140",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 3. Раздражённый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "crowded-doorway-foe-4"
-    ],
-    "7-players": [
-     "crowded-doorway-foe-4"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "87542e7612b58afcf6a65f3146a28c7a03abdfe3a08f08a495e2f066d10d1a46",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 4. Раздражённый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "crowded-doorway-foe-5"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "87542e7612b58afcf6a65f3146a28c7a03abdfe3a08f08a495e2f066d10d1a46",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 4. Раздражённый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "crowded-doorway-foe-5"
-    ],
-    "8-players": [
-     "crowded-doorway-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "b7b873aead4bc642b86f08187e7ce5db15b6bf7b4f19cff95addd103b5c568aa",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 5. Раздражённый посетитель",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "crowded-doorway-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "b7b873aead4bc642b86f08187e7ce5db15b6bf7b4f19cff95addd103b5c568aa",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 5. Раздражённый посетитель",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "crowded-doorway-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-95445d0ab7.webp",
-   "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Работник багетной",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "frame-passage-foe-1"
-    ],
-    "4-players": [
-     "frame-passage-foe-1"
-    ],
-    "5-players": [
-     "frame-passage-foe-1"
-    ],
-    "6-players": [
-     "frame-passage-foe-1"
-    ],
-    "7-players": [
-     "frame-passage-foe-1"
-    ],
-    "8-players": [
-     "frame-passage-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-95445d0ab7.webp",
-   "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Работник багетной",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "frame-passage-foe-1"
-    ],
-    "4-players": [
-     "frame-passage-foe-1"
-    ],
-    "5-players": [
-     "frame-passage-foe-1"
-    ],
-    "6-players": [
-     "frame-passage-foe-1"
-    ],
-    "7-players": [
-     "frame-passage-foe-1"
-    ],
-    "8-players": [
-     "frame-passage-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "c55b7a1d79868955f5de2c9a62ddb6ada9c24bd831bf93d78ab0029b810fd381",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 6. Работник багетной",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "frame-passage-foe-2"
-    ],
-    "4-players": [
-     "frame-passage-foe-2"
-    ],
-    "5-players": [
-     "frame-passage-foe-2"
-    ],
-    "6-players": [
-     "frame-passage-foe-2"
-    ],
-    "7-players": [
-     "frame-passage-foe-2"
-    ],
-    "8-players": [
-     "frame-passage-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "c55b7a1d79868955f5de2c9a62ddb6ada9c24bd831bf93d78ab0029b810fd381",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 6. Работник багетной",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "frame-passage-foe-2"
-    ],
-    "4-players": [
-     "frame-passage-foe-2"
-    ],
-    "5-players": [
-     "frame-passage-foe-2"
-    ],
-    "6-players": [
-     "frame-passage-foe-2"
-    ],
-    "7-players": [
-     "frame-passage-foe-2"
-    ],
-    "8-players": [
-     "frame-passage-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "787551d30a8010bce6bda4b96ad6707665cae535298cffdbc0c75c6b83c173ca",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 7. Работник багетной",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "frame-passage-foe-3"
-    ],
-    "5-players": [
-     "frame-passage-foe-3"
-    ],
-    "6-players": [
-     "frame-passage-foe-3"
-    ],
-    "7-players": [
-     "frame-passage-foe-3"
-    ],
-    "8-players": [
-     "frame-passage-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "787551d30a8010bce6bda4b96ad6707665cae535298cffdbc0c75c6b83c173ca",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 7. Работник багетной",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "frame-passage-foe-3"
-    ],
-    "5-players": [
-     "frame-passage-foe-3"
-    ],
-    "6-players": [
-     "frame-passage-foe-3"
-    ],
-    "7-players": [
-     "frame-passage-foe-3"
-    ],
-    "8-players": [
-     "frame-passage-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "726233f6ec5ecf7cf902c656b96bc2864915f9d4291618d5e30ce6627d43451f",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 8. Работник багетной",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "frame-passage-foe-4"
-    ],
-    "7-players": [
-     "frame-passage-foe-4"
-    ],
-    "8-players": [
-     "frame-passage-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "726233f6ec5ecf7cf902c656b96bc2864915f9d4291618d5e30ce6627d43451f",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 8. Работник багетной",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "frame-passage-foe-4"
-    ],
-    "7-players": [
-     "frame-passage-foe-4"
-    ],
-    "8-players": [
-     "frame-passage-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "5f4684f77c2ceacae7a4318e280ea16ffcc4c71c7156890b7002f33589575255",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 9. Работник багетной",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "frame-passage-foe-5"
-    ],
-    "8-players": [
-     "frame-passage-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "5f4684f77c2ceacae7a4318e280ea16ffcc4c71c7156890b7002f33589575255",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 9. Работник багетной",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "frame-passage-foe-5"
-    ],
-    "8-players": [
-     "frame-passage-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "32ff545604882c30fddcb0010875dec086dd72fca4328aa8e7e5e16bfd97120c",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 10. Работник багетной",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "frame-passage-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "32ff545604882c30fddcb0010875dec086dd72fca4328aa8e7e5e16bfd97120c",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 10. Работник багетной",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "frame-passage-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-9a4352ee02.webp",
-   "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сотрудник частного показа",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "closed-curtain-foe-1"
-    ],
-    "4-players": [
-     "closed-curtain-foe-1"
-    ],
-    "5-players": [
-     "closed-curtain-foe-1"
-    ],
-    "6-players": [
-     "closed-curtain-foe-1"
-    ],
-    "7-players": [
-     "closed-curtain-foe-1"
-    ],
-    "8-players": [
-     "closed-curtain-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/table/foes-foe-9a4352ee02.webp",
-   "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
-   "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сотрудник частного показа",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "closed-curtain-foe-1"
-    ],
-    "4-players": [
-     "closed-curtain-foe-1"
-    ],
-    "5-players": [
-     "closed-curtain-foe-1"
-    ],
-    "6-players": [
-     "closed-curtain-foe-1"
-    ],
-    "7-players": [
-     "closed-curtain-foe-1"
-    ],
-    "8-players": [
-     "closed-curtain-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "43bdeb70c113f7d24d0a0a4fbf7caba785cb547b7fa52626eba68932023bf31d",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 11. Сотрудник частного показа",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "closed-curtain-foe-2"
-    ],
-    "4-players": [
-     "closed-curtain-foe-2"
-    ],
-    "5-players": [
-     "closed-curtain-foe-2"
-    ],
-    "6-players": [
-     "closed-curtain-foe-2"
-    ],
-    "7-players": [
-     "closed-curtain-foe-2"
-    ],
-    "8-players": [
-     "closed-curtain-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "43bdeb70c113f7d24d0a0a4fbf7caba785cb547b7fa52626eba68932023bf31d",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 11. Сотрудник частного показа",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "closed-curtain-foe-2"
-    ],
-    "4-players": [
-     "closed-curtain-foe-2"
-    ],
-    "5-players": [
-     "closed-curtain-foe-2"
-    ],
-    "6-players": [
-     "closed-curtain-foe-2"
-    ],
-    "7-players": [
-     "closed-curtain-foe-2"
-    ],
-    "8-players": [
-     "closed-curtain-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "24bef190dc7651e9de28dd557cb82dd6cea308481b05cbfbdbf8184e77f78131",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 12. Сотрудник частного показа",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "closed-curtain-foe-3"
-    ],
-    "5-players": [
-     "closed-curtain-foe-3"
-    ],
-    "6-players": [
-     "closed-curtain-foe-3"
-    ],
-    "7-players": [
-     "closed-curtain-foe-3"
-    ],
-    "8-players": [
-     "closed-curtain-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "24bef190dc7651e9de28dd557cb82dd6cea308481b05cbfbdbf8184e77f78131",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 12. Сотрудник частного показа",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "closed-curtain-foe-3"
-    ],
-    "5-players": [
-     "closed-curtain-foe-3"
-    ],
-    "6-players": [
-     "closed-curtain-foe-3"
-    ],
-    "7-players": [
-     "closed-curtain-foe-3"
-    ],
-    "8-players": [
-     "closed-curtain-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "14a7258eed5b9ef15fca6a5f15e0559fd07008cf5284ec75e15b3f1db9cd6cf4",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 13. Сотрудник частного показа",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "closed-curtain-foe-4"
-    ],
-    "7-players": [
-     "closed-curtain-foe-4"
-    ],
-    "8-players": [
-     "closed-curtain-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "14a7258eed5b9ef15fca6a5f15e0559fd07008cf5284ec75e15b3f1db9cd6cf4",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 13. Сотрудник частного показа",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "closed-curtain-foe-4"
-    ],
-    "7-players": [
-     "closed-curtain-foe-4"
-    ],
-    "8-players": [
-     "closed-curtain-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "412ee9cb4dbeace3f4d397cb49bef2ee61e69532ecac29b27f1969e3e4900235",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 14. Сотрудник частного показа",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "closed-curtain-foe-5"
-    ],
-    "8-players": [
-     "closed-curtain-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "412ee9cb4dbeace3f4d397cb49bef2ee61e69532ecac29b27f1969e3e4900235",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 14. Сотрудник частного показа",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "closed-curtain-foe-5"
-    ],
-    "8-players": [
-     "closed-curtain-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "3f3886f42d0aaead6befa5af59e375d0819920260b1490e233292c0cda8dafdd",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 15. Сотрудник частного показа",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "closed-curtain-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/noir-2026/counterfeit-spring/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "3f3886f42d0aaead6befa5af59e375d0819920260b1490e233292c0cda8dafdd",
-   "originalSha256": "211624b78218f43e50a641d3aa01f2438530bbed64ce700e4f24ba6b8b3d06f5",
-   "generated": "2026-12-12",
-   "prompt": "Sheet counterfeit-spring, cell 15. Сотрудник частного показа",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "closed-curtain-foe-6"
     ]
    }
   },

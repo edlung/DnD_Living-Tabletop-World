@@ -1,0 +1,139 @@
+{
+  "id": "dark-fantasy-2026/last-ferryman",
+  "checked": 19,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата есть в sessions-1.json#[1].ending; world.json#.truth[3] прямо строит правило и маршрут как три независимых пути, а sessions-2.json#[1].scenes[2].play называет подрусловую надпись «третьим независимым путём». Вечера 3–4 добавляют беседу о годе Урса и спасение Эммы, но новой неизвестной для сюжета не вводят."
+    },
+    {
+      "finding": "F02",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Обход открыт (cast.json#.npcs[1].knows[1], clues.json#[11].statement), а поручение (handouts.json#[4].text) отпускает дежурных и запрещает калечить, это так. Но цель поручения — «удержать лодку до моего разговора», то есть заставить героев выслушать Ильму, а не остановить их; в секрете у неё есть ответ на обход (повредить пеший проход), и слабость заслона заявлена замыслом (truth[4]). Нелогичность сильно преувеличена; настоящая беда — беззубость противницы, и она входит в F03/F04."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Обрушение карниза заявлено в cast.json#.npcs[1].secret и world.json#.truth[4], но ни в одной сцене Ильма его не применяет; в encounters.json у всех трёх столкновений одинаковые 3 противника, хиты, КД и атака, так что нарастания нет. Неточность: sessions-3.json#[0].scenes[1].play не запрещает обрушение, а требует для него «отдельного видимого действия»."
+    },
+    {
+      "finding": "F04",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "world.json#.truth[6] и sessions-4.json#[0].dmNote снимают сроки и подкрепления; столкновения разрешают сдачу и запрещают падение и урон от реки (encounters.json#[1].tactics); опасности местности везде названы заранее («предупреждение о местности, а не тайный отсчёт»). При жанре 18+ и тоне «страшная глубина» (world.json#.tone) страшных событий или существ в сценах нет: только жутковатые детали вроде рыб без плавников."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Зацепки в cast.json#.heroes[*].hook абстрактны: ни одного названного человека наверху (у Рады есть мастерская, у Нима посуда, но и это без имён и мест). Личные вопросы встречаются только в cast.json: поиск по sessions-*.json не находит ни одного. У парома нет ни названия, ни маршрута, ни причины гибели."
+    },
+    {
+      "finding": "F06",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Урс участвует только в sessions-2.json#[0], и его граница — не следовать за героями (cast.json#.npcs[2].boundary). В sessions-4.json#[1].participants только osten и setra; в сессиях 5–8 нет сцены, где Урс и Ильма встречаются. Концовки (world.json#.endings) от Ильмы не зависят; единственный намёк — предложение в encounters.json#[2].peaceful, чтобы Ильма сама прочла условия у кромки."
+    },
+    {
+      "finding": "F07",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "В sessions-3.json#[0].scenes[0].play и scenes[1].play у Остена нет ни одной реплики, хотя он участник вечера и задерживают его лодку; страх отвеса раскрыт в вечере 3 (sessions-2.json#[0].scenes[2].play), а в вечере 6 сцена гасит его фразой «Это не внезапная потеря единственного специалиста». sessions-1.json#[0].dmNote и world.json#.truth[5] делают его необязательным; «последний рейс» звучит лишь одной репликой в вечере 8."
+    },
+    {
+      "finding": "F08",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Правило Остен выдаёт при первом вопросе (sessions-1.json#[0].scenes[2].play: «Не удерживайте основное правило ради следующей встречи»), о страхе Остена и отказе Сетры они рассказывают сами. Мотив Ильмы раскрывает handouts.json#[2].text в вечере 3, а её сцена — sessions-3.json#[0].scenes[1].play в вечере 5. Поворотов, которые игроки нашли бы сами, нет."
+    },
+    {
+      "finding": "F09",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Те же строки условия дают clues.json#[2] и handouts.json#[1] (одна сцена вечера 2), clues.json#[4] и [5] и handouts.json#[2] (вечер 3, частично), clues.json#[8] и handouts.json#[3] (вечер 4), clues.json#[15] и handouts.json#[7] (вечер 8), плюс readAloud вечера 8 и слова Остена в вечере 1. Подсчёт «минимум семь раз» верен; улика и раздатка с одним текстом в одной сцене прямо дублируют друг друга."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Я сам пересчитал проверки и выборы в 24 сценах: около 14 строятся на грузе, ходках или переноске (например, sessions-1.json#[0] все три сцены, sessions-2.json#[0].scenes[0] и [2], sessions-3.json#[0].scenes[2], sessions-4.json#[0].scenes[2]). Ни world.json#.endings, ни последствия вечеров 7–8 от груза не зависят."
+    },
+    {
+      "finding": "F12",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "sessions-3.json#[0].consequences[1].then, sessions-2.json#[1].consequences[1].then и sessions-3.json#[1].consequences[0].then прямо говорят, что лодка не обязательна и что финалы одинаковы; разница только в удобстве переноски и риске потерять лодку на внутренней дуге. Вечер 5 держится ещё и на разговоре с Ильмой, поэтому «ради неё построены» слегка преувеличено, но суть верна."
+    },
+    {
+      "finding": "F13",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "sessions-1.json#[1].consequences[2].then обещает, что Борр узнает о помощи, но в sessions-3.json#[0] об этом ни слова. Спасённые на пристани пассажиры, женщина с отцовским фонарём и женщина в шали после вечера 1 не появляются, а Эмма — после sessions-2.json#[1]. Концовки world.json#.endings[0]/[1] требуют только доступа и личного решения; в эпилоге упомянуто лишь общее «незавершённое спасение» (sessions-4.json#[1].scenes[2].play)."
+    },
+    {
+      "finding": "F14",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Несостыковки реальны. В table-routes.json#.discovery.choice глава 2 спрашивает Ильму о сроке, но Ильма появляется в вечере 5, а календарь Урса — в вечере 3. Слова «паром», «переправа», «другой берег» (refusal.choice/ending, decision) и «прощание с двух сторон лодки» (table-guide.json#[0].text) не сходятся с Устьем: там черта на камне и «у кромки нет уходящего по расписанию судна» (clues.json#[15].statement). Но defeat.cost «лодка отходит» согласуется с sessions-3.json#[0].scenes[1].failForward (лодка «уходит пустой по внутреннему спуску»), а не создаёт срок Устья. Для критической ошибки слишком мягко: это неудачные формулировки маршрутов стола, не поломка сюжета."
+    },
+    {
+      "finding": "F15",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "В encounters.json#[0..2].terrain одна сетка 14×12, трудная местность G5, H5, G6, H6 и укрытие I4, I9; таблица масштабирования, КД 12 и атака +3 на 1d4+1 тоже совпадают. encounters.json#[1].tactics запрещает толчки в пропасть и урон от реки."
+    },
+    {
+      "finding": "F16",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "По docs/CAMPAIGN_TEXT_STANDARD.md §3 поле ending — текст для игроков. Однако все шесть названных завершений содержат указания ведущему («Спросите каждого игрока», «Отметьте», «Назовите сбор», «Если доступа нет, прямо скажите»), а зацепка на следующий вечер в вечерах 3, 4 и 5 — это просто место сбора."
+    },
+    {
+      "finding": "F17",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Указанные формулы найдены дословно: «исходный пакет не выполняет воскрешение… откат» (sessions-4.json#[1].consequences[2].then), «активное состояние героя в приложении» (sessions-1.json#[0].dmNote), «Путь А/Б/В» (dmNote вечеров 2–3, sessions-2.json#[1].consequences[2].then), «Ильма не получает права на победу от силы собственного страдания». Оговорки «не превращайте/не назначайте» есть почти в каждой сцене."
+    },
+    {
+      "finding": "F18",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Кто-то безымянный действует во всех четырёх текстах вслух вечера 8: «кто-то шумно переводит дух», «Кто-то начинает читать вслух… сбивается», «Кто-то… вытягивает… верёвку… чья-то рука первой поднимает чужой узел», «кто-то разглядывает свои ладони». Участники вечера только osten и setra (sessions-4.json#[1].participants), так что игроки отнесут эти действия к своим героям, а это нарушает §3 стандарта («Never decide what the heroes … do»)."
+    },
+    {
+      "finding": "F21",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Все цитаты найдены дословно (Сетра в sessions-4.json#[0].scenes[0].play, Остен в scenes[2] и в вечере 8, Гевен в sessions-1.json#[1].scenes[0].play, Сетра в sessions-2.json#[1].scenes[2].play). У NPC в cast.json поля голоса нет: только look, public, want, secret, knows, boundary, reveal. Свой голос заметен разве что у Эммы; остальные говорят короткими сентенциями-гарантиями."
+    },
+    {
+      "finding": "F22",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Своих реплик у Ильмы в сценах четыре: две в sessions-3.json#[0].scenes[1].play и две в sessions-4.json#[0].scenes[1].play; к ним добавляются представление в readAloud и табличка в вечере 2. Конкретики о годе с Урсом нет, кроме «каждый день знала, чем он кончится». Довод «ради тех, кого вы там оставили» упирается в отсутствие названных близких у героев (F05). В вечере 8 Ильмы нет (sessions-4.json#[1].participants)."
+    }
+  ]
+}

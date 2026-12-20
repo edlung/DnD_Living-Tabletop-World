@@ -188,6 +188,30 @@
       "transparent": true,
       "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, small copper cap, visible removable template plate on its side but no symbols or text. Built for moving crates and repairs, slightly stubborn attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency.",
       "originalFile": "exec-084b08aa-cb37-4124-b239-6353cb3a9eab.png"
+    },
+    {
+      "id": "dock-keeper-a",
+      "file": "dock-keeper-a.png",
+      "transparent": true,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: a harbour dock warden model. Compact rounded brass body, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes, a tall peaked copper cap with a small brass harbour-master badge, a brass ticket-punch clipped to its side, a coil of teal rope slung over one shoulder, visible removable template plate on its side but no symbols or text. Built for checking tickets and minding the dock, upright attentive posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "dock-keeper-b",
+      "file": "dock-keeper-b.png",
+      "transparent": true,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: the dock warden's smaller assistant model. Slimmer rounded brass body, shorter than a harbour warden automaton, two sturdy feet, two arms ending in smaller padded leather bumpers, two round turquoise glass eyes set closer together, a small flat copper cap, a lantern hook holding a tiny amber lamp at its hip, visible removable template plate on its side but no symbols or text. Built for running errands and signalling, slightly eager leaning-forward posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "repairer",
+      "file": "repairer.png",
+      "transparent": true,
+      "prompt": "Single original friendly fantasy maintenance automaton, full body centered on transparent background: a workshop repairer model. Stocky rounded brass body with a scuffed leather tool-apron plate riveted across its front, two sturdy feet, one arm ending in a padded leather bumper and the other ending in a soft cloth-wrapped wrench-shaped tool tip, two round turquoise glass eyes (one lens faintly cracked but still glowing), a small dented copper cap, a canvas tool satchel slung at its hip, visible removable template plate on its side but no symbols or text. Built for mending bridges and machinery, slightly stooped tinkering posture, no weapon, no threatening spikes. Premium painterly gouache illustration with tactile brass, copper and worn leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
+    },
+    {
+      "id": "repeat-guardian",
+      "file": "repeat-guardian.png",
+      "transparent": true,
+      "prompt": "Single original friendly-but-stubborn fantasy maintenance automaton, full body centered on transparent background: an old guardian model that has stood through many repeated days. Taller broader brass body with faint verdigris patina, two sturdy feet, two arms ending in broad padded leather bumpers, two round turquoise glass eyes glowing a touch brighter and steadier than usual, a tall antique copper cap ringed with a faint warm amber glow echoing the lighthouse's rings, dozens of tiny hand-scratched tally marks etched into its side template plate (no readable symbols or text, just worn scratches), planted wide watchful stance. No weapon, no threatening spikes, calm patient guardian presence rather than menace. Premium painterly gouache illustration with tactile aged brass, copper and leather, clear silhouette and generous transparent margin, no shadow backdrop no text no watermark. Real alpha transparency."
     }
   ]
 }

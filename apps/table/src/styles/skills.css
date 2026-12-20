@@ -1,0 +1,110 @@
+/* The player's skills: each with its campaign-painted icon; owned ones tinted. */
+.skills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+}
+.skills button {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 5px 10px 5px 5px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--rule);
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+}
+.skills img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px rgb(0 0 0 / 30%));
+}
+.skills i {
+  justify-self: center;
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--ink-soft);
+  border-radius: 50%;
+}
+.skill-name {
+  display: grid;
+  min-width: 0;
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+.skill-name small {
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.skills b {
+  min-width: 2em;
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-soft);
+}
+/* Owned skills stand out: tinted, the name and the bonus in full ink. */
+.skills .is-proficient,
+.skills .is-expert {
+  border-color: color-mix(in srgb, var(--accent-ink) 28%, transparent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.skills .is-expert {
+  border-color: color-mix(in srgb, var(--accent-ink) 60%, transparent);
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+.skills .is-proficient .skill-name,
+.skills .is-expert .skill-name {
+  font-weight: 700;
+}
+.skills .is-proficient b,
+.skills .is-expert b {
+  color: var(--ink);
+}
+.skills .is-proficient i,
+.skills .is-expert i {
+  background: var(--accent-ink);
+  border-color: var(--accent-ink);
+}
+@media (min-width: 1280px) {
+  .skills {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* A phone: one column of compact rows; two would break the longer names mid-word. */
+@media (max-width: 480px) {
+  .skills {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+  .skills button {
+    grid-template-columns: 30px 1fr auto;
+    min-height: 44px;
+    padding: 3px 8px 3px 3px;
+  }
+  .skills img {
+    width: 30px;
+    height: 30px;
+  }
+  .skill-name {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .skills b {
+    font-size: 1.15rem;
+  }
+  /* The tint already says the skill is owned. */
+  .skill-status {
+    display: none;
+  }
+}

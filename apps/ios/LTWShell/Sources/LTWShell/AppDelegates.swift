@@ -14,8 +14,8 @@ open class ShellAppDelegate: UIResponder, UIApplicationDelegate {
         return true
     }
 
-    /// The session cookie stays on this device: WebKit's data is kept out of iCloud and computer
-    /// backups (ADR 0070 §3).
+    /// The table's state and the added books stay on this device: WebKit's data is kept out of
+    /// iCloud and computer backups (ADR 0070 §3); a copy is the table's state file the DM saves.
     private static func keepWebDataOffBackups() {
         guard let library = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first else { return }
         for name in ["WebKit", "Cookies"] {
@@ -47,6 +47,13 @@ public final class GameSceneDelegate: UIResponder, UIWindowSceneDelegate {
         self.window = window
         self.game = game
         if Shell.kind == .dm, Shell.launchArgument("ltwTvPreview") == "YES" { showTvPreview(on: scene) }
+        if let url = connectionOptions.urlContexts.first?.url { game.open(link: url.absoluteString) }
+    }
+
+    /// LTW Player opened by a hero's code (`ltwplayer://table/#hero-…`, offline Stage 1280): the
+    /// phone's camera hands the app the link, and the game opens that hero's card.
+    public func scene(_ scene: UIScene, openURLContexts contexts: Set<UIOpenURLContext>) {
+        if let url = contexts.first?.url { game?.open(link: url.absoluteString) }
     }
 
     private var tvPreview: UIWindow?

@@ -3,7 +3,7 @@
  "title": "Кухня на краю грозы",
  "genre": "Гостеприимное фэнтези о вкусах, изобретательности и разных потребностях",
  "audience": "12+",
- "pitch": "Раз в семнадцать лет духи четырёх погод сходятся у общей скалы. Ваша кухня впервые готовит для них пир из солнечного эха, облачной тени и лепестков обратного света. Один гость хочет вкус первого шага, другой — ясность неподвижного мгновения. Вы отправитесь за невозможными продуктами, изобретёте разные превращения одного ингредиента и проведёте настоящий вечер подач, где новый вкус может оказаться дороже любимого знакомого блюда.",
+ "pitch": "Раз в семнадцать лет духи четырёх погод сходятся у общей скалы. В прошлый раз их угощала вся долина — и гости разошлись, не доев, каждая погода своей тропой. Теперь ваша кухня впервые готовит для них пир из солнечного эха, облачной тени и лепестков обратного света. Вы отправитесь за невозможными продуктами, изобретёте разные превращения одного ингредиента, узнаете, отчего не удалась прошлая встреча, и проведёте настоящий вечер подач, где новый вкус может оказаться дороже любимого знакомого блюда.",
  "tone": "Тёплое приключение с трудными, но обсуждаемыми решениями; смешная кухонная суета без унижения гостей.",
  "duration": "8 сессий; 150 минут: 10 минут входа или пересказа, три сцены по 40 минут, 10 минут перерыва после второй сцены и 10 минут завершения.",
  "cover": "campaigns/fantasy-2026/storm-kitchen/illustrations/opening.webp",
@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "949c4bad67637e3e22729b85ab1e506f36715be36421355a579c945901b03d51"
+   "digest": "fb717bf9daa4b473eb418e0ba53dc4e43bc0d558f6cb79f40da18558c8d1eb80"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "cc86cf24867f0aad13d920ab1672ae9573c1c0065bd845d2cc7d92a1ab98d35f"
+   "digest": "f89e0b420259980c7682b11457ad6f3e6f64df63c94fc1f875511b18db64f6ea"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "0e8aae061fe18ca22929ea6b192a892e7f9d78436d09bb1310a1ee5cba426368"
+   "digest": "e7e6fa175adf026bb866654a4e18b32d139f50cc05ec6d863f31d0ba3d74cf8c"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "d61bdcd088363780ebf7344e3cb70fc7d8d3de1c97c7b58b0a7454392945a244"
+   "digest": "6f46e256a4f3f9001b17af22455a29fc055946477ddfda8e6045bbb3f75b3db4"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "e57e1f7e5e783012fede63b3b307164cc1f62971e013700d74b153e4a09142ca"
+   "digest": "7fe0f811ab8d08fec34ed957289a0a78e2b29a6947987d149439242b075342b4"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a6bc7254397f97c491d00129048d312e790579134ade0adbb1ecc553424d1aaa"
+   "digest": "8bdd6e3141edd339bc1af1a82a0750a308c2dad449bfd6781648b263fc9f3b6a"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "99a9a860baf3818c1d155a2b4a08625066fbda3c7f2077eac3bcf7af6f0433be",
-  "illustrations": "campaigns/fantasy-2026/storm-kitchen/assets/story-art/"
+  "sha256": "fb4215b798ce0c594cae40a1b509d6c759269192112ba897746161fa65f6c6b9"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1149,6 +1148,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-37a2046be1.webp",
+   "sha256": "85a8f9902fbcd52355ecb50b988c6cb13765c477cafc80f9534d11a574418cb6",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щёлкун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2"
+    ],
+    "4-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3"
+    ],
+    "5-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3"
+    ],
+    "6-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4"
+    ],
+    "7-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4",
+     "shelf-clickers-foe-5"
+    ],
+    "8-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4",
+     "shelf-clickers-foe-5",
+     "shelf-clickers-foe-6"
+    ]
+   },
+   "file": "foe-37a2046be1.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-37a2046be1.webp",
+   "sha256": "85a8f9902fbcd52355ecb50b988c6cb13765c477cafc80f9534d11a574418cb6",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Бумажный щёлкун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2"
+    ],
+    "4-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3"
+    ],
+    "5-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3"
+    ],
+    "6-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4"
+    ],
+    "7-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4",
+     "shelf-clickers-foe-5"
+    ],
+    "8-players": [
+     "shelf-clickers-foe-1",
+     "shelf-clickers-foe-2",
+     "shelf-clickers-foe-3",
+     "shelf-clickers-foe-4",
+     "shelf-clickers-foe-5",
+     "shelf-clickers-foe-6"
+    ]
+   },
+   "file": "foe-37a2046be1--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-37a2046be1.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-bef621021e.webp",
+   "sha256": "18e6fd3d3aaa76ff0887ad768b5841dcf4bdb766581b397c9c22a7dda61930d4",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Облачный складкоед",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2"
+    ],
+    "4-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3"
+    ],
+    "5-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3"
+    ],
+    "6-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4"
+    ],
+    "7-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4",
+     "fold-nibblers-foe-5"
+    ],
+    "8-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4",
+     "fold-nibblers-foe-5",
+     "fold-nibblers-foe-6"
+    ]
+   },
+   "file": "foe-bef621021e.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-bef621021e.webp",
+   "sha256": "18e6fd3d3aaa76ff0887ad768b5841dcf4bdb766581b397c9c22a7dda61930d4",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Облачный складкоед",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2"
+    ],
+    "4-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3"
+    ],
+    "5-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3"
+    ],
+    "6-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4"
+    ],
+    "7-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4",
+     "fold-nibblers-foe-5"
+    ],
+    "8-players": [
+     "fold-nibblers-foe-1",
+     "fold-nibblers-foe-2",
+     "fold-nibblers-foe-3",
+     "fold-nibblers-foe-4",
+     "fold-nibblers-foe-5",
+     "fold-nibblers-foe-6"
+    ]
+   },
+   "file": "foe-bef621021e--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-bef621021e.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-b0f02425da.webp",
+   "sha256": "6ff8e33b2a86adacda3ebd3c08ad4590581eb0f3b70264638464f3ff2c2ec5b6",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Узел порыва",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2"
+    ],
+    "4-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3"
+    ],
+    "5-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3"
+    ],
+    "6-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4"
+    ],
+    "7-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4",
+     "gust-knots-foe-5"
+    ],
+    "8-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4",
+     "gust-knots-foe-5",
+     "gust-knots-foe-6"
+    ]
+   },
+   "file": "foe-b0f02425da.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-b0f02425da.webp",
+   "sha256": "6ff8e33b2a86adacda3ebd3c08ad4590581eb0f3b70264638464f3ff2c2ec5b6",
+   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Узел порыва",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2"
+    ],
+    "4-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3"
+    ],
+    "5-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3"
+    ],
+    "6-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4"
+    ],
+    "7-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4",
+     "gust-knots-foe-5"
+    ],
+    "8-players": [
+     "gust-knots-foe-1",
+     "gust-knots-foe-2",
+     "gust-knots-foe-3",
+     "gust-knots-foe-4",
+     "gust-knots-foe-5",
+     "gust-knots-foe-6"
+    ]
+   },
+   "file": "foe-b0f02425da--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-b0f02425da.webp"
+  },
+  {
    "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/npcs-illa-light.webp",
    "sha256": "750f57f9db5f36247e4f797f07081447c35d639c057871c9b0deb3443ef6d5ef",
    "originalSha256": "fdf12b243bf1c0d03e2e3d2ed0d1c53dff97da51ecd55d6fd12f66a30f4b806c",
@@ -1541,960 +1840,6 @@
     ],
     "8-players": [
      "shadow-looms"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-37a2046be1.webp",
-   "sha256": "85a8f9902fbcd52355ecb50b988c6cb13765c477cafc80f9534d11a574418cb6",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щёлкун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "4-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-37a2046be1.webp",
-   "sha256": "85a8f9902fbcd52355ecb50b988c6cb13765c477cafc80f9534d11a574418cb6",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Бумажный щёлкун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "4-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-1"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "f8f709c019283c0cc7207635562521fd8ec163193baa827a4f030c64e4c179f7",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 1. Бумажный щёлкун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "4-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "f8f709c019283c0cc7207635562521fd8ec163193baa827a4f030c64e4c179f7",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 1. Бумажный щёлкун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "4-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-2"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "872c3311a56bd694b5a43c350ae0d21e29ccd66e448b86f6c1164d2c893088bf",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 2. Бумажный щёлкун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "872c3311a56bd694b5a43c350ae0d21e29ccd66e448b86f6c1164d2c893088bf",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 2. Бумажный щёлкун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "5-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "6-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-3"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "f5a476c56481b7c2f380e3f52f3681fd247c48582481aa732758e6777a5ba125",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 3. Бумажный щёлкун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "shelf-clickers-foe-4"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-4"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "f5a476c56481b7c2f380e3f52f3681fd247c48582481aa732758e6777a5ba125",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 3. Бумажный щёлкун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "shelf-clickers-foe-4"
-    ],
-    "7-players": [
-     "shelf-clickers-foe-4"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "d2a234b0a4c2bee66a38ca5333d1f9f2e9ca859e07eeaf96dbf61a9329d6bc13",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 4. Бумажный щёлкун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "shelf-clickers-foe-5"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "d2a234b0a4c2bee66a38ca5333d1f9f2e9ca859e07eeaf96dbf61a9329d6bc13",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 4. Бумажный щёлкун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "shelf-clickers-foe-5"
-    ],
-    "8-players": [
-     "shelf-clickers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "2c87e87d60333bdf1141eb25de23ffe16a26c9c783557cbb0a7987c8fd651990",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 5. Бумажный щёлкун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "shelf-clickers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "2c87e87d60333bdf1141eb25de23ffe16a26c9c783557cbb0a7987c8fd651990",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 5. Бумажный щёлкун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "shelf-clickers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-bef621021e.webp",
-   "sha256": "18e6fd3d3aaa76ff0887ad768b5841dcf4bdb766581b397c9c22a7dda61930d4",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Облачный складкоед",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "4-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-bef621021e.webp",
-   "sha256": "18e6fd3d3aaa76ff0887ad768b5841dcf4bdb766581b397c9c22a7dda61930d4",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Облачный складкоед",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "4-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-1"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "478bcf294d625e9785f66a64caa32d006aecc5c26bde7b54eed117d8f07ba87b",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 6. Облачный складкоед",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "4-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "478bcf294d625e9785f66a64caa32d006aecc5c26bde7b54eed117d8f07ba87b",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 6. Облачный складкоед",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "4-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-2"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "2db2a964708adc8702b960457098d2ae7ae99c9e08fda6156ebe743885424db4",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 7. Облачный складкоед",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "2db2a964708adc8702b960457098d2ae7ae99c9e08fda6156ebe743885424db4",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 7. Облачный складкоед",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "5-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "6-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-3"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "b9e42a2ebbb3dacc39efc20b2391c7e16ec83501b7209ab0c4ae6dbb1142744f",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 8. Облачный складкоед",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "fold-nibblers-foe-4"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-4"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "b9e42a2ebbb3dacc39efc20b2391c7e16ec83501b7209ab0c4ae6dbb1142744f",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 8. Облачный складкоед",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "fold-nibblers-foe-4"
-    ],
-    "7-players": [
-     "fold-nibblers-foe-4"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "97af8bda669d6df0afbf8500ec661ac493df2c330ce0e5f3e2f79b6c4a849a5d",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 9. Облачный складкоед",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "fold-nibblers-foe-5"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "97af8bda669d6df0afbf8500ec661ac493df2c330ce0e5f3e2f79b6c4a849a5d",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 9. Облачный складкоед",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "fold-nibblers-foe-5"
-    ],
-    "8-players": [
-     "fold-nibblers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "d8a58dfd3ced402f0b5a0f652b457f70633eaba474c571b2e322c7d23cc89844",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 10. Облачный складкоед",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "fold-nibblers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "d8a58dfd3ced402f0b5a0f652b457f70633eaba474c571b2e322c7d23cc89844",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 10. Облачный складкоед",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "fold-nibblers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-b0f02425da.webp",
-   "sha256": "6ff8e33b2a86adacda3ebd3c08ad4590581eb0f3b70264638464f3ff2c2ec5b6",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Узел порыва",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gust-knots-foe-1"
-    ],
-    "4-players": [
-     "gust-knots-foe-1"
-    ],
-    "5-players": [
-     "gust-knots-foe-1"
-    ],
-    "6-players": [
-     "gust-knots-foe-1"
-    ],
-    "7-players": [
-     "gust-knots-foe-1"
-    ],
-    "8-players": [
-     "gust-knots-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/table/foes-foe-b0f02425da.webp",
-   "sha256": "6ff8e33b2a86adacda3ebd3c08ad4590581eb0f3b70264638464f3ff2c2ec5b6",
-   "originalSha256": "ada3bb0028bb7634c4fb45429f4396cacdf8a1660e4691c540636bb5e2330aa2",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Узел порыва",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "gust-knots-foe-1"
-    ],
-    "4-players": [
-     "gust-knots-foe-1"
-    ],
-    "5-players": [
-     "gust-knots-foe-1"
-    ],
-    "6-players": [
-     "gust-knots-foe-1"
-    ],
-    "7-players": [
-     "gust-knots-foe-1"
-    ],
-    "8-players": [
-     "gust-knots-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "258e238dcbc2e62eb59a8cf44931b0d2d683be78e2b115d41d3e7ae4cd4eb17b",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 11. Узел порыва",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "gust-knots-foe-2"
-    ],
-    "4-players": [
-     "gust-knots-foe-2"
-    ],
-    "5-players": [
-     "gust-knots-foe-2"
-    ],
-    "6-players": [
-     "gust-knots-foe-2"
-    ],
-    "7-players": [
-     "gust-knots-foe-2"
-    ],
-    "8-players": [
-     "gust-knots-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "258e238dcbc2e62eb59a8cf44931b0d2d683be78e2b115d41d3e7ae4cd4eb17b",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 11. Узел порыва",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "gust-knots-foe-2"
-    ],
-    "4-players": [
-     "gust-knots-foe-2"
-    ],
-    "5-players": [
-     "gust-knots-foe-2"
-    ],
-    "6-players": [
-     "gust-knots-foe-2"
-    ],
-    "7-players": [
-     "gust-knots-foe-2"
-    ],
-    "8-players": [
-     "gust-knots-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "a49775e12632d522a2b9f2e4055a8877764bf9084e63db12b0ae552b3c4a1a84",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 12. Узел порыва",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "gust-knots-foe-3"
-    ],
-    "5-players": [
-     "gust-knots-foe-3"
-    ],
-    "6-players": [
-     "gust-knots-foe-3"
-    ],
-    "7-players": [
-     "gust-knots-foe-3"
-    ],
-    "8-players": [
-     "gust-knots-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "a49775e12632d522a2b9f2e4055a8877764bf9084e63db12b0ae552b3c4a1a84",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 12. Узел порыва",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "gust-knots-foe-3"
-    ],
-    "5-players": [
-     "gust-knots-foe-3"
-    ],
-    "6-players": [
-     "gust-knots-foe-3"
-    ],
-    "7-players": [
-     "gust-knots-foe-3"
-    ],
-    "8-players": [
-     "gust-knots-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "ef61607d0ad424c751860572add9c80e17c968ee308860c101ff632e029cc362",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 13. Узел порыва",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "gust-knots-foe-4"
-    ],
-    "7-players": [
-     "gust-knots-foe-4"
-    ],
-    "8-players": [
-     "gust-knots-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "ef61607d0ad424c751860572add9c80e17c968ee308860c101ff632e029cc362",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 13. Узел порыва",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "gust-knots-foe-4"
-    ],
-    "7-players": [
-     "gust-knots-foe-4"
-    ],
-    "8-players": [
-     "gust-knots-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "b5bdf2d7a602dc645c776b87f65ee830c4e32e196ed794ed0ce821f2f890d2ce",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 14. Узел порыва",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "gust-knots-foe-5"
-    ],
-    "8-players": [
-     "gust-knots-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "b5bdf2d7a602dc645c776b87f65ee830c4e32e196ed794ed0ce821f2f890d2ce",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 14. Узел порыва",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "gust-knots-foe-5"
-    ],
-    "8-players": [
-     "gust-knots-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "31383f27f48ca4ef91b8e9d10f20fe2a2a08057b2e7b6467aa883f846a3c6a71",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 15. Узел порыва",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "gust-knots-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/storm-kitchen/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "31383f27f48ca4ef91b8e9d10f20fe2a2a08057b2e7b6467aa883f846a3c6a71",
-   "originalSha256": "b801a609f8fed53c7c4bcb590dd3a6056ce6073478d886e8ab66e4422264f608",
-   "generated": "2026-12-12",
-   "prompt": "Sheet storm-kitchen, cell 15. Узел порыва",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "gust-knots-foe-6"
     ]
    }
   },

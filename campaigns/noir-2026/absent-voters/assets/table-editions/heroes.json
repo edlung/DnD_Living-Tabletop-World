@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "ira-voss": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "rem-dorn": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "ona-tell": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "sol-isk": {
+      "gender": "f",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "avren-nell": {
+      "gender": "m",
+      "build": "ranger-archer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "mirta-keld": {
+      "gender": "f",
+      "build": "paladin-herald",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "teor-brin": {
+      "gender": "m",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "lissa-orn": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

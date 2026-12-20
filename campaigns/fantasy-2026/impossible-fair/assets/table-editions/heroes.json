@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "vesta-rivet": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "myrt-fitting": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "runa-warmchalk": {
+      "gender": "f",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "elli-fold": {
+      "gender": "f",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "bora-grip": {
+      "gender": "f",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "tavi-countstep": {
+      "gender": "m",
+      "build": "bard-minstrel",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "senna-repair": {
+      "gender": "f",
+      "build": "druid-shepherd",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "yaro-caption": {
+      "gender": "m",
+      "build": "sorcerer-flame",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

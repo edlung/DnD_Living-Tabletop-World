@@ -69,76 +69,12 @@ jobs:
       - name: Unit tests
         run: pnpm run test
 
-  integration:
-    name: Build and integration tests
+  table:
+    name: Table client (build and journeys)
+    # The product since offline Stage 1270 (docs/OFFLINE_TABLE_PLAN.md): book packs made from the
+    # repository, the static build, and its journeys in Chromium and in WebKit on an iPad.
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
-
-    services:
-      postgres:
-        image: postgres:18-alpine
-        env:
-          POSTGRES_USER: ltw
-          POSTGRES_PASSWORD: ltw_ci_password
-          POSTGRES_DB: ltw
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd "pg_isready -U ltw -d ltw"
-          --health-interval 2s
-          --health-timeout 5s
-          --health-retries 30
-
-    env:
-      NODE_ENV: test
-      DATABASE_URL: postgres://ltw:ltw_ci_password@127.0.0.1:5432/ltw
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: pnpm/action-setup@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: pnpm
-
-      - name: Install (frozen lockfile)
-        run: pnpm install --frozen-lockfile
-
-      - name: Build
-        run: pnpm run build
-
-      - name: Migrate (bootstrap empty database)
-        run: pnpm run db:migrate
-
-      - name: Migrate again (idempotent)
-        run: pnpm run db:migrate
-
-      - name: Seed Ravenford through the World Engine
-        run: pnpm run seed:ravenford
-
-      - name: Seed again (idempotent)
-        run: pnpm run seed:ravenford
-
-      - name: Integration tests
-        run: pnpm run test:integration
-
-  e2e:
-    name: UI and API journeys (${{ matrix.shard }}/${{ strategy.job-total }})
-    # Pinned: Playwright system dependencies are installed for this image.
-    runs-on: ubuntu-24.04
-    # A shard's third of the journeys: 5–7 of the 20 minutes the 184 took in one job (two
-    # workers, 2026-10-31). The browsers' system packages come from the runner's apt mirror,
-    # which took 17–25 minutes on 2026-11-17 and cancelled every shard before its journeys ran:
-    # the job's limit leaves room for that, and each step below has its own.
-    timeout-minutes: 60
-
-    strategy:
-      # Every shard reports its own failures.
-      fail-fast: false
-      matrix:
-        shard: [1, 2, 3]
+    timeout-minutes: 55
 
     env:
       NODE_ENV: test
@@ -156,12 +92,17 @@ jobs:
       - name: Install (frozen lockfile)
         run: pnpm install --frozen-lockfile
 
-      # The journeys import the server's test helpers, whose workspace packages resolve to dist.
-      - name: Build
-        run: pnpm run build
+      # The starter book and the two the journeys add from a file (a long campaign and the
+      # one-evening book); every library book's pack is checked without encoding by the unit tests
+      # (scripts/table-packs/books.test.ts).
+      - name: Book packs
+        run: node scripts/table-packs/build.ts --books lighthouse,marrow-crown,broken-wheel
 
-      - name: Build and check the network client used by the proxy
-        run: pnpm run build:server
+      - name: Build the table client
+        run: pnpm run table:build
+
+      - name: The floor under the built client
+        run: pnpm run table:floor
 
       - name: Playwright version
         id: playwright
@@ -171,76 +112,29 @@ jobs:
           echo "version=$version" >> "$GITHUB_OUTPUT"
 
       - name: Restore Chromium and WebKit
-        id: chromium
         uses: actions/cache/restore@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-chromium-webkit-${{ runner.os }}-${{ steps.playwright.outputs.version }}
 
-      # Downloads the browsers only when the cache missed; their system packages and fonts
-      # (Cyrillic among them) are installed on every run. WebKit runs the DM's screen on an iPad
-      # (Stage 620).
-      - name: Install Chromium and WebKit for UI journeys
+      - name: Install Chromium and WebKit
         timeout-minutes: 30
         run: pnpm exec playwright install --with-deps chromium webkit
 
-      # One shard saves the download as soon as it has it, whatever the journeys do.
-      - name: Save Chromium and WebKit
-        if: steps.chromium.outputs.cache-hit != 'true' && matrix.shard == 1
-        uses: actions/cache/save@v4
-        with:
-          path: ~/.cache/ms-playwright
-          key: ${{ steps.chromium.outputs.cache-primary-key }}
-
-      - name: Offline book, player, TV and portable archives
-        if: matrix.shard == 1
-        run: pnpm run offline:check
-
-      - name: UI and API journeys
-        timeout-minutes: 25
-        run: pnpm run test:e2e --shard=${{ matrix.shard }}/${{ strategy.job-total }}
-
-  deploy:
-    name: Deployment check
-    # Docker Engine with BuildKit and the Compose plugin are preinstalled on this image.
-    runs-on: ubuntu-24.04
-    # Two image builds without a build cache, the checks of the running stack and the browser
-    # journeys (deploy/verify/ci.sh took 2.5 minutes on a workstation with a warm cache).
-    timeout-minutes: 40
-
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: pnpm/action-setup@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version-file: .node-version
-          cache: pnpm
-
-      # The browser journeys against the deployment run Playwright's Chromium from the
-      # repository's dependencies (deploy/verify/browser-journey.sh).
-      - name: Install (frozen lockfile)
-        run: pnpm install --frozen-lockfile
-
-      - name: Install Chromium for the browser journeys
-        run: pnpm exec playwright install --with-deps chromium
-
-      # Images of this revision, the production stack (invitation sign-in) behind Caddy with
-      # internal TLS, the review campaign with its curated pictures, smoke checks, the pictures
-      # through the proxy, the Russian browser journeys, backup and restore drill, retention and
-      # proxy contract checks, the Russian HTTP sign-in journeys and the live stream through the
-      # proxy, the network trust boundary (docs/adr/0037-deployment.md). The script removes
-      # everything it created.
-      - name: Build, run and check the deployment
-        run: bash deploy/verify/ci.sh
+      - name: Table journeys
+        # About 316 journeys in two browsers take some 18 minutes on a hosted runner, and much more
+        # on a slow one: offline Stage 1639 stopped at the old limit of 15, and on 2026-12-10 two
+        # runs stopped at 25 with none failed, the same journeys 40–60 % slower than on main. On
+        # 2026-12-11 the Lighthouse book journeys alone took 2–3 minutes each in WebKit (PR 242).
+        timeout-minutes: 45
+        run: pnpm run test:table
 
   passed:
     name: CI passed
     # The one check for branch protection. It runs whatever happened before it (a failure, a
     # skip, a cancel) and fails unless every job succeeded, since a skipped check counts as passed.
     if: always()
-    needs: [static, unit, integration, e2e, deploy]
+    needs: [static, unit, table]
     runs-on: ubuntu-24.04
     timeout-minutes: 5
 

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "finn": {
+      "gender": "m",
+      "build": "fighter-defender",
+      "weapons": [
+        "longsword",
+        "handaxe"
+      ]
+    },
+    "tess": {
+      "gender": "f",
+      "build": "rogue-duelist",
+      "weapons": [
+        "rapier",
+        "shortbow"
+      ]
+    },
+    "asya": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "mika": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

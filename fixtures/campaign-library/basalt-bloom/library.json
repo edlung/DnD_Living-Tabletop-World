@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "7bd7ddbdcb67271ce2b8e2ec47cc74d8b4cf405b067433a3c7c453b19d518a5c"
+   "digest": "d52f6bd45751601b670586c142b899c9ecd91d701ce91f26a6db0bd2430cff40"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "61b8d19df281a80960c2b8a59cd256f6832aee4880b5f7df05b626cb19a5fb14"
+   "digest": "162d8f96fed3edf30eac61f4450cb07b072ad58ef4fd59cffab1a321fb6b5f5c"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "85825d7d22709cd4d241fae07e7f04836bcc0fff48a47a53cc5463764164556a"
+   "digest": "27721f88742d23ae6389d0cf30c2a5489dab73280fcfa0683431675883e7bf8a"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "40230867c67c0747d330bf9fd59d3e7aa60014037f2d1a6f43e2e8d68939570d"
+   "digest": "11027292ffa5a181d4b2a1d5910f226c429170cbb9e8d6460bcdc40251f3ef8e"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "0f3090561d2b6ec3f6d18422227799844903f1bcc61ab97dafe9152e1380d529"
+   "digest": "1aa6f33e07fe4ad296781bf354a25052cb81f0cc5da0c47850e0199fef25ee13"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "65ef7227f4cc3038b319a58c6d69e3c834cf94489ebeaeb19395d901faa890da"
+   "digest": "c6b443aecea66a37f22051dedc03e747ce139dd2e015bc6d72ef475f516443f6"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "f50d89f05531e6cbd8a05318f41c6724487ed576a80a2f5bc7434666c3b7b519",
-  "illustrations": "campaigns/fantasy-2026/basalt-bloom/assets/story-art/"
+  "sha256": "da76c2e3ce15128468579d41872d7db32a97d6c0e2568b51d7f5efb1ef06447a"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1182,6 +1181,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-72e1cd3fe7.webp",
+   "sha256": "ae65cc0b179afd2b2aee5cfb42285b7afa643c841fe05ee0ffae15364a1fd21e",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сланцевый прыгун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2"
+    ],
+    "4-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3"
+    ],
+    "5-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3"
+    ],
+    "6-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4"
+    ],
+    "7-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4",
+     "bank-skippers-foe-5"
+    ],
+    "8-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4",
+     "bank-skippers-foe-5",
+     "bank-skippers-foe-6"
+    ]
+   },
+   "file": "foe-72e1cd3fe7.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-72e1cd3fe7.webp",
+   "sha256": "ae65cc0b179afd2b2aee5cfb42285b7afa643c841fe05ee0ffae15364a1fd21e",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Сланцевый прыгун",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2"
+    ],
+    "4-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3"
+    ],
+    "5-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3"
+    ],
+    "6-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4"
+    ],
+    "7-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4",
+     "bank-skippers-foe-5"
+    ],
+    "8-players": [
+     "bank-skippers-foe-1",
+     "bank-skippers-foe-2",
+     "bank-skippers-foe-3",
+     "bank-skippers-foe-4",
+     "bank-skippers-foe-5",
+     "bank-skippers-foe-6"
+    ]
+   },
+   "file": "foe-72e1cd3fe7--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-72e1cd3fe7.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-d124542837.webp",
+   "sha256": "0f0f1369bbedbe9092430e725bd74f8b43bd039725d04f244d0abbf042a01751",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Войлочный мотылёк",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2"
+    ],
+    "4-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3"
+    ],
+    "5-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3"
+    ],
+    "6-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4"
+    ],
+    "7-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4",
+     "draft-moths-foe-5"
+    ],
+    "8-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4",
+     "draft-moths-foe-5",
+     "draft-moths-foe-6"
+    ]
+   },
+   "file": "foe-d124542837.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-d124542837.webp",
+   "sha256": "0f0f1369bbedbe9092430e725bd74f8b43bd039725d04f244d0abbf042a01751",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Войлочный мотылёк",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2"
+    ],
+    "4-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3"
+    ],
+    "5-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3"
+    ],
+    "6-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4"
+    ],
+    "7-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4",
+     "draft-moths-foe-5"
+    ],
+    "8-players": [
+     "draft-moths-foe-1",
+     "draft-moths-foe-2",
+     "draft-moths-foe-3",
+     "draft-moths-foe-4",
+     "draft-moths-foe-5",
+     "draft-moths-foe-6"
+    ]
+   },
+   "file": "foe-d124542837--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-d124542837.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-ef326d302f.webp",
+   "sha256": "b585e6b00ba34bfb2ce199a33e6a0152243647a0ddc1826112a9d064dd14e5ab",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Слюдяной клубок",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2"
+    ],
+    "4-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3"
+    ],
+    "5-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3"
+    ],
+    "6-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4"
+    ],
+    "7-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4",
+     "mica-springers-foe-5"
+    ],
+    "8-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4",
+     "mica-springers-foe-5",
+     "mica-springers-foe-6"
+    ]
+   },
+   "file": "foe-ef326d302f.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-ef326d302f.webp",
+   "sha256": "b585e6b00ba34bfb2ce199a33e6a0152243647a0ddc1826112a9d064dd14e5ab",
+   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Слюдяной клубок",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2"
+    ],
+    "4-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3"
+    ],
+    "5-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3"
+    ],
+    "6-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4"
+    ],
+    "7-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4",
+     "mica-springers-foe-5"
+    ],
+    "8-players": [
+     "mica-springers-foe-1",
+     "mica-springers-foe-2",
+     "mica-springers-foe-3",
+     "mica-springers-foe-4",
+     "mica-springers-foe-5",
+     "mica-springers-foe-6"
+    ]
+   },
+   "file": "foe-ef326d302f--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-ef326d302f.webp"
+  },
+  {
    "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/npcs-sava-house.webp",
    "sha256": "5448e9aba01b5eb5dd077fb81b4deedc48805d02ec4ebe02bc94bcd8ffe22d1b",
    "originalSha256": "66ec35de1b2905faecad8720e82b9e893c7c6dcd5d7963f966edf7f7949e5a3b",
@@ -1574,960 +1873,6 @@
     ],
     "8-players": [
      "steady-islands"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-72e1cd3fe7.webp",
-   "sha256": "ae65cc0b179afd2b2aee5cfb42285b7afa643c841fe05ee0ffae15364a1fd21e",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сланцевый прыгун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "bank-skippers-foe-1"
-    ],
-    "4-players": [
-     "bank-skippers-foe-1"
-    ],
-    "5-players": [
-     "bank-skippers-foe-1"
-    ],
-    "6-players": [
-     "bank-skippers-foe-1"
-    ],
-    "7-players": [
-     "bank-skippers-foe-1"
-    ],
-    "8-players": [
-     "bank-skippers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-72e1cd3fe7.webp",
-   "sha256": "ae65cc0b179afd2b2aee5cfb42285b7afa643c841fe05ee0ffae15364a1fd21e",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сланцевый прыгун",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "bank-skippers-foe-1"
-    ],
-    "4-players": [
-     "bank-skippers-foe-1"
-    ],
-    "5-players": [
-     "bank-skippers-foe-1"
-    ],
-    "6-players": [
-     "bank-skippers-foe-1"
-    ],
-    "7-players": [
-     "bank-skippers-foe-1"
-    ],
-    "8-players": [
-     "bank-skippers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "c168f886b46716aecf4b7a53d79b7c4e2562053dc3036f0a5ed8e911746137d5",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 1. Сланцевый прыгун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "bank-skippers-foe-2"
-    ],
-    "4-players": [
-     "bank-skippers-foe-2"
-    ],
-    "5-players": [
-     "bank-skippers-foe-2"
-    ],
-    "6-players": [
-     "bank-skippers-foe-2"
-    ],
-    "7-players": [
-     "bank-skippers-foe-2"
-    ],
-    "8-players": [
-     "bank-skippers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "c168f886b46716aecf4b7a53d79b7c4e2562053dc3036f0a5ed8e911746137d5",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 1. Сланцевый прыгун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "bank-skippers-foe-2"
-    ],
-    "4-players": [
-     "bank-skippers-foe-2"
-    ],
-    "5-players": [
-     "bank-skippers-foe-2"
-    ],
-    "6-players": [
-     "bank-skippers-foe-2"
-    ],
-    "7-players": [
-     "bank-skippers-foe-2"
-    ],
-    "8-players": [
-     "bank-skippers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "e58e0287d4cf7fdad84ee57d96223e0ebae60f4794bcfc41d7ab604e96823810",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 2. Сланцевый прыгун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "bank-skippers-foe-3"
-    ],
-    "5-players": [
-     "bank-skippers-foe-3"
-    ],
-    "6-players": [
-     "bank-skippers-foe-3"
-    ],
-    "7-players": [
-     "bank-skippers-foe-3"
-    ],
-    "8-players": [
-     "bank-skippers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "e58e0287d4cf7fdad84ee57d96223e0ebae60f4794bcfc41d7ab604e96823810",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 2. Сланцевый прыгун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "bank-skippers-foe-3"
-    ],
-    "5-players": [
-     "bank-skippers-foe-3"
-    ],
-    "6-players": [
-     "bank-skippers-foe-3"
-    ],
-    "7-players": [
-     "bank-skippers-foe-3"
-    ],
-    "8-players": [
-     "bank-skippers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "84e0007b2eb2783435c81bf7ed40a801be442a2ae7f71260f12a123656df4a73",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 3. Сланцевый прыгун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "bank-skippers-foe-4"
-    ],
-    "7-players": [
-     "bank-skippers-foe-4"
-    ],
-    "8-players": [
-     "bank-skippers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "84e0007b2eb2783435c81bf7ed40a801be442a2ae7f71260f12a123656df4a73",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 3. Сланцевый прыгун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "bank-skippers-foe-4"
-    ],
-    "7-players": [
-     "bank-skippers-foe-4"
-    ],
-    "8-players": [
-     "bank-skippers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "c10004b648beed0c81ed2a786e9ffd8fc2a587f1977922d7324503ef3ca3b0f6",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 4. Сланцевый прыгун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "bank-skippers-foe-5"
-    ],
-    "8-players": [
-     "bank-skippers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "c10004b648beed0c81ed2a786e9ffd8fc2a587f1977922d7324503ef3ca3b0f6",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 4. Сланцевый прыгун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "bank-skippers-foe-5"
-    ],
-    "8-players": [
-     "bank-skippers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "69463bdfc298ce5435435145cbbc09acaee088270b6377d729ae7b2535bd5ce2",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 5. Сланцевый прыгун",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "bank-skippers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "69463bdfc298ce5435435145cbbc09acaee088270b6377d729ae7b2535bd5ce2",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 5. Сланцевый прыгун",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "bank-skippers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-d124542837.webp",
-   "sha256": "0f0f1369bbedbe9092430e725bd74f8b43bd039725d04f244d0abbf042a01751",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Войлочный мотылёк",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "draft-moths-foe-1"
-    ],
-    "4-players": [
-     "draft-moths-foe-1"
-    ],
-    "5-players": [
-     "draft-moths-foe-1"
-    ],
-    "6-players": [
-     "draft-moths-foe-1"
-    ],
-    "7-players": [
-     "draft-moths-foe-1"
-    ],
-    "8-players": [
-     "draft-moths-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-d124542837.webp",
-   "sha256": "0f0f1369bbedbe9092430e725bd74f8b43bd039725d04f244d0abbf042a01751",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Войлочный мотылёк",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "draft-moths-foe-1"
-    ],
-    "4-players": [
-     "draft-moths-foe-1"
-    ],
-    "5-players": [
-     "draft-moths-foe-1"
-    ],
-    "6-players": [
-     "draft-moths-foe-1"
-    ],
-    "7-players": [
-     "draft-moths-foe-1"
-    ],
-    "8-players": [
-     "draft-moths-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "f7bfee4738b48275f6d86bde98370574eccfb42190353874b3680c320e2788d0",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 6. Войлочный мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "draft-moths-foe-2"
-    ],
-    "4-players": [
-     "draft-moths-foe-2"
-    ],
-    "5-players": [
-     "draft-moths-foe-2"
-    ],
-    "6-players": [
-     "draft-moths-foe-2"
-    ],
-    "7-players": [
-     "draft-moths-foe-2"
-    ],
-    "8-players": [
-     "draft-moths-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "f7bfee4738b48275f6d86bde98370574eccfb42190353874b3680c320e2788d0",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 6. Войлочный мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "draft-moths-foe-2"
-    ],
-    "4-players": [
-     "draft-moths-foe-2"
-    ],
-    "5-players": [
-     "draft-moths-foe-2"
-    ],
-    "6-players": [
-     "draft-moths-foe-2"
-    ],
-    "7-players": [
-     "draft-moths-foe-2"
-    ],
-    "8-players": [
-     "draft-moths-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "3e8baeb6f8f10d591fdf1b366d9e5931f187adeb71d6335a17f610b252d9eb13",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 7. Войлочный мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "draft-moths-foe-3"
-    ],
-    "5-players": [
-     "draft-moths-foe-3"
-    ],
-    "6-players": [
-     "draft-moths-foe-3"
-    ],
-    "7-players": [
-     "draft-moths-foe-3"
-    ],
-    "8-players": [
-     "draft-moths-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "3e8baeb6f8f10d591fdf1b366d9e5931f187adeb71d6335a17f610b252d9eb13",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 7. Войлочный мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "draft-moths-foe-3"
-    ],
-    "5-players": [
-     "draft-moths-foe-3"
-    ],
-    "6-players": [
-     "draft-moths-foe-3"
-    ],
-    "7-players": [
-     "draft-moths-foe-3"
-    ],
-    "8-players": [
-     "draft-moths-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "3d813cf6a7346cbf8695560b7dd742d7f5d708bc9bb60473f1cc74a40fec5fe0",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 8. Войлочный мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "draft-moths-foe-4"
-    ],
-    "7-players": [
-     "draft-moths-foe-4"
-    ],
-    "8-players": [
-     "draft-moths-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "3d813cf6a7346cbf8695560b7dd742d7f5d708bc9bb60473f1cc74a40fec5fe0",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 8. Войлочный мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "draft-moths-foe-4"
-    ],
-    "7-players": [
-     "draft-moths-foe-4"
-    ],
-    "8-players": [
-     "draft-moths-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "d1b33dc7d5a2a1e270acea6b657767010f32224a5dd94ef8b93fbfee3ab1fc3d",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 9. Войлочный мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "draft-moths-foe-5"
-    ],
-    "8-players": [
-     "draft-moths-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "d1b33dc7d5a2a1e270acea6b657767010f32224a5dd94ef8b93fbfee3ab1fc3d",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 9. Войлочный мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "draft-moths-foe-5"
-    ],
-    "8-players": [
-     "draft-moths-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "04afd28920465578ea63dc8285050a500e2ef445662fa5d4172a0d4ec419e589",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 10. Войлочный мотылёк",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "draft-moths-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "04afd28920465578ea63dc8285050a500e2ef445662fa5d4172a0d4ec419e589",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 10. Войлочный мотылёк",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "draft-moths-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-ef326d302f.webp",
-   "sha256": "b585e6b00ba34bfb2ce199a33e6a0152243647a0ddc1826112a9d064dd14e5ab",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Слюдяной клубок",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mica-springers-foe-1"
-    ],
-    "4-players": [
-     "mica-springers-foe-1"
-    ],
-    "5-players": [
-     "mica-springers-foe-1"
-    ],
-    "6-players": [
-     "mica-springers-foe-1"
-    ],
-    "7-players": [
-     "mica-springers-foe-1"
-    ],
-    "8-players": [
-     "mica-springers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/table/foes-foe-ef326d302f.webp",
-   "sha256": "b585e6b00ba34bfb2ce199a33e6a0152243647a0ddc1826112a9d064dd14e5ab",
-   "originalSha256": "68aadaff13091f4bd7e399b29bd19e8f8d860ef914110eec9838af5895bda4e1",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Слюдяной клубок",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "mica-springers-foe-1"
-    ],
-    "4-players": [
-     "mica-springers-foe-1"
-    ],
-    "5-players": [
-     "mica-springers-foe-1"
-    ],
-    "6-players": [
-     "mica-springers-foe-1"
-    ],
-    "7-players": [
-     "mica-springers-foe-1"
-    ],
-    "8-players": [
-     "mica-springers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "046b0b6735d22c216051fc7f7706ab4a1e2dcb0624a2f9b364db4577b53074ce",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 11. Слюдяной клубок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "mica-springers-foe-2"
-    ],
-    "4-players": [
-     "mica-springers-foe-2"
-    ],
-    "5-players": [
-     "mica-springers-foe-2"
-    ],
-    "6-players": [
-     "mica-springers-foe-2"
-    ],
-    "7-players": [
-     "mica-springers-foe-2"
-    ],
-    "8-players": [
-     "mica-springers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "046b0b6735d22c216051fc7f7706ab4a1e2dcb0624a2f9b364db4577b53074ce",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 11. Слюдяной клубок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "mica-springers-foe-2"
-    ],
-    "4-players": [
-     "mica-springers-foe-2"
-    ],
-    "5-players": [
-     "mica-springers-foe-2"
-    ],
-    "6-players": [
-     "mica-springers-foe-2"
-    ],
-    "7-players": [
-     "mica-springers-foe-2"
-    ],
-    "8-players": [
-     "mica-springers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "0d7bc5fda0cd81a56625b58ea2340a9ee3097a5e1c559c5c0929c06dccfbdf57",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 12. Слюдяной клубок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "mica-springers-foe-3"
-    ],
-    "5-players": [
-     "mica-springers-foe-3"
-    ],
-    "6-players": [
-     "mica-springers-foe-3"
-    ],
-    "7-players": [
-     "mica-springers-foe-3"
-    ],
-    "8-players": [
-     "mica-springers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "0d7bc5fda0cd81a56625b58ea2340a9ee3097a5e1c559c5c0929c06dccfbdf57",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 12. Слюдяной клубок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "mica-springers-foe-3"
-    ],
-    "5-players": [
-     "mica-springers-foe-3"
-    ],
-    "6-players": [
-     "mica-springers-foe-3"
-    ],
-    "7-players": [
-     "mica-springers-foe-3"
-    ],
-    "8-players": [
-     "mica-springers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "0cf6405b6072b14d86391caf2efd953c3d4ad4cc5ec3c7b00c824e62a1c8f119",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 13. Слюдяной клубок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "mica-springers-foe-4"
-    ],
-    "7-players": [
-     "mica-springers-foe-4"
-    ],
-    "8-players": [
-     "mica-springers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "0cf6405b6072b14d86391caf2efd953c3d4ad4cc5ec3c7b00c824e62a1c8f119",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 13. Слюдяной клубок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "mica-springers-foe-4"
-    ],
-    "7-players": [
-     "mica-springers-foe-4"
-    ],
-    "8-players": [
-     "mica-springers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "8e5c0e18701c11e25be69137974455cc384ad9c3d787a4a5c9ea32bbedec69ba",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 14. Слюдяной клубок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "mica-springers-foe-5"
-    ],
-    "8-players": [
-     "mica-springers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "8e5c0e18701c11e25be69137974455cc384ad9c3d787a4a5c9ea32bbedec69ba",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 14. Слюдяной клубок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "mica-springers-foe-5"
-    ],
-    "8-players": [
-     "mica-springers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "84ad5997b3adb9858b71b31781bf2eb18c96982258c07059053e02fcdb26a6d9",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 15. Слюдяной клубок",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "mica-springers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/basalt-bloom/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "84ad5997b3adb9858b71b31781bf2eb18c96982258c07059053e02fcdb26a6d9",
-   "originalSha256": "ded97d0d5f9991bc08d49482a56e684a48ef4d6f8126ccd34b203581a6a300e2",
-   "generated": "2026-12-12",
-   "prompt": "Sheet basalt-bloom-b, cell 15. Слюдяной клубок",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "mica-springers-foe-6"
     ]
    }
   },

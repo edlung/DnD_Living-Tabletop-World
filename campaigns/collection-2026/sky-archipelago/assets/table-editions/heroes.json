@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "hero-alta": {
+      "gender": "f",
+      "build": "fighter-defender"
+    },
+    "hero-lis": {
+      "gender": "m",
+      "build": "rogue-duelist"
+    },
+    "hero-yara": {
+      "gender": "f",
+      "build": "cleric-healer"
+    },
+    "hero-brin": {
+      "gender": "m",
+      "build": "wizard-scholar"
+    },
+    "hero-ruta": {
+      "gender": "f",
+      "build": "fighter-striker"
+    },
+    "hero-iskra": {
+      "gender": "f",
+      "build": "rogue-scout"
+    },
+    "hero-sev": {
+      "gender": "m",
+      "build": "druid-keeper"
+    },
+    "hero-meya": {
+      "gender": "f",
+      "build": "warlock-hexer"
+    }
+  }
+}

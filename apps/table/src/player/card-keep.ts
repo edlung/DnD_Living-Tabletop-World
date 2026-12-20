@@ -1,0 +1,162 @@
+import { h, icon, store } from '../html.ts';
+import { keeping } from '../keep.ts';
+import { copyFor, type RemoteKept } from '../remote/kept.ts';
+import { sendKept } from '../remote/relay.ts';
+import { joinedRoom } from '../remote/room.ts';
+import type { Kept } from './hero-state.ts';
+
+/**
+ * The card's side of the hero's copy in the table's book (offline Stage 1440, ADR 0088). A moment
+ * after the player changes the hero the card sends its state to the book; a card with nothing asks,
+ * and takes the book's copy when it is newer than its own. The card says where the hero is kept —
+ * a line at its foot — and in Safari on an iPhone or iPad, which clears a site after seven days
+ * without a visit, a note under the header says what brings the hero back.
+ */
+interface Hooks {
+  readonly root: HTMLElement;
+  readonly campaign: string;
+  readonly hero: string;
+  /** The level the card stands at, and where it is kept. */
+  readonly level: number;
+  readonly levelKey: string;
+  readonly stateKey: string;
+  /** The state as a card untouched by its player keeps it. */
+  readonly untouched: Kept;
+  /** What this phone had kept before the card opened, if anything. */
+  readonly had: Kept | null;
+  readonly kept: () => Kept;
+}
+
+export interface Keep {
+  /** The card saved its state: sent to the book soon, if the player's part of it changed. */
+  readonly changed: () => void;
+  /** The player changed what the state does not hold (the level): the card's word is newer now. */
+  readonly touch: () => void;
+  /** The phone reaches the book: what the book has not heard yet goes now. */
+  readonly linked: () => void;
+  /** The book's copy came: taken when it is newer than this phone's. */
+  readonly restore: (heard: RemoteKept) => void;
+  readonly stop: () => void;
+}
+
+/** What to say once on a card drawn again (the book gave the hero back, the DM changed the level). */
+const next = new Map<string, string>();
+
+/** A line for the card of `stateKey` when it is drawn again; the newest replaces an older one. */
+export function sayNext(stateKey: string, text: string): void {
+  next.set(stateKey, text);
+}
+
+const NOTE_SEEN = 'meta:keep-note';
+
+export function bindKeep(o: Hooks): Keep {
+  const atKey = `heroat:${o.campaign}:${o.hero}`;
+  let at = store.get<number>(atKey, 0);
+  // A card kept before this stage has a state and no time: it is the player's, not «nothing».
+  if (at === 0 && o.had && JSON.stringify(o.had) !== JSON.stringify(o.untouched)) {
+    at = 1;
+    store.set(atKey, at);
+  }
+  const signature = () => JSON.stringify(copyFor(o.kept()));
+  let last = signature();
+  /** What the book last heard: the time and the state together. */
+  let told: string | null = null;
+  let timer = 0;
+  const line = o.root.querySelector<HTMLElement>('.keep-line');
+  const note = o.root.querySelector<HTMLElement>('.keep-note');
+
+  const paint = () => {
+    if (!line) return;
+    line.textContent = !joinedRoom(o.campaign)
+      ? 'Герой хранится только на этом устройстве.'
+      : told === `${String(at)}:${last}`
+        ? 'Копия героя хранится в книге мастера.'
+        : 'Книга мастера ещё не получила копию: герой хранится только на этом устройстве.';
+  };
+  const say = (text: string, seen?: string) => {
+    if (!note) return;
+    note.innerHTML =
+      h`<p>${text}</p><button type="button" class="tool icon-only" data-keep-close aria-label="Закрыть">${icon('close')}</button>`.text;
+    note.hidden = false;
+    note.onclick = (event) => {
+      if (!(event.target as Element).closest('[data-keep-close]')) return;
+      note.hidden = true;
+      if (seen) store.set(seen, true);
+    };
+  };
+
+  const tell = () => {
+    const room = joinedRoom(o.campaign);
+    if (!room || document.visibilityState === 'hidden') return;
+    const sent = `${String(at)}:${last}`;
+    void sendKept(room, {
+      v: 1,
+      campaign: o.campaign,
+      hero: o.hero,
+      level: o.level,
+      at,
+      state: at === 0 ? null : copyFor(o.kept()),
+    }).then((count) => {
+      if (count !== null && count > 0) told = sent;
+      paint();
+    });
+  };
+  const soon = (ms: number) => {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(tell, ms);
+  };
+
+  const news = next.get(o.stateKey);
+  if (news) {
+    next.delete(o.stateKey);
+    say(news);
+  } else if (!store.get<boolean>(NOTE_SEEN, false)) {
+    void keeping().then((state) => {
+      if (state !== 'home-screen') return;
+      say(
+        joinedRoom(o.campaign)
+          ? 'Safari стирает данные сайта, если не заходить на него 7 дней. Копию героя хранит книга мастера: откройте героя по её QR-коду — хиты, деньги и находки вернутся.'
+          : 'Safari стирает данные сайта, если не заходить на него 7 дней. Связи с книгой мастера нет: перед долгим перерывом запишите хиты, деньги и находки или попросите мастера напечатать лист героя.',
+        NOTE_SEEN,
+      );
+    });
+  }
+  paint();
+  soon(1500);
+
+  return {
+    changed: () => {
+      const now = signature();
+      if (now === last) return;
+      last = now;
+      // Never back: a phone whose clock is behind still makes its change the newest.
+      at = Math.max(Date.now(), at + 1);
+      store.set(atKey, at);
+      paint();
+      soon(2000);
+    },
+    touch: () => {
+      at = Math.max(Date.now(), at + 1);
+      store.set(atKey, at);
+    },
+    linked: () => {
+      if (told !== `${String(at)}:${last}`) soon(300);
+    },
+    restore: (heard) => {
+      if (!heard.state || heard.at <= at) return;
+      const mine = o.kept();
+      store.set(o.stateKey, { ...heard.state, ...(mine.fromDm ? { fromDm: mine.fromDm } : {}) });
+      store.set(atKey, heard.at);
+      if (heard.level > o.level) store.set(o.levelKey, heard.level);
+      sayNext(
+        o.stateKey,
+        'Книга мастера вернула героя: хиты, деньги и находки — как в прошлый раз.',
+      );
+      // The card is drawn again with what came back, as after a level's change.
+      window.dispatchEvent(new HashChangeEvent('hashchange'));
+    },
+    stop: () => {
+      window.clearTimeout(timer);
+    },
+  };
+}

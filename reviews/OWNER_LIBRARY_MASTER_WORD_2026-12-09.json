@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-09; this record is written by that session.",
+  "context": "The playtest's second part was merged and deployed (`reviews/OWNER_TABLE_PLAYTEST_B_2026-12-09.json`); its report left three text passes over the library for the owner's word. Asked «Мы все улучшения сделали или есть еще над чем работать?», the session listed what is left and ended with «Начинать проход «ведущий» → «мастер» по библиотеке?».",
+  "words": ["Да, начинай"],
+  "decision": "The DM is called «мастер» in every book, as on the table's own pages. The session renames the DM's «ведущий» in the sources and in every copy of the texts, keeps the word where it is someone of the story or a participle, and names the few craftsmen of the story who stood as a bare «мастер» beside the DM's text. Which places are kept and which sentences are reworded is the session's reading, listed in `reports/LIBRARY_MASTER_WORD_2026-12-09.md`. Merging and deploying stay the owner's."
+}

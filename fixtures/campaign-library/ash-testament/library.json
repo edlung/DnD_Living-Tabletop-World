@@ -14,34 +14,33 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "ff91a7378f672af7654d88c132f5f32f4b5eb371d3ffd450df58f49be0bceaee"
+   "digest": "d8dce9ae9c327d4d57c18e37c8fc7c7be261af69f0bef1b6c0889c294a5c23c0"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "92c50da057621eabb43c4ef03ec8a0b70b03540e564da38e7576ab490aa4a400"
+   "digest": "696ebdea7f0e806f1a7a4bbc45592efb5b591638adcd587f40ce901db446d308"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "f65aa05b7728c36d6f367c087ad98a69b99932c368037cad8134e1e4c2b0bf69"
+   "digest": "723d531d7fab925deb0e8cfcd014d0f24da87ae25c6991eefb1902cf5bfee3c6"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "777edee42a3cd9d3c63d941371c55b9a9a3df7510cb7afd4445694155e2652e1"
+   "digest": "905844550be06d2dbb6f610339a9d79088e113afb85c38be7f68561e66324370"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "0d034914977605478667883492149aed1346b9cd5269f690a0210bedc812bdcc",
-  "illustrations": "campaigns/collection-2026/ash-testament/assets/story-art/"
+  "sha256": "4ec333efc9e67a9c5c3955a4d4348aaed74129d9e78c13dc115b7184c8e3e665"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1159,6 +1158,324 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-warrior-infantry.webp",
+   "sha256": "e1ad08b95c37c6f14ed71b11684a041f426dffe249902e2f279432a5f5be6929",
+   "originalSha256": "680909cb24843c70a880263671e8545ef46a1c2946175d136b052e29845cc74d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-warrior-infantry.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A road-guard foot soldier in a grey greatcoat with a scrap of black cloth on the sleeve, a spear held upright, a small brass horn on a cord, ash up to the knees; steady and watchful.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2"
+    ],
+    "6-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2"
+    ],
+    "7-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "ferry-cable-foe-4",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2",
+     "long-planks-ambush-foe-3"
+    ],
+    "8-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ash-patrol-foe-6",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "ferry-cable-foe-4",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2",
+     "long-planks-ambush-foe-3"
+    ]
+   },
+   "file": "token-warrior-infantry.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-warrior-infantry.webp",
+   "sha256": "e1ad08b95c37c6f14ed71b11684a041f426dffe249902e2f279432a5f5be6929",
+   "originalSha256": "680909cb24843c70a880263671e8545ef46a1c2946175d136b052e29845cc74d",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-warrior-infantry.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A road-guard foot soldier in a grey greatcoat with a scrap of black cloth on the sleeve, a spear held upright, a small brass horn on a cord, ash up to the knees; steady and watchful.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2"
+    ],
+    "6-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2"
+    ],
+    "7-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "ferry-cable-foe-4",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2",
+     "long-planks-ambush-foe-3"
+    ],
+    "8-players": [
+     "ash-patrol-foe-1",
+     "ash-patrol-foe-2",
+     "ash-patrol-foe-3",
+     "ash-patrol-foe-4",
+     "ash-patrol-foe-5",
+     "ash-patrol-foe-6",
+     "ferry-cable-foe-1",
+     "ferry-cable-foe-2",
+     "ferry-cable-foe-3",
+     "ferry-cable-foe-4",
+     "long-planks-ambush-foe-1",
+     "long-planks-ambush-foe-2",
+     "long-planks-ambush-foe-3"
+    ]
+   },
+   "file": "token-warrior-infantry--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-warrior-infantry.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-bandit.webp",
+   "sha256": "954b004f569df68b744eb4a6a82e6a05004adc71dd79141a7751471ba52707bf",
+   "originalSha256": "d5cc0847dfdaaaee644b2f60ced557940e0777fd45ee89813d3f966e972c52d4",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-bandit.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A hired roadside tough in a dark damp cloak, face wrapped up to the eyes, a light crossbow carried lowered, a short cleaver at the belt and a satchel over the shoulder; silent.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4"
+    ],
+    "6-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5"
+    ],
+    "7-players": [
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "ferry-cable-foe-8",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5",
+     "long-planks-ambush-foe-6"
+    ],
+    "8-players": [
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "ferry-cable-foe-8",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5",
+     "long-planks-ambush-foe-6",
+     "long-planks-ambush-foe-7"
+    ]
+   },
+   "file": "token-bandit.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-bandit.webp",
+   "sha256": "954b004f569df68b744eb4a6a82e6a05004adc71dd79141a7751471ba52707bf",
+   "originalSha256": "d5cc0847dfdaaaee644b2f60ced557940e0777fd45ee89813d3f966e972c52d4",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-bandit.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A hired roadside tough in a dark damp cloak, face wrapped up to the eyes, a light crossbow carried lowered, a short cleaver at the belt and a satchel over the shoulder; silent.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [],
+   "subjects": {
+    "5-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4"
+    ],
+    "6-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5"
+    ],
+    "7-players": [
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "ferry-cable-foe-8",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5",
+     "long-planks-ambush-foe-6"
+    ],
+    "8-players": [
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "ferry-cable-foe-8",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5",
+     "long-planks-ambush-foe-6",
+     "long-planks-ambush-foe-7"
+    ]
+   },
+   "file": "token-bandit--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-bandit.webp"
+  },
+  {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-berserker.webp",
+   "sha256": "a233e92f6d90e25cda4681198a322e6add844c8bc84174bba8f112c8934a26fd",
+   "originalSha256": "dfa2e82e865eddfe937db41ebc00bd57fb30542851f1c6f41628f666a16f0b03",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-berserker.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A broad, heavy-set sergeant-major with grey stubble, a wide sergeant's belt and a scrap of black cloth on his sleeve, a greataxe resting on his shoulder; smiling, counting on his fingers.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "kondrat-obukh.png"
+   ],
+   "subjects": {
+    "5-players": [
+     "long-planks-ambush-boss"
+    ],
+    "6-players": [
+     "long-planks-ambush-boss"
+    ],
+    "7-players": [
+     "long-planks-ambush-boss"
+    ],
+    "8-players": [
+     "long-planks-ambush-boss"
+    ]
+   },
+   "file": "token-berserker.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-berserker.webp",
+   "sha256": "a233e92f6d90e25cda4681198a322e6add844c8bc84174bba8f112c8934a26fd",
+   "originalSha256": "dfa2e82e865eddfe937db41ebc00bd57fb30542851f1c6f41628f666a16f0b03",
+   "generated": "2026-11-17",
+   "prompt": "Generate one image and save it as token-berserker.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A broad, heavy-set sergeant-major with grey stubble, a wide sergeant's belt and a scrap of black cloth on his sleeve, a greataxe resting on his shoulder; smiling, counting on his fingers.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "references": [
+    "kondrat-obukh.png"
+   ],
+   "subjects": {
+    "5-players": [
+     "long-planks-ambush-boss"
+    ],
+    "6-players": [
+     "long-planks-ambush-boss"
+    ],
+    "7-players": [
+     "long-planks-ambush-boss"
+    ],
+    "8-players": [
+     "long-planks-ambush-boss"
+    ]
+   },
+   "file": "token-berserker--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "token-berserker.webp"
+  },
+  {
    "source": "campaigns/collection-2026/ash-testament/assets/runtime/nika-roi--figure.webp",
    "sha256": "bcf41f89af2668dcae7b90458996359837fc29dc6f3ef806064bb56867745ae7",
    "originalSha256": "3ae414d6ea3dff336fe2052f84f385412192e7525d233a8558586df7c5e64397",
@@ -1843,1314 +2160,6 @@
      "long-planks"
     ]
    }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1.webp",
-   "sha256": "378d6f0ab0f6a96ef4468cbab3f7da86753427eb7f8b95d7319b9c2f283bbce6",
-   "originalSha256": "3aa9c1aaf144a33e5b5374df4487375e0adf601b2f45b699f5d14a1979b98eeb",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 2: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-1"
-    ],
-    "6-players": [
-     "ash-patrol-foe-1"
-    ],
-    "7-players": [
-     "ash-patrol-foe-1"
-    ],
-    "8-players": [
-     "ash-patrol-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-01.webp",
-   "file": "encounter-actor-1--figure.webp",
-   "sha256": "378d6f0ab0f6a96ef4468cbab3f7da86753427eb7f8b95d7319b9c2f283bbce6",
-   "originalSha256": "3aa9c1aaf144a33e5b5374df4487375e0adf601b2f45b699f5d14a1979b98eeb",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 2: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp",
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-1"
-    ],
-    "6-players": [
-     "ash-patrol-foe-1"
-    ],
-    "7-players": [
-     "ash-patrol-foe-1"
-    ],
-    "8-players": [
-     "ash-patrol-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "3bc521b510dc464fe78252bafb90f6da148e2cd1d395b54ea631d5e6f546e915",
-   "originalSha256": "61ca215de12e7e99121c2de27729fe3d4cc3cf56d5920428c814bcff6cf874cf",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 3: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-2"
-    ],
-    "6-players": [
-     "ash-patrol-foe-2"
-    ],
-    "7-players": [
-     "ash-patrol-foe-2"
-    ],
-    "8-players": [
-     "ash-patrol-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "3bc521b510dc464fe78252bafb90f6da148e2cd1d395b54ea631d5e6f546e915",
-   "originalSha256": "61ca215de12e7e99121c2de27729fe3d4cc3cf56d5920428c814bcff6cf874cf",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-3.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 3: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-2"
-    ],
-    "6-players": [
-     "ash-patrol-foe-2"
-    ],
-    "7-players": [
-     "ash-patrol-foe-2"
-    ],
-    "8-players": [
-     "ash-patrol-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "898a7656f031d4e68ef3fd8973cf412925d890db802b42105ccae1682b75318b",
-   "originalSha256": "c4259f474870cf30c85d376a82977236969f08f1de1ff602ebd39673cb8c4961",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 4: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-3"
-    ],
-    "6-players": [
-     "ash-patrol-foe-3"
-    ],
-    "7-players": [
-     "ash-patrol-foe-3"
-    ],
-    "8-players": [
-     "ash-patrol-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "898a7656f031d4e68ef3fd8973cf412925d890db802b42105ccae1682b75318b",
-   "originalSha256": "c4259f474870cf30c85d376a82977236969f08f1de1ff602ebd39673cb8c4961",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 4: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-3"
-    ],
-    "6-players": [
-     "ash-patrol-foe-3"
-    ],
-    "7-players": [
-     "ash-patrol-foe-3"
-    ],
-    "8-players": [
-     "ash-patrol-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "6c5a6215f4e844f304ca1a0b1aee6d8d712b75ff760040161f0f5a0af99ef559",
-   "originalSha256": "cb85ee7ded73160379453417a52d5efa7c4c127ba6a6e638862c1ff5b7365dd4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 5: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-4"
-    ],
-    "6-players": [
-     "ash-patrol-foe-4"
-    ],
-    "7-players": [
-     "ash-patrol-foe-4"
-    ],
-    "8-players": [
-     "ash-patrol-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "6c5a6215f4e844f304ca1a0b1aee6d8d712b75ff760040161f0f5a0af99ef559",
-   "originalSha256": "cb85ee7ded73160379453417a52d5efa7c4c127ba6a6e638862c1ff5b7365dd4",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ash-patrol-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Дозорный охраны дорог 5: Серая шинель с обгоревшим чёрным лоскутом на рукаве, копьё, медный рожок на шнурке, пепел до колен. Смотрит на Ефима, а не на отряд: «Интендант Сажин — к майору». This figure is one of 5 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "5-players": [
-     "ash-patrol-foe-4"
-    ],
-    "6-players": [
-     "ash-patrol-foe-4"
-    ],
-    "7-players": [
-     "ash-patrol-foe-4"
-    ],
-    "8-players": [
-     "ash-patrol-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "67228e679720ae581a289b1a3bc88dcb1eee582dd106793f1db0630ea567465e",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 7. Дозорный охраны дорог",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "ash-patrol-foe-5"
-    ],
-    "7-players": [
-     "ash-patrol-foe-5"
-    ],
-    "8-players": [
-     "ash-patrol-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "67228e679720ae581a289b1a3bc88dcb1eee582dd106793f1db0630ea567465e",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 7. Дозорный охраны дорог",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "6-players": [
-     "ash-patrol-foe-5"
-    ],
-    "7-players": [
-     "ash-patrol-foe-5"
-    ],
-    "8-players": [
-     "ash-patrol-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "b74062426ab6499e8b64663b069a291ed984a4654e6a4876592b1ef07d99ee51",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 1. Дозорный охраны дорог",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "ash-patrol-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "b74062426ab6499e8b64663b069a291ed984a4654e6a4876592b1ef07d99ee51",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 1. Дозорный охраны дорог",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "ash-patrol-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-bandit.webp",
-   "sha256": "954b004f569df68b744eb4a6a82e6a05004adc71dd79141a7751471ba52707bf",
-   "originalSha256": "d5cc0847dfdaaaee644b2f60ced557940e0777fd45ee89813d3f966e972c52d4",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-bandit.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A hired roadside tough in a dark damp cloak, face wrapped up to the eyes, a light crossbow carried lowered, a short cleaver at the belt and a satchel over the shoulder; silent.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-1"
-    ],
-    "6-players": [
-     "burnt-grove-foe-1"
-    ],
-    "7-players": [
-     "burnt-grove-foe-1"
-    ],
-    "8-players": [
-     "burnt-grove-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-bandit.webp",
-   "sha256": "954b004f569df68b744eb4a6a82e6a05004adc71dd79141a7751471ba52707bf",
-   "originalSha256": "d5cc0847dfdaaaee644b2f60ced557940e0777fd45ee89813d3f966e972c52d4",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-bandit.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A hired roadside tough in a dark damp cloak, face wrapped up to the eyes, a light crossbow carried lowered, a short cleaver at the belt and a satchel over the shoulder; silent.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-1"
-    ],
-    "6-players": [
-     "burnt-grove-foe-1"
-    ],
-    "7-players": [
-     "burnt-grove-foe-1"
-    ],
-    "8-players": [
-     "burnt-grove-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "ac0ba9d1943d7827cfc41990cee8a5bcf582bb36083bd6ebd86c96cbe78ef5cc",
-   "originalSha256": "6e08810077396f5e203189d709d5b7bb6c0cdf2ce6987acd6650b7923f3ff2c2",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as burnt-grove-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной наёмник 2: Тёмный плащ, лицо замотано до глаз, лёгкий арбалет, тесак, сумка через плечо. Говорит шёпотом: «Тихо. Он сам идёт». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-2"
-    ],
-    "6-players": [
-     "burnt-grove-foe-2"
-    ],
-    "7-players": [
-     "burnt-grove-foe-2"
-    ],
-    "8-players": [
-     "burnt-grove-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "ac0ba9d1943d7827cfc41990cee8a5bcf582bb36083bd6ebd86c96cbe78ef5cc",
-   "originalSha256": "6e08810077396f5e203189d709d5b7bb6c0cdf2ce6987acd6650b7923f3ff2c2",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as burnt-grove-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной наёмник 2: Тёмный плащ, лицо замотано до глаз, лёгкий арбалет, тесак, сумка через плечо. Говорит шёпотом: «Тихо. Он сам идёт». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-2"
-    ],
-    "6-players": [
-     "burnt-grove-foe-2"
-    ],
-    "7-players": [
-     "burnt-grove-foe-2"
-    ],
-    "8-players": [
-     "burnt-grove-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "212af060d8ecfb2437cf4f1d23ac4775778a9821699f0c3c3d12e481978d1e64",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 5. Ночной наёмник",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-3"
-    ],
-    "6-players": [
-     "burnt-grove-foe-3"
-    ],
-    "7-players": [
-     "burnt-grove-foe-3"
-    ],
-    "8-players": [
-     "burnt-grove-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "212af060d8ecfb2437cf4f1d23ac4775778a9821699f0c3c3d12e481978d1e64",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 5. Ночной наёмник",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "5-players": [
-     "burnt-grove-foe-3"
-    ],
-    "6-players": [
-     "burnt-grove-foe-3"
-    ],
-    "7-players": [
-     "burnt-grove-foe-3"
-    ],
-    "8-players": [
-     "burnt-grove-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "cfac8a05c19a96831b8790cca2f1de9b2cc1c6cb4f54dba5b2abd38ee293536e",
-   "originalSha256": "01a7ea9040ce2e9ac18df469b6a9d4079f0a25566a4da5f44235621256bfda30",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as burnt-grove-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной наёмник 4: Тёмный плащ, лицо замотано до глаз, лёгкий арбалет, тесак, сумка через плечо. Говорит шёпотом: «Тихо. Он сам идёт». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "burnt-grove-foe-4"
-    ],
-    "8-players": [
-     "burnt-grove-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "cfac8a05c19a96831b8790cca2f1de9b2cc1c6cb4f54dba5b2abd38ee293536e",
-   "originalSha256": "01a7ea9040ce2e9ac18df469b6a9d4079f0a25566a4da5f44235621256bfda30",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as burnt-grove-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ночной наёмник 4: Тёмный плащ, лицо замотано до глаз, лёгкий арбалет, тесак, сумка через плечо. Говорит шёпотом: «Тихо. Он сам идёт». This figure is one of 3 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "7-players": [
-     "burnt-grove-foe-4"
-    ],
-    "8-players": [
-     "burnt-grove-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-warrior-infantry.webp",
-   "sha256": "e1ad08b95c37c6f14ed71b11684a041f426dffe249902e2f279432a5f5be6929",
-   "originalSha256": "680909cb24843c70a880263671e8545ef46a1c2946175d136b052e29845cc74d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-warrior-infantry.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A road-guard foot soldier in a grey greatcoat with a scrap of black cloth on the sleeve, a spear held upright, a small brass horn on a cord, ash up to the knees; steady and watchful.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-1"
-    ],
-    "6-players": [
-     "ferry-cable-foe-1"
-    ],
-    "7-players": [
-     "ferry-cable-foe-1"
-    ],
-    "8-players": [
-     "ferry-cable-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/runtime/token-warrior-infantry.webp",
-   "sha256": "e1ad08b95c37c6f14ed71b11684a041f426dffe249902e2f279432a5f5be6929",
-   "originalSha256": "680909cb24843c70a880263671e8545ef46a1c2946175d136b052e29845cc74d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as token-warrior-infantry.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow. A road-guard foot soldier in a grey greatcoat with a scrap of black cloth on the sleeve, a spear held upright, a small brass horn on a cord, ash up to the knees; steady and watchful.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-1"
-    ],
-    "6-players": [
-     "ferry-cable-foe-1"
-    ],
-    "7-players": [
-     "ferry-cable-foe-1"
-    ],
-    "8-players": [
-     "ferry-cable-foe-1"
-    ]
-   },
-   "file": "encounter-actor-11--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp"
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "ff0bfae9956e6322d039fd65a9b3a91c309286da6e63ac0b855621bd5e113ba0",
-   "originalSha256": "8456e2e48c919d7450d2d83ca82c3568701d6aa2cdbce3ebd585cb12b9259698",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ветеран охраны у парома 2: Серая шинель с чёрным лоскутом на рукаве, копьё, сапоги в речном иле. Держится ближе к Ефиму, чем к реке: «Интендант, к майору. По-хорошему». This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-2"
-    ],
-    "6-players": [
-     "ferry-cable-foe-2"
-    ],
-    "7-players": [
-     "ferry-cable-foe-2"
-    ],
-    "8-players": [
-     "ferry-cable-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "ff0bfae9956e6322d039fd65a9b3a91c309286da6e63ac0b855621bd5e113ba0",
-   "originalSha256": "8456e2e48c919d7450d2d83ca82c3568701d6aa2cdbce3ebd585cb12b9259698",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-2.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Ветеран охраны у парома 2: Серая шинель с чёрным лоскутом на рукаве, копьё, сапоги в речном иле. Держится ближе к Ефиму, чем к реке: «Интендант, к майору. По-хорошему». This figure is one of 2 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-2"
-    ],
-    "6-players": [
-     "ferry-cable-foe-2"
-    ],
-    "7-players": [
-     "ferry-cable-foe-2"
-    ],
-    "8-players": [
-     "ferry-cable-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13.webp",
-   "sha256": "4d1076a420c3c70827849c142c3e67e61d65569be1d3ebb0d502ad06d42e347e",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 2. Ветеран охраны у парома",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-3"
-    ],
-    "6-players": [
-     "ferry-cable-foe-3"
-    ],
-    "7-players": [
-     "ferry-cable-foe-3"
-    ],
-    "8-players": [
-     "ferry-cable-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-13.webp",
-   "file": "encounter-actor-13--figure.webp",
-   "sha256": "4d1076a420c3c70827849c142c3e67e61d65569be1d3ebb0d502ad06d42e347e",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 2. Ветеран охраны у парома",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp",
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-3"
-    ],
-    "6-players": [
-     "ferry-cable-foe-3"
-    ],
-    "7-players": [
-     "ferry-cable-foe-3"
-    ],
-    "8-players": [
-     "ferry-cable-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "12077501d97c6052c18049110c0c4adc65dbf963e8fc47e4a7c00c07efa25602",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 2. Ветеран охраны у парома",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "ferry-cable-foe-4"
-    ],
-    "8-players": [
-     "ferry-cable-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "12077501d97c6052c18049110c0c4adc65dbf963e8fc47e4a7c00c07efa25602",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 2. Ветеран охраны у парома",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "7-players": [
-     "ferry-cable-foe-4"
-    ],
-    "8-players": [
-     "ferry-cable-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "cb75b29921172d04fd210847ae88e82d4ef7d87247c5a9f83f376803dca2c029",
-   "originalSha256": "c84a78ac9d45c7719772bc593f8edc2e574b6254cb5bd4bc6fd560c81d703a60",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 2: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-4"
-    ],
-    "6-players": [
-     "ferry-cable-foe-4"
-    ],
-    "7-players": [
-     "ferry-cable-foe-5"
-    ],
-    "8-players": [
-     "ferry-cable-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "cb75b29921172d04fd210847ae88e82d4ef7d87247c5a9f83f376803dca2c029",
-   "originalSha256": "c84a78ac9d45c7719772bc593f8edc2e574b6254cb5bd4bc6fd560c81d703a60",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 2: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-4"
-    ],
-    "6-players": [
-     "ferry-cable-foe-4"
-    ],
-    "7-players": [
-     "ferry-cable-foe-5"
-    ],
-    "8-players": [
-     "ferry-cable-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "384e71fbffdce6ef625115dbf61ed6a073a18e781226516ff39065868cfeeba6",
-   "originalSha256": "6f15965b4cf42129f9542f780167164abce2dfd924dd63ffd4374b0ffa6e253f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 3: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-5"
-    ],
-    "6-players": [
-     "ferry-cable-foe-5"
-    ],
-    "7-players": [
-     "ferry-cable-foe-6"
-    ],
-    "8-players": [
-     "ferry-cable-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "384e71fbffdce6ef625115dbf61ed6a073a18e781226516ff39065868cfeeba6",
-   "originalSha256": "6f15965b4cf42129f9542f780167164abce2dfd924dd63ffd4374b0ffa6e253f",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 3: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-5"
-    ],
-    "6-players": [
-     "ferry-cable-foe-5"
-    ],
-    "7-players": [
-     "ferry-cable-foe-6"
-    ],
-    "8-players": [
-     "ferry-cable-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "9c4513aee2add0d6f5b40fa7a269c64a0dec9ef3ea330178bf13e1f115233368",
-   "originalSha256": "2bf96e4c9066be61c5de9e67b3dc56565d27508d79a85dd699277ce3aef4b9fd",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 3: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-6"
-    ],
-    "6-players": [
-     "ferry-cable-foe-6"
-    ],
-    "7-players": [
-     "ferry-cable-foe-7"
-    ],
-    "8-players": [
-     "ferry-cable-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "9c4513aee2add0d6f5b40fa7a269c64a0dec9ef3ea330178bf13e1f115233368",
-   "originalSha256": "2bf96e4c9066be61c5de9e67b3dc56565d27508d79a85dd699277ce3aef4b9fd",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 3: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "5-players": [
-     "ferry-cable-foe-6"
-    ],
-    "6-players": [
-     "ferry-cable-foe-6"
-    ],
-    "7-players": [
-     "ferry-cable-foe-7"
-    ],
-    "8-players": [
-     "ferry-cable-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "4443d6ff5da430589309bdffa6f449bc86821f031f73daa2ebe9038da06de6e9",
-   "originalSha256": "10413217ba6c233c2ad5300e1c29579e3fdfdeaed00f13e7560f8d451e352d7c",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 4: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "ferry-cable-foe-8"
-    ],
-    "8-players": [
-     "ferry-cable-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "4443d6ff5da430589309bdffa6f449bc86821f031f73daa2ebe9038da06de6e9",
-   "originalSha256": "10413217ba6c233c2ad5300e1c29579e3fdfdeaed00f13e7560f8d451e352d7c",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as ferry-cable-foe-8.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Заставщик с жетоном 4: Засаленная куртка без знаков, латунный жетон «К. О.» на сыромятном шнурке, тесак за поясом, лёгкий арбалет на плече. Стучит жетоном по столбу ворота: «Пошлина — по жетону». This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "7-players": [
-     "ferry-cable-foe-8"
-    ],
-    "8-players": [
-     "ferry-cable-foe-8"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19.webp",
-   "sha256": "30fa2c24a3699cddc17f32f5d933263eca9d9be393da657a2c83f7ac9e6063b9",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 12. Ветеран охраны дорог",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-19.webp",
-   "file": "encounter-actor-19--figure.webp",
-   "sha256": "30fa2c24a3699cddc17f32f5d933263eca9d9be393da657a2c83f7ac9e6063b9",
-   "originalSha256": "67ddc81212c000e5f156ce52a107d8026146d8c03539205fe3dc79f72d0f7585",
-   "generated": "2026-12-13",
-   "prompt": "Sheet singles-1, cell 12. Ветеран охраны дорог",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-19.webp",
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-1"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-1"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-20.webp",
-   "file": "encounter-actor-20.webp",
-   "sha256": "f198ac3657a765f8bd99fcde32de6a8d5d3465cb877d704e079a49bc18771589",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 3. Ветеран охраны дорог",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-20.webp",
-   "file": "encounter-actor-20--figure.webp",
-   "sha256": "f198ac3657a765f8bd99fcde32de6a8d5d3465cb877d704e079a49bc18771589",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 3. Ветеран охраны дорог",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-20.webp",
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-2"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21.webp",
-   "sha256": "639a6b5c4891ad18325f5012c8de1791140899da88f88e6332f361b37dfcd08d",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 4. Ветеран охраны дорог",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-21.webp",
-   "file": "encounter-actor-21--figure.webp",
-   "sha256": "639a6b5c4891ad18325f5012c8de1791140899da88f88e6332f361b37dfcd08d",
-   "originalSha256": "c5d29af68479500dc79ef3c9d4fcec4dcd4c11592ecd5fcb882859756d1507db",
-   "generated": "2026-12-12",
-   "prompt": "Sheet pass-1, cell 4. Ветеран охраны дорог",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-21.webp",
-   "subjects": {
-    "7-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22.webp",
-   "sha256": "0c725202f4eec9d21524b4b75dbdeccb081ccc0d26a81d39994d57def29aa7a5",
-   "originalSha256": "a0bcc7ccad07475f9845742cb0eb38287cac37915a3131d90604c7bb54d91ad6",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 2: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-22.webp",
-   "file": "encounter-actor-22--figure.webp",
-   "sha256": "0c725202f4eec9d21524b4b75dbdeccb081ccc0d26a81d39994d57def29aa7a5",
-   "originalSha256": "a0bcc7ccad07475f9845742cb0eb38287cac37915a3131d90604c7bb54d91ad6",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-4.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 2: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: a dented helmet or cap and a long scar across the cheek; weight on the front foot, weapon low; accent colour rust red. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-22.webp",
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-3"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23.webp",
-   "sha256": "07074774749c526a55037ffcc454cf1def02f77bc4610de6c156bab4619f2248",
-   "originalSha256": "3cded25327583a362bd4a0ce4fcfe3ee596fb6b2c492ea2876db9a84f2b22880",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 3: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-5"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-23.webp",
-   "file": "encounter-actor-23--figure.webp",
-   "sha256": "07074774749c526a55037ffcc454cf1def02f77bc4610de6c156bab4619f2248",
-   "originalSha256": "3cded25327583a362bd4a0ce4fcfe3ee596fb6b2c492ea2876db9a84f2b22880",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-5.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 3: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: bareheaded, close-cropped hair, a patched sleeve and a wiry build; mid-stride, looking aside; accent colour moss green. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-23.webp",
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "6-players": [
-     "long-planks-ambush-foe-4"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-5"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-24.webp",
-   "file": "encounter-actor-24.webp",
-   "sha256": "b56b7d9832754e2591c6960e6f81e22cdd16ca530f5423d1a14b960a2b32369c",
-   "originalSha256": "6485e4b99288039fbff47d9162b321699485da382dbd3c4bf55ec6eb7bcd646b",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 3: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "long-planks-ambush-foe-5"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-6"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-24.webp",
-   "file": "encounter-actor-24--figure.webp",
-   "sha256": "b56b7d9832754e2591c6960e6f81e22cdd16ca530f5423d1a14b960a2b32369c",
-   "originalSha256": "6485e4b99288039fbff47d9162b321699485da382dbd3c4bf55ec6eb7bcd646b",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-6.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 3: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: heavyset and broad, hood drawn up, one bandaged hand; planted wide stance, weapon raised; accent colour ochre yellow. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-24.webp",
-   "subjects": {
-    "6-players": [
-     "long-planks-ambush-foe-5"
-    ],
-    "7-players": [
-     "long-planks-ambush-foe-6"
-    ],
-    "8-players": [
-     "long-planks-ambush-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-25.webp",
-   "file": "encounter-actor-25.webp",
-   "sha256": "17c8da70330d0b8a471f2a31c48c8fb30494ae2c18ed046e9b97488a15dbafdb",
-   "originalSha256": "a1930cc658e4b6c7244dbf89fe581803c8758d76c6268f6ba38268ae33c03d40",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 4: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "long-planks-ambush-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/encounter-art/actor-25.webp",
-   "file": "encounter-actor-25--figure.webp",
-   "sha256": "17c8da70330d0b8a471f2a31c48c8fb30494ae2c18ed046e9b97488a15dbafdb",
-   "originalSha256": "a1930cc658e4b6c7244dbf89fe581803c8758d76c6268f6ba38268ae33c03d40",
-   "generated": "2026-12-01",
-   "prompt": "Generate one image and save it as long-planks-ambush-foe-7.png in the current directory.\nGame token figure, square 1:1, on a fully transparent background, top three-quarter view, no ground shadow, full body centred with generous transparent margin. Стрелок из камышей 4: Мокрый плащ до пят, лёгкий арбалет, жетон «К. О.» на шнурке, тина на сапогах. Встаёт из камыша молча и целится не в отряд. This figure is one of 4 individuals of the same kind who stand in the same fight, so make this one clearly its own person while recognisably the same kind of foe: tall and gaunt, a bright coloured neck scarf and a long braid; leaning, weapon over the shoulder; accent colour deep indigo. If the description mentions a mark, brand, stamp or inscription, show only a plain abstract shape, never readable letters or numbers.\n\nUse the attached image only as a guide to the rendering style, line weight and palette; draw a different figure.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border. Every person shown is clearly an adult. No gore, no blood, no text, no letters, no numbers, no logos, no watermark, no border, no backdrop, real alpha transparency.",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-25.webp",
-   "subjects": {
-    "8-players": [
-     "long-planks-ambush-foe-7"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/runtime/kondrat-obukh.webp",
-   "sha256": "95c21bc139da568279566e66a5c5fa3d1aa845a044684dcdac7c32ab6ac437b6",
-   "originalSha256": "4b62d379bcf9d3a04ebe134b6c7ef1ec2e78762dc4e25bed19c1f7e3a92a728d",
-   "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as kondrat-obukh.png in the current directory.\nCharacter portrait, vertical 2:3, waist-up. Kondrat Obukh, a 48-year-old man, sergeant-major of the road guard: broad and heavy-set, grey stubble, a wide sergeant's belt, a scrap of black cloth on his sleeve, a greataxe resting on his shoulder; smiling and counting something on his fingers. Behind him, mounted outriders of the road guard waiting at a mast in grey light.\n\nMatch one consistent house style: original premium illustrated post-war frontier western for adults over twenty-one, painterly oil and gouache with confident ink lines and crisp readable silhouettes, muted and painterly; the Ashen March, a fictional borderland between an old front line and a slow district river, nine months after the war; a rutted post road running through ash country, tall weathered wooden road-guard signal masts at each stage with plain cloth flags, burnt fields and charred copses whose trunks look like spent matches, grey ash lying in wheel ruts and drifting on still water, rope-drawn river ferries, short plank footbridges and causeways over reed marsh; weary adults in faded greatcoats, field jackets and travel cloaks without insignia; palette of ash grey and charcoal, scorched umber, faded greatcoat grey-green, river slate blue, dry reed ochre, dull brass and darkened copper, bone white, with low amber lantern and campfire light and a cold rose dawn; quiet, sombre and humane, tension carried by faces, posture and distance rather than violence; every person shown is clearly an adult over twenty-one. Flags show only plain colour fields and simple geometric shapes; papers, boards, tags, plaques and badges carry only blank or illegible marks. No gore, no blood, no wounds, no corpses, no executions, no anatomy, no weapons pointed at the viewer; no firearms, no gunpowder. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-boss"
-    ],
-    "6-players": [
-     "long-planks-ambush-boss"
-    ],
-    "7-players": [
-     "long-planks-ambush-boss"
-    ],
-    "8-players": [
-     "long-planks-ambush-boss"
-    ]
-   },
-   "file": "encounter-actor-26.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/collection-2026/ash-testament/assets/table/npcs-kondrat-obukh.webp",
-   "sha256": "766ebee6403688faf53d6f41f67accac949414fcde02c26737814267e751d99a",
-   "originalSha256": "41939d148971b6c416a6e57666a3b3e9a33b98136084f40f6c627ac842f5e94b",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Кондрат Обух",
-   "references": [],
-   "subjects": {
-    "5-players": [
-     "long-planks-ambush-boss"
-    ],
-    "6-players": [
-     "long-planks-ambush-boss"
-    ],
-    "7-players": [
-     "long-planks-ambush-boss"
-    ],
-    "8-players": [
-     "long-planks-ambush-boss"
-    ]
-   },
-   "file": "encounter-actor-26--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-26.webp"
   },
   {
    "file": "world-map.webp",

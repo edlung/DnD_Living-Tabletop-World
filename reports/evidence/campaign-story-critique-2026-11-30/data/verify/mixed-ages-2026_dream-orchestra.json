@@ -1,0 +1,104 @@
+{
+  "id": "mixed-ages-2026/dream-orchestra",
+  "checked": 14,
+  "verdicts": [
+    {
+      "finding": "F01",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата дословно в world.json#.truth[5]; запреты на саботаж и осложнения — в sessions-4.json#[0].dmNote и #[1].dmNote, truth[3] прямо говорит, что Бела и Рам помогают любой версии. Поиск «угроз», «опасн», «срок», «гостей» не нашёл ни давления, ни цены бездействия: единственный срок — сам восьмой вечер, объявленный некатастрофическим."
+    },
+    {
+      "finding": "F02",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-1.json#[1].scenes[2].choices[0]. Трилемма «секции со швами / скрытый переход / маленькая петля» почти дословно повторяется в 2.3, 3.3, 6.2, 7.1, 8.2 и в вариантах в 1.3, 3.1–3.2, 4.1–4.3, 6.1, 7.2–7.3; sessions-1.json#[0].scenes[0].play прямо говорит, что выбор «позже можно изменить за названную цену». Отличаются по сути только вечер 5 (реприза) и сцена 6.3 (афиша)."
+    },
+    {
+      "finding": "F03",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Связи героев (cast.json#.heroes[*].bond) действительно нигде больше не встречаются: «громкой репетиции», «неудачный эскиз», «пробный свет», «критику света» есть только в cast.json. Но про личные вопросы утверждение завышено: Раку в sessions-2.json#[1].scenes[2].play предлагают решить, оставить ли надёжную раму видимой (это ровно его вопрос), вопрос Томы о поддержке возвращается в sessions-4.json#[0].scenes[0].play, а sessions-4.json#[1].spotlight[2] возвращает вопросы Киры, Рака, Соны и Эли — хотя везде в форме «спросите … или любого»."
+    },
+    {
+      "finding": "F04",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-2.json#[1].dmNote; README (строка 53) и cast.json#.heroes[3].spotlight тоже говорят, что класс и заклинание не обязательны. Ни одна сцена не использует заклинание или классовую особенность (поиск «заклин», «класс», «умени»); проверки только Атлетика/Ловкость рук/Анализ; encounters.json#[0].peaceful «даёт тот же доступ к фактуре», #[1].peaceful «не стоит улики» — исход боя ничего не меняет."
+    },
+    {
+      "finding": "F05",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в cast.json#.npcs[0].secret. «Танец», «занавес», история прошлой афиши Миры встречаются только в cast.json (secret, knows[2], reveal — по вопросу игроков); ни одна сцена её не ставит. Остальные секреты (npcs[1], [3], [5], [8]) — вкусовые предпочтения; поворотов в сессиях не найдено."
+    },
+    {
+      "finding": "F06",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в handouts.json#[1].text, аннотация world.json#.pitch и реплика Левона в sessions-1.json#[1].scenes[2].play на месте. Но выдача закона формы — заявленный замысел (world.json#.truth[2]: закон узнают тремя путями), а вывод о большом кольце игроки всё равно делают сами, применяя карточку; лишняя подсказка — только прямая реплика Левона в 2.3 и аннотация. Это шлифовка, а не крупная проблема сюжета."
+    },
+    {
+      "finding": "F07",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Указания ведущему внутри текста заключений найдены в sessions-1.json#[1].ending («Спросите стол… не требуйте соглашаться»), sessions-2.json#[1].ending («прочтите её вслух»), sessions-3.json#[0].ending («Попросите каждого игрока»), sessions-3.json#[1].ending («Задайте столу один вопрос»), sessions-4.json#[1].ending; в sessions-2.json#[0].ending — пометка о раздатке «Три вида воды». По §3 docs/CAMPAIGN_TEXT_STANDARD.md поле ending — текст для игроков, без указаний."
+    },
+    {
+      "finding": "F08",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в sessions-1.json#[0].scenes[1].readAloud; «пружинит, как свежий снег» в world.json#.locations[2].description, «мягкий, как свежевыпавший снег» в sessions-2.json#[0].readAloud, «внизу мягко» у Дори в sessions-2.json#[0].scenes[0].play, «безвредны» в handouts.json#[3].text — повтор реален. Но «обидой здесь это не считается» (sessions-4.json#[0].scenes[2].readAloud) говорит о праве уйти, а не о безопасности падения; а отсутствие напряжения в основном уже покрыто F01, поэтому как отдельная находка это скорее мелочь."
+    },
+    {
+      "finding": "F09",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-2.json#[0].scenes[1].play; формула «решайте / решать вам / не мне решать / не знаю, я не гадалка / вкус, а не закон» действительно у Дори, Белы, Рама, Ена, Левона, Аси; «не больше и не меньше» у Дори (sessions-2.json#[0].scenes[2].play) и Миры (sessions-4.json#[0].ending); поля voice в cast.json нет. Завышено «без имени не отличить»: у НИП есть свои образы и вкусы («Вода не любит, когда её уговаривают по одному», «я здесь руки, а не голова», «пауза вышла длинной, как зевок»)."
+    },
+    {
+      "finding": "F10",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в cast.json#.heroes[3].spotlight; оговорки «не требуют именно Тому», «возраст не превращает тебя в начальника», «без новых спасителей со стороны» на месте (cast.json#.heroes[0], [4], sessions-4.json#[0].spotlight[2]). Но «самого момента нет ни у кого» завышено: в sessions-2.json#[1].spotlight[1] Рак решает, станет ли рама видимой частью замысла, в sessions-2.json#[0].spotlight[1] Сона выбирает видимый участок движения — решения привязаны к сценам, хотя везде с оговоркой «или любой участник»."
+    },
+    {
+      "finding": "F11",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "«Оба помогают выбранному варианту» — в sessions-1.json#[1].scenes[1].play; cast.json#.npcs[6].boundary запрещает Беле саботаж и шантаж уходом, Ен спокойно принимает отказ (sessions-3.json#[0].scenes[2].play), провал броска в sessions-2.json#[0].scenes[0].failForward превращается в ещё один вариант рисунка. Выборов, бьющих по чужой работе НИП, не найдено; потери — только эстетические или собственная реприза труппы."
+    },
+    {
+      "finding": "F12",
+      "verdict": "partly",
+      "quoteFound": true,
+      "severity": "minor",
+      "note": "Цитата в world.json#.truth[1]; у внешней рамы без разреза и у разомкнутого кольца нет своего финала в world.json#.endings, а sessions-4.json#[1].consequences[1].then говорит только «Примените соответствующий финал». Но тот же truth[1] велит не запрещать новое решение, назвать его цену и «описать финал по фактическому показу», а открытый край в 7.3 — вариант завершающего жеста, совместимый с первым финалом; ведущий не остаётся совсем без опоры."
+    },
+    {
+      "finding": "F13",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в table-routes.json#.defeat.ending; она прямо противоречит sessions-1.json#[1].scenes[1].failForward («фактура и улики не теряются») и encounters.json#[0].objective. «Оркестр», «партитура», «музыканты», «маленький состав» встречаются только в table-routes.json (refusal.ending, defeat.cost, discovery.ending, chapters[4].result), а Мира говорит «Партитуры нет» (sessions-1.json#[0].scenes[0].play); «за кулисой» (refusal.followup.choice) противоречит «сцене без задника и кулис» (world.json#.locations[1].description). Слово «оркестр» есть только в названии кампании, как образ."
+    },
+    {
+      "finding": "F14",
+      "verdict": "confirmed",
+      "quoteFound": true,
+      "severity": "major",
+      "note": "Цитата в sessions-4.json#[1].spotlight[3]; остальные примеры найдены в sessions-3.json#[1].spotlight[2], sessions-2.json#[0].scenes[1].failForward, sessions-4.json#[0].spotlight[2], sessions-2.json#[0].scenes[2].play. Подсчёт по пакету: «не требу…» 26, «не обязан…» 9, «автоматическ…» 12 — близко к заявленным числам; dmNote вечеров — цепочки запретов. Ссылка на «§6.4 стандарта» в docs/CAMPAIGN_TEXT_STANDARD.md не находится (там четыре раздела), но на суть это не влияет."
+    }
+  ]
+}

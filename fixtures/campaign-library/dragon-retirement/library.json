@@ -14,48 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "74b7cbe933e110323f8bd5fd71177192eb1a160bb000f1773dc1a29a5ff76e1f"
+   "digest": "b44e8972084d5aeb51650a31d4c8a9a0c82692ccfb8b0687a905d949d1883d77"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "ba389410012d9def9671c50dcc8827680c34df36c8293fb171e68563e2e62d8a"
+   "digest": "4f7cd442a06b336e4dcc4439f01836356eb4238c4a0aa1e1a98f11f9ac32877d"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "6f0960fb4a19b62a0c612c7a32ff5b5e2a957196985cbb5c42527a915a444a93"
+   "digest": "4e1572807a6a5cdfa23186c1afebdc4e612b83169b2fa5e4ae7199e80afe79ec"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "1d13d4fd0d6431d5c8bce64e4ddcb533474ba007e95d3cecbc1620b896fee3ce"
+   "digest": "0d0c3c09661d55078c53c099855ea9544912a80d702aeeda9778ad38742330d1"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "fe92cdbf0ca34c9e94f6513b0116252a20c388fda5f2a5f7974cf767eaa77e09"
+   "digest": "01ad6bd3738470b550f39ab9ca2136a790f34b089d41c8660edb1c5aa5394988"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "65b4506360f30c0c05d188aaa62d1c3e22a5d4cbce59874ef14d2800ee3fd994"
+   "digest": "ac7fb0e193a199e75aa5f76e51cb7ba690222560b5d7c472c574bb2ab16a864f"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "8f86c2c25cc3820020f1e948e7254a2b42db2c51850a8b8c4a58a2fc289a1c65",
-  "illustrations": "campaigns/fantasy-2026/dragon-retirement/assets/story-art/"
+  "sha256": "44569fdb6e68908b75fe9db51e867cd5d9ecfad4db75855b6f168b6138a1f5ef"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1182,6 +1181,306 @@
    "derivedFrom": null
   },
   {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-a86cf7229b.webp",
+   "sha256": "70b0e5ee2617079ff0a55ed8ee888c5ec2af2ab405d4483ca92346e521c8c5a4",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Репейный воришка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2"
+    ],
+    "4-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3"
+    ],
+    "5-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3"
+    ],
+    "6-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4"
+    ],
+    "7-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4",
+     "scree-grabbers-foe-5"
+    ],
+    "8-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4",
+     "scree-grabbers-foe-5",
+     "scree-grabbers-foe-6"
+    ]
+   },
+   "file": "foe-a86cf7229b.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-a86cf7229b.webp",
+   "sha256": "70b0e5ee2617079ff0a55ed8ee888c5ec2af2ab405d4483ca92346e521c8c5a4",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Репейный воришка",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2"
+    ],
+    "4-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3"
+    ],
+    "5-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3"
+    ],
+    "6-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4"
+    ],
+    "7-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4",
+     "scree-grabbers-foe-5"
+    ],
+    "8-players": [
+     "scree-grabbers-foe-1",
+     "scree-grabbers-foe-2",
+     "scree-grabbers-foe-3",
+     "scree-grabbers-foe-4",
+     "scree-grabbers-foe-5",
+     "scree-grabbers-foe-6"
+    ]
+   },
+   "file": "foe-a86cf7229b--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-a86cf7229b.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-82117f7918.webp",
+   "sha256": "177d9f3a7de33582265832351bb75826da91cc3d8ed924240e2fbf55f82a22eb",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Самозваный охранник в жёлтом плаще",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2"
+    ],
+    "4-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3"
+    ],
+    "5-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3"
+    ],
+    "6-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4"
+    ],
+    "7-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4",
+     "yellow-cloak-toll-foe-5"
+    ],
+    "8-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4",
+     "yellow-cloak-toll-foe-5",
+     "yellow-cloak-toll-foe-6"
+    ]
+   },
+   "file": "foe-82117f7918.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-82117f7918.webp",
+   "sha256": "177d9f3a7de33582265832351bb75826da91cc3d8ed924240e2fbf55f82a22eb",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Самозваный охранник в жёлтом плаще",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2"
+    ],
+    "4-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3"
+    ],
+    "5-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3"
+    ],
+    "6-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4"
+    ],
+    "7-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4",
+     "yellow-cloak-toll-foe-5"
+    ],
+    "8-players": [
+     "yellow-cloak-toll-foe-1",
+     "yellow-cloak-toll-foe-2",
+     "yellow-cloak-toll-foe-3",
+     "yellow-cloak-toll-foe-4",
+     "yellow-cloak-toll-foe-5",
+     "yellow-cloak-toll-foe-6"
+    ]
+   },
+   "file": "foe-82117f7918--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-82117f7918.webp"
+  },
+  {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-f22d488dd8.webp",
+   "sha256": "fb789bbbbe9f874699da55d328cd672ad6c9f29b3b74661fa8bdcc0d4ea42bef",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Распорядитель с расписным жезлом",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2"
+    ],
+    "4-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3"
+    ],
+    "5-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3"
+    ],
+    "6-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4"
+    ],
+    "7-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4",
+     "applause-stewards-foe-5"
+    ],
+    "8-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4",
+     "applause-stewards-foe-5",
+     "applause-stewards-foe-6"
+    ]
+   },
+   "file": "foe-f22d488dd8.webp",
+   "variant": "reference",
+   "label": null,
+   "purpose": "image",
+   "derivedFrom": null
+  },
+  {
+   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-f22d488dd8.webp",
+   "sha256": "fb789bbbbe9f874699da55d328cd672ad6c9f29b3b74661fa8bdcc0d4ea42bef",
+   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
+   "generated": "2026-11-22",
+   "prompt": "Campaign illustration: Распорядитель с расписным жезлом",
+   "references": [],
+   "subjects": {
+    "3-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2"
+    ],
+    "4-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3"
+    ],
+    "5-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3"
+    ],
+    "6-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4"
+    ],
+    "7-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4",
+     "applause-stewards-foe-5"
+    ],
+    "8-players": [
+     "applause-stewards-foe-1",
+     "applause-stewards-foe-2",
+     "applause-stewards-foe-3",
+     "applause-stewards-foe-4",
+     "applause-stewards-foe-5",
+     "applause-stewards-foe-6"
+    ]
+   },
+   "file": "foe-f22d488dd8--figure.webp",
+   "variant": "derived",
+   "label": "figure",
+   "purpose": "figure",
+   "derivedFrom": "foe-f22d488dd8.webp"
+  },
+  {
    "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/npcs-rukhmir.webp",
    "sha256": "b41722ec08a43c14a7a1d32225febbf17a9e82045c272f7e047c69190eee3283",
    "originalSha256": "beac7d5fe24a1b65cd01dac2d8c9c8b9dec8e4053c27eed6b54a17852e07b70d",
@@ -1607,960 +1906,6 @@
     ],
     "8-players": [
      "split-saddle"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-a86cf7229b.webp",
-   "sha256": "70b0e5ee2617079ff0a55ed8ee888c5ec2af2ab405d4483ca92346e521c8c5a4",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Репейный воришка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "4-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-a86cf7229b.webp",
-   "sha256": "70b0e5ee2617079ff0a55ed8ee888c5ec2af2ab405d4483ca92346e521c8c5a4",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Репейный воришка",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "4-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-1"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-1"
-    ]
-   },
-   "file": "encounter-actor-1--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-1.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2.webp",
-   "sha256": "152047c43bec0720347b05df2881c0820c4fcc67ca8d1b5763b701c315a27f12",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 1. Репейный воришка",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "4-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-02.webp",
-   "file": "encounter-actor-2--figure.webp",
-   "sha256": "152047c43bec0720347b05df2881c0820c4fcc67ca8d1b5763b701c315a27f12",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 1. Репейный воришка",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-2.webp",
-   "subjects": {
-    "3-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "4-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-2"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3.webp",
-   "sha256": "13e2a1254765f1af1406b968ad002c10a18d16e6b85ed7f591c3f90983f25088",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 2. Репейный воришка",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-03.webp",
-   "file": "encounter-actor-3--figure.webp",
-   "sha256": "13e2a1254765f1af1406b968ad002c10a18d16e6b85ed7f591c3f90983f25088",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 2. Репейный воришка",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-3.webp",
-   "subjects": {
-    "4-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "5-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "6-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-3"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4.webp",
-   "sha256": "c5efc523260ceccbf640b1cc13365f0cb554e8f0e7f5a11cf76297a962138051",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 3. Репейный воришка",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "scree-grabbers-foe-4"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-4"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-04.webp",
-   "file": "encounter-actor-4--figure.webp",
-   "sha256": "c5efc523260ceccbf640b1cc13365f0cb554e8f0e7f5a11cf76297a962138051",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 3. Репейный воришка",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-4.webp",
-   "subjects": {
-    "6-players": [
-     "scree-grabbers-foe-4"
-    ],
-    "7-players": [
-     "scree-grabbers-foe-4"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5.webp",
-   "sha256": "87c7bc57c38c3ecccb1db0e82f6ec8e82ec9805e39218e549833b0d0e9fc437c",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 4. Репейный воришка",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "scree-grabbers-foe-5"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-05.webp",
-   "file": "encounter-actor-5--figure.webp",
-   "sha256": "87c7bc57c38c3ecccb1db0e82f6ec8e82ec9805e39218e549833b0d0e9fc437c",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 4. Репейный воришка",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-5.webp",
-   "subjects": {
-    "7-players": [
-     "scree-grabbers-foe-5"
-    ],
-    "8-players": [
-     "scree-grabbers-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6.webp",
-   "sha256": "2904abed9c185429f15da49c33130356d98b963f4171e64ef3d99cfd8f205e60",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 5. Репейный воришка",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "scree-grabbers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-06.webp",
-   "file": "encounter-actor-6--figure.webp",
-   "sha256": "2904abed9c185429f15da49c33130356d98b963f4171e64ef3d99cfd8f205e60",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 5. Репейный воришка",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-6.webp",
-   "subjects": {
-    "8-players": [
-     "scree-grabbers-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-82117f7918.webp",
-   "sha256": "177d9f3a7de33582265832351bb75826da91cc3d8ed924240e2fbf55f82a22eb",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "4-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-82117f7918.webp",
-   "sha256": "177d9f3a7de33582265832351bb75826da91cc3d8ed924240e2fbf55f82a22eb",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "4-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-1"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-1"
-    ]
-   },
-   "file": "encounter-actor-7--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-7.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8.webp",
-   "sha256": "acb894eaa6959e755c16f2e8ec4b7ecc111005ab4bc7067370a0b78114bc8393",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 6. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "4-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-08.webp",
-   "file": "encounter-actor-8--figure.webp",
-   "sha256": "acb894eaa6959e755c16f2e8ec4b7ecc111005ab4bc7067370a0b78114bc8393",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 6. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-8.webp",
-   "subjects": {
-    "3-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "4-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-2"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9.webp",
-   "sha256": "cf5d75f66ecf6a5c90cc0e0231524e19dbbf750e839c780b4c5105c6eea8e00c",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 7. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-09.webp",
-   "file": "encounter-actor-9--figure.webp",
-   "sha256": "cf5d75f66ecf6a5c90cc0e0231524e19dbbf750e839c780b4c5105c6eea8e00c",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 7. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-9.webp",
-   "subjects": {
-    "4-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "5-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "6-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-3"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10.webp",
-   "sha256": "504e906dd9000d7e5f8d2c98805e86cbf080674a45ce7e01116103af4fcd9d6e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 8. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "yellow-cloak-toll-foe-4"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-4"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-10.webp",
-   "file": "encounter-actor-10--figure.webp",
-   "sha256": "504e906dd9000d7e5f8d2c98805e86cbf080674a45ce7e01116103af4fcd9d6e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 8. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-10.webp",
-   "subjects": {
-    "6-players": [
-     "yellow-cloak-toll-foe-4"
-    ],
-    "7-players": [
-     "yellow-cloak-toll-foe-4"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11.webp",
-   "sha256": "f1b1a38791a1f07ef1f1b384e10bfb620eaa184178b1d35d2993f972766d71ab",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 9. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "yellow-cloak-toll-foe-5"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-11.webp",
-   "file": "encounter-actor-11--figure.webp",
-   "sha256": "f1b1a38791a1f07ef1f1b384e10bfb620eaa184178b1d35d2993f972766d71ab",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 9. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-11.webp",
-   "subjects": {
-    "7-players": [
-     "yellow-cloak-toll-foe-5"
-    ],
-    "8-players": [
-     "yellow-cloak-toll-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12.webp",
-   "sha256": "097306445e478c8b413ca20eae9608044034f49bd36c1f8e78a466f9e597e660",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 10. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "yellow-cloak-toll-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-12.webp",
-   "file": "encounter-actor-12--figure.webp",
-   "sha256": "097306445e478c8b413ca20eae9608044034f49bd36c1f8e78a466f9e597e660",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 10. Самозваный охранник в жёлтом плаще",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-12.webp",
-   "subjects": {
-    "8-players": [
-     "yellow-cloak-toll-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-f22d488dd8.webp",
-   "sha256": "fb789bbbbe9f874699da55d328cd672ad6c9f29b3b74661fa8bdcc0d4ea42bef",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Распорядитель с расписным жезлом",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "applause-stewards-foe-1"
-    ],
-    "4-players": [
-     "applause-stewards-foe-1"
-    ],
-    "5-players": [
-     "applause-stewards-foe-1"
-    ],
-    "6-players": [
-     "applause-stewards-foe-1"
-    ],
-    "7-players": [
-     "applause-stewards-foe-1"
-    ],
-    "8-players": [
-     "applause-stewards-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13.webp",
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/table/foes-foe-f22d488dd8.webp",
-   "sha256": "fb789bbbbe9f874699da55d328cd672ad6c9f29b3b74661fa8bdcc0d4ea42bef",
-   "originalSha256": "04c1779960935df5a48707ca71a31ea0f561c2554ab25669afb086890b823084",
-   "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Распорядитель с расписным жезлом",
-   "references": [],
-   "subjects": {
-    "3-players": [
-     "applause-stewards-foe-1"
-    ],
-    "4-players": [
-     "applause-stewards-foe-1"
-    ],
-    "5-players": [
-     "applause-stewards-foe-1"
-    ],
-    "6-players": [
-     "applause-stewards-foe-1"
-    ],
-    "7-players": [
-     "applause-stewards-foe-1"
-    ],
-    "8-players": [
-     "applause-stewards-foe-1"
-    ]
-   },
-   "file": "encounter-actor-13--figure.webp",
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-13.webp"
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14.webp",
-   "sha256": "921ba98f4a6a5a7702b1d0d4d89653ed6bef862513f7a4258fe6be13fc8ec20e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 11. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "3-players": [
-     "applause-stewards-foe-2"
-    ],
-    "4-players": [
-     "applause-stewards-foe-2"
-    ],
-    "5-players": [
-     "applause-stewards-foe-2"
-    ],
-    "6-players": [
-     "applause-stewards-foe-2"
-    ],
-    "7-players": [
-     "applause-stewards-foe-2"
-    ],
-    "8-players": [
-     "applause-stewards-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-14.webp",
-   "file": "encounter-actor-14--figure.webp",
-   "sha256": "921ba98f4a6a5a7702b1d0d4d89653ed6bef862513f7a4258fe6be13fc8ec20e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 11. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-14.webp",
-   "subjects": {
-    "3-players": [
-     "applause-stewards-foe-2"
-    ],
-    "4-players": [
-     "applause-stewards-foe-2"
-    ],
-    "5-players": [
-     "applause-stewards-foe-2"
-    ],
-    "6-players": [
-     "applause-stewards-foe-2"
-    ],
-    "7-players": [
-     "applause-stewards-foe-2"
-    ],
-    "8-players": [
-     "applause-stewards-foe-2"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15.webp",
-   "sha256": "52536a4e8f0f35173e9271994946af4321ff98d4b562b9e071e695b61d2644ae",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 12. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "4-players": [
-     "applause-stewards-foe-3"
-    ],
-    "5-players": [
-     "applause-stewards-foe-3"
-    ],
-    "6-players": [
-     "applause-stewards-foe-3"
-    ],
-    "7-players": [
-     "applause-stewards-foe-3"
-    ],
-    "8-players": [
-     "applause-stewards-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-15.webp",
-   "file": "encounter-actor-15--figure.webp",
-   "sha256": "52536a4e8f0f35173e9271994946af4321ff98d4b562b9e071e695b61d2644ae",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 12. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-15.webp",
-   "subjects": {
-    "4-players": [
-     "applause-stewards-foe-3"
-    ],
-    "5-players": [
-     "applause-stewards-foe-3"
-    ],
-    "6-players": [
-     "applause-stewards-foe-3"
-    ],
-    "7-players": [
-     "applause-stewards-foe-3"
-    ],
-    "8-players": [
-     "applause-stewards-foe-3"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16.webp",
-   "sha256": "1df6c82db8848072347291c563562b3b90dfe8fb0afd91c6e0ef02cd86de6a93",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 13. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "6-players": [
-     "applause-stewards-foe-4"
-    ],
-    "7-players": [
-     "applause-stewards-foe-4"
-    ],
-    "8-players": [
-     "applause-stewards-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-16.webp",
-   "file": "encounter-actor-16--figure.webp",
-   "sha256": "1df6c82db8848072347291c563562b3b90dfe8fb0afd91c6e0ef02cd86de6a93",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 13. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-16.webp",
-   "subjects": {
-    "6-players": [
-     "applause-stewards-foe-4"
-    ],
-    "7-players": [
-     "applause-stewards-foe-4"
-    ],
-    "8-players": [
-     "applause-stewards-foe-4"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17.webp",
-   "sha256": "41d18cb60a1a947acb48bb2f7c80633fb2d3d06ab086deef1f026d6d1bb8b05f",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 14. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "7-players": [
-     "applause-stewards-foe-5"
-    ],
-    "8-players": [
-     "applause-stewards-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-17.webp",
-   "file": "encounter-actor-17--figure.webp",
-   "sha256": "41d18cb60a1a947acb48bb2f7c80633fb2d3d06ab086deef1f026d6d1bb8b05f",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 14. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-17.webp",
-   "subjects": {
-    "7-players": [
-     "applause-stewards-foe-5"
-    ],
-    "8-players": [
-     "applause-stewards-foe-5"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18.webp",
-   "sha256": "4fcae4e7ff21b24adee36592b0797fc5378c03fe1667c925e95e790b9e284d1e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 15. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "reference",
-   "label": null,
-   "purpose": "image",
-   "derivedFrom": null,
-   "subjects": {
-    "8-players": [
-     "applause-stewards-foe-6"
-    ]
-   }
-  },
-  {
-   "source": "campaigns/fantasy-2026/dragon-retirement/assets/encounter-art/actor-18.webp",
-   "file": "encounter-actor-18--figure.webp",
-   "sha256": "4fcae4e7ff21b24adee36592b0797fc5378c03fe1667c925e95e790b9e284d1e",
-   "originalSha256": "6c16eb404901910a7e790f56cb24f7108e58cb74ac6ed6b4e42aebd6890681c7",
-   "generated": "2026-12-12",
-   "prompt": "Sheet dragon-retirement, cell 15. Распорядитель с расписным жезлом",
-   "references": [],
-   "variant": "derived",
-   "label": "figure",
-   "purpose": "figure",
-   "derivedFrom": "encounter-actor-18.webp",
-   "subjects": {
-    "8-players": [
-     "applause-stewards-foe-6"
     ]
    }
   },

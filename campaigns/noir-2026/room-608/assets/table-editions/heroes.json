@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "kirill-savin": {
+      "gender": "m",
+      "build": "rogue-duelist",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "galina-trush": {
+      "gender": "f",
+      "build": "cleric-healer",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "matvey-osokin": {
+      "gender": "m",
+      "build": "wizard-scholar",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "raya-belik": {
+      "gender": "f",
+      "build": "fighter-defender",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "nikita-orelin": {
+      "gender": "m",
+      "build": "wizard-artificer",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "dina-shestak": {
+      "gender": "f",
+      "build": "bard-minstrel",
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "arsen-kholm": {
+      "gender": "m",
+      "build": "cleric-guardian",
+      "shield": false,
+      "weapons": [
+        "quarterstaff"
+      ]
+    },
+    "polina-rud": {
+      "gender": "f",
+      "build": "barbarian-berserker",
+      "weapons": [
+        "quarterstaff"
+      ]
+    }
+  }
+}

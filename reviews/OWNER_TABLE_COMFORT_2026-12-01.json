@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-01; this record is written by the same session, which saw every word below typed.",
+  "context": "The owner asked what the table still lacks for comfortable play. The session checked main 77c8f1b3 (the offline table, deployed) and answered in groups: the player's card (a Long Rest only inside the spells' panel, so a Fighter or a Rogue has none; no Short Rest or Hit Point Dice; no class features or their uses; hit points only by ±1; no temporary hit points or Heroic Inspiration; no money or found items; conditions only in the DM's fight), the link (rolls and hit points reach the book only over the relay, and nothing says when there is no link), the DM's book (search, «last time», a night page, the pace, notes), atmosphere (no background sound) and agreements at the table, the screen sleeping. It recommended the first group (rest, class features, hit points by a number, temporary hit points and inspiration, the link sign) as a stage now and the rest after the evening at a real table, and asked: a stage now or the evening first.",
+  "words": ["Что мы еще не учли для комфортной игры?", "Делать сейчас"],
+  "answers": {
+    "scope": "The first group as the session listed it: both rests for every hero with Hit Point Dice; the class features with their uses; hit points by a number (damage, healing, temporary); temporary hit points and Heroic Inspiration; the sign that there is no link to the table, on the phone and in the DM's book.",
+    "later": "Money and found items, conditions on the player's card, search in the book, «last time», a night page, the pace, notes in the margins, background sound, keeping the screens awake: after the evening at a real table, each the session's proposal."
+  },
+  "correction": "The session's list said the table had nothing for agreements at the table; the book's opening spread already lists «Чего не будет» from each campaign's brief. A signal to pause from a phone is still absent.",
+  "decision": "Offline Stage 1350 «the hero's card at the table», work order OFFLINE_1350, ADR 0079. No relay change. Merging and deploying stay the owner's."
+}

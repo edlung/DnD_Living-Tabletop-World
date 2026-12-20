@@ -119,3 +119,49 @@
     Android's two notification questions. Not verified: sound heard from a real TV, the iOS
     notification question, anything on hardware. Android's target SDK stays 36: no Android 17
     system image is published to test on.
+- 2026-11-29 (offline Stage 1230, `docs/OFFLINE_TABLE_PLAN.md` §3, ADR 0076 proposed): LTW DM shows the
+  local table client's TV. Bridge additions, parsed strictly on both shells and the web client
+  (`native-shim/cases.json`): the page's `table-tv` (`book`, a pack id) and `table-state` (`data`, an
+  opaque string up to 64 KiB, the only message allowed past 1 KiB), the shell's `table` (`data`). On
+  `table-tv` the TV window loads `<origin>/#tv-<book>` in the default website data store (the table
+  client holds no session; the DM's added books live there) instead of `/display` in its own; the
+  shell passes `table-state` from either window to the other as `table`, unread. Features: LTW DM's
+  game window `table-tv`, the TV window in this mode `table-tv`. The online `/display` path is
+  unchanged. Verified on the iPad simulator (the TV window following the book); Android parses the
+  new messages like iOS but has no LTW DM, and its tests were not run (no JDK on the machine).
+
+### Offline Stage 1280 (2026-11-29): the apps carry the table client
+
+The owner's «Приступай к этапу 1280» (`reviews/OWNER_OFFLINE_TABLE_2026-11-29.json`, `removal`),
+after the online product was removed (Stage 1270, ADR 0076). The apps no longer open a server:
+
+1. **The client is in the app.** `apps/table/dist` (built by `pnpm run table:build`) is copied into
+   each app at build time: on iOS into the `table` folder, served at `ltw://table` by a
+   `WKURLSchemeHandler` (`TableScheme`); on Android into the `table/` assets, served at
+   `https://appassets.androidplatform.net` by `shouldInterceptRequest` (`TableAssets`). Paths without a
+   file (`/`, `/display`) get `index.html`; a path leaving the folder is a 404. The service worker is
+   left out; the app itself is the offline copy. The Android manifest asks for no `INTERNET`.
+2. **No server choice, no sign-in links.** §1's server sheet, §3's stored origins, §4's
+   invitation, reset and table links, the microphone (§7, ADR 0060) and notifications (§5) go. What
+   a scanned code or an opened link may do now is one thing: open a hero's card (offline Stage 1260),
+   from any `https`, `http`, `ltw` or `ltwplayer` address whose fragment is `hero-<code>`
+   (`Origins.hero`, the shared cases' `heroes`).
+3. **`ltwplayer://`.** LTW Player registers the scheme (iOS `CFBundleURLTypes`, Android an intent
+   filter); the DM's book inside LTW DM writes `ltwplayer://table/#hero-…` in its QR codes, since
+   `ltw://table` exists only inside an app, so a phone's camera hands the code to LTW Player. In a
+   browser the book writes its own address, which a phone opens in its browser.
+4. **The TV (§6)** shows the bundled client: `ltw://table/display` (a quiet screen) until the DM
+   opens a book, then `ltw://table/#tv-<book>` in the default data store; the online table display,
+   its pairing and its own data store go.
+5. **Features offered to the page**: LTW DM `haptics`, `awake`, `tv`, `table-tv`; LTW Player
+   `haptics`, `awake`, `scan` (and `back` on Android). The shelf inside LTW Player shows "Scan a
+   hero's code" and only players' screens.
+6. **Saving the table's state** (a `blob:` download) goes to the system's "Save to Files" on iOS
+   (`WKDownloadDelegate`).
+
+### Offline Stage 1310 (2026-11-30): a hero's code may carry the table's level
+
+A hero's fragment is `hero-<code>` or `hero-<code>.<level>` (one or two digits): the code holds the
+campaign's sheet, the suffix the level the table has reached; the client recomputes the sheet by
+the SRD tables (`apps/table/src/levels.ts`). `Origins.hero` on both platforms and the shared cases
+accept the suffix and nothing else after it.

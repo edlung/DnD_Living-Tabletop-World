@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-02",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-02; this record is written by that session.",
+  "context": "Stage 1440 (weak places 1, 2, 3 and 10 of the readiness check, `reviews/OWNER_TABLE_EVENING_HOLDS_2026-12-02.json`) was merged as PR 153 and deployed, and its record merged as PR 154 (main 323a3173). Six weak places were left: 4) casters have three spells in the whole library; 5) no way in for newcomers, no short adventure, no party of two; 6) the age rating is not on the shelf; 7) no undo in a fight; 8) only ready heroes, the level is the player's own; 9) the TV is only a second window of the same browser.",
+  "words": ["продолжаем работать над списком \"Что мешает игре\""],
+  "decision": "The session takes the rest of the list, each weak place its own stage and pull request, in this order (S): offline 1450 the age on the shelf (6), 1460 mistakes in a fight (7), 1470 spells for clerics and wizards (4), 1480 «Как играть» for newcomers (5, the part that is the client's), 1490 the hero's name and the level from the DM (8), 1500 the TV on another device (9). New campaign content — a one-evening adventure and editions for a party of two — needs pictures and texts made by the studio's route and is put to the owner, not started. Merging and deploying stay the owner's."
+}

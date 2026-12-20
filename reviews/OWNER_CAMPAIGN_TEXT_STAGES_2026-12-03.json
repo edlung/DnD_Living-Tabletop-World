@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-03",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-03; this record is written by that session.",
+  "context": "After the nine critical findings of the story critique were fixed and deployed, the owner asked «есть что дальше исправлять в кампаниях? предложи следующие этапы если есть». The session proposed six stages: 1 rebuild the rehearsed table routes from each book; 2 remove secrets that reach the players early; 3 the language findings and directions to the DM inside read-aloud texts; 4 the weakest books' structure; 5 repeated twists within series; 6 the heroes' personal lines and style. It advised 1–3 back to back, as they change no plot.",
+  "words": ["начни с 1-3 подряд"],
+  "decision": "Stages 1–3 are authorized, back to back, each its own pull request (`work-orders/CAMPAIGN_TEXT_FIXES_2026-12-03.md`). Stages 4–6 wait for his word. Merging and deploying stay the owner's."
+}
