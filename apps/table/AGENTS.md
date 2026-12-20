@@ -304,3 +304,15 @@ book's length; `dm/limits.ts` and `dm/scene-clues.ts` show a book's lists and cl
 `dm/more-below.ts` marks a page with more below (`data-more`). `castButton` takes a fourth
 argument, what it shows, for a screen reader. `dm/book.ts` stands at 500 lines: new presses go
 through the modules it already calls. Journeys `tests/table/playtest-b-*.spec.ts`.
+
+A hero's own path (ADR 0114, 2026-12-14): `growth/`. A book's words are `Campaign.growth` (from
+`campaigns/<book>/assets/table-editions/growth.json` through the pack); what a table has played of
+them is the rows `growth:<book>` in the store. `rows.ts` has the rules without a screen — which
+step is open, what a step back takes off, which of two records is newer — `words.ts` every word
+both screens say, `view.ts` the markup they share. The card's panel is `player/card-growth.ts`;
+the DM's side is `dm/growth-page.ts` (a hero's spread), `growth-scene.ts` (the prompts on a scene,
+the evening's opening and ending), `growth-slip.ts` (the slip to write in) and `growth-book.ts`
+(the presses, what the phones say). `remote/growth.ts` carries the rows both ways over the relay's
+own routes. A part that a record can change is drawn inside `data-growth-part` and redrawn alone.
+The DM's texts (`beginning`, `threads`, `deedAt`, `skillAt`, `at`) are never drawn on the card, and
+nothing of the system goes to the TV. A hero's pacts are with the heroes at the table only.

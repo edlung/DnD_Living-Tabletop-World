@@ -204,7 +204,9 @@
   box-shadow: 0 2px 0 rgb(0 0 0 / 14%);
 }
 .paper-btn:hover,
-.tool-tag:hover,
+.tool-tag:hover {
+  background: var(--accent);
+}
 .end-tag:disabled {
   opacity: 0.45;
   cursor: default;

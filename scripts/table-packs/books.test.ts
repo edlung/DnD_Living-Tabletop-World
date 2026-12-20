@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
+import type { Growth } from '../../apps/table/src/growth/types.ts';
 import { pathsIn } from '../../apps/table/src/packs/paths.ts';
 import { WEAPONS } from '../../apps/table/src/words.ts';
 import { twoMenOneWoman } from '../../apps/table/src/who.ts';
@@ -81,6 +82,15 @@ describe('the library as table packs', () => {
       trade: hero.sheet.classes[0]?.classId ?? '',
     }));
     expect(listed.filter((hero) => hero.gender !== 'm' && hero.gender !== 'f')).toEqual([]);
+    // Every hero has two paths of their own, every two heroes a word to give (ADR 0114); what is
+    // inside them the builder has read already (`growth.ts`).
+    const growth = (book as { growth?: Growth | null }).growth;
+    expect(Object.keys(growth?.heroes ?? {}).toSorted()).toEqual(
+      listed.map((hero) => hero.key).toSorted(),
+    );
+    expect(Object.keys(growth?.pacts ?? {})).toHaveLength(
+      (listed.length * (listed.length - 1)) / 2,
+    );
     // Every fight of every party is counted (offline Stage 1640): the book's last one costs more
     // than half the party's hit points over five rounds, the others a third over three or four.
     const fights = b.parties.flatMap((party) =>

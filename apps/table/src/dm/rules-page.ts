@@ -11,7 +11,12 @@ import { restButton } from './cards.ts';
 const term = (name: string, text: string): Html =>
   h`<div class="fact"><dt>${name}</dt><dd>${text}</dd></div>`;
 
-export function rulesSpread(gentle = false): SpreadView {
+/** The heroes' paths (ADR 0114), in a book that has them. */
+const PATHS = h`<section class="rules"><h3>Пути героев</h3>
+        <p>У каждого героя два пути: страницы «Пути героев» сразу за листами героев. Игрок сыграл поступок — запишите его вместе, и герой выберет путь. Приём пути и общий ход двух героев даются по одному разу на всё приключение и с вашего согласия: назовите цену и дайте то, что обещано. В сцене, где путь может пригодиться, книга напомнит сама. Уровень, хиты и броски от путей не меняются, на телевизор они не выходят.</p>
+      </section>`;
+
+export function rulesSpread(gentle = false, paths = false): SpreadView {
   return {
     head: 'Как вести игру',
     left: h`<span class="eyebrow">Справочник</span><h2 class="page-title">Как вести игру</h2>
@@ -52,6 +57,7 @@ export function rulesSpread(gentle = false): SpreadView {
       <section class="rules"><h3>Когда не знаете правила</h3>
         <p>Решите честно и интересно, скажите решение вслух и играйте дальше; проверить можно после вечера. Спор дольше минуты решает мастер.</p>
       </section>
+      ${paths ? PATHS : ''}
       <section class="rules"><h3>Десять минут до первого вечера</h3>
         <ol class="steps">
           <li>Телевизор показывает заставку книги.</li>

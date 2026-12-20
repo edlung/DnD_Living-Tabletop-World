@@ -10,6 +10,13 @@ the copies the table and the kept studio outputs hold.
   minimum, scenes without NPC dialogue, the rehearsed routes' references. Exits 1 while
   anything is left. `exceptions.json` names the texts kept short or laid out on purpose (forms,
   charts, picture-card captions, battle setups), each with its reason; add one only with a reason.
+- `growth.py [<book> …]` — the texts of the heroes' paths and pacts (`growth.json` beside a book's
+  editions, §10): the address the book uses, another hero's or a story person's name in a player's
+  text, rules words and numbers, empty words, a question that asks nothing, a hero's gender,
+  prompts out of their turn or crowded in one scene, one turn of phrase all over the book, nine
+  words two books share and — run over the whole library — a title another book already gave. The
+  audit runs it over every book and reports a book without the file (`growth-missing`). The shape
+  and the lengths are the pack builder's (`scripts/table-packs/growth.ts`).
 - `routes.py <series>/<slug> <refs.json> [--check]` — the references of the rehearsed table routes
   (`source/table-routes.json`): sets the discovery's evening and clues, the lost fight's evening,
   a follow-up place in the source and the book, and checks them; the audit runs the same checks

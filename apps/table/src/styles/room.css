@@ -52,7 +52,10 @@
     .save-btn,
     .target-btn,
     .keypad button,
-    .round-label
+    .round-label,
+    .growth-path,
+    .growth-seed,
+    .growth-where
   ) {
   background: rgb(255 255 255 / 5%);
 }

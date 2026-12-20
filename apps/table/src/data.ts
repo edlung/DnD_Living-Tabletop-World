@@ -1,4 +1,5 @@
 import { bookOf, groupName, groupOpen } from './groups.ts';
+import type { Growth } from './growth/types.ts';
 import type { ShelfEntry } from './packs/shelf.ts';
 
 /**
@@ -336,6 +337,8 @@ export interface Campaign {
   readonly defaultSize?: number;
   /** Every hero of the book, when `heroes` is the party at the table (`party.ts` `atTable`). */
   readonly roster?: readonly Hero[];
+  /** Each hero's two paths and the word every two can give each other (ADR 0114). */
+  readonly growth?: Growth | null;
   readonly chapters: readonly Chapter[];
   readonly routes?: Routes | null;
   readonly clues: readonly Clue[];

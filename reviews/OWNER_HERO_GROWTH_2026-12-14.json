@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-14",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-14; this record is written by that session.",
+  "context": "On 2026-12-13 the separate three-hero edition of «Маяк Между Ветрами» (`editions/lighthouse`, merged with de9a65ec) had «Пути героев и уговоры»: two paths for each hero, opened by a deed played at the table, a technique once an adventure, an inheritance, and pacts between two heroes with a joint move (`docs/design/offline-table/README.md`, `reports/OFFLINE_HERO_PATHS_2026-12-13.md`). The shelf's 54 books (397 heroes) had none of it.",
+  "words": [
+    "В «Маяке Между Ветрами» появилась система развития героев. Нужно сделать это для всех кампаний."
+  ],
+  "decision": "Every book of the shelf gets the same development of its heroes, the shelf's own «Маяк» among them: the mechanism in the table client (`apps/table`) once for all books, and for each book its own words — two paths for every hero and a pact for every two heroes who can sit at one table. The rules stay the edition's: nothing changes a level, an ability, hit points, an item or a roll. Readings of the session (the owner was not asked): the two built-in books (Равенфорд, Холлоумир) are not on the shelf and are out of scope; the texts are written by the session's own model, as the owner chose on 2026-11-23; the three-hero edition stays as it is. Merging and deploying stay the owner's."
+}

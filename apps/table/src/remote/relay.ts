@@ -4,8 +4,9 @@ import { readRemoteRoll, type RemoteRoll } from './message.ts';
 import { readDevice, readRemoteStatus, type RemoteStatus } from './status.ts';
 import { readRemoteConditions, type RemoteConditions } from './conditions.ts';
 import type { Condition } from '../fight/conditions.ts';
+import type { CardGrowth } from './growth.ts';
 import { readRemoteKept, type RemoteKept } from './kept.ts';
-import { readRemoteTable, type RemoteTable } from './table.ts';
+import { readRemoteTable, type HeardTable, type RemoteTable } from './table.ts';
 import { readTell, type Tell } from './tell.ts';
 import { readScreenRoll, readScreenState, type RemoteScreen } from './screen.ts';
 import type { TvState } from '../link.ts';
@@ -39,6 +40,8 @@ export interface RoomHandlers {
   readonly kept?: {
     readonly heroes: readonly string[];
     readonly take: (heard: RemoteKept) => void;
+    /** A card's path comes by the same road (ADR 0114): whether the message was one. */
+    readonly growth?: (said: unknown) => boolean;
   };
 }
 
@@ -90,7 +93,9 @@ export function listenRoom(room: string, campaign: string, on: RoomHandlers): ()
   if (kept)
     source.addEventListener('kept', (event: MessageEvent<string>) => {
       try {
-        const heard = readRemoteKept(JSON.parse(event.data), campaign, kept.heroes);
+        const said: unknown = JSON.parse(event.data);
+        if (kept.growth?.(said)) return;
+        const heard = readRemoteKept(said, campaign, kept.heroes);
         if (heard) kept.take(heard);
       } catch {
         // Not a kept state: ignored.
@@ -115,8 +120,8 @@ export function listenCards(
   }) => void,
   /** The book's copy of this hero, given back (ADR 0088). */
   restore?: (heard: RemoteKept) => void,
-  /** The table's level and this hero's name as the DM's book has them (ADR 0091). */
-  table?: (heard: { readonly level: number; readonly name: string | null }) => void,
+  /** The table's level, its party and the heroes' names as the DM's book has them (ADR 0091). */
+  table?: (heard: HeardTable) => void,
   /** The book's word of a named kind, for this hero or for all (ADR 0095). */
   tell?: (heard: {
     readonly kind: string;
@@ -176,8 +181,8 @@ export function sendTell(room: string, message: Tell): Promise<number | null> {
   return post(room, 'tell', message);
 }
 
-/** A card's kept state to the book, or its asking for the book's copy (ADR 0088). */
-export function sendKept(room: string, message: RemoteKept): Promise<number | null> {
+/** A card's kept state to the book, its asking for the book's copy (ADR 0088), or its path. */
+export function sendKept(room: string, message: RemoteKept | CardGrowth): Promise<number | null> {
   return post(room, 'kept', message);
 }
 

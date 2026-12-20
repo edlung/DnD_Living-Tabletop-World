@@ -192,3 +192,41 @@ a rehearsed choice and result per evening («Мелочь на обратный 
 times and consequences the book has. The discovery stands on an evening by which all its clues are
 found; the lost fight on its encounter's evening; a follow-up place is a place of the book. The
 audit checks the references; `scripts/campaign-text/routes.py` sets them, `spread.py` the prose.
+
+## 10. The heroes' paths
+
+`assets/table-editions/growth.json` (ADR 0114) gives every hero two paths and every two heroes of a
+book a pact. A path is one of two honest answers to what troubles this hero; both are good ways to
+live, and each takes something away. «Маяк Между Ветрами» has the sample.
+
+| Field                            | Who reads it | What it is                                                                                                                                  |
+| -------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| `deed`                           | player       | a choice that costs something and can be made in a dozen different scenes; no place, no person, no number                                   |
+| `title`, `skill`                 | player       | who the hero becomes; the technique's name — things and acts («Пробный пролёт»), never «Сила дружбы»                                        |
+| `effect`                         | player       | the technique, once an adventure: **the price → what it gives → where it ends**, all of it visible at the table                             |
+| `gift`, `echo`                   | player       | to whom the experience goes on, as a question; a small thing the hero may ask or do from now on, useful in the last scene and the next book |
+| `ask`, `trial`, `effect`         | both players | the word two heroes give, taken from what these two would argue about; a question about the moment it was hard; what neither could do alone |
+| `mended`                         | both players | how a broken word was put right, and another move, not a worse one                                                                          |
+| `beginning`, `threads`           | DM           | a small scene of the hero's own life with one thing that comes back changed in each continuation; the third asks for the epilogue           |
+| `deedAt`, `skillAt`, pact's `at` | DM           | in a scene of this book: the person or the thing of the scene, what to offer, what to ask — not the scene retold                            |
+
+- The player is addressed as on the hero's page («ты» or «вы»), a pact and the DM always as «вы».
+- A player's text names no person, place, coming scene or secret of the story, and no other hero:
+  anyone may be absent. The DM's text calls its hero by the first name and nobody else's.
+- No technique wins a fight, names a culprit, skips a scene, heals, pays, forces a person or adds
+  to a roll, and none leans on a class: the class can be changed at the table.
+- No rules words and numbers («проверка», «бросок», «сцена», «мастер» are fine), no general words
+  («гармония», «потенциал», «не просто…, а…»); the book's age band and boundaries apply.
+- A deed is offered in the first two thirds of the book, at two scenes a path, the two paths of a
+  hero at different ones; a technique never before its deed; techniques and joint moves at least
+  once in the second half; no more than five prompts of a kind in one scene.
+- A prompt holds however the earlier scenes ended: it does not lean on a person who may be gone, and
+  two prompts of one scene do not use up the same moment. A move that is paid for in the next scene
+  is not offered in the last one. A move with a clear price may replace one check — the prompt then
+  says so — and never the conditions the book's ending hangs on.
+- A title — of a path, a technique, a joint move — is given once in the library, and no book repeats
+  a move in other words; a turn of four words stands in four texts of a book at most, no nine words
+  are shared by two books.
+
+The lengths are `GROWTH_LIMITS` in `scripts/table-packs/growth.ts`; `python3 -B
+scripts/campaign-text/growth.py <book>` checks the texts, and the audit checks every book.
