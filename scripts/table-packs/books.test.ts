@@ -60,7 +60,7 @@ describe('the library as table packs', () => {
           'old-trade-road',
           'golden-stag-common-room',
         ],
-        ['orins-workroom', 'guild-hall', 'riverside-docks', 'riverside-docks'],
+        ['orins-workroom', 'guild-hall', 'riverside-docks', 'riverside-docks', 'old-kiln'],
         ['north-gate', 'old-kiln', 'old-kiln', 'riverside-docks'],
       ]);
     }
