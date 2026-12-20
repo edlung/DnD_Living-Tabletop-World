@@ -24,9 +24,13 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
 
 ## Request — the portable Lighthouse for three, 2026-12-17 to 2026-12-20
 
-Branch `claude/offline-lighthouse-table`, pull request 245, **not merged, not deployed**. The work was
-done on the layout before 2026-12-13 and moved to `editions/lighthouse/` when main was merged in.
+Pull request 245 **merged 2026-12-20** as main afab3fc73 and **deployed** the same evening (release
+`afab3fc7`). The work was done on the layout before 2026-12-13 and moved to `editions/lighthouse/` when
+main was merged in. The recurring spell effects and icons, finished later that night in the same old
+layout, followed in branch `claude/lighthouse-recurring`.
 Scope `work-orders/OFFLINE_TABLE_DEMO_2026-11-29.md`.
+
+On 2026-12-20 the owner requested a usability review, automated calculations and device synchronization for [recurring spell effects](design/offline-table/README.md#периодические-эффекты), plus missing icons across the project. The portable book handles damage, healing and repeat saves at the target’s turn boundaries, in the same write as the turn. It keeps private receipts and progress in v35. See the [local report](../reports/OFFLINE_RECURRING_2026-12-20.md) for device checks and icon coverage.
 
 On 2026-12-20 the owner requested a usability check, automatic tracking, synchronization and a retest for [temporary spell effects](design/offline-table/README.md#эффекты-заклинаний) in the portable Lighthouse edition. The DM confirms player proposals. The book owns targets, duration, concentration links, combat adjustments and the v34 save. The DM may share the remaining round count on the display. See the [local report](../reports/OFFLINE_SPELL_EFFECTS_2026-12-20.md).
 

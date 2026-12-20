@@ -93,17 +93,27 @@
     return damages(fight, [{ actor, from, to }]);
   }
   function damages(fight, patches) {
+    return patches.every((t) => t.to < t.from) ? adjust(fight, patches) : null;
+  }
+  // Reaching full health removes the override, just as in the editor.
+  function adjust(fight, patches) {
     const d = read();
     if (!d || pending || !patches.length) return null;
-    const next = { ...d, [fight]: { ...d[fight] } };
+    let next = { ...d, [fight]: { ...d[fight] } };
     for (const { actor, from, to } of patches) {
-      if ((next[fight][actor.id] ?? actor.hp) !== from || !window.TableData.health(to, from - 1))
+      if (
+        (next[fight][actor.id] ?? actor.hp) !== from ||
+        !window.TableData.health(to, actor.hp) ||
+        from === to
+      )
         return null;
-      next[fight][actor.id] = to;
+      if (to === actor.hp) next[fight] = without(next[fight], actor.id);
+      else next[fight][actor.id] = to;
     }
+    if (!Object.keys(next[fight]).length) next = without(next, fight);
     if (!valid(next)) return null;
     return {
-      entry: entry(next),
+      entry: entry(Object.keys(next).length ? next : null),
       after() {
         for (const { actor, from, to } of patches) undo.set(idFor(fight, actor), { from, to });
         redraw?.();
@@ -231,6 +241,7 @@
   window.EncounterHealth = {
     damage,
     damages,
+    adjust,
     dirty: () => !!pending,
     store,
     entry,

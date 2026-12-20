@@ -57,6 +57,7 @@
     return {
       rows,
       log,
+      events: window.PulseBook.view(d, desk.id, who, seat),
       blocked,
       live: desk.live,
       names: party.map((a) => a.name.split(' ')[0]),
@@ -111,6 +112,7 @@
     if (add && !cast && c.focus && !matches(s.spells, c)) return 'charmStale';
     if (cast) {
       if (who !== 2 || !s.spells || v.blocked[c.to]) return 'charmTarget';
+      if (c.pulse?.save && c.pulse.save.dc !== s.area?.dc) return 'charmStale';
       if (window.SpellRules.reason(s.budget, c.price)) return 'actSpent';
       if (!s.spells.slots.some((r) => r.circle === c.circle && r.left)) return 'spent';
       if (c.focus && !!s.spells.focus !== c.replace) return 'spellReplace';
@@ -124,7 +126,7 @@
       );
     const write = (bill, next) => {
       let err;
-      if (add) err = S.add(next, party[c.to].id, c, cast || c.focus);
+      if (add) err = S.add(next, party[c.to].id, c, cast || c.focus, desk);
       else {
         const t = next.charms.rows.find((r) => r.n === c.n);
         if (show) t.shown = !t.shown;

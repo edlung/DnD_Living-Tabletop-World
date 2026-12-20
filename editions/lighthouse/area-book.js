@@ -29,6 +29,7 @@
       c?.key !== 'area' ||
       !R.command(c) ||
       !num(dc, 16, 5) ||
+      (c.effect?.pulse?.save && c.effect.pulse.save.dc !== dc) ||
       typeof record.shared !== 'boolean' ||
       (power && !P.spellSlot('asya', c.circle, power.rank)) ||
       !fields(map, 'pos', 'cells') ||
@@ -48,40 +49,48 @@
       const target = aim.hits[index];
       if (!t || t.i !== target.i) return false;
       if (t.out === true) return fields(t, 'i', 'out');
-      const dex = c.save === 'dex',
-        physical = dex || c.save === 'str';
-      return (
-        fields(
-          t,
-          'i',
-          'rolls',
-          'mod',
-          'cover',
-          'fatigue',
-          'stone',
-          'bound',
-          'auto',
-          'dodge',
-          ...(Object.hasOwn(t, 'charm') ? ['charm'] : []),
-        ) &&
-        (!Object.hasOwn(t, 'charm') || [-2, 2].includes(t.charm)) &&
-        [t.stone, t.bound, t.auto, t.dodge].every((k) => typeof k === 'boolean') &&
-        (dex || (!t.bound && !t.dodge)) &&
-        (physical || !t.auto) &&
-        (!physical || !t.stone || t.auto) &&
-        num(t.mod, 8, -5) &&
-        num(t.fatigue, 6) &&
-        (t.i < 3 || (t.mod === npc[c.save] && !t.fatigue && !t.stone && !t.auto && !t.bound)) &&
-        t.cover === (dex ? window.SightRules.bonus(target.level) : 0) &&
-        dice(t.rolls, t.auto ? 0 : R.mode(t) ? 2 : 1, 20)
-      );
+      return validSave(t, c.save, target.level);
     });
   }
-  function save(desk, d, save, { i, level }) {
+  function validSave(t, stat, level, repeat = false) {
+    if (!t) return false;
+    const dex = stat === 'dex',
+      physical = dex || stat === 'str';
+    return (
+      fields(
+        t,
+        'i',
+        'rolls',
+        'mod',
+        'cover',
+        'fatigue',
+        'stone',
+        'bound',
+        'auto',
+        'dodge',
+        ...(Object.hasOwn(t, 'charm') ? ['charm'] : []),
+      ) &&
+      (!Object.hasOwn(t, 'charm') || [-2, 2].includes(t.charm)) &&
+      [t.stone, t.bound, t.auto, t.dodge].every((k) => typeof k === 'boolean') &&
+      (dex || (!t.bound && !t.dodge)) &&
+      (physical || !t.auto) &&
+      (!physical || !t.stone || t.auto) &&
+      num(t.mod, 8, -5) &&
+      num(t.fatigue, 6) &&
+      (t.i < 3 ||
+        (t.mod === npc[stat] && !t.fatigue && !t.stone && (repeat || !t.auto) && !t.bound)) &&
+      t.cover === (dex ? window.SightRules.bonus(level) : 0) &&
+      dice(t.rolls, t.auto ? 0 : R.mode(t) ? 2 : 1, 20)
+    );
+  }
+  function save(desk, d, save, { i, level }, phaseHP) {
     const { id, f } = desk,
       a = actors(id)[i],
       key = a.id;
-    if (!hp(id, a, d)) return { i, out: true };
+    // The previous effect may already have wounded or revived a figure
+    // inside this turn's pending health update.
+    const currentHP = phaseHP ?? hp(id, a, d);
+    if (phaseHP === undefined && !currentHP) return { i, out: true };
     const hero = Object.hasOwn(trained, key),
       dex = save === 'dex';
     const states = hero ? window.StrikeBook.life(key, d).states.map((s) => s.toLowerCase()) : [];
@@ -99,7 +108,8 @@
       stone: states.includes('окаменение'),
       auto:
         (dex || save === 'str') &&
-        states.some((v) => ['паралич', 'оглушение', 'без сознания', 'окаменение'].includes(v)),
+        (!currentHP ||
+          states.some((v) => ['паралич', 'оглушение', 'без сознания', 'окаменение'].includes(v))),
       bound: dex && states.includes('обездвиженность'),
       dodge: dex && L.info(id, f, i, d).dodging,
     };
@@ -212,6 +222,7 @@
     )
       return 'invalid';
     if (!R.command(c) || c.key !== 'area') return 'invalid';
+    if (c.effect?.pulse?.save && c.effect.pulse.save.dc !== s.area.dc) return 'areaStale';
     if (!s.spells.slots.some((v) => v.circle === c.circle && v.left)) return 'spent';
     if (c.rounds && c.replace !== !!s.spells.focus) return 'spellReplace';
     const aim = R.aim(s.area.map, c);
@@ -273,6 +284,7 @@
           actors(id)[t.i].id,
           { ...c.effect, name: c.name, focus: !!c.rounds },
           true,
+          desk,
         );
         if (err) return err;
       }
@@ -315,5 +327,5 @@
     window.TableLAN?.refresh();
     return null;
   }
-  window.AreaBook = { apply, focus, view, valid };
+  window.AreaBook = { apply, focus, view, valid, save, validSave };
 })();

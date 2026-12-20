@@ -1,0 +1,22 @@
+[
+  {
+    "engine": "chromium",
+    "choice": "first",
+    "finalScene": "Дом — это куда можно вернуться",
+    "log": 36,
+    "outcomes": 16,
+    "observations": 0,
+    "errors": 0,
+    "network": 0
+  },
+  {
+    "engine": "webkit",
+    "choice": "second",
+    "finalScene": "Дом — это куда можно вернуться",
+    "log": 36,
+    "outcomes": 16,
+    "observations": 0,
+    "errors": 0,
+    "network": 0
+  }
+]

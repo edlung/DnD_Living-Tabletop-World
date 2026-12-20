@@ -1,0 +1,40 @@
+{
+  "first": {
+    "round": 2,
+    "hp": 30,
+    "active": 3,
+    "stored": 3,
+    "sent": 3,
+    "latest": [
+      ["Волна", false, 26, 30],
+      ["Пламя", false, 31, 26],
+      ["Искры", true, 31, 31]
+    ]
+  },
+  "later": {
+    "round": 16,
+    "hp": 16,
+    "active": 3,
+    "stored": 40,
+    "sent": 12,
+    "latest": [
+      ["Волна", false, 12, 16],
+      ["Пламя", false, 17, 12],
+      ["Искры", true, 17, 17]
+    ]
+  },
+  "replayed": {
+    "round": 16,
+    "hp": 16,
+    "active": 3,
+    "stored": 40,
+    "sent": 12,
+    "latest": [
+      ["Волна", false, 12, 16],
+      ["Пламя", false, 17, 12],
+      ["Искры", true, 17, 17]
+    ]
+  },
+  "afterReset": 0,
+  "nextEnd": 2
+}

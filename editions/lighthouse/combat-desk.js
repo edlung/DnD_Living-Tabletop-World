@@ -27,7 +27,10 @@
       }
       const inv = window.BookInventory.state();
       if (!inv) throw new Error('inventory');
-      if (inv.charms?.rows.some((t) => fights[id].actors.slice(3).some((a) => a.id === t.to))) {
+      if (
+        window.PulseBook.restart(inv.charms, id) ||
+        inv.charms?.rows.some((t) => fights[id].actors.slice(3).some((a) => a.id === t.to))
+      ) {
         for (const t of [...inv.charms.rows])
           if (fights[id].actors.slice(3).some((a) => a.id === t.to))
             window.CharmState.clear(inv, t, 'reset');
@@ -302,7 +305,7 @@
             a.id === 'asya' ? window.SpellRules.summary(inventory?.powers?.asya?.magic?.focus) : '',
             a.id === 'asya' ? window.SpellRules.notice(inventory?.powers?.asya?.magic) : '',
             ...window.CharmState.list(inventory, a.id).map(
-              (t) => t.name + ' · ' + window.CharmRules.title(t.kind) + ' · ' + t.left + ' р.',
+              (t) => t.name + ' · ' + window.PulseView.label(t) + ' · ' + t.left + ' р.',
             ),
             window.PublicFrames.stance(frame, i),
             window.TacticRules.summary(budget),

@@ -1,0 +1,10 @@
+{
+  "stats": ["str", "dex", "con", "int", "wis", "cha"],
+  "tests": 19440,
+  "blocked": 4880,
+  "ended": 3660,
+  "halved": 1220,
+  "resisted": 5832,
+  "limits": 233280,
+  "dexModes": 4
+}

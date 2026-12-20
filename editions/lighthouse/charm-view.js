@@ -1,6 +1,7 @@
 // Live effect cards are distinct from the DM's private round reminders.
 (() => {
-  const R = window.CharmRules,
+  const P = window.PulseView,
+    R = window.CharmRules,
     S = window.SpellRules,
     { esc } = window.AtTable;
   const who = (v, i) => '№' + (i + 1) + ' ' + v.names[i];
@@ -11,7 +12,7 @@
   };
   const span = (n) => R.duration(n);
   const title = (v, t) => who(v, t.to) + ' · ' + t.name;
-  const label = (t) => R.title(t.kind) + ' · ' + span(t.left);
+  const label = (t) => P.label(t) + ' · ' + span(t.left);
   const tag = (s) => {
     const v = s.charms;
     if (!v) return '';
@@ -22,8 +23,19 @@
         : v.ask
           ? v.message
           : '',
+      P.tag(v, s.round),
       ...(!mine.length && v.log[0]?.why === 'lost' ? [v.log[0].reason] : []),
-      ...mine.slice(0, 2).map((t) => t.name + ' · ' + R.title(t.kind) + ' · ' + t.left + ' р.'),
+      ...mine
+        .slice(0, 2)
+        .map(
+          (t) =>
+            t.name +
+            ' · ' +
+            (t.pulse ? P.short(t.pulse) : R.title(t.kind)) +
+            ' · ' +
+            t.left +
+            ' р.',
+        ),
       mine.length > 2 ? 'Ещё эффектов · ' + (mine.length - 2) : '',
     ]
       .filter(Boolean)
@@ -46,6 +58,7 @@
      <div class="charm-body">
        <p data-charm-notice role="status"></p>
        <div data-charm-request></div>
+       <div data-charm-events aria-live="polite"></div>
        <div data-charm-list></div>
        <button type="button" data-charm-add>Добавить эффект</button>
        <div data-charm-form hidden>
@@ -54,6 +67,7 @@
         <label>Раунды<input type="number" inputmode="numeric" min="1" max="600" step="1" data-charm-span value="10"></label>
        </div>
        <label>Название<input data-charm-name maxlength="40" autocomplete="off" placeholder="Например, Щит гавани"></label>
+       ${P.editor()}
        <label>Влияние на цель<select data-charm-kind>${kinds}</select></label>
        <label>Применение<select data-charm-price>${costs.map((k) => `<option value="${k}">${price[k]}</option>`).join('')}</select></label>
        <div data-charm-magic>
@@ -66,7 +80,7 @@
        <div class="charm-line"><button type="button" data-charm-apply></button><button type="button" data-charm-back>Отмена</button></div>
        </div>
        <div data-charm-log></div>
-       <small>На ходу Аси в следующем раунде пройдёт 6 с. Одинаковые поправки не складываются. Повтор на той же цели обновит одноимённый эффект.</small>
+       <small>На ходу Аси в новом раунде срок уменьшается на 6 с. Повторение срабатывает в выбранной фазе хода цели. Одинаковые поправки не складываются. Повтор на той же цели обновит одноимённый эффект.</small>
      </div></details>`;
   }
   function bind(root, send, dm) {
@@ -75,7 +89,8 @@
       former,
       opened = false,
       confirm;
-    let linked = false;
+    let linked = false,
+      edited = false;
     const get = (k) => root.querySelector('[data-charm-' + k + ']');
     const panel = () => root.querySelector('details');
     // Preserve a touch target across polls, including the keep/remove confirmation.
@@ -93,6 +108,8 @@
       if (on) panel().open = true;
     };
     function initial(preset) {
+      edited = false;
+      P.reset(root, s.area?.dc);
       linked = preset?.key === 'mark' && !!preset?.rounds;
       get('to').value = String(s.who);
       get('name').value = preset?.name ?? '';
@@ -120,6 +137,9 @@
         .join('');
       initial();
       root.oninput = (e) => {
+        if (e.target === get('kind')) edited = true;
+        if (e.target.matches('[data-pulse-op]') && !edited)
+          get('kind').value = e.target.value ? 'note' : 'ward';
         if (e.target !== get('replace')) get('replace').checked = false;
         draw();
       };
@@ -150,6 +170,7 @@
       const focus = linked || (cast && get('focus').checked);
       return {
         key: 'charm',
+        ...P.read(root, cast ? s.area?.dc : null, busy),
         name: get('name').value.trim(),
         kind: get('kind').value,
         to: +get('to').value,
@@ -173,7 +194,7 @@
         ? `<div class="charm-check">Снять эффект?${stop}</div><div class="charm-line">${button('end="' + t.n + '"', dm ? 'Снять сейчас' : 'Попросить снять', !!v.ask || s.tactics.occupied)}${button('keep="1"', 'Оставить')}</div>`
         : `<div class="charm-line">${button('remove="' + t.n + '"', dm ? 'Снять' : 'Попросить снять', !!v.ask)}
         ${dm && v.live ? button('tv="' + t.n + '"', t.shown ? 'Скрыть срок с ТВ' : 'Срок на ТВ') : ''}</div>`;
-      return `<article class="charm-card" data-charm-id="${t.n}">
+      return `<article class="charm-card" data-impact="${t.pulse?.op ?? t.kind}" data-charm-id="${t.n}">
         <strong>${esc(title(v, t))}</strong><b>${label(t)}</b>
         <small>${t.cast ? 'Ася' : 'По договорённости'}${t.focus ? ' · Концентрация' : ''}${t.shown ? ' · Срок виден на ТВ' : ''}</small>${end}</article>`;
     }
@@ -184,7 +205,7 @@
       if (!t) return '';
       const desc = remove
         ? 'Снять · ' + label(t)
-        : R.title(c.kind) +
+        : P.label(c) +
           ' · ' +
           span(c.span) +
           '<br>' +
@@ -213,7 +234,11 @@
       check.querySelector('span').textContent = c.replace
         ? 'Заменить «' + s.spells.focus.name + '»'
         : '';
+      const note = get('kind').querySelector('[value=note]');
+      const hint = c.pulse ? 'Без другой поправки' : 'Только срок';
+      if (note.textContent !== hint) note.textContent = hint;
       const error =
+        P.error(c.pulse) ||
         (s.tactics.occupied && R.errors.charmBusy) ||
         (linked &&
           (s.spells?.focus?.name !== c.name || s.spells.focus.left !== c.span) &&
@@ -228,7 +253,7 @@
             (c.replace && !get('replace').checked && 'Подтвердите смену концентрации.')));
       const txt = [
         who(v, c.to),
-        R.title(c.kind),
+        P.label(c),
         R.num(c.span, 600) ? span(c.span) : '',
         cast ? price[c.price] + ' · Круг ' + c.circle : 'Без расхода действий и ячеек',
         c.focus ? 'Концентрация Аси' : '',
@@ -250,6 +275,7 @@
         (v.ask ? 'На рассмотрении' : v.rows.length || (v.log.length ? 'История' : 'Добавить'));
       show('notice', esc(v.message));
       show('request', v.ask ? review(v.ask) : '');
+      show('events', P.history(v));
       show('list', v.rows.map(card).join(''));
       show('log', v.log.map((t) => `<div>${esc(title(v, t))} · ${esc(t.reason)}</div>`).join(''));
       get('add').hidden = opened || !!v.ask;
@@ -279,7 +305,13 @@
         opened = false;
         confirm = null;
         build();
-        panel().open = !!(v.ask || v.message || v.rows.length || v.log[0]?.why === 'lost');
+        panel().open = !!(
+          v.ask ||
+          v.message ||
+          v.rows.length ||
+          v.events.length ||
+          v.log[0]?.why === 'lost'
+        );
       } else if (changed) get('replace').checked = false;
       if (
         !start &&
@@ -291,6 +323,12 @@
         setOpen(false);
         panel().open = true;
       }
+      if (
+        !opened &&
+        v.events.length &&
+        JSON.stringify(v.events[0]) !== JSON.stringify(former?.events[0])
+      )
+        panel().open = true;
       former = v;
       draw();
     }

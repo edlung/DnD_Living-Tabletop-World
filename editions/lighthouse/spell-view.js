@@ -132,6 +132,7 @@
         ' · ' +
         roman[circle] +
         ' круг';
+      el('cast').dataset.emblemAction = key;
       if (el('cast').textContent !== caption) el('cast').textContent = caption;
       el('effect').disabled = busy || !!state.charms.ask;
       el('cast').disabled = busy || !!reason;

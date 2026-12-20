@@ -289,41 +289,47 @@
       version: (data) =>
         Object.values(data ?? {}).some((d) =>
           d?.usage?.some?.((u) =>
-            u?.uses?.some?.(
-              (v) =>
-                v?.key === 'area' &&
-                (v.detail?.choice?.effect || v.detail?.rows?.some?.((t) => t?.charm)),
-            ),
+            u?.uses?.some?.((v) => v?.key === 'area' && v.detail?.choice?.effect?.pulse),
           ),
         )
-          ? 34
+          ? 35
           : Object.values(data ?? {}).some((d) =>
-                d?.usage?.some?.((u) => u?.uses?.some?.((v) => v?.key === 'area')),
+                d?.usage?.some?.((u) =>
+                  u?.uses?.some?.(
+                    (v) =>
+                      v?.key === 'area' &&
+                      (v.detail?.choice?.effect || v.detail?.rows?.some?.((t) => t?.charm)),
+                  ),
+                ),
               )
-            ? 33
-            : Object.values(data ?? {}).some(
-                  (d) =>
-                    d?.spellRound ||
-                    d?.usage?.some?.((u) =>
-                      u?.uses?.some?.((v) => window.SpellRules.casts.includes(v?.key)),
-                    ),
+            ? 34
+            : Object.values(data ?? {}).some((d) =>
+                  d?.usage?.some?.((u) => u?.uses?.some?.((v) => v?.key === 'area')),
                 )
-              ? 32
-              : Object.values(data ?? {}).some((d) => d?.contests)
-                ? 31
-                : Object.values(data ?? {}).some((d) =>
-                      d?.usage?.some?.((u) => u?.uses?.some?.((v) => v?.detail)),
-                    )
-                  ? 30
+              ? 33
+              : Object.values(data ?? {}).some(
+                    (d) =>
+                      d?.spellRound ||
+                      d?.usage?.some?.((u) =>
+                        u?.uses?.some?.((v) => window.SpellRules.casts.includes(v?.key)),
+                      ),
+                  )
+                ? 32
+                : Object.values(data ?? {}).some((d) => d?.contests)
+                  ? 31
                   : Object.values(data ?? {}).some((d) =>
-                        d?.usage?.some?.((u) =>
-                          u?.uses?.some?.((v) =>
-                            ['opportunity', 'slip', 'disengage'].includes(v?.key),
-                          ),
-                        ),
+                        d?.usage?.some?.((u) => u?.uses?.some?.((v) => v?.detail)),
                       )
-                    ? 29
-                    : 28,
+                    ? 30
+                    : Object.values(data ?? {}).some((d) =>
+                          d?.usage?.some?.((u) =>
+                            u?.uses?.some?.((v) =>
+                              ['opportunity', 'slip', 'disengage'].includes(v?.key),
+                            ),
+                          ),
+                        )
+                      ? 29
+                      : 28,
       entry,
       snapshot,
       valid,

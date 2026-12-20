@@ -265,9 +265,8 @@
   }
   // Count a new turn of the caster once. Reviewing the previous turn neither
   // refunds time nor spends it a second time on returning to the same turn.
-  function tick(id, next, step) {
+  function tick(id, next, step, data) {
     if (step.by < 0 || actors(id)[next.turn].id !== caster) return;
-    const data = window.BookInventory.state();
     if (!timed(data) && !data?.charms?.rows.length) return;
     const ledger = window.ActionLedger.snapshot()?.[id];
     const seen = ledger?.starts;
@@ -278,9 +277,7 @@
       return;
     if (timed(data)) elapse(power(data), 1);
     window.CharmState.sync(data, 1);
-    data.seq++;
-    if (!window.BookInventory.extension.valid(data)) throw new Error('duration');
-    return window.BookInventory.extension.entry(data);
+    return true;
   }
   window.SpellBook = { linked, view, apply, change, active, tick };
 })();

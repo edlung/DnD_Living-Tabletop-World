@@ -29,41 +29,43 @@
   const extension = {
     key,
     version: (d) =>
-      d?.charms
-        ? 34
-        : d?.powers?.asya?.magic
-          ? 32
-          : d?.gear
-            ? window.GearRules.version(d.gear)
-            : d?.craft
-              ? 22
-              : d?.market
-                ? 21
-                : d?.adventure?.loot
-                  ? 20
-                  : d?.adventure?.road
-                    ? 19
-                    : d?.adventure?.camp
-                      ? 18
-                      : d?.adventure?.weather
-                        ? 17
-                        : d?.adventure?.clock
-                          ? 16
-                          : d?.decisions
-                            ? 15
-                            : d?.clues
-                              ? 14
-                              : d?.contacts
-                                ? 13
-                                : d?.adventure
-                                  ? 11
-                                  : d?.growth
-                                    ? 10
-                                    : d?.life
-                                      ? 9
-                                      : d?.powers
-                                        ? 8
-                                        : 7,
+      d?.charms?.beats
+        ? 35
+        : d?.charms
+          ? 34
+          : d?.powers?.asya?.magic
+            ? 32
+            : d?.gear
+              ? window.GearRules.version(d.gear)
+              : d?.craft
+                ? 22
+                : d?.market
+                  ? 21
+                  : d?.adventure?.loot
+                    ? 20
+                    : d?.adventure?.road
+                      ? 19
+                      : d?.adventure?.camp
+                        ? 18
+                        : d?.adventure?.weather
+                          ? 17
+                          : d?.adventure?.clock
+                            ? 16
+                            : d?.decisions
+                              ? 15
+                              : d?.clues
+                                ? 14
+                                : d?.contacts
+                                  ? 13
+                                  : d?.adventure
+                                    ? 11
+                                    : d?.growth
+                                      ? 10
+                                      : d?.life
+                                        ? 9
+                                        : d?.powers
+                                          ? 8
+                                          : 7,
     valid,
     snapshot: read,
     entry: (d) => window.TableBackup.entry(key, d),
