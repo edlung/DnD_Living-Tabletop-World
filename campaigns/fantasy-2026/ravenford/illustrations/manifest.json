@@ -1,0 +1,12 @@
+{
+  "file": "opening.webp",
+  "location": "ravenford",
+  "reveal": "opening",
+  "generator": "OpenAI imagegen (Codex CLI)",
+  "generatedOn": "2026-12-20",
+  "original": "cover-three.png",
+  "originalSha256": "714110665e487f51eadd93d33cfaa46581c5709a23580a97a61133044a40e81e",
+  "sha256": "4613a53d88b2704e56bdd58bedb93050feba46f9d38e662f90417bbca23b8476",
+  "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: three travellers seen from behind at the edge of a forest road at dusk: in the middle a broad-shouldered warrior with a short beard, a mail shirt and a round wooden shield painted with a golden stag; a few steps to his right a slender silver-haired elf ranger in a green cloak with a bow; to his left a lean curly-haired singer in an ochre travelling coat with an old lute on his back; before them two abandoned covered wagons, a broken wheel in the grass, the road running on to far hills where a thread of white smoke rises\nKeep the place, light, composition and the first two travellers of the first attached picture, and add the singer, the man of the last picture.\nFRAMING: wide 3:2 landscape key art, the three figures left of centre, calm lower third.\n\nThen copy the generated PNG into the current working directory as cover-three.png and reply only with that file name.",
+  "alt": "Бранн Айронвейл, Эловен Старвиспер и Тобин Нокс у брошенных повозок — Пропавший караван"
+}

@@ -40,3 +40,18 @@ export function firstPlace(
   }
   return fallback;
 }
+
+/**
+ * The place a scene is set in: the one the book names for it (`page.place`, 2026-12-20), else the
+ * first its words mention. A named place the book does not have is an error, not a guess.
+ */
+export function scenePlace(
+  page: { title: string; readAloud: string; text: string; place?: string },
+  places: Parameters<typeof firstPlace>[1],
+  fallback: string,
+): string {
+  if (page.place === undefined)
+    return firstPlace([page.title, page.readAloud, page.text], places, fallback);
+  if (!places[page.place]) throw new Error(`«${page.title}»: no such place ${page.place}`);
+  return page.place;
+}

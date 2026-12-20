@@ -4,7 +4,7 @@ import { lengthFact } from '../length.ts';
 import { MAX_LEVEL } from '../levels.ts';
 import { canKeepByCode, codeWords, myCode } from '../remote/table-code.ts';
 import { serverSaved } from './evening-save.ts';
-import { baseLevel, chosenLevel, partySizes } from '../party.ts';
+import { baseLevel, chosenLevel } from '../party.ts';
 import { groupWords, type Campaign, type Chapter, type Page } from '../data.ts';
 import { h, icon, paragraphs, raw, store, type Html } from '../html.ts';
 import { unsaved } from '../keep.ts';
@@ -27,7 +27,7 @@ import type { Leaf, SpreadView } from './leaves.ts';
 import { marksOf, pathNow } from './path.ts';
 import { foundButton, pathList } from './path-ui.ts';
 import { endingPaths, eveningChances, sceneChances } from './growth-scene.ts';
-import { whoPlays } from './who-ui.ts';
+import { howMany, whoPlays } from './who-ui.ts';
 import { scenePlayed, script } from './script.ts';
 import { storyPlace } from './back.ts';
 import { askRoll, selfRoll, stepRolls } from './step-roll.ts';
@@ -67,16 +67,7 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
       <div class="ornament-rule"></div>
       ${paragraphs(brief.intent)}
       <dl class="facts compact">
-        ${
-          partySizes(campaign).length > 1
-            ? h`<div class="fact"><dt>Игроков</dt><dd class="party-sizes" role="group" aria-label="Сколько игроков за столом">${partySizes(
-                campaign,
-              ).map(
-                (n) =>
-                  h`<button type="button" data-act="party" data-size="${n}" aria-pressed="${String(n === campaign.heroes.length)}">${n}</button>`,
-              )}</dd></div>`
-            : fact('Игроков', brief['partySize'])
-        }
+        ${howMany(campaign)}
         ${whoPlays(campaign)}
         <div class="fact"><dt>Уровень героев</dt><dd class="level-step" role="group" aria-label="Уровень героев">
           <button type="button" data-act="level" data-delta="-1" aria-label="Уровень ниже" ${chosenLevel(campaign) <= baseLevel(campaign) ? 'disabled' : ''}>${icon('minus')}</button>

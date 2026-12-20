@@ -18,7 +18,7 @@ import { withLevels } from './level-plan.ts';
 import { lighthouseChapter } from '../../apps/table/src/packs/lighthouse-choices.ts';
 import type { Chapter } from '../../apps/table/src/data.ts';
 import { readGrowth } from './growth.ts';
-import { firstPlace } from './places.ts';
+import { scenePlace } from './places.ts';
 
 /**
  * One book of the table, assembled from the repository (carried over from the demo's tool,
@@ -389,7 +389,7 @@ export async function buildBook(
   const chapters = book.chapters.map((chapter: J) => {
     const pages: J[] = chapter.pages.map((page: J) => ({
       ...page,
-      place: firstPlace([page.title, page.readAloud, page.text], places, chapter.place),
+      place: scenePlace(page as Parameters<typeof scenePlace>[0], places, chapter.place),
     }));
     for (const key of chapter.encounters as string[]) {
       const enc = encounters.find((e) => e.key === key);
@@ -467,6 +467,7 @@ export async function buildBook(
       // The age the campaign is written for («8+»), for the shelf and the title page (Stage 1450).
       audience: (shelfCard.audience as string | undefined) ?? '',
       ...noDeathSaves,
+      ...(book.rules?.solo === true ? { solo: true as const } : {}), // ADR 0115
       world: {
         worldName: edition.world?.worldName,
         opening: edition.world?.opening,

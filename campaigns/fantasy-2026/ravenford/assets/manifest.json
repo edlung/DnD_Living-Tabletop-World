@@ -1,0 +1,20 @@
+{
+  "about": "The places that also have a battle map: the picture of the place, not the map, stands by a scene.",
+  "assets": [
+    {
+      "id": "old-trade-road",
+      "kind": "scene",
+      "runtimeFile": "table/places-old-trade-road.webp"
+    },
+    {
+      "id": "riverside-docks",
+      "kind": "scene",
+      "runtimeFile": "table/places-riverside-docks.webp"
+    },
+    {
+      "id": "old-kiln",
+      "kind": "scene",
+      "runtimeFile": "table/places-old-kiln.webp"
+    }
+  ]
+}

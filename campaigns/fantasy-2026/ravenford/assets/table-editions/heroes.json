@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "heroes": {
+    "brann-ironvale": {
+      "gender": "m",
+      "build": "fighter-defender"
+    },
+    "elowen-starwhisper": {
+      "gender": "f",
+      "build": "ranger-archer"
+    },
+    "tobin-knox": {
+      "gender": "m",
+      "build": "bard-minstrel"
+    }
+  }
+}
