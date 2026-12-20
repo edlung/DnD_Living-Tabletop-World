@@ -44,7 +44,9 @@ const addresses = () =>
 
 function documentFor(bytes, role) {
   const scripts =
-    role === 'book' ? ['runtime/lan-qr.generated', 'lan-client', 'lan-host'] : ['lan-client', 'lan-guest'];
+    role === 'book'
+      ? ['runtime/lan-qr.generated', 'lan-client', 'lan-host']
+      : ['lan-client', 'lan-guest'];
   const tag = (name) => `<script defer src="${name}.js"></script>`;
   const visual =
     role === 'player'

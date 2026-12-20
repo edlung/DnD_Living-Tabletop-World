@@ -16,7 +16,7 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
 - Owner: «В «Маяке Между Ветрами» появилась система развития героев. Нужно сделать это для всех
   кампаний.» (`reviews/OWNER_HERO_GROWTH_2026-12-14.json`); work order
   `work-orders/HERO_GROWTH_2026-12-14.md`, ADR 0114 (proposed).
-- Status: branch `claude/hero-paths-library` from main de9a65ec, **not merged, not deployed**.
+- Status: **merged 2026-12-20** (PR 243, main 5994f5bbf), **deployed** the same day as static release `7bd55b02`.
   «Пути героев и уговоры» of the three-hero edition are in the table client for every book of the
   shelf: the card, the DM's book, both kept in one record over the relay as it is deployed, paper.
   Each of the 54 books has its own `growth.json`: two paths for each of 397 heroes and a pact for
