@@ -1,0 +1,44 @@
+[
+  {
+    "turn": 3,
+    "hp": 0,
+    "events": [
+      {
+        "name": "Проверка",
+        "before": 0,
+        "auto": true,
+        "rolls": []
+      },
+      {
+        "name": "Сильный ожог",
+        "before": 10
+      }
+    ]
+  },
+  {
+    "turn": 4,
+    "hp": 6,
+    "events": [
+      {
+        "name": "Другие путы",
+        "before": 6,
+        "auto": false,
+        "rolls": [2]
+      },
+      {
+        "name": "Вода",
+        "before": 0
+      },
+      {
+        "name": "Проверка",
+        "before": 0,
+        "auto": true,
+        "rolls": []
+      },
+      {
+        "name": "Сильный ожог",
+        "before": 10
+      }
+    ]
+  }
+]

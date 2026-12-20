@@ -100,14 +100,14 @@
       if (s) header.textContent = window.ActionView.describe(s);
       for (const card of home.querySelectorAll('[data-power]')) {
         const b = card.querySelector('[data-use]');
-        const key =
-          s &&
-          A.power(
-            id,
-            Number(card.dataset.power),
-            card.querySelector('select')?.value ?? null,
-            data?.[id]?.rank,
-          );
+        const action = A.power(
+          id,
+          Number(card.dataset.power),
+          card.querySelector('select')?.value ?? null,
+          data?.[id]?.rank,
+        );
+        card.querySelector('.power-line strong').dataset.emblemAction = action ?? 'other';
+        const key = s && action;
         const spell = key && window.SpellRules.usesSlot(key);
         const allowed =
           !key ||

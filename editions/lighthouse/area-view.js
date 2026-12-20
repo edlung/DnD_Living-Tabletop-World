@@ -1,7 +1,8 @@
 // Keep the selection local until it is proposed. The book independently
 // resolves the approved geometry, even for a cast started on this screen.
 (() => {
-  const R = window.AreaRules,
+  const P = window.PulseView,
+    R = window.AreaRules,
     S = window.SpellRules,
     { esc } = window.AtTable;
   const cell = window.SightView.cell,
@@ -82,7 +83,7 @@
       : '';
     return `<strong>${head} · Раунд ${r.round}</strong><div>${R.stats[r.save]} · СЛ ${r.dc}</div>
     ${dice ? '<div>' + dice + '</div>' : ''}<small>${effect}</small>
-    ${r.effect ? '<div>При провале · ' + window.CharmRules.title(r.effect.kind) + ' · ' + r.effect.span + ' р.</div>' : ''}
+    ${r.effect ? '<div>При провале · ' + P.label(r.effect) + ' · ' + r.effect.span + ' р.</div>' : ''}
     ${r.rows.map((t) => `<div class="area-verdict"><span>${esc(label(v, t.i))}</span><b>${verdict(t)}</b><small>${equation(t)}${t.stone ? ' · Сопротивление' : ''}</small></div>`).join('')}
     ${r.rows.length ? '' : 'Нет целей для спасброска'}`;
   }
@@ -121,7 +122,7 @@
     const shapes = options(Object.keys(R.shapes), (k) => R.shapes[k]),
       stats = options(Object.keys(R.stats), (k) => R.stats[k]);
     return `<div data-area-summary role="status"></div>
-    <button type="button" data-area-open aria-expanded="false">Заклинание по области <span>Выбрать цели и спасбросок ›</span></button>
+    <button type="button" data-area-open aria-expanded="false"><b>Заклинание по области</b> <span>Выбрать цели и спасбросок ›</span></button>
     <div data-area-panel hidden>
     <div class="area-bar"><strong>Область заклинания</strong><button type="button" data-area-back>Назад</button></div>
     <div class="area-columns">
@@ -160,6 +161,7 @@
          options([0, 10, 100, 600], (n) => (n ? S.duration({ left: n }) : 'Нет')),
        )}
        ${select('impact', 'Эффект при провале', '<option value="">Нет</option>' + options(Object.keys(window.CharmRules.kinds), window.CharmRules.title))}
+       ${P.editor()}
        ${select('span', 'Срок в раундах', options([1, 2, 3, 5, 10, 100, 600]))}
        ${v.slots.some((t) => t.circle === 3) ? '<button type="button" data-area-fire>Шаблон · Огненный шар</button>' : ''}
        <button type="button" data-area-reset>Сбросить настройки</button>
@@ -198,6 +200,7 @@
       if (d.open) d.scrollTop = 0;
     }
     function preset(c) {
+      P.reset(root, state.area?.dc, c.effect?.pulse);
       get('impact').value = c.effect?.kind ?? '';
       get('span').value = String(c.effect?.span ?? 10);
       for (const k of keys) get(k).value = String(c[k] ?? -1);
@@ -262,7 +265,9 @@
         if (e.target.type !== 'checkbox') reset();
         draw();
       };
-      root.onchange = () => draw();
+      root.onchange = (e) => {
+        if (e.target.tagName === 'SELECT') draw();
+      };
     }
     function choice() {
       if (state.area.pending) return state.area.pending;
@@ -270,8 +275,13 @@
       for (const k of keys)
         c[k] = ['shape', 'name', 'pass', 'save'].includes(k) ? get(k).value.trim() : +get(k).value;
       if (R.directed(c)) c.range = 0;
-      if (get('impact').value)
-        c.effect = { kind: get('impact').value, span: c.rounds || +get('span').value };
+      const extra = P.read(root, state.area.dc, blocked);
+      if (get('impact').value || extra.pulse)
+        c.effect = {
+          kind: get('impact').value || 'note',
+          span: c.rounds || +get('span').value,
+          ...extra,
+        };
       c.replace = !!state.spells.focus && !!c.rounds;
       return c;
     }
@@ -322,6 +332,13 @@
       get('range').disabled ||= directed;
       get('range').parentElement.hidden = directed;
       get('impact').disabled = blocked || review;
+      const empty = get('impact').options[0],
+        timed = get('impact').querySelector('[value=note]');
+      const hint = c.effect?.pulse ? 'Без другой поправки' : 'Нет';
+      if (empty.textContent !== hint) empty.textContent = hint;
+      timed.hidden = !!c.effect?.pulse && get('impact').value !== 'note';
+      const timerLabel = c.effect?.pulse ? hint : 'Только срок';
+      if (timed.textContent !== timerLabel) timed.textContent = timerLabel;
       get('span').disabled = blocked || review;
       get('span').parentElement.hidden = !c.effect || !!c.rounds;
       get('pass').disabled ||= !c.count;
@@ -339,7 +356,7 @@
       show('wait', review ? esc(v.notice) : '');
       show(
         'preview',
-        `<strong>${esc(c.name)}</strong><div>${price}</div><div>${R.stats[c.save]} · СЛ ${v.dc} · ${power}</div>${c.rounds ? 'Концентрация · ' + S.duration({ left: c.rounds }) : ''}${c.effect ? '<div>При провале · ' + window.CharmRules.title(c.effect.kind) + ' · ' + c.effect.span + ' р.</div>' : ''}`,
+        `<strong>${esc(c.name)}</strong><div>${price}</div><div>${R.stats[c.save]} · СЛ ${v.dc} · ${power}</div>${c.rounds ? 'Концентрация · ' + S.duration({ left: c.rounds }) : ''}${c.effect ? '<div>При провале · ' + P.label(c.effect) + ' · ' + c.effect.span + ' р.</div>' : ''}`,
       );
       show('targets', targets(v, c, aim));
       get('risk').hidden = !!aim.reason || !risk;
@@ -358,6 +375,7 @@
         S.reason(state.budget, 'area') ||
         (!slot.left && 'Нет ячеек этого круга') ||
         aim.reason ||
+        P.error(c.effect?.pulse) ||
         (!R.command(c) &&
           (!S.custom(c.name)
             ? 'Измените название заклинания'
@@ -366,7 +384,8 @@
         (risk && !box('risk').checked && 'Подтвердите выбор целей');
       show('reason', wait ? '' : esc(reason || ''));
       get('cast').disabled = !!(reason || blocked || wait);
-      get('cast').textContent = dm ? 'Бросить и применить' : 'Предложить мастеру';
+      const caption = dm ? 'Бросить и применить' : 'Предложить мастеру';
+      if (get('cast').textContent !== caption) get('cast').textContent = caption;
     }
     return (s, busy) => {
       const v = s.area,

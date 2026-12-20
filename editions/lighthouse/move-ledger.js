@@ -103,6 +103,7 @@
   }
   function apply(id, next, live, movement, step, effect) {
     const bill = movement ?? effect?.bill;
+    let notify;
     try {
       const plan = [
         [sessionStorage, window.TableSlots.battle(id), next],
@@ -110,10 +111,13 @@
       ];
       if (live) plan.push([sessionStorage, window.TableSlots.scope('ltw:offline:projected'), next]);
       if (step) {
-        const duration = window.SpellBook.tick(id, next, step);
-        const turn = window.ActionLedger.step(id, step.previous, next, step.by, !!duration);
+        const data = window.BookInventory.state();
+        if (!data) throw new Error('turn');
+        const pulse = window.PulseBook.advance(id, step, next, data, live);
+        const turn = window.ActionLedger.step(id, step.previous, next, step.by, !!pulse.clock);
         if (turn) plan.push(turn);
-        if (duration) plan.push(duration);
+        if (pulse.entries) plan.push(...pulse.entries);
+        notify = pulse.after;
       }
       if (bill) {
         const data = snapshot() ?? {};
@@ -139,6 +143,7 @@
         }
       }
       window.TableBackup.apply(plan);
+      if (notify) queueMicrotask(notify);
       return true;
     } catch (e) {
       if (e.message === 'rollback')

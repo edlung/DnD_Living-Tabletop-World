@@ -26,6 +26,11 @@
   white-space: normal;
   cursor: pointer;
 }
+/* The counters and result are replaced by sync, sometimes while pressed.
+   Keep the native button as the pointer target throughout the gesture. */
+button.act-strip * {
+  pointer-events: none;
+}
 .act-strip :is(strong, small) {
   grid-column: 1/-1;
   color: #30445a;

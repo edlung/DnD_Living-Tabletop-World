@@ -17,6 +17,7 @@ import { checkCouncil } from './verify-council.mjs';
 import { checkDepth } from './verify-depth.mjs';
 import { checkEvening } from './verify-evening.mjs';
 import { checkHeroes } from './verify-heroes.mjs';
+import { checkPulses } from './verify-pulses.mjs';
 import { checkCharms } from './verify-charms.mjs';
 import { checkArea } from './verify-area.mjs';
 import { checkSpells } from './verify-spells.mjs';
@@ -255,6 +256,7 @@ try {
   await checkSpells(browser, entry);
   await checkArea(browser, entry);
   await checkCharms(browser, entry);
+  await checkPulses(browser, entry);
   await checkCamp(browser, entry, playerEntry);
   await checkWeather(browser, entry, playerEntry);
   await checkCalendar(browser, entry, playerEntry);

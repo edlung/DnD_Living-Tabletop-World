@@ -9,6 +9,7 @@
   const spell = (d) => d.powers?.asya?.magic;
   const why = {
     end: 'Снято',
+    saved: 'Спасбросок успешен',
     time: 'Срок истёк',
     focus: 'Концентрация завершена',
     lost: 'Концентрация потеряна · эффект снят',
@@ -20,7 +21,7 @@
     const common = (t) =>
       num(t?.n, s.seq) && people.has(t.to) && R.validName(t.name) && typeof t.cast === 'boolean';
     return (
-      fields(s, 'seq', 'rows', 'log') &&
+      fields(s, 'seq', 'rows', 'log', ...(s && Object.hasOwn(s, 'beats') ? ['beats'] : [])) &&
       num(s.seq) &&
       Array.isArray(s.rows) &&
       s.rows.length <= maximum &&
@@ -30,7 +31,20 @@
       Array.from(s.rows).every(
         (t) =>
           common(t) &&
-          fields(t, 'n', 'name', 'to', 'kind', 'left', 'focus', 'shown', 'cast') &&
+          fields(
+            t,
+            'n',
+            'name',
+            'to',
+            'kind',
+            'left',
+            'focus',
+            'shown',
+            'cast',
+            ...window.PulseRules.keys(t),
+          ) &&
+          window.PulseRules.optional(t) &&
+          (!t.pulse || !!s.beats) &&
           R.kind(t.kind) &&
           num(t.left, 600) &&
           typeof t.shown === 'boolean' &&
@@ -44,6 +58,7 @@
           typeof t.why === 'string' &&
           Object.hasOwn(why, t.why),
       ) &&
+      (!Object.hasOwn(s, 'beats') || window.PulseBook.valid(s)) &&
       new Set([...s.rows, ...s.log].map((x) => x.n)).size === s.rows.length + s.log.length &&
       new Set(s.rows.map((t) => t.to + '/' + t.name.toLowerCase())).size === s.rows.length
     );
@@ -73,13 +88,15 @@
       ...s.log,
     ].slice(0, 16);
   }
-  function add(d, to, c, cast) {
+  function add(d, to, c, cast, desk) {
     const s = (d.charms ??= { seq: 0, rows: [], log: [] });
     const same = (t) => t.to === to && t.name.toLowerCase() === c.name.toLowerCase();
     if (s.rows.some((t) => same(t) && t.focus && !c.focus)) return 'spellReplace';
     s.rows = s.rows.filter((t) => !same(t));
     if (s.rows.length >= maximum) return 'charmLimit';
+    if (c.pulse) window.PulseBook.attach(s, desk);
     s.rows.unshift({
+      ...(c.pulse ? { pulse: c.pulse } : {}),
       n: ++s.seq,
       name: c.name,
       to,

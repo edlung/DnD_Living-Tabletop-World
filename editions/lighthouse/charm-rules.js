@@ -17,13 +17,31 @@
     globalThis.StrikeRules.num(v, max, min);
   const kind = (k) => typeof k === 'string' && Object.hasOwn(kinds, k);
   const validName = (s) => globalThis.SpellRules.custom(s) && s.toLowerCase() !== 'огненный шар';
-  const impact = (v) => fields(v, 'kind', 'span') && kind(v.kind) && num(v.span, 600);
+  const pulse = globalThis.PulseRules;
+  const impact = (v) =>
+    fields(v, 'kind', 'span', ...pulse.keys(v ?? {})) &&
+    pulse.optional(v) &&
+    kind(v.kind) &&
+    num(v.span, 600);
   const command = (c) => {
     if (c?.key === 'charmCancel') return fields(c, 'key');
     if (c?.key === 'charmEnd') return fields(c, 'key', 'n') && num(c.n);
     return (
       c?.key === 'charm' &&
-      fields(c, 'key', 'name', 'to', 'kind', 'span', 'price', 'circle', 'focus', 'replace') &&
+      fields(
+        c,
+        'key',
+        'name',
+        'to',
+        'kind',
+        'span',
+        'price',
+        'circle',
+        'focus',
+        'replace',
+        ...pulse.keys(c),
+      ) &&
+      pulse.optional(c) &&
       validName(c.name) &&
       kind(c.kind) &&
       num(c.to, 4, 0) &&

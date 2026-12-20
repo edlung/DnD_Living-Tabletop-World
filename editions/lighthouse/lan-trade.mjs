@@ -15,6 +15,7 @@ import './sight-rules.js';
 import './move-rules.js';
 import './reach-rules.js';
 import './spell-rules.js';
+import './pulse-rules.js';
 import './charm-rules.js';
 import './area-rules.js';
 import './grip-rules.js';
