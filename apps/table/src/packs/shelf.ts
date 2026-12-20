@@ -19,7 +19,7 @@ export interface ShelfEntry {
   readonly genre?: string;
   /** The age the book is written for, as «12+» (offline Stage 1450); '' in older packs. */
   readonly audience?: string;
-  /** The party sizes the book is written for (offline Stage 1300). */
+  /** How many players the book is for (offline Stage 1300): a book for one has one among them (ADR 0115). */
   readonly sizes?: readonly number[];
   readonly heroes: readonly { key: string; name: string; img: Picture | null }[];
 }
@@ -34,9 +34,16 @@ export interface BookLike {
   readonly brief?: { readonly intent?: unknown; readonly duration?: unknown } | null;
   readonly genre?: string;
   readonly audience?: string;
+  readonly solo?: boolean;
   readonly parties?: readonly { readonly size: number }[];
   readonly heroes: readonly { key: string; name: string; img: Picture | null }[];
 }
+
+/** The tables a book is for: the party of two in a book for one is the player and the companion. */
+const sizesOf = (book: BookLike): number[] => {
+  const sizes = (book.parties ?? []).map((party) => party.size);
+  return book.solo ? sizes.filter((size) => size !== 2) : sizes;
+};
 
 export function shelfOf(book: BookLike, version: string): ShelfEntry {
   const text = (value: unknown) => (typeof value === 'string' ? value : '');
@@ -52,7 +59,7 @@ export function shelfOf(book: BookLike, version: string): ShelfEntry {
     duration: text(book.brief?.duration),
     genre: text(book.genre),
     audience: text(book.audience),
-    sizes: (book.parties ?? []).map((party) => party.size),
+    sizes: sizesOf(book),
     heroes: book.heroes.map((hero) => ({ key: hero.key, name: hero.name, img: hero.img })),
   };
 }

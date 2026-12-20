@@ -96,5 +96,5 @@ export const megabytes = (bytes: number): string =>
     ? `${(bytes / 1024 ** 3).toFixed(1).replace('.', ',')}\u00a0ГБ`
     : `${String(Math.round(bytes / 1024 ** 2))}\u00a0МБ`;
 
-/** The 54 books the DM keeps for a night without a network: about 520 MB and room to spare. */
+/** The 55 books the DM keeps for a night without a network: about 520 MB and room to spare. */
 export const LIBRARY_BYTES = 700 * 1024 ** 2;

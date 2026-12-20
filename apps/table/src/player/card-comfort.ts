@@ -53,6 +53,8 @@ export interface ComfortHost {
   readonly askPause: () => Promise<string>;
   /** The book rolls no death saving throws (`Campaign.noDeathSaves`). */
   readonly gentle: boolean;
+  /** The book has a path for this hero (ADR 0114): «Как играть» says what it is. */
+  readonly paths: boolean;
   readonly hpClosed: (lost?: number) => void;
 }
 
@@ -122,7 +124,8 @@ export function bindComfort(host: ComfortHost): {
     for (const el of behind()) el.inert = open !== null;
     root.classList.toggle('has-sheet', open !== null);
     slot.innerHTML = open
-      ? sheetMarkup(open, sheet, host.kept(), max, { value, arg, note }, host.gentle).text
+      ? sheetMarkup(open, sheet, host.kept(), max, { value, arg, note }, host.gentle, host.paths)
+          .text
       : '';
   };
   const openSheet = (kind: SheetKind, from: HTMLElement) => {

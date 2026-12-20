@@ -34,6 +34,9 @@ import { cluesSpread, pickRumour, referenceSpread } from './notes.ts';
 import { chapterSpread, contentsSpread, endingSpread, sceneSpread, titleSpread } from './story.ts';
 import { showStepNow, stepAction } from './script.ts';
 import { Tray, trayMarkup } from './tray.ts';
+import { toaster } from './toast.ts';
+import { bindGrowthBook } from './growth-book.ts';
+import { growthSpread } from './growth-page.ts';
 
 /**
  * The DM's book (docs/OFFLINE_TABLE_PLAN.md §2): an open book on the table, bound in the campaign's
@@ -95,7 +98,6 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   const rightBody = must<HTMLElement>(dm, '.page.right .page-body');
   const cardLayer = must<HTMLElement>(dm, '.card-layer');
   const sheetLayer = must<HTMLElement>(dm, '.sheet-layer');
-  const toasts = must<HTMLElement>(dm, '.toasts');
   const pip = must<HTMLElement>(dm, '.pip');
   const tvHere = must<HTMLElement>(dm, '.tv-here');
   const privateDice = new DiceStage(dm, { campaign: () => campaign.id, who: 'Только вам' });
@@ -104,20 +106,17 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   useRoller((spec) => tray.throw(spec, 'self', 1400));
   const cleanups: (() => void)[] = [watchMore(dm)];
 
-  const toast = (text: string, action?: { label: string; run: () => void }) => {
-    const item = document.createElement('div');
-    item.className = 'toast';
-    item.innerHTML =
-      h`<span>${text}</span>${action ? h`<button type="button">${action.label}</button>` : ''}`.text;
-    item.querySelector('button')?.addEventListener('click', () => {
-      action?.run();
-      item.remove();
-    });
-    toasts.append(item);
-    window.setTimeout(() => {
-      item.remove();
-    }, 6000);
-  };
+  const toast = toaster(must<HTMLElement>(dm, '.toasts'));
+  // The heroes' paths (ADR 0114): their presses, and what the players' cards write down.
+  const growth = bindGrowthBook({
+    dm,
+    campaign,
+    leaves,
+    toast,
+    go: (n) => {
+      go(n);
+    },
+  });
 
   // The TV in this tab, and the corner preview while no TV window answers.
   let here: TvHandle | null = null;
@@ -182,7 +181,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
       },
       link: phones.link,
       pause: phones.pause,
-      kept: heroCopies(campaign),
+      kept: { ...heroCopies(campaign), growth: growth.heard },
     }),
     phones.stop,
     journal.stop,
@@ -220,6 +219,8 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
         return peopleSpread(campaign, leaf.index);
       case 'heroes':
         return heroesSpread(campaign, leaf.index);
+      case 'growth':
+        return growthSpread(campaign, leaf.hero);
       case 'fight':
         return fightSpread(campaign, leaf.encounter);
       case 'clues':
@@ -294,7 +295,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     const target = (event.target as Element).closest<HTMLElement>('[data-act]');
     if (!target || !dm.contains(target)) return;
     const act = target.dataset['act'] ?? '';
-    if (stepAction(campaign, act, target)) return;
+    if (stepAction(campaign, act, target) || growth.press(act, target)) return;
     if (pathAction(campaign, act, target)) {
       redrawMark([leftBody, rightBody], target, () => {
         go(index);

@@ -19,6 +19,7 @@ import { atLevel, MAX_LEVEL } from '../levels.ts';
 import { hurtReceipts } from './card-hurt.ts';
 import { bindCardLink } from './card-link.ts';
 import { listenCards } from '../remote/relay.ts';
+import { GROWTH_WORD } from '../remote/growth.ts';
 import { deathSave } from '../fight/rules.ts';
 import { downMarkup, NO_SAVES, settled } from './death.ts';
 import { joinedRoom, sendsToTv, setSendsToTv } from '../remote/room.ts';
@@ -40,6 +41,7 @@ import { givenName } from '../hero-names.ts';
 import { critNote, keptD20, classLine, survivor } from './subclass.ts';
 import { caption, lastRoll, THROW_HOLD_MS } from './card-last.ts';
 import { askPause } from './card-pause.ts';
+import { bindGrowth, growthPlace } from './card-growth.ts';
 
 /**
  * The player's screen (docs/OFFLINE_TABLE_PLAN.md §5): the hero's card in the campaign's style on
@@ -154,6 +156,7 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
     ${pursePanel(kept)}
     ${itemsPanel(hero.items, kept)}
     <div class="from-dm-slot"></div>
+    ${growthPlace(campaign, hero.key)}
     <section class="panel story"><h2>Кто ты</h2>${paragraphs(hero.description)}</section>
     <p class="keep-line" role="status"></p>
   </div></div>
@@ -217,6 +220,8 @@ export function mountPlayer(
     store.set(key, kept);
     keep.changed();
   };
+  // The hero's path and the word given to each companion (ADR 0114).
+  const growth = bindGrowth({ root, campaign, hero: hero.key, level: at });
   const link = bindCardLink(
     root,
     campaign.id,
@@ -231,7 +236,10 @@ export function mountPlayer(
       receipts: hurtReceipts(campaign.id, hero.key),
       sentAt: Date.now(),
     }),
-    keep.linked,
+    () => {
+      keep.linked();
+      growth.linked();
+    },
   );
   const showLast = lastRoll(root);
   const throwRoll = (spec: RollSpec, combat = false) => {
@@ -261,6 +269,7 @@ export function mountPlayer(
     items: hero.items,
     askPause: () => askPause(campaign.id),
     gentle,
+    paths: Boolean(campaign.growth?.heroes[hero.key]),
     hpClosed: (lost) => {
       tell.finishHurt(lost);
     },
@@ -300,6 +309,7 @@ export function mountPlayer(
         },
         keep.restore,
         (heard) => {
+          growth.party(heard);
           tableHeard(
             {
               root,
@@ -314,7 +324,10 @@ export function mountPlayer(
             heard,
           );
         },
-        withClassWord(campaign.id, hero, key, tell.heard),
+        withClassWord(campaign.id, hero, key, (word) => {
+          if (word.kind === GROWTH_WORD) growth.heard(word.body);
+          else tell.heard(word);
+        }),
       )
     : () => undefined;
   const paintHp = () => {
@@ -409,6 +422,7 @@ export function mountPlayer(
     link.stop();
     comfort.close();
     keep.stop();
+    growth.stop();
     stopCards();
     tell.stop();
     stopJumps();

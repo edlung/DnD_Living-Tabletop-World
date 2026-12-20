@@ -37,8 +37,16 @@ describe('the table’s word to a card', () => {
   };
 
   it('gives the card its own hero’s name and the level', () => {
-    expect(readRemoteTable(message, 'lighthouse', 'finn')).toEqual({ level: 4, name: 'Борода' });
-    expect(readRemoteTable(message, 'lighthouse', 'mika')).toEqual({ level: 4, name: null });
+    const party = [
+      { hero: 'finn', name: 'Борода' },
+      { hero: 'tess', name: 'Тэс' },
+    ];
+    expect(readRemoteTable(message, 'lighthouse', 'finn')).toEqual({
+      level: 4,
+      name: 'Борода',
+      party,
+    });
+    expect(readRemoteTable(message, 'lighthouse', 'mika')).toEqual({ level: 4, name: null, party });
   });
 
   it('refuses another book, a level out of range and a wrong shape', () => {

@@ -134,6 +134,7 @@ EXCEPTIONS = json.loads((Path(__file__).parent / 'exceptions.json').read_text('u
 import depth  # noqa: E402  (its rules use the regexes above)
 import routes  # noqa: E402
 import dm_word  # noqa: E402
+import growth  # noqa: E402
 
 
 def audit(filter_: str | None = None, samples: int = 3):
@@ -247,10 +248,34 @@ def audit(filter_: str | None = None, samples: int = 3):
             for path, field, s in strings(pocket):
                 if field in depth.NARRATIVE:
                     narrative[camp].append((f'book.json.pocket{path}', s))
+
+    def tell(camp, rule, where, detail):
+        hits[camp][rule] += 1
+        if len(examples[rule]) < samples * 40:
+            examples[rule].append((camp, where, detail))
+
+    # The heroes' paths stand beside the editions, not in `source/` (§10): their own rules, the
+    # rules language above, and the words no other campaign has.
+    told = growth.books(filter_)
+    for book, (camp, paths) in told.items():
+        if paths is None:
+            tell(camp, 'growth-missing', growth.FILE, 'у героев книги нет путей')
+            continue
+        for rule, where, detail in growth.findings(book, paths):
+            tell(camp, rule, f'{growth.FILE} {where}', detail)
+        for where, _kind, _field, text, _whose in growth.texts(paths):
+            narrative[camp].append((f'{growth.FILE} {where}', text))
+            terms = [(rule, m) for rule, rx, _rep, _desc in TERMS for m in re.finditer(rx, text)]
+            terms += [('dm-word', m) for m in dm_word.left(f'{camp}/{growth.FILE}', text)]
+            for rule, m in terms:
+                tell(camp, rule, f'{growth.FILE} {where}', text[max(0, m.start() - 50):m.end() + 50])
+    written = {book: paths for book, (_camp, paths) in told.items() if paths is not None}
+    for book, where, detail in growth.shared(written):
+        tell(told[book][0], 'growth-shared-words', f'{growth.FILE} {where}', detail)
+    for book, where, detail in growth.taken(written):
+        tell(told[book][0], 'growth-title-taken', f'{growth.FILE} {where}', detail)
     for camp, where, detail in depth.cross_campaign_findings(narrative):
-        hits[camp]['cross-campaign-12-words'] += 1
-        if len(examples['cross-campaign-12-words']) < samples * 40:
-            examples['cross-campaign-12-words'].append((camp, where, detail))
+        tell(camp, 'cross-campaign-12-words', where, detail)
     return hits, examples
 
 

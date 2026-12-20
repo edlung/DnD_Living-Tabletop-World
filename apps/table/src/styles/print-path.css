@@ -1,0 +1,75 @@
+/* A hero's path (ADR 0114): two roads side by side, the words to the companions under them. */
+.path-sheet .ps-head:not(.is-plain) {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.path-sheet .ps-title p.pp-lead {
+  margin-top: 4px;
+  font: 8.4pt/1.35 var(--font-body);
+}
+.pp-roads {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6mm;
+}
+.pp-road {
+  padding: 3mm 4mm;
+  border: 1px solid #222;
+  border-radius: 4px;
+}
+.pp-road h3 {
+  margin-top: 0;
+  border-bottom: 0;
+  font: 700 14pt/1.1 var(--font-display);
+  letter-spacing: 0;
+}
+.path-sheet p {
+  margin: 3px 0;
+}
+/* A road's steps keep the page its foot: the tallest sheets of the library leave about 10 px of A4. */
+.pp-step {
+  margin-bottom: 1.5mm;
+}
+.pp-line {
+  display: block;
+  height: 6mm;
+  border-bottom: 1px solid #999;
+}
+.box.is-ticked {
+  background: #222;
+}
+.path-sheet .pp-memo {
+  padding-left: 14px;
+  font: 11pt/1.3 var(--font-hand);
+}
+.pp-echo {
+  color: #333;
+}
+.pp-words {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4mm 5mm;
+}
+.pp-word {
+  font-size: 8.2pt;
+  line-height: 1.28;
+  break-inside: avoid;
+}
+.pp-word h4 {
+  margin: 0 0 1px;
+  font: 700 12pt/1.15 var(--font-display);
+}
+.pp-word .pp-step {
+  margin-bottom: 1mm;
+}
+.path-sheet.is-words .pp-words {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+/* A fifth companion, alone in the last row, takes both columns: the same measure, half the height. */
+.path-sheet.is-words .pp-word:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  columns: 2;
+  column-gap: 5mm;
+}
+.path-sheet.is-words .pp-word p {
+  break-inside: avoid;
+}

@@ -3,6 +3,7 @@ import { fileURLToPath } from 'node:url';
 
 import { describe, expect, it } from 'vitest';
 
+import type { Growth } from '../../apps/table/src/growth/types.ts';
 import { pathsIn } from '../../apps/table/src/packs/paths.ts';
 import { WEAPONS } from '../../apps/table/src/words.ts';
 import { twoMenOneWoman } from '../../apps/table/src/who.ts';
@@ -20,9 +21,9 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const books = await libraryBooks(root);
 
 describe('the library as table packs', () => {
-  it('finds all 54 library books, each with a table edition', () => {
-    expect(books).toHaveLength(54);
-    expect(new Set(books.map((book) => book.id)).size).toBe(54);
+  it('finds all 55 library books, each with a table edition', () => {
+    expect(books).toHaveLength(55);
+    expect(new Set(books.map((book) => book.id)).size).toBe(55);
   });
 
   it.each(books.map((book) => [book.id, book] as const))('%s', async (_id, spec) => {
@@ -41,6 +42,28 @@ describe('the library as table packs', () => {
     };
     expect(b.chapters.length).toBeGreaterThan(0);
     expect(b.chapters.every((chapter) => chapter.pages.length > 0)).toBe(true);
+    // A book one player can play (ADR 0115): alone, with the DM's companion, or a table of three —
+    // two men and a woman; its first hero is a man, as the owner asked.
+    const solo = (book as { solo?: boolean }).solo === true;
+    expect(solo).toBe(spec.id === 'ravenford');
+    if (solo) {
+      expect(b.parties.map((party) => party.size)).toEqual([1, 2, 3]);
+      expect(b.defaultSize).toBe(3);
+      expect((b.heroes[0] as { gender?: string } | undefined)?.gender).toBe('m');
+      // Each scene shows its own place, not one its words happen to mention.
+      const written = book as unknown as { chapters: { pages: { place: string }[] }[] };
+      expect(written.chapters.map((c) => c.pages.map((p) => p.place))).toEqual([
+        [
+          'market-square',
+          'north-gate-guardroom',
+          'abandoned-caravan-site',
+          'old-trade-road',
+          'golden-stag-common-room',
+        ],
+        ['orins-workroom', 'guild-hall', 'riverside-docks', 'riverside-docks', 'old-kiln'],
+        ['north-gate', 'old-kiln', 'old-kiln', 'riverside-docks'],
+      ]);
+    }
     expect(b.heroes.length).toBeGreaterThanOrEqual(3);
     expect(b.heroes.every((hero) => typeof hero.sheet.abilities === 'object')).toBe(true);
     // A hero's QR code stays readable on a screen: its text well inside a code's 2,953 bytes.
@@ -53,9 +76,9 @@ describe('the library as table packs', () => {
     expect(b.cover).not.toBeNull();
     // The age the campaign is written for, for the shelf (offline Stage 1450).
     expect((book as { audience?: string }).audience).toMatch(/^\d{1,2}\+$/);
-    // One book rolls no death saving throws and says so in its file (playtest 2026-12-09).
+    // Two short books roll no death saving throws and say so in their files (playtest 2026-12-09).
     expect((book as { noDeathSaves?: boolean }).noDeathSaves).toBe(
-      spec.id === 'broken-wheel' ? true : undefined,
+      ['broken-wheel', 'ravenford'].includes(spec.id) ? true : undefined,
     );
     // Every party size the campaign is written for (offline Stage 1300): that many heroes, each
     // with a sheet in the book, the same fights balanced for them, the default among them.
@@ -81,6 +104,15 @@ describe('the library as table packs', () => {
       trade: hero.sheet.classes[0]?.classId ?? '',
     }));
     expect(listed.filter((hero) => hero.gender !== 'm' && hero.gender !== 'f')).toEqual([]);
+    // Every hero has two paths of their own, every two heroes a word to give (ADR 0114); what is
+    // inside them the builder has read already (`growth.ts`).
+    const growth = (book as { growth?: Growth | null }).growth;
+    expect(Object.keys(growth?.heroes ?? {}).toSorted()).toEqual(
+      listed.map((hero) => hero.key).toSorted(),
+    );
+    expect(Object.keys(growth?.pacts ?? {})).toHaveLength(
+      (listed.length * (listed.length - 1)) / 2,
+    );
     // Every fight of every party is counted (offline Stage 1640): the book's last one costs more
     // than half the party's hit points over five rounds, the others a third over three or four.
     const fights = b.parties.flatMap((party) =>

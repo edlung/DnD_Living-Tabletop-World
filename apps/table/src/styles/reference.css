@@ -7,6 +7,10 @@
   align-items: flex-start;
   margin-bottom: 10px;
 }
+/* Under «К финалу вечера» the portrait's frame, drawn as a shadow, needs its own room. */
+.back-to-story + .person-head {
+  margin-top: 8px;
+}
 .person-head h3 {
   font-size: 2rem;
 }

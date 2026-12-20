@@ -13,6 +13,7 @@ import type { SpreadView } from './leaves.ts';
 import { heroAddress, nativeApp } from '../native.ts';
 import { buildToLink, chosenBuild, hasMagic } from '../hero-class.ts';
 import { classButton } from './hero-class-ui.ts';
+import { pathLine } from './growth-page.ts';
 import { groupOf } from '../groups.ts';
 import { nameToLink } from '../hero-names.ts';
 import { relayAvailable } from '../remote/relay.ts';
@@ -122,6 +123,7 @@ function heroPage(campaign: Campaign, hero: Hero | undefined): Html {
       <span><b>${passivePerception(s)}</b>пасс. вним.</span>
     </div>
     <div class="hero-abilities">${ABILITIES.map((a) => h`<span><small>${ABILITY[a].short}</small><b>${signed(abilityMod(s, a))}</b></span>`)}</div>
+    <div data-growth-part="line:${hero.key}">${pathLine(campaign, hero.key)}</div>
     <div class="hero-text">${paragraphs(hero.description)}</div>
     <div class="handoff">
       <button type="button" class="qr-open" data-act="qr-big" data-name="${hero.name}" aria-label="Показать код героя ${hero.name} крупно">${qr(heroLink(campaign, hero), `QR-код героя ${hero.name}`)}<span>Показать крупно</span></button>

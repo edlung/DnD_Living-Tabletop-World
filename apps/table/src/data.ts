@@ -1,4 +1,5 @@
 import { bookOf, groupName, groupOpen } from './groups.ts';
+import type { Growth } from './growth/types.ts';
 import type { ShelfEntry } from './packs/shelf.ts';
 
 /**
@@ -316,6 +317,11 @@ export interface Campaign {
    * lifts at once. The card, the DM's fight, both rule pages and the printed sheet follow it.
    */
   readonly noDeathSaves?: boolean;
+  /**
+   * The book can be played by one player (its file's `rules.solo: true`, ADR 0115): its party of two
+   * is the player's hero and a companion the DM leads, its party of one the hero alone.
+   */
+  readonly solo?: boolean;
   readonly materials: Readonly<Record<string, string>>;
   /** The controls painted for this book (`dice-d20`, `skill-stealth` …), by path or address. */
   readonly ui: Readonly<Record<string, string>>;
@@ -336,6 +342,8 @@ export interface Campaign {
   readonly defaultSize?: number;
   /** Every hero of the book, when `heroes` is the party at the table (`party.ts` `atTable`). */
   readonly roster?: readonly Hero[];
+  /** Each hero's two paths and the word every two can give each other (ADR 0114). */
+  readonly growth?: Growth | null;
   readonly chapters: readonly Chapter[];
   readonly routes?: Routes | null;
   readonly clues: readonly Clue[];

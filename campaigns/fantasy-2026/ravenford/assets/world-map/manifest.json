@@ -1,0 +1,11 @@
+{
+  "about": "Ravenford and its country, unlabelled. Pin positions in the table editions.",
+  "map": {
+    "file": "world-map.webp",
+    "sha256": "36f34eba467550fcc3b98a71d7aade97babbae2d6fc26c1593ac15216aa5898d",
+    "originalFile": "world-map.png",
+    "originalSha256": "82efbe2b42bd29aaed8301ca40f7b695e0b6bf013a98ea2fe2c51d65f924ec53",
+    "generated": "2026-12-20",
+    "prompt": "Create exactly one new image with your image generation tool, using the first attached image as the input image. Do not write any code or other files except saving the result.\n\nThe first attached image is the approved painted map of a walled river town and its country. Redraw the same map with every feature, its place, colours and light unchanged, and add only two things. One: on the north bank of the river, close to the right edge (about nine tenths of the width from the left, just above the water), a small old round stone lime kiln built into a low white chalk bluff, with white slag around it and one thin thread of white smoke. Two: a dry rocky ravine, narrow and faint, that starts at the round clearing on the road in the upper middle and winds down through the fields on the right to that kiln. The second attached image shows the kiln at eye level, for its look only.\n\nWide 3:2 landscape, seen from above. No text, letters, numbers, labels, compass, frame or people.\n\nThen copy the generated PNG into the current working directory as world-map.png and reply only with that file name."
+  }
+}

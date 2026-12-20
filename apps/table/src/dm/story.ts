@@ -4,7 +4,7 @@ import { lengthFact } from '../length.ts';
 import { MAX_LEVEL } from '../levels.ts';
 import { canKeepByCode, codeWords, myCode } from '../remote/table-code.ts';
 import { serverSaved } from './evening-save.ts';
-import { baseLevel, chosenLevel, partySizes } from '../party.ts';
+import { baseLevel, chosenLevel } from '../party.ts';
 import { groupWords, type Campaign, type Chapter, type Page } from '../data.ts';
 import { h, icon, paragraphs, raw, store, type Html } from '../html.ts';
 import { unsaved } from '../keep.ts';
@@ -26,7 +26,8 @@ import { aftermath, consequences } from './outcome.ts';
 import type { Leaf, SpreadView } from './leaves.ts';
 import { marksOf, pathNow } from './path.ts';
 import { foundButton, pathList } from './path-ui.ts';
-import { whoPlays } from './who-ui.ts';
+import { endingPaths, eveningChances, sceneChances } from './growth-scene.ts';
+import { howMany, whoPlays } from './who-ui.ts';
 import { scenePlayed, script } from './script.ts';
 import { storyPlace } from './back.ts';
 import { askRoll, selfRoll, stepRolls } from './step-roll.ts';
@@ -66,16 +67,7 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
       <div class="ornament-rule"></div>
       ${paragraphs(brief.intent)}
       <dl class="facts compact">
-        ${
-          partySizes(campaign).length > 1
-            ? h`<div class="fact"><dt>Игроков</dt><dd class="party-sizes" role="group" aria-label="Сколько игроков за столом">${partySizes(
-                campaign,
-              ).map(
-                (n) =>
-                  h`<button type="button" data-act="party" data-size="${n}" aria-pressed="${String(n === campaign.heroes.length)}">${n}</button>`,
-              )}</dd></div>`
-            : fact('Игроков', brief['partySize'])
-        }
+        ${howMany(campaign)}
         ${whoPlays(campaign)}
         <div class="fact"><dt>Уровень героев</dt><dd class="level-step" role="group" aria-label="Уровень героев">
           <button type="button" data-act="level" data-delta="-1" aria-label="Уровень ниже" ${chosenLevel(campaign) <= baseLevel(campaign) ? 'disabled' : ''}>${icon('minus')}</button>
@@ -120,6 +112,15 @@ export function contentsSpread(
       at((l) => l.kind === 'people'),
     ],
     ['Герои', 'Готовые герои для игроков', at((l) => l.kind === 'heroes')],
+    ...(campaign.growth
+      ? ([
+          [
+            'Пути героев',
+            'Личные приёмы и уговоры: что герои нажили за столом',
+            at((l) => l.kind === 'growth'),
+          ],
+        ] as [string, string, number][])
+      : []),
     [
       'Бои',
       `${String(campaign.encounters.length)} ${plural(campaign.encounters.length, 'бой', 'боя', 'боёв')} с картами`,
@@ -198,7 +199,8 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
             )
           : ''
       }
-      ${chapter.spotlight?.length ? h`<section><h3>Кому дать сыграть</h3><ul class="spotlight">${chapter.spotlight.map((s) => h`<li>${s}</li>`)}</ul></section>` : ''}`,
+      ${chapter.spotlight?.length ? h`<section><h3>Кому дать сыграть</h3><ul class="spotlight">${chapter.spotlight.map((s) => h`<li>${s}</li>`)}</ul></section>` : ''}
+      <section class="growth-here" data-growth-part="evening:${n}">${eveningChances(campaign, chapter)}</section>`,
     right: h`<div class="stack">
       ${plate(place?.img, { kind: 'scene', place: chapter.place }, place?.name ?? '')}
       <div class="cast-row">${castButton({ kind: 'title', chapter: n }, 'Заголовок вечера на ТВ', 'is-wide')}${castButton({ kind: 'map', here: chapter.place }, 'Карта на ТВ', 'is-wide')}</div>
@@ -285,6 +287,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
       </section>`
           : ''
       }
+      <section class="growth-here" data-growth-part="scene:${page.key}">${sceneChances(campaign, page.key)}</section>
       ${fights.map((f) => {
         const fight = localFight(campaign, f);
         const label = fight.ended ? 'Итог боя' : fight.started ? 'Продолжить бой' : 'Начать бой';
@@ -349,6 +352,7 @@ export function endingSpread(campaign: Campaign, n: number, leaves: readonly Lea
       ${decisionFork(campaign, n)}
       ${chapter.guide?.length ? h`<section><h3>Если пошло иначе</h3>${chapter.guide.map((g) => h`<div class="guide"><b>${g.title}.</b> ${g.text}</div>`)}</section>` : ''}
       ${aftermath(campaign, chapter)}
+      <section class="growth-here" data-growth-part="ending:${n}">${endingPaths(campaign, n)}</section>
       ${closeSection(campaign, n, leaves)}
       ${saveCard()}
     </div>`,

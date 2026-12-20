@@ -2,6 +2,26 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — a short campaign for one player, 2026-12-20
+
+- Owner: «Сделай, только добавь мужского персонажа - игрока…»
+  (`reviews/OWNER_RAVENFORD_SOLO_2026-12-20.json`); work order
+  `work-orders/RAVENFORD_SOLO_2026-12-20.md`, ADR 0115 (proposed).
+- Status: **merged 2026-12-20** as main 7bd55b020 (PR 244, after PR 243), **deployed** the same
+  day as static release `7bd55b02`. «Пропавший караван» (`ravenford`) is the shelf's 55th book: three evenings for
+  three players, or for one with a companion the DM leads (the owner's third hero, Тобин Нокс). Report `reports/RAVENFORD_SOLO_2026-12-20.md`.
+
+## Request — the heroes' development in every campaign, 2026-12-14
+
+- Owner: «В «Маяке Между Ветрами» появилась система развития героев. Нужно сделать это для всех
+  кампаний.» (`reviews/OWNER_HERO_GROWTH_2026-12-14.json`); work order
+  `work-orders/HERO_GROWTH_2026-12-14.md`, ADR 0114 (proposed).
+- Status: branch `claude/hero-paths-library` from main de9a65ec, **not merged, not deployed**.
+  «Пути героев и уговоры» of the three-hero edition are in the table client for every book of the
+  shelf: the card, the DM's book, both kept in one record over the relay as it is deployed, paper.
+  Each of the 54 books has its own `growth.json`: two paths for each of 397 heroes and a pact for
+  every two heroes of a book. Completion report `reports/HERO_GROWTH_2026-12-14.md`.
+
 ## Request — the portable Lighthouse for three, 2026-12-17 to 2026-12-20
 
 Branch `claude/offline-lighthouse-table`, pull request 245, **not merged, not deployed**. The work was

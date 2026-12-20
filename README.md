@@ -3,7 +3,7 @@
 Play a campaign at one table in one room, with no internet, server or account: the DM's book (the
 whole campaign as a book in its own style), the TV (a second screen of the DM's device showing what
 the DM sends), dice for the DM alone or for everyone on the TV, and a player's card with dice on the
-player's phone. 54 campaigns ship as book packs (`.ltwbook`); "The Lighthouse Between the Winds" is
+player's phone. 55 campaigns ship as book packs (`.ltwbook`); "The Lighthouse Between the Winds" is
 the starter book inside the app.
 
 The online product (server, accounts, live sessions, the workshop and AI, the deployment) was
@@ -50,7 +50,7 @@ pnpm run test:table:live-library
 
 The default target is `https://ltw.vardahei.tech`. Set `LTW_TABLE_BASE_URL` to test another
 deployment of the full library. The command reads its published packs directly. Each of the
-54 books gets a fresh browser context on each profile. For an on-demand book, the test returns
+55 books gets a fresh browser context on each profile. For an on-demand book, the test returns
 to the shelf and reloads it while the last files are still saving. It also checks the book
 installed on first open. With networking disabled, it reloads the shelf, reopens and reloads the
 DM's book, then decodes every image in its pack. SHA-256 checks compare the offline bytes with

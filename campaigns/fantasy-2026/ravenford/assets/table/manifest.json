@@ -1,0 +1,402 @@
+{
+  "source": "OpenAI imagegen (Codex CLI)",
+  "pictures": [
+    {
+      "key": "brann-ironvale",
+      "title": "Бранн Айронвейл",
+      "kind": "hero",
+      "subjects": [
+        "brann-ironvale"
+      ],
+      "file": "heroes-brann-ironvale.webp",
+      "sha256": "c307bbf64cda61c6f18af43f41abfe35d489778ac5669531348f1a63d6fe7775",
+      "originalFile": "fixtures/ravenford-ru/assets/brann-ironvale--figure.webp",
+      "originalSha256": "8d0100d74f8e43f389fd9422ee890bcb1ea545031d692e08c8254c16766372ff",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same person's or creature's face, build, hair, clothing, equipment and colours exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as brann-ironvale--figure.png and reply only with that file name."
+    },
+    {
+      "key": "elowen-starwhisper",
+      "title": "Эловен Старвиспер",
+      "kind": "hero",
+      "subjects": [
+        "elowen-starwhisper"
+      ],
+      "file": "heroes-elowen-starwhisper.webp",
+      "sha256": "8e6da589f998eb7bec4e4b2abac867fd81fcc2d4739a6c89f3065a3a293992cc",
+      "originalFile": "fixtures/ravenford-ru/assets/elowen-starwhisper--figure.webp",
+      "originalSha256": "ee3c56d40411100a2d41350ed907f1aa9353ed446cc23d8d92eee9085f388f0a",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as elowen-starwhisper--figure.png and reply only with that file name."
+    },
+    {
+      "key": "tobin-knox",
+      "title": "Тобин Нокс",
+      "kind": "hero",
+      "subjects": [
+        "tobin-knox"
+      ],
+      "file": "heroes-tobin-knox.webp",
+      "sha256": "3021a0b51c21a91b5fd9ed5010235adc5a087eb66277e2b8d1a3d7f40075a3a8",
+      "originalFile": "tobin-knox--figure.png",
+      "originalSha256": "ab90992ec9fba2b9d608680db4e35a9e094d9df01ab722078f68995a55a45ecc",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: the same man as in the first attached portrait, exactly his face, hair and clothes, mid-step, holding his lute, a rapier at his belt.\nFRAMING: one full-body painted tabletop miniature on a round dark stone base, three-quarter view from slightly above facing left, the whole figure and base inside the frame with a margin, portrait 2:3, isolated on a TRUE TRANSPARENT background (PNG with a real alpha channel), no scenery, no cast shadow beyond the base. Match the second attached miniature in finish and scale.\n\nThen copy the generated PNG into the current working directory as tobin-knox--figure.png and reply only with that file name."
+    },
+    {
+      "key": "mira-vale",
+      "title": "Мира Вейл",
+      "kind": "npc",
+      "subjects": [
+        "mira-vale"
+      ],
+      "file": "npcs-mira-vale.webp",
+      "sha256": "1d33b9ef391c3d7362256565bfb77e149158564a5ec3ae54707054a2a676534e",
+      "originalFile": "fixtures/ravenford-ru/assets/mira-vale--figure.webp",
+      "originalSha256": "8ba9c5348718d9680685d71515a425e434a2639ca83f3619634067633e4d6821",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as mira-vale--figure.png and reply only with that file name."
+    },
+    {
+      "key": "captain-thorne",
+      "title": "Капитан Торн",
+      "kind": "npc",
+      "subjects": [
+        "captain-thorne"
+      ],
+      "file": "npcs-captain-thorne.webp",
+      "sha256": "872bee5d0ff6003b5caf724e304ebbc5497e9b7cf15d100b74155ad2158c8de4",
+      "originalFile": "fixtures/ravenford-ru/assets/captain-thorne--figure.webp",
+      "originalSha256": "f97e7b7ea6b566c2154e8093e0ef1143dda8678b00ed2e438dbf30cfe1afc39b",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as captain-thorne--figure.png and reply only with that file name."
+    },
+    {
+      "key": "gerrit-ambler",
+      "title": "Геррит Эмблер",
+      "kind": "npc",
+      "subjects": [
+        "gerrit-ambler"
+      ],
+      "file": "npcs-gerrit-ambler.webp",
+      "sha256": "a50540858d8287cdbdc2fbce59451f80498e920c6b8fed8ec11caaccec1f322e",
+      "originalFile": "fixtures/ravenford-ru/assets/gerrit-ambler--figure.webp",
+      "originalSha256": "7a1ed6a4ccbd3cb283b47bc39013e044d2901425d4eeaf21221eaf6e926dde82",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture, landmarks and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as gerrit-ambler--figure.png and reply only with that file name."
+    },
+    {
+      "key": "orin-stonebeard",
+      "title": "Орин Стоунберд",
+      "kind": "npc",
+      "subjects": [
+        "orin-stonebeard"
+      ],
+      "file": "npcs-orin-stonebeard.webp",
+      "sha256": "5317ad38a9e1c6698baa087be1c65f7eb703bf10f8e01e997aa91abe78ab5db2",
+      "originalFile": "fixtures/ravenford-ru/assets/orin-stonebeard--figure.webp",
+      "originalSha256": "42af27e1dc3791ddcd999ba1d2c233116b9495e64b1b2d535b7ce28990666f4c",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as orin-stonebeard--figure.png and reply only with that file name."
+    },
+    {
+      "key": "hedda-marsh",
+      "title": "Хедда Марш",
+      "kind": "npc",
+      "subjects": [
+        "hedda-marsh"
+      ],
+      "file": "npcs-hedda-marsh.webp",
+      "sha256": "01a2376edad0e7b434befa4d05e17da2d2c274791ffd7682096f4b8b77f4630d",
+      "originalFile": "fixtures/ravenford-ru/assets/hedda-marsh--figure.webp",
+      "originalSha256": "aebbf0b6fce74ef433b7a41a5ea4915e8a042612401191032c6e7930bd522b96",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture, landmarks and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as hedda-marsh--figure.png and reply only with that file name."
+    },
+    {
+      "key": "old-cobb",
+      "title": "Старый Кобб",
+      "kind": "npc",
+      "subjects": [
+        "old-cobb"
+      ],
+      "file": "npcs-old-cobb.webp",
+      "sha256": "3ab9f6ed0c68135c6f98805afea5f6d6ce87489bcadda98554f62cc9c02a0559",
+      "originalFile": "fixtures/ravenford-ru/assets/old-cobb--figure.webp",
+      "originalSha256": "3203b2c9efb2aeab7d6596f4a003680b0792c8f89aff07b1cc4c7d9e089e5d76",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture, landmarks and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as old-cobb--figure.png and reply only with that file name."
+    },
+    {
+      "key": "berta-kolm",
+      "title": "Берта Кольм",
+      "kind": "npc",
+      "subjects": [
+        "berta-kolm"
+      ],
+      "file": "npcs-berta-kolm.webp",
+      "sha256": "d5303c8498ca7d417ae32e477a9b89642acbf52388d4bd979bf5b5085fe3a70a",
+      "originalFile": "berta-kolm--figure.png",
+      "originalSha256": "212a675e972273b7ee5dc12c6bd0ebec93f87bf744ee36ee205db1c61e0d5deb",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: the same woman as in the first attached portrait, exactly her face, hair and clothes.\nFRAMING: one full-body painted tabletop miniature on a round dark stone base, three-quarter view from slightly above facing left, the whole figure and base inside the frame with a margin, portrait 2:3, isolated on a TRUE TRANSPARENT background (PNG with a real alpha channel), no scenery, no cast shadow beyond the base. Match the second attached miniature in finish and scale.\n\nThen copy the generated PNG into the current working directory as berta-kolm--figure.png and reply only with that file name."
+    },
+    {
+      "key": "hryk",
+      "title": "Хрык",
+      "kind": "foe",
+      "subjects": [
+        "hryk"
+      ],
+      "file": "foes-hryk.webp",
+      "sha256": "aed0134968ff0ccedd97b5ffc599de54f0cef9eff49b9838cda2faab1fbee11d",
+      "originalFile": "fixtures/ravenford-ru/assets/goblin-warlord--figure.webp",
+      "originalSha256": "e63544a63d65601a2fca3f82377bbf8c92eb8952682df943107f75ed6e17f16f",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same person's or creature's face, build, hair, clothing, equipment and colours exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as goblin-warlord--figure.png and reply only with that file name."
+    },
+    {
+      "key": "sergeant-garrow",
+      "title": "Сержант Гарроу",
+      "kind": "foe",
+      "subjects": [
+        "sergeant-garrow"
+      ],
+      "file": "foes-sergeant-garrow.webp",
+      "sha256": "10629610ce610f4a6ab29e614957c492db0216bc2c8538496530d1ff6163d7d1",
+      "originalFile": "fixtures/ravenford-ru/assets/sergeant-garrow--figure.webp",
+      "originalSha256": "a967c32cc10d4259ba2d37eccd5d2bcc68ce0a183c81ab83e191ba665d125f33",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture, landmarks and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as sergeant-garrow--figure.png and reply only with that file name."
+    },
+    {
+      "key": "foe-goblin",
+      "title": "Гоблин",
+      "kind": "foe",
+      "subjects": [
+        "road-ambush-goblin-1",
+        "road-ambush-goblin-2"
+      ],
+      "file": "foes-goblin.webp",
+      "sha256": "2899067fdacbf77d3461dca42f1e30cd7b8a474c68710847c741f269d09016bb",
+      "originalFile": "fixtures/ravenford-ru/assets/goblin-raider--figure.webp",
+      "originalSha256": "4f283aa39a293f59b1485a1849d42d7a7bf2b4c60613c06c8f14d2d232948a0b",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as goblin-raider--figure.png and reply only with that file name."
+    },
+    {
+      "key": "foe-worg",
+      "title": "Серый ворг",
+      "kind": "foe",
+      "subjects": [
+        "road-ambush-worg-1"
+      ],
+      "file": "foes-worg.webp",
+      "sha256": "7db83940153bf5630d02a27d22121bc2f0dcadc1cec14aa1eecf82e7d5f0ffe4",
+      "originalFile": "fixtures/ravenford-ru/assets/grey-worg--figure.webp",
+      "originalSha256": "e344d9e772744f970aef88d3c0199ac0622b62e1c0e28f0329d3f8a0dba40328",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw a full-body painted tabletop miniature of the same character standing on a round dark stone base, three-quarter view from slightly above, isolated on a pure flat black background (#000000), no cast shadow beyond the base. Keep the same person's or creature's face, build, hair, clothing, equipment and colours exactly; change only what this variant requires.\nFRAMING: square 1:1.\n\nThen copy the generated PNG into the current working directory as grey-worg--figure.png and reply only with that file name."
+    },
+    {
+      "key": "foe-watcher",
+      "title": "Дозорный Круга",
+      "kind": "foe",
+      "subjects": [
+        "night-loading-watcher-1",
+        "night-loading-watcher-2",
+        "white-kiln-watcher-1",
+        "white-kiln-watcher-2"
+      ],
+      "file": "foes-watcher.webp",
+      "sha256": "fa0f30979fb7e825d4e5f3fb36ad6ffb94eb638422cd7f9421e0a50672b457db",
+      "originalFile": "foe-watcher.png",
+      "originalSha256": "0dabb8688e286ed44338e3030d92a73b9f15a90179c75783d11e6de32df88d0f",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: a lean human man of a secret town circle: a long ash-grey hooded cloak, a plain grey cloth mask over nose and mouth, heavy grey boots white with lime dust, a light crossbow in his hands and a short club at the belt; worried eyes, an ordinary townsman in disguise\nMatch the attached miniature in finish and scale.\nFRAMING: one full-body painted tabletop miniature on a round dark stone base, three-quarter view from slightly above facing left, the whole figure and base inside the frame with a margin, portrait 2:3, isolated on a TRUE TRANSPARENT background (PNG with a real alpha channel), no scenery, no cast shadow beyond the base.\n\nThen copy the generated PNG into the current working directory as foe-watcher.png and reply only with that file name."
+    },
+    {
+      "key": "foe-boatman",
+      "title": "Лодочник",
+      "kind": "foe",
+      "subjects": [
+        "night-loading-boatman-1",
+        "night-loading-boatman-2"
+      ],
+      "file": "foes-boatman.webp",
+      "sha256": "135708f6636b6a49944670452d2fe91f95ff4dc407d0f124efdd7677cd206830",
+      "originalFile": "foe-boatman.png",
+      "originalSha256": "0e0f61cdddb96d69271528b843e6795bbc2338af38cd1c5cae36830a56ee2304",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: a wiry human river smuggler: ash-grey short hooded cape, a grey scarf over the mouth, bare forearms, a boat hook held like a spear, a coil of rope over the shoulder, wet grey boots\nMatch the attached miniature in finish and scale.\nFRAMING: one full-body painted tabletop miniature on a round dark stone base, three-quarter view from slightly above facing left, the whole figure and base inside the frame with a margin, portrait 2:3, isolated on a TRUE TRANSPARENT background (PNG with a real alpha channel), no scenery, no cast shadow beyond the base.\n\nThen copy the generated PNG into the current working directory as foe-boatman.png and reply only with that file name."
+    },
+    {
+      "key": "foe-stoker",
+      "title": "Кочегар",
+      "kind": "foe",
+      "subjects": [
+        "white-kiln-stoker-1"
+      ],
+      "file": "foes-stoker.webp",
+      "sha256": "2a96944f881aff5c5c280dc4be85e3713ef96a68082dd78182663b97a3219a2c",
+      "originalFile": "foe-stoker.png",
+      "originalSha256": "e91260f11f638550c21d11fd4fee266ef40278403a3115db58b8341c1922721b",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: a heavy-set human kiln stoker of a secret town circle: ash-grey apron over bare thick arms dusted white with lime, a grey cloth mask over nose and mouth, a long iron fire rake held in both hands, heavy grey boots\nMatch the attached miniature in finish and scale.\nFRAMING: one full-body painted tabletop miniature on a round dark stone base, three-quarter view from slightly above facing left, the whole figure and base inside the frame with a margin, portrait 2:3, isolated on a TRUE TRANSPARENT background (PNG with a real alpha channel), no scenery, no cast shadow beyond the base.\n\nThen copy the generated PNG into the current working directory as foe-stoker.png and reply only with that file name."
+    },
+    {
+      "key": "ravenford",
+      "title": "Равенфорд и окрестности",
+      "kind": "place",
+      "subjects": [
+        "ravenford"
+      ],
+      "file": "places-ravenford.webp",
+      "sha256": "e2401363bcfc26d1d924e7fa4292cf4f188f85656c2e65ed26bd5a5c0a645490",
+      "originalFile": "fixtures/ravenford-ru/assets/ravenford.webp",
+      "originalSha256": "be07f396322e5283e871f1674d63cdcd183f693aa2e63a96ad71924a7fef3845",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: Ravenford, a walled trading town on a river ford beside the Old Trade Road, seen from a low hill at golden hour: timber-framed houses, a guild hall, a north gate in the wall, a castle keep on the heights beyond, the road leading away\n\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as ravenford.png and reply only with that file name."
+    },
+    {
+      "key": "market-square",
+      "title": "Рыночная площадь",
+      "kind": "place",
+      "subjects": [
+        "market-square"
+      ],
+      "file": "places-market-square.webp",
+      "sha256": "7ad7a7c7453b5be2e2b8c2801aab5d5d7eefa56e4b64a621730e08ae6cd80b1d",
+      "originalFile": "fixtures/ravenford-ru/assets/market-square.webp",
+      "originalSha256": "8eca44e59480dccaa9323cbed04eafc7610024d8618dbb847a49e3df4d9f5050",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: Ravenford Market Square in the morning: market stalls with striped awnings, a stone fountain with a statue, the Merchant Guild hall with banners without emblems, timber-framed houses, the castle keep on the heights beyond\nIt is the same square as the town square in the left half of the attached concept; keep its character, but show it empty in the foreground.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as market-square.png and reply only with that file name."
+    },
+    {
+      "key": "north-gate",
+      "title": "Северные ворота",
+      "kind": "place",
+      "subjects": [
+        "north-gate"
+      ],
+      "file": "places-north-gate.webp",
+      "sha256": "e30d9fea053da460c2010e052b738158cb83592bc8ec9b86e0294dde8964ed47",
+      "originalFile": "fixtures/ravenford-ru/assets/north-gate.webp",
+      "originalSha256": "ffa1a873aa27c4e8b63a56de8b686074a7953ba3575b386ddbf2f69e18ffeb5d",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: the North Gate of Ravenford: a stone gatehouse with twin towers, an open portcullis, a guard post with a brazier, the Old Trade Road leaving the town toward wooded hills\n\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as north-gate.png and reply only with that file name."
+    },
+    {
+      "key": "north-gate-guardroom",
+      "title": "Караульня Северных ворот",
+      "kind": "place",
+      "subjects": [
+        "north-gate-guardroom"
+      ],
+      "file": "places-north-gate-guardroom.webp",
+      "sha256": "399486b9e2096ef57045ff7df80644b9e3b515cb32059ba45fc6bbb7bcdaab45",
+      "originalFile": "fixtures/ravenford-ru/assets/north-gate-guardroom.webp",
+      "originalSha256": "be1e5e59753ad050bc0037b3178d0ca9dc2648afb3fcf258bf68691790b8195b",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: inside a gatehouse tower: a rough stone guardroom with a glowing brazier, a rack of spears and crossbows, a wooden duty board with pegs and no writing, plain bunks, a narrow arrow-slit window; torchlight on the walls; nobody in it\nIt belongs to the same town as the attached pictures: the same architecture, materials and light.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as north-gate-guardroom.png and reply only with that file name."
+    },
+    {
+      "key": "abandoned-caravan-site",
+      "title": "Заброшенная стоянка",
+      "kind": "place",
+      "subjects": [
+        "abandoned-caravan-site"
+      ],
+      "file": "places-abandoned-caravan-site.webp",
+      "sha256": "bdb4359ac08d02df80f314a6f3556eb7697d496fec98bbda7299303a011cb8a6",
+      "originalFile": "fixtures/ravenford-ru/assets/abandoned-caravan-site.webp",
+      "originalSha256": "dc6998dfb232f4397bb65c5be0467b5091463015a7fc24e90764f1c5e38d5dc7",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: an abandoned caravan camp beside the Old Trade Road: two empty covered wagons standing askew with torn canvas, a few closed crates and barrels left in the grass, a cold fire ring, the road beyond; nothing burning, no tracks, no weapons, no loose wheels, no coins or spilled cargo\n\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as abandoned-caravan-site.png and reply only with that file name."
+    },
+    {
+      "key": "old-trade-road",
+      "title": "Старая Торговая дорога",
+      "kind": "place",
+      "subjects": [
+        "old-trade-road"
+      ],
+      "file": "places-old-trade-road.webp",
+      "sha256": "741be3dad6477e3c9d62b36a44d87d80ed42ef083de41b977252b09924737ac9",
+      "originalFile": "fixtures/ravenford-ru/assets/old-trade-road.webp",
+      "originalSha256": "a8e4109fae4261b557a03ea6d039695e80469da357f021e02c149de03c06a5af",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: the Old Trade Road outside Ravenford: a rutted dirt road through scrubland and wooded hills, a drainage ditch along the road, a large mossy boulder, two abandoned wooden carts by the roadside\n\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as old-trade-road.png and reply only with that file name."
+    },
+    {
+      "key": "golden-stag-common-room",
+      "title": "Общий зал «Золотого Оленя»",
+      "kind": "place",
+      "subjects": [
+        "golden-stag-common-room"
+      ],
+      "file": "places-golden-stag-common-room.webp",
+      "sha256": "5edb628410ab0da8f61fedcf95679a87a6863772f32b00d6905e7cc1a5ddf26e",
+      "originalFile": "fixtures/ravenford-ru/assets/golden-stag-common-room.webp",
+      "originalSha256": "a2ee91d5cc074367122314a80601596309daa4c43034d0a1fbab60c6946c7b17",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: inside the Golden Stag inn: a low-beamed common room, a great stone hearth with a fire, long scrubbed oak tables and benches, a bar with casks and hanging tankards, a carved stag head over the hearth without lettering; warm firelight and lamplight; nobody in it\nIt belongs to the same town as the attached pictures: the same architecture, materials and light.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as golden-stag-common-room.png and reply only with that file name."
+    },
+    {
+      "key": "orins-workroom",
+      "title": "Мастерская алхимика",
+      "kind": "place",
+      "subjects": [
+        "orins-workroom"
+      ],
+      "file": "places-orins-workroom.webp",
+      "sha256": "8a88812b6de3c088dace327dd93926e47258097a19547983cf98e4e5df4a04b5",
+      "originalFile": "fixtures/ravenford-ru/assets/orins-workroom.webp",
+      "originalSha256": "b4b2cc85be454a6562f741fb95ca473e344cc90669062d2e10f37d74d2e68d71",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: the alchemist’s cramped workroom behind his shop: shelves crowded with jars and bottles without labels, glass alembics and copper stills, bundles of dried herbs from the rafters, a soot-blackened brick furnace glowing beside a scarred workbench; amber firelight and haze; nobody in it\nIt belongs to the same town as the attached pictures: the same architecture, materials and light.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as orins-workroom.png and reply only with that file name."
+    },
+    {
+      "key": "guild-hall",
+      "title": "Зал Торговой гильдии",
+      "kind": "place",
+      "subjects": [
+        "guild-hall"
+      ],
+      "file": "places-guild-hall.webp",
+      "sha256": "832e938f7a236f5be7796ca84d0af2438dec4d1f40b156a09172441880ecd87b",
+      "originalFile": "fixtures/ravenford-ru/assets/guild-hall.webp",
+      "originalSha256": "195c820e4eb69e96e06c8b5e98bd7652a3c0e1b54cf6984889f7c2a67778bca3",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: inside the Merchant Guild: a high stone meeting hall with tall arched windows, a long counting table with brass scales and closed ledgers, shelves of bound ledgers, a large painted map of roads without any lettering on the wall, banners without emblems; evening light through the windows and candles; nobody in it\nIt belongs to the same town as the attached pictures: the same architecture, materials and light.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as guild-hall.png and reply only with that file name."
+    },
+    {
+      "key": "riverside-docks",
+      "title": "Речная пристань",
+      "kind": "place",
+      "subjects": [
+        "riverside-docks"
+      ],
+      "file": "places-riverside-docks.webp",
+      "sha256": "56c2f45d22a990c802c13d6d0249d1e8a4565caebb2a8b392c842c3e75d36e68",
+      "originalFile": "fixtures/ravenford-ru/assets/riverside-docks--night.webp",
+      "originalSha256": "ed8362e2d301948f829d5fc7417048a153acf73570e2410f72526d71742ab18d",
+      "generated": "2026-11-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw the same place at night: deep blue darkness, moonlight and warm lantern glows. Keep the same place's architecture, landmarks and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as riverside-docks--night.png and reply only with that file name."
+    },
+    {
+      "key": "old-kiln",
+      "title": "Старая печь",
+      "kind": "place",
+      "subjects": [
+        "old-kiln"
+      ],
+      "file": "places-old-kiln.webp",
+      "sha256": "b1a6d128a41aaceb85d2c1960e7b95f89da5661b7d33e53b1befe11a060fecc6",
+      "originalFile": "old-kiln.png",
+      "originalSha256": "0b67ccb1a7ef779bbcc7a35cf6901f3e81850e82c3a8ebb836ca3facbaf15285",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nSUBJECT: an abandoned stone lime kiln by a river downstream of the town, at night: a squat round stone tower built into a low chalk bluff, its arched fire mouth glowing pale orange, thin white smoke drifting low along the water, heaps of white slag and broken lime on the ground, covered trade wagons drawn up beside it with tarps tied down, a lantern on a pole\nIt lies in the same country as the attached pictures: the same masonry, weather and light.\nFRAMING: wide 3:2 landscape establishing view at eye level; keep the lower third calm and uncluttered (open ground or cobblestones) so interface elements can sit there; no identifiable people — at most a few tiny distant anonymous silhouettes far in the background.\n\nThen copy the generated PNG into the current working directory as old-kiln.png and reply only with that file name."
+    }
+  ]
+}
