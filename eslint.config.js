@@ -156,7 +156,7 @@ export default defineConfig(
     name: 'ltw/standalone-node-tools',
     files: [
       'deploy/local/**/*.mjs',
-      'scripts/offline-table/*.mjs',
+      'scripts/offline-table/**/*.mjs',
       'apps/web/build-server.mjs',
       'apps/web/vite.config.mjs',
       'docs/design/lighthouse-shelf/*.mjs',
@@ -172,6 +172,7 @@ export default defineConfig(
     files: [
       'scripts/**/cli.ts',
       'scripts/offline-table/verify.mjs',
+      'scripts/offline-table/lan/lighthouse.mjs',
       'apps/server/src/**/*-cli.ts',
       'apps/server/src/main.ts',
     ],

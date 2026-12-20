@@ -1,0 +1,118 @@
+{
+  "offline": {
+    "previous": "e5c606f64b7395390bd7bb5cbf0034133ee7aa8f2d35d5d23c9e89ee4d9a732c",
+    "candidate": "1ee64ed32cc26046da134a6fab482737fb002957b30bcc58c794d973614c26b2",
+    "files": {
+      "SHA256SUMS.txt": [
+        "cf4c659f304e98be9821cc06624be0557b0238c4a6b10de74b6643b887c44e27",
+        "f3b1c7bc73130886c589238e0048d344d2f7d04f37385a172d9322a47c37eef5"
+      ],
+      "backup.js": [
+        "c48e16c83122b886bd7ed891b7bb03ea5f7a9d27f0b134e81e8573b5c2ce43f7",
+        "d4ba087bedaed0ca40ea67070ec6a3926bcaa96b97b7cdff932458592c0990f0"
+      ],
+      "book-backup.js": [
+        "bf9cba0f4845d940e413077f200a6bf1c24addbb9298048736f156ae84bddfcf",
+        "283b77a7d52168999d5e92ef53877ee90dbd47b2a0dcf4e1e3f540977d10aa85"
+      ],
+      "book.js": [
+        "35b16b532238b848a6ec8843b727e2f44c96b7bc86a31921c47aa73830f9541c",
+        "751a603c81819d4ff05421797c7c661399d5ac62215d2312949b9c819d1024d3"
+      ],
+      "combat-desk.css": [
+        "f9afc020a0707939c5bbbaa5a4fb660c7f332c6e784f6fdc7727b17f08c4572b",
+        "12745f392ac96d1b28740218985dee02281d97aacefd5566aa451fde579836d6"
+      ],
+      "combat-desk.js": [
+        "222cda4f9cf19139a581d3178dfa04cdce10524d93ca324169a4dac32ec520a8",
+        "dd40f1dfc2ccd60b737a213588d3b5a255723ea3feecf03e797f0d521f8e6fcb"
+      ],
+      "comparison.js": [
+        "30b3c63a9a31ef9f72c633db1536430ede52182f5b6a3bfcc170f35a25794fa4",
+        "884245b788f3a0803e809d8e36dd45a464bb8fdeb26fddd775a0382f293e9cd5"
+      ],
+      "health.js": [
+        "76e54914b287ba11c2763c92e20c7e56114debecfa120bb02b4019f63007ec2a",
+        "c112f5840255bb17211eee83fc6ea355aea89de29a927ae6b52df5cede41723e"
+      ],
+      "index.html": [
+        "18ae0f4985495d42aacdfb2d2d798a3b27f2331d6a306fbfe2849094b90c6799",
+        "d409fe06eb2751fb9343bfe6c255edf06c2f226e172f11c8ff64bcac50db62d4"
+      ],
+      "player.html": [
+        "e5ebd46b5eac16761acf81ec877d4fc3ff2c71c6bf5823a900536d7282412149",
+        "3474f2827479aab8a88b54ed750bd76de0d3112213ade2154f3181dd256a83db"
+      ],
+      "player.js": [
+        "1cfc28ada2cdc39b165a38fff9fdc97092de9b5118243eb624702e2d03f2e055",
+        "1b3d261ff16a9a7c391bd8cd55d46589b7b41da991bbfe5bf2e9bc86df93b6a5"
+      ],
+      "projector.js": [
+        "9a93203363ad46829ea27422f0b93f47900e8258e1444bc4fb77167a27497870",
+        "7802a3e4199d6dc1b631d71d3217337c93db97f47eddd185250bd66767c5e8a1"
+      ],
+      "resume.css": [null, "872addd90b3e3503c7c4e40249a591bf3a2c6dd404b87faf5a3d812788eb14fe"],
+      "resume.js": [null, "0e1a486f287c2c05ed682db008d25501ce1b0bb9a14593c01e19d1d00a456bd2"],
+      "round-notes.js": [
+        "38fc6e91e11b2db460789da3ecc81aa8495d17c997f5475520b6a0724b64e770",
+        "899389673012693703eea560b5b35055e04e10a320fe9565d1544aa8f3328eb0"
+      ],
+      "slots.js": [
+        "402b5f2f7080bcdb2b4df19e1dba566a6d46aae8bcd80c376d3f73181f6aafc9",
+        "14232b74e4dd910861d755670fa1d075c9fbe15a0dfc5532f0734f692421332c"
+      ],
+      "vault.js": [
+        "5d9a3108de2a17198e5c9f908746a233ea50a6ca758f1a311376398f79e215de",
+        "210d939d5b44dfc078f849bc689efede5c202eef186b020f7d177eade009a582"
+      ],
+      "Начать.txt": [
+        "4dd0222c705334ba98c797ff80203993bab70ca0e58adc4b475905ce58e52603",
+        "3ecac360c09f5928c5299754083630ccaeeac62784aedeff0fd973eeedfaa4ef"
+      ]
+    }
+  },
+  "player": {
+    "previous": "90e1e3a1ce19a28fa6d0ccc750587ec04f1fd5eb71cbe5630034eb1e53ac4be4",
+    "candidate": "0fb02a5685e59e50450be1bcbad2601e2356c7d790784ace92c27b7c494fafbc",
+    "files": {
+      "SHA256SUMS.txt": [
+        "d5c08750efdb4a58f7ec9705532b4766092e5c717cdd9f9c704ca92169e13111",
+        "2cd96fb3109430a4db55dfd664a897f8d541ec0218d39fb61e04fe96d9495cfe"
+      ],
+      "backup.js": [
+        "c48e16c83122b886bd7ed891b7bb03ea5f7a9d27f0b134e81e8573b5c2ce43f7",
+        "d4ba087bedaed0ca40ea67070ec6a3926bcaa96b97b7cdff932458592c0990f0"
+      ],
+      "comparison.js": [
+        "30b3c63a9a31ef9f72c633db1536430ede52182f5b6a3bfcc170f35a25794fa4",
+        "884245b788f3a0803e809d8e36dd45a464bb8fdeb26fddd775a0382f293e9cd5"
+      ],
+      "health.js": [
+        "76e54914b287ba11c2763c92e20c7e56114debecfa120bb02b4019f63007ec2a",
+        "c112f5840255bb17211eee83fc6ea355aea89de29a927ae6b52df5cede41723e"
+      ],
+      "player.html": [
+        "e5ebd46b5eac16761acf81ec877d4fc3ff2c71c6bf5823a900536d7282412149",
+        "3474f2827479aab8a88b54ed750bd76de0d3112213ade2154f3181dd256a83db"
+      ],
+      "player.js": [
+        "1cfc28ada2cdc39b165a38fff9fdc97092de9b5118243eb624702e2d03f2e055",
+        "1b3d261ff16a9a7c391bd8cd55d46589b7b41da991bbfe5bf2e9bc86df93b6a5"
+      ],
+      "resume.css": [null, "872addd90b3e3503c7c4e40249a591bf3a2c6dd404b87faf5a3d812788eb14fe"],
+      "resume.js": [null, "0e1a486f287c2c05ed682db008d25501ce1b0bb9a14593c01e19d1d00a456bd2"],
+      "slots.js": [
+        "402b5f2f7080bcdb2b4df19e1dba566a6d46aae8bcd80c376d3f73181f6aafc9",
+        "14232b74e4dd910861d755670fa1d075c9fbe15a0dfc5532f0734f692421332c"
+      ],
+      "vault.js": [
+        "5d9a3108de2a17198e5c9f908746a233ea50a6ca758f1a311376398f79e215de",
+        "210d939d5b44dfc078f849bc689efede5c202eef186b020f7d177eade009a582"
+      ],
+      "Начать.txt": [
+        "0d0e3f208f29052ccc1673d21e554f8c97982b7e88f679c16098316eadb92799",
+        "1ec0b70e2d0607be7005c31369773219c79c16a95932b63b77f615caf35e50c0"
+      ]
+    }
+  }
+}

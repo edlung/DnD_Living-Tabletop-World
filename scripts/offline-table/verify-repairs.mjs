@@ -17,6 +17,14 @@ async function health(context, entry, sheet) {
   await a.evaluate((k) => localStorage.setItem(k, '1'), key + 'hp-asya');
   await a.reload();
   const b = await pageAt(context, sheet);
+  for (const p of [a, b]) {
+    await p.evaluate(() => {
+      window.interrupted = false;
+      window.addEventListener('life-change', () => {
+        if (document.querySelector('#hero-hp').textContent.includes('—')) window.interrupted = true;
+      });
+    });
+  }
   const hp = (p) => p.locator('#hero-hp');
   const change = (p, delta) => p.locator('[data-hp="' + delta + '"]').click();
   await change(a, 1);
@@ -46,17 +54,33 @@ async function health(context, entry, sheet) {
         { intervals: [10, 20, 50] },
       )
       .toEqual([expected, expected]);
+    const d = await a.evaluate((k) => JSON.parse(localStorage.getItem(k)).asya, key + 'sheetLife');
+    assert.equal(d.hp, Number(expected));
+    assert.equal(d.version, 7 + i * 2);
+    assert.equal(d.log[0].to, d.hp);
   }
+  // A second tap in the same turn also queues a relative change.
+  await a.evaluate(() => {
+    const plus = document.querySelector('[data-hp="1"]');
+    plus.click();
+    plus.click();
+  });
+  for (const p of [a, b]) await expect(hp(p)).toHaveText('6 / 24');
+  for (const p of [a, b]) assert.equal(await p.evaluate(() => window.interrupted), false);
   await b.close();
   const choose = async (id) => {
     await a.locator('#choose-hero').click();
     await a.locator('[data-hero="' + id + '"]').click();
   };
   for (const n of [22, 0]) {
-    await a.evaluate(({ k, v }) => localStorage.setItem(k, String(v)), {
-      k: key + 'hp-asya',
-      v: n + 1,
-    });
+    // Simulate an old sheet with only its scalar HP key, before the first v9 write.
+    await a.evaluate(
+      ({ key, v }) => {
+        localStorage.removeItem(key + 'sheetLife');
+        localStorage.setItem(key + 'hp-asya', String(v));
+      },
+      { key, v: n + 1 },
+    );
     await a.reload();
     await a.evaluate(() => {
       const set = Storage.prototype.setItem;

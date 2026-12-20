@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-17",
+  "unit": "CSS px",
+  "blocks": ["Ход мастера", "Что могут сделать герои", "Проверка", "Как продолжить"],
+  "results": [
+    {
+      "viewport": [1366, 768],
+      "engine": "chromium",
+      "touch": false,
+      "oldGuideNeedsScrolling": 36,
+      "quickFullyVisible": 36,
+      "minimumSpaceBelow": 116,
+      "spaceByScene": [
+        178, 158, 158, 178, 178, 178, 178, 158, 166, 178, 178, 178, 153, 178, 178, 166, 166, 141,
+        166, 178, 178, 178, 158, 178, 178, 153, 153, 178, 153, 178, 178, 158, 116, 178, 178, 153
+      ]
+    },
+    {
+      "viewport": [1024, 768],
+      "engine": "webkit",
+      "touch": true,
+      "oldGuideNeedsScrolling": 36,
+      "quickFullyVisible": 36,
+      "minimumSpaceBelow": 91,
+      "spaceByScene": [
+        178, 158, 141, 178, 158, 184, 178, 164, 178, 178, 164, 158, 161, 184, 158, 178, 155, 132,
+        155, 184, 178, 158, 155, 164, 158, 155, 155, 164, 155, 178, 158, 135, 91, 178, 178, 155
+      ]
+    },
+    {
+      "viewport": [390, 844],
+      "engine": "chromium",
+      "touch": true,
+      "oldGuideNeedsScrolling": 36,
+      "quickFullyVisible": 36,
+      "minimumSpaceBelow": 37,
+      "spaceByScene": [
+        175, 153, 81, 197, 153, 197, 168, 153, 190, 211, 168, 197, 175, 197, 175, 197, 175, 124,
+        175, 197, 168, 197, 124, 197, 197, 153, 146, 190, 153, 153, 153, 110, 37, 197, 175, 190
+      ]
+    },
+    {
+      "viewport": [844, 390],
+      "engine": "webkit",
+      "touch": true,
+      "oldGuideNeedsScrolling": 36,
+      "quickFullyVisible": 36,
+      "minimumSpaceBelow": 9,
+      "spaceByScene": [
+        76, 56, 37, 86, 47, 66, 76, 56, 28, 105, 76, 76, 76, 76, 76, 76, 66, 28, 66, 76, 76, 76, 28,
+        76, 76, 47, 47, 76, 66, 66, 56, 37, 9, 66, 86, 9
+      ]
+    },
+    {
+      "viewport": [1920, 1080],
+      "engine": "chromium",
+      "touch": false,
+      "oldGuideNeedsScrolling": 36,
+      "quickFullyVisible": 36,
+      "minimumSpaceBelow": 269,
+      "spaceByScene": [
+        350, 330, 352, 350, 352, 372, 350, 352, 350, 372, 372, 350, 344, 372, 350, 350, 350, 322,
+        350, 372, 350, 352, 330, 372, 350, 344, 344, 372, 344, 350, 352, 298, 269, 350, 350, 344
+      ]
+    }
+  ],
+  "extraViewports": [
+    {
+      "engine": "chromium",
+      "viewport": [1440, 900],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "chromium",
+      "viewport": [1280, 720],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "chromium",
+      "viewport": [1366, 640],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "chromium",
+      "viewport": [1024, 650],
+      "firstView": 35,
+      "maxScrollNeeded": 13,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "chromium",
+      "viewport": [360, 740],
+      "firstView": 32,
+      "maxScrollNeeded": 88,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "chromium",
+      "viewport": [844, 340],
+      "firstView": 26,
+      "maxScrollNeeded": 41,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [1440, 900],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [1280, 720],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [1366, 640],
+      "firstView": 36,
+      "maxScrollNeeded": 0,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [1024, 650],
+      "firstView": 35,
+      "maxScrollNeeded": 13,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [360, 740],
+      "firstView": 32,
+      "maxScrollNeeded": 88,
+      "horizontalOverflow": 0
+    },
+    {
+      "engine": "webkit",
+      "viewport": [844, 340],
+      "firstView": 26,
+      "maxScrollNeeded": 41,
+      "horizontalOverflow": 0
+    }
+  ]
+}

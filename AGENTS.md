@@ -8,6 +8,11 @@ The model selected in the session does the work. `EFFORT_MATRIX.md` and work-ord
 
 # Living Tabletop World Agent Instructions
 
+Current owner instruction (2026-12-21) for game releases: deploy each new playable version to the
+existing VPS and verify the public game before reporting delivery. Only create ZIPs on explicit
+request. See the active section of `docs/PROJECT_WORKFLOW.md` for the Lighthouse site and checks.
+Keep deployment separate from tests and local builds.
+
 Owner request 2026-11-22 (`reviews/OWNER_DM_BOOK_2026-11-22.json`): the DM's book — a campaign's
 story as a book on the DM's screen, for all 55 campaigns (Stages 900–930, `docs/DM_BOOK_PLAN.md`,
 ADR 0074), each stage in its own pull request, without stops between them, a report at the end of

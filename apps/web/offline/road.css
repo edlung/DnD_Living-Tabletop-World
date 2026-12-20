@@ -1,0 +1,372 @@
+road-link:not([hidden]) {
+  display: block;
+  min-width: 0;
+}
+road-link[hidden] {
+  display: none !important;
+}
+:is(#panel, .player-desk .hero-card) road-link button[data-road-open] {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 30px minmax(0, 1fr) 12px;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 13px;
+  margin: 7px 0;
+  box-sizing: border-box;
+  border-radius: 9px;
+  border: 1px solid #b98866;
+  background: linear-gradient(110deg, #592e2b, #79462d);
+  font: 650 16px/1.27 var(--sans);
+  color: #fff7eb;
+  white-space: normal;
+  text-transform: none;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+:is(#panel, .player-desk .hero-card) road-link button[data-active='true'] {
+  background: linear-gradient(105deg, #772a1e, #964321);
+  border-color: #e7b06a;
+}
+:is(#panel, .player-desk .hero-card) road-link button[data-road-open] :is(strong, small) {
+  font: inherit;
+  display: block;
+  color: inherit;
+  margin: 0;
+  letter-spacing: normal;
+  text-align: left;
+}
+:is(#panel, .player-desk .hero-card) road-link button[data-road-open] small {
+  font-size: 14px;
+  color: #ffe5b5;
+}
+road-link :is(b, svg) {
+  color: #ffda8c;
+  font-size: 24px;
+}
+road-link button:is(:hover, :focus-visible) {
+  outline: 3px solid #e4b267;
+  outline-offset: 1px;
+}
+dialog.rd-dialog {
+  color-scheme: light;
+  --edge: #bfad8c;
+  --ink: #1d3142;
+  --deep: #1d4d4c;
+  color: var(--ink);
+  background: #f6efdf;
+  border: 1px solid #d8b678;
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  margin: auto;
+  padding: 0;
+  max-width: 96vw;
+  width: min(96vw, 640px);
+  max-height: 94vh;
+  max-height: 94dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+  text-align: left;
+  border-radius: 16px;
+  box-shadow: 0 16px 70px #051020ad;
+  font: 500 16px/1.4 var(--sans);
+}
+.rd-dialog::backdrop {
+  background: #050c1cbb;
+  backdrop-filter: blur(4px);
+}
+.rd-dialog * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.rd-dialog :is(h2, h3, p, h4) {
+  margin: 0;
+  letter-spacing: normal;
+  text-align: left;
+}
+.rd-dialog :is(h2, h3) {
+  font: 700 23px/1.2 var(--serif, Georgia, serif);
+}
+.rd-dialog h4 {
+  font: 700 17px/1.3 var(--sans);
+}
+.rd-dialog :is(button, input, select, textarea, summary) {
+  min-height: 46px;
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  background: #fffaf1;
+  color: var(--ink);
+  white-space: normal;
+  padding: 9px 12px;
+  font: 620 16px/1.28 var(--sans);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.rd-dialog :is(button, summary) {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.rd-dialog :is(button, summary):not(:disabled):hover {
+  border-color: #8d561c;
+  box-shadow: inset 0 0 0 1px #c99652;
+}
+.rd-dialog :is(button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid #cd8b31;
+  outline-offset: 1px;
+}
+.rd-dialog button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+.rd-dialog :is(input, select, textarea) {
+  width: 100%;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.rd-dialog select {
+  appearance: none;
+  display: block;
+  padding-right: 32px;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #604323 50%),
+    linear-gradient(135deg, #604323 50%, transparent 50%);
+  background-repeat: no-repeat;
+  background-position:
+    right 18px center,
+    right 12px center;
+  background-size: 6px 6px;
+}
+.rd-dialog textarea {
+  resize: vertical;
+  min-height: 66px;
+}
+.rd-dialog label {
+  font-weight: 650;
+  display: grid;
+  gap: 5px;
+}
+.rd-dialog :is(button.rd-main, button[aria-pressed='true']) {
+  background: var(--deep);
+  color: #fffbf0;
+  border-color: var(--deep);
+}
+.rd-dialog button.rd-main {
+  font-size: 17px;
+  min-height: 50px;
+}
+.rd-dialog button.rd-main span {
+  color: #ffdc99;
+}
+.rd-dialog header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #172e40;
+  color: #fff2d1;
+}
+.rd-dialog header h2 {
+  flex: 1;
+  color: inherit;
+}
+.rd-dialog header button {
+  color: #fff5da;
+  background: #223f55;
+  border-color: #718896;
+}
+.rd-dialog header :is([data-road-close], [data-loot-close]) {
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 50%;
+  font-size: 25px;
+  padding: 0;
+}
+.rd-dialog :is(.rd-body, [data-road-content], form, .rd-box, .rd-deck, .rd-secret, .rd-clue) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.rd-dialog .rd-body {
+  padding: 16px 18px 21px;
+}
+.rd-dialog :is(.rd-box, .rd-secret, .rd-clue) {
+  border-radius: 12px;
+  border: 1px solid #d4c4a7;
+  background: #fffaf1;
+  padding: 14px;
+}
+.rd-dialog .rd-clue {
+  background: linear-gradient(110deg, #4a2826, #82442c);
+  border-color: #642d24;
+  color: #fff8e9;
+  gap: 7px;
+}
+.rd-dialog .rd-clue :is(small, b) {
+  color: #ffdfa7;
+}
+.rd-dialog .rd-clue h3 {
+  color: #fffaf0;
+}
+.rd-dialog .rd-clue p {
+  padding: 9px 0;
+  border-top: 1px solid #cfaa88;
+}
+.rd-dialog .rd-secret {
+  background: #f0e4cb;
+  border-color: #bea276;
+}
+.rd-dialog .rd-secret h4 {
+  color: #714113;
+}
+.rd-dialog .rd-deck {
+  gap: 13px;
+}
+.rd-dialog .rd-context {
+  color: #425368;
+  font: 600 15px/1.3 var(--sans);
+  display: flex;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.rd-dialog .rd-context span:empty {
+  display: none;
+}
+.rd-dialog .rd-context strong {
+  color: #173e47;
+}
+.rd-dialog small {
+  font: 550 14px/1.35 var(--sans);
+  color: #445360;
+}
+.rd-dialog :is(.rd-line, .rd-person) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.rd-dialog .rd-person {
+  border-top: 1px solid #dbcbb1;
+  padding-top: 10px;
+}
+.rd-dialog :is(.rd-line, .rd-person) > button {
+  flex: none;
+}
+.rd-dialog .rd-line select {
+  flex: 1;
+}
+.rd-dialog .rd-pair {
+  display: grid;
+  grid-template-columns: 1fr minmax(104px, 36%);
+  gap: 10px;
+}
+.rd-dialog :is(.rd-choices, .rd-row) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.rd-dialog .rd-choices button {
+  flex: auto;
+}
+.rd-dialog .rd-row button {
+  flex: 1 0 84px;
+}
+.rd-dialog output {
+  display: block;
+  background: #e4efe4;
+  color: #164839;
+  font: 700 17px/1.4 var(--sans);
+  border-radius: 7px;
+  padding: 7px 10px;
+}
+.rd-dialog .rd-person output {
+  font-size: 16px;
+  margin-top: 5px;
+}
+.rd-dialog details.rd-box {
+  display: block;
+  padding: 7px 10px;
+}
+.rd-dialog details summary {
+  border: none;
+  background: transparent;
+  padding: 12px 4px;
+}
+.rd-dialog details > :not(summary) {
+  margin: 8px 0;
+}
+.rd-dialog details .rd-clue {
+  margin: 8px 0;
+}
+.rd-dialog :is([data-road-status], [data-road-conflict]):empty {
+  display: none;
+}
+.rd-dialog :is([data-road-status], [data-road-conflict], [data-road-time]) {
+  border-radius: 8px;
+  background: #e1ecdf;
+  color: #204d3e;
+  padding: 10px 12px;
+  font-weight: 650;
+  white-space: pre-line;
+}
+.rd-dialog [data-road-conflict] {
+  background: #fce3c0;
+  color: #65310d;
+}
+.rd-dialog [data-road-conflict] button {
+  margin: 8px 6px 0 0;
+}
+@media (max-width: 510px) {
+  .rd-dialog .rd-body {
+    padding: 10px 11px 14px;
+  }
+  .rd-dialog :is(.rd-clue, .rd-secret, .rd-box) {
+    padding: 11px;
+    gap: 10px;
+  }
+  .rd-dialog header {
+    padding: 7px 9px;
+    gap: 5px;
+  }
+  .rd-dialog header h2 {
+    font-size: 20px;
+  }
+  .rd-dialog h3 {
+    font-size: 21px;
+  }
+  .rd-dialog .rd-pair {
+    grid-template-columns: 1fr;
+  }
+  .rd-dialog .rd-person {
+    flex-wrap: wrap;
+  }
+  .rd-dialog .rd-person button {
+    flex: auto;
+  }
+  .rd-dialog .rd-row button {
+    flex: 1 0 108px;
+  }
+  .rd-dialog .rd-line:has(select) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-height: 430px) {
+  .rd-dialog header {
+    padding: 4px 10px;
+  }
+  .rd-dialog header h2 {
+    font-size: 20px;
+  }
+  dialog.rd-dialog {
+    max-height: 98dvh;
+  }
+}

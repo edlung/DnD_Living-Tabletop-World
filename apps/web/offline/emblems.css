@@ -1,0 +1,127 @@
+/* Keep pictograms secondary to the text. Masks inherit the active ink
+   including selected, disabled and high contrast states. */
+.act-menu [data-area-open] b {
+  font-weight: inherit;
+}
+.act-menu .tac-list [data-tactic]::before,
+.act-menu [data-grip]::before,
+.charm-card > b::before,
+.pulse-event > strong::before {
+  width: 1.24em;
+  height: 1.24em;
+  vertical-align: -0.26em;
+}
+.pulse-event[data-pulse-result='damage'] > strong::before {
+  background-color: #953a1c;
+}
+.pulse-event[data-pulse-result='heal'] > strong::before {
+  background-color: #186344;
+}
+@media (max-width: 380px) {
+  .act-menu .tac-list [data-tactic]::before,
+  .act-menu [data-grip]::before,
+  .life-view button::before {
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.16em;
+    margin-inline-end: 0.22em;
+  }
+}
+@media (forced-colors: active) {
+  .pulse-event > strong::before {
+    forced-color-adjust: none;
+    background-color: CanvasText !important;
+  }
+}
+
+/* Give narrow tabs a separate line for the symbol. Long action names
+   wrap inside their own column even when a button also has an icon. */
+.act-menu .act-row {
+  grid-template-columns: minmax(0, 1fr) minmax(118px, 30%);
+}
+.act-menu .act-row button {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.life-types label::before {
+  margin-inline-end: 0;
+}
+@media (max-width: 500px) {
+  .life-view nav [data-life-tab] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+  }
+  .life-view nav [data-life-tab]::before {
+    margin: 0;
+    align-self: center;
+  }
+  .life-view .life-types label {
+    gap: 4px;
+    padding: 4px;
+  }
+}
+@media (max-width: 370px) {
+  .act-menu .act-row {
+    grid-template-columns: minmax(0, 1fr) 108px;
+  }
+  .act-menu .act-row button {
+    padding: 6px 3px;
+  }
+  .life-view .life-types label {
+    gap: 3px;
+    padding: 3px;
+  }
+  .life-view .life-types label::before {
+    width: 1em;
+    height: 1em;
+  }
+}
+
+/* The battle controls occupy half the window on a landscape phone. */
+#panel .fighting .queue-actions {
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.94fr) minmax(0, 1.12fr);
+  align-items: stretch;
+  column-gap: 4px;
+}
+#panel .fighting .queue-actions button {
+  display: block;
+  white-space: normal;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#panel .fighting .queue-actions button::before {
+  display: block;
+  margin: 0 auto 2px;
+}
+@media (max-width: 789px), (max-height: 559px) {
+  #panel .fighting .combat-title {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 5px;
+  }
+  #panel .fighting .combat-title [data-strike-open] {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    padding: 6px;
+    font-size: 14px;
+    max-width: 125px;
+    overflow-wrap: normal;
+  }
+  #panel .fighting .combat-title span {
+    grid-column: 1;
+  }
+  #panel .fighting .combat-tools {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 639px) {
+  #panel .fighting .queue-actions button {
+    padding-inline: 1px;
+    letter-spacing: -0.023em;
+  }
+}

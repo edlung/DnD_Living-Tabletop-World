@@ -32,10 +32,14 @@ async function reading(dm, chromium) {
   await action(dm, 'chapter-0');
   await expect(dm.locator('h1')).toHaveText('Три одинаковых звона');
   await dm.reload();
-  await expect(dm.locator('h1')).toHaveText('Ваш стол на празднике');
+  await expect(dm.locator('h1')).toHaveText('Три одинаковых звона');
   await contents(dm);
-  await expect(dm.locator('[data-shortcut="0"]').first()).toContainText('К закладке');
-  await dm.locator('[data-shortcut="1"]').click();
+  await expect(dm.locator('[data-shortcut="1"]')).toContainText('Продолжить');
+  const bookmark = dm.locator('[data-shortcut="0"]').first();
+  await expect(bookmark).toContainText('К закладке');
+  await bookmark.click();
+  await expect(dm.locator('h1')).toHaveText('Ваш стол на празднике');
+  await action(dm, 'next');
   await action(dm, 'atlas');
   await expect(dm.locator('[data-action="cast-map"]')).toBeVisible();
   await action(dm, 'locations');

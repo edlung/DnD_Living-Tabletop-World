@@ -1,0 +1,110 @@
+{
+  "profiles": "loopback, book and TV in Chromium, 3 touch phones in WebKit",
+  "delayedOldGoalRejected": true,
+  "firstResults": "0/3",
+  "filters": ["done", "finn", "ФИТИЛЬ"],
+  "writeFailureKeptText": true,
+  "manualConflictResolution": true,
+  "data": {
+    "seq": 8,
+    "tasks": [
+      {
+        "id": 1,
+        "rev": 5,
+        "by": "dm",
+        "at": 1797612337540,
+        "title": "Огни гавани",
+        "owner": "finn",
+        "steps": [
+          {
+            "text": "Масло",
+            "done": true,
+            "by": "asya",
+            "rev": 3
+          },
+          {
+            "text": "Принести фитиль",
+            "done": true,
+            "by": "finn",
+            "rev": 4
+          },
+          {
+            "text": "Мачта",
+            "done": true,
+            "by": "tess",
+            "rev": 5
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "id": 6,
+        "rev": 8,
+        "by": "finn",
+        "at": 1797612342232,
+        "kind": "Событие",
+        "text": "Привезли свечи. Фонарь горит и в тумане",
+        "task": 1
+      }
+    ],
+    "history": [
+      {
+        "rev": 8,
+        "by": "finn",
+        "at": 1797612342232,
+        "op": "revise",
+        "label": "Событие"
+      },
+      {
+        "rev": 7,
+        "by": "dm",
+        "at": 1797612341773,
+        "op": "revise",
+        "label": "Событие"
+      },
+      {
+        "rev": 6,
+        "by": "finn",
+        "at": 1797612341214,
+        "op": "write",
+        "label": "Событие"
+      },
+      {
+        "rev": 5,
+        "by": "tess",
+        "at": 1797612338929,
+        "op": "finish",
+        "label": "Огни гавани · Мачта"
+      },
+      {
+        "rev": 4,
+        "by": "finn",
+        "at": 1797612338923,
+        "op": "tick",
+        "label": "Огни гавани · Принести фитиль"
+      },
+      {
+        "rev": 3,
+        "by": "asya",
+        "at": 1797612338918,
+        "op": "tick",
+        "label": "Огни гавани · Масло"
+      },
+      {
+        "rev": 2,
+        "by": "dm",
+        "at": 1797612337540,
+        "op": "edit",
+        "label": "Огни гавани"
+      },
+      {
+        "rev": 1,
+        "by": "dm",
+        "at": 1797612336623,
+        "op": "start",
+        "label": "Огни гавани"
+      }
+    ]
+  }
+}

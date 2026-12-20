@@ -1,0 +1,18 @@
+{
+  "limits": {
+    "people": 32,
+    "visitsAndPromises": 160,
+    "history": 12,
+    "visitsAt500CyrillicLetters": 95
+  },
+  "canFinishAtLimit": true,
+  "removalFreedSpace": true,
+  "preselectionData": false,
+  "rejectedInvalidOrders": 5,
+  "tvStock": false,
+  "validSubmissions": 3,
+  "uniqueOrders": 2,
+  "accepted": 1,
+  "stale": 1,
+  "converged": true
+}

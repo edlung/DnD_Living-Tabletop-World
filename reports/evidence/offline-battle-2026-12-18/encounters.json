@@ -1,0 +1,262 @@
+[
+  {
+    "engine": "chromium",
+    "edition": "old",
+    "reminderAndReorder": {
+      "participant": "tess",
+      "returned": "asya",
+      "draft": "",
+      "highlight": "4 · Ася Вереск · ходит",
+      "keyboardField": "INPUT",
+      "noLeak": true
+    },
+    "encounters": [
+      {
+        "id": "dock-keepers",
+        "title": "Смотрители причала",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      },
+      {
+        "id": "workshop-repairer",
+        "title": "Ремонтник старой схемы",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      },
+      {
+        "id": "last-guardian",
+        "title": "Страж повторения",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "edition": "new",
+    "reminderAndReorder": {
+      "participant": "tess",
+      "returned": "tess",
+      "draft": "Скрытый свет",
+      "highlight": "№3 · Ася Вереск · ходит",
+      "keyboardField": "BUTTON",
+      "noLeak": true
+    },
+    "encounters": [
+      {
+        "id": "dock-keepers",
+        "title": "Смотрители причала",
+        "stats": {
+          "axes": 18,
+          "numbers": 5,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 5,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      },
+      {
+        "id": "workshop-repairer",
+        "title": "Ремонтник старой схемы",
+        "stats": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      },
+      {
+        "id": "last-guardian",
+        "title": "Страж повторения",
+        "stats": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "old",
+    "reminderAndReorder": {
+      "participant": "tess",
+      "returned": "asya",
+      "draft": "",
+      "highlight": "4 · Ася Вереск · ходит",
+      "keyboardField": "INPUT",
+      "noLeak": true
+    },
+    "encounters": [
+      {
+        "id": "dock-keepers",
+        "title": "Смотрители причала",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      },
+      {
+        "id": "workshop-repairer",
+        "title": "Ремонтник старой схемы",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      },
+      {
+        "id": "last-guardian",
+        "title": "Страж повторения",
+        "stats": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "Б4 → Г4 · Ход не изменится"
+        },
+        "stats2": {
+          "axes": 0,
+          "numbers": 0,
+          "destination": "И3 → К8 · Ход не изменится"
+        },
+        "activeTransfer": 0,
+        "offTurnTransfer": 0,
+        "active": "2"
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "new",
+    "reminderAndReorder": {
+      "participant": "tess",
+      "returned": "tess",
+      "draft": "Скрытый свет",
+      "highlight": "№3 · Ася Вереск · ходит",
+      "keyboardField": "BUTTON",
+      "noLeak": true
+    },
+    "encounters": [
+      {
+        "id": "dock-keepers",
+        "title": "Смотрители причала",
+        "stats": {
+          "axes": 18,
+          "numbers": 5,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 5,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      },
+      {
+        "id": "workshop-repairer",
+        "title": "Ремонтник старой схемы",
+        "stats": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      },
+      {
+        "id": "last-guardian",
+        "title": "Страж повторения",
+        "stats": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№2 · Б4 → Г4"
+        },
+        "stats2": {
+          "axes": 18,
+          "numbers": 4,
+          "destination": "№4 · И3 → К8"
+        },
+        "activeTransfer": 1,
+        "offTurnTransfer": 1,
+        "active": "2"
+      }
+    ]
+  }
+]

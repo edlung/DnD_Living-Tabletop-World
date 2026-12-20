@@ -1,0 +1,438 @@
+{
+  "engines": "Chromium book, WebKit touch sheets",
+  "customFieldLengths": { "decision": 4000, "place": 120, "consequence": 1200 },
+  "stats": [
+    {
+      "view": "book / scene picker",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / scene picker",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / list",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / proposal",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / impact",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 3,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / conflict",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    }
+  ]
+}

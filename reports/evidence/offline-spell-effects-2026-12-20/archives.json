@@ -1,0 +1,22 @@
+{
+  "masterOnlyFiles": 181,
+  "sharedFiles": 206,
+  "archives": {
+    "lighthouse-offline.zip": {
+      "files": 389,
+      "bytes": 18395054,
+      "sha256": "41151a55a8864c94018a08b9b1e6caaf07cc561f0a2355b867cf179bbcc65b85",
+      "verifiedEntries": 388,
+      "matchesTestedCandidate": true,
+      "matchesBuild": true
+    },
+    "lighthouse-player.zip": {
+      "files": 208,
+      "bytes": 1914229,
+      "sha256": "cf23084e63c1ba50b54a268b3e591100cf7b05a24996d69caec4adca9d8e7219",
+      "verifiedEntries": 207,
+      "matchesTestedCandidate": true,
+      "matchesBuild": true
+    }
+  }
+}

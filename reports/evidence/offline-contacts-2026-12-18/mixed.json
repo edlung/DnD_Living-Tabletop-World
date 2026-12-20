@@ -1,0 +1,53 @@
+{
+  "book": "Chromium 1280×800",
+  "screen": "Chromium 1280×720",
+  "touch": "WebKit 390×844, 320×568, 375×812",
+  "transport": "loopback",
+  "exchanges": [
+    { "role": "book", "received": 48, "contactSnapshots": 0 },
+    { "role": "asya", "received": 39, "contactSnapshots": 11 },
+    { "role": "finn", "received": 37, "contactSnapshots": 11 },
+    { "role": "tess", "received": 34, "contactSnapshots": 11 },
+    { "role": "tv", "received": 37, "contactSnapshots": 0 }
+  ],
+  "privateMarkerLeaks": 0,
+  "checkpts": [
+    { "stage": "master shared first meeting", "seq": 1, "people": 1, "open": 0, "visits": 0 },
+    {
+      "stage": "Asya added a promise and Finn a visit together",
+      "seq": 3,
+      "people": 1,
+      "open": 1,
+      "visits": 1
+    },
+    { "stage": "Tess added reciprocal promise", "seq": 4, "people": 1, "open": 2, "visits": 1 },
+    { "stage": "stale editor loaded latest", "seq": 5, "people": 1, "open": 2, "visits": 1 },
+    {
+      "stage": "master changed attitude while Tess away",
+      "seq": 6,
+      "people": 1,
+      "open": 2,
+      "visits": 1,
+      "offline": "tess"
+    },
+    {
+      "stage": "Tess kept draft and sent after reconnect",
+      "seq": 7,
+      "people": 1,
+      "open": 2,
+      "visits": 2
+    },
+    {
+      "stage": "lost reply after mark, reconnected",
+      "seq": 8,
+      "people": 1,
+      "open": 1,
+      "visits": 2
+    },
+    { "stage": "master reopened", "seq": 9, "people": 1, "open": 2, "visits": 2 },
+    { "stage": "Asya completed", "seq": 10, "people": 1, "open": 1, "visits": 2 },
+    { "stage": "Tess cancelled promise", "seq": 11, "people": 1, "open": 0, "visits": 2 },
+    { "stage": "Tess restored", "seq": 12, "people": 1, "open": 1, "visits": 2 }
+  ],
+  "peerDifferences": 0
+}

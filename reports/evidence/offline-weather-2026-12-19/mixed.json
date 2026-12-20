@@ -1,0 +1,26 @@
+{
+  "contexts": "Chromium book and TV / mobile WebKit Asya, Finn, Tess",
+  "sameTime": "DM set storm, Asya sent reminder",
+  "lateJoin": "Tess saw storm",
+  "estimate": {
+    "from": "Day 1 18:00",
+    "baseMinutes": 180,
+    "actualMinutes": 360,
+    "arrival": "Day 2 00:00",
+    "tasksAndEvents": { "book": 3, "player": 2 },
+    "confirmed": true,
+    "clockUndone": true
+  },
+  "battle": {
+    "origins": ["2", "0", "1"],
+    "privateFrameHidden": true,
+    "reconnect": "Finn caught up to fog",
+    "optOut": "weather hidden, board visible",
+    "idle": "all range panels cleared"
+  },
+  "responses": { "TV": 24, "Asya": 24, "Finn": 19, "Tess": 20 },
+  "bookRequests": 29,
+  "privateEventInGuestResponses": 0,
+  "draftInRequestsOrResponses": 0,
+  "notesOrHistoryOnTV": 0
+}

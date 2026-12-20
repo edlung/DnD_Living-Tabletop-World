@@ -1,0 +1,16 @@
+{
+  "maxCards": 48,
+  "maxIngredients": 6,
+  "bookInventoryBytes": 92074,
+  "checks": ["full", "craftShort", "full", "craftShort", "craftShort", "full", "full"],
+  "abilityRejected": true,
+  "freedSlots": true,
+  "stalePlansRefused": true,
+  "removalKeptBags": true,
+  "actions": 600,
+  "duplicateOrStaleRequests": 1200,
+  "initialStock": [999, 999, 999],
+  "stock": [759, 759, 879],
+  "upgradedPerHero": 40,
+  "log": 30
+}

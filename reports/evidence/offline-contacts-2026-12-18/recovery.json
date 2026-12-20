@@ -1,0 +1,38 @@
+[
+  {
+    "role": "book",
+    "old": 12,
+    "oldRoundtrip": true,
+    "automaticDisclosure": 0,
+    "entries": [
+      { "slot": 1, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 2, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 3, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 4, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 5, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 6, "version": 13, "contacts": 1, "promises": 1 }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraVisits": 1
+  },
+  {
+    "role": "sheet",
+    "old": 12,
+    "oldRoundtrip": true,
+    "automaticDisclosure": 0,
+    "entries": [
+      { "slot": 1, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 2, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 3, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 4, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 5, "version": 13, "contacts": 1, "promises": 1 },
+      { "slot": 6, "version": 13, "contacts": 1, "promises": 1 }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraVisits": 1
+  }
+]

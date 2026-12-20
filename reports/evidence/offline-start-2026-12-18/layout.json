@@ -1,0 +1,138 @@
+{
+  "chromium": {
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 740],
+      [375, 667],
+      [390, 844],
+      [412, 915],
+      [430, 932],
+      [480, 320],
+      [568, 320],
+      [640, 360],
+      [667, 375],
+      [740, 360],
+      [844, 390],
+      [915, 412],
+      [932, 430],
+      [1024, 768],
+      [1280, 720],
+      [1440, 900]
+    ],
+    "old": {
+      "prechecked": 1,
+      "entry": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 40,
+        "maxOverflow": 0,
+        "below44": [
+          [1024, 768],
+          [1280, 720],
+          [1440, 900]
+        ]
+      },
+      "picker": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 68,
+        "maxOverflow": 0,
+        "below44": []
+      }
+    },
+    "new": {
+      "prechecked": 0,
+      "entry": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "picker": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "numbers": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 49,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "book": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      }
+    }
+  },
+  "webkit": {
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 740],
+      [375, 667],
+      [390, 844],
+      [412, 915],
+      [430, 932],
+      [480, 320],
+      [568, 320],
+      [640, 360],
+      [667, 375],
+      [740, 360],
+      [844, 390],
+      [915, 412],
+      [932, 430],
+      [1024, 768],
+      [1280, 720],
+      [1440, 900]
+    ],
+    "old": {
+      "prechecked": 1,
+      "entry": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 40,
+        "maxOverflow": 0,
+        "below44": [
+          [1024, 768],
+          [1280, 720],
+          [1440, 900]
+        ]
+      },
+      "picker": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 68,
+        "maxOverflow": 0,
+        "below44": []
+      }
+    },
+    "new": {
+      "prechecked": 0,
+      "entry": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "picker": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "numbers": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 49,
+        "maxOverflow": 0,
+        "below44": []
+      },
+      "book": {
+        "fullyVisibleWithCentreHit": 18,
+        "minHeight": 44,
+        "maxOverflow": 0,
+        "below44": []
+      }
+    }
+  }
+}

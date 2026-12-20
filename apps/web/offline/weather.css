@@ -1,0 +1,449 @@
+weather-link {
+  display: block;
+  min-width: 0;
+}
+#panel weather-link button.wx-link,
+.player-desk .hero-card weather-link button.wx-link {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 28px minmax(0, 1fr) 10px;
+  gap: 10px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #729894;
+  background: linear-gradient(120deg, #194344, #24595b);
+  border-radius: 9px;
+  color: #fff9e9;
+  font: 600 16px/1.25 var(--sans);
+  text-align: left;
+  text-transform: none;
+  padding: 8px 13px;
+  cursor: pointer;
+  margin: 7px 0;
+  white-space: normal;
+  letter-spacing: normal;
+}
+#panel .wx-link:is([data-sky='fog'], [data-sky='snow']),
+.player-desk .hero-card weather-link button.wx-link:is([data-sky='fog'], [data-sky='snow']) {
+  background: linear-gradient(120deg, #2c3d53, #3d5c71);
+}
+#panel .wx-link:is([data-sky='storm'], [data-sky='rain']),
+.player-desk .hero-card weather-link button.wx-link:is([data-sky='storm'], [data-sky='rain']) {
+  background: linear-gradient(120deg, #243655, #313f6d);
+}
+#panel weather-link button.wx-link strong,
+.player-desk .hero-card button.wx-link strong {
+  display: block;
+  font: inherit;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+#panel weather-link button.wx-link small,
+.player-desk .hero-card button.wx-link small {
+  display: block;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #ffdfa4;
+  font: 500 14px/1.35 var(--sans);
+  margin-top: 2px;
+}
+#panel weather-link .wx-link svg,
+.player-desk .hero-card .wx-link svg {
+  width: 26px;
+  height: 26px;
+  color: #ffe0a4;
+}
+#panel weather-link .wx-link b,
+.player-desk .hero-card .wx-link b {
+  font: 600 23px var(--sans);
+  color: inherit;
+}
+#panel .wx-link:is(:hover, :focus-visible),
+.player-desk .hero-card button.wx-link:is(:hover, :focus-visible) {
+  outline: 2px solid #a46023;
+  outline-offset: 1px;
+}
+#panel .fighting .cast-stage weather-link {
+  order: -1;
+}
+#panel .fighting weather-link button.wx-link {
+  margin: 5px 0;
+  padding: 6px 9px;
+  font-size: 14px;
+}
+.move-panel [data-wx-distance] {
+  padding: 7px 10px;
+  background: #fff0c7;
+  color: #663611;
+  border-radius: 6px;
+  font: 600 15px/1.3 var(--sans);
+}
+dialog.wx {
+  width: min(660px, calc(100% - 22px));
+  max-width: none;
+  max-height: min(94dvh, 950px);
+  overflow: auto;
+  color: #1b3446;
+  background: #f7efdd;
+  font: 16px/1.4 var(--sans);
+  font-variant-numeric: tabular-nums;
+  border: 1px solid #e2c894;
+  border-radius: 13px;
+  overscroll-behavior: contain;
+}
+.wx * {
+  box-sizing: border-box;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.wx header,
+.wx-line,
+.wx-tools,
+.wx-hero {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+}
+.wx header {
+  position: sticky;
+  top: 0;
+  background: #172d40;
+  color: #fff1d4;
+  padding: 8px 16px;
+  z-index: 1;
+}
+.wx :is(h2, h3, h4, p) {
+  margin: 0;
+  color: inherit;
+  line-height: 1.35;
+}
+.wx h2 {
+  font-size: 24px;
+}
+.wx h3 {
+  font-size: 21px;
+}
+.wx :is(button, select, input) {
+  min-height: 45px;
+  max-width: 100%;
+  border: 1px solid #997b54;
+  border-radius: 7px;
+  background: #fffcf4;
+  color: #183146;
+  font: 600 15px/1.3 var(--sans);
+  padding: 9px 12px;
+  cursor: pointer;
+  white-space: normal;
+}
+.wx button:hover:enabled {
+  border-color: #25595d;
+  box-shadow: inset 0 0 0 1px #25595d;
+}
+.wx button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.wx :is(button, input, select, summary):focus-visible {
+  outline: 3px solid #c27725;
+  outline-offset: 2px;
+}
+.wx button[data-wx-close] {
+  border-radius: 50%;
+  color: #ffe7bd;
+  background: transparent;
+  font-size: 29px;
+  line-height: 1;
+  width: 45px;
+  flex: none;
+  padding: 0;
+}
+.wx-body {
+  padding: 15px 19px;
+  container-type: inline-size;
+}
+.wx :is([data-wx-main], form) {
+  display: grid;
+  gap: 12px;
+}
+.wx :is(small, .wx-hint) {
+  display: block;
+  font: 500 14px/1.45 var(--sans);
+  color: #415668;
+}
+.wx .wx-hero {
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 17px 20px;
+  background: linear-gradient(118deg, #143b45, #306569);
+  color: #fff9ec;
+  border-radius: 11px;
+}
+.wx .wx-hero:is([data-sky='storm'], [data-sky='rain']) {
+  background: linear-gradient(120deg, #202f50, #394b7b);
+}
+.wx .wx-hero:is([data-sky='fog'], [data-sky='snow']) {
+  background: linear-gradient(120deg, #2d405a, #416075);
+}
+.wx .wx-hero svg {
+  flex: none;
+  width: 50px;
+  height: 50px;
+  color: #ffe09c;
+}
+.wx .wx-hero strong {
+  display: block;
+  font: 700 27px/1.3 var(--sans);
+}
+.wx .wx-hero small {
+  color: #ffdfaa;
+}
+.wx .wx-now {
+  font-weight: 650;
+  color: #185453;
+}
+.wx .wx-line {
+  flex-wrap: wrap;
+}
+.wx .wx-line small {
+  flex: 1 1 180px;
+}
+.wx .wx-tools {
+  flex-wrap: wrap;
+}
+.wx .wx-tools > * {
+  flex: 1 1 auto;
+}
+.wx button.wx-primary,
+.wx button[aria-pressed='true'] {
+  background: #183d4b;
+  color: #fff9eb;
+  border-color: #183d4b;
+}
+.wx .wx-facts,
+.wx .wx-pairs,
+.wx .wx-presets {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.wx .wx-presets {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.wx-presets button {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  padding: 7px;
+}
+.wx-presets svg {
+  width: 23px;
+  height: 23px;
+  flex: none;
+}
+.wx .wx-facts {
+  margin: 8px 0;
+}
+.wx-facts > div,
+.wx-calc,
+.wx-history article {
+  padding: 11px;
+  background: #fffaf0;
+  border-radius: 8px;
+  border: 1px solid #c6b58c;
+}
+.wx-calc {
+  display: grid;
+  gap: 9px;
+  padding: 14px;
+}
+.wx label {
+  display: block;
+  font: 600 15px/1.35 var(--sans);
+}
+.wx :is(input, select) {
+  margin-top: 4px;
+  display: block;
+  width: 100%;
+  font: 16px var(--sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wx select {
+  height: 46px;
+  padding: 6px 8px;
+}
+.wx input {
+  cursor: text;
+}
+.wx .wx-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  cursor: pointer;
+}
+.wx input[type='checkbox'] {
+  width: 23px;
+  height: 23px;
+  min-height: 23px;
+  flex: none;
+  accent-color: #185453;
+  margin: 0;
+  cursor: pointer;
+}
+.wx :is(.wx-notice, [data-wx-status]:not(:empty)) {
+  color: #703709;
+  background: #ffe7b7;
+  padding: 10px 12px;
+  border-radius: 7px;
+  font: 600 15px/1.4 var(--sans);
+}
+.wx [data-wx-status]:not(:empty) {
+  margin-bottom: 10px;
+}
+.wx [data-wx-conflict]:empty {
+  display: none;
+}
+.wx .wx-notice p {
+  margin: 5px 0;
+}
+.wx .wx-notice {
+  margin-top: 6px;
+}
+.wx :is(.wx-note, [data-wx-preview]) {
+  color: #18464a;
+  background: #e3f0e7;
+  padding: 12px;
+  border-left: 4px solid #356c62;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.wx-range {
+  padding: 11px;
+  background: #fffbf0;
+  border: 1px solid #c4ae87;
+  border-radius: 9px;
+}
+.wx-target {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #d4c5a3;
+  font-size: 15px;
+}
+.wx-target strong {
+  flex: 0 0 36%;
+  text-align: right;
+  color: #135448;
+}
+.wx-target[data-far='true'] strong {
+  color: #91341b;
+}
+.wx-range small {
+  margin-top: 8px;
+}
+.wx-history summary {
+  padding: 12px 0;
+  min-height: 46px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.wx-history article {
+  margin: 8px 0;
+  display: grid;
+  gap: 6px;
+}
+@container (max-width:510px) {
+  .wx .wx-presets {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .wx-presets button {
+    flex-direction: column;
+    font-size: 14px;
+  }
+  .wx label {
+    font-size: 14px;
+  }
+  .wx .wx-hero {
+    gap: 10px;
+    padding: 12px;
+  }
+  .wx .wx-hero svg {
+    width: 35px;
+    height: 35px;
+  }
+  .wx .wx-hero strong {
+    font-size: 22px;
+  }
+  .wx .wx-line > * {
+    width: 100%;
+  }
+}
+@container (max-width:318px) {
+  .wx .wx-pairs {
+    grid-template-columns: 1fr;
+  }
+  .wx .wx-facts > div {
+    padding: 8px;
+    font-size: 15px;
+  }
+  .wx .wx-tools button {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 470px) {
+  .wx-body {
+    padding: 11px;
+  }
+  .wx header {
+    padding: 6px 12px;
+  }
+  .wx h2 {
+    font-size: 21px;
+  }
+}
+.tv-desk {
+  --wx-height: clamp(62px, 8dvh, 110px);
+  --wx-controls: 0px;
+}
+.tv-desk:has(.battle-view) {
+  --wx-height: max(58px, 5dvh);
+}
+#frame:has(+ #wx-screen:not([hidden])) {
+  height: calc(100% - var(--wx-height) - var(--wx-controls));
+}
+#wx-screen:not([hidden]) {
+  color: #ffdea0;
+  font: 650 clamp(16px, 1.65vw, 42px)/1.15 var(--sans);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-wrap: balance;
+  min-height: var(--wx-height);
+  padding: 0 3vw;
+}
+#frame:has(.battle-view) + #wx-screen:not([hidden]) {
+  padding: 0 175px;
+  font-size: clamp(16px, min(1.55vw, max(24px, 2.25dvh)), 42px);
+}
+@media (max-width: 920px) {
+  .tv-desk:has(.battle-view) {
+    --wx-controls: 60px;
+    --wx-height: 60px;
+  }
+  #frame:has(.battle-view) + #wx-screen:not([hidden]) {
+    padding: 0 8px;
+  }
+}
+@media (max-width: 479px) {
+  .tv-desk:has(.battle-view) {
+    --wx-height: 80px;
+  }
+}

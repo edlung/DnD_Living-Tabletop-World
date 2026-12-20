@@ -1,0 +1,42 @@
+[
+  {
+    "book": true,
+    "version": 23,
+    "chosen": "asya",
+    "blockedWhileTracked": true,
+    "stock": [4, 6, 3],
+    "activities": 7,
+    "repairCost": 2,
+    "final": {
+      "id": 7,
+      "name": "Штормовой фонарь",
+      "base": "",
+      "on": true,
+      "slot": "hand",
+      "hp": 5,
+      "max": 5,
+      "material": "Медь"
+    },
+    "itemsLeftInBag": 1
+  },
+  {
+    "book": false,
+    "version": 23,
+    "chosen": "asya",
+    "blockedWhileTracked": true,
+    "stock": [4, 6, 3],
+    "activities": 7,
+    "repairCost": 2,
+    "final": {
+      "id": 7,
+      "name": "Штормовой фонарь",
+      "base": "",
+      "on": true,
+      "slot": "hand",
+      "hp": 5,
+      "max": 5,
+      "material": "Медь"
+    },
+    "itemsLeftInBag": 1
+  }
+]

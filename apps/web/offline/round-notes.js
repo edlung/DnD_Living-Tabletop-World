@@ -6,6 +6,16 @@
   const { record, fields } = window.TableBackup;
   const { fights } = window.Lighthouse;
   const key = window.TableSlots.scope('ltw:offline:durations:1');
+  const drafts = window.TableDrafts.create(
+    'round-notes',
+    (id, d) =>
+      Object.hasOwn(fights, id) &&
+      fights[id].actors.some((a) => a.id === d?.participant) &&
+      typeof d.effect === 'string' &&
+      d.effect.length <= 100 &&
+      typeof d.rounds === 'string' &&
+      d.rounds.length <= 12,
+  );
   function valid(data) {
     return (
       record(data) &&
@@ -86,6 +96,8 @@
     (current()[id] ?? []).filter(
       (r) => r.actor === person && r.first <= frame.round && remaining(r, frame.round) > 0,
     );
+  const expired = (id, frame) =>
+    (current()[id] ?? []).filter((r) => remaining(r, frame.round) === 0);
   function mount(host, id, frame, refresh) {
     const open = host.dataset.fight === id && host.querySelector('details')?.open;
     const rows = current()[id] ?? [];
@@ -97,8 +109,7 @@
      ${active(id, frame, focus.id)
        .map((r) => `<p>${esc(r.text)} · ${label(r, round)}</p>`)
        .join('')}
-     ${rows
-       .filter((r) => remaining(r, round) === 0)
+     ${expired(id, frame)
        .map((r) => `<p>Истекло · ${esc(actor(id, r).name)} · ${esc(r.text)}</p>`)
        .join('')}</div>
      <details ${open ? 'open' : ''}><summary>Сроки и напоминания · ${rows.length}</summary>
@@ -114,10 +125,36 @@
          <label>Участник<select name="participant">${actors.map((a) => `<option value="${esc(a.id)}" ${a === focus ? 'selected' : ''}>${esc(a.name)}</option>`).join('')}</select></label>
          <label>Условие или напоминание<input name="effect" maxlength="100" required placeholder="Например, поддержка союзника"></label>
          <label>Раундов<input name="rounds" type="number" min="1" max="99" value="1" required></label>
-         <button class="subtle">Добавить напоминание</button></form></details>`;
+         <button class="subtle">Добавить с раунда ${round}</button></form>
+         <button class="paper-action" data-discard-effect hidden>Сбросить черновик</button></details>`;
     const form = host.querySelector('form');
-    function save(next) {
+    const draft = drafts.get(id);
+    const discard = host.querySelector('[data-discard-effect]');
+    discard.hidden = !draft;
+    discard.onclick = () => {
+      drafts.delete(id);
+      mount(host, id, frame, refresh);
+      host.querySelector('[name=effect]').focus();
+    };
+    if (draft) {
+      for (const name of ['participant', 'effect', 'rounds'])
+        form.elements[name].value = draft[name];
+    }
+    form.oninput = form.onchange = () => {
+      const { effect, rounds, participant } = form.elements;
+      if (!effect.value && rounds.value === '1' && participant.value === focus.id)
+        drafts.delete(id);
+      else
+        drafts.set(id, {
+          participant: participant.value,
+          effect: effect.value,
+          rounds: rounds.value,
+        });
+      discard.hidden = !drafts.has(id);
+    };
+    function save(next, added = false) {
       if (!commit(id, next, 'Срок состояния')) return;
+      if (added) drafts.delete(id);
       mount(host, id, frame, refresh);
       refresh();
     }
@@ -126,15 +163,18 @@
       const { effect, rounds, participant } = form.elements;
       if (!effect.value.trim()) return effect.focus();
       if (rows.length >= 20) return tell('Снимите одно из 20 напоминаний.');
-      save([
-        ...rows,
-        {
-          actor: participant.value,
-          text: effect.value.trim(),
-          first: round,
-          rounds: rounds.valueAsNumber,
-        },
-      ]);
+      save(
+        [
+          ...rows,
+          {
+            actor: participant.value,
+            text: effect.value.trim(),
+            first: round,
+            rounds: rounds.valueAsNumber,
+          },
+        ],
+        true,
+      );
     };
     host
       .querySelectorAll('[data-end-effect]')
@@ -146,8 +186,15 @@
     extension,
     describeChanges,
     active,
+    expired,
+    remaining,
     mount,
+    pending: () =>
+      Array.from(drafts.keys(), (id) => ({
+        label: 'Напоминание · ' + fights[id].title,
+        edit: () => window.bookBackup.fight(id, true),
+      })),
     changed: (id) => !!current()[id],
-    reset: (id) => commit(id, []),
+    forget: (id) => drafts.delete(id),
   };
 })();

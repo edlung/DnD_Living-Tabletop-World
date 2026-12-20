@@ -1,0 +1,274 @@
+[
+  {
+    "engine": "chromium",
+    "edition": "old",
+    "cases": 24,
+    "active2": 24,
+    "completeMove": 0,
+    "clippedCases": 0,
+    "overlapCases": 0,
+    "privateTextCases": 0,
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844,
+        "labelPx": 13.3,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "labelPx": 23.2,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "labelPx": 19.1,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labelPx": 23.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labelPx": 25.5,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labelPx": 35.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 2560,
+        "height": 1080,
+        "labelPx": 40.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labelPx": 71.8,
+        "movePx": null,
+        "markers": 0
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "edition": "new",
+    "cases": 24,
+    "active2": 24,
+    "completeMove": 24,
+    "clippedCases": 0,
+    "overlapCases": 0,
+    "privateTextCases": 0,
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844,
+        "labelPx": 13.3,
+        "movePx": 12.6,
+        "markers": 3
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "labelPx": 23.2,
+        "movePx": 22,
+        "markers": 3
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "labelPx": 19.1,
+        "movePx": 18.2,
+        "markers": 3
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labelPx": 23.9,
+        "movePx": 22.7,
+        "markers": 3
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labelPx": 25.5,
+        "movePx": 24.3,
+        "markers": 3
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labelPx": 35.9,
+        "movePx": 34.1,
+        "markers": 3
+      },
+      {
+        "width": 2560,
+        "height": 1080,
+        "labelPx": 40.9,
+        "movePx": 38.8,
+        "markers": 3
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labelPx": 71.8,
+        "movePx": 68.2,
+        "markers": 3
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "old",
+    "cases": 24,
+    "active2": 24,
+    "completeMove": 0,
+    "clippedCases": 0,
+    "overlapCases": 0,
+    "privateTextCases": 0,
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844,
+        "labelPx": 13.3,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "labelPx": 23.2,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "labelPx": 19.1,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labelPx": 23.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labelPx": 25.5,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labelPx": 35.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 2560,
+        "height": 1080,
+        "labelPx": 40.9,
+        "movePx": null,
+        "markers": 0
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labelPx": 71.8,
+        "movePx": null,
+        "markers": 0
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "new",
+    "cases": 24,
+    "active2": 24,
+    "completeMove": 24,
+    "clippedCases": 0,
+    "overlapCases": 0,
+    "privateTextCases": 0,
+    "viewports": [
+      {
+        "width": 390,
+        "height": 844,
+        "labelPx": 13.3,
+        "movePx": 12.6,
+        "markers": 3
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "labelPx": 23.2,
+        "movePx": 22,
+        "markers": 3
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "labelPx": 19.1,
+        "movePx": 18.2,
+        "markers": 3
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labelPx": 23.9,
+        "movePx": 22.7,
+        "markers": 3
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labelPx": 25.5,
+        "movePx": 24.3,
+        "markers": 3
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labelPx": 35.9,
+        "movePx": 34.1,
+        "markers": 3
+      },
+      {
+        "width": 2560,
+        "height": 1080,
+        "labelPx": 40.9,
+        "movePx": 38.8,
+        "markers": 3
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labelPx": 71.8,
+        "movePx": 68.2,
+        "markers": 3
+      }
+    ]
+  }
+]

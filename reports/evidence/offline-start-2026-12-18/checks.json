@@ -1,0 +1,223 @@
+{
+  "chromium": {
+    "safety": {
+      "engine": "chromium",
+      "phones": [
+        {
+          "party": 1,
+          "hero": "finn",
+          "hp": 30
+        },
+        {
+          "party": 2,
+          "hero": "asya",
+          "hp": 22
+        },
+        {
+          "party": 3,
+          "hero": "tess",
+          "hp": 21
+        },
+        {
+          "party": 4,
+          "hero": "finn",
+          "hp": 27
+        },
+        {
+          "party": 5,
+          "hero": "asya",
+          "hp": 19
+        },
+        {
+          "party": 6,
+          "hero": "tess",
+          "hp": 18
+        }
+      ],
+      "bookIndependent": 6,
+      "protected": "После переключения пропадут изменения боя, которые остались только в памяти. Если ещё нет копии, нажмите «Отмена» и откройте «Сохранения». Всё равно сменить партию?",
+      "checkedStore": "Не удалось проверить записи. Оставили текущую партию. Проверьте доступ браузера к хранилищу."
+    },
+    "fallback": {
+      "engine": "chromium",
+      "prior": 3,
+      "requested": 2,
+      "current": 2,
+      "message": null,
+      "reopened": 2
+    },
+    "rejoin": {
+      "engine": "chromium",
+      "book": "Ночной дозор",
+      "reconnected": "№5 · С мастером",
+      "playerReload": "Финн Меднолист",
+      "hp": "30 / 31",
+      "lostOnNavigation": "№5 · Связь потеряна",
+      "back": "№5 · С мастером",
+      "choices": 5
+    },
+    "upgrade": {
+      "engine": "chromium",
+      "book": "Стол мастера · №1 · Суббота у друзей",
+      "scene": "Три одинаковых звона",
+      "note": "Письмо у смотрителя",
+      "hero": "Тэс Быстрый Стежок",
+      "health": "23 / 24"
+    },
+    "keyboard": {
+      "next": "Tab",
+      "presses": {
+        "engine": "chromium",
+        "name": 1,
+        "begin": 2,
+        "chooser": 3,
+        "change": 1,
+        "number": 2,
+        "hero": 2
+      }
+    }
+  },
+  "webkit": {
+    "safety": {
+      "engine": "webkit",
+      "phones": [
+        {
+          "party": 1,
+          "hero": "finn",
+          "hp": 30
+        },
+        {
+          "party": 2,
+          "hero": "asya",
+          "hp": 22
+        },
+        {
+          "party": 3,
+          "hero": "tess",
+          "hp": 21
+        },
+        {
+          "party": 4,
+          "hero": "finn",
+          "hp": 27
+        },
+        {
+          "party": 5,
+          "hero": "asya",
+          "hp": 19
+        },
+        {
+          "party": 6,
+          "hero": "tess",
+          "hp": 18
+        }
+      ],
+      "bookIndependent": 6,
+      "protected": "После переключения пропадут изменения боя, которые остались только в памяти. Если ещё нет копии, нажмите «Отмена» и откройте «Сохранения». Всё равно сменить партию?",
+      "checkedStore": "Не удалось проверить записи. Оставили текущую партию. Проверьте доступ браузера к хранилищу."
+    },
+    "fallback": {
+      "engine": "webkit",
+      "prior": 3,
+      "requested": 2,
+      "current": 3,
+      "message": "Окно не перезагрузилось. Здесь осталась партия №3. Для партии №2 откройте player.html из папки.",
+      "reopened": 2
+    },
+    "rejoin": {
+      "engine": "webkit",
+      "book": "Ночной дозор",
+      "reconnected": "№5 · С мастером",
+      "playerReload": "Финн Меднолист",
+      "hp": "30 / 31",
+      "lostOnNavigation": "№5 · Связь потеряна",
+      "back": "№5 · С мастером",
+      "choices": 5
+    },
+    "upgrade": {
+      "engine": "webkit",
+      "book": "Стол мастера · №1 · Суббота у друзей",
+      "scene": "Три одинаковых звона",
+      "note": "Письмо у смотрителя",
+      "hero": "Тэс Быстрый Стежок",
+      "health": "23 / 24"
+    },
+    "keyboard": {
+      "next": "Alt+Tab",
+      "presses": {
+        "engine": "webkit",
+        "name": 1,
+        "begin": 2,
+        "chooser": 3,
+        "change": 1,
+        "number": 2,
+        "hero": 2
+      }
+    }
+  },
+  "axe": {
+    "master390": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 17,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "hero390": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 14,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "player390": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 13,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "master1280": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 17,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "hero1280": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 14,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "player1280": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 13,
+      "violations": [],
+      "review": ["color-contrast"]
+    },
+    "welcome": {
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "passed": 15,
+      "violations": [],
+      "review": ["color-contrast"]
+    }
+  }
+}

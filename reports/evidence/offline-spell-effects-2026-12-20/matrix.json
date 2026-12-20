@@ -1,0 +1,137 @@
+{
+  "base": {
+    "ac": 11,
+    "hit": 5,
+    "damage": 3,
+    "save": 1,
+    "speed": 30
+  },
+  "rows": [
+    {
+      "kind": "ward",
+      "label": "Защита +2",
+      "totals": {
+        "ac": 13,
+        "hit": 5,
+        "damage": 3,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "frail",
+      "label": "Защита −2",
+      "totals": {
+        "ac": 9,
+        "hit": 5,
+        "damage": 3,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "aim",
+      "label": "Атаки оружием +2",
+      "totals": {
+        "ac": 11,
+        "hit": 7,
+        "damage": 3,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "haze",
+      "label": "Атаки оружием −2",
+      "totals": {
+        "ac": 11,
+        "hit": 3,
+        "damage": 3,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "power",
+      "label": "Урон оружия +2",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 5,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "guard",
+      "label": "Спасброски +2",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 3,
+        "save": 3,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "hex",
+      "label": "Спасброски −2",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 3,
+        "save": -1,
+        "speed": 30
+      },
+      "active": 1
+    },
+    {
+      "kind": "slow",
+      "label": "Скорость −10 фт",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 3,
+        "save": 1,
+        "speed": 20
+      },
+      "active": 1
+    },
+    {
+      "kind": "root",
+      "label": "Скорость 0",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 3,
+        "save": 1,
+        "speed": 0
+      },
+      "active": 1
+    },
+    {
+      "kind": "note",
+      "label": "Только срок",
+      "totals": {
+        "ac": 11,
+        "hit": 5,
+        "damage": 3,
+        "save": 1,
+        "speed": 30
+      },
+      "active": 1
+    }
+  ],
+  "rest": {
+    "error": null,
+    "remaining": 0,
+    "focus": null,
+    "slots": 4
+  }
+}

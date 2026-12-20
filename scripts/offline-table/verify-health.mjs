@@ -227,7 +227,14 @@ async function sheetActions(ctx, sheet, copy) {
   await expect(player.locator('[data-temporary]')).toBeHidden();
   await backup(player, false);
   const file = await download(player);
-  assert.equal(file.version, 1);
+  assert.equal(file.version, 9);
+  assert.equal(file.data.extras.sheetLife.asya.hp, 20);
+  assert.ok(file.data.extras.sheetLife.asya.log.length > 0);
+  const legacy = structuredClone(file);
+  delete legacy.data.extras;
+  legacy.version = 1;
+  await load(player, legacy, true);
+  await b('[data-cancel]');
   assert.ok(!JSON.stringify(file).includes('encounterHealth'));
   await load(player, copy, false);
   await expect(player.locator('[data-backup-status]')).toContainText('Файл мастера');

@@ -1,0 +1,239 @@
+{
+  "run": "loopback",
+  "book": "Chromium",
+  "phones": "WebKit",
+  "tv": "Chromium",
+  "rolls": "fixed d20=6 and damage faces=2, manual d20 for enemy",
+  "screens": [
+    [
+      "setup",
+      {
+        "width": 1280,
+        "height": 800,
+        "interactive": 9,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ],
+    [
+      "choose",
+      {
+        "width": 320,
+        "height": 568,
+        "interactive": 4,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      }
+    ],
+    [
+      "waiting",
+      {
+        "width": 320,
+        "height": 568,
+        "interactive": 1,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      }
+    ],
+    [
+      "hit",
+      {
+        "width": 1280,
+        "height": 800,
+        "interactive": 4,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ],
+    [
+      "applied",
+      {
+        "width": 320,
+        "height": 568,
+        "interactive": 1,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      }
+    ],
+    [
+      "miss",
+      {
+        "width": 1280,
+        "height": 800,
+        "interactive": 3,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ],
+    [
+      "critical",
+      {
+        "width": 1280,
+        "height": 800,
+        "interactive": 4,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ],
+    [
+      "defense",
+      {
+        "width": 390,
+        "height": 844,
+        "interactive": 1,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 372
+      }
+    ]
+  ],
+  "selectionAfterReconnect": true,
+  "hit": {
+    "n": 1,
+    "fight": "dock-keepers",
+    "round": 1,
+    "turn": 0,
+    "target": 4,
+    "weapon": 2,
+    "name": "Ручной топор",
+    "roll": {
+      "profile": {
+        "count": 1,
+        "sides": 6,
+        "bonus": 3,
+        "hit": 5
+      },
+      "ac": 11,
+      "extra": 0,
+      "adv": 0,
+      "dice": [6],
+      "hits": [2]
+    },
+    "hp": 10,
+    "temp": 0,
+    "version": 0,
+    "player": true,
+    "shared": true,
+    "status": "waiting"
+  },
+  "before": "10 / 10",
+  "after": "5 / 10",
+  "miss": {
+    "n": 2,
+    "fight": "dock-keepers",
+    "round": 1,
+    "turn": 3,
+    "target": 2,
+    "weapon": 0,
+    "name": "Мягкий упор",
+    "roll": {
+      "profile": {
+        "hit": 2,
+        "count": 1,
+        "sides": 4,
+        "bonus": 1
+      },
+      "ac": 13,
+      "extra": 0,
+      "adv": 0,
+      "dice": [10],
+      "hits": []
+    },
+    "hp": 24,
+    "temp": 3,
+    "version": 1,
+    "player": false,
+    "shared": false,
+    "status": "done"
+  },
+  "critical": {
+    "n": 3,
+    "fight": "dock-keepers",
+    "round": 1,
+    "turn": 3,
+    "target": 2,
+    "weapon": 0,
+    "name": "Мягкий упор",
+    "roll": {
+      "profile": {
+        "hit": 2,
+        "count": 1,
+        "sides": 4,
+        "bonus": 1
+      },
+      "ac": 13,
+      "extra": 0,
+      "adv": 0,
+      "dice": [20],
+      "hits": [2, 2]
+    },
+    "hp": 24,
+    "temp": 3,
+    "version": 1,
+    "player": false,
+    "shared": true,
+    "status": "done"
+  },
+  "heroHP": {
+    "book": "22 / 24",
+    "player": "22 / 24"
+  },
+  "receipts": {
+    "p": {
+      "messages": 3,
+      "invitations": 0,
+      "visibleNumbers": [3],
+      "fields": [
+        "n",
+        "round",
+        "status",
+        "actor",
+        "target",
+        "index",
+        "dice",
+        "hits",
+        "bonus",
+        "ownDefense",
+        "absorbed",
+        "face",
+        "total",
+        "outcome",
+        "damage"
+      ]
+    },
+    "q": {
+      "messages": 13,
+      "invitations": 4,
+      "visibleNumbers": [1],
+      "fields": [
+        "n",
+        "round",
+        "status",
+        "actor",
+        "target",
+        "index",
+        "dice",
+        "hits",
+        "bonus",
+        "absorbed",
+        "face",
+        "total",
+        "outcome",
+        "damage"
+      ]
+    },
+    "tv": {
+      "messages": 0,
+      "invitations": 0,
+      "visibleNumbers": [],
+      "fields": []
+    }
+  }
+}

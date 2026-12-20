@@ -1,0 +1,602 @@
+[
+  {
+    "phase": "player",
+    "label": "Сохранения",
+    "size": 23,
+    "bold": true,
+    "ratio": 14.47,
+    "limit": 3
+  },
+  {
+    "phase": "player",
+    "label": "Лист игрока",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.29,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Партии · Партия 1",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Ася Вереск · 24/24",
+    "size": 21,
+    "bold": true,
+    "ratio": 12.94,
+    "limit": 3
+  },
+  {
+    "phase": "player",
+    "label": "Сохранить здесь",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Скачать файл",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.08,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Герой и здоровье сохраняются автоматически. Копия включает вещи и записи всех трёх героев на этом устройстве. Храните её у себя.",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "В браузере хранятся две последние копии этой партии. Для другого устройства скачайте файл игрока. Перед заменой можно всё сверить.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.42,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "История изменений этой вкладки",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.21,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Что входит в копию",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.2,
+    "limit": 4.5
+  },
+  {
+    "phase": "player",
+    "label": "Назад",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.43,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Сохранения",
+    "size": 23,
+    "bold": true,
+    "ratio": 14.62,
+    "limit": 3
+  },
+  {
+    "phase": "player-saved",
+    "label": "Сохранено в этом браузере · 18.12.2026, 10:29:58",
+    "size": 15,
+    "bold": false,
+    "ratio": 14.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Лист игрока",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Партии · Партия 1",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Ася Вереск · 24/24",
+    "size": 21,
+    "bold": true,
+    "ratio": 12.93,
+    "limit": 3
+  },
+  {
+    "phase": "player-saved",
+    "label": "Сохранить здесь",
+    "size": 14,
+    "bold": false,
+    "ratio": 9.06,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Скачать файл",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Продолжить · 18.12.2026, 10:29:58",
+    "size": 14,
+    "bold": false,
+    "ratio": 9.38,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Ася Вереск · 24/24",
+    "size": 16,
+    "bold": false,
+    "ratio": 13.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Герой и здоровье сохраняются автоматически. Копия включает вещи и записи всех трёх героев на этом устройстве. Храните её у себя.",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.62,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "В браузере хранятся две последние копии этой партии. Для другого устройства скачайте файл игрока. Перед заменой можно всё сверить.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.37,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "История изменений этой вкладки",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.2,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Что входит в копию",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.13,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-saved",
+    "label": "Назад",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.42,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Лист игрока · Партия 1",
+    "size": 21,
+    "bold": true,
+    "ratio": 13.03,
+    "limit": 3
+  },
+  {
+    "phase": "player-review",
+    "label": "test.json · версия 3",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.61,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Сейчас · Ася Вереск · 24/24",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.93,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "После замены · Финн Меднолист · 30/31",
+    "size": 16,
+    "bold": true,
+    "ratio": 8.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Что изменится · 3",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.42,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Выбран",
+    "size": 16,
+    "bold": true,
+    "ratio": 12.83,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Ася Вереск → Финн Меднолист",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Финн Меднолист · здоровье",
+    "size": 16,
+    "bold": true,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "31 → 30",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.73,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Финн Меднолист · заметки",
+    "size": 16,
+    "bold": true,
+    "ratio": 12.62,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Нет записи → Сберечь ракушку",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.64,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Скачать текущие данные",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.23,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Отмена",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.12,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-review",
+    "label": "Заменить и открыть",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "player-error",
+    "label": "Файл повреждён или имеет неверный формат. Выберите исходную копию JSON.",
+    "size": 15,
+    "bold": false,
+    "ratio": 14.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Сохранения",
+    "size": 36,
+    "bold": true,
+    "ratio": 14.62,
+    "limit": 3
+  },
+  {
+    "phase": "master",
+    "label": "Книга мастера",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.28,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Партии · Партия 1",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.48,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "I · Ваш стол на празднике",
+    "size": 25,
+    "bold": true,
+    "ratio": 12.93,
+    "limit": 3
+  },
+  {
+    "phase": "master",
+    "label": "Сохранить здесь",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Скачать файл",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Книга помнит сцену и сохранённые записи. Перед закрытием вкладки сохраните бой здесь или скачайте файл. Копия только для мастера.",
+    "size": 18,
+    "bold": false,
+    "ratio": 12.72,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "В браузере хранятся две последние копии этой партии. Для другого устройства скачайте файл мастера. Перед заменой можно всё сверить.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.47,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "История изменений этой вкладки",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.27,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Что входит в копию",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.21,
+    "limit": 4.5
+  },
+  {
+    "phase": "master",
+    "label": "Назад",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.51,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Сохранения",
+    "size": 36,
+    "bold": true,
+    "ratio": 14.62,
+    "limit": 3
+  },
+  {
+    "phase": "master-saved",
+    "label": "Сохранено в этом браузере · 18.12.2026, 10:29:59",
+    "size": 15,
+    "bold": false,
+    "ratio": 14.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Книга мастера",
+    "size": 12,
+    "bold": false,
+    "ratio": 6.3,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Партии · Партия 1",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.48,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "I · Ваш стол на празднике",
+    "size": 25,
+    "bold": true,
+    "ratio": 12.81,
+    "limit": 3
+  },
+  {
+    "phase": "master-saved",
+    "label": "Сохранить здесь",
+    "size": 14,
+    "bold": false,
+    "ratio": 9.06,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Скачать файл",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Продолжить · 18.12.2026, 10:29:59",
+    "size": 14,
+    "bold": false,
+    "ratio": 9.38,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "I · Ваш стол на празднике",
+    "size": 18,
+    "bold": false,
+    "ratio": 13.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Книга помнит сцену и сохранённые записи. Перед закрытием вкладки сохраните бой здесь или скачайте файл. Копия только для мастера.",
+    "size": 18,
+    "bold": false,
+    "ratio": 12.61,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "В браузере хранятся две последние копии этой партии. Для другого устройства скачайте файл мастера. Перед заменой можно всё сверить.",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.36,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "История изменений этой вкладки",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.23,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Что входит в копию",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.15,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-saved",
+    "label": "Назад",
+    "size": 14,
+    "bold": false,
+    "ratio": 6.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Книга мастера · Партия 1",
+    "size": 25,
+    "bold": true,
+    "ratio": 12.94,
+    "limit": 3
+  },
+  {
+    "phase": "master-review",
+    "label": "test.json · версия 4",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.61,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Сейчас · I · Ваш стол на празднике",
+    "size": 18,
+    "bold": false,
+    "ratio": 12.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "После замены · I · Три одинаковых звона · Смотрители причала · раунд 2 · Тэс Быстрый Стежок",
+    "size": 18,
+    "bold": true,
+    "ratio": 8.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "После замены открыть",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.71,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Что изменится · 9",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.29,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Скачать текущие данные",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.86,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Отмена",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.12,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-review",
+    "label": "Заменить и открыть",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "master-error",
+    "label": "Файл повреждён или имеет неверный формат. Выберите исходную копию JSON.",
+    "size": 15,
+    "bold": false,
+    "ratio": 14.22,
+    "limit": 4.5
+  }
+]

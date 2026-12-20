@@ -1,0 +1,808 @@
+{
+  "chromium": {
+    "book": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "player": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 360,
+        "height": 740,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 412,
+        "height": 915,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 915,
+        "height": 412,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "history": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 360,
+        "height": 740,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 412,
+        "height": 915,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 915,
+        "height": 412,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "tv": [
+      {
+        "width": 1024,
+        "height": 768,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 25.6,
+        "minFont": 19.456
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 31.68,
+        "minFont": 18.72
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 33.792,
+        "minFont": 19.968
+      },
+      {
+        "width": 1536,
+        "height": 864,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 38.016,
+        "minFont": 22.464
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 47.52,
+        "minFont": 28.08
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 63.36,
+        "minFont": 37.44
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 95.04,
+        "minFont": 56.16
+      }
+    ]
+  },
+  "webkit": {
+    "book": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "targets": 38,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "player": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 360,
+        "height": 740,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 412,
+        "height": 915,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 915,
+        "height": 412,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "history": [
+      {
+        "width": 320,
+        "height": 480,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 320,
+        "height": 568,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 360,
+        "height": 740,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 375,
+        "height": 812,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 412,
+        "height": 915,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 430,
+        "height": 932,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 44,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 46,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 915,
+        "height": 412,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 58,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "targets": 33,
+        "minHeight": 44,
+        "minWidth": 53,
+        "overflow": 0,
+        "outside": 0,
+        "clash": 0
+      }
+    ],
+    "tv": [
+      {
+        "width": 1024,
+        "height": 768,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 25.6,
+        "minFont": 19.455999
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 31.68,
+        "minFont": 18.719999
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 33.792,
+        "minFont": 19.968
+      },
+      {
+        "width": 1536,
+        "height": 864,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 38.015999,
+        "minFont": 22.464001
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 47.52,
+        "minFont": 28.08
+      },
+      {
+        "width": 2560,
+        "height": 1440,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 63.360001,
+        "minFont": 37.439999
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "labels": 11,
+        "clash": 0,
+        "outside": 0,
+        "captionFont": 95.040001,
+        "minFont": 56.16
+      }
+    ]
+  }
+}

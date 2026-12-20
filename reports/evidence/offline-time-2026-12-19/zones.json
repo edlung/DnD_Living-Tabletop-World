@@ -1,0 +1,15 @@
+{
+  "timezones": ["Europe/Oslo", "Asia/Kathmandu", "America/St_Johns", "Pacific/Kiritimati"],
+  "before": [
+    "День 2 · 00:15 · Через 25 мин",
+    "День 2 · 00:15 · Через 25 мин",
+    "День 2 · 00:15 · Через 25 мин"
+  ],
+  "after": [
+    "День 2 · 00:15 · Через 15 мин",
+    "День 2 · 00:15 · Через 15 мин",
+    "День 2 · 00:15 · Через 15 мин"
+  ],
+  "staleDeadlineOnTitleChange": "save and clear disabled, current version reloaded",
+  "concurrentTaskDeletion": "editing blocked, deadline removed"
+}

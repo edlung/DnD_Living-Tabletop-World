@@ -236,7 +236,7 @@
       go(index);
       journal();
     }
-    function backup(back = journal, latest = false) {
+    function backup(back = journal, latest = false, start = false) {
       const pending = L.pages.filter((f) => drafts.has(f.page.key));
       const evenings = window.TableTrail.pending().map((index) => ({
         label: 'Вечер или дело · ' + L.pages[index].page.title,
@@ -250,7 +250,7 @@
           label: 'Вернуться к плану совета',
           edit: () => window.TableCouncil.openDraft(),
         });
-      window.bookBackup(pending, back, edit, latest, evenings);
+      window.bookBackup(pending, back, edit, latest, evenings, start);
     }
     function journal() {
       const { page, number, index } = state.page;
@@ -266,6 +266,8 @@
         <textarea id="note" rows="5" maxlength="4000" placeholder="Что выбрали герои?"></textarea>
         <button type="submit" class="solid">${icon('quill')} Сохранить запись</button></form>
         <div role="status" class="save-status"></div>
+        ${window.DecisionBook.button(index)}
+        <button class="paper-action" data-q-journal>В журнал команды…</button>
         <button class="paper-action" data-backup>${icon('shelf')} Сохранения · Резервная копия</button>
         ${state.mark !== null ? `<button class="paper-action" data-jump>${icon('bookmark')} К закладке · ${esc(L.pages[state.mark].page.title)}</button>` : ''}
         ${previous.length ? '<h3>В других сценах</h3>' : ''}
@@ -273,6 +275,12 @@
         </div>`,
       );
       bindDecision(d, page);
+      const shared = d.querySelector('[data-d-scene]');
+      shared.onclick = () => window.DecisionBook.open(shared.dataset.dScene);
+      d.querySelector('[data-q-journal]').onclick = () => {
+        const text = d.querySelector('#note').value.trim();
+        window.QuestBook.open(text ? { op: 'note', kind: 'Решение', text } : undefined);
+      };
       d.querySelector('[data-backup]').onclick = () => backup();
       const bookmark = d.querySelector('[data-jump]');
       if (bookmark)

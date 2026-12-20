@@ -1,0 +1,487 @@
+{
+  "chromium": {
+    "sizes": [
+      "320x480",
+      "320x568",
+      "360x740",
+      "375x667",
+      "390x844",
+      "412x915",
+      "430x932",
+      "480x320",
+      "568x320",
+      "640x360",
+      "667x375",
+      "740x360",
+      "844x390",
+      "915x412",
+      "932x430",
+      "768x1024",
+      "1024x768",
+      "1280x720",
+      "1440x900",
+      "1920x1080"
+    ],
+    "old": {
+      "sheet": {
+        "clear": 16,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          },
+          {
+            "size": "320x568",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          },
+          {
+            "size": "480x320",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          },
+          {
+            "size": "844x390",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          }
+        ]
+      },
+      "skill": {
+        "clear": 19,
+        "failures": [
+          {
+            "size": "480x320",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          }
+        ]
+      },
+      "scene": {
+        "clear": 16,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": [".audience", "[name=duration]"],
+            "intersections": [[".scene-formula", "#roll-form [type=submit]", 8182]],
+            "missed": ["[name=duration]"]
+          },
+          {
+            "size": "320x568",
+            "clipped": [".audience", "[name=duration]", "#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["[name=duration]", "#roll-form [type=submit]"]
+          },
+          {
+            "size": "375x667",
+            "clipped": [],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          },
+          {
+            "size": "480x320",
+            "clipped": ["[name=duration]"],
+            "intersections": [[".scene-formula", "#roll-form [type=submit]", 1355]],
+            "missed": ["[name=duration]"]
+          }
+        ]
+      },
+      "reported": {
+        "clear": 18,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": ["[name=total]"],
+            "intersections": [[".scene-formula", "#roll-form [type=submit]", 8182]],
+            "missed": ["[name=total]"]
+          },
+          {
+            "size": "320x568",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["[name=total]", "#roll-form [type=submit]"]
+          }
+        ]
+      },
+      "result": {
+        "clear": 17,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 968]],
+            "missed": []
+          },
+          {
+            "size": "320x568",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 918]],
+            "missed": []
+          },
+          {
+            "size": "360x740",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 154]],
+            "missed": []
+          }
+        ]
+      }
+    },
+    "new": {
+      "sheet": {
+        "clear": 20,
+        "failures": []
+      },
+      "skill": {
+        "clear": 20,
+        "failures": []
+      },
+      "scene": {
+        "clear": 20,
+        "failures": []
+      },
+      "reported": {
+        "clear": 20,
+        "failures": []
+      },
+      "result": {
+        "clear": 20,
+        "failures": []
+      }
+    },
+    "newSceneSurvey": [
+      {
+        "size": "320x480",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "320x568",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "360x740",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "375x667",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "390x844",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "480x320",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "568x320",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "640x360",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "844x390",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "932x430",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "768x1024",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1024x768",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1280x720",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1440x900",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1920x1080",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      }
+    ]
+  },
+  "webkit": {
+    "sizes": [
+      "320x480",
+      "320x568",
+      "360x740",
+      "375x667",
+      "390x844",
+      "412x915",
+      "430x932",
+      "480x320",
+      "568x320",
+      "640x360",
+      "667x375",
+      "740x360",
+      "844x390",
+      "915x412",
+      "932x430",
+      "768x1024",
+      "1024x768",
+      "1280x720",
+      "1440x900",
+      "1920x1080"
+    ],
+    "old": {
+      "sheet": {
+        "clear": 16,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          },
+          {
+            "size": "320x568",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          },
+          {
+            "size": "480x320",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          },
+          {
+            "size": "844x390",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          }
+        ]
+      },
+      "skill": {
+        "clear": 19,
+        "failures": [
+          {
+            "size": "480x320",
+            "clipped": ["#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": []
+          }
+        ]
+      },
+      "scene": {
+        "clear": 16,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": [".audience", "[name=duration]"],
+            "intersections": [[".scene-formula", "#roll-form [type=submit]", 8182]],
+            "missed": ["[name=duration]"]
+          },
+          {
+            "size": "320x568",
+            "clipped": [".audience", "[name=duration]", "#roll-form [type=submit]"],
+            "intersections": [],
+            "missed": ["[name=duration]", "#roll-form [type=submit]"]
+          },
+          {
+            "size": "375x667",
+            "clipped": [],
+            "intersections": [],
+            "missed": ["#roll-form [type=submit]"]
+          },
+          {
+            "size": "480x320",
+            "clipped": ["[name=duration]"],
+            "intersections": [],
+            "missed": ["[name=duration]"]
+          }
+        ]
+      },
+      "reported": {
+        "clear": 20,
+        "failures": []
+      },
+      "result": {
+        "clear": 17,
+        "failures": [
+          {
+            "size": "320x480",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 961]],
+            "missed": []
+          },
+          {
+            "size": "320x568",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 911]],
+            "missed": []
+          },
+          {
+            "size": "360x740",
+            "clipped": [],
+            "intersections": [[".end-throw", "[data-stop-tv]", 148]],
+            "missed": []
+          }
+        ]
+      }
+    },
+    "new": {
+      "sheet": {
+        "clear": 20,
+        "failures": []
+      },
+      "skill": {
+        "clear": 20,
+        "failures": []
+      },
+      "scene": {
+        "clear": 20,
+        "failures": []
+      },
+      "reported": {
+        "clear": 20,
+        "failures": []
+      },
+      "result": {
+        "clear": 20,
+        "failures": []
+      }
+    },
+    "newSceneSurvey": [
+      {
+        "size": "320x480",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "320x568",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "360x740",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "375x667",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "390x844",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "480x320",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "568x320",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "640x360",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "844x390",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "932x430",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "768x1024",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1024x768",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1280x720",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1440x900",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      },
+      {
+        "size": "1920x1080",
+        "forms": 16,
+        "tv": [],
+        "reported": []
+      }
+    ]
+  }
+}

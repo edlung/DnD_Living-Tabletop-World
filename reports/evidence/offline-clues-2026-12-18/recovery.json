@@ -1,0 +1,36 @@
+[
+  {
+    "role": "book",
+    "old": 13,
+    "oldRoundtrip": true,
+    "entries": [
+      { "slot": 1, "version": 14, "records": 1, "answer": "Ответ №1" },
+      { "slot": 2, "version": 14, "records": 1, "answer": "Ответ №2" },
+      { "slot": 3, "version": 14, "records": 1, "answer": "Ответ №3" },
+      { "slot": 4, "version": 14, "records": 1, "answer": "Ответ №4" },
+      { "slot": 5, "version": 14, "records": 1, "answer": "Ответ №5" },
+      { "slot": 6, "version": 14, "records": 1, "answer": "Ответ №6" }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  },
+  {
+    "role": "sheet",
+    "old": 13,
+    "oldRoundtrip": true,
+    "entries": [
+      { "slot": 1, "version": 14, "records": 1, "answer": "Ответ №1" },
+      { "slot": 2, "version": 14, "records": 1, "answer": "Ответ №2" },
+      { "slot": 3, "version": 14, "records": 1, "answer": "Ответ №3" },
+      { "slot": 4, "version": 14, "records": 1, "answer": "Ответ №4" },
+      { "slot": 5, "version": 14, "records": 1, "answer": "Ответ №5" },
+      { "slot": 6, "version": 14, "records": 1, "answer": "Ответ №6" }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  }
+]

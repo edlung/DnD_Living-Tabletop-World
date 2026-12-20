@@ -15,7 +15,7 @@
   const last = read('last'),
     bookmark = read('bookmark');
   const s = {
-    page: L.pages[valid(bookmark) ? bookmark : valid(last) ? last : 0],
+    page: L.pages[valid(last) ? last : valid(bookmark) ? bookmark : 0],
     firstVisit: !valid(last) && !valid(bookmark),
     mark: valid(bookmark) ? bookmark : null,
     screen: 'scene',
@@ -80,6 +80,7 @@
     resume: 'bookmark',
     'player-open': 'people',
     'cast-map': 'monitor',
+    journey: 'map',
   };
   function accessibleFace({ id, name, w }) {
     if (id === 'motion') return L.motionIcon();
@@ -329,10 +330,40 @@
     write('last', n);
   }
   const book = L.reader(s, go, mark);
+  window.bookBackup.page = () => s.page.index;
+  window.bookBackup.fromFight = (id) => book.backup(() => window.bookBackup.fight(id));
+  window.bookBackup.fight = (id, edit = false) => {
+    if (!Object.hasOwn(window.Lighthouse.fights, id)) return;
+    book.cast('battle', id);
+    const start = panel.querySelector('[data-private-battle]');
+    if (!start.hidden) start.click();
+    if (edit) panel.querySelector('[data-edit-timer]')?.click();
+  };
+  window.TableResume.bind('master', book.backup, window.bookBackup.fight, window.bookBackup.paused);
   window.TableCouncil.openDraft = () => {
     if (s.page.chapter.number < 9) go(L.thumbs[8].index);
     window.TableDesk.open(s, book, go, 'council');
   };
+  window.ChartBook.open = (chosen) => {
+    const d = window.AtTable.panel('Карта мира', '<div data-world-map></div>');
+    d.scrollTop = 0;
+    window.ChartBook.mount(
+      d.querySelector('[data-world-map]'),
+      s.page,
+      () => book.cast('map'),
+      chosen,
+    );
+  };
+  window.addEventListener('chart-change', () => {
+    if (s.screen === 'atlas') {
+      s.voyage = window.TableWorld.current();
+      update();
+    }
+  });
+  window.DecisionBook.open = (ref) => window.TableDesk.open(s, book, go, 'decisions', ref);
+  window.ClueBook.open = (ref) => window.TableDesk.open(s, book, go, 'clues', ref);
+  window.ContactBook.open = (key) => window.TableDesk.open(s, book, go, 'contacts', key);
+  window.QuestBook.open = (seed) => window.TableDesk.open(s, book, go, 'quests', seed);
   window.TableTrail.openDraft = () => window.TableDesk.open(s, book, go, 'evening');
   function mark() {
     s.mark = s.mark === s.page.index ? null : s.page.index;
@@ -342,8 +373,10 @@
   }
   function action(id) {
     const actions = {
+      start: () => book.backup(() => panel.close(), false, true),
       desk: () => window.TableDesk.open(s, book, go),
       story: () => book.open(),
+      quick: () => book.open('quick'),
       guide: () => book.open('guide'),
       person: book.person,
       card: book.letter,
@@ -355,6 +388,7 @@
         window.TableRolls.composer({ actor: 'dm', publish: window.TableProjector.publish }),
       cast: () => book.cast(),
       'cast-map': () => book.cast('map'),
+      journey: () => window.ChartBook.open(s.selected),
       contents: book.contents,
       locations: book.locations,
       journal: book.journal,
@@ -390,9 +424,15 @@
     const id = {
       ArrowLeft: 'prev',
       ArrowRight: 'next',
+      t: 'cast',
+      е: 'cast',
+      n: 'start',
+      т: 'start',
       m: 'desk',
       ь: 'desk',
       b: 'story',
+      q: 'quick',
+      й: 'quick',
       d: 'dice',
       и: 'story',
       в: 'dice',
@@ -452,6 +492,7 @@
       start = performance.now();
       duration = 720;
       resize();
+      if (window.TableSlots.arrived()) window.TableDesk.welcome(() => book.open());
       void preload(s.page, 'chapters');
       void warm('archipelago');
     });

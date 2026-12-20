@@ -1,0 +1,35 @@
+{
+  "verified": 672,
+  "stale": 678,
+  "replay": 678,
+  "cyclesPerHero": 100,
+  "details": [
+    {
+      "by": "finn",
+      "tracked": 24,
+      "active": 2,
+      "supplyLeft": 699,
+      "bladesInBag": 2,
+      "log": 20
+    },
+    {
+      "by": "tess",
+      "tracked": 24,
+      "active": 2,
+      "supplyLeft": 699,
+      "bladesInBag": 2,
+      "log": 20
+    },
+    {
+      "by": "asya",
+      "tracked": 24,
+      "active": 2,
+      "supplyLeft": 699,
+      "bladesInBag": 2,
+      "log": 20
+    }
+  ],
+  "refusedWhenFull": true,
+  "badCommands": 17,
+  "badSnapshots": 16
+}

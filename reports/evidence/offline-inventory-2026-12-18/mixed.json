@@ -1,0 +1,49 @@
+{
+  "book": "Chromium 1280x800",
+  "screen": "Chromium 1280x720",
+  "sheets": "WebKit touch 390x844 320x568 360x740",
+  "widths": {
+    "finn": {
+      "viewport": 320,
+      "width": 320,
+      "panel": 280,
+      "content": 280
+    },
+    "tess": {
+      "viewport": 360,
+      "width": 360,
+      "panel": 320,
+      "content": 320
+    },
+    "book": {
+      "viewport": 1280,
+      "width": 1280,
+      "panel": 998,
+      "content": 998
+    },
+    "asya": {
+      "viewport": 390,
+      "width": 390,
+      "panel": 350,
+      "content": 350
+    }
+  },
+  "repeat": {
+    "asya": 0,
+    "finn": 2,
+    "balances": ["Казна · 15", "Казна · 15", "Казна · 15", "Казна · 15"]
+  },
+  "split": ["2", "2"],
+  "coinRace": {
+    "before": 11,
+    "spent": [7, 7],
+    "after": "Казна · 4",
+    "history": "Ася Вереск\nПарусина\n-7\nТэс Быстрый Стежок\nПровизия\n-4\nАся Вереск\nНаграда за маяк\n+15",
+    "replies": ["Списано монет · 7", "Не хватает монет. Сверьте остаток."]
+  },
+  "recovered": "Вещи видит мастер. Казна общая. Способности и заметки личные.",
+  "afterReload": "Казна · 4",
+  "tv": "Экран стола\n\nПодключено · Мастер выбирает кадр",
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,290 @@
+{
+  "layout": [
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "heal",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "book",
+      "view": "heal",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "book",
+      "view": "detect",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "detect",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 6
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    },
+    {
+      "who": "asya",
+      "view": "custom",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 9
+    }
+  ],
+  "privacy": {
+    "owner": {
+      "privateRoll": true,
+      "casterState": true,
+      "healingWord": true,
+      "customName": true
+    },
+    "target": {
+      "privateRoll": false,
+      "casterState": false,
+      "healingWord": true,
+      "customName": false
+    },
+    "tv": {
+      "privateRoll": false,
+      "casterState": false,
+      "healingWord": false,
+      "customName": false
+    }
+  },
+  "calculation": {
+    "heal": {
+      "note": "Лечащее слово → Финн · 4d4 +3 · 2 + 2 + 2 + 2 +3 = 11 · восстановлено +6 · 2 круг · осталось 1/2",
+      "rolled": 11,
+      "gained": 6,
+      "hp": 31,
+      "slots": 1,
+      "uses": ["word"]
+    },
+    "damage": {
+      "note": "Концентрация сохранена · Урон 5 · Телосложение 8 +2 = 10 · СЛ 10",
+      "hp": 24,
+      "temp": 23,
+      "focus": {
+        "name": "Обнаружение магии",
+        "left": 100
+      }
+    },
+    "second": "Концентрация потеряна · Урон 24 · Телосложение 8 +2 = 10 · СЛ 12",
+    "other": "Крылья <маяка> · Концентрация вместо «Обнаружение магии» · 1 круг · осталось 2/4"
+  },
+  "replies": {
+    "owner": 27,
+    "target": 25,
+    "tv": 32
+  }
+}

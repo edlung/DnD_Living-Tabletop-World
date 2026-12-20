@@ -1,0 +1,155 @@
+{
+  "environment": "loopback, Chromium 1280x800 book and 1280x720 TV, WebKit 390x844 Asya, 320x568 Finn, 375x812 Tess",
+  "linksChecked": {
+    "finn": 10,
+    "tess": 11,
+    "tv": 11,
+    "asya": 10
+  },
+  "unexpectedRecipients": [],
+  "oldPreviewBlocked": true,
+  "simultaneousTake": "book chose wis twice, delayed dex/wis choice superseded, level 4 once",
+  "final": {
+    "asya": {
+      "hp": 38,
+      "skill": "medicine",
+      "value": "+7"
+    },
+    "finn": {
+      "hp": 49,
+      "skill": "athletics",
+      "value": "+7"
+    },
+    "tess": {
+      "hp": 38,
+      "skill": "stealth",
+      "value": "+10"
+    }
+  },
+  "version": 10,
+  "progress": {
+    "finn": {
+      "level": 5,
+      "xp": 6500,
+      "boost": ["str", "str"],
+      "version": 3,
+      "log": [
+        {
+          "op": "take",
+          "dm": false,
+          "at": 1797609922832,
+          "note": "",
+          "before": 6500,
+          "after": 6500,
+          "level": 5
+        },
+        {
+          "op": "take",
+          "dm": false,
+          "at": 1797609921907,
+          "note": "",
+          "before": 6500,
+          "after": 6500,
+          "level": 4
+        },
+        {
+          "op": "award",
+          "dm": true,
+          "at": 1797609919535,
+          "note": "Крепкий мост",
+          "before": 900,
+          "after": 6500,
+          "level": 3
+        }
+      ]
+    },
+    "tess": {
+      "level": 5,
+      "xp": 6500,
+      "boost": ["dex", "dex"],
+      "version": 3,
+      "log": [
+        {
+          "op": "take",
+          "dm": false,
+          "at": 1797609922837,
+          "note": "",
+          "before": 6500,
+          "after": 6500,
+          "level": 5
+        },
+        {
+          "op": "take",
+          "dm": false,
+          "at": 1797609921911,
+          "note": "",
+          "before": 6500,
+          "after": 6500,
+          "level": 4
+        },
+        {
+          "op": "award",
+          "dm": true,
+          "at": 1797609919535,
+          "note": "Крепкий мост",
+          "before": 900,
+          "after": 6500,
+          "level": 3
+        }
+      ]
+    },
+    "asya": {
+      "level": 5,
+      "xp": 6551,
+      "boost": ["wis", "wis"],
+      "version": 5,
+      "log": [
+        {
+          "op": "take",
+          "dm": false,
+          "at": 1797609922835,
+          "note": "",
+          "before": 6551,
+          "after": 6551,
+          "level": 5
+        },
+        {
+          "op": "take",
+          "dm": true,
+          "at": 1797609920534,
+          "note": "",
+          "before": 6551,
+          "after": 6551,
+          "level": 4
+        },
+        {
+          "op": "award",
+          "dm": true,
+          "at": 1797609919901,
+          "note": "",
+          "before": 6550,
+          "after": 6551,
+          "level": 3
+        },
+        {
+          "op": "award",
+          "dm": true,
+          "at": 1797609919634,
+          "note": "Песня ракушки",
+          "before": 6500,
+          "after": 6550,
+          "level": 3
+        },
+        {
+          "op": "award",
+          "dm": true,
+          "at": 1797609919535,
+          "note": "Крепкий мост",
+          "before": 900,
+          "after": 6500,
+          "level": 3
+        }
+      ]
+    }
+  }
+}

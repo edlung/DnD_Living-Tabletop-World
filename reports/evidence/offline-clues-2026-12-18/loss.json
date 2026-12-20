@@ -1,0 +1,11 @@
+{
+  "catalog": "c1",
+  "castQuestion": "custom title, empty text, blank initial answer",
+  "secretCopiedIntoDraftThenCancelled": true,
+  "secretInSharedState": false,
+  "tradeResponsesDropped": 1,
+  "playerCommands": 1,
+  "expectedRows": 3,
+  "observedRows": 3,
+  "matchingSheets": 2
+}

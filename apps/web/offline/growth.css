@@ -1,0 +1,326 @@
+/* The progress bar is also the entry point even when the small running title is hidden. */
+.hero-card [data-open-growth] {
+  display: grid;
+  width: 100%;
+  min-height: 50px;
+  grid-template-columns: auto 1fr 17px;
+  align-items: center;
+  gap: 4px 10px;
+  text-align: left;
+  color: #ffe2a8;
+  background: #1b2a40;
+  border: 1px solid #92774e;
+  padding: 7px 12px 8px;
+  border-radius: 7px;
+  font: 600 14px/1.25 var(--sans);
+  font-variant-numeric: tabular-nums;
+  margin: 8px 0 3px;
+}
+[data-open-growth] span {
+  color: #fff9ea;
+  text-align: right;
+}
+[data-open-growth] svg {
+  width: 17px;
+  height: 17px;
+}
+.hero-card [data-open-growth].growth-ready {
+  background: #214c41;
+  border-color: #efd499;
+}
+[data-open-growth]:hover {
+  border-color: #f7e1b4;
+}
+.growth progress,
+[data-open-growth] progress {
+  appearance: none;
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 6px;
+  min-width: 0;
+  grid-column: 1/-1;
+  background: #d3c4a7;
+  accent-color: #226458;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.growth progress::-webkit-progress-bar {
+  background: #d3c4a7;
+}
+.growth progress::-webkit-progress-value {
+  background: #226458;
+  border-radius: 8px;
+}
+[data-open-growth] progress::-webkit-progress-bar {
+  background: #536374;
+}
+[data-open-growth] progress::-webkit-progress-value {
+  background: #f4ce8a;
+  border-radius: 8px;
+}
+[data-open-growth] progress {
+  height: 4px;
+  accent-color: #f4ce8a;
+}
+.growth {
+  font: 15px/1.42 var(--sans);
+  color: #17283a;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+  container-type: inline-size;
+}
+.growth h3 {
+  font: 700 25px/1.14 var(--display);
+  margin: 6px 0 12px;
+}
+.growth p {
+  margin: 8px 0;
+}
+.growth .growth-status {
+  font-weight: 650;
+  color: #843818;
+  margin: 10px 0;
+}
+.growth small {
+  font: 14px/1.32 var(--sans);
+  color: #5e503e;
+}
+.growth [hidden],
+.growth .growth-status:empty,
+[data-open-growth] [hidden] {
+  display: none !important;
+}
+.growth-party {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.growth-party button {
+  display: grid;
+  align-content: start;
+  border: 1px solid #a99670;
+  border-radius: 7px;
+  background: #fff8eb;
+  padding: 12px;
+  text-align: left;
+  color: #17283a;
+  min-width: 0;
+}
+.growth-party button b {
+  font: 700 20px/1.2 var(--display);
+}
+.growth-party button[aria-pressed='true'] {
+  background: #204a43;
+  border-color: #204a43;
+  color: #fff9e9;
+}
+.growth-party button[aria-pressed='true'] progress::-webkit-progress-value {
+  background: #f1cb85;
+}
+.growth-party button[aria-pressed='true'] progress::-webkit-progress-bar {
+  background: #557a70;
+}
+.growth-value,
+.growth-next {
+  display: block;
+  font: 600 15px/1.4 var(--sans);
+  margin: 4px 0;
+}
+.growth-next {
+  color: #236053;
+}
+.growth-party button[aria-pressed='true'] .growth-next {
+  color: #ffdda0;
+}
+.growth-party .ready .growth-next {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.growth form {
+  display: grid;
+  gap: 10px;
+  max-width: 640px;
+  margin-top: 12px;
+}
+.growth .growth-choices {
+  display: grid;
+  gap: 9px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.growth label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font: 600 14px/1.4 var(--sans);
+}
+#panel .growth select,
+#panel .growth input {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  min-height: 46px;
+  padding: 7px;
+  border-radius: 5px;
+  border: 1px solid #907b56;
+  background: #fff9ee;
+  color: #142437;
+  font: 16px/1.3 var(--sans);
+}
+#panel .growth select {
+  appearance: none;
+  background:
+    linear-gradient(45deg, transparent 50%, #294c4a 50%) calc(100% - 14px) 52% / 6px 6px no-repeat,
+    linear-gradient(135deg, #294c4a 50%, transparent 50%) calc(100% - 8px) 52% / 6px 6px no-repeat,
+    #fff9ee;
+  padding-right: 25px;
+}
+#panel .growth input,
+#panel .growth select {
+  margin: 0;
+}
+.growth .growth-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 4px 0;
+}
+.growth-buttons button {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 44px;
+  justify-content: center;
+  padding: 9px;
+  font: 650 15px/1.24 var(--sans);
+  border-radius: 6px;
+  white-space: normal;
+}
+.growth-buttons button:disabled {
+  opacity: 0.58;
+}
+.growth :is(button, select, input, summary):focus-visible,
+[data-open-growth]:focus-visible {
+  outline: 3px solid #c4812b;
+  outline-offset: 2px;
+}
+.growth output,
+.growth .growth-last {
+  display: block;
+  text-align: left;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  background: #266d5717;
+  border-left: 4px solid #226254;
+  padding: 10px;
+  font: 600 15px/1.45 var(--sans);
+  color: #214539;
+}
+.growth details {
+  border-top: 1px solid #b39f78;
+  border-bottom: 1px solid #b39f78;
+  margin: 10px 0;
+}
+.growth summary {
+  font: 650 16px/1.45 var(--sans);
+  padding: 12px 0;
+  min-height: 46px;
+  cursor: pointer;
+}
+.growth ol {
+  margin: 0 0 8px;
+  padding-left: 24px;
+}
+.growth li {
+  padding: 7px 0;
+  border-top: 1px solid #b39f7861;
+}
+.growth li small {
+  display: block;
+}
+@container (max-width:660px) {
+  .growth-party {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .growth-party button {
+    padding: 6px 9px;
+  }
+  .growth-party button b {
+    font-size: 17px;
+  }
+  .growth-party .growth-value,
+  .growth-party .growth-next {
+    font-size: 14px;
+    margin: 2px 0;
+  }
+  .growth-party progress {
+    height: 4px;
+  }
+}
+@container (max-width:315px) {
+  .growth .growth-choices {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  #panel .growth .growth-choices label {
+    grid-template-columns: 75px minmax(0, 1fr);
+    align-items: center;
+  }
+  .growth form .growth-buttons button {
+    font-size: 14px;
+  }
+  .growth .growth-buttons {
+    gap: 4px;
+  }
+  .growth form h3 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 360px) {
+  .hero-card [data-open-growth] {
+    font-size: 13px;
+    gap: 5px;
+    padding: 7px;
+  }
+}
+
+.growth form > h3,
+.growth form > p {
+  margin: 0;
+}
+.growth .growth-status.saved {
+  color: #205b4d;
+}
+.growth-party button {
+  justify-items: stretch;
+}
+.growth-party button b {
+  text-align: left;
+}
+.growth [data-growth-actions] .paper-action,
+.growth [data-growth-work] .paper-action {
+  color: #213747;
+  background: #fff9ec;
+  border: 1px solid #a7926b;
+}
+@container (max-width: 370px) {
+  .growth form {
+    gap: 8px;
+  }
+  .growth form p {
+    font-size: 14px;
+  }
+  #panel .growth .growth-choices select {
+    padding: 6px 22px 6px 4px;
+    font-size: 16px;
+  }
+  .growth-buttons button {
+    font-size: 14px;
+    padding-inline: 6px;
+  }
+  .growth output {
+    padding: 8px;
+    font-size: 14px;
+  }
+}

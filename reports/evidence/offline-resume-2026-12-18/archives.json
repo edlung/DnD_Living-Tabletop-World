@@ -1,0 +1,18 @@
+{
+  "lighthouse-offline.zip": {
+    "sha256": "1ee64ed32cc26046da134a6fab482737fb002957b30bcc58c794d973614c26b2",
+    "bytes": 17884049,
+    "files": 218,
+    "checksumsVerified": 217,
+    "buildFilesMatched": 216,
+    "bookOnlyFiles": 143
+  },
+  "lighthouse-player.zip": {
+    "sha256": "0fb02a5685e59e50450be1bcbad2601e2356c7d790784ace92c27b7c494fafbc",
+    "bytes": 1523102,
+    "files": 75,
+    "checksumsVerified": 74,
+    "buildFilesMatched": 73,
+    "bookOnlyFiles": 0
+  }
+}

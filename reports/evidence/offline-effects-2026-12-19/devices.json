@@ -1,0 +1,18 @@
+{
+  "engines": "Chromium book + public display, WebKit mobile profiles",
+  "views": { "asya": "Ася Вереск", "finn": "Финн Меднолист", "tess": "Тэс Быстрый Стежок" },
+  "profiles": {
+    "asya": { "responses": 32, "names": true, "gear": true, "modifierRecord": true },
+    "finn": { "responses": 30, "names": false, "gear": false, "modifierRecord": false },
+    "tess": { "responses": 31, "names": false, "gear": false, "modifierRecord": false },
+    "tv": { "responses": 32, "names": false, "gear": false, "modifierRecord": false }
+  },
+  "checks": {
+    "publicRoll": "ИТОГ · D20 +7",
+    "liveDamage": "2d6 +4 · Итог от 6 до 16",
+    "manual": "Вручную · По листу d6 +3 · Сила +2 · Вещи +1",
+    "broken": "Оружие сломано. Нужен ремонт.",
+    "reconnect": "Освободится · Аксессуар\nВещь сохранит прочность в запасе снаряжения.\nЗащита 13 → 11\nСила 14 → 12 (+1)\nЛовкость 14 → 12 (+1)\n№5 · Серебряная сабля · d20 +7 · d8 +2 → d20 +5 · d8 +2",
+    "reload": "Снаряжение · Защита +2 · Сила +2 · Ловкость +2 · Атака +7 · Урон d8 +2 ›"
+  }
+}

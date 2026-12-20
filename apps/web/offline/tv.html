@@ -12,15 +12,29 @@
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="common.css" />
     <link rel="stylesheet" href="projection.css" />
+    <link rel="stylesheet" href="battle-display.css" />
+    <link rel="stylesheet" href="weather.css" />
     <link rel="stylesheet" href="dice.css" />
     <link rel="stylesheet" href="stage.css" />
     <link rel="stylesheet" href="crew.css" />
     <link rel="stylesheet" href="compact.css" />
     <link rel="stylesheet" href="roll-link.css" />
     <link rel="stylesheet" href="interludes.css" />
+    <link rel="stylesheet" href="tv.css" />
+    <link rel="stylesheet" href="roll-results.css" />
+    <link rel="stylesheet" href="chart.css" />
+    <link rel="stylesheet" href="emblems.css" />
     <script defer src="icons.js"></script>
+    <script defer src="emblems.js"></script>
+    <script defer src="emblems-map.js"></script>
     <script defer src="common.js"></script>
     <script defer src="table-data.js"></script>
+    <script defer src="sight-rules.js"></script>
+    <script defer src="move-rules.js"></script>
+    <script defer src="move-view.js"></script>
+    <script defer src="sight-view.js"></script>
+    <script defer src="chart-data.js"></script>
+    <script defer src="chart-view.js"></script>
     <script defer src="preferences.js"></script>
     <script defer src="dice-assets.js"></script>
     <script defer src="rolls.js"></script>
@@ -28,11 +42,16 @@
     <script defer src="roll-link.js"></script>
     <script defer src="map-focus.js"></script>
     <script defer src="frames.js"></script>
+    <script defer src="weather-rules.js"></script>
     <script defer src="tv.js"></script>
     <script defer src="companions.js"></script>
+    <link rel="stylesheet" href="sight.css" />
+    <link rel="stylesheet" href="movement.css" />
   </head>
   <body class="tv-desk">
     <main id="frame" aria-label="Экран стола"></main>
+    <div id="wx-screen" hidden aria-live="polite"></div>
+    <div id="road-screen" hidden aria-live="polite"></div>
     <button id="fullscreen" class="plate-button" aria-label="Во весь экран">
       <span data-glyph="expand"></span><span>Во весь экран</span>
     </button>

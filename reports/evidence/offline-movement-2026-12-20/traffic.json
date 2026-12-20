@@ -1,0 +1,26 @@
+{
+  "tv": {
+    "packets": 13,
+    "movementOffers": 0,
+    "pendingProposals": 0,
+    "publicFields": ["art", "footsteps", "ground", "kind", "pieces", "round", "title", "turn"],
+    "confirmedPath": [21, 22],
+    "privateOfferLeaked": false
+  },
+  "asya": {
+    "packets": 11,
+    "movementOffers": 0,
+    "pendingProposals": 0,
+    "publicFields": ["art", "footsteps", "ground", "kind", "pieces", "round", "title", "turn"],
+    "confirmedPath": [21, 22],
+    "privateOfferLeaked": false
+  },
+  "finn": {
+    "packets": 12,
+    "movementOffers": 10,
+    "pendingProposals": 4,
+    "publicFields": ["art", "footsteps", "ground", "kind", "pieces", "round", "title", "turn"],
+    "confirmedPath": [21, 22],
+    "privateOfferLeaked": false
+  }
+}

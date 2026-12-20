@@ -1,0 +1,15 @@
+{
+  "seen": {
+    "p": 4,
+    "q": 4,
+    "tv": 5
+  },
+  "exposed": [],
+  "beforeConfirmation": "no tasks",
+  "posted": {
+    "wish": "Устроить переправу",
+    "owner": "tess",
+    "night": "Договорились о лодке",
+    "decision": "Оставить припасы"
+  }
+}

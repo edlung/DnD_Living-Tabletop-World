@@ -1,0 +1,8 @@
+{
+  "cellPairs": 6320,
+  "independentRectangleTests": 505600,
+  "intersections": 40728,
+  "orderedLinesCheckedBothWays": true,
+  "firstObstacleChecks": 34408,
+  "maximumDistanceFeet": 45
+}

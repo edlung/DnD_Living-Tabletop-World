@@ -1,4 +1,5 @@
 import { readFile, readdir } from 'node:fs/promises';
+import filesList from './files.json' with { type: 'json' };
 import { createHash } from 'node:crypto';
 import { manualCheckDifficulties } from '../../packages/contracts/src/campaign/manual-check.ts';
 import { addIllustrations } from './illustrations.mjs';
@@ -22,6 +23,24 @@ export async function edition() {
   await copy(
     source,
     (await readdir(source)).filter((name) => /\.(html|js|css)$/.test(name)),
+  );
+  const lan = new URL('lan/', import.meta.url);
+  await copy(lan, [
+    'lighthouse.mjs',
+    'lan-room.mjs',
+    'lan-trade.mjs',
+    'Start.command',
+    'Start.cmd',
+  ]);
+  files.set('lan-files.json', Buffer.from(JSON.stringify(filesList)));
+  files.set(
+    'lan-qr.js',
+    Buffer.concat([
+      Buffer.from('/*\n'),
+      await read(lan, 'qr-license.txt'),
+      Buffer.from('*/\n'),
+      await read(root, 'apps/web/node_modules/qrcode-generator/qrcode.js'),
+    ]),
   );
   await copy(pilot, [
     'icons.js',
@@ -52,12 +71,11 @@ export async function edition() {
   );
   const book = JSON.parse(await read(root, 'fixtures/campaign-library/lighthouse/book.json'));
   for (const chapter of book.chapters) {
-    // The physical demo uses the same three sheets at every island.
-    chapter.level = 3;
     chapter.guide = chapter.guide.filter((entry) => !entry.title.startsWith('Мика Переплёт'));
-    if ([6, 9].includes(chapter.number))
-      chapter.rest =
-        'Герои отдыхают. В этом издании вся команда остаётся на 3-м уровне до конца приключения.';
+    if ([6, 9].includes(chapter.number)) {
+      const level = chapter.number === 6 ? 4 : 5;
+      chapter.rest = `После отдыха мастер может предложить уровень ${level}. Откройте «Стол мастера» → «Опыт и уровни». Повышение подтверждается отдельно.`;
+    }
     for (const page of chapter.pages) {
       page.manualDcs = manualCheckDifficulties(page.check);
       if (page.key === 'homecoming-scene-2')

@@ -1,0 +1,260 @@
+{
+  "webkit": {
+    "records": [
+      {
+        "bookMode": true,
+        "number": 1,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 2,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 3,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 4,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 5,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 6,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 1,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 2,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 3,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 4,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 5,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 6,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      }
+    ],
+    "restoredBothVersions": true,
+    "completedRepairBothRoles": true,
+    "consumedFlax": 2,
+    "remainingFlax": 7,
+    "remainingPlan": "Фонарь"
+  },
+  "chromium": {
+    "records": [
+      {
+        "bookMode": true,
+        "number": 1,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 2,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 3,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 4,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 5,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": true,
+        "number": 6,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 1,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 2,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 3,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 4,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 5,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      },
+      {
+        "bookMode": false,
+        "number": 6,
+        "old": 22,
+        "current": 23,
+        "emptyAtStart": true,
+        "preservedBag": true,
+        "preservedPlan": true,
+        "hp": 3
+      }
+    ],
+    "restoredBothVersions": true,
+    "completedRepairBothRoles": true,
+    "consumedFlax": 2,
+    "remainingFlax": 7,
+    "remainingPlan": "Фонарь"
+  }
+}

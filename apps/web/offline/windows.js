@@ -1,6 +1,7 @@
 // A physical second display is a window opened from this table. file: pages
 // have opaque origins, so verify the opener, role and per-role invitation.
 (() => {
+  const lan = window.TableLAN;
   const roles = ['player', 'tv'];
   const origin = location.protocol === 'file:' ? '*' : location.origin;
   const localOrigin = (value) =>
@@ -10,7 +11,7 @@
       n.toString(16).padStart(8, '0'),
     ).join('');
   const invitation = new URLSearchParams(location.hash.slice(1)).get('desk');
-  const linked = Boolean(window.opener && /^[a-f0-9]{32}$/.test(invitation ?? ''));
+  let linked = Boolean(window.opener && /^[a-f0-9]{32}$/.test(invitation ?? ''));
   function ticket(role) {
     const key = window.TableSlots.scope('ltw:offline:window:' + role);
     try {
@@ -29,6 +30,7 @@
       const p = peers.get(role);
       return Boolean(p?.win && !p.win.closed);
     };
+    const bound = (role) => active(role) && !!peers.get(role)?.port;
     function send(role, packet) {
       const p = peers.get(role);
       if (!active(role) || !p.port) return false;
@@ -60,7 +62,11 @@
       const p = peers.get(m.role);
       if (!p || e.source.closed || m.ticket !== p.ticket || (active(m.role) && p.win !== e.source))
         return;
-      if (p.port && p.instance === m.instance && p.win === e.source) return;
+      p.seen = Date.now();
+      if (p.port && p.instance === m.instance && p.win === e.source) {
+        if (m.role === 'player') send('player', { type: 'table-alive' });
+        return;
+      }
       const rebound = Boolean(p.port);
       p.port?.close();
       const channel = new MessageChannel();
@@ -81,18 +87,25 @@
           p.win = p.port = null;
           closed?.(role);
           changed?.();
+        } else if (role === 'player' && p.port && Date.now() - p.seen > 6500) {
+          p.port.close();
+          p.port = null;
+          changed?.();
         }
     }, 700);
-    return {
+    const local = {
       open,
       active,
+      bound,
       send,
       focus: (role) => {
         if (active(role)) peers.get(role).win.focus();
       },
     };
+    return lan?.host ? lan.host(local, { ready, message, changed, closed, opening }) : local;
   }
-  function join(role, receive, disconnected) {
+  function join(role, receive, disconnected, state) {
+    if (lan?.join) return lan.join(role, receive, disconnected, state);
     if (!linked || !roles.includes(role)) return { send: () => false };
     // Linked receivers need neither the opener's invitations nor the
     // per-encounter layouts a browser may have cloned into the child.
@@ -105,7 +118,14 @@
       // The live connection also works without session storage.
     }
     let port;
-    const instance = nonce();
+    let seen = Date.now();
+    let status = 'waiting';
+    function update(next) {
+      if (status === next) return;
+      status = next;
+      state?.(status);
+    }
+    let instance = nonce();
     function detach() {
       if (!port) return;
       port.close();
@@ -113,7 +133,14 @@
       disconnected?.();
     }
     function knock() {
-      if (!window.opener || window.opener.closed) return detach();
+      if (!linked) return;
+      const closed = !window.opener || window.opener.closed;
+      if (closed || (role === 'player' && Date.now() - seen > 5000)) {
+        if (!closed && port) instance = nonce();
+        detach();
+        update('lost');
+        if (closed) return;
+      }
       window.opener.postMessage(
         { type: 'table-ready', role, ticket: invitation, instance },
         origin,
@@ -121,6 +148,7 @@
     }
     window.addEventListener('message', (e) => {
       if (
+        !linked ||
         e.source !== window.opener ||
         !localOrigin(e.origin) ||
         e.data?.type !== 'table-bind' ||
@@ -132,14 +160,34 @@
       const receiver = e.ports[0];
       port = receiver;
       receiver.onmessage = ({ data }) => {
-        if (port === receiver) receive(data);
+        if (port !== receiver) return;
+        if (role === 'player') {
+          seen = Date.now();
+          update('online');
+          if (data?.type === 'table-alive') return;
+        }
+        receive(data);
       };
     });
-    knock();
+    // Let the sheet finish binding its controls before reporting a lost opener.
+    queueMicrotask(knock);
     // Rebind if the master reloads while the TV is still displaying a frame.
     const timer = setInterval(knock, 1000);
     window.addEventListener('pagehide', () => clearInterval(timer), { once: true });
     return {
+      leave() {
+        if (role !== 'player' || status !== 'lost') return false;
+        try {
+          history.replaceState(history.state, '', location.href.split('#')[0]);
+        } catch {
+          return false;
+        }
+        linked = false;
+        clearInterval(timer);
+        detach();
+        update('solo');
+        return true;
+      },
       send(packet) {
         if (!port || !window.opener || window.opener.closed) return false;
         port.postMessage(packet);
@@ -147,5 +195,12 @@
       },
     };
   }
-  window.TableWindows = { host, join, linked, nonce };
+  window.TableWindows = {
+    host,
+    join,
+    get linked() {
+      return lan?.linked?.() ?? linked;
+    },
+    nonce,
+  };
 })();

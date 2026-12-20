@@ -1,0 +1,301 @@
+{
+  "engines": ["chromium", "webkit"],
+  "draws": [
+    {
+      "group": 1,
+      "n": 1,
+      "index": 0,
+      "kind": "Встреча",
+      "name": "Пустая лодка",
+      "skill": "perception",
+      "dc": 12
+    },
+    {
+      "group": 1,
+      "n": 2,
+      "index": 1,
+      "kind": "Встреча",
+      "name": "Сбитый курс",
+      "skill": "survival",
+      "dc": 11
+    },
+    {
+      "group": 1,
+      "n": 3,
+      "index": 2,
+      "kind": "Встреча",
+      "name": "Хор в камышах",
+      "skill": "nature",
+      "dc": 12
+    },
+    {
+      "group": 1,
+      "n": 4,
+      "index": 3,
+      "kind": "Встреча",
+      "name": "Сломанная ось",
+      "skill": "investigation",
+      "dc": 13
+    },
+    {
+      "group": 2,
+      "n": 1,
+      "index": 0,
+      "kind": "Встреча",
+      "name": "Пустая лодка",
+      "skill": "perception",
+      "dc": 12
+    },
+    {
+      "group": 2,
+      "n": 2,
+      "index": 1,
+      "kind": "Встреча",
+      "name": "Сбитый курс",
+      "skill": "survival",
+      "dc": 11
+    },
+    {
+      "group": 2,
+      "n": 3,
+      "index": 2,
+      "kind": "Встреча",
+      "name": "Хор в камышах",
+      "skill": "nature",
+      "dc": 12
+    },
+    {
+      "group": 2,
+      "n": 4,
+      "index": 3,
+      "kind": "Встреча",
+      "name": "Сломанная ось",
+      "skill": "investigation",
+      "dc": 13
+    },
+    {
+      "group": 3,
+      "n": 1,
+      "index": 4,
+      "kind": "Засада",
+      "name": "Сеть над тропой",
+      "skill": "perception",
+      "dc": 14
+    },
+    {
+      "group": 3,
+      "n": 2,
+      "index": 5,
+      "kind": "Засада",
+      "name": "Ложный маячок",
+      "skill": "insight",
+      "dc": 13
+    },
+    {
+      "group": 3,
+      "n": 3,
+      "index": 6,
+      "kind": "Засада",
+      "name": "Верёвка у причала",
+      "skill": "perception",
+      "dc": 12
+    },
+    {
+      "group": 3,
+      "n": 4,
+      "index": 7,
+      "kind": "Засада",
+      "name": "Чужие следы",
+      "skill": "survival",
+      "dc": 15
+    },
+    {
+      "group": 4,
+      "n": 1,
+      "index": 4,
+      "kind": "Засада",
+      "name": "Сеть над тропой",
+      "skill": "perception",
+      "dc": 14
+    },
+    {
+      "group": 4,
+      "n": 2,
+      "index": 5,
+      "kind": "Засада",
+      "name": "Ложный маячок",
+      "skill": "insight",
+      "dc": 13
+    },
+    {
+      "group": 4,
+      "n": 3,
+      "index": 6,
+      "kind": "Засада",
+      "name": "Верёвка у причала",
+      "skill": "perception",
+      "dc": 12
+    },
+    {
+      "group": 4,
+      "n": 4,
+      "index": 7,
+      "kind": "Засада",
+      "name": "Чужие следы",
+      "skill": "survival",
+      "dc": 15
+    },
+    {
+      "group": 5,
+      "n": 1,
+      "index": 8,
+      "kind": "Опасность",
+      "name": "Подмытый мост",
+      "skill": "acrobatics",
+      "dc": 13
+    },
+    {
+      "group": 5,
+      "n": 2,
+      "index": 9,
+      "kind": "Опасность",
+      "name": "Бегущий прилив",
+      "skill": "athletics",
+      "dc": 14
+    },
+    {
+      "group": 5,
+      "n": 3,
+      "index": 10,
+      "kind": "Опасность",
+      "name": "Звонкий туман",
+      "skill": "survival",
+      "dc": 12
+    },
+    {
+      "group": 5,
+      "n": 4,
+      "index": 11,
+      "kind": "Опасность",
+      "name": "Искры под ногами",
+      "skill": "arcana",
+      "dc": 13
+    },
+    {
+      "group": 6,
+      "n": 1,
+      "index": 8,
+      "kind": "Опасность",
+      "name": "Подмытый мост",
+      "skill": "acrobatics",
+      "dc": 13
+    },
+    {
+      "group": 6,
+      "n": 2,
+      "index": 9,
+      "kind": "Опасность",
+      "name": "Бегущий прилив",
+      "skill": "athletics",
+      "dc": 14
+    },
+    {
+      "group": 6,
+      "n": 3,
+      "index": 10,
+      "kind": "Опасность",
+      "name": "Звонкий туман",
+      "skill": "survival",
+      "dc": 12
+    },
+    {
+      "group": 6,
+      "n": 4,
+      "index": 11,
+      "kind": "Опасность",
+      "name": "Искры под ногами",
+      "skill": "arcana",
+      "dc": 13
+    }
+  ],
+  "checks": {
+    "chromium": {
+      "risk": [
+        {
+          "value": 1,
+          "face": 1,
+          "triggered": true
+        },
+        {
+          "value": 1,
+          "face": 2,
+          "triggered": false
+        },
+        {
+          "value": 2,
+          "face": 2,
+          "triggered": true
+        },
+        {
+          "value": 2,
+          "face": 3,
+          "triggered": false
+        },
+        {
+          "value": 3,
+          "face": 3,
+          "triggered": true
+        },
+        {
+          "value": 3,
+          "face": 4,
+          "triggered": false
+        }
+      ],
+      "resetConfirmed": true,
+      "noSkill": true,
+      "count": 12,
+      "hiddenKept": true,
+      "noTimeChange": true
+    },
+    "webkit": {
+      "risk": [
+        {
+          "value": 1,
+          "face": 1,
+          "triggered": true
+        },
+        {
+          "value": 1,
+          "face": 2,
+          "triggered": false
+        },
+        {
+          "value": 2,
+          "face": 2,
+          "triggered": true
+        },
+        {
+          "value": 2,
+          "face": 3,
+          "triggered": false
+        },
+        {
+          "value": 3,
+          "face": 3,
+          "triggered": true
+        },
+        {
+          "value": 3,
+          "face": 4,
+          "triggered": false
+        }
+      ],
+      "resetConfirmed": true,
+      "noSkill": true,
+      "count": 12,
+      "hiddenKept": true,
+      "noTimeChange": true
+    }
+  }
+}

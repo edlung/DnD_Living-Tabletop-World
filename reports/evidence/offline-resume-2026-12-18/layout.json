@@ -1,0 +1,279 @@
+{
+  "chromium": {
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 640],
+      [375, 667],
+      [390, 844],
+      [412, 915],
+      [480, 320],
+      [568, 320],
+      [640, 360],
+      [844, 390],
+      [768, 1024],
+      [1024, 768],
+      [1280, 720],
+      [1440, 900],
+      [1920, 1080]
+    ],
+    "old": {
+      "master": {
+        "count": 15,
+        "transfer": {
+          "pass": 7,
+          "failures": [
+            [320, 480, "import", "export"],
+            [320, 568, "import", "export"],
+            [360, 640, "import", "export"],
+            [375, 667, "import", "export"],
+            [480, 320, "import", "export"],
+            [568, 320, "import", "export"],
+            [640, 360, "import", "export"],
+            [844, 390, "import", "export"]
+          ]
+        },
+        "preview": {
+          "pass": 4,
+          "failures": [
+            [320, 480, "file"],
+            [320, 568, "file"],
+            [360, 640, "file"],
+            [375, 667, "file"],
+            [390, 844, "file"],
+            [480, 320, "file"],
+            [568, 320, "file"],
+            [640, 360, "file"],
+            [844, 390, "file"],
+            [1024, 768, "file"],
+            [1280, 720, "file"]
+          ]
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      },
+      "player": {
+        "count": 15,
+        "transfer": {
+          "pass": 9,
+          "failures": [
+            [320, 480, "import", "export"],
+            [320, 568, "import", "export"],
+            [480, 320, "import", "export"],
+            [568, 320, "import", "export"],
+            [640, 360, "import", "export"],
+            [844, 390, "import"]
+          ]
+        },
+        "preview": {
+          "pass": 8,
+          "failures": [
+            [320, 480, "file"],
+            [320, 568, "file"],
+            [360, 640, "file"],
+            [480, 320, "file"],
+            [568, 320, "file"],
+            [640, 360, "file"],
+            [844, 390, "file"]
+          ]
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      }
+    },
+    "new": {
+      "master": {
+        "count": 15,
+        "transfer": {
+          "pass": 15,
+          "failures": []
+        },
+        "preview": {
+          "pass": 15,
+          "failures": []
+        },
+        "saveHere": {
+          "pass": 15,
+          "failures": []
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      },
+      "player": {
+        "count": 15,
+        "transfer": {
+          "pass": 15,
+          "failures": []
+        },
+        "preview": {
+          "pass": 15,
+          "failures": []
+        },
+        "saveHere": {
+          "pass": 15,
+          "failures": []
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      }
+    }
+  },
+  "webkit": {
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 640],
+      [375, 667],
+      [390, 844],
+      [412, 915],
+      [480, 320],
+      [568, 320],
+      [640, 360],
+      [844, 390],
+      [768, 1024],
+      [1024, 768],
+      [1280, 720],
+      [1440, 900],
+      [1920, 1080]
+    ],
+    "old": {
+      "master": {
+        "count": 15,
+        "transfer": {
+          "pass": 7,
+          "failures": [
+            [320, 480, "import", "export"],
+            [320, 568, "import", "export"],
+            [360, 640, "import", "export"],
+            [375, 667, "import", "export"],
+            [480, 320, "import", "export"],
+            [568, 320, "import", "export"],
+            [640, 360, "import", "export"],
+            [844, 390, "import", "export"]
+          ]
+        },
+        "preview": {
+          "pass": 4,
+          "failures": [
+            [320, 480, "file"],
+            [320, 568, "file"],
+            [360, 640, "file"],
+            [375, 667, "file"],
+            [390, 844, "file"],
+            [480, 320, "file"],
+            [568, 320, "file"],
+            [640, 360, "file"],
+            [844, 390, "file"],
+            [1024, 768, "file"],
+            [1280, 720, "file"]
+          ]
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      },
+      "player": {
+        "count": 15,
+        "transfer": {
+          "pass": 9,
+          "failures": [
+            [320, 480, "import", "export"],
+            [320, 568, "import", "export"],
+            [480, 320, "import", "export"],
+            [568, 320, "import", "export"],
+            [640, 360, "import", "export"],
+            [844, 390, "import"]
+          ]
+        },
+        "preview": {
+          "pass": 8,
+          "failures": [
+            [320, 480, "file"],
+            [320, 568, "file"],
+            [360, 640, "file"],
+            [480, 320, "file"],
+            [568, 320, "file"],
+            [640, 360, "file"],
+            [844, 390, "file"]
+          ]
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      }
+    },
+    "new": {
+      "master": {
+        "count": 15,
+        "transfer": {
+          "pass": 15,
+          "failures": []
+        },
+        "preview": {
+          "pass": 15,
+          "failures": []
+        },
+        "saveHere": {
+          "pass": 15,
+          "failures": []
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      },
+      "player": {
+        "count": 15,
+        "transfer": {
+          "pass": 15,
+          "failures": []
+        },
+        "preview": {
+          "pass": 15,
+          "failures": []
+        },
+        "saveHere": {
+          "pass": 15,
+          "failures": []
+        },
+        "maxOverflow": 0,
+        "minActionHeight": 44
+      }
+    }
+  },
+  "example480x320": {
+    "old": {
+      "role": "player",
+      "w": 480,
+      "h": 320,
+      "entry": {
+        "overflow": 0,
+        "scroll": 0,
+        "export": [142, 44, 332, -132, false],
+        "import": [426, 51, 396, -203, false]
+      },
+      "review": {
+        "overflow": 0,
+        "scroll": 787,
+        "file": [426, 25, -276, 495, false],
+        "confirm": [178, 44, 129, 71, true],
+        "cancel": [80, 44, 129, 71, true]
+      }
+    },
+    "new": {
+      "role": "player",
+      "w": 480,
+      "h": 320,
+      "entry": {
+        "overflow": 0,
+        "scroll": 0,
+        "save": [152, 44, 86, 114, true],
+        "export": [129, 44, 86, 114, true],
+        "import": [129, 44, 86, 114, true]
+      },
+      "review": {
+        "overflow": 0,
+        "scroll": 0,
+        "file": [426, 20, 42, 183, true],
+        "confirm": [279, 44, 194, 6, true],
+        "cancel": [139, 44, 194, 6, true]
+      }
+    }
+  }
+}

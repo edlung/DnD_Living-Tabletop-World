@@ -6,17 +6,54 @@ import { chromium, expect, webkit } from '@playwright/test';
 import { checkFrames, checkMotion, checkPages, snapshot } from './verify-views.mjs';
 import { checkStage, checkPhone, contents, openTV, showPlace } from './verify-stage.mjs';
 import { checkMobile } from './verify-mobile.mjs';
+import { checkPhoneSheet } from './verify-phone-sheet.mjs';
+import { checkDisplay } from './verify-display.mjs';
+import { checkBattle } from './verify-battle.mjs';
+import { checkQuick } from './verify-quick.mjs';
 import { checkReader } from './verify-reader.mjs';
+import { checkDice } from './verify-dice.mjs';
 import { checkPublicRolls } from './verify-public-rolls.mjs';
 import { checkCouncil } from './verify-council.mjs';
 import { checkDepth } from './verify-depth.mjs';
 import { checkEvening } from './verify-evening.mjs';
 import { checkHeroes } from './verify-heroes.mjs';
+import { checkPulses } from './verify-pulses.mjs';
+import { checkCharms } from './verify-charms.mjs';
+import { checkArea } from './verify-area.mjs';
+import { checkSpells } from './verify-spells.mjs';
+import { checkGrip } from './verify-grip.mjs';
+import { checkTactics } from './verify-tactics.mjs';
+import { checkReach } from './verify-reach.mjs';
+import { checkActions } from './verify-actions.mjs';
+import { checkMovement } from './verify-movement.mjs';
+import { checkSight } from './verify-sight.mjs';
+import { checkAttacks } from './verify-attacks.mjs';
+import { checkEffects } from './verify-effects.mjs';
+import { checkGear } from './verify-gear.mjs';
+import { checkCraft } from './verify-craft.mjs';
+import { checkMarket } from './verify-market.mjs';
+import { checkLoot } from './verify-loot.mjs';
+import { checkRoad } from './verify-road.mjs';
+import { checkCamp } from './verify-camp.mjs';
+import { checkWeather } from './verify-weather.mjs';
+import { checkCalendar } from './verify-calendar.mjs';
+import { checkDecisions } from './verify-decisions.mjs';
+import { checkClues } from './verify-clues.mjs';
+import { checkContacts } from './verify-contacts.mjs';
+import { checkWorldMap } from './verify-world-map.mjs';
+import { checkQuests } from './verify-quests.mjs';
+import { checkGrowth } from './verify-growth.mjs';
+import { checkLife } from './verify-life.mjs';
 import { checkHealth } from './verify-health.mjs';
 import { checkSession } from './verify-session.mjs';
 import { checkMechanics } from './verify-mechanics.mjs';
 import { repairs } from './verify-repairs.mjs';
 import { checkInterface } from './verify-interface.mjs';
+import { checkPowers } from './verify-powers.mjs';
+import { checkInventory } from './verify-inventory.mjs';
+import { checkLan } from './verify-lan.mjs';
+import { checkStart } from './verify-start.mjs';
+import { checkResume } from './verify-resume.mjs';
 import { checkBackup } from './verify-backup.mjs';
 
 // Observe the default short-lived public receipt concurrently with the roll.
@@ -78,8 +115,9 @@ try {
   await dm.keyboard.press('ArrowRight');
   await expect(dm.locator('h1')).toHaveText('Пристань и маленький выбор');
   await dm.reload();
-  await expect(dm.locator('h1')).toHaveText('Три одинаковых звона');
+  await expect(dm.locator('h1')).toHaveText('Пристань и маленький выбор');
   await contents(dm);
+  await expect(dm.locator('[data-shortcut="1"]')).toContainText('К закладке');
   await expect(dm.locator('[data-scene-link]')).toHaveCount(36);
   await dm.locator('[data-scene-link]').last().click();
   await expect(dm.getByRole('button', { name: 'Следующая сцена' })).toBeDisabled();
@@ -161,7 +199,7 @@ try {
       !loads
         .get(p)
         .some((path) =>
-          /(?:council(?:-stories|-view)?|hero-scenes|dm-book|cast\.generated|materials\.generated|scene-cues|book|journal|reader|storyboard|projector|battle|encounter-health|reading|scene-checks|navigation|stage|atlas)\.js$/.test(
+          /(?:council(?:-stories|-view)?|hero-scenes|dm-book|cast\.generated|materials\.generated|scene-cues|book|journal|reader|reader-tools|quick-scene|catalog|storyboard|projector|battle|combat-desk|encounter-health|reading|scene-checks|navigation|stage|atlas)\.js$/.test(
             path,
           ),
         ),
@@ -169,7 +207,7 @@ try {
   }
   await snapshot(player, 'player-phone', true);
   await snapshot(activeTV, 'tv');
-  await player.getByRole('button', { name: 'Сменить героя' }).click();
+  await player.getByRole('button', { name: 'Выбрать героя' }).click();
   await player.getByRole('button', { name: /Финн Меднолист/ }).click();
   await expect(player.locator('h1')).toHaveText('Финн Меднолист');
   await player.getByRole('button', { name: 'Уменьшить здоровье' }).click();
@@ -181,13 +219,50 @@ try {
   assert.deepEqual(attempts, []);
   assert.deepEqual(errors, []);
   await context.close();
+  await checkDisplay(browser, entry);
+  await checkBattle(browser, entry);
+  await checkQuick(browser, entry);
   await checkMobile(browser, entry, playerEntry);
+  await checkPhoneSheet(browser, playerEntry);
   await repairs(browser, entry, playerEntry);
   await checkBackup(browser, entry, playerEntry);
+  await checkResume(browser, entry, playerEntry);
+  await checkStart(browser, entry, playerEntry);
+  await checkLan(browser, entry);
+  await checkInventory(browser, entry);
+  await checkPowers(browser, entry, playerEntry);
   await checkInterface(browser, entry, playerEntry);
   await checkSession(browser, entry, playerEntry);
   await checkPublicRolls(browser, entry, playerEntry);
+  await checkDice(browser, entry, playerEntry);
   await checkHealth(browser, entry, playerEntry);
+  await checkLife(browser, entry, playerEntry);
+  await checkGrowth(browser, entry, playerEntry);
+  await checkQuests(browser, entry, playerEntry);
+  await checkContacts(browser, entry, playerEntry);
+  await checkRoad(browser, entry, playerEntry);
+  await checkLoot(browser, entry, playerEntry);
+  await checkMarket(browser, entry, playerEntry);
+  await checkCraft(browser, entry, playerEntry);
+  await checkGear(browser, entry, playerEntry);
+  await checkEffects(browser, entry, playerEntry);
+  await checkAttacks(browser, entry, playerEntry);
+  await checkSight(browser, entry, playerEntry);
+  await checkMovement(browser, entry);
+  await checkActions(browser, entry);
+  await checkReach(browser, entry);
+  await checkTactics(browser, entry);
+  await checkGrip(browser, entry);
+  await checkSpells(browser, entry);
+  await checkArea(browser, entry);
+  await checkCharms(browser, entry);
+  await checkPulses(browser, entry);
+  await checkCamp(browser, entry, playerEntry);
+  await checkWeather(browser, entry, playerEntry);
+  await checkCalendar(browser, entry, playerEntry);
+  await checkDecisions(browser, entry, playerEntry);
+  await checkClues(browser, entry, playerEntry);
+  await checkWorldMap(browser, entry, playerEntry);
   await checkEvening(browser, entry, playerEntry);
   await checkDepth(browser, entry, playerEntry);
   await checkCouncil(browser, entry, playerEntry);

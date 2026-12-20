@@ -1,0 +1,10 @@
+{
+  "browser": "webkit",
+  "contested": "Всплеск действий",
+  "attempts": 2,
+  "committed": 1,
+  "feedback": "Способности изменились. Сверьте остаток и повторите действие.",
+  "staleFormBlocked": true,
+  "concurrentHeroUpdates": 2,
+  "storedAfterBookReload": ["0 / 2", "0 / 1"]
+}

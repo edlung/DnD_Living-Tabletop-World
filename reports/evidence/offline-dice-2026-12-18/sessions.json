@@ -1,0 +1,380 @@
+{
+  "chromium": {
+    "route": "first",
+    "scenes": 36,
+    "materials": 31,
+    "battles": 2,
+    "checks": 16,
+    "success": 10,
+    "network": [],
+    "errors": [],
+    "mismatches": [],
+    "receipts": [
+      {
+        "i": 2,
+        "actor": "asya",
+        "key": "perception",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 17,
+        "total": 20,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 5,
+        "actor": "finn",
+        "key": "survival",
+        "dc": 11,
+        "formula": "D20 +3",
+        "face": 17,
+        "total": 20,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 10,
+        "actor": "tess",
+        "key": "dex",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 10,
+        "total": 13,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 11,
+        "actor": "tess",
+        "key": "investigation",
+        "dc": 12,
+        "formula": "D20 +6",
+        "face": 2,
+        "total": 8,
+        "shared": true,
+        "outcome": false
+      },
+      {
+        "i": 7,
+        "actor": "finn",
+        "key": "nature",
+        "dc": 11,
+        "formula": "D20 +0",
+        "face": 16,
+        "total": 16,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 8,
+        "actor": "finn",
+        "key": "str",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 6,
+        "total": 9,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 13,
+        "actor": "asya",
+        "key": "persuasion",
+        "dc": 11,
+        "formula": "D20 +4",
+        "face": 1,
+        "total": 5,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 14,
+        "actor": "tess",
+        "key": "arcana",
+        "dc": 12,
+        "formula": "D20 +2",
+        "face": 17,
+        "total": 19,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 16,
+        "actor": "tess",
+        "key": "investigation",
+        "dc": 12,
+        "formula": "D20 +6",
+        "face": 14,
+        "total": 20,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 17,
+        "actor": "tess",
+        "key": "dex",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 9,
+        "total": 12,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 22,
+        "actor": "asya",
+        "key": "insight",
+        "dc": 11,
+        "formula": "D20 +5",
+        "face": 10,
+        "total": 15,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 23,
+        "actor": "asya",
+        "key": "performance",
+        "dc": 10,
+        "formula": "D20 +2",
+        "face": 7,
+        "total": 9,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 19,
+        "actor": "asya",
+        "key": "perception",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 6,
+        "total": 9,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 20,
+        "actor": "finn",
+        "key": "survival",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 2,
+        "total": 5,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 29,
+        "actor": "asya",
+        "key": "persuasion",
+        "dc": 12,
+        "formula": "D20 +4",
+        "face": 9,
+        "total": 13,
+        "shared": true,
+        "outcome": true
+      },
+      {
+        "i": 31,
+        "actor": "finn",
+        "key": "str",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 12,
+        "total": 15,
+        "shared": false,
+        "outcome": true
+      }
+    ]
+  },
+  "webkit": {
+    "route": "second",
+    "scenes": 36,
+    "materials": 31,
+    "battles": 2,
+    "checks": 16,
+    "success": 11,
+    "network": [],
+    "errors": [],
+    "mismatches": [],
+    "receipts": [
+      {
+        "i": 2,
+        "actor": "asya",
+        "key": "perception",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 6,
+        "total": 9,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 5,
+        "actor": "finn",
+        "key": "survival",
+        "dc": 11,
+        "formula": "D20 +3",
+        "face": 5,
+        "total": 8,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 10,
+        "actor": "tess",
+        "key": "dex",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 18,
+        "total": 21,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 11,
+        "actor": "tess",
+        "key": "investigation",
+        "dc": 12,
+        "formula": "D20 +6",
+        "face": 11,
+        "total": 17,
+        "shared": true,
+        "outcome": true
+      },
+      {
+        "i": 7,
+        "actor": "finn",
+        "key": "nature",
+        "dc": 11,
+        "formula": "D20 +0",
+        "face": 13,
+        "total": 13,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 8,
+        "actor": "finn",
+        "key": "str",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 13,
+        "total": 16,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 13,
+        "actor": "asya",
+        "key": "persuasion",
+        "dc": 11,
+        "formula": "D20 +4",
+        "face": 5,
+        "total": 9,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 14,
+        "actor": "tess",
+        "key": "arcana",
+        "dc": 12,
+        "formula": "D20 +2",
+        "face": 3,
+        "total": 5,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 16,
+        "actor": "tess",
+        "key": "investigation",
+        "dc": 12,
+        "formula": "D20 +6",
+        "face": 6,
+        "total": 12,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 17,
+        "actor": "tess",
+        "key": "dex",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 11,
+        "total": 14,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 22,
+        "actor": "asya",
+        "key": "insight",
+        "dc": 11,
+        "formula": "D20 +5",
+        "face": 9,
+        "total": 14,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 23,
+        "actor": "asya",
+        "key": "performance",
+        "dc": 10,
+        "formula": "D20 +2",
+        "face": 10,
+        "total": 12,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 19,
+        "actor": "asya",
+        "key": "perception",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 1,
+        "total": 4,
+        "shared": false,
+        "outcome": false
+      },
+      {
+        "i": 20,
+        "actor": "finn",
+        "key": "survival",
+        "dc": 12,
+        "formula": "D20 +3",
+        "face": 16,
+        "total": 19,
+        "shared": false,
+        "outcome": true
+      },
+      {
+        "i": 29,
+        "actor": "asya",
+        "key": "persuasion",
+        "dc": 12,
+        "formula": "D20 +4",
+        "face": 11,
+        "total": 15,
+        "shared": true,
+        "outcome": true
+      },
+      {
+        "i": 31,
+        "actor": "finn",
+        "key": "str",
+        "dc": 10,
+        "formula": "D20 +3",
+        "face": 8,
+        "total": 11,
+        "shared": false,
+        "outcome": true
+      }
+    ]
+  }
+}

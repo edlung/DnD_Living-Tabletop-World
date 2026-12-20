@@ -1,0 +1,40 @@
+{
+  "finn": {
+    "resources": [
+      {
+        "resource": "second-wind",
+        "max": 2,
+        "recharge": "short-one"
+      },
+      {
+        "resource": "action-surge",
+        "max": 1,
+        "recharge": "short-all"
+      }
+    ],
+    "slots": [],
+    "sneakAttackDice": 0,
+    "combinations": 6,
+    "comparisons": 12
+  },
+  "tess": {
+    "resources": [],
+    "slots": [],
+    "sneakAttackDice": 2,
+    "combinations": 1,
+    "comparisons": 2
+  },
+  "asya": {
+    "resources": [
+      {
+        "resource": "channel-divinity",
+        "max": 2,
+        "recharge": "short-one"
+      }
+    ],
+    "slots": [4, 2],
+    "sneakAttackDice": 0,
+    "combinations": 45,
+    "comparisons": 90
+  }
+}

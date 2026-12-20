@@ -1,0 +1,14 @@
+{
+  "cases": 246000,
+  "hit": 80032,
+  "miss": 153668,
+  "critical": 12300,
+  "absorbChecks": 3030,
+  "zeroDamage": 20176,
+  "firstCriticalBonus": "included once",
+  "damagePacks": ["1d4", "1d6", "1d8", "2d6"],
+  "adv": [-1, 0, 1],
+  "ac": [1, 11, 13, 40, 99],
+  "modifier": [-20, 0, 3, 5, 20],
+  "extra": [-20, 0, 20]
+}

@@ -1,0 +1,194 @@
+{
+  "legacy": {
+    "book": {
+      "sourceVersion": 11,
+      "allOldRecordsMatched": true,
+      "versionWithMap": 12,
+      "roundTripMatched": true,
+      "extraKeys": ["inventory", "world"]
+    },
+    "player": {
+      "sourceVersion": 11,
+      "allOldRecordsMatched": true,
+      "versionWithMap": 12,
+      "roundTripMatched": true,
+      "extraKeys": ["sheetAdventure", "sheetChart"]
+    }
+  },
+  "chromium": {
+    "slotCheck": {
+      "sheet": [
+        {
+          "slot": 6,
+          "current": "Облачная Кузница",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 5,
+          "current": "Зеркальный Базар",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 4,
+          "current": "Библиотека Приливов",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 3,
+          "current": "Сад На Спине Черепахи",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 2,
+          "current": "Дом-корабль «Чайник»",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 1,
+          "current": "Фонарная Гавань",
+          "known": 1,
+          "route": 1
+        }
+      ],
+      "book": [
+        {
+          "slot": 6,
+          "current": "Облачная Кузница",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 5,
+          "current": "Зеркальный Базар",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 4,
+          "current": "Библиотека Приливов",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 3,
+          "current": "Сад На Спине Черепахи",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 2,
+          "current": "Дом-корабль «Чайник»",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 1,
+          "current": "Фонарная Гавань",
+          "known": 1,
+          "route": 1
+        }
+      ]
+    },
+    "bounds": {
+      "invalidCopiesRejected": 4,
+      "onQuotaFailure": 119,
+      "limit": 120,
+      "undo": 119,
+      "checkedSites": 4,
+      "visitedLocked": true
+    }
+  },
+  "webkit": {
+    "slotCheck": {
+      "sheet": [
+        {
+          "slot": 6,
+          "current": "Облачная Кузница",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 5,
+          "current": "Зеркальный Базар",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 4,
+          "current": "Библиотека Приливов",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 3,
+          "current": "Сад На Спине Черепахи",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 2,
+          "current": "Дом-корабль «Чайник»",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 1,
+          "current": "Фонарная Гавань",
+          "known": 1,
+          "route": 1
+        }
+      ],
+      "book": [
+        {
+          "slot": 6,
+          "current": "Облачная Кузница",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 5,
+          "current": "Зеркальный Базар",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 4,
+          "current": "Библиотека Приливов",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 3,
+          "current": "Сад На Спине Черепахи",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 2,
+          "current": "Дом-корабль «Чайник»",
+          "known": 1,
+          "route": 1
+        },
+        {
+          "slot": 1,
+          "current": "Фонарная Гавань",
+          "known": 1,
+          "route": 1
+        }
+      ]
+    },
+    "bounds": {
+      "invalidCopiesRejected": 4,
+      "onQuotaFailure": 119,
+      "limit": 120,
+      "undo": 119,
+      "checkedSites": 4,
+      "visitedLocked": true
+    }
+  }
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "phase": "skills",
+    "label": "d20 · сразу себе",
+    "size": 13,
+    "bold": false,
+    "ratio": 9.96,
+    "limit": 4.5
+  },
+  {
+    "phase": "skills",
+    "label": "Настроить",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.23,
+    "limit": 4.5
+  },
+  {
+    "phase": "skills",
+    "label": "К оружию",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.05,
+    "limit": 4.5
+  },
+  {
+    "phase": "skills",
+    "label": "Анализ",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.36,
+    "limit": 4.5
+  },
+  {
+    "phase": "skills",
+    "label": "+6",
+    "size": 14,
+    "bold": true,
+    "ratio": 11.43,
+    "limit": 4.5
+  },
+  {
+    "phase": "ready",
+    "label": "Тэс Быстрый Стежок · d20 +6 · Итог от 7 до 26",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.14,
+    "limit": 4.5
+  },
+  {
+    "phase": "ready",
+    "label": "Кто видит бросок",
+    "size": 21,
+    "bold": true,
+    "ratio": 12.62,
+    "limit": 3
+  },
+  {
+    "phase": "ready",
+    "label": "Только я",
+    "size": 13,
+    "bold": false,
+    "ratio": 11.2,
+    "limit": 4.5
+  },
+  {
+    "phase": "ready",
+    "label": "Всем на ТВ",
+    "size": 13,
+    "bold": false,
+    "ratio": 12.64,
+    "limit": 4.5
+  },
+  {
+    "phase": "ready",
+    "label": "Своё окно ТВ на этом устройстве.",
+    "size": 13,
+    "bold": false,
+    "ratio": 7.44,
+    "limit": 4.5
+  },
+  {
+    "phase": "ready",
+    "label": "Бросить",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "Тэс Быстрый Стежок",
+    "size": 12,
+    "bold": false,
+    "ratio": 12.41,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "Только я",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.26,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "Анализ",
+    "size": 30,
+    "bold": true,
+    "ratio": 13.98,
+    "limit": 3
+  },
+  {
+    "phase": "sheet",
+    "label": "Итог ·",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.43,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "d20 +6",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.54,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "13",
+    "size": 57,
+    "bold": true,
+    "ratio": 12.8,
+    "limit": 3
+  },
+  {
+    "phase": "sheet",
+    "label": "Грань 7 +6 = 13",
+    "size": 20.678,
+    "bold": false,
+    "ratio": 15.79,
+    "limit": 4.5
+  },
+  {
+    "phase": "sheet",
+    "label": "Закрыть",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.06,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "К броску",
+    "size": 13,
+    "bold": false,
+    "ratio": 13.09,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "Только в этом окне до перезагрузки. Сначала новые.",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.66,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "Анализ",
+    "size": 21,
+    "bold": true,
+    "ratio": 11.46,
+    "limit": 3
+  },
+  {
+    "phase": "history",
+    "label": "Тэс Быстрый Стежок · d20 +6",
+    "size": 15,
+    "bold": false,
+    "ratio": 11.38,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "7 +6 = 13",
+    "size": 15,
+    "bold": true,
+    "ratio": 8.2,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "Только я",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.28,
+    "limit": 4.5
+  },
+  {
+    "phase": "history",
+    "label": "Подготовить",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.82,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "d20",
+    "size": 18,
+    "bold": true,
+    "ratio": 12.53,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "d4",
+    "size": 18,
+    "bold": true,
+    "ratio": 12.74,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "d6",
+    "size": 18,
+    "bold": true,
+    "ratio": 12.74,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "d8",
+    "size": 18,
+    "bold": true,
+    "ratio": 12.83,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "2d6",
+    "size": 18,
+    "bold": true,
+    "ratio": 12.83,
+    "limit": 4.5
+  },
+  {
+    "phase": "dice",
+    "label": "Модификатор",
+    "size": 21,
+    "bold": true,
+    "ratio": 12.74,
+    "limit": 3
+  },
+  {
+    "phase": "dice",
+    "label": "d20 · Итог от 1 до 20",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.04,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Условие проверки",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.94,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Внимательность или анализ Сл 10 — заметить удобный момент и поймать фонарь; основная улика выдаётся автоматически при осмотре.",
+    "size": 18,
+    "bold": false,
+    "ratio": 12.81,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Герой",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.36,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Проверка",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.29,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Финн Меднолист · d20 +3 · Сл 10",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.62,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Для успеха на d20 нужно 7+",
+    "size": 15,
+    "bold": false,
+    "ratio": 7.21,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Ввести бросок вручную",
+    "size": 15,
+    "bold": false,
+    "ratio": 12.64,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "6 +3 = 9 · Только мастеру",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.52,
+    "limit": 4.5
+  },
+  {
+    "phase": "scene",
+    "label": "Сверить со Сл",
+    "size": 14,
+    "bold": false,
+    "ratio": 13,
+    "limit": 4.5
+  },
+  {
+    "phase": "error",
+    "label": "Введите целое число от 4 до 23",
+    "size": 14,
+    "bold": false,
+    "ratio": 7.52,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Финн Меднолист",
+    "size": 12,
+    "bold": false,
+    "ratio": 11.8,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Общий бросок · Результат на ТВ",
+    "size": 14,
+    "bold": false,
+    "ratio": 13.48,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Внимательность",
+    "size": 64,
+    "bold": true,
+    "ratio": 12.12,
+    "limit": 3
+  },
+  {
+    "phase": "book",
+    "label": "Итог ·",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.11,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "d20 +3",
+    "size": 14,
+    "bold": false,
+    "ratio": 11.28,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "18",
+    "size": 102.4,
+    "bold": true,
+    "ratio": 11.23,
+    "limit": 3
+  },
+  {
+    "phase": "book",
+    "label": "Грань 15 +3 = 18",
+    "size": 17.64,
+    "bold": false,
+    "ratio": 14.81,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Сл 10 · Успех",
+    "size": 19.08,
+    "bold": true,
+    "ratio": 12.67,
+    "limit": 3
+  },
+  {
+    "phase": "book",
+    "label": "Выше сложности на 8",
+    "size": 15.84,
+    "bold": false,
+    "ratio": 13.61,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Закрыть",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "book",
+    "label": "Скрыть показ",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "tv",
+    "label": "Финн Меднолист",
+    "size": 28.08,
+    "bold": false,
+    "ratio": 12.51,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "Внимательность",
+    "size": 59.28,
+    "bold": true,
+    "ratio": 13.15,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "Итог ·",
+    "size": 28.08,
+    "bold": false,
+    "ratio": 11.41,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "d20 +3",
+    "size": 28.08,
+    "bold": false,
+    "ratio": 11.26,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "18",
+    "size": 117,
+    "bold": true,
+    "ratio": 11.84,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "Грань 15 +3 = 18",
+    "size": 31.2,
+    "bold": false,
+    "ratio": 15.93,
+    "limit": 3
+  },
+  {
+    "phase": "tv",
+    "label": "Убрать итог",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.69,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Финн Меднолист",
+    "size": 12,
+    "bold": false,
+    "ratio": 12,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Общий бросок · Результат на ТВ",
+    "size": 14,
+    "bold": false,
+    "ratio": 12.6,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Внимательность",
+    "size": 25,
+    "bold": true,
+    "ratio": 11.39,
+    "limit": 3
+  },
+  {
+    "phase": "small",
+    "label": "Итог ·",
+    "size": 14,
+    "bold": false,
+    "ratio": 8.29,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "d20 +3",
+    "size": 14,
+    "bold": false,
+    "ratio": 10.52,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "18",
+    "size": 51,
+    "bold": true,
+    "ratio": 10.37,
+    "limit": 3
+  },
+  {
+    "phase": "small",
+    "label": "Грань 15 +3 = 18",
+    "size": 16,
+    "bold": false,
+    "ratio": 12.58,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Сл 10 · Успех",
+    "size": 17,
+    "bold": true,
+    "ratio": 12.86,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Выше сложности на 8",
+    "size": 14,
+    "bold": false,
+    "ratio": 14.66,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Закрыть",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.22,
+    "limit": 4.5
+  },
+  {
+    "phase": "small",
+    "label": "Скрыть показ",
+    "size": 13,
+    "bold": false,
+    "ratio": 16.06,
+    "limit": 4.5
+  }
+]

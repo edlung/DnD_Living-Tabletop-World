@@ -1,0 +1,566 @@
+[
+  {
+    "engine": "chromium",
+    "edition": "old",
+    "all": {
+      "cases": 39,
+      "queue": 0,
+      "health": 0,
+      "previous": 33,
+      "undo": 12,
+      "dice": 0
+    },
+    "desktop": {
+      "cases": 18,
+      "queue": 0,
+      "health": 0,
+      "previous": 18,
+      "undo": 6,
+      "dice": 0
+    },
+    "scrollWidthExcess": 0,
+    "blockedControls": 0,
+    "countsByViewport": [
+      {
+        "width": 320,
+        "height": 480,
+        "queue": 0,
+        "health": 0,
+        "previous": 0,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "queue": 0,
+        "health": 0,
+        "previous": 0,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "edition": "new",
+    "all": {
+      "cases": 39,
+      "queue": 36,
+      "health": 36,
+      "previous": 36,
+      "undo": 36,
+      "dice": 39
+    },
+    "desktop": {
+      "cases": 18,
+      "queue": 18,
+      "health": 18,
+      "previous": 18,
+      "undo": 18,
+      "dice": 18
+    },
+    "scrollWidthExcess": 0,
+    "blockedControls": 0,
+    "countsByViewport": [
+      {
+        "width": 320,
+        "height": 480,
+        "queue": 3,
+        "health": 3,
+        "previous": 0,
+        "undo": 0,
+        "dice": 3
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "old",
+    "all": {
+      "cases": 39,
+      "queue": 0,
+      "health": 0,
+      "previous": 33,
+      "undo": 12,
+      "dice": 0
+    },
+    "desktop": {
+      "cases": 18,
+      "queue": 0,
+      "health": 0,
+      "previous": 18,
+      "undo": 6,
+      "dice": 0
+    },
+    "scrollWidthExcess": 0,
+    "blockedControls": 0,
+    "countsByViewport": [
+      {
+        "width": 320,
+        "height": 480,
+        "queue": 0,
+        "health": 0,
+        "previous": 0,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "queue": 0,
+        "health": 0,
+        "previous": 0,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 0,
+        "dice": 0
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 0
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "edition": "new",
+    "all": {
+      "cases": 39,
+      "queue": 36,
+      "health": 36,
+      "previous": 36,
+      "undo": 36,
+      "dice": 39
+    },
+    "desktop": {
+      "cases": 18,
+      "queue": 18,
+      "health": 18,
+      "previous": 18,
+      "undo": 18,
+      "dice": 18
+    },
+    "scrollWidthExcess": 0,
+    "blockedControls": 0,
+    "countsByViewport": [
+      {
+        "width": 320,
+        "height": 480,
+        "queue": 3,
+        "health": 3,
+        "previous": 0,
+        "undo": 0,
+        "dice": 3
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 568,
+        "height": 320,
+        "queue": 0,
+        "health": 0,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 667,
+        "height": 375,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 768,
+        "height": 1024,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 800,
+        "height": 600,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1024,
+        "height": 640,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "queue": 3,
+        "health": 3,
+        "previous": 3,
+        "undo": 3,
+        "dice": 3
+      }
+    ]
+  }
+]

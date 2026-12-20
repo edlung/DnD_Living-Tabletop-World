@@ -100,7 +100,7 @@
           .map((k) => companion(id, k, d))
           .join('')}</div>
       </section>
-      <p class="path-rules">${sheet ? 'Записи хранятся на этом устройстве. На одном устройстве уговор виден обоим героям. На разных договоритесь, кто его ведёт.' : 'Записывайте только то, что игроки согласились рассказать. Листы ведутся отдельно.'} Уровень и характеристики прежние. Для отмены откройте «Сохранения» и проверьте историю изменений.</p>`;
+      <p class="path-rules">${sheet ? 'Записи хранятся на этом устройстве. На одном устройстве уговор виден обоим героям. На разных договоритесь, кто его ведёт.' : 'Записывайте только то, что игроки согласились рассказать. Листы ведутся отдельно.'} Передача опыта здесь — часть истории. Для очков опыта и повышения откройте «Опыт и уровни» в книге или нажмите на уровень в листе. Для отмены откройте «Сохранения» и проверьте историю изменений.</p>`;
   }
 
   function question(id, { kind, arg, base }) {
@@ -196,7 +196,7 @@
       'Мой путь' +
       (drafts.has(id) ? ' · Черновик' : hint === 'Два пути' ? ' и уговоры' : ' · ' + hint);
   }
-  function mount(host, scene = null, selected = ids[0], partner) {
+  function mount(host, scene = null, selected = ids[0], partner, progress) {
     host.classList.add('ledger', 'hero-paths');
     function show(id, focus) {
       if (!host.isConnected) return;
@@ -225,6 +225,14 @@
       }
       if (drafts.has(id)) return begin(drafts.get(id));
       host.innerHTML = overview(id, d, scene);
+      if (sheet || progress) {
+        const jump = document.createElement('button');
+        jump.className = 'paper-action';
+        jump.dataset.pathGrowth = id;
+        jump.textContent = 'Опыт и уровень · ' + short(id);
+        jump.onclick = () => (sheet ? window.SheetGrowth.open(id) : progress(id));
+        find('[data-personal]').before(jump);
+      }
       bindTabs();
       function jump(s) {
         const node = find(s);

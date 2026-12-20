@@ -1,0 +1,410 @@
+camp-link {
+  display: block;
+  min-width: 0;
+}
+#panel camp-link button[data-camp-open],
+.player-desk .hero-card camp-link button[data-camp-open],
+.fight-powers camp-link button[data-camp-open] {
+  display: grid;
+  grid-template-columns: 30px 1fr 12px;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 48px;
+  margin: 7px 0;
+  background: linear-gradient(120deg, #344436, #30534a);
+  border: 1px solid #829d85;
+  border-radius: 9px;
+  padding: 8px 13px;
+  white-space: normal;
+  color: #fff9e8;
+  text-transform: none;
+  font: 600 16px/1.27 var(--sans);
+  cursor: pointer;
+}
+#panel camp-link button[data-active='true'],
+.player-desk .hero-card camp-link button[data-active='true'] {
+  background: linear-gradient(105deg, #72411e, #804928);
+  border-color: #e6b96f;
+}
+:is(#panel, .player-desk .hero-card, .fight-powers) camp-link button[data-camp-open] :is(svg, b) {
+  color: #f7d89d;
+  width: 100%;
+  font-size: 24px;
+}
+:is(#panel, .player-desk .hero-card, .fight-powers)
+  camp-link
+  button[data-camp-open]
+  :is(small, strong) {
+  display: block;
+  text-align: left;
+  color: inherit;
+  font: inherit;
+  margin: 0;
+  letter-spacing: normal;
+}
+:is(#panel, .player-desk .hero-card, .fight-powers) camp-link button[data-camp-open] small {
+  font-size: 14px;
+  color: #ffe6b5;
+}
+camp-link button:is(:hover, :focus-visible) {
+  outline: 3px solid #d69e4c;
+  outline-offset: 1px;
+}
+dialog.camp {
+  --paper: #f6efdc;
+  --edge: #bbae90;
+  --ink: #1b3141;
+  --green: #22564d;
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  width: min(650px, 96vw);
+  max-width: 96vw;
+  max-height: 94vh;
+  max-height: 94dvh;
+  border: 1px solid #ceae78;
+  border-radius: 15px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 16px 74px #010814aa;
+  font: 500 16px/1.4 var(--sans);
+  text-align: left;
+  overscroll-behavior: contain;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  color-scheme: light;
+}
+.camp::backdrop {
+  background: #070f20b8;
+  backdrop-filter: blur(4px);
+}
+.camp * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.camp :is(h2, h3, h4, p, fieldset) {
+  margin: 0;
+}
+.camp :is(h2, h3) {
+  font: 700 22px/1.2 var(--serif, Georgia, serif);
+  color: var(--ink);
+  letter-spacing: normal;
+}
+.camp h4 {
+  font-size: 17px;
+}
+.camp :is(small, legend) {
+  display: block;
+  font: 550 14px/1.35 var(--sans);
+  color: #445460;
+}
+.camp header {
+  position: sticky;
+  top: 0;
+  background: #172e40;
+  padding: 9px 16px 12px;
+  color: #fff4d4;
+  z-index: 2;
+  display: grid;
+  gap: 6px;
+}
+.camp header h2 {
+  color: inherit;
+}
+.camp :is(.cp-line, .cp-person > div:first-child, .cp-top > div:first-child) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.camp :is(.cp-body, [data-camp-content], form) {
+  display: grid;
+  gap: 13px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.camp .cp-body {
+  padding: 18px;
+}
+.camp :is([data-camp-conflict], [data-camp-restock], [data-camp-status]):empty {
+  display: none;
+}
+.camp :is(button, input, select, summary, .cp-check) {
+  font: 600 16px/1.25 var(--sans);
+  text-transform: none;
+  color: var(--ink);
+  min-height: 46px;
+  letter-spacing: normal;
+  border: 1px solid var(--edge);
+  padding: 8px 10px;
+  background: #fffbf2;
+  border-radius: 8px;
+  white-space: normal;
+  touch-action: manipulation;
+  scroll-margin-top: 140px;
+}
+.camp :is(button, summary, .cp-check) {
+  cursor: pointer;
+}
+.camp button {
+  display: block;
+  text-align: center;
+}
+.camp header button[type='button'] {
+  color: #fff6de;
+  background: #213e50;
+  border-color: #618296;
+}
+.camp header button[type='button'][aria-pressed='true'] {
+  background: #f8d795;
+  color: #142d3f;
+  border-color: #f8d795;
+}
+.camp header button[data-camp-close] {
+  background: transparent;
+}
+.camp .cp-row button.cp-kind small {
+  color: #39544c;
+}
+.camp .cp-body button:not([aria-pressed='true']):not(.cp-primary) {
+  color: #183448;
+}
+.camp .cp-body button[aria-pressed='true'],
+.camp .cp-body button.cp-primary {
+  background: #22564d;
+  color: #fffaf0;
+}
+.camp :is(input, select) {
+  display: block;
+  width: 100%;
+  font-weight: 500;
+}
+.camp label {
+  display: grid;
+  gap: 5px;
+  font-size: 15px;
+  font-weight: 650;
+}
+.camp .cp-check {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.camp input[type='checkbox'] {
+  accent-color: var(--green);
+  width: 21px;
+  height: 21px;
+  min-height: 0;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+}
+.camp fieldset {
+  padding: 10px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+}
+.camp legend {
+  padding: 0 4px;
+}
+.camp :is(.cp-row, .cp-pair, .cp-group, .cp-meters) {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.camp :is(.cp-group, .cp-row:has(:nth-child(3))) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.camp header nav {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 1.62fr 1.26fr;
+  gap: 5px;
+}
+.camp header button {
+  padding: 4px;
+}
+.camp [data-camp-close] {
+  width: 46px;
+  min-width: 46px;
+  font-size: 25px;
+  background: transparent;
+  border-radius: 50%;
+}
+.camp button[aria-pressed='true'],
+.camp .cp-primary {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff9ec;
+}
+
+.camp button:disabled {
+  opacity: 0.58;
+  cursor: default;
+}
+.camp :is(button, input, select, summary):focus-visible {
+  outline: 3px solid #c58a33;
+  outline-offset: 1px;
+}
+.camp button:not(:disabled):hover {
+  box-shadow: inset 0 0 0 2px #cc904a;
+}
+.camp .cp-top {
+  border-radius: 11px;
+  padding: 13px;
+  background: linear-gradient(120deg, #233f3f, #305c4e);
+  color: #fff6dd;
+  display: grid;
+  gap: 10px;
+}
+.camp .cp-top > div:first-child {
+  justify-content: flex-start;
+}
+.camp .cp-top svg {
+  color: #ffd797;
+  flex-shrink: 0;
+}
+.camp .cp-top small {
+  color: #fae3b1;
+}
+.camp .cp-meters {
+  grid-template-columns: 1fr 1fr 1.55fr;
+  color: #f9e5bc;
+  font-size: 14px;
+}
+.camp .cp-meters > div {
+  background: #112b2d73;
+  padding: 6px 10px;
+  border-radius: 7px;
+}
+.camp .cp-meters strong {
+  display: block;
+  font-weight: 700;
+  font-size: 21px;
+  color: #fff8e8;
+}
+.camp :is(.cp-box, .cp-person) {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid #ccbd9f;
+  border-radius: 10px;
+  background: #fffaf1;
+}
+.camp :is(.cp-notice, [data-camp-status]) {
+  display: grid;
+  gap: 5px;
+  padding: 10px;
+  border-radius: 7px;
+  background: #ffe2af;
+  color: #6c3811;
+  font-weight: 600;
+}
+.camp [data-camp-status] {
+  background: #e1f0df;
+  color: #1c493b;
+}
+.camp .cp-estimate {
+  border-left: 5px solid var(--green);
+}
+.camp .cp-kind {
+  padding: 15px 6px;
+  color: #224d47;
+  background: #fdf8eb;
+  font-size: 20px;
+}
+.camp .cp-kind small {
+  margin-top: 4px;
+}
+.camp .cp-track {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+}
+.camp .cp-track > * {
+  border-radius: 3px;
+  background: #ded9cb;
+  height: 10px;
+}
+.camp .cp-track b {
+  background: #32675d;
+}
+.camp .cp-track[data-high='true'] b {
+  background: #ad5228;
+}
+.camp summary {
+  padding-top: 12px;
+}
+.camp details p {
+  padding: 5px 8px;
+}
+@media (max-width: 500px) {
+  .camp header {
+    padding: 6px 8px 9px;
+  }
+  .camp header h2 {
+    font-size: 19px;
+  }
+  .camp header nav {
+    gap: 3px;
+  }
+  .camp header nav button[type='button'] {
+    padding: 3px 1px;
+    font-size: 14px;
+  }
+  .camp .cp-body {
+    padding: 10px;
+  }
+  .camp :is(.cp-line, .cp-person > div:first-child) {
+    flex-wrap: wrap;
+  }
+  .camp .cp-top {
+    padding: 10px;
+  }
+  .camp .cp-meters {
+    gap: 4px;
+  }
+  .camp .cp-meters > div {
+    padding: 6px 5px;
+    font-size: 13px;
+  }
+  .camp :is(.cp-row, .cp-pair, .cp-group) {
+    gap: 5px;
+  }
+  .camp :is(.cp-row, .cp-group) :is(button, label) {
+    font-size: 15px;
+    padding: 5px 4px;
+  }
+  .camp .cp-row button.cp-kind {
+    font-size: 18px;
+    padding: 12px 5px;
+  }
+  .camp .cp-row .cp-kind small {
+    font-size: 13px;
+  }
+}
+@media (max-width: 359px) {
+  .camp header nav button[type='button'] {
+    font-size: 13px;
+  }
+  .camp .cp-group {
+    grid-template-columns: 1fr;
+  }
+  .camp .cp-meters {
+    grid-template-columns: 1fr 1fr 1.9fr;
+  }
+  .camp .cp-meters > div {
+    font-size: 12px;
+  }
+  .camp .cp-meters strong {
+    font-size: 18px;
+  }
+}
+@media (max-height: 480px) {
+  .camp header {
+    position: static;
+  }
+}

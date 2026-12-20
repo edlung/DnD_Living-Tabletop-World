@@ -1,0 +1,22 @@
+[
+  {
+    "engine": "chromium",
+    "route": "first",
+    "scenes": 36,
+    "checks": 16,
+    "frames": 31,
+    "observations": [],
+    "errors": [],
+    "network": []
+  },
+  {
+    "engine": "webkit",
+    "route": "second",
+    "scenes": 36,
+    "checks": 16,
+    "frames": 31,
+    "observations": [],
+    "errors": [],
+    "network": []
+  }
+]

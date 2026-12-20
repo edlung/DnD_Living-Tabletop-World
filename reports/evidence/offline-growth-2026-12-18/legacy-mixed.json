@@ -1,0 +1,18 @@
+{
+  "engine": "mixed",
+  "source": "previous shipped archives, offline",
+  "sheet": {
+    "from": 9,
+    "to": 10,
+    "level": 4,
+    "health": ["23/24", "30/31"],
+    "secondLevelSlots": ["1/2", "2/3"]
+  },
+  "book": {
+    "from": 9,
+    "to": 10,
+    "level": 4,
+    "health": ["17/24", "28/35"],
+    "unchangedTreasury": 17
+  }
+}

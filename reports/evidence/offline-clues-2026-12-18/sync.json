@@ -1,0 +1,13 @@
+{
+  "masterAndTv": "Chromium",
+  "touchSheets": "WebKit",
+  "matchedAtSequences": [5, 6, 7, 8, 9, 10],
+  "records": 5,
+  "finalKinds": ["clue", "theory", "hint", "mystery", "clue"],
+  "reopenAndRepublish": true,
+  "offlineDraft": "retained, blocked until reconnect",
+  "concurrentEdits": "stale write blocked, private draft preserved and current version loaded",
+  "guestResponses": { "asya": 30, "finn": 30, "tess": 26, "tv": 29 },
+  "hiddenValuesOrSourceCodesFound": 0,
+  "cluesOnTV": 0
+}

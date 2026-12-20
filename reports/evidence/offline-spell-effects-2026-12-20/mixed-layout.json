@@ -1,0 +1,497 @@
+{
+  "layout": [
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "form",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 10
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "asya",
+      "view": "proposal",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 2
+    },
+    {
+      "who": "book",
+      "view": "proposal",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "asya",
+      "view": "active",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "book",
+      "view": "active",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "active",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 3
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 360,
+      "height": 640,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 430,
+      "height": 932,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "finn",
+      "view": "confirm",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 4
+    },
+    {
+      "who": "book",
+      "view": "removal",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttonOverflow": 0,
+      "buttonMinHeight": 44,
+      "controls": 7
+    }
+  ],
+  "privacy": {
+    "caster": {
+      "otherEffect": false,
+      "agreedName": true,
+      "slots": true,
+      "ownEffect": true,
+      "proposed": true,
+      "clock": true
+    },
+    "target": {
+      "otherEffect": false,
+      "agreedName": true,
+      "slots": false,
+      "ownEffect": true,
+      "proposed": true,
+      "clock": true
+    },
+    "tv": {
+      "otherEffect": false,
+      "agreedName": false,
+      "slots": false,
+      "ownEffect": false,
+      "proposed": false,
+      "clock": true
+    }
+  },
+  "replies": {
+    "caster": 37,
+    "target": 37,
+    "tv": 46
+  },
+  "calculation": {
+    "proposed": {
+      "slots": 4,
+      "focus": null,
+      "main": 1,
+      "defense": 11,
+      "active": 0,
+      "sheet": 11
+    },
+    "approved": {
+      "slots": 3,
+      "focus": 2,
+      "main": 0,
+      "defense": 13,
+      "active": 1,
+      "sheet": 13
+    },
+    "refused": {
+      "slots": 3,
+      "focus": 2,
+      "main": 0,
+      "defense": 13,
+      "active": 1,
+      "sheet": 13
+    },
+    "afterRound": {
+      "slots": 3,
+      "focus": 1,
+      "main": 1,
+      "defense": 13,
+      "active": 1,
+      "sheet": 13
+    },
+    "revisited": {
+      "slots": 3,
+      "focus": 1,
+      "main": 1,
+      "defense": 13,
+      "active": 1,
+      "sheet": 13
+    },
+    "lost": {
+      "slots": 3,
+      "focus": null,
+      "main": 1,
+      "defense": 11,
+      "active": 0,
+      "sheet": 11
+    },
+    "undo": {
+      "slots": 3,
+      "focus": 1,
+      "main": 1,
+      "defense": 13,
+      "active": 1,
+      "sheet": 13
+    },
+    "expired": {
+      "slots": 3,
+      "focus": null,
+      "main": 1,
+      "defense": 11,
+      "active": 0,
+      "sheet": 11
+    }
+  }
+}

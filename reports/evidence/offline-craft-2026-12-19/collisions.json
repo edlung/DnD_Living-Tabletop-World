@@ -1,0 +1,266 @@
+[
+  {
+    "engine": "chromium",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "stocks": [4, 8, 4],
+        "copper": 4,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "stocks": [4, 4, 4],
+        "copper": 4,
+        "linen": 4,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "stocks": [4, 4, 4],
+        "copper": 0,
+        "linen": 2,
+        "glass": 0,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 2,
+        "glass": 2,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 1,
+        "glass": 1,
+        "lamps": 1,
+        "upgrades": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 2
+      }
+    ]
+  },
+  {
+    "engine": "chromium",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "stocks": [4, 8, 4],
+        "copper": 4,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "stocks": [4, 4, 4],
+        "copper": 4,
+        "linen": 4,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "stocks": [4, 4, 4],
+        "copper": 0,
+        "linen": 2,
+        "glass": 0,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 2,
+        "glass": 2,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 1,
+        "glass": 1,
+        "lamps": 1,
+        "upgrades": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 2
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "book",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "stocks": [4, 8, 4],
+        "copper": 4,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "stocks": [4, 4, 4],
+        "copper": 4,
+        "linen": 4,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "stocks": [4, 4, 4],
+        "copper": 0,
+        "linen": 2,
+        "glass": 0,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 2,
+        "glass": 2,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 1,
+        "glass": 1,
+        "lamps": 1,
+        "upgrades": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 2
+      }
+    ]
+  },
+  {
+    "engine": "webkit",
+    "role": "player",
+    "rounds": [
+      {
+        "attempts": 2,
+        "receipts": 1,
+        "stocks": [4, 8, 4],
+        "copper": 4,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 2,
+        "stocks": [4, 4, 4],
+        "copper": 4,
+        "linen": 4,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 3,
+        "stocks": [4, 4, 4],
+        "copper": 0,
+        "linen": 2,
+        "glass": 0,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 4,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 2,
+        "glass": 2,
+        "lamps": 2,
+        "upgrades": 0
+      },
+      {
+        "attempts": 2,
+        "receipts": 5,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 1,
+        "glass": 1,
+        "lamps": 1,
+        "upgrades": 1
+      },
+      {
+        "attempts": 2,
+        "receipts": 6,
+        "stocks": [4, 4, 2],
+        "copper": 0,
+        "linen": 0,
+        "glass": 0,
+        "lamps": 0,
+        "upgrades": 2
+      }
+    ]
+  }
+]

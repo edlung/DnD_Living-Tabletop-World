@@ -1,0 +1,15 @@
+{
+  "duplicate": {
+    "effects": [null, null, null],
+    "wis": 5,
+    "con": 1,
+    "payments": [null, null, "actStale"],
+    "amount": 9,
+    "hp": 17,
+    "first": 3,
+    "charges": 1
+  },
+  "save": "Концентрация сохранена · Урон 1 · Телосложение 9 +1 = 10 · СЛ 10",
+  "duration": [10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0],
+  "ended": "Концентрация завершена · Огни · Время вышло"
+}

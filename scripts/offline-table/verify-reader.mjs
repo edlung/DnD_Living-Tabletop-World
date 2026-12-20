@@ -67,6 +67,9 @@ export async function checkReader(dm) {
   await expect(body.locator('img[src="x"]')).toHaveCount(0);
   await close();
   await dm.reload();
+  await expect(dm.locator('h1')).toHaveText('Дом — это куда можно вернуться');
+  await dm.locator('[data-action=chapters]').click();
+  await dm.getByRole('button', { name: 'Вернуться к закладке' }).click();
   await expect(dm.locator('h1')).toHaveText('Ваш стол на празднике');
   await dm.getByRole('button', { name: 'За ширмой' }).click();
   await expect(note).toHaveValue(draft);

@@ -1,0 +1,25 @@
+{
+  "quantity": 6,
+  "distributionCases": 512,
+  "allowed": 84,
+  "refused": 428,
+  "levelUpReadyNotAutomatic": true,
+  "repeatBlocked": true,
+  "existingStackAfterConcurrentAdd": 17,
+  "staleStockChangeRejected": true,
+  "staleWishRejected": true,
+  "cancelNoAward": true,
+  "bagLimitChecked": 48,
+  "stress": {
+    "finds": 15,
+    "itemsPerFind": 8,
+    "nameLength": 99,
+    "quantityPerItem": 990,
+    "wishesPerFind": 3,
+    "retained": 12,
+    "receiptBytes": 24972,
+    "purse": 405,
+    "xpPerHero": 1650
+  },
+  "damagedRecordsRefused": 12
+}

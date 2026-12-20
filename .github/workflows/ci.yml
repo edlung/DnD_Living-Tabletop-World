@@ -192,7 +192,7 @@ jobs:
           path: ~/.cache/ms-playwright
           key: ${{ steps.chromium.outputs.cache-primary-key }}
 
-      - name: Offline book, player, TV and portable archives
+      - name: Offline book, player and TV
         if: matrix.shard == 1
         run: pnpm run offline:check
 

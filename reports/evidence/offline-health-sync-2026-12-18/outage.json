@@ -1,0 +1,15 @@
+{
+  "draft": 6,
+  "offlineSubmit": false,
+  "bookWhileDisconnected": 19,
+  "automaticApply": false,
+  "renewed": 13,
+  "historyBeforeRelease": 3,
+  "visibleAfterRelease": {
+    "currentHp": false,
+    "history": false,
+    "lastChange": false,
+    "flags": false
+  },
+  "controlsLocked": true
+}

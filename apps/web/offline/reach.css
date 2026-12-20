@@ -1,0 +1,107 @@
+/* Use a labelled crossing and a separate decision, not colour alone. */
+.walk [data-walk-risk],
+.strike .reach-note,
+.strike [data-reach-ask] {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: #fae0c3;
+  color: #673006;
+  border-left: 4px solid #ab5620;
+  font: 600 14px/1.35 var(--sans);
+  overflow-wrap: anywhere;
+}
+.walk [data-walk-risk][data-safe='true'] {
+  background: #e0f0e5;
+  color: #155343;
+  border-color: #267256;
+}
+.strike .reach-note strong,
+.strike .reach-note small {
+  display: block;
+}
+.strike .reach-note small {
+  margin-top: 3px;
+}
+.strike .reach-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.strike .reach-controls button {
+  flex: 1 1 130px;
+  min-height: 44px;
+}
+.strike [data-reach-pass] {
+  min-height: 44px;
+}
+.strike [data-reach-stop] {
+  color: #6a310c;
+}
+.strike .rd-deck [data-reach-resume] {
+  background: #145849;
+  color: #fff;
+}
+@media (max-width: 410px) {
+  .walk [data-walk-risk],
+  .strike .reach-note,
+  .strike [data-reach-ask] {
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+  .strike .reach-controls button {
+    font-size: 14px;
+    padding: 6px;
+  }
+}
+
+.hero-card button.strike-link[data-walk-seat]:disabled {
+  opacity: 1;
+  color: #274159;
+  background: #eee5ce;
+}
+.strike [data-reach-ask] small {
+  display: block;
+  color: inherit;
+  font: inherit;
+  margin-top: 3px;
+}
+.strike .reach-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.strike .reach-choices button {
+  padding: 6px;
+  font: 650 15px/1.2 var(--sans);
+  min-height: 46px;
+}
+.strike .reach-target {
+  align-self: center;
+  color: #223a50;
+  overflow-wrap: anywhere;
+}
+.strike .rd-deck:has(form) [data-reach-resume] {
+  background: #fffcf1;
+  color: #283c4c;
+}
+@media (max-width: 375px) {
+  .strike:has([data-reach-info]) header h2 {
+    font-size: 17px;
+  }
+  .strike .reach-target {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 531px) and (max-height: 840px) {
+  .strike.rd-dialog:has([data-reach-info]) :is(form, .rd-deck) {
+    gap: 7px;
+  }
+  .strike.rd-dialog:has([data-reach-info]) .rd-body {
+    padding: 10px 16px;
+  }
+  .strike.rd-dialog:has([data-reach-info]) :is(.strike-info, .sg-check) {
+    padding: 6px 10px;
+  }
+}

@@ -1,0 +1,157 @@
+/* Keep the choices and their cost in the same touch target on the sheet. */
+.act-menu header {
+  z-index: 2;
+}
+.act-menu header [data-act-offline] {
+  margin: 4px 0 0;
+  font: 600 14px/1.3 var(--sans);
+  color: #ffda93;
+}
+.act-menu [data-act-alert]:empty {
+  display: none;
+}
+.act-menu [data-act-alert]:not(:empty) {
+  font-size: 14px;
+  color: #155847;
+  font-weight: 650;
+}
+.act-menu [data-act-tactics] {
+  margin: 10px 0 12px;
+  min-width: 0;
+}
+.act-menu .tac-list,
+.act-menu .tac-form > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.act-menu .tac-list button,
+.act-menu .tac-card button,
+.act-menu [data-check-ready],
+.act-menu .tac-form button {
+  display: block;
+  font: 650 15px/1.22 var(--sans);
+  padding: 9px 7px;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.act-menu .tac-list button {
+  text-align: left;
+  background: #fffefa;
+  color: #124643;
+  border: 1px solid #7a9f91;
+  box-shadow: 0 1px 0 #7253252e;
+}
+.act-menu button[data-tactic='ready'] {
+  grid-column: 1/-1;
+}
+.act-menu .tac-list button:enabled:is(:hover, :focus-visible) {
+  color: white;
+  background: #16564d;
+}
+.act-menu button small {
+  display: block;
+  font: 500 13px/1.23 var(--sans);
+  color: inherit;
+  margin-top: 3px;
+}
+.act-menu :is(.tac-list, .tac-card, .tac-form) button:disabled,
+.act-menu :is([data-act-tactics], [data-act-rows])[inert] button {
+  opacity: 1;
+  color: #625c52;
+  background: #eee7d7;
+  border-color: #d0c5ae;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.act-menu .tac-form,
+.act-menu .tac-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  padding: 10px;
+  background: #e5f2e7;
+  border: 1px solid #92b8a8;
+  border-radius: 9px;
+  color: #143b37;
+  margin: 0 0 8px;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 60px;
+}
+.act-menu .tac-form label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-weight: 600;
+}
+.act-menu .tac-form :is(input, select) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  font-weight: 400;
+  font-size: 16px;
+  max-width: 100%;
+}
+.act-menu .tac-form input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #917853;
+  background: #fffdf6;
+  color: #142b42;
+  min-height: 44px;
+}
+.act-menu .tac-form small,
+.act-menu .tac-info {
+  font: 500 14px/1.32 var(--sans);
+  color: #133d3b;
+}
+.act-menu .tac-info :is(strong, span) {
+  display: block;
+  margin-top: 4px;
+}
+.act-menu .tac-info span {
+  color: #7c3413;
+}
+.act-menu .tac-card > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  align-items: center;
+}
+.act-menu .tac-card button[data-tactic-undo],
+.act-menu button:is([data-tactic='drop'], [data-tactic='back']) {
+  background: #fffdf6;
+  color: #69412b;
+  border-color: #a8906c;
+  font-size: 14px;
+}
+.act-menu button[data-check-ready] {
+  width: 100%;
+  margin-bottom: 6px;
+  background: #fbe2b9;
+  border-color: #b27f47;
+  color: #69330f;
+}
+.act-menu button:focus-visible {
+  outline: 3px solid #b16919;
+  outline-offset: 1px;
+}
+@media (max-width: 390px) {
+  .act-menu section {
+    padding: 10px;
+  }
+  .act-menu .tac-form {
+    padding: 8px;
+  }
+  .act-menu .tac-list button {
+    padding: 7px 6px;
+  }
+  .act-menu .tac-card {
+    padding: 8px;
+  }
+  .act-menu [data-act-phase] {
+    font-size: 14px;
+  }
+}

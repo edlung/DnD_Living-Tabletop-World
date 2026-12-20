@@ -1,0 +1,10 @@
+{
+  "book": {
+    "task": true,
+    "recap": true
+  },
+  "phoneButtons": [],
+  "phoneReceived": [false, false],
+  "notesButtons": [],
+  "notebooks": 1
+}

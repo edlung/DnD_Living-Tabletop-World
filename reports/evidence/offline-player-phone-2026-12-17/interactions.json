@@ -1,0 +1,533 @@
+{
+  "phoneWebKit": {
+    "old": {
+      "modifier": [121, 190, 10, 42],
+      "throwButton": [31, 267, 418, 44],
+      "destination": [93, 269, 356, 14],
+      "skillsVisible": 9,
+      "confirmation": [34, 1017, 322, 19],
+      "textarea": [34, 1297, 322, 105],
+      "rotated": [129, 277, 586, 105]
+    },
+    "current": {
+      "modifier": [195, 189, 68, 44],
+      "throwButton": [27, 259, 426, 44],
+      "destination": [271, 188, 182, 43],
+      "skillsVisible": 18,
+      "confirmation": [32, 29, 278, 19],
+      "textarea": [32, 363, 326, 210],
+      "rotated": [125, 158, 594, 78]
+    }
+  },
+  "forms": {
+    "chromium": {
+      "before": {
+        "dialogOverflows": 0,
+        "dialogsMeasured": 56,
+        "lastHeroBelowBottomAt568": 58,
+        "stockTypeHeightAt390": 42,
+        "transferTargetHeightAt390": 42,
+        "skillSelectHeightAt568": 36
+      },
+      "after": {
+        "dialogOverflows": 0,
+        "dialogsMeasured": 56,
+        "lastHeroBelowBottomAt568": 0,
+        "stockTypeHeightAt390": 44,
+        "transferTargetHeightAt390": 44,
+        "skillSelectHeightAt568": 44
+      }
+    },
+    "webkit": {
+      "before": {
+        "dialogOverflows": 0,
+        "dialogsMeasured": 56,
+        "lastHeroBelowBottomAt568": 58,
+        "stockTypeHeightAt390": 27,
+        "transferTargetHeightAt390": 27,
+        "skillSelectHeightAt568": 36
+      },
+      "after": {
+        "dialogOverflows": 0,
+        "dialogsMeasured": 56,
+        "lastHeroBelowBottomAt568": 0,
+        "stockTypeHeightAt390": 44,
+        "transferTargetHeightAt390": 44,
+        "skillSelectHeightAt568": 44
+      }
+    }
+  },
+  "motionTests": [
+    {
+      "engine": "chromium",
+      "motion": true,
+      "viewports": [
+        [390, 844],
+        [844, 390]
+      ],
+      "supply": {
+        "from": 3,
+        "given": 2,
+        "left": 1
+      },
+      "balance": 16,
+      "privateWindows": 1,
+      "explicitPublicTotalMatched": true,
+      "secretOnTV": false,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "motion": true,
+      "viewports": [
+        [390, 844],
+        [844, 390]
+      ],
+      "supply": {
+        "from": 3,
+        "given": 2,
+        "left": 1
+      },
+      "balance": 16,
+      "privateWindows": 1,
+      "explicitPublicTotalMatched": true,
+      "secretOnTV": false,
+      "errors": []
+    }
+  ],
+  "previousSaves": [
+    {
+      "engine": "chromium",
+      "version": 3,
+      "oldToNew": true,
+      "identicalExport": true,
+      "stock": 48,
+      "quantity": 999,
+      "length": 100,
+      "overflow": 0,
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": 3,
+      "oldToNew": true,
+      "identicalExport": true,
+      "stock": 48,
+      "quantity": 999,
+      "length": 100,
+      "overflow": 0,
+      "errors": []
+    }
+  ],
+  "axe": [
+    {
+      "screen": "390 home",
+      "res": []
+    },
+    {
+      "screen": "390 choose",
+      "res": []
+    },
+    {
+      "screen": "390 change",
+      "res": []
+    },
+    {
+      "screen": "390 dice",
+      "res": []
+    },
+    {
+      "screen": "390 kit",
+      "res": []
+    },
+    {
+      "screen": "390 notes",
+      "res": []
+    },
+    {
+      "screen": "390 path",
+      "res": []
+    },
+    {
+      "screen": "390 skill",
+      "res": []
+    },
+    {
+      "screen": "390 throw",
+      "res": []
+    },
+    {
+      "screen": "568 home",
+      "res": []
+    },
+    {
+      "screen": "568 choose",
+      "res": []
+    },
+    {
+      "screen": "568 change",
+      "res": []
+    },
+    {
+      "screen": "568 dice",
+      "res": []
+    },
+    {
+      "screen": "568 kit",
+      "res": []
+    },
+    {
+      "screen": "568 notes",
+      "res": []
+    },
+    {
+      "screen": "568 path",
+      "res": []
+    },
+    {
+      "screen": "568 skill",
+      "res": []
+    },
+    {
+      "screen": "568 throw",
+      "res": []
+    }
+  ],
+  "simulatedVisualViewport": {
+    "chromium": [
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 510,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 518,
+        "fieldTop": 260,
+        "saveBottom": 444,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 405,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 413,
+        "fieldTop": 219,
+        "saveBottom": 403,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 335,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 343,
+        "fieldTop": 149,
+        "saveBottom": 333,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 300,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 308,
+        "fieldTop": 149,
+        "saveBottom": 298,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 270,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 278,
+        "fieldTop": 100,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 225,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 233,
+        "fieldTop": 100,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 245,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 253,
+        "fieldTop": 104,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 220,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 228,
+        "fieldTop": 104,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 210,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 218,
+        "fieldTop": 94,
+        "saveBottom": 208,
+        "canRead": true,
+        "canSave": true
+      }
+    ],
+    "webkit": [
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 510,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 518,
+        "fieldTop": 260,
+        "saveBottom": 444,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 405,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 413,
+        "fieldTop": 220,
+        "saveBottom": 404,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 335,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 343,
+        "fieldTop": 150,
+        "saveBottom": 334,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 300,
+        "offset": 14,
+        "keyboard": true,
+        "top": 120,
+        "end": 308,
+        "fieldTop": 150,
+        "saveBottom": 299,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 270,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 278,
+        "fieldTop": 101,
+        "saveBottom": 219,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "visible": 225,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 233,
+        "fieldTop": 101,
+        "saveBottom": 219,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 245,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 253,
+        "fieldTop": 104,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 220,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 228,
+        "fieldTop": 104,
+        "saveBottom": 218,
+        "canRead": true,
+        "canSave": true
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "visible": 210,
+        "offset": 14,
+        "keyboard": true,
+        "top": 71,
+        "end": 218,
+        "fieldTop": 95,
+        "saveBottom": 209,
+        "canRead": true,
+        "canSave": true
+      }
+    ]
+  },
+  "labelsAndBonuses": [
+    {
+      "engine": "chromium",
+      "heroes": ["asya", "tess", "finn"],
+      "issues": [],
+      "viewports": [
+        [320, 480],
+        [350, 730],
+        [360, 740],
+        [375, 667],
+        [380, 840],
+        [390, 844],
+        [412, 915],
+        [480, 320],
+        [500, 320],
+        [520, 320],
+        [540, 320],
+        [560, 320],
+        [568, 320],
+        [650, 340],
+        [680, 360],
+        [740, 360],
+        [844, 390],
+        [932, 430]
+      ]
+    },
+    {
+      "engine": "webkit",
+      "heroes": ["asya", "tess", "finn"],
+      "issues": [],
+      "viewports": [
+        [320, 480],
+        [350, 730],
+        [360, 740],
+        [375, 667],
+        [380, 840],
+        [390, 844],
+        [412, 915],
+        [480, 320],
+        [500, 320],
+        [520, 320],
+        [540, 320],
+        [560, 320],
+        [568, 320],
+        [650, 340],
+        [680, 360],
+        [740, 360],
+        [844, 390],
+        [932, 430]
+      ]
+    }
+  ],
+  "bookReadingPosition": {
+    "rapidClosures": {
+      "beforePerEngine": 4,
+      "afterPerEngine": 48
+    },
+    "expected": 352,
+    "before": {
+      "chromium": 0,
+      "webkit": 0
+    },
+    "after": {
+      "chromium": 352,
+      "webkit": 352
+    }
+  },
+  "campaign": {
+    "tool": "scripts/offline-table/verify-campaign.mjs",
+    "players": {
+      "finn": [390, 844],
+      "tess": [320, 640],
+      "asya": [844, 390]
+    },
+    "runs": {
+      "chromium": {
+        "variant": "first",
+        "uniqueScenes": 36,
+        "checks": 16,
+        "framesShown": 31,
+        "growthActions": 18,
+        "discrepancies": 0,
+        "externalRequests": 0,
+        "errors": 0
+      },
+      "webkit": {
+        "variant": "second",
+        "uniqueScenes": 36,
+        "checks": 16,
+        "framesShown": 31,
+        "growthActions": 21,
+        "discrepancies": 0,
+        "externalRequests": 0,
+        "errors": 0
+      }
+    }
+  }
+}

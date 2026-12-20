@@ -1,0 +1,41 @@
+{
+  "saves": [
+    {
+      "i": 0,
+      "mod": 1,
+      "effect": 2,
+      "cover": 0,
+      "roll": 10,
+      "total": 13,
+      "ok": true
+    },
+    {
+      "i": 1,
+      "mod": 5,
+      "effect": 0,
+      "cover": 2,
+      "roll": 1,
+      "total": 8,
+      "ok": false
+    },
+    {
+      "i": 2,
+      "mod": 1,
+      "effect": 0,
+      "cover": 2,
+      "roll": 20,
+      "total": 23,
+      "ok": true
+    },
+    {
+      "i": 3,
+      "mod": 0,
+      "effect": 0,
+      "cover": 0,
+      "roll": 4,
+      "total": 4,
+      "ok": false
+    }
+  ],
+  "focus": ["dock-keeper-a", "tess"]
+}

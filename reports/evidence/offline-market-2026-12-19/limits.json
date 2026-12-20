@@ -1,0 +1,23 @@
+{
+  "shops": 8,
+  "goodsPerShop": 16,
+  "bookInventoryBytes": 36645,
+  "failuresWithNoMutation": [
+    "poor",
+    "full",
+    "full",
+    "marketStock",
+    "marketOverflow",
+    "marketFull",
+    "rich",
+    "marketRefused",
+    "marketTill",
+    "marketClosed"
+  ],
+  "settlements": 360,
+  "duplicateTicketsRejectedOrIgnored": 720,
+  "preservedValue": 22000,
+  "preservedItems": 555,
+  "receiptCount": 30,
+  "removalPreservedBagsPurseAndLog": true
+}

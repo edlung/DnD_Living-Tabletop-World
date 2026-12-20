@@ -1,0 +1,97 @@
+{
+  "bookAndTv": "Chromium",
+  "phones": "WebKit",
+  "encounter": "dock-keepers",
+  "order": ["Финн", "Тэс", "Ася", "Смотритель причала", "Помощник смотрителя"],
+  "indices": "Индексы с нуля. Клетки по строкам слева направо по десять в ряду.",
+  "cases": {
+    "mover": {
+      "positions": [20, 31, 41, 22, 58],
+      "round": 1,
+      "turn": 0,
+      "spentFeet": 5,
+      "reactions": [1, 1, 1, 0, 1],
+      "attacks": [
+        {
+          "who": 3,
+          "target": 0,
+          "weapon": "Мягкий упор",
+          "edge": [21, 20],
+          "die": [20],
+          "damage": 5,
+          "status": "done"
+        }
+      ],
+      "television": {
+        "before": "Б3",
+        "after": "А3"
+      },
+      "observer": "А3",
+      "phone": ["1", "1", "1"],
+      "viewports": [
+        [1280, 800, 1280],
+        [390, 844, 390],
+        [320, 568, 320],
+        [1280, 720, 1280]
+      ]
+    },
+    "reactor": {
+      "positions": [21, 31, 41, 23, 58],
+      "round": 1,
+      "turn": 3,
+      "spentFeet": 5,
+      "reactions": [0, 1, 1, 1, 1],
+      "attacks": [
+        {
+          "who": 0,
+          "target": 3,
+          "weapon": "Длинный меч",
+          "edge": [22, 23],
+          "die": [16],
+          "damage": 5,
+          "status": "done"
+        }
+      ],
+      "television": {
+        "before": "В3",
+        "after": "Г3"
+      },
+      "observer": "Г3",
+      "phone": ["–", "–", "0"],
+      "viewports": [
+        [1280, 720, 1280],
+        [390, 844, 390],
+        [320, 568, 320],
+        [1280, 720, 1280]
+      ]
+    },
+    "pass": {
+      "positions": [21, 31, 41, 23, 58],
+      "round": 1,
+      "turn": 3,
+      "spentFeet": 5,
+      "reactions": [1, 1, 1, 1, 1],
+      "attacks": [],
+      "television": {
+        "before": "В3",
+        "after": "Г3"
+      },
+      "observer": "Г3",
+      "phone": ["–", "–", "1"],
+      "viewports": [
+        [1280, 800, 1280],
+        [390, 844, 390],
+        [320, 568, 320],
+        [1280, 720, 1280]
+      ]
+    },
+    "ordered": {
+      "columns": ["cell", "spentFt", "dashFt", "actions", "reactorIndex"],
+      "checkpoints": [
+        ["Г3", 10, 30, 0, 3],
+        ["Ж3", 25, 30, 0, 4],
+        ["К3", 40, 30, 0, null]
+      ]
+    }
+  }
+}

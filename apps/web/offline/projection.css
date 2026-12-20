@@ -490,3 +490,9 @@
     opacity: 1;
   }
 }
+
+.battle-axis,
+.battle-key,
+.battle-token b {
+  display: none;
+}

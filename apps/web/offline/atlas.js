@@ -163,6 +163,19 @@
     });
     icon('contents', smallHeader ? listX : listX - 42, titleY, 19, gold);
     if (!smallHeader) label('Места', listX + 10, titleY, ui(15, 600), listInk, 'center');
+    const full = w >= (compact ? 940 : tall ? 910 : 790);
+    const routeX = listX - (smallHeader ? 48 : full ? 145 : 84);
+    const routeInk = hit(
+      'journey',
+      'Карта мира · Путь команды',
+      routeX,
+      titleY,
+      full ? 150 : 44,
+      44,
+      { tip: !full },
+    );
+    icon('pin', full ? routeX - 61 : routeX, titleY, 21, gold);
+    if (full) label('Путь команды', routeX + 13, titleY, ui(15, 600), routeInk, 'center');
     if (tall) {
       const castX = right - 74;
       hit('cast-map', 'Подготовить показ карты', castX, titleY, 42, 42, { tip: true });
@@ -206,7 +219,8 @@
       const chosen = key === active;
       const local = thumbs.filter((t) => t.chapter.place === key);
       const name = places[key].name + (local.length > 1 ? ' · ' + local.length + ' главы' : '');
-      hit(id, name, x, Y, radius * 2 + 8, radius * 2 + 8, {
+      const party = through.at(-1)?.chapter.place === key;
+      hit(id, name + (party ? ' · Группа здесь' : ''), x, Y, radius * 2 + 8, radius * 2 + 8, {
         pressed: chosen,
         tip: true,
       });
@@ -218,6 +232,11 @@
       const seen = through.some((stop) => stop.chapter.place === key);
       if (seen || s.voyage?.opened.includes(key))
         circle(x - radius * 0.8, Y + radius * 0.8, 5, seen ? '#6ae5b2' : '#162738', ivory, 1.5);
+      if (party) {
+        circle(x, Y, radius + 6, null, '#092a30', 4);
+        circle(x, Y, radius + 6, null, '#63ffe0', 2.5);
+        star(x, Y - radius - 7, 8);
+      }
       const first = local[0];
       if (local.length > 1) {
         circle(x + radius * 0.8, Y - radius * 0.8, 8, '#503624', gold);
@@ -251,11 +270,13 @@
     const blockY = tall ? y + ah + 18 : y + 16;
     if (!tight)
       label(
-        through.some((stop) => stop.chapter.place === active)
-          ? 'ПОСЕТИЛИ'
-          : s.voyage?.opened.includes(active)
-            ? 'ОТКРЫТО'
-            : 'МЕСТО ДЕЙСТВИЯ',
+        through.at(-1)?.chapter.place === active
+          ? 'ГРУППА ЗДЕСЬ'
+          : through.some((stop) => stop.chapter.place === active)
+            ? 'ПОСЕТИЛИ'
+            : s.voyage?.opened.includes(active)
+              ? 'ОТКРЫТО'
+              : 'МЕСТО ДЕЙСТВИЯ',
         left,
         blockY,
         ui(12, 600),
