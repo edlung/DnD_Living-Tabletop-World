@@ -55,7 +55,8 @@
     .round-label,
     .growth-path,
     .growth-seed,
-    .growth-where
+    .growth-where,
+    .save-card
   ) {
   background: rgb(255 255 255 / 5%);
 }

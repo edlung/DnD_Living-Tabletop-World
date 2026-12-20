@@ -1,0 +1,49 @@
+{
+  "maps": [
+    {
+      "file": "old-trade-road.webp",
+      "sha256": "663ae126818c23b46e4198d65a41d49a1cb758e9859657bfbe953fccdf5540a5",
+      "originalFile": "fixtures/ravenford-ru/assets/old-trade-road--map.webp",
+      "originalSha256": "e7b35044e5f5e6a0d513f26d9390c491f74c2a963264c1c2aad869f82262e8a1",
+      "generated": "2026-10-15",
+      "prompt": "Create exactly one new image with your image generation tool, using the attached reference image as the input image. Do not write any code or other files except saving the result.\n\nSTYLE: match the attached concept art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the concepts for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThe attached image is the approved canonical reference. Draw the same place seen straight from above as a tabletop battle map (orthographic top-down): the rutted dirt road crossing the image horizontally through the middle, grass and scrub above and below it; no carts, no boulder, no ditch, no people, no grid, even soft daylight; 4:3 landscape. Keep the same place's architecture and composition or the same person's face, hair, build and clothing exactly; change only what this variant requires.\nFRAMING: landscape.\n\nThen copy the generated PNG into the current working directory as old-trade-road--map.png and reply only with that file name.",
+      "references": [],
+      "location": "old-trade-road",
+      "encounter": "road-ambush",
+      "grid": [
+        16,
+        12
+      ]
+    },
+    {
+      "file": "riverside-docks.webp",
+      "sha256": "46671cfa4dd8e3c1a5c7bb3cbbb3ba8a14bee2c45f20057d934083508b0852da",
+      "originalFile": "docks-map.png",
+      "originalSha256": "373a54cbd6721b684674309b4d3d277bcceaffa0914d9a32a8816bff6ebda3de",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: a timber and cobble quay at night in front of a warehouse: worn cobbles and planks; the two hatched rows along the bottom are dark river water with a moored flat barge; the two open columns through the water are a plank jetty; the mid-grey squares are stacked crates and barrels, the dark squares are a tall stack of bales and the foot of a wooden crane; warm lantern pools on the ground.\n\nThe first attached image is the exact layout of the playable field: a 15 by 10 square grid in the middle of the canvas. Keep the same positions: every black square is a solid obstacle that blocks movement, every dark grey square a tall obstacle, every mid-grey square a low obstacle, every square with diagonal hatching is difficult ground. Draw the obstacles exactly on those squares, at the scale of one square each. Plain light squares are open ground the figures walk on and stay free of large objects. Any flat grey area outside the grid is the same place continuing.\n\nThe second attached image shows how this place looks at eye level; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no text, no letters, no numbers, no compass, no frame. Light enough for the ground to read clearly under game tokens.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThen copy the generated PNG into the current working directory as docks-map.png and reply only with that file name.",
+      "references": [],
+      "location": "riverside-docks",
+      "encounter": "night-loading",
+      "grid": [
+        15,
+        10
+      ]
+    },
+    {
+      "file": "old-kiln.webp",
+      "sha256": "2e46ec75f6e1e4a13d1cb0b7401040fcab5c0679f3de587257e4e85ce7bf6b74",
+      "originalFile": "kiln-map.png",
+      "originalSha256": "f848d2bc3d51a35829899138db4383d1f488d22fad8913e274dd6b0a4878fdd9",
+      "generated": "2026-12-20",
+      "prompt": "Create exactly one new image with your image generation tool. Do not write any code or other files except saving the result.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: the yard of an old lime kiln by a river at night: trampled chalky earth; the black block is the round stone kiln with its fire mouth glowing on its south side; the mid-grey squares are barrels and sacks, the dark squares a covered trade wagon; the hatched squares are heaps of loose white slag; the river bank along the south edge.\n\nThe first attached image is the exact layout of the playable field: a 18 by 12 square grid in the middle of the canvas. Keep the same positions: every black square is a solid obstacle that blocks movement, every dark grey square a tall obstacle, every mid-grey square a low obstacle, every square with diagonal hatching is difficult ground. Draw the obstacles exactly on those squares, at the scale of one square each. Plain light squares are open ground the figures walk on and stay free of large objects. Any flat grey area outside the grid is the same place continuing.\n\nThe second attached image shows how this place looks at eye level; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no text, no letters, no numbers, no compass, no frame. Light enough for the ground to read clearly under game tokens.\n\nSTYLE: match the attached reference art — premium cinematic dark-fantasy digital painting like AAA fantasy RPG key art: rich painterly detail, believable materials, warm amber lantern and candle light against cool blue shadows, burnished gold accents, gentle atmospheric haze. Use the references for style (and for the look of a character or place only where the task says so); never copy their interface panels, labels or text. Absolutely no text, letters, numbers, runes that read as letters, logos, interface, borders or watermarks.\n\nThen copy the generated PNG into the current working directory as kiln-map.png and reply only with that file name.",
+      "references": [],
+      "location": "old-kiln",
+      "encounter": "white-kiln",
+      "grid": [
+        18,
+        12
+      ]
+    }
+  ]
+}

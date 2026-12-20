@@ -28,10 +28,16 @@ import { codeMarkup, mountCode } from './remote/shelf-code.ts';
 /** LTW Player is a player's app: its shelf opens only players' screens (offline Stage 1280). */
 const playerOnly = () => nativeApp() === 'player';
 
+/** A book one player can play says so on its tile (ADR 0115); the others' sizes are in the filter. */
+function forWhom(sizes: readonly number[] = []): string {
+  if (!sizes.includes(1)) return '';
+  return sizes.length === 1 ? ' · для одного игрока' : ' · для одного или трёх игроков';
+}
+
 function bookTile(book: ShelfBook): string {
   return h`<article class="shelf-book" data-book="${book.id}" ${raw(findData(book))}>
     <div class="shelf-cover">${book.cover ? h`<img src="${book.cover.thumb ?? book.cover.src}" alt="" />` : ''}${ageOf(book.audience) === null ? '' : h`<span class="shelf-age" aria-label="Возраст ${book.audience ?? ''}">${ageOf(book.audience)}+</span>`}<span class="shelf-title">${book.title}</span></div>
-    <div class="shelf-text"><p>${book.intent}</p><p class="muted shelf-length">${lengthLine(book.duration)}</p></div>
+    <div class="shelf-text"><p>${book.intent}</p><p class="muted shelf-length">${lengthLine(book.duration)}${forWhom(book.sizes)}</p></div>
     <div class="shelf-actions">
       ${
         playerOnly()

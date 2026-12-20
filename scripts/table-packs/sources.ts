@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import type { BookSource } from './book.ts';
 
 /**
- * Where each library book lives (offline Stage 1220): the 54 campaigns of
+ * Where each library book lives (offline Stage 1220): the 55 campaigns of
  * `fixtures/campaign-library/index.json`, each found under `campaigns/` (one or two folders deep),
  * read in all its table editions, one per party size (offline Stage 1300): `<n>-players`, or for
  * three and four the older `original-party` and `four-players`. The edition closest to four is the

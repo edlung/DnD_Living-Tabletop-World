@@ -1,0 +1,1707 @@
+{
+  "schemaVersion": 1,
+  "brief": {
+    "intent": "Караван Берты Кольм пропал на Старой Торговой дороге, и город винит гоблинов. Герои находят следы людей, тайное братство изгнанных известняков и старую неправду, из-за которой всё началось.",
+    "setting": "Равенфорд, город у речного брода: рынок, гильдия, пристань, Старая Торговая дорога и заброшенная печь ниже по реке. Классическое фэнтези без больших войн и тёмных властелинов.",
+    "tone": "Тёплое расследование с живыми людьми, туманом и бумажными фонарями; без жестокости.",
+    "duration": "3 вечера по 2 часа: по одному бою на вечер, остальное — разговоры, поиски и выбор.",
+    "partySize": 2,
+    "partyLevel": 3,
+    "include": [
+      "Трое игроков и мастер или один игрок и мастер",
+      "Втроём играют Бранн, Эловен и Тобин. Если игрок один, он ведёт одного героя, а спутника ведёт мастер; можно и без спутника.",
+      "Аудитория 12+",
+      "Три боя, и каждый можно остановить словом, хотя за слова иногда платят"
+    ],
+    "exclude": [
+      "12+: драки без подробностей, похищенные люди живы и целы.",
+      "Спасброски от смерти не бросают: упавший герой встаёт после боя с 1 хитом, а поражение ведёт в другую сцену.",
+      "Пауза, пропуск и смена описания доступны без объяснений."
+    ]
+  },
+  "world": {
+    "name": "Пропавший караван",
+    "worldName": "Равенфорд",
+    "language": "ru",
+    "startsAt": 25200,
+    "startLocation": "market-square",
+    "weather": "clear",
+    "opening": "Равенфорд стоит там, где Старая Торговая дорога спускается с холмов и переходит реку вброд. Когда-то здесь был только брод и костёр, у которого грелись возчики. Потом поставили навес, потом трактир, потом стену, чтобы у трактира было спокойнее, а теперь внутри стены живёт четыре тысячи человек, и каждый уверен, что город держится на его улице. Отчасти они правы.\n\nВсё, что ест, носит и продаёт Равенфорд, приходит по дороге. Поэтому здесь знают караваны по именам старших, как в других местах знают корабли. Берта Кольм водит обозы тридцать лет. Говорят, она считает своих людей вслух, вечером и утром, и ни разу не недосчиталась.\n\nДва дня назад она ушла на север с четырьмя повозками. У Дальнего камня возчики всегда отпускают почтового голубя: дошли, всё хорошо. Голубь не прилетел. Вчера по следу послали двух стражников, и они тоже не вернулись. К вечеру весь город знал, что это гоблины. К ночи нашлись люди, которые гоблинов видели, а к утру те, кто слышал, как они пели.\n\nОсень в этом году тёплая и долгая. С реки иногда наносит странный белый туман, и пахнет он почему-то не водой. Через два дня праздник. Никто не хочет, чтобы он начался с плохих новостей, и поэтому все говорят чуть веселее обычного."
+  },
+  "entities": [
+    {
+      "key": "brann-ironvale",
+      "kind": "character",
+      "name": "Бранн Айронвейл",
+      "description": "Крепкий темноволосый мужчина с короткой бородой, в кольчуге и тёмном плаще; на круглом щите золотой олень. Восемь лет охранял караваны Берты Кольм, а два года назад ушёл и не сказал почему. Говорит мало, зато всегда встаёт между бедой и тем, кто слабее. Воин третьего уровня.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "market-square",
+        "since": null
+      },
+      "sheet": {
+        "speedFt": 30,
+        "attacksPerAction": 1,
+        "spellSlots": {
+          "max": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "expended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "spellcasting": [],
+        "conditions": [],
+        "concentration": null,
+        "classes": [
+          {
+            "classId": "fighter",
+            "level": 3
+          }
+        ],
+        "abilities": {
+          "str": 16,
+          "dex": 12,
+          "con": 16,
+          "int": 10,
+          "wis": 12,
+          "cha": 10
+        },
+        "hitPoints": {
+          "max": 31,
+          "current": 31
+        },
+        "armorClass": 18,
+        "savingThrows": [
+          "str",
+          "con"
+        ],
+        "skills": {
+          "proficient": [
+            "athletics",
+            "perception",
+            "survival"
+          ],
+          "expertise": []
+        },
+        "weapons": [
+          "longsword",
+          "handaxe"
+        ]
+      }
+    },
+    {
+      "key": "elowen-starwhisper",
+      "kind": "character",
+      "name": "Эловен Старвиспер",
+      "description": "Высокая эльфийка с длинными серебристыми волосами, в зелёном плаще и мягких сапогах; длинный лук за спиной. Читает лес как книгу, а людей как чужой язык: медленно и с ошибками. Умеет ждать дольше всех и уходить раньше всех. Следопыт третьего уровня.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "market-square",
+        "since": null
+      },
+      "sheet": {
+        "speedFt": 30,
+        "attacksPerAction": 1,
+        "spellSlots": {
+          "max": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "expended": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "spellcasting": [
+          {
+            "source": "ranger",
+            "ability": "wis",
+            "spells": [
+              "hunters-mark",
+              "cure-wounds"
+            ]
+          }
+        ],
+        "conditions": [],
+        "concentration": null,
+        "classes": [
+          {
+            "classId": "ranger",
+            "level": 3
+          }
+        ],
+        "abilities": {
+          "str": 12,
+          "dex": 16,
+          "con": 14,
+          "int": 10,
+          "wis": 14,
+          "cha": 10
+        },
+        "hitPoints": {
+          "max": 28,
+          "current": 28
+        },
+        "armorClass": 15,
+        "savingThrows": [
+          "str",
+          "dex"
+        ],
+        "skills": {
+          "proficient": [
+            "perception",
+            "stealth",
+            "survival",
+            "nature"
+          ],
+          "expertise": [
+            "survival"
+          ]
+        },
+        "weapons": [
+          "longbow",
+          "shortsword"
+        ]
+      }
+    },
+    {
+      "key": "mira-vale",
+      "kind": "npc",
+      "name": "Мира Вейл",
+      "description": "Торговка лет тридцати с каштановой косой, в зелёном корсаже; на поясе кожаный кошель и связка бирок от мешков. Хозяйка суконного прилавка на Рыночной площади; говорит за торговцев, чей товар ушёл с караваном.",
+      "manner": "Быстро, деловито, загибает пальцы, когда считает. «Раз — телеги. Два — люди. Начнём с людей».",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "market-square",
+        "since": null
+      }
+    },
+    {
+      "key": "captain-thorne",
+      "kind": "npc",
+      "name": "Капитан Торн",
+      "description": "Темноволосый мужчина с короткой бородой, в начищенной кирасе; стоит так прямо, будто его меряют. Капитан Равенфордской стражи, в городе всего восемь месяцев.",
+      "manner": "Сухо, короткими докладами; злится на себя, а звучит так, будто злится на вас. «По книге — после восхода. Точка».",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "north-gate-guardroom",
+        "since": null
+      }
+    },
+    {
+      "key": "gerrit-ambler",
+      "kind": "npc",
+      "name": "Геррит Эмблер",
+      "description": "Румяный лысеющий трактирщик с пышными седыми бакенбардами, полотенце через плечо. Хозяин «Золотого Оленя»; знает всё, о чём говорят за его столами.",
+      "manner": "Громко, с шуткой, на серьёзном месте переходит на шёпот. «Не моё дело, конечно, но…»",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "golden-stag-common-room",
+        "since": null
+      }
+    },
+    {
+      "key": "orin-stonebeard",
+      "kind": "npc",
+      "name": "Орин Стоунберд",
+      "description": "Рыжий дварф с заплетённой бородой, защитные стёкла на лбу, фартук в прожжённых дырах. Алхимик Равенфорда, отправил с караваном шесть бочонков лекарям за холмами.",
+      "manner": "Ворчит, перебивает сам себя, к банкам обращается ласковее, чем к людям. «Не дыши на неё! Она пугливая».",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "orins-workroom",
+        "since": null
+      }
+    },
+    {
+      "key": "hedda-marsh",
+      "kind": "npc",
+      "name": "Хедда Марш",
+      "description": "Худая обветренная женщина с седым ёжиком волос, в промасленном плаще; в руках грифельная доска и мел. Начальница Речной пристани: без её отметки ни одна баржа не отчалит.",
+      "manner": "Коротко, как отметки мелом: причал, груз, час. «Третий причал. Соль. До полуночи. Что ещё?»",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "riverside-docks",
+        "since": null
+      }
+    },
+    {
+      "key": "old-cobb",
+      "kind": "npc",
+      "name": "Старый Кобб",
+      "description": "Жилистый старик с белой щетиной, в обвислой шляпе и латаном свитере; держит шест, как другие держат трость. Паромщик у брода; реку знает на ощупь.",
+      "manner": "Медленно, с паузами, сначала про погоду и только потом про дело. «Ветер с низовья. Нехороший ветер, белый».",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "riverside-docks",
+        "since": null
+      }
+    },
+    {
+      "key": "berta-kolm",
+      "kind": "npc",
+      "name": "Берта Кольм",
+      "description": "Крепкая загорелая женщина с толстой пепельной косой, красный платок на шее, на шнурке латунный свисток. Старшая каравана, тридцать лет на дорогах.",
+      "manner": "Зычно, с добродушной бранью, в опасности говорит тише и ровнее. «Считаемся, мои хорошие. Вслух».",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-kiln",
+        "since": null
+      }
+    },
+    {
+      "key": "ravenford",
+      "kind": "location",
+      "name": "Равенфорд и окрестности",
+      "description": "Обнесённый стеной город у речного брода: черепичные крыши, старая крепость на скале, пристань под стеной. На север, через поля и осенние рощи, уходит Старая Торговая дорога, а на востоке река прячется за меловым обрывом, куда давно никто не ходит.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "region",
+        "parent": null
+      }
+    },
+    {
+      "key": "market-square",
+      "kind": "location",
+      "name": "Рыночная площадь",
+      "description": "Мощёная площадь вокруг каменного фонтана. Прилавки под полосатыми навесами стоят так тесно, что соседи пьют чай, не выходя к покупателям. Над головами натянуты верёвки для праздничных фонарей, а с фонтана, говорят, лучше всего видно, кто с кем поссорился.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "north-gate",
+      "kind": "location",
+      "name": "Северные ворота",
+      "description": "Две круглые башни и тяжёлая решётка между ними. Под аркой всегда прохладно, и голоса звучат громче, чем хочется. Камень у правой створки отполирован: двадцать шесть лет на нём сидит один и тот же сержант и провожает каждую повозку взглядом.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "north-gate-guardroom",
+      "kind": "location",
+      "name": "Караульня Северных ворот",
+      "description": "Круглая комната в башне: жаровня, нары, копья в стойке и доска нарядов с деревянными бирками. На столе прикована цепочкой книга ворот, толстая, как хлеб. Сквозь узкую бойницу видно ровно кусок дороги, по которому ждут тех, кто задержался.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "abandoned-caravan-site",
+      "kind": "location",
+      "name": "Заброшенная стоянка",
+      "description": "Придорожная поляна в получасе ходьбы от стены. Обозы останавливаются здесь проверить упряжь, и вокруг старого кострища вытоптана трава. Теперь тут стоят две пустые повозки с рваным полотном, а в траве лежит колесо. За поляной начинается сухой овраг, который тянется до самой реки.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "old-trade-road",
+      "kind": "location",
+      "name": "Старая Торговая дорога",
+      "description": "Глубокая колея между двумя склонами, заросшими рыжим кустарником. Вдоль обочин тянутся остатки изгороди и каменной стенки, сложенной ещё теми, кто мостил дорогу. За поворотом ничего не видно, зато всё слышно, и возчики здесь всегда начинают петь.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "golden-stag-common-room",
+      "kind": "location",
+      "name": "Общий зал «Золотого Оленя»",
+      "description": "Низкий тёплый зал с большим очагом, над которым висит оленья голова. Столы длинные, чтобы незнакомым приходилось садиться рядом. На каждой балке вырезаны имена караванов, вернувшихся домой, и хозяин сам проводит по ним тряпкой каждую субботу.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "orins-workroom",
+      "kind": "location",
+      "name": "Мастерская алхимика",
+      "description": "Тесная комната за лавкой, где всё кипит, капает или остывает. Банки стоят от пола до потолка, на каждой цветная нитка вместо надписи. Хозяин уверяет, что читать этикетки опаснее, чем запомнить нитки, и пока ни разу не ошибся.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "guild-hall",
+      "kind": "location",
+      "name": "Зал Торговой гильдии",
+      "description": "Высокий холодный зал со стрельчатыми окнами. На стене карта дорог: живые пути отмечены красной нитью, забытые серой. За длинным счётным столом помещается двадцать человек, а полки с книгами поднимаются выше, чем достаёт лестница.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "riverside-docks",
+      "kind": "location",
+      "name": "Речная пристань",
+      "description": "Деревянные причалы под городской стеной, склады на каменных ногах, кран и паром у брода. Днём здесь кричат, ночью слышно, как баржи трутся боками о сваи. В праздник весь город спускается сюда, чтобы пустить по воде бумажные фонари.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "old-kiln",
+      "kind": "location",
+      "name": "Старая печь",
+      "description": "Приземистая каменная башня под меловым обрывом, в часе ходьбы вниз по реке. Земля вокруг белая: садится на сапоги и щиплет голую кожу. Сорок лет назад здесь обжигали известь для всего города, потом печь погасла. Сейчас из неё идёт дым.",
+      "status": "active",
+      "existsSince": null,
+      "location": {
+        "type": "room",
+        "parent": "ravenford"
+      }
+    },
+    {
+      "key": "hryk",
+      "kind": "creature",
+      "name": "Хрык",
+      "description": "Вожак дорожной стаи: меховая накидка, круглый щит, кривая сабля не по росту и уши в зарубках. Кричит страшнее, чем бьёт. Когда у него меньше половины хитов, бросает щит и готов рассказать всё даром.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-trade-road",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 14,
+        "hitPoints": {
+          "max": 22,
+          "current": 22
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 14,
+          "con": 12,
+          "int": 10,
+          "wis": 11,
+          "cha": 13
+        },
+        "savingThrows": {
+          "str": 1,
+          "dex": 2,
+          "con": 1,
+          "int": 0,
+          "wis": 0,
+          "cha": 1
+        },
+        "initiativeBonus": 2,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "scimitar",
+            "name": "Кривая сабля",
+            "kind": "melee",
+            "bonus": 4,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 2,
+              "type": "slashing"
+            }
+          },
+          {
+            "attackId": "javelin",
+            "name": "Дротик",
+            "kind": "ranged",
+            "bonus": 4,
+            "normalRangeFt": 30,
+            "longRangeFt": 120,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "road-ambush-goblin-1",
+      "kind": "creature",
+      "name": "Гоблин",
+      "description": "Худой гоблин с щербатым ножом и щитом из крышки бочонка. Прячется за камнями, бросается, когда на него не смотрят, и первым убегает, если вожак закричал.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-trade-road",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 13,
+        "hitPoints": {
+          "max": 12,
+          "current": 12
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 9,
+          "dex": 14,
+          "con": 10,
+          "int": 9,
+          "wis": 9,
+          "cha": 8
+        },
+        "savingThrows": {
+          "str": -1,
+          "dex": 2,
+          "con": 0,
+          "int": -1,
+          "wis": -1,
+          "cha": -1
+        },
+        "initiativeBonus": 2,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "shortsword",
+            "name": "Щербатый нож",
+            "kind": "melee",
+            "bonus": 4,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          },
+          {
+            "attackId": "shortbow",
+            "name": "Короткий лук",
+            "kind": "ranged",
+            "bonus": 4,
+            "normalRangeFt": 80,
+            "longRangeFt": 320,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "road-ambush-worg-1",
+      "kind": "creature",
+      "name": "Серый ворг",
+      "description": "Огромный лохматый зверь под седлом из старого мешка. Стая его боится и очень любит. Уходит к Хрыку, если кинуть ему мясо или громко щёлкнуть по щиту.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-trade-road",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 13,
+        "hitPoints": {
+          "max": 18,
+          "current": 18
+        },
+        "speedFt": 50,
+        "abilities": {
+          "str": 15,
+          "dex": 13,
+          "con": 13,
+          "int": 6,
+          "wis": 11,
+          "cha": 8
+        },
+        "savingThrows": {
+          "str": 2,
+          "dex": 1,
+          "con": 1,
+          "int": -2,
+          "wis": 0,
+          "cha": -1
+        },
+        "initiativeBonus": 1,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "bite",
+            "name": "Укус",
+            "kind": "melee",
+            "bonus": 4,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 8,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "night-loading-watcher-1",
+      "kind": "creature",
+      "name": "Дозорный Круга",
+      "description": "Худой горожанин в длинном сером плаще, лицо закрыто платком, сапоги белые от извести. Стреляет из тени и всё время оглядывается на лодку. Сдаётся, когда остаётся один.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "riverside-docks",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 13,
+        "hitPoints": {
+          "max": 18,
+          "current": 18
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 11,
+          "dex": 14,
+          "con": 12,
+          "int": 11,
+          "wis": 13,
+          "cha": 10
+        },
+        "savingThrows": {
+          "str": 0,
+          "dex": 2,
+          "con": 1,
+          "int": 0,
+          "wis": 1,
+          "cha": 0
+        },
+        "initiativeBonus": 2,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "club",
+            "name": "Дубинка",
+            "kind": "melee",
+            "bonus": 3,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 4,
+              "bonus": 1,
+              "type": "bludgeoning"
+            }
+          },
+          {
+            "attackId": "light-crossbow",
+            "name": "Лёгкий арбалет",
+            "kind": "ranged",
+            "bonus": 4,
+            "normalRangeFt": 80,
+            "longRangeFt": 320,
+            "damage": {
+              "count": 1,
+              "sides": 8,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "night-loading-boatman-1",
+      "kind": "creature",
+      "name": "Лодочник",
+      "description": "Жилистый парень в коротком сером капюшоне, с багром и мотком верёвки. На досках держится лучше, чем на земле. Старается сбить в воду, а не ранить, и бережёт бочонок.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "riverside-docks",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 13,
+        "hitPoints": {
+          "max": 20,
+          "current": 20
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 14,
+          "dex": 13,
+          "con": 13,
+          "int": 10,
+          "wis": 11,
+          "cha": 10
+        },
+        "savingThrows": {
+          "str": 2,
+          "dex": 1,
+          "con": 1,
+          "int": 0,
+          "wis": 0,
+          "cha": 0
+        },
+        "initiativeBonus": 1,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "boat-hook",
+            "name": "Багор",
+            "kind": "melee",
+            "bonus": 4,
+            "reachFt": 10,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "night-loading-boatman-2",
+      "kind": "creature",
+      "name": "Молодой лодочник",
+      "description": "Йон, светловолосый, лет девятнадцати, серый капюшон ему велик. Повторяет заученные слова и первым опускает багор, если с ним заговорить по-человечески.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "riverside-docks",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 12,
+        "hitPoints": {
+          "max": 16,
+          "current": 16
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 13,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 11
+        },
+        "savingThrows": {
+          "str": 1,
+          "dex": 1,
+          "con": 1,
+          "int": 0,
+          "wis": 0,
+          "cha": 0
+        },
+        "initiativeBonus": 1,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "boat-hook",
+            "name": "Багор",
+            "kind": "melee",
+            "bonus": 3,
+            "reachFt": 10,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 1,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "sergeant-garrow",
+      "kind": "creature",
+      "name": "Сержант Гарроу",
+      "description": "Седой широкий стражник с перебитым носом, в старой куртке поверх кольчуги. Дерётся скупо, закрывая собой печь, и не бьёт упавших. Когда у него меньше половины хитов, останавливается и спрашивает о дыме.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-kiln",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 16,
+        "hitPoints": {
+          "max": 45,
+          "current": 45
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 16,
+          "dex": 12,
+          "con": 15,
+          "int": 11,
+          "wis": 14,
+          "cha": 13
+        },
+        "savingThrows": {
+          "str": 3,
+          "dex": 1,
+          "con": 2,
+          "int": 0,
+          "wis": 2,
+          "cha": 1
+        },
+        "initiativeBonus": 1,
+        "attacksPerAction": 2,
+        "attacks": [
+          {
+            "attackId": "shortsword",
+            "name": "Короткий меч",
+            "kind": "melee",
+            "bonus": 5,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 6,
+              "bonus": 3,
+              "type": "piercing"
+            }
+          },
+          {
+            "attackId": "shove",
+            "name": "Удар полушлемом",
+            "kind": "melee",
+            "bonus": 5,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 4,
+              "bonus": 3,
+              "type": "bludgeoning"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "white-kiln-stoker-1",
+      "kind": "creature",
+      "name": "Кочегар",
+      "description": "Здоровяк в сером фартуке, руки по плечи белые. Длинным железным скребком держит всех подальше от печи. За гулом огня не слышит ни уговоров, ни приказов; бросает скребок, когда сержант встаёт прямо перед ним.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-kiln",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 12,
+        "hitPoints": {
+          "max": 30,
+          "current": 30
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 16,
+          "dex": 10,
+          "con": 15,
+          "int": 9,
+          "wis": 10,
+          "cha": 9
+        },
+        "savingThrows": {
+          "str": 3,
+          "dex": 0,
+          "con": 2,
+          "int": -1,
+          "wis": 0,
+          "cha": -1
+        },
+        "initiativeBonus": 0,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "rake",
+            "name": "Железный скребок",
+            "kind": "melee",
+            "bonus": 5,
+            "reachFt": 10,
+            "damage": {
+              "count": 1,
+              "sides": 8,
+              "bonus": 3,
+              "type": "bludgeoning"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "white-kiln-watcher-1",
+      "kind": "creature",
+      "name": "Дозорный Круга",
+      "description": "Горожанин в сером плаще и белых сапогах, с арбалетом. Прикрывает печь из-за мешков и вздрагивает каждый раз, как над городом бьют барабаны.",
+      "status": "active",
+      "existsSince": null,
+      "placement": {
+        "location": "old-kiln",
+        "since": null
+      },
+      "statBlock": {
+        "armorClass": 13,
+        "hitPoints": {
+          "max": 18,
+          "current": 18
+        },
+        "speedFt": 30,
+        "abilities": {
+          "str": 11,
+          "dex": 14,
+          "con": 12,
+          "int": 11,
+          "wis": 13,
+          "cha": 10
+        },
+        "savingThrows": {
+          "str": 0,
+          "dex": 2,
+          "con": 1,
+          "int": 0,
+          "wis": 1,
+          "cha": 0
+        },
+        "initiativeBonus": 2,
+        "attacksPerAction": 1,
+        "attacks": [
+          {
+            "attackId": "club",
+            "name": "Дубинка",
+            "kind": "melee",
+            "bonus": 3,
+            "reachFt": 5,
+            "damage": {
+              "count": 1,
+              "sides": 4,
+              "bonus": 1,
+              "type": "bludgeoning"
+            }
+          },
+          {
+            "attackId": "light-crossbow",
+            "name": "Лёгкий арбалет",
+            "kind": "ranged",
+            "bonus": 4,
+            "normalRangeFt": 80,
+            "longRangeFt": 320,
+            "damage": {
+              "count": 1,
+              "sides": 8,
+              "bonus": 2,
+              "type": "piercing"
+            }
+          }
+        ],
+        "spells": [],
+        "conditions": []
+      }
+    },
+    {
+      "key": "caravan-tags",
+      "kind": "item",
+      "name": "Семь бирок каравана",
+      "description": "Деревянные бирки с именами Берты и шести возчиков. Мира держит их в руке, пока люди не вернутся.",
+      "status": "active",
+      "existsSince": null
+    },
+    {
+      "key": "stag-shield",
+      "kind": "item",
+      "name": "Щит с золотым оленем",
+      "description": "Круглый щит в красно-бурой краске. Оленя рисовала Берта, и одно ухо у него длиннее другого.",
+      "status": "active",
+      "existsSince": null
+    },
+    {
+      "key": "willow-rings",
+      "kind": "item",
+      "name": "Связка ивовых колец",
+      "description": "Девять тонких колец на шнурке, каждое сплетено в другом месте. Самое старое белое, будто в муке.",
+      "status": "active",
+      "existsSince": null
+    }
+  ],
+  "party": [
+    "brann-ironvale",
+    "elowen-starwhisper"
+  ],
+  "possessions": [
+    {
+      "item": "caravan-tags",
+      "holder": "mira-vale",
+      "quantity": 1
+    },
+    {
+      "item": "stag-shield",
+      "holder": "brann-ironvale",
+      "quantity": 1
+    },
+    {
+      "item": "willow-rings",
+      "holder": "elowen-starwhisper",
+      "quantity": 1
+    }
+  ],
+  "encounters": [
+    {
+      "key": "road-ambush",
+      "title": "Засада на дороге",
+      "location": "old-trade-road",
+      "trigger": "Вечер 1, сцена 4. Стая Хрыка приняла героя за одного из «серых» и перегородила дорогу. Бой начинается, когда разговор не вышел или герой нападает первым. Мирный путь: еда, нож с поляны или честный ответ. Тактика: гоблин стреляет из-за каменной стенки, ворг кидается на ближайшего, Хрык держится на дороге и кричит. Когда у Хрыка меньше половины хитов, стая сдаётся. Упавшего героя накрывают плащом и оставляют живым.",
+      "battlefield": {
+        "width": 16,
+        "height": 12,
+        "difficult": [
+          {
+            "x": 4,
+            "y": 0
+          },
+          {
+            "x": 5,
+            "y": 0
+          },
+          {
+            "x": 6,
+            "y": 0
+          },
+          {
+            "x": 7,
+            "y": 0
+          },
+          {
+            "x": 8,
+            "y": 0
+          },
+          {
+            "x": 9,
+            "y": 0
+          },
+          {
+            "x": 4,
+            "y": 1
+          },
+          {
+            "x": 5,
+            "y": 1
+          },
+          {
+            "x": 6,
+            "y": 1
+          },
+          {
+            "x": 7,
+            "y": 1
+          },
+          {
+            "x": 8,
+            "y": 1
+          },
+          {
+            "x": 9,
+            "y": 1
+          },
+          {
+            "x": 12,
+            "y": 0
+          },
+          {
+            "x": 13,
+            "y": 0
+          },
+          {
+            "x": 14,
+            "y": 0
+          },
+          {
+            "x": 15,
+            "y": 0
+          },
+          {
+            "x": 12,
+            "y": 1
+          },
+          {
+            "x": 13,
+            "y": 1
+          },
+          {
+            "x": 14,
+            "y": 1
+          },
+          {
+            "x": 15,
+            "y": 1
+          },
+          {
+            "x": 0,
+            "y": 9
+          },
+          {
+            "x": 1,
+            "y": 9
+          },
+          {
+            "x": 2,
+            "y": 9
+          },
+          {
+            "x": 3,
+            "y": 9
+          },
+          {
+            "x": 0,
+            "y": 10
+          },
+          {
+            "x": 1,
+            "y": 10
+          },
+          {
+            "x": 2,
+            "y": 10
+          },
+          {
+            "x": 3,
+            "y": 10
+          },
+          {
+            "x": 0,
+            "y": 11
+          },
+          {
+            "x": 1,
+            "y": 11
+          },
+          {
+            "x": 2,
+            "y": 11
+          },
+          {
+            "x": 3,
+            "y": 11
+          },
+          {
+            "x": 13,
+            "y": 8
+          },
+          {
+            "x": 14,
+            "y": 8
+          },
+          {
+            "x": 15,
+            "y": 8
+          },
+          {
+            "x": 13,
+            "y": 9
+          },
+          {
+            "x": 14,
+            "y": 9
+          },
+          {
+            "x": 15,
+            "y": 9
+          },
+          {
+            "x": 13,
+            "y": 10
+          },
+          {
+            "x": 14,
+            "y": 10
+          },
+          {
+            "x": 15,
+            "y": 10
+          }
+        ],
+        "cover": [
+          {
+            "x": 1,
+            "y": 1,
+            "level": "total"
+          },
+          {
+            "x": 12,
+            "y": 2,
+            "level": "half"
+          },
+          {
+            "x": 13,
+            "y": 2,
+            "level": "half"
+          },
+          {
+            "x": 14,
+            "y": 2,
+            "level": "half"
+          },
+          {
+            "x": 10,
+            "y": 0,
+            "level": "half"
+          },
+          {
+            "x": 10,
+            "y": 1,
+            "level": "half"
+          },
+          {
+            "x": 9,
+            "y": 9,
+            "level": "half"
+          },
+          {
+            "x": 10,
+            "y": 9,
+            "level": "half"
+          },
+          {
+            "x": 11,
+            "y": 9,
+            "level": "half"
+          },
+          {
+            "x": 0,
+            "y": 7,
+            "level": "half"
+          },
+          {
+            "x": 1,
+            "y": 7,
+            "level": "half"
+          }
+        ]
+      },
+      "combatants": [
+        {
+          "entity": "brann-ironvale",
+          "side": "party",
+          "position": {
+            "x": 2,
+            "y": 5
+          }
+        },
+        {
+          "entity": "elowen-starwhisper",
+          "side": "party",
+          "position": {
+            "x": 1,
+            "y": 6
+          }
+        },
+        {
+          "entity": "hryk",
+          "side": "hostile",
+          "position": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        {
+          "entity": "road-ambush-goblin-1",
+          "side": "hostile",
+          "position": {
+            "x": 11,
+            "y": 3
+          }
+        },
+        {
+          "entity": "road-ambush-worg-1",
+          "side": "hostile",
+          "position": {
+            "x": 12,
+            "y": 6
+          }
+        }
+      ]
+    },
+    {
+      "key": "night-loading",
+      "title": "Ночная погрузка",
+      "location": "riverside-docks",
+      "trigger": "Вечер 2, сцена 4. Люди Круга приходят за бочонком лунной соли. Бой начинается, когда сорвался разговор о пропуске или герой нападает. Мирный путь есть, но стоит бочонка: он описан в сцене. Цель врагов — унести бочонок в лодку, а не ранить. Вода в двух нижних рядах — труднопроходимая местность, по доскам причала проход свободен. Тактика: лодочник багром держит на расстоянии, дозорный стреляет от лодки. Последний оставшийся сдаётся и отдаёт пропуск.",
+      "battlefield": {
+        "width": 15,
+        "height": 10,
+        "difficult": [
+          {
+            "x": 0,
+            "y": 8
+          },
+          {
+            "x": 0,
+            "y": 9
+          },
+          {
+            "x": 1,
+            "y": 8
+          },
+          {
+            "x": 1,
+            "y": 9
+          },
+          {
+            "x": 2,
+            "y": 8
+          },
+          {
+            "x": 2,
+            "y": 9
+          },
+          {
+            "x": 3,
+            "y": 8
+          },
+          {
+            "x": 3,
+            "y": 9
+          },
+          {
+            "x": 4,
+            "y": 8
+          },
+          {
+            "x": 4,
+            "y": 9
+          },
+          {
+            "x": 5,
+            "y": 8
+          },
+          {
+            "x": 5,
+            "y": 9
+          },
+          {
+            "x": 6,
+            "y": 8
+          },
+          {
+            "x": 6,
+            "y": 9
+          },
+          {
+            "x": 7,
+            "y": 8
+          },
+          {
+            "x": 7,
+            "y": 9
+          },
+          {
+            "x": 8,
+            "y": 8
+          },
+          {
+            "x": 8,
+            "y": 9
+          },
+          {
+            "x": 11,
+            "y": 8
+          },
+          {
+            "x": 11,
+            "y": 9
+          },
+          {
+            "x": 12,
+            "y": 8
+          },
+          {
+            "x": 12,
+            "y": 9
+          },
+          {
+            "x": 13,
+            "y": 8
+          },
+          {
+            "x": 13,
+            "y": 9
+          },
+          {
+            "x": 14,
+            "y": 8
+          },
+          {
+            "x": 14,
+            "y": 9
+          }
+        ],
+        "cover": [
+          {
+            "x": 2,
+            "y": 1,
+            "level": "three-quarters"
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "level": "three-quarters"
+          },
+          {
+            "x": 5,
+            "y": 3,
+            "level": "half"
+          },
+          {
+            "x": 6,
+            "y": 3,
+            "level": "half"
+          },
+          {
+            "x": 5,
+            "y": 4,
+            "level": "half"
+          },
+          {
+            "x": 9,
+            "y": 5,
+            "level": "half"
+          },
+          {
+            "x": 10,
+            "y": 5,
+            "level": "half"
+          },
+          {
+            "x": 12,
+            "y": 2,
+            "level": "three-quarters"
+          }
+        ]
+      },
+      "combatants": [
+        {
+          "entity": "brann-ironvale",
+          "side": "party",
+          "position": {
+            "x": 3,
+            "y": 5
+          }
+        },
+        {
+          "entity": "elowen-starwhisper",
+          "side": "party",
+          "position": {
+            "x": 2,
+            "y": 6
+          }
+        },
+        {
+          "entity": "night-loading-boatman-2",
+          "side": "hostile",
+          "position": {
+            "x": 9,
+            "y": 7
+          }
+        },
+        {
+          "entity": "night-loading-watcher-1",
+          "side": "hostile",
+          "position": {
+            "x": 11,
+            "y": 6
+          }
+        },
+        {
+          "entity": "night-loading-boatman-1",
+          "side": "hostile",
+          "position": {
+            "x": 10,
+            "y": 8
+          }
+        }
+      ]
+    },
+    {
+      "key": "white-kiln",
+      "title": "Печь у реки",
+      "location": "old-kiln",
+      "trigger": "Вечер 3, сцена 3. Финальный бой у старой печи. Он начинается, если слова не остановили сержанта. Гарроу закрывает собой печь, кочегар длинным скребком не пускает к заслонке, дозорный стреляет из-за мешков. Кучи шлака — труднопроходимая местность, сама печь непроходима. Если соль у Круга, с конца второго круга у печи дым: правило стоит в шаге боя. Когда у Гарроу меньше половины хитов, он опускает меч и спрашивает, правда ли, что проснутся не все: теперь ему хватит одного довода.",
+      "battlefield": {
+        "width": 18,
+        "height": 12,
+        "difficult": [
+          {
+            "x": 4,
+            "y": 7
+          },
+          {
+            "x": 5,
+            "y": 7
+          },
+          {
+            "x": 5,
+            "y": 8
+          },
+          {
+            "x": 13,
+            "y": 8
+          },
+          {
+            "x": 14,
+            "y": 8
+          },
+          {
+            "x": 14,
+            "y": 9
+          }
+        ],
+        "cover": [
+          {
+            "x": 8,
+            "y": 2,
+            "level": "total"
+          },
+          {
+            "x": 9,
+            "y": 2,
+            "level": "total"
+          },
+          {
+            "x": 10,
+            "y": 2,
+            "level": "total"
+          },
+          {
+            "x": 8,
+            "y": 3,
+            "level": "total"
+          },
+          {
+            "x": 9,
+            "y": 3,
+            "level": "total"
+          },
+          {
+            "x": 10,
+            "y": 3,
+            "level": "total"
+          },
+          {
+            "x": 6,
+            "y": 5,
+            "level": "half"
+          },
+          {
+            "x": 12,
+            "y": 5,
+            "level": "half"
+          },
+          {
+            "x": 13,
+            "y": 5,
+            "level": "half"
+          },
+          {
+            "x": 3,
+            "y": 3,
+            "level": "half"
+          },
+          {
+            "x": 15,
+            "y": 4,
+            "level": "three-quarters"
+          },
+          {
+            "x": 15,
+            "y": 5,
+            "level": "three-quarters"
+          }
+        ]
+      },
+      "combatants": [
+        {
+          "entity": "brann-ironvale",
+          "side": "party",
+          "position": {
+            "x": 4,
+            "y": 5
+          }
+        },
+        {
+          "entity": "elowen-starwhisper",
+          "side": "party",
+          "position": {
+            "x": 3,
+            "y": 8
+          }
+        },
+        {
+          "entity": "sergeant-garrow",
+          "side": "hostile",
+          "position": {
+            "x": 9,
+            "y": 5
+          }
+        },
+        {
+          "entity": "white-kiln-stoker-1",
+          "side": "hostile",
+          "position": {
+            "x": 11,
+            "y": 4
+          }
+        },
+        {
+          "entity": "white-kiln-watcher-1",
+          "side": "hostile",
+          "position": {
+            "x": 14,
+            "y": 6
+          }
+        }
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "region": "world-map",
+      "pins": [
+        {
+          "place": "north-gate-guardroom",
+          "x": 0.527,
+          "y": 0.44
+        },
+        {
+          "place": "north-gate",
+          "x": 0.505,
+          "y": 0.505
+        },
+        {
+          "place": "guild-hall",
+          "x": 0.37,
+          "y": 0.57
+        },
+        {
+          "place": "market-square",
+          "x": 0.505,
+          "y": 0.635
+        },
+        {
+          "place": "golden-stag-common-room",
+          "x": 0.44,
+          "y": 0.697
+        },
+        {
+          "place": "orins-workroom",
+          "x": 0.66,
+          "y": 0.757
+        },
+        {
+          "place": "riverside-docks",
+          "x": 0.41,
+          "y": 0.817
+        },
+        {
+          "place": "old-trade-road",
+          "x": 0.525,
+          "y": 0.33
+        },
+        {
+          "place": "abandoned-caravan-site",
+          "x": 0.583,
+          "y": 0.115
+        },
+        {
+          "place": "old-kiln",
+          "x": 0.883,
+          "y": 0.75
+        }
+      ]
+    }
+  ]
+}

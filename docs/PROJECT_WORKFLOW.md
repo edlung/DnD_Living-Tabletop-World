@@ -2,6 +2,15 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Request — a short campaign for one player, 2026-12-20
+
+- Owner: «Сделай, только добавь мужского персонажа - игрока…»
+  (`reviews/OWNER_RAVENFORD_SOLO_2026-12-20.json`); work order
+  `work-orders/RAVENFORD_SOLO_2026-12-20.md`, ADR 0115 (proposed).
+- Status: branch `claude/ravenford-solo` from `claude/hero-paths-library`, **not merged, not
+  deployed**. «Пропавший караван» (`ravenford`) is the shelf's 55th book: three evenings for
+  three players, or for one with a companion the DM leads (the owner's third hero, Тобин Нокс). Report `reports/RAVENFORD_SOLO_2026-12-20.md`.
+
 ## Request — the heroes' development in every campaign, 2026-12-14
 
 - Owner: «В «Маяке Между Ветрами» появилась система развития героев. Нужно сделать это для всех
