@@ -1,0 +1,329 @@
+.player-desk .hero-card [data-open-contacts] {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 18px;
+  min-height: 52px;
+  gap: 9px;
+  text-align: left;
+}
+[data-open-contacts] small {
+  display: block;
+  font: 13px/1.35 var(--sans);
+  color: #f2cf93;
+}
+#panel [data-contact-quick],
+#panel [data-meet] {
+  min-height: 44px;
+  margin: 6px 0;
+  white-space: normal;
+}
+#panel [data-contact-quick][hidden],
+.contacts [data-c-status]:empty,
+.contacts [data-c-conflict]:empty,
+.contacts .contact-tools:empty {
+  display: none;
+}
+.contacts {
+  --sea: #17574e;
+  container-type: inline-size;
+  color: #1b3040;
+  font: 15px/1.43 var(--sans);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.contacts * {
+  min-width: 0;
+  box-sizing: border-box;
+}
+#panel .contacts :is(button, input, select, textarea, summary) {
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+  font: 600 15px/1.26 var(--sans);
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 7px;
+}
+#panel .contacts :is(input, select, textarea) {
+  width: 100%;
+  background: #fffbf2;
+  color: #182f3b;
+  border: 1px solid #9e8967;
+  font: 16px/1.38 var(--sans);
+  text-overflow: ellipsis;
+}
+#panel .contacts select {
+  appearance: none;
+  height: 46px;
+  padding-right: 28px;
+  background:
+    linear-gradient(45deg, transparent 50%, #294c4a 50%) calc(100% - 14px) 52% / 6px 6px no-repeat,
+    linear-gradient(135deg, #294c4a 50%, transparent 50%) calc(100% - 8px) 52% / 6px 6px no-repeat,
+    #fffbf2;
+  white-space: nowrap;
+}
+#panel .contacts textarea {
+  resize: vertical;
+  min-height: 76px;
+}
+#panel .contacts :is(button, summary) {
+  cursor: pointer;
+}
+#panel .contacts summary {
+  color: var(--sea);
+  padding: 12px 0;
+}
+#panel .contacts :is(input, select, textarea, button, summary):focus-visible {
+  outline: 3px solid #b35a15;
+  outline-offset: 1px;
+}
+#panel .contacts :is(h3, h4, p, label, small) {
+  display: block;
+  color: inherit;
+  margin: 0;
+  line-height: 1.4;
+  text-transform: none;
+  letter-spacing: normal;
+}
+#panel .contacts h3 {
+  font-size: 23px;
+}
+#panel .contacts h4 {
+  font: 700 18px/1.3 var(--sans);
+  margin: 12px 0 8px;
+  color: #244b49;
+}
+#panel .contacts small {
+  font: 14px/1.38 var(--sans);
+  color: #475a5e;
+  margin-top: 4px;
+}
+#panel .contacts p {
+  font: 16px/1.44 var(--sans);
+  white-space: pre-wrap;
+  margin: 6px 0;
+}
+#panel .contacts .contact-hint {
+  color: #485855;
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+.contacts :is(.contact-line, .contact-tools, .contact-filter, .contact-title) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.contacts .contact-line {
+  justify-content: space-between;
+}
+.contacts .contact-filter {
+  margin: 12px 0;
+  justify-content: space-between;
+}
+#panel .contacts [data-c-search] {
+  flex: 1 1 200px;
+}
+#panel .contacts [data-c-cast] {
+  flex: 2 1 245px;
+}
+.contacts .contact-tools > * {
+  flex: 1 1 auto;
+}
+.contacts .contact-tools {
+  margin: 9px 0;
+}
+.contacts .contact-filter .contact-tools {
+  margin: 0;
+  flex: 1 1 auto;
+}
+#panel .contacts .contact-filter button {
+  padding-inline: 8px;
+}
+.contacts :is([data-c-results], .contact-columns, .contact-fields) {
+  display: grid;
+  gap: 14px;
+  align-items: start;
+}
+.contacts :is(.contact-form, .contact-bio, .contact-entry, .contact-empty),
+#panel .contacts .contact-tile {
+  background: #fff9eb;
+  color: #1b3040;
+  border: 1px solid #bbab86;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: left;
+  box-shadow: 0 2px 3px #57360712;
+}
+#panel .contacts .contact-tile,
+.contacts .contact-title {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+#panel .contacts .contact-tile:hover {
+  background: #f2f3dd;
+  border-color: var(--sea);
+}
+.contacts .contact-tile strong {
+  display: block;
+  font-size: 18px;
+}
+#panel .contacts .contact-tile b {
+  display: block;
+  color: #90400c;
+  margin-top: 8px;
+}
+#panel .contacts .contact-seal {
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 28%;
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #d3b274;
+  background: #20484a;
+  color: #f5dfac;
+  font:
+    700 27px Georgia,
+    serif;
+}
+.contacts .contact-tone,
+.contacts .contact-entry b {
+  display: inline-block;
+  color: #275268;
+  background: #e4eef0;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font: 650 14px/1.35 var(--sans);
+  margin: 4px 0;
+}
+.contacts :is([data-tone='trust'], [data-tone='ally'], [data-state='done'] b) {
+  color: #125142;
+  background: #dceddf;
+}
+.contacts :is([data-tone='wary'], [data-state='open'] b) {
+  color: #823c0b;
+  background: #f9e5bb;
+}
+#panel .contacts :is([data-tone='hostile'], [data-c-remove]) {
+  color: #832f26;
+  background: #f9e2d7;
+}
+.contacts .contact-entry {
+  margin-bottom: 10px;
+}
+.contacts .contact-entry[data-state='open'] {
+  border-left: 4px solid #b77029;
+}
+.contacts .contact-entry[data-state='done'] {
+  border-left: 4px solid #368067;
+}
+.contacts .contact-bio {
+  margin: 10px 0;
+}
+.contacts .contact-entry .contact-tools {
+  margin-bottom: 0;
+}
+#panel .contacts .contact-entry [data-c-person] {
+  margin-bottom: 8px;
+}
+.contacts .contact-wide {
+  grid-column: 1/-1;
+}
+#panel .contacts label {
+  font: 600 15px/1.45 var(--sans);
+}
+#panel .contacts label :is(input, select, textarea) {
+  display: block;
+  margin-top: 4px;
+}
+#panel .contacts label + label {
+  margin-top: 8px;
+}
+#panel .contacts .contact-fields > label {
+  margin: 0;
+}
+#panel .contacts .contact-form .contact-hint {
+  margin-top: 8px;
+}
+.contacts :is([data-c-status], [data-c-conflict]) {
+  padding: 10px;
+  margin: 7px 0;
+  background: #ffe6bb;
+  color: #66370f;
+  border-radius: 6px;
+}
+@container (min-width:600px) {
+  .contacts :is([data-c-results], .contact-fields, .contact-columns) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contacts .contact-tools button {
+    flex-grow: 0;
+  }
+}
+@container (max-width:365px) {
+  #panel .contacts .contact-seal {
+    width: 40px;
+    height: 40px;
+    font-size: 21px;
+  }
+  #panel .contacts :is(.contact-tile, .contact-form, .contact-bio, .contact-entry) {
+    padding: 10px;
+  }
+  #panel .contacts h3 {
+    font-size: 20px;
+  }
+  .contacts .contact-filter .contact-tools {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+  }
+  #panel .contacts .contact-filter button {
+    padding-inline: 3px;
+    font-size: 14px;
+  }
+}
+
+#panel .contacts button.paper-action {
+  appearance: none;
+  background: #fdf5e3;
+  border: 1px solid #95815d;
+  color: #23394f;
+}
+#panel .contacts button.paper-action:hover:enabled {
+  background: #f1e4c9;
+}
+#panel .contacts button:disabled {
+  opacity: 0.6;
+}
+#panel .contacts input::placeholder,
+#panel .contacts textarea::placeholder {
+  color: #576269;
+  opacity: 1;
+}
+#panel .contacts .contact-entry p b {
+  background: none;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+[data-c-meetings] {
+  scroll-margin-top: 100px;
+}
+#panel [data-voyage-person][hidden] {
+  display: none;
+}
+#panel [data-voyage-person] {
+  min-height: 44px;
+  margin-top: 8px;
+}
+#panel .contacts [data-c-visits] {
+  width: 100%;
+}
+@container (min-width:600px) {
+  #panel .contacts [data-c-visits] {
+    display: none;
+  }
+}

@@ -1,0 +1,289 @@
+/* Private shortcuts in the open book. Keep the reading area independent of the stage. */
+[data-reader-search] {
+  flex: none;
+  margin-left: auto;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0 10px;
+  font: 600 14px var(--sans);
+  border-radius: 5px;
+  background: transparent;
+  border: 1px solid #e3c58080;
+  color: inherit;
+}
+[data-reader-search]:hover {
+  background: #e3c58021;
+}
+.panel-head:has([data-reader-search]) h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.leaf .paper-tabs [data-tab='quick'] {
+  color: #22564e;
+}
+.leaf .paper-tabs [data-tab='quick']::before {
+  content: '✦';
+  color: #8c5b1a;
+}
+.leaf-footer [data-route-back] {
+  background: #d9b77542;
+  color: #72410e;
+}
+[data-match-preview] {
+  max-width: 72ch;
+  margin: auto;
+  font: 19px/1.45 var(--reader);
+}
+[data-match-preview] h3 {
+  margin: 8px 0;
+}
+[data-match-preview] p {
+  white-space: pre-wrap;
+}
+[data-match-preview] mark {
+  background: #f4cf7d;
+  color: #152d38;
+}
+[data-match-preview] .ledger-tools {
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #9c814870;
+}
+.page-body [data-cast='event'] {
+  margin: 4px 0 10px;
+}
+#panel:has([data-reference]) .panel-head {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+
+/* In quick mode both leaves are a single spread of DM notes. */
+.reading.fast-reading {
+  display: block;
+}
+.fast-reading .endpaper {
+  display: none;
+}
+.fast-reading .leaf {
+  height: 100%;
+  padding-top: 8px;
+}
+.fast-reading .leaf .page-body {
+  margin-top: 6px;
+}
+.fast-reading .guide-tools {
+  margin-bottom: 12px;
+}
+.quick-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  color: #725025;
+  font: 600 14px var(--sans);
+}
+.quick-location svg {
+  width: 16px;
+  height: 16px;
+}
+@media (max-width: 950px) {
+  .quick-location {
+    display: none;
+  }
+}
+.fast-reading [data-decision] {
+  border-top: 1px solid #ac956080;
+  padding-top: 10px;
+}
+.quick-scene {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: 'prompt check' 'actions help';
+  gap: 16px 30px;
+  margin-bottom: 16px;
+  font: clamp(17px, 1.35vw, 21px)/1.34 var(--reader);
+}
+.quick-scene h3 {
+  margin: 0 0 6px;
+  color: #17324d;
+  font: 700 25px/1.1 var(--display);
+}
+.quick-prompt {
+  grid-area: prompt;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 16px;
+  background: #14374a;
+  color: var(--cream);
+  border-radius: 4px;
+}
+.quick-prompt h3 {
+  color: #ffe1a0;
+}
+.quick-prompt img {
+  width: clamp(74px, 8vw, 110px);
+  height: 96px;
+  object-fit: cover;
+  border: 1px solid #dec58a;
+  border-radius: 3px;
+}
+[data-quick-choices] {
+  grid-area: actions;
+}
+.quick-scene ul {
+  margin: 0;
+}
+.quick-scene li::marker {
+  color: #926125;
+}
+[data-quick-check] {
+  grid-area: check;
+  align-self: center;
+}
+[data-quick-help] {
+  grid-area: help;
+  border-left: 2px solid #96672b;
+  background: #e7d6b26e;
+  padding: 10px 16px;
+}
+@media (max-width: 870px) {
+  .leaf-footer button {
+    padding-inline: 3px;
+  }
+  .leaf .paper-tabs {
+    gap: 10px;
+  }
+  .quick-scene {
+    gap: 12px 16px;
+  }
+  .quick-prompt img {
+    display: none;
+  }
+  .quick-scene h3 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 699px) {
+  [data-reader-search] {
+    padding: 0;
+    border: 0;
+  }
+  [data-reader-search] span,
+  .leaf .paper-tabs [data-tab='quick']::before {
+    display: none;
+  }
+  #panel:has(.reading) .panel-head {
+    padding-inline: 12px;
+    gap: 6px;
+  }
+  #panel:has(.reading) .panel-head h2 {
+    font-size: 23px;
+    line-height: 1.03;
+  }
+  .leaf .paper-tabs {
+    gap: 5px;
+  }
+  .leaf-footer:has([data-route-back]) [data-screen] span {
+    display: none;
+  }
+  .fast-reading .guide-tools {
+    margin-bottom: 6px;
+  }
+  .quick-scene {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    font-size: 17px;
+    line-height: 1.28;
+  }
+  .quick-scene h3 {
+    margin-bottom: 3px;
+    font-size: 21px;
+  }
+  .quick-prompt,
+  [data-quick-help] {
+    padding: 9px 12px;
+  }
+  [data-quick-check] {
+    align-self: stretch;
+  }
+  .page-body .guide-tools {
+    gap: 5px;
+  }
+  .page-body .guide-tools button {
+    padding: 6px;
+  }
+}
+@media (max-width: 400px) {
+  .leaf .paper-tabs button {
+    font-size: 12px;
+  }
+  .leaf-footer button {
+    gap: 3px;
+  }
+  .page-body .guide-tools button svg {
+    display: none;
+  }
+  .page-body .guide-tools button {
+    font-size: 12px;
+    padding-inline: 5px;
+  }
+}
+@media (max-width: 359px) {
+  .leaf-footer [data-route-back] svg {
+    display: none;
+  }
+  .leaf .paper-tabs button {
+    font-size: 11.5px;
+  }
+}
+@media (max-height: 559px) and (min-width: 480px) {
+  #panel:has(.reading) .panel-head h2 {
+    font-size: 19px;
+  }
+  .reading.fast-reading .leaf {
+    padding-top: 0;
+  }
+  .fast-reading .leaf .page-body {
+    margin-top: 0;
+  }
+  .quick-scene {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.27fr) minmax(0, 1.08fr);
+    grid-template-areas: 'actions check help' 'prompt prompt prompt';
+    align-items: start;
+    font: 16px/1.2 var(--reader);
+    gap: 7px 12px;
+  }
+  .quick-scene h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+  }
+  [data-quick-check] {
+    align-self: start;
+  }
+  .quick-prompt img {
+    display: none;
+  }
+  [data-quick-help] {
+    padding: 5px 8px;
+  }
+  .quick-prompt {
+    padding: 4px 9px;
+  }
+  .quick-prompt > div {
+    display: flex;
+    gap: 9px;
+    align-items: baseline;
+  }
+  .quick-prompt h3 {
+    font-size: 17px;
+    white-space: nowrap;
+    margin: 0;
+  }
+  .fast-reading .guide-tools {
+    margin-bottom: 5px;
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "from": 27,
+  "to": 28,
+  "battlesIdentical": true,
+  "previousMovement": {
+    "dock-keepers": [
+      {
+        "round": 1,
+        "who": 0,
+        "spent": 5,
+        "boost": 30
+      }
+    ]
+  },
+  "previousActions": null,
+  "manualCatchup": {
+    "dock-keepers": {
+      "usage": [
+        {
+          "who": 0,
+          "round": 1,
+          "uses": [
+            {
+              "key": "ordinary",
+              "ref": 0
+            }
+          ]
+        }
+      ],
+      "starts": [
+        {
+          "round": 1,
+          "turn": 0,
+          "since": [1, 0, 0, 0, 0]
+        }
+      ]
+    }
+  }
+}

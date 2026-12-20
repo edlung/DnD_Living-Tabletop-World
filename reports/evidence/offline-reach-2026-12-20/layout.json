@@ -1,0 +1,656 @@
+[
+  {
+    "engine": "mixed",
+    "metrics": [
+      {
+        "who": "book",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 1280,
+        "height": 720,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 768,
+        "height": 1024,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 320,
+        "height": 568,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 50,
+            "fitsText": true,
+            "visible": false
+          },
+          "strike-roll": {
+            "height": 50,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-stop": {
+            "height": 49,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 49,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 844,
+        "height": 390,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 320,
+        "height": 568,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 360,
+        "height": 640,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 375,
+        "height": 667,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 430,
+        "height": 932,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 568,
+        "height": 320,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 844,
+        "height": 390,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          }
+        }
+      }
+    ],
+    "observed": {
+      "owner": {
+        "offers": 4,
+        "receipts": 3
+      },
+      "observer": {
+        "offers": 0,
+        "receipts": 0
+      },
+      "screen": {
+        "offers": 0,
+        "receipts": 0
+      }
+    },
+    "leaks": []
+  },
+  {
+    "engine": "webkit",
+    "metrics": [
+      {
+        "who": "book",
+        "width": 1280,
+        "height": 800,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 1280,
+        "height": 720,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 768,
+        "height": 1024,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 320,
+        "height": 568,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 50,
+            "fitsText": true,
+            "visible": false
+          },
+          "strike-roll": {
+            "height": 50,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-stop": {
+            "height": 49,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 49,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "book",
+        "width": 844,
+        "height": 390,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-invite": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-stop": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-resume": {
+            "height": 44,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 320,
+        "height": 568,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 360,
+        "height": 640,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 375,
+        "height": 667,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 390,
+        "height": 844,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 430,
+        "height": 932,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": true
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 568,
+        "height": 320,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          }
+        }
+      },
+      {
+        "who": "phone",
+        "width": 844,
+        "height": 390,
+        "pageOverflow": 0,
+        "dialogOverflow": 0,
+        "buttons": {
+          "strike-roll": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          },
+          "reach-pass": {
+            "height": 46,
+            "fitsText": true,
+            "visible": false
+          }
+        }
+      }
+    ],
+    "observed": {
+      "owner": {
+        "offers": 5,
+        "receipts": 2
+      },
+      "observer": {
+        "offers": 0,
+        "receipts": 0
+      },
+      "screen": {
+        "offers": 0,
+        "receipts": 0
+      }
+    },
+    "leaks": []
+  }
+]

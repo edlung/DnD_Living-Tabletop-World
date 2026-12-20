@@ -1,0 +1,654 @@
+{
+  "engines": "Chromium book, WebKit touch sheets",
+  "customFieldLengths": { "event": 240, "day": 9999 },
+  "stats": [
+    {
+      "view": "book / agenda",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / agenda",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 15,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / agenda",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / moved clock",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / deadline",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 10,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / new event",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / quest with deadline",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / event",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 11,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / public agenda",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / reminder",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 9,
+      "minHeight": 44,
+      "overlap": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "transport": "loopback",
+  "participants": 2,
+  "snapshots": [
+    { "label": "start", "rev": 2, "entries": 1 },
+    { "label": "sheet reloaded with unsent visit", "rev": 3, "entries": 2 },
+    { "label": "master reloaded", "rev": 3, "entries": 2 },
+    { "label": "mark after reload", "rev": 4, "entries": 2 },
+    { "label": "discarded master draft", "rev": 4, "entries": 2 },
+    { "label": "storage denied on host", "rev": 4, "entries": 2 },
+    { "label": "single retry", "rev": 5, "entries": 3 }
+  ],
+  "privateDraftSavedToBook": false,
+  "publicListInGuestSave": false
+}

@@ -1,0 +1,147 @@
+{
+  "pieces": [
+    {
+      "id": 1,
+      "name": "Боевой посох",
+      "base": "quarterstaff",
+      "slot": "weapon",
+      "on": false,
+      "hp": 5,
+      "max": 5,
+      "material": "Медь"
+    },
+    {
+      "id": 3,
+      "name": "Сабля",
+      "base": "",
+      "on": true,
+      "slot": "weapon",
+      "hp": 5,
+      "max": 5,
+      "material": "Медь"
+    },
+    {
+      "id": 4,
+      "name": "Кольчуга",
+      "base": "",
+      "on": true,
+      "slot": "armor",
+      "hp": 5,
+      "max": 5,
+      "material": "Лён"
+    },
+    {
+      "id": 5,
+      "name": "Медный щит",
+      "base": "",
+      "on": true,
+      "slot": "hand",
+      "hp": 5,
+      "max": 5,
+      "material": "Медь"
+    },
+    {
+      "id": 6,
+      "name": "Кольцо ветра",
+      "base": "",
+      "on": true,
+      "slot": "charm",
+      "hp": 8,
+      "max": 10,
+      "material": "Янтарь"
+    }
+  ],
+  "log": [
+    {
+      "n": 7,
+      "op": "adjust",
+      "id": 6,
+      "slot": "charm",
+      "name": "Кольцо ветра",
+      "from": 11,
+      "to": 8,
+      "max": 10,
+      "material": "Янтарь",
+      "spent": 0,
+      "swap": 0
+    },
+    {
+      "n": 6,
+      "op": "repair",
+      "id": 6,
+      "slot": "charm",
+      "name": "Кольцо ветра",
+      "from": 8,
+      "to": 11,
+      "max": 12,
+      "material": "Янтарь",
+      "spent": 3,
+      "swap": 0
+    },
+    {
+      "n": 5,
+      "op": "wear",
+      "id": 6,
+      "slot": "charm",
+      "name": "Кольцо ветра",
+      "from": 12,
+      "to": 8,
+      "max": 12,
+      "material": "Янтарь",
+      "spent": 0,
+      "swap": 0
+    },
+    {
+      "n": 4,
+      "op": "take",
+      "id": 6,
+      "slot": "charm",
+      "name": "Кольцо ветра",
+      "from": 12,
+      "to": 12,
+      "max": 12,
+      "material": "Янтарь",
+      "spent": 0,
+      "swap": 0
+    },
+    {
+      "n": 3,
+      "op": "take",
+      "id": 5,
+      "slot": "hand",
+      "name": "Медный щит",
+      "from": 5,
+      "to": 5,
+      "max": 5,
+      "material": "Медь",
+      "spent": 0,
+      "swap": 0
+    },
+    {
+      "n": 2,
+      "op": "take",
+      "id": 4,
+      "slot": "armor",
+      "name": "Кольчуга",
+      "from": 5,
+      "to": 5,
+      "max": 5,
+      "material": "Лён",
+      "spent": 0,
+      "swap": 0
+    },
+    {
+      "n": 1,
+      "op": "take",
+      "id": 3,
+      "slot": "weapon",
+      "name": "Сабля",
+      "from": 5,
+      "to": 5,
+      "max": 5,
+      "material": "Медь",
+      "spent": 0,
+      "swap": 0
+    }
+  ]
+}

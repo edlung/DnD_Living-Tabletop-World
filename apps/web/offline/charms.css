@@ -1,0 +1,115 @@
+[data-charm-form] {
+  scroll-margin-top: 68px;
+}
+[data-act-tags],
+.combat-row [data-piece] small {
+  overflow-wrap: anywhere;
+}
+.act-menu.area-edit [data-act-charms] {
+  display: none;
+}
+.charms {
+  margin-block: 8px;
+  color: #17334a;
+  border: 1px solid #a88d59;
+  border-radius: 10px;
+  background: #fffdf6;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+.charms summary {
+  min-height: 44px;
+  padding: 12px;
+  font-weight: 700;
+  color: #194e4e;
+  cursor: pointer;
+}
+.charms[open] summary {
+  border-bottom: 1px solid #dfcfaa;
+}
+.charm-body,
+[data-charm-list],
+[data-charm-form],
+[data-charm-magic],
+.charm-request,
+.charm-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 9px;
+}
+.charm-body {
+  padding: 10px 12px 12px;
+}
+.charm-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 78px;
+  gap: 8px;
+}
+.charm-body :is(input:not([type='checkbox']), select) {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  font: 16px var(--sans);
+  color: #142b42;
+  border: 1px solid #a58a60;
+  background: #fffdf6;
+  margin-top: 4px;
+  border-radius: 6px;
+  padding: 6px;
+}
+.charm-body .charm-check,
+.charm-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+.charm-line {
+  flex-wrap: wrap;
+}
+.charm-body .charm-check input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+}
+.charm-line button {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+}
+.charm-card,
+.charm-request,
+[data-charm-preview] {
+  background: #eaf3ee;
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 4px solid #27635f;
+  gap: 5px;
+}
+.charm-request {
+  background: #fff3d4;
+  border-color: #b87d33;
+}
+.charm-card b {
+  font-variant-numeric: tabular-nums;
+  color: #154942;
+}
+.charm-body [data-charm-notice] {
+  margin: 0;
+  font-weight: 700;
+  color: #164f48;
+}
+.charm-body small,
+[data-charm-log] {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #475565;
+}
+[data-charm-reason] {
+  color: #8c2e18;
+  font-weight: 650;
+}
+.charm-body [hidden] {
+  display: none;
+}

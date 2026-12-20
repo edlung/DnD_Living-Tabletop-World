@@ -1,0 +1,11 @@
+{
+  "estimates": 50400,
+  "ordinaryMinutes": [1, 10080],
+  "pace": [0, 100, 125, 150, 200],
+  "screenCombinations": 39200,
+  "maximumGameMinute": 14398559,
+  "overrunRejected": true,
+  "maxTravelDays": 14,
+  "staleAgendaRejected": true,
+  "staleQuestsRejected": true
+}

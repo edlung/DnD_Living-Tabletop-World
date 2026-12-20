@@ -1,0 +1,14 @@
+{
+  "playerBefore": 3,
+  "bookAfter": 8,
+  "privateEntries": 2,
+  "sharedEntries": 1,
+  "afterShortRest": {
+    "name": "Шаг по облакам",
+    "rest": "short-one",
+    "max": 3,
+    "left": 1
+  },
+  "unchangedOriginals": true,
+  "otherEntryInBook": false
+}

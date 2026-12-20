@@ -1,0 +1,13 @@
+{
+  "peak": {
+    "tasks": 80,
+    "notes": 120,
+    "goals": 640
+  },
+  "staleRepliesRejected": 8,
+  "reorderPreservedAttribution": true,
+  "detachedNotes": 120,
+  "history": 50,
+  "maxLengthNotesUntilSizeLimit": 50,
+  "markAndDeleteAfterLimit": true
+}

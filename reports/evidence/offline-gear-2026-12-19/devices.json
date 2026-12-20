@@ -1,0 +1,197 @@
+{
+  "profiles": {
+    "dmAndScreen": "Chromium",
+    "phones": "WebKit"
+  },
+  "requests": 212,
+  "guestResponses": 151,
+  "by": {
+    "asya": 43,
+    "newAsya": 5,
+    "finn": 44,
+    "tess": 16,
+    "tv": 43
+  },
+  "responseLost": true,
+  "missedResponses": 1,
+  "writeFailureNoChange": true,
+  "noPrivateMarkersOutsideOwner": true,
+  "unchangedBattle": true,
+  "replacedPhoneSawBothRepairs": true,
+  "items": [
+    {
+      "kind": "item",
+      "name": "Тёплый мешочек с семенами незнакомого цветка",
+      "count": 1
+    },
+    {
+      "name": "Медь",
+      "kind": "supply",
+      "count": 1
+    }
+  ],
+  "hero": {
+    "pieces": [
+      {
+        "id": 1,
+        "name": "Боевой посох",
+        "base": "quarterstaff",
+        "slot": "weapon",
+        "on": false,
+        "hp": 5,
+        "max": 5,
+        "material": "Медь"
+      },
+      {
+        "id": 3,
+        "name": "Сабля ночного прилива",
+        "base": "",
+        "on": false,
+        "slot": "weapon",
+        "hp": 5,
+        "max": 5,
+        "material": "Медь"
+      },
+      {
+        "id": 4,
+        "name": "Доспех алого тумана",
+        "base": "",
+        "on": true,
+        "slot": "armor",
+        "hp": 2,
+        "max": 5,
+        "material": "Лён"
+      },
+      {
+        "id": 11,
+        "name": "Сабля ночного прилива",
+        "base": "",
+        "on": true,
+        "slot": "weapon",
+        "hp": 5,
+        "max": 5,
+        "material": "Медь"
+      }
+    ],
+    "log": [
+      {
+        "n": 9,
+        "op": "take",
+        "id": 11,
+        "slot": "weapon",
+        "name": "Сабля ночного прилива",
+        "from": 5,
+        "to": 5,
+        "max": 5,
+        "material": "Медь",
+        "spent": 0,
+        "swap": 3
+      },
+      {
+        "n": 8,
+        "op": "equip",
+        "id": 4,
+        "slot": "armor",
+        "name": "Доспех алого тумана",
+        "from": 2,
+        "to": 2,
+        "max": 5,
+        "material": "Лён",
+        "spent": 0,
+        "swap": 0
+      },
+      {
+        "n": 7,
+        "op": "repair",
+        "id": 4,
+        "slot": "armor",
+        "name": "Доспех алого тумана",
+        "from": 0,
+        "to": 2,
+        "max": 5,
+        "material": "Лён",
+        "spent": 2,
+        "swap": 0
+      },
+      {
+        "n": 6,
+        "op": "wear",
+        "id": 4,
+        "slot": "armor",
+        "name": "Доспех алого тумана",
+        "from": 4,
+        "to": 0,
+        "max": 5,
+        "material": "Лён",
+        "spent": 0,
+        "swap": 0
+      },
+      {
+        "n": 5,
+        "op": "repair",
+        "id": 3,
+        "slot": "weapon",
+        "name": "Сабля ночного прилива",
+        "from": 2,
+        "to": 5,
+        "max": 5,
+        "material": "Медь",
+        "spent": 3,
+        "swap": 0
+      },
+      {
+        "n": 4,
+        "op": "wear",
+        "id": 4,
+        "slot": "armor",
+        "name": "Доспех алого тумана",
+        "from": 5,
+        "to": 4,
+        "max": 5,
+        "material": "Лён",
+        "spent": 0,
+        "swap": 0
+      },
+      {
+        "n": 3,
+        "op": "wear",
+        "id": 3,
+        "slot": "weapon",
+        "name": "Сабля ночного прилива",
+        "from": 5,
+        "to": 2,
+        "max": 5,
+        "material": "Медь",
+        "spent": 0,
+        "swap": 0
+      },
+      {
+        "n": 2,
+        "op": "take",
+        "id": 4,
+        "slot": "armor",
+        "name": "Доспех алого тумана",
+        "from": 5,
+        "to": 5,
+        "max": 5,
+        "material": "Лён",
+        "spent": 0,
+        "swap": 0
+      },
+      {
+        "n": 1,
+        "op": "take",
+        "id": 3,
+        "slot": "weapon",
+        "name": "Сабля ночного прилива",
+        "from": 5,
+        "to": 5,
+        "max": 5,
+        "material": "Медь",
+        "spent": 0,
+        "swap": 0
+      }
+    ]
+  },
+  "othersLogLengths": [2, 2]
+}

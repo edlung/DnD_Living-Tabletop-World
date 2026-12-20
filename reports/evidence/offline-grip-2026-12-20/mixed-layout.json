@@ -1,0 +1,280 @@
+{
+  "setup": "mixed",
+  "layout": [
+    {
+      "stage": "phone-menu",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "phone-menu",
+      "width": 360,
+      "height": 760,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "phone-menu",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "phone-menu",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "phone-menu",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "phone-menu",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 360,
+      "height": 760,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "choice",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-choice",
+      "width": 768,
+      "height": 1024,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-choice",
+      "width": 1024,
+      "height": 768,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-choice",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 4,
+      "buttonMinHeight": 44,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 74,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 360,
+      "height": 760,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 390,
+      "height": 844,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 568,
+      "height": 320,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 844,
+      "height": 390,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "holding",
+      "width": 320,
+      "height": 568,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 74,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-holding",
+      "width": 768,
+      "height": 1024,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-holding",
+      "width": 1024,
+      "height": 768,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    },
+    {
+      "stage": "book-holding",
+      "width": 1280,
+      "height": 800,
+      "pageOverflow": 0,
+      "dialogOverflow": 0,
+      "sectionOverflow": 0,
+      "buttons": 1,
+      "buttonMinHeight": 55,
+      "buttonOverflow": 0
+    }
+  ],
+  "replies": {
+    "owner": 12,
+    "other": 10,
+    "tv": 11
+  },
+  "rollVisibleToOwner": true,
+  "rollVisibleToOther": false,
+  "rollVisibleToTV": false,
+  "tvSawActions": false,
+  "simultaneousRequests": 2,
+  "resolvedAttempts": 1
+}

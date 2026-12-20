@@ -1,0 +1,108 @@
+[
+  {
+    "role": "book",
+    "oldArchiveVersion": 19,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredActiveAndPaid": true,
+    "settledAfterRestore": true,
+    "version": 20,
+    "entries": [
+      {
+        "slot": 1,
+        "source": "У пристани №1",
+        "carriedEncounter": true,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 2,
+        "source": "У пристани №2",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 2
+      },
+      {
+        "slot": 3,
+        "source": "У пристани №3",
+        "carriedEncounter": false,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 4,
+        "source": "У пристани №4",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 4
+      },
+      {
+        "slot": 5,
+        "source": "У пристани №5",
+        "carriedEncounter": false,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 6,
+        "source": "У пристани №6",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 6
+      }
+    ]
+  },
+  {
+    "role": "player",
+    "oldArchiveVersion": 19,
+    "legacyRoundTrip": true,
+    "slotIsolation": true,
+    "restoredActiveAndPaid": true,
+    "settledAfterRestore": true,
+    "version": 20,
+    "entries": [
+      {
+        "slot": 1,
+        "source": "У пристани №1",
+        "carriedEncounter": true,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 2,
+        "source": "У пристани №2",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 2
+      },
+      {
+        "slot": 3,
+        "source": "У пристани №3",
+        "carriedEncounter": false,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 4,
+        "source": "У пристани №4",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 4
+      },
+      {
+        "slot": 5,
+        "source": "У пристани №5",
+        "carriedEncounter": false,
+        "awarded": false,
+        "coins": 0
+      },
+      {
+        "slot": 6,
+        "source": "У пристани №6",
+        "carriedEncounter": false,
+        "awarded": true,
+        "coins": 6
+      }
+    ]
+  }
+]

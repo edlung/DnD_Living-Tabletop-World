@@ -2,6 +2,42 @@
 (() => {
   const { home, fit, display } = window.MapFocus;
   let current = home();
+  const { el } = window.AtTable;
+  function connect(windows, isMap) {
+    function pushChart() {
+      const d = window.ChartBook.snapshot();
+      if (!window.TableLAN?.active()) {
+        windows.send('player', d);
+        if (isMap()) windows.send('tv', d);
+      }
+      if (el('cast-preview')?.querySelector('.frame-map')) window.MapFocus.chart(d);
+    }
+    window.addEventListener('chart-change', pushChart);
+    return () => {
+      windows.send('tv', current);
+      pushChart();
+    };
+  }
+  function preview(dialog, windows, kind, mapActive) {
+    mount(
+      dialog.querySelector('[data-focus-map]'),
+      mapActive() ? el('cast-preview').querySelector('.frame-map') : null,
+      (p) => mapActive() && windows.send('tv', p),
+    );
+    dialog.querySelector('[data-chart-control]')?.remove();
+    if (kind === 'map') {
+      const preview = el('cast-preview').querySelector('.frame-map');
+      if (!mapActive()) window.MapFocus.display(preview, window.MapFocus.home(), true);
+      window.MapFocus.chart(window.ChartBook.snapshot());
+      const tools = dialog.querySelector('[data-focus-map]');
+      tools.insertAdjacentHTML(
+        'afterend',
+        '<button type="button" class="paper-action" data-chart-control>Места и путь команды</button>',
+      );
+      dialog.querySelector('[data-chart-control]').onclick = () => window.ChartBook.open();
+    }
+  }
+
   function mount(host, map, send) {
     host.hidden = !map;
     if (!map) {
@@ -13,7 +49,8 @@
       <output aria-live="polite"></output>
       <button class="paper-action" data-in aria-label="Увеличить карту">+</button>
       <button class="paper-action" data-unpin>Сбросить</button>
-      </div><p>Укажите место на карте или используйте стрелки. На ТВ приблизится выбранная область.</p>`;
+      ${window.SeaChart.current(window.ChartBook.snapshot()) ? '<button type="button" class="paper-action" data-focus-party>К группе</button>' : ''}
+      </div><p>Нажатие и стрелки двигают только указку. «+» приближает карту.</p>`;
     const minus = host.querySelector('[data-out]');
     const plus = host.querySelector('[data-in]');
     const clear = host.querySelector('[data-unpin]');
@@ -30,6 +67,13 @@
     minus.onclick = () => update({ ...current, zoom: current.zoom - 1 });
     plus.onclick = () => update({ ...current, zoom: current.zoom + 1 });
     clear.onclick = () => update(home());
+    const party = host.querySelector('[data-focus-party]');
+    if (party)
+      party.onclick = () => {
+        const s = window.SeaChart.current(window.ChartBook.snapshot());
+        if (s)
+          update({ type: 'spot', x: s.x, y: s.y, zoom: Math.max(2, current.zoom), marked: false });
+      };
     map.tabIndex = 0;
     map.setAttribute('role', 'button');
     map.setAttribute('aria-label', 'Указать место на карте · Стрелки или нажатие');
@@ -58,10 +102,10 @@
     update();
   }
   window.MapControls = {
-    mount,
+    connect,
+    preview,
     reset: () => {
       current = home();
     },
-    resume: () => current,
   };
 })();

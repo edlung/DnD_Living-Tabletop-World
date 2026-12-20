@@ -1,0 +1,12 @@
+{
+  "phones": {
+    "asya": 31,
+    "finn": 31
+  },
+  "tv": 42,
+  "wrongSeat": 0,
+  "onTV": 0,
+  "private": 0,
+  "fields": ["budget", "round", "token", "turn", "who"],
+  "excess": 0
+}

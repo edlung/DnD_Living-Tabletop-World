@@ -1,0 +1,92 @@
+{
+  "browsers": "Chromium DM 1280x800 and TV 1280x720, WebKit touch Asya 390x844, Finn 320x568, Tess 375x812 and Asya replacement 390x844",
+  "bookSent": 47,
+  "privateSent": 0,
+  "responses": {
+    "Ася": 34,
+    "Финн": 37,
+    "Тэс": 21,
+    "ТВ": 36,
+    "Ася · новый телефон": 4
+  },
+  "leaks": 0,
+  "boardUnchanged": true,
+  "responseLost": true,
+  "reconnected": true,
+  "concurrentBuyers": 2,
+  "chargedOnce": true,
+  "rebasedTill": 117,
+  "oldQuoteBlocked": true,
+  "failedWriteUnchanged": true,
+  "appraisalDismissed": true,
+  "lateJoin": true,
+  "receipts": [
+    {
+      "id": 9,
+      "by": "finn",
+      "shop": 8,
+      "merchant": "Походная лавка",
+      "op": "buy",
+      "name": "Сухой паёк",
+      "kind": "supply",
+      "qty": 1,
+      "unit": 3,
+      "total": 3
+    },
+    {
+      "id": 6,
+      "by": "asya",
+      "shop": 1,
+      "merchant": "Лавка на пристани",
+      "op": "sell",
+      "name": "Сигнальный огонь",
+      "kind": "supply",
+      "qty": 1,
+      "unit": 4,
+      "total": 4
+    },
+    {
+      "id": 5,
+      "by": "finn",
+      "shop": 1,
+      "merchant": "Лавка на пристани",
+      "op": "buy",
+      "name": "Сигнальный огонь",
+      "kind": "supply",
+      "qty": 1,
+      "unit": 7,
+      "total": 7
+    },
+    {
+      "id": 4,
+      "by": "asya",
+      "shop": 1,
+      "merchant": "Лавка на пристани",
+      "op": "buy",
+      "name": "Сигнальный огонь",
+      "kind": "supply",
+      "qty": 2,
+      "unit": 7,
+      "total": 14
+    }
+  ],
+  "partyPurse": 30,
+  "phones": [
+    {
+      "id": "asya",
+      "signals": 1,
+      "rations": 0
+    },
+    {
+      "id": "finn",
+      "signals": 1,
+      "rations": 1
+    },
+    {
+      "id": "tess",
+      "signals": 0,
+      "rations": 0
+    }
+  ],
+  "replacedSeatRestored": true
+}

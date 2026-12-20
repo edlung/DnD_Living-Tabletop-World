@@ -1,0 +1,12 @@
+{
+  "heroes": ["finn", "tess", "asya"],
+  "levels": [3, 4, 5],
+  "cases": 6912,
+  "scores": 41472,
+  "skills": 124416,
+  "rolls": 11520,
+  "attacks": [-15, 20],
+  "damage": [-17, 17],
+  "defense": [1, 39],
+  "unchangedSource": true
+}

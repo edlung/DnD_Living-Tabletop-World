@@ -1,0 +1,22 @@
+{
+  "profiles": "Chromium book, TV and touch WebKit Asya, Finn, Tess",
+  "bookWrites": 43,
+  "guestResponses": { "p": 31, "q": 32, "z": 12, "tv": 30 },
+  "leaks": { "privateEvent": 0, "unpublishedPlace": 0, "suppliesOutsideOwner": 0, "campOnTV": 0 },
+  "lastStop": {
+    "by": "dm",
+    "at": 1800,
+    "text": "Ночлег · У старого маяка · 720 мин · Финн, Тэс, Ася · Дежурство — Финн, Ася · Расход · Еда 3 · вода 3 · Усталость −1 · Отдых учтён в способностях",
+    "rev": 10
+  },
+  "clock": 1800,
+  "stock": { "food": 0, "water": 0, "inventoryCount": 1 },
+  "fatigue": { "finn": 0, "tess": 0, "asya": 0 },
+  "result": {
+    "recoveredPower": 2,
+    "restoredVersion": 18,
+    "watchResponses": 2,
+    "lateArrival": 1,
+    "lostResponse": true
+  }
+}

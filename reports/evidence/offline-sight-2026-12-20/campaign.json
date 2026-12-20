@@ -1,0 +1,44 @@
+[
+  {
+    "engine": "chromium",
+    "variant": "first",
+    "scenes": 36,
+    "checks": 16,
+    "errors": [],
+    "network": [],
+    "markedBattle": {
+      "backupVersion": 26,
+      "rollsIncluded": false,
+      "malformedCopiesDeclined": 9,
+      "restored": true,
+      "resetClearedMarks": true
+    },
+    "previousBook": {
+      "legacy": 25,
+      "previously": "waiting",
+      "now": "done",
+      "versionWithCover": 26
+    }
+  },
+  {
+    "engine": "webkit",
+    "variant": "second",
+    "scenes": 36,
+    "checks": 16,
+    "errors": [],
+    "network": [],
+    "markedBattle": {
+      "backupVersion": 26,
+      "rollsIncluded": false,
+      "malformedCopiesDeclined": 9,
+      "restored": true,
+      "resetClearedMarks": true
+    },
+    "previousBook": {
+      "legacy": 25,
+      "previously": "waiting",
+      "now": "done",
+      "versionWithCover": 26
+    }
+  }
+]

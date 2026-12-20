@@ -60,7 +60,11 @@ export async function checkMechanics(dm, player, tv) {
   await expect(player.locator('.throw-receipt .fine')).toHaveText('d20 +6');
   await player.locator('.end-throw').click();
   await player.getByText('Оружие', { exact: true }).click();
-  await player.getByRole('button', { name: /Рапира/ }).click();
+  await player.getByRole('button', { name: 'Атака · Рапира · d20 +5', exact: true }).click();
+  await expect(player.getByLabel('d20', { exact: true })).toBeChecked();
+  await expect(player.getByLabel('Модификатор')).toHaveValue('5');
+  await player.locator('[data-dismiss]').click();
+  await player.getByRole('button', { name: 'Урон · Рапира · d8 +3', exact: true }).click();
   await expect(player.getByLabel('d8', { exact: true })).toBeChecked();
   await expect(player.getByLabel('Модификатор')).toHaveValue('3');
   await player.getByRole('button', { name: 'Бросить', exact: true }).click();

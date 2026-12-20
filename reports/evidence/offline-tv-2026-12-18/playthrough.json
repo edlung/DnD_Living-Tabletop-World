@@ -1,0 +1,172 @@
+{
+  "chromium": {
+    "scenarios": [
+      "popupDenied",
+      "fullscreen",
+      "privateTurn",
+      "staleReceiptRejected",
+      "privateRoll",
+      "cancelActiveAndQueuedThenReload",
+      "neutralAfterBothDisconnects"
+    ],
+    "campaign": {
+      "variant": "first",
+      "scenes": 36,
+      "checks": 16,
+      "frames": 31,
+      "growthActions": 18,
+      "errors": 0,
+      "externalRequests": 0,
+      "discrepancies": 0
+    },
+    "axe": [
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "event",
+        "passed": 17,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "event",
+        "passed": 11,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "battle",
+        "passed": 21,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "battle",
+        "passed": 14,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "map",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "map",
+        "passed": 12,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "portrait",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "portrait",
+        "passed": 10,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "interlude",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "interlude",
+        "passed": 10,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 1280,
+        "k": "place",
+        "passed": 14,
+        "violations": []
+      },
+      {
+        "page": "tv",
+        "w": 1280,
+        "k": "place",
+        "passed": 10,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "event",
+        "passed": 18,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "battle",
+        "passed": 19,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "map",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "portrait",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "interlude",
+        "passed": 16,
+        "violations": []
+      },
+      {
+        "page": "dm",
+        "w": 375,
+        "k": "place",
+        "passed": 14,
+        "violations": []
+      }
+    ]
+  },
+  "webkit": {
+    "scenarios": [
+      "popupDenied",
+      "fullscreen",
+      "privateTurn",
+      "staleReceiptRejected",
+      "privateRoll",
+      "cancelActiveAndQueuedThenReload",
+      "neutralAfterBothDisconnects"
+    ],
+    "campaign": {
+      "variant": "second",
+      "scenes": 36,
+      "checks": 16,
+      "frames": 31,
+      "growthActions": 21,
+      "errors": 0,
+      "externalRequests": 0,
+      "discrepancies": 0
+    }
+  }
+}

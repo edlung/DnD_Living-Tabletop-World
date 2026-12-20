@@ -1,0 +1,36 @@
+[
+  {
+    "role": "book",
+    "old": 14,
+    "oldRoundtrip": true,
+    "entries": [
+      { "slot": 1, "version": 15, "records": 2, "effect": "Итог №1" },
+      { "slot": 2, "version": 15, "records": 2, "effect": "Итог №2" },
+      { "slot": 3, "version": 15, "records": 2, "effect": "Итог №3" },
+      { "slot": 4, "version": 15, "records": 2, "effect": "Итог №4" },
+      { "slot": 5, "version": 15, "records": 2, "effect": "Итог №5" },
+      { "slot": 6, "version": 15, "records": 2, "effect": "Итог №6" }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  },
+  {
+    "role": "sheet",
+    "old": 14,
+    "oldRoundtrip": true,
+    "entries": [
+      { "slot": 1, "version": 15, "records": 2, "effect": "Итог №1" },
+      { "slot": 2, "version": 15, "records": 2, "effect": "Итог №2" },
+      { "slot": 3, "version": 15, "records": 2, "effect": "Итог №3" },
+      { "slot": 4, "version": 15, "records": 2, "effect": "Итог №4" },
+      { "slot": 5, "version": 15, "records": 2, "effect": "Итог №5" },
+      { "slot": 6, "version": 15, "records": 2, "effect": "Итог №6" }
+    ],
+    "checkedOtherSlots": 6,
+    "restoredNewAndOld": true,
+    "quotaDenied": "draft retained",
+    "retryExtraRecords": 1
+  }
+]

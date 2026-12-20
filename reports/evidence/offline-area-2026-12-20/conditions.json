@@ -1,0 +1,321 @@
+{
+  "conditions": {
+    "dc": 13,
+    "die": 12,
+    "damage": 11,
+    "save": "dex",
+    "slot": 3,
+    "rows": [
+      {
+        "i": 0,
+        "roll": null,
+        "total": null,
+        "ok": false,
+        "amount": 5,
+        "rolls": [],
+        "mod": 1,
+        "auto": true,
+        "cover": 2,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 2,
+        "total": 7,
+        "ok": false,
+        "amount": 11,
+        "rolls": [19, 2],
+        "mod": 5,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": true
+      },
+      {
+        "i": 2,
+        "roll": 14,
+        "total": 15,
+        "ok": true,
+        "amount": 5,
+        "rolls": [14],
+        "mod": 1,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "intellect": {
+    "dc": 13,
+    "die": 6,
+    "damage": 0,
+    "save": "int",
+    "slot": 2,
+    "rows": [
+      {
+        "i": 0,
+        "roll": 20,
+        "total": 20,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 0,
+        "auto": false,
+        "cover": 0,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 20,
+        "total": 24,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 4,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      },
+      {
+        "i": 2,
+        "roll": 20,
+        "total": 20,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 0,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "body": {
+    "dc": 13,
+    "die": 6,
+    "damage": 0,
+    "save": "con",
+    "slot": 1,
+    "rows": [
+      {
+        "i": 0,
+        "roll": 20,
+        "total": 25,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 5,
+        "auto": false,
+        "cover": 0,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 20,
+        "total": 22,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 2,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      },
+      {
+        "i": 2,
+        "roll": 20,
+        "total": 22,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 2,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "charisma": {
+    "dc": 13,
+    "die": 6,
+    "damage": 0,
+    "save": "cha",
+    "slot": 0,
+    "rows": [
+      {
+        "i": 0,
+        "roll": 20,
+        "total": 20,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 0,
+        "auto": false,
+        "cover": 0,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 20,
+        "total": 21,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 1,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      },
+      {
+        "i": 2,
+        "roll": 20,
+        "total": 24,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 4,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "strength": {
+    "dc": 13,
+    "die": 6,
+    "damage": 0,
+    "save": "str",
+    "slot": 0,
+    "rows": [
+      {
+        "i": 0,
+        "roll": null,
+        "total": null,
+        "ok": false,
+        "amount": 0,
+        "rolls": [],
+        "mod": 5,
+        "auto": true,
+        "cover": 0,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 20,
+        "total": 20,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 0,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      },
+      {
+        "i": 2,
+        "roll": 20,
+        "total": 21,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 1,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "wisdom": {
+    "dc": 13,
+    "die": 6,
+    "damage": 0,
+    "save": "wis",
+    "slot": 0,
+    "rows": [
+      {
+        "i": 0,
+        "roll": 20,
+        "total": 21,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 1,
+        "auto": false,
+        "cover": 0,
+        "stone": true,
+        "bound": false
+      },
+      {
+        "i": 1,
+        "roll": 20,
+        "total": 21,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 1,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      },
+      {
+        "i": 2,
+        "roll": 20,
+        "total": 25,
+        "ok": true,
+        "amount": 0,
+        "rolls": [20],
+        "mod": 5,
+        "auto": false,
+        "cover": 0,
+        "stone": false,
+        "bound": false
+      }
+    ],
+    "health": {
+      "finn": [26, 0],
+      "tess": [13, 0],
+      "asya": [24, 2]
+    }
+  },
+  "remaining": [0, 0]
+}

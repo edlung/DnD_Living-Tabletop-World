@@ -1,0 +1,8 @@
+# Lighthouse loot and rewards · 2026-12-19
+
+Read the [assessment](../../OFFLINE_LOOT_2026-12-19.md) and [repeatable test](../../../scripts/offline-table/verify-loot.mjs) first. Keep the evidence immutable. Only local synthetic games were used.
+
+- `before-*.jpg` shows the previous release with travel encounters. `battle.jpg`, `proposals.jpg`, `hidden.jpg`, `requests.jpg`, `preview.jpg`, `blocked.jpg`, `phone.jpg`, `paid.jpg`, `bag.jpg`, `screen.jpg` and `switched.jpg` follow the same distribution. [mixed.json](mixed.json) reports the cross-engine checks, including a lost response and a new phone. The private marker was replaced before publication. Only counts and synthetic results are retained.
+- [deck.json](deck.json) uses a controlled d6 for coverage of the six suggestions. It also records the reading position in CSS pixels around an XP-only award. The other browser runs used ordinary rolls. [stress.json](stress.json) summarizes pure rules checks on the assembled code. [simultaneous.json](simultaneous.json) records two simultaneous requests to settle a find in two tabs of the same role and profile. The counters are cumulative for each six-round run.
+- [layout.json](layout.json) records eight viewport sizes and eight dialog states in CSS pixels. [recovery.json](recovery.json) covers all six slots per role, the actual previous release and new backups. [routes.json](routes.json) contains counts from full campaign walks in each engine.
+- [archives.json](archives.json) compares the packaged files with the build and the tested archives. [changes.json](changes.json) records the base revision and SHA-256 digests of this task's files in the existing working tree.

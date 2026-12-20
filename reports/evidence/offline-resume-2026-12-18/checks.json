@@ -1,0 +1,362 @@
+{
+  "chromium": {
+    "slots": {
+      "engine": "chromium",
+      "errors": [],
+      "master": [
+        {
+          "slot": 1,
+          "summary": "I · Ваш стол на празднике",
+          "returned": true
+        },
+        {
+          "slot": 2,
+          "summary": "III · Вода ищет новый путь",
+          "returned": true
+        },
+        {
+          "slot": 3,
+          "summary": "V · Кто открыл новый путь",
+          "returned": true
+        },
+        {
+          "slot": 4,
+          "summary": "VIII · Четыре короткие просьбы",
+          "returned": true
+        },
+        {
+          "slot": 5,
+          "summary": "X · Я хотел выиграть минуту",
+          "returned": true
+        },
+        {
+          "slot": 6,
+          "summary": "XII · Дом — это куда можно вернуться",
+          "returned": true
+        }
+      ],
+      "player": [
+        {
+          "slot": 1,
+          "summary": "Финн Меднолист · 30/31",
+          "returned": true
+        },
+        {
+          "slot": 2,
+          "summary": "Ася Вереск · 22/24",
+          "returned": true
+        },
+        {
+          "slot": 3,
+          "summary": "Тэс Быстрый Стежок · 21/24",
+          "returned": true
+        },
+        {
+          "slot": 4,
+          "summary": "Финн Меднолист · 27/31",
+          "returned": true
+        },
+        {
+          "slot": 5,
+          "summary": "Ася Вереск · 19/24",
+          "returned": true
+        },
+        {
+          "slot": 6,
+          "summary": "Тэс Быстрый Стежок · 18/24",
+          "returned": true
+        }
+      ]
+    },
+    "recovery": {
+      "engine": "chromium",
+      "errors": [],
+      "master": {
+        "oldVersion": 4,
+        "oldTransfer": true,
+        "fileFallback": true,
+        "lateIgnored": true,
+        "concurrentSelectionProtected": true,
+        "selectionUndo": true
+      },
+      "player": {
+        "oldVersion": 3,
+        "oldTransfer": true,
+        "fileFallback": true,
+        "lateIgnored": true,
+        "concurrentSelectionProtected": true,
+        "selectionUndo": true
+      },
+      "projection": "unchanged"
+    },
+    "encounters": {
+      "engine": "chromium",
+      "errors": [],
+      "checks": [
+        {
+          "id": "dock-keepers",
+          "private": "За ширмой · Раунд 2 · Ходит Тэс Быстрый Стежок",
+          "timer": {
+            "actor": "tess",
+            "text": "Напоминание 1",
+            "first": 2,
+            "rounds": 2
+          },
+          "turn": 1,
+          "round": 2
+        },
+        {
+          "id": "workshop-repairer",
+          "private": "За ширмой · Раунд 2 · Ходит Ася Вереск",
+          "timer": {
+            "actor": "asya",
+            "text": "Напоминание 2",
+            "first": 2,
+            "rounds": 3
+          },
+          "turn": 2,
+          "round": 2
+        },
+        {
+          "id": "last-guardian",
+          "private": "За ширмой · Раунд 2 · Ходит Страж повторения",
+          "timer": {
+            "actor": "repeat-guardian",
+            "text": "Напоминание 3",
+            "first": 2,
+            "rounds": 4
+          },
+          "turn": 3,
+          "round": 2
+        }
+      ],
+      "sizes": [
+        ["dock-keepers", 320, 480, 0, 44],
+        ["dock-keepers", 480, 320, 0, 44],
+        ["dock-keepers", 390, 844, 0, 44],
+        ["dock-keepers", 1280, 720, 0, 44],
+        ["workshop-repairer", 320, 480, 0, 44],
+        ["workshop-repairer", 480, 320, 0, 44],
+        ["workshop-repairer", 390, 844, 0, 44],
+        ["workshop-repairer", 1280, 720, 0, 44],
+        ["last-guardian", 320, 480, 0, 44],
+        ["last-guardian", 480, 320, 0, 44],
+        ["last-guardian", 390, 844, 0, 44],
+        ["last-guardian", 1280, 720, 0, 44]
+      ]
+    },
+    "axe": [
+      {
+        "role": "player",
+        "mode": "entry",
+        "width": 390,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 17
+      },
+      {
+        "role": "player",
+        "mode": "review",
+        "width": 390,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 17
+      },
+      {
+        "role": "player",
+        "mode": "entry",
+        "width": 1280,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 17
+      },
+      {
+        "role": "player",
+        "mode": "review",
+        "width": 1280,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 18
+      },
+      {
+        "role": "master",
+        "mode": "entry",
+        "width": 390,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 18
+      },
+      {
+        "role": "master",
+        "mode": "review",
+        "width": 390,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 18
+      },
+      {
+        "role": "master",
+        "mode": "entry",
+        "width": 1280,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 18
+      },
+      {
+        "role": "master",
+        "mode": "review",
+        "width": 1280,
+        "violations": [],
+        "review": ["color-contrast"],
+        "passed": 19
+      }
+    ]
+  },
+  "webkit": {
+    "slots": {
+      "engine": "webkit",
+      "errors": [],
+      "master": [
+        {
+          "slot": 1,
+          "summary": "I · Ваш стол на празднике",
+          "returned": true
+        },
+        {
+          "slot": 2,
+          "summary": "III · Вода ищет новый путь",
+          "returned": true
+        },
+        {
+          "slot": 3,
+          "summary": "V · Кто открыл новый путь",
+          "returned": true
+        },
+        {
+          "slot": 4,
+          "summary": "VIII · Четыре короткие просьбы",
+          "returned": true
+        },
+        {
+          "slot": 5,
+          "summary": "X · Я хотел выиграть минуту",
+          "returned": true
+        },
+        {
+          "slot": 6,
+          "summary": "XII · Дом — это куда можно вернуться",
+          "returned": true
+        }
+      ],
+      "player": [
+        {
+          "slot": 1,
+          "summary": "Финн Меднолист · 30/31",
+          "returned": true
+        },
+        {
+          "slot": 2,
+          "summary": "Ася Вереск · 22/24",
+          "returned": true
+        },
+        {
+          "slot": 3,
+          "summary": "Тэс Быстрый Стежок · 21/24",
+          "returned": true
+        },
+        {
+          "slot": 4,
+          "summary": "Финн Меднолист · 27/31",
+          "returned": true
+        },
+        {
+          "slot": 5,
+          "summary": "Ася Вереск · 19/24",
+          "returned": true
+        },
+        {
+          "slot": 6,
+          "summary": "Тэс Быстрый Стежок · 18/24",
+          "returned": true
+        }
+      ]
+    },
+    "recovery": {
+      "engine": "webkit",
+      "errors": [],
+      "master": {
+        "oldVersion": 4,
+        "oldTransfer": true,
+        "fileFallback": true,
+        "lateIgnored": true,
+        "concurrentSelectionProtected": true,
+        "selectionUndo": true
+      },
+      "player": {
+        "oldVersion": 3,
+        "oldTransfer": true,
+        "fileFallback": true,
+        "lateIgnored": true,
+        "concurrentSelectionProtected": true,
+        "selectionUndo": true
+      },
+      "projection": "unchanged"
+    },
+    "encounters": {
+      "engine": "webkit",
+      "errors": [],
+      "checks": [
+        {
+          "id": "dock-keepers",
+          "private": "За ширмой · Раунд 2 · Ходит Тэс Быстрый Стежок",
+          "timer": {
+            "actor": "tess",
+            "text": "Напоминание 1",
+            "first": 2,
+            "rounds": 2
+          },
+          "turn": 1,
+          "round": 2
+        },
+        {
+          "id": "workshop-repairer",
+          "private": "За ширмой · Раунд 2 · Ходит Ася Вереск",
+          "timer": {
+            "actor": "asya",
+            "text": "Напоминание 2",
+            "first": 2,
+            "rounds": 3
+          },
+          "turn": 2,
+          "round": 2
+        },
+        {
+          "id": "last-guardian",
+          "private": "За ширмой · Раунд 2 · Ходит Страж повторения",
+          "timer": {
+            "actor": "repeat-guardian",
+            "text": "Напоминание 3",
+            "first": 2,
+            "rounds": 4
+          },
+          "turn": 3,
+          "round": 2
+        }
+      ],
+      "sizes": [
+        ["dock-keepers", 320, 480, 0, 44],
+        ["dock-keepers", 480, 320, 0, 44],
+        ["dock-keepers", 390, 844, 0, 44],
+        ["dock-keepers", 1280, 720, 0, 44],
+        ["workshop-repairer", 320, 480, 0, 44],
+        ["workshop-repairer", 480, 320, 0, 44],
+        ["workshop-repairer", 390, 844, 0, 44],
+        ["workshop-repairer", 1280, 720, 0, 44],
+        ["last-guardian", 320, 480, 0, 44],
+        ["last-guardian", 480, 320, 0, 44],
+        ["last-guardian", 390, 844, 0, 44],
+        ["last-guardian", 1280, 720, 0, 44]
+      ]
+    }
+  }
+}

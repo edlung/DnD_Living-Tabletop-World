@@ -1,0 +1,22 @@
+{
+  "atFatigueOne": "Переместиться · 25 фт · Б3",
+  "firstProposal": {
+    "to": 33,
+    "dash": false
+  },
+  "expired": true,
+  "lateAfterReconnect": "walkStale",
+  "lateAfterWall": "walkStale",
+  "costBeforeCommit": null,
+  "onReturn": "Переместиться · 20 фт · Г3",
+  "afterTwoSteps": {
+    "dock-keepers": [
+      {
+        "round": 1,
+        "who": 0,
+        "spent": 10,
+        "boost": 0
+      }
+    ]
+  }
+}

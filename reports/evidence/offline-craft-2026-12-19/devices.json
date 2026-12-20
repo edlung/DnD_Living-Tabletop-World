@@ -1,0 +1,163 @@
+{
+  "browsers": "Chromium DM 1280x800 and TV 1280x720, WebKit touch Asya 390x844, Finn 320x568, Tess 375x812 and Asya replacement 390x844",
+  "bookSent": 55,
+  "privateSent": 0,
+  "responses": {
+    "Ася": 43,
+    "Финн": 43,
+    "Тэс": 14,
+    "ТВ": 42,
+    "Ася · новый телефон": 4
+  },
+  "leaks": 0,
+  "boardUnchanged": true,
+  "responseLost": true,
+  "reconnected": true,
+  "concurrentCollectors": 2,
+  "chargedOnce": true,
+  "updatedSupply": 2,
+  "staleTermsBlocked": true,
+  "failedWriteUnchanged": true,
+  "lateJoin": true,
+  "receipts": [
+    {
+      "id": 9,
+      "by": "finn",
+      "mode": "gather",
+      "place": "Старый причал",
+      "qty": 4,
+      "out": {
+        "name": "Медь",
+        "count": 4,
+        "kind": "supply"
+      },
+      "need": []
+    },
+    {
+      "id": 8,
+      "by": "asya",
+      "mode": "upgrade",
+      "place": "",
+      "qty": 1,
+      "out": {
+        "name": "Штормовой фонарь",
+        "count": 1,
+        "kind": "item"
+      },
+      "need": [
+        {
+          "name": "Фонарь",
+          "count": 1,
+          "kind": "item"
+        },
+        {
+          "name": "Лён",
+          "count": 1,
+          "kind": "supply"
+        },
+        {
+          "name": "Морское стекло",
+          "count": 1,
+          "kind": "supply"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "by": "asya",
+      "mode": "gather",
+      "place": "Песчаная коса",
+      "qty": 1,
+      "out": {
+        "name": "Морское стекло",
+        "count": 1,
+        "kind": "supply"
+      },
+      "need": []
+    },
+    {
+      "id": 6,
+      "by": "asya",
+      "mode": "gather",
+      "place": "Прибрежный луг",
+      "qty": 1,
+      "out": {
+        "name": "Лён",
+        "count": 1,
+        "kind": "supply"
+      },
+      "need": []
+    },
+    {
+      "id": 5,
+      "by": "asya",
+      "mode": "make",
+      "place": "",
+      "qty": 2,
+      "out": {
+        "name": "Фонарь",
+        "count": 2,
+        "kind": "item"
+      },
+      "need": [
+        {
+          "name": "Медь",
+          "count": 4,
+          "kind": "supply"
+        },
+        {
+          "name": "Лён",
+          "count": 2,
+          "kind": "supply"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "by": "asya",
+      "mode": "gather",
+      "place": "Прибрежный луг",
+      "qty": 2,
+      "out": {
+        "name": "Лён",
+        "count": 2,
+        "kind": "supply"
+      },
+      "need": []
+    },
+    {
+      "id": 3,
+      "by": "asya",
+      "mode": "gather",
+      "place": "Старый причал",
+      "qty": 4,
+      "out": {
+        "name": "Медь",
+        "count": 4,
+        "kind": "supply"
+      },
+      "need": []
+    }
+  ],
+  "phones": [
+    {
+      "id": "asya",
+      "copper": 0,
+      "lanterns": 1,
+      "upgraded": 1
+    },
+    {
+      "id": "finn",
+      "copper": 4,
+      "lanterns": 0,
+      "upgraded": 0
+    },
+    {
+      "id": "tess",
+      "copper": 0,
+      "lanterns": 0,
+      "upgraded": 0
+    }
+  ],
+  "replacedSeatRestored": true
+}

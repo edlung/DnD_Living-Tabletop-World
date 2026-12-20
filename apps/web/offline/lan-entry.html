@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Войти в игру · Маяк Между Ветрами</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="lan.css" />
+    <script defer src="lan-entry.js"></script>
+  </head>
+  <body class="lan-entry">
+    <main>
+      <span class="fine">Маяк Между Ветрами</span>
+      <h1>Войти в игру</h1>
+      <p>Возьмите у мастера код для игроков или отдельный код для телевизора.</p>
+      <form>
+        <label
+          >Код стола<input
+            required
+            maxlength="6"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            pattern="[0-9]{6}"
+            placeholder="000000"
+        /></label>
+        <button class="solid" type="submit">Подключиться</button>
+      </form>
+      <p role="status"></p>
+      <button type="button" class="subtle" data-rejoin hidden>Вернуться к игре</button>
+    </main>
+  </body>
+</html>

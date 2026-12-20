@@ -1,0 +1,546 @@
+{
+  "frameCounts": {
+    "place": 10,
+    "portrait": 13,
+    "illustration": 6,
+    "sceneText": 36,
+    "handout": 17,
+    "interlude": 4,
+    "battleTurns": 13,
+    "map": 1,
+    "idle": 1
+  },
+  "insetFraction": 0.035,
+  "chromium": {
+    "old": [
+      {
+        "w": 960,
+        "h": 540,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 16.8,
+        "bodyMax": 16.8,
+        "turnMin": 13.9
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 17.9,
+        "bodyMax": 17.9,
+        "turnMin": 14.8
+      },
+      {
+        "w": 1120,
+        "h": 780,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 19.6,
+        "bodyMax": 19.6,
+        "turnMin": 16.2
+      },
+      {
+        "w": 1280,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 22.4,
+        "bodyMax": 22.4,
+        "turnMin": 18.6
+      },
+      {
+        "w": 1366,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 23.9,
+        "bodyMax": 23.9,
+        "turnMin": 19.8
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 25.2,
+        "bodyMax": 25.2,
+        "turnMin": 20.9
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 28,
+        "bodyMax": 28,
+        "turnMin": 23.2
+      },
+      {
+        "w": 1720,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 30.1,
+        "bodyMax": 30.1,
+        "turnMin": 24.9
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 33.6,
+        "bodyMax": 33.6,
+        "turnMin": 27.8
+      },
+      {
+        "w": 2560,
+        "h": 1440,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 36,
+        "bodyMax": 36,
+        "turnMin": 29
+      },
+      {
+        "w": 3840,
+        "h": 2160,
+        "count": 101,
+        "clipped": 0,
+        "edge": 40,
+        "bodyMin": 36,
+        "bodyMax": 36,
+        "turnMin": 29
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 14.8,
+        "bodyMax": 14.8,
+        "turnMin": 12.2
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "count": 101,
+        "clipped": 0,
+        "edge": 56,
+        "bodyMin": 12,
+        "bodyMax": 12,
+        "turnMin": 13
+      }
+    ],
+    "new": [
+      {
+        "w": 960,
+        "h": 540,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 26.3,
+        "bodyMax": 29.7,
+        "turnMin": 19.7
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 32.3,
+        "bodyMax": 32.3,
+        "turnMin": 21
+      },
+      {
+        "w": 1120,
+        "h": 780,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 35,
+        "bodyMax": 35.3,
+        "turnMin": 23
+      },
+      {
+        "w": 1280,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 35,
+        "bodyMax": 39.7,
+        "turnMin": 26.2
+      },
+      {
+        "w": 1366,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 37.5,
+        "bodyMax": 42.3,
+        "turnMin": 28
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 43,
+        "bodyMax": 45.4,
+        "turnMin": 29.5
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 43.8,
+        "bodyMax": 49.5,
+        "turnMin": 32.8
+      },
+      {
+        "w": 1720,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 41,
+        "bodyMax": 41,
+        "turnMin": 30.5
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 52.5,
+        "bodyMax": 59.5,
+        "turnMin": 39.4
+      },
+      {
+        "w": 2560,
+        "h": 1440,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 70.2,
+        "bodyMax": 79.3,
+        "turnMin": 52.5
+      },
+      {
+        "w": 3840,
+        "h": 2160,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 105.2,
+        "bodyMax": 118.8,
+        "turnMin": 78.7
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 21,
+        "bodyMax": 22.2,
+        "turnMin": 15.3
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 21.5,
+        "bodyMax": 21.5,
+        "turnMin": 14
+      }
+    ]
+  },
+  "webkit": {
+    "old": [
+      {
+        "w": 960,
+        "h": 540,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 16.8,
+        "bodyMax": 16.8,
+        "turnMin": 13.9
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 17.9,
+        "bodyMax": 17.9,
+        "turnMin": 14.8
+      },
+      {
+        "w": 1120,
+        "h": 780,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 19.6,
+        "bodyMax": 19.6,
+        "turnMin": 16.2
+      },
+      {
+        "w": 1280,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 22.4,
+        "bodyMax": 22.4,
+        "turnMin": 18.6
+      },
+      {
+        "w": 1366,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 23.9,
+        "bodyMax": 23.9,
+        "turnMin": 19.8
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 25.2,
+        "bodyMax": 25.2,
+        "turnMin": 20.9
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 28,
+        "bodyMax": 28,
+        "turnMin": 23.2
+      },
+      {
+        "w": 1720,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 30.1,
+        "bodyMax": 30.1,
+        "turnMin": 24.9
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 33.6,
+        "bodyMax": 33.6,
+        "turnMin": 27.8
+      },
+      {
+        "w": 2560,
+        "h": 1440,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 36,
+        "bodyMax": 36,
+        "turnMin": 29
+      },
+      {
+        "w": 3840,
+        "h": 2160,
+        "count": 101,
+        "clipped": 0,
+        "edge": 40,
+        "bodyMin": 36,
+        "bodyMax": 36,
+        "turnMin": 29
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "count": 101,
+        "clipped": 0,
+        "edge": 27,
+        "bodyMin": 14.8,
+        "bodyMax": 14.8,
+        "turnMin": 12.2
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "count": 101,
+        "clipped": 0,
+        "edge": 56,
+        "bodyMin": 12,
+        "bodyMax": 12,
+        "turnMin": 13
+      }
+    ],
+    "new": [
+      {
+        "w": 960,
+        "h": 540,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 26.3,
+        "bodyMax": 29.7,
+        "turnMin": 19.7
+      },
+      {
+        "w": 1024,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 32.3,
+        "bodyMax": 32.3,
+        "turnMin": 21
+      },
+      {
+        "w": 1120,
+        "h": 780,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 35,
+        "bodyMax": 35.3,
+        "turnMin": 23
+      },
+      {
+        "w": 1280,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 35,
+        "bodyMax": 39.7,
+        "turnMin": 26.2
+      },
+      {
+        "w": 1366,
+        "h": 768,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 37.3,
+        "bodyMax": 42.3,
+        "turnMin": 28
+      },
+      {
+        "w": 1440,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 43,
+        "bodyMax": 45.4,
+        "turnMin": 29.5
+      },
+      {
+        "w": 1600,
+        "h": 900,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 43.8,
+        "bodyMax": 49.5,
+        "turnMin": 32.8
+      },
+      {
+        "w": 1720,
+        "h": 720,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 41,
+        "bodyMax": 41,
+        "turnMin": 30.5
+      },
+      {
+        "w": 1920,
+        "h": 1080,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 52.5,
+        "bodyMax": 59.3,
+        "turnMin": 39.4
+      },
+      {
+        "w": 2560,
+        "h": 1440,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 70.2,
+        "bodyMax": 79.3,
+        "turnMin": 52.5
+      },
+      {
+        "w": 3840,
+        "h": 2160,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 105.2,
+        "bodyMax": 118.8,
+        "turnMin": 78.7
+      },
+      {
+        "w": 844,
+        "h": 390,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 21,
+        "bodyMax": 22.2,
+        "turnMin": 15.3
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "count": 101,
+        "clipped": 0,
+        "edge": 0,
+        "bodyMin": 21.5,
+        "bodyMax": 21.5,
+        "turnMin": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "fight": "dock-keepers",
+    "source": 33,
+    "saved": 34,
+    "slotsBefore": 3,
+    "slotsAfter": 3,
+    "target": 28,
+    "damage": 6,
+    "defense": 13,
+    "left": 9
+  },
+  {
+    "fight": "workshop-repairer",
+    "source": 33,
+    "saved": 34,
+    "slotsBefore": 3,
+    "slotsAfter": 3,
+    "target": 28,
+    "damage": 6,
+    "defense": 13,
+    "left": 9
+  },
+  {
+    "fight": "last-guardian",
+    "source": 33,
+    "saved": 34,
+    "slotsBefore": 3,
+    "slotsAfter": 3,
+    "target": 28,
+    "damage": 6,
+    "defense": 13,
+    "left": 9
+  }
+]

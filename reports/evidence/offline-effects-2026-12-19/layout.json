@@ -1,0 +1,56 @@
+{
+  "chromium": {
+    "checks": 60,
+    "itemNameLength": 100,
+    "controls": 460,
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 740],
+      [390, 844],
+      [430, 932],
+      [480, 320],
+      [568, 320],
+      [844, 390],
+      [768, 1024],
+      [1280, 720]
+    ],
+    "surfaces": {
+      "calculation": 40,
+      "equipment": 150,
+      "preview": 30,
+      "properties": 170,
+      "roll": 20,
+      "weapons": 50
+    },
+    "horizontalOverflow": 0,
+    "controlsUnder44": 0
+  },
+  "webkit": {
+    "checks": 60,
+    "itemNameLength": 100,
+    "controls": 460,
+    "sizes": [
+      [320, 480],
+      [320, 568],
+      [360, 740],
+      [390, 844],
+      [430, 932],
+      [480, 320],
+      [568, 320],
+      [844, 390],
+      [768, 1024],
+      [1280, 720]
+    ],
+    "surfaces": {
+      "calculation": 40,
+      "equipment": 150,
+      "preview": 30,
+      "properties": 170,
+      "roll": 20,
+      "weapons": 50
+    },
+    "horizontalOverflow": 0,
+    "controlsUnder44": 0
+  }
+}

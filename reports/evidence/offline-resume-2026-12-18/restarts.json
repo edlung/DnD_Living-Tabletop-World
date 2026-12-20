@@ -1,0 +1,474 @@
+{
+  "chromium": {
+    "old": {
+      "errors": [],
+      "network": [],
+      "masterBefore": {
+        "last": 1,
+        "bookmark": 0,
+        "decisions": {
+          "festival-scene-2": "Решили помочь смотрителям"
+        },
+        "battles": {
+          "dock-keepers": {
+            "kind": "battle",
+            "title": "Смотрители причала",
+            "art": "harbor",
+            "round": 2,
+            "turn": 1,
+            "pieces": [
+              {
+                "x": 2,
+                "y": 2,
+                "name": "Финн Меднолист",
+                "portrait": "finn"
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "name": "Тэс Быстрый Стежок",
+                "portrait": "tess"
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "name": "Ася Вереск",
+                "portrait": "asya"
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "name": "Смотритель причала",
+                "portrait": "dock-keeper-a"
+              },
+              {
+                "x": 8,
+                "y": 5,
+                "name": "Помощник смотрителя",
+                "portrait": "dock-keeper-b"
+              }
+            ]
+          }
+        },
+        "encounterHealth": {
+          "dock-keepers": {
+            "dock-keeper-a": 6
+          }
+        },
+        "extras": {
+          "initiative": {
+            "dock-keepers": {
+              "order": [0, 1, 2, 3, 4],
+              "states": ["", "Удерживает канат", "", "", ""]
+            }
+          },
+          "timers": {
+            "dock-keepers": [
+              {
+                "actor": "tess",
+                "text": "Свет маяка",
+                "first": 2,
+                "rounds": 3
+              }
+            ]
+          }
+        }
+      },
+      "sheetBefore": {
+        "selected": "finn",
+        "party": [
+          {
+            "hero": "finn",
+            "hp": 30
+          },
+          {
+            "hero": "tess",
+            "hp": 24
+          },
+          {
+            "hero": "asya",
+            "hp": 24
+          }
+        ],
+        "extras": {
+          "finn": {
+            "items": [
+              {
+                "name": "Деревянная пуговица в форме листа",
+                "kind": "item",
+                "count": 1
+              }
+            ],
+            "notes": "Сберечь ракушку"
+          }
+        }
+      },
+      "reopened": {
+        "scene": "Ваш стол на празднике",
+        "hero": "Финн Меднолист",
+        "health": "30 / 31",
+        "completeSheet": true,
+        "battle": false
+      },
+      "restored": {
+        "scene": "Ваш стол на празднике",
+        "battleMode": null,
+        "screens": 0,
+        "completeMaster": true
+      }
+    },
+    "new": {
+      "errors": [],
+      "network": [],
+      "masterBefore": {
+        "last": 1,
+        "bookmark": 0,
+        "decisions": {
+          "festival-scene-2": "Решили помочь смотрителям"
+        },
+        "battles": {
+          "dock-keepers": {
+            "kind": "battle",
+            "title": "Смотрители причала",
+            "art": "harbor",
+            "round": 2,
+            "turn": 1,
+            "pieces": [
+              {
+                "x": 2,
+                "y": 2,
+                "name": "Финн Меднолист",
+                "portrait": "finn"
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "name": "Тэс Быстрый Стежок",
+                "portrait": "tess"
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "name": "Ася Вереск",
+                "portrait": "asya"
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "name": "Смотритель причала",
+                "portrait": "dock-keeper-a"
+              },
+              {
+                "x": 8,
+                "y": 5,
+                "name": "Помощник смотрителя",
+                "portrait": "dock-keeper-b"
+              }
+            ]
+          }
+        },
+        "encounterHealth": {
+          "dock-keepers": {
+            "dock-keeper-a": 6
+          }
+        },
+        "extras": {
+          "initiative": {
+            "dock-keepers": {
+              "order": [0, 1, 2, 3, 4],
+              "states": ["", "Удерживает канат", "", "", ""]
+            }
+          },
+          "timers": {
+            "dock-keepers": [
+              {
+                "actor": "tess",
+                "text": "Свет маяка",
+                "first": 2,
+                "rounds": 3
+              }
+            ]
+          }
+        }
+      },
+      "sheetBefore": {
+        "selected": "finn",
+        "party": [
+          {
+            "hero": "finn",
+            "hp": 30
+          },
+          {
+            "hero": "tess",
+            "hp": 24
+          },
+          {
+            "hero": "asya",
+            "hp": 24
+          }
+        ],
+        "extras": {
+          "finn": {
+            "items": [
+              {
+                "name": "Деревянная пуговица в форме листа",
+                "kind": "item",
+                "count": 1
+              }
+            ],
+            "notes": "Сберечь ракушку"
+          }
+        }
+      },
+      "reopened": {
+        "scene": "Три одинаковых звона",
+        "hero": "Финн Меднолист",
+        "health": "30 / 31",
+        "completeSheet": true,
+        "battle": false
+      },
+      "restored": {
+        "scene": "Три одинаковых звона",
+        "battleMode": "За ширмой · Раунд 2 · Ходит Тэс Быстрый Стежок",
+        "screens": 0,
+        "completeMaster": true
+      }
+    }
+  },
+  "webkit": {
+    "old": {
+      "errors": [],
+      "network": [],
+      "masterBefore": {
+        "last": 1,
+        "bookmark": 0,
+        "decisions": {
+          "festival-scene-2": "Решили помочь смотрителям"
+        },
+        "battles": {
+          "dock-keepers": {
+            "kind": "battle",
+            "title": "Смотрители причала",
+            "art": "harbor",
+            "round": 2,
+            "turn": 1,
+            "pieces": [
+              {
+                "x": 2,
+                "y": 2,
+                "name": "Финн Меднолист",
+                "portrait": "finn"
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "name": "Тэс Быстрый Стежок",
+                "portrait": "tess"
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "name": "Ася Вереск",
+                "portrait": "asya"
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "name": "Смотритель причала",
+                "portrait": "dock-keeper-a"
+              },
+              {
+                "x": 8,
+                "y": 5,
+                "name": "Помощник смотрителя",
+                "portrait": "dock-keeper-b"
+              }
+            ]
+          }
+        },
+        "encounterHealth": {
+          "dock-keepers": {
+            "dock-keeper-a": 6
+          }
+        },
+        "extras": {
+          "initiative": {
+            "dock-keepers": {
+              "order": [0, 1, 2, 3, 4],
+              "states": ["", "Удерживает канат", "", "", ""]
+            }
+          },
+          "timers": {
+            "dock-keepers": [
+              {
+                "actor": "tess",
+                "text": "Свет маяка",
+                "first": 2,
+                "rounds": 3
+              }
+            ]
+          }
+        }
+      },
+      "sheetBefore": {
+        "selected": "finn",
+        "party": [
+          {
+            "hero": "finn",
+            "hp": 30
+          },
+          {
+            "hero": "tess",
+            "hp": 24
+          },
+          {
+            "hero": "asya",
+            "hp": 24
+          }
+        ],
+        "extras": {
+          "finn": {
+            "items": [
+              {
+                "name": "Деревянная пуговица в форме листа",
+                "kind": "item",
+                "count": 1
+              }
+            ],
+            "notes": "Сберечь ракушку"
+          }
+        }
+      },
+      "reopened": {
+        "scene": "Ваш стол на празднике",
+        "hero": "Финн Меднолист",
+        "health": "30 / 31",
+        "completeSheet": true,
+        "battle": false
+      },
+      "restored": {
+        "scene": "Ваш стол на празднике",
+        "battleMode": null,
+        "screens": 0,
+        "completeMaster": true
+      }
+    },
+    "new": {
+      "errors": [],
+      "network": [],
+      "masterBefore": {
+        "last": 1,
+        "bookmark": 0,
+        "decisions": {
+          "festival-scene-2": "Решили помочь смотрителям"
+        },
+        "battles": {
+          "dock-keepers": {
+            "kind": "battle",
+            "title": "Смотрители причала",
+            "art": "harbor",
+            "round": 2,
+            "turn": 1,
+            "pieces": [
+              {
+                "x": 2,
+                "y": 2,
+                "name": "Финн Меднолист",
+                "portrait": "finn"
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "name": "Тэс Быстрый Стежок",
+                "portrait": "tess"
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "name": "Ася Вереск",
+                "portrait": "asya"
+              },
+              {
+                "x": 8,
+                "y": 2,
+                "name": "Смотритель причала",
+                "portrait": "dock-keeper-a"
+              },
+              {
+                "x": 8,
+                "y": 5,
+                "name": "Помощник смотрителя",
+                "portrait": "dock-keeper-b"
+              }
+            ]
+          }
+        },
+        "encounterHealth": {
+          "dock-keepers": {
+            "dock-keeper-a": 6
+          }
+        },
+        "extras": {
+          "initiative": {
+            "dock-keepers": {
+              "order": [0, 1, 2, 3, 4],
+              "states": ["", "Удерживает канат", "", "", ""]
+            }
+          },
+          "timers": {
+            "dock-keepers": [
+              {
+                "actor": "tess",
+                "text": "Свет маяка",
+                "first": 2,
+                "rounds": 3
+              }
+            ]
+          }
+        }
+      },
+      "sheetBefore": {
+        "selected": "finn",
+        "party": [
+          {
+            "hero": "finn",
+            "hp": 30
+          },
+          {
+            "hero": "tess",
+            "hp": 24
+          },
+          {
+            "hero": "asya",
+            "hp": 24
+          }
+        ],
+        "extras": {
+          "finn": {
+            "items": [
+              {
+                "name": "Деревянная пуговица в форме листа",
+                "kind": "item",
+                "count": 1
+              }
+            ],
+            "notes": "Сберечь ракушку"
+          }
+        }
+      },
+      "reopened": {
+        "scene": "Три одинаковых звона",
+        "hero": "Финн Меднолист",
+        "health": "30 / 31",
+        "completeSheet": true,
+        "battle": false
+      },
+      "restored": {
+        "scene": "Три одинаковых звона",
+        "battleMode": "За ширмой · Раунд 2 · Ходит Тэс Быстрый Стежок",
+        "screens": 0,
+        "completeMaster": true
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "clients": ["Chromium", "WebKit 390", "WebKit 320"],
+  "timings": [
+    { "day": 1, "part": "Вечер", "time": "21:59" },
+    { "day": 1, "part": "Ночь", "time": "22:00" },
+    { "day": 1, "part": "Ночь", "time": "23:59" },
+    { "day": 2, "part": "Ночь", "time": "00:00" },
+    { "day": 2, "part": "Ночь", "time": "05:59" },
+    { "day": 2, "part": "Утро", "time": "06:00" },
+    { "day": 2, "part": "Утро", "time": "11:59" },
+    { "day": 2, "part": "День", "time": "12:00" },
+    { "day": 2, "part": "День", "time": "17:59" },
+    { "day": 2, "part": "Вечер", "time": "18:00" },
+    { "day": 9999, "part": "Ночь", "time": "23:59" },
+    { "day": 1, "part": "Ночь", "time": "00:00" }
+  ],
+  "bandPositionTolerance": 0.01,
+  "publishedThenHidden": true,
+  "searchAndFilterRetained": true,
+  "advancePastLastMinuteRejected": true,
+  "capacity": {
+    "total": 100,
+    "visible": 50,
+    "overflow": "timeLimit",
+    "markAtCapacity": true,
+    "afterRemove": 99,
+    "afterReplace": 100
+  }
+}

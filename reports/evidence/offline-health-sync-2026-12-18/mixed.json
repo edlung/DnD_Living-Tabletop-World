@@ -1,0 +1,35 @@
+{
+  "bookAndTV": "Chromium",
+  "players": "WebKit",
+  "seats": 3,
+  "devicesIncludingReplacement": 6,
+  "hero": "asya",
+  "steps": {
+    "initial": 24,
+    "damage7": 17,
+    "newPhone": 17,
+    "concurrentMasterDamage4": 13,
+    "rejectedLateDamage1": 13,
+    "historyLengthAfterRace": 2,
+    "changedDuringPreview": {
+      "blocked": true,
+      "amountKept": 12
+    },
+    "afterReview": 24,
+    "afterDamage99": 0,
+    "afterHealing": 1,
+    "conditionKept": "Тайный огонёк",
+    "finalHistoryLength": 6
+  },
+  "otherHeroes": {
+    "finn": 31,
+    "tess": 24
+  },
+  "responsesObserved": {
+    "finn": 14,
+    "tess": 14,
+    "tv": 15,
+    "asya": 15
+  },
+  "privateTextLeaks": []
+}

@@ -1,0 +1,10 @@
+{
+  "journalPrompt": true,
+  "journalReopenedExistingDecision": true,
+  "proposalCommands": 1,
+  "droppedReplies": 1,
+  "duplicateRows": 0,
+  "conflict": "stale confirmation blocked, latest version reviewed",
+  "approvedOriginalAuthor": "asya",
+  "revision": 4
+}

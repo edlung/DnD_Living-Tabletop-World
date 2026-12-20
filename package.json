@@ -38,6 +38,7 @@
     "auth:operator": "pnpm --filter @ltw/server run auth:operator",
     "workshop:operator": "pnpm --filter @ltw/server run workshop:operator",
     "images:smoke": "node --conditions=@ltw/source apps/server/src/testing/image-smoke.ts",
+    "lighthouse:lan": "pnpm --filter @ltw/web run build && node apps/web/build/lighthouse.mjs",
     "lighthouse:play": "pnpm --filter @ltw/web run dev --mode lighthouse",
     "offline:check": "node scripts/offline-table/verify-assembly.mjs && python3 -B scripts/offline-table/verify-package.py && node scripts/offline-table/verify.mjs && node scripts/offline-table/verify.mjs --webkit && python3 scripts/offline-table/package.py --check",
     "lighthouse:build": "node --conditions=@ltw/source scripts/lighthouse/build.ts",

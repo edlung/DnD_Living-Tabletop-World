@@ -1,0 +1,34 @@
+{
+  "browsers": [
+    ["chromium", 1280, 800],
+    ["webkit", 390, 844],
+    ["webkit", 320, 568],
+    ["webkit", 360, 740],
+    ["chromium", 1280, 720]
+  ],
+  "packets": {
+    "tv": 24,
+    "other": 47,
+    "book": 33
+  },
+  "violations": [],
+  "spent": {
+    "finn": ["0 / 2", "0 / 1"],
+    "asya": ["1 / 2", "3 / 4", "2 / 2", "0 / 3"]
+  },
+  "staleBlocked": true,
+  "short": {
+    "finn": ["1 / 2", "1 / 1"],
+    "asya": ["1 / 2", "3 / 4", "2 / 2", "0 / 3"]
+  },
+  "long": {
+    "finn": ["2 / 2", "1 / 1"],
+    "asya": ["2 / 2", "4 / 4", "2 / 2", "0 / 3"]
+  },
+  "replacementSeat": {
+    "finn": ["2 / 2", "1 / 1"],
+    "entries": 5
+  },
+  "external": [],
+  "errors": []
+}

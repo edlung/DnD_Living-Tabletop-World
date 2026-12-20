@@ -1,0 +1,752 @@
+{
+  "chromium": {
+    "browser": "chromium",
+    "restoredVersion": 24,
+    "restoredAC": 13,
+    "profiles": [
+      {
+        "fight": "dock-keepers",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "dock-keeper-a",
+        "turn": 3,
+        "ac": 11,
+        "profiles": [
+          {
+            "hit": 2,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "dock-keeper-b",
+        "turn": 4,
+        "ac": 11,
+        "profiles": [
+          {
+            "hit": 2,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "repairer",
+        "turn": 3,
+        "ac": 12,
+        "profiles": [
+          {
+            "hit": 3,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "repeat-guardian",
+        "turn": 3,
+        "ac": 13,
+        "profiles": [
+          {
+            "hit": 3,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      }
+    ],
+    "layout": [
+      {
+        "screen": "book",
+        "width": 320,
+        "height": 568,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "book",
+        "width": 375,
+        "height": 667,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 358
+      },
+      {
+        "screen": "book",
+        "width": 390,
+        "height": 844,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 372
+      },
+      {
+        "screen": "book",
+        "width": 430,
+        "height": 932,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 411
+      },
+      {
+        "screen": "book",
+        "width": 768,
+        "height": 1024,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book",
+        "width": 844,
+        "height": 390,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book",
+        "width": 1280,
+        "height": 800,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book-result",
+        "width": 320,
+        "height": 568,
+        "interactive": 4,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "local-advanced",
+        "width": 320,
+        "height": 568,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "local-advanced",
+        "width": 375,
+        "height": 667,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 358
+      },
+      {
+        "screen": "local-advanced",
+        "width": 390,
+        "height": 844,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 372
+      },
+      {
+        "screen": "local-advanced",
+        "width": 430,
+        "height": 932,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 411
+      },
+      {
+        "screen": "local-advanced",
+        "width": 768,
+        "height": 1024,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "local-advanced",
+        "width": 844,
+        "height": 390,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "local-advanced",
+        "width": 1280,
+        "height": 800,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ]
+  },
+  "webkit": {
+    "browser": "WebKit mobile context",
+    "restoredVersion": 24,
+    "restoredAC": 13,
+    "profiles": [
+      {
+        "fight": "dock-keepers",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3, 4]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "dock-keeper-a",
+        "turn": 3,
+        "ac": 11,
+        "profiles": [
+          {
+            "hit": 2,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "dock-keepers",
+        "actor": "dock-keeper-b",
+        "turn": 4,
+        "ac": 11,
+        "profiles": [
+          {
+            "hit": 2,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "workshop-repairer",
+        "actor": "repairer",
+        "turn": 3,
+        "ac": 12,
+        "profiles": [
+          {
+            "hit": 3,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "finn",
+        "turn": 0,
+        "ac": 11,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "tess",
+        "turn": 1,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 8,
+            "bonus": 3,
+            "hit": 5
+          },
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 3,
+            "hit": 5
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "asya",
+        "turn": 2,
+        "ac": 13,
+        "profiles": [
+          {
+            "count": 1,
+            "sides": 6,
+            "bonus": 1,
+            "hit": 3
+          }
+        ],
+        "targets": [3]
+      },
+      {
+        "fight": "last-guardian",
+        "actor": "repeat-guardian",
+        "turn": 3,
+        "ac": 13,
+        "profiles": [
+          {
+            "hit": 3,
+            "count": 1,
+            "sides": 4,
+            "bonus": 1
+          }
+        ],
+        "targets": [0, 1, 2]
+      }
+    ],
+    "layout": [
+      {
+        "screen": "book",
+        "width": 320,
+        "height": 568,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "book",
+        "width": 375,
+        "height": 667,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 358
+      },
+      {
+        "screen": "book",
+        "width": 390,
+        "height": 844,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 372
+      },
+      {
+        "screen": "book",
+        "width": 430,
+        "height": 932,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 411
+      },
+      {
+        "screen": "book",
+        "width": 768,
+        "height": 1024,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book",
+        "width": 844,
+        "height": 390,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book",
+        "width": 1280,
+        "height": 800,
+        "interactive": 8,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "book-result",
+        "width": 320,
+        "height": 568,
+        "interactive": 4,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "local-advanced",
+        "width": 320,
+        "height": 568,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 305
+      },
+      {
+        "screen": "local-advanced",
+        "width": 375,
+        "height": 667,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 358
+      },
+      {
+        "screen": "local-advanced",
+        "width": 390,
+        "height": 844,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 372
+      },
+      {
+        "screen": "local-advanced",
+        "width": 430,
+        "height": 932,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 411
+      },
+      {
+        "screen": "local-advanced",
+        "width": 768,
+        "height": 1024,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "local-advanced",
+        "width": 844,
+        "height": 390,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      },
+      {
+        "screen": "local-advanced",
+        "width": 1280,
+        "height": 800,
+        "interactive": 11,
+        "minHeight": 46,
+        "overflow": 0,
+        "modalWidth": 638
+      }
+    ]
+  }
+}

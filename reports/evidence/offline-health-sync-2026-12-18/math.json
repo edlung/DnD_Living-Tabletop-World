@@ -1,0 +1,21 @@
+{
+  "maximum": {
+    "finn": 31,
+    "tess": 24,
+    "asya": 24
+  },
+  "scope": "0..maximum",
+  "temps": [0, 1, 5, 999],
+  "amounts": [1, 5, 24, 31, 9999],
+  "operations": ["damage", "heal"],
+  "cases": 3280,
+  "committed": 3205,
+  "unchanged": 75,
+  "undo": 3205,
+  "conflicts": 3205,
+  "distinctConditions": 20,
+  "duplicatesAndOverflowRejected": true,
+  "afterClearing": [],
+  "retainedHistory": 16,
+  "edits": 40
+}

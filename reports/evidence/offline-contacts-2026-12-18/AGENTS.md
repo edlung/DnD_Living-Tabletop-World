@@ -1,0 +1,11 @@
+# Lighthouse acquaintances, 18 December 2026
+
+Use the [assessment](../../OFFLINE_CONTACTS_2026-12-18.md), the [guide](../../../docs/design/offline-table/README.md#знакомые-и-обещания) and `scripts/offline-table/verify-contacts.mjs`. Work in disposable profiles, offline or on loopback. Keep raw exchanges, saves, addresses, invitations and credentials out of evidence. All sample writing comes from synthetic parties. Screenshots are unedited Playwright captures with reduced motion.
+
+- `mixed-old-person.jpg`, `mixed-old-contact.jpg`, `mixed-old-sheet.jpg` and `mixed-old-bonds.jpg` show the preceding world map archives. `mixed-old-import.jpg` shows the new edition reading the prior book with a synthetic private note.
+- `mixed-new-*.jpg` follows Runa’s introduction, a promise made by the party, another in the opposite direction, concurrent revisions, missed replies and the portrait sent separately to the display.
+- `mixed.json` compares the actual committed records on all reachable seats at 11 checkpoints. Use Chromium for the book and TV and touch WebKit for Asya, Finn and Tess. Interrupt Tess before sending a visit. For Finn, drop the response after the book has received a checkmark. Compare the committed version before and after reconnect. Poll counts vary. Only players receive snapshots of contacts. The book sends its own snapshot and receives changes.
+- `layout.json` covers eight viewport sizes with nine introduced characters and a custom character with long fields. Measure horizontal overflow, overlap and control height in CSS pixels. `recovery.json` covers six slots per role, round trips of v12 and v13, and denied writes. `routes.json` summarizes two 36-scene campaign replays. `archives.json` records final checksums and file boundaries.
+- `resume.json` records the reloaded sheet with a draft, master reload, cancelled draft, denied host write and a deliberate second attempt.
+- `stale.json` and `mixed-stale-receipt.jpg` cover a delayed mark against changed terms. Hold the command until a second phone sees the master’s revision. Verify the warning and recheck with the current terms.
+- `limits.json` records the portable rules and relay checks at capacity, including competing actions and a repeated receipt.

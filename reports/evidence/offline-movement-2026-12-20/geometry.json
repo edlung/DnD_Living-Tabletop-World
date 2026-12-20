@@ -1,0 +1,12 @@
+{
+  "seed": 27122026,
+  "boards": 240,
+  "actorSearches": 1200,
+  "cells": 96000,
+  "paths": 60977,
+  "unreachableOrOccupied": 35023,
+  "steps": 285977,
+  "hardSteps": 171331,
+  "throughAllies": 4601,
+  "errors": 0
+}

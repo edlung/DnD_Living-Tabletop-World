@@ -1,0 +1,213 @@
+/* Fold the same counters into a sheet, the desk or the private combat tray. */
+.fight-powers {
+  width: min(820px, calc(100% - 24px));
+}
+.powers {
+  container: powers / inline-size;
+  line-height: 1.35;
+}
+.powers [hidden] {
+  display: none !important;
+}
+.powers :is(button, input, select) {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.powers .power-line,
+.power-actions,
+.powers [data-latest]:not(:empty) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+.powers h3 {
+  margin: 0;
+  font-size: 24px;
+}
+.powers p,
+.powers small {
+  margin: 0;
+  color: #544a39;
+  font: 14px/1.38 var(--sans);
+}
+.powers [data-power-state] {
+  max-width: 52%;
+}
+.powers [data-power-status]:not(:empty) {
+  font-weight: 600;
+  margin-top: 8px;
+  color: #823c1c;
+}
+.powers [data-power-tabs] {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.powers [data-power-tabs] button {
+  flex-direction: column;
+  gap: 3px;
+  padding: 7px;
+  font-size: 17px;
+}
+.powers [data-power-tabs] small {
+  display: block;
+  color: inherit;
+}
+.powers .paper-action {
+  color: #263f43;
+  background: #fff8e9;
+  border: 1px solid #9a885f;
+  border-radius: 5px;
+  font: 600 14px/1.3 var(--sans);
+}
+.powers .paper-action[aria-pressed='true'] {
+  background: #224840;
+  color: #fff4d8;
+}
+.power-actions {
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.power-actions button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 8px;
+}
+.powers [data-latest]:not(:empty) {
+  margin-top: 10px;
+  padding: 6px 9px;
+  color: #224840;
+  background: #dae3d4;
+  border-inline-start: 3px solid #527b67;
+  font: 600 14px/1.4 var(--sans);
+}
+.powers [data-latest] button {
+  flex: none;
+  padding: 6px;
+}
+.powers [data-power-list] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(244px, 100%), 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.power-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #bca979;
+  background: #fff9eccc;
+  box-shadow: 0 1px 3px #8c622214;
+  border-radius: 7px;
+  padding: 12px;
+  gap: 6px;
+}
+.power-card .power-actions {
+  margin-top: auto;
+  padding-top: 4px;
+}
+.power-card strong {
+  font: 700 21px/1.14 var(--display);
+}
+.power-card output {
+  flex: none;
+  font: 700 18px/1.4 var(--sans);
+  font-variant-numeric: tabular-nums;
+  color: #245247;
+}
+.power-card[data-empty] {
+  background: #eee0cc;
+}
+.power-card[data-empty] output,
+.powers [data-drop] {
+  color: #8b351c;
+}
+.power-card .pips {
+  display: inline-flex;
+  gap: 3px;
+  margin-right: 6px;
+}
+.pips i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1px solid #546354;
+}
+.pips .full {
+  background: #326052;
+}
+.powers [data-power-work] {
+  max-width: 540px;
+  margin: 12px auto;
+  padding-block: 12px;
+  border-block: 1px solid #bca979;
+}
+.powers [data-power-form] {
+  margin: 0;
+}
+.powers .power-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.powers [data-recovery] {
+  margin: 12px 0;
+}
+.powers [data-recovery] strong {
+  display: block;
+  margin: 8px 0 4px;
+}
+.powers [data-recovery] p {
+  font-weight: 600;
+  color: #1e463d;
+}
+.powers ol {
+  padding-left: 23px;
+  font: 15px/1.55 var(--sans);
+}
+.powers [data-personal] button {
+  margin: 5px 0;
+}
+@container powers (width < 465px) {
+  .powers [data-power-state] {
+    max-width: 100%;
+  }
+  .powers [data-power-name] {
+    font-size: 22px;
+  }
+  .powers [data-power-name] + small {
+    flex: 1 1 100%;
+  }
+  .powers > .power-line {
+    flex-wrap: wrap;
+    gap: 3px;
+  }
+  .powers [data-power-tabs] button {
+    padding: 5px 2px;
+    font-size: 15px;
+  }
+  .powers [data-power-tabs] small {
+    font-size: 12px;
+  }
+  .powers [data-latest]:not(:empty) {
+    flex-wrap: wrap;
+    row-gap: 4px;
+  }
+  .powers [data-latest] span {
+    flex: 1 1 142px;
+  }
+  .powers [data-rest] {
+    flex: 1 1 42%;
+  }
+  .powers [data-add-power] {
+    flex-basis: 100%;
+  }
+  .power-card {
+    padding: 10px;
+  }
+  .power-card .power-actions button {
+    font-size: 14px;
+  }
+}

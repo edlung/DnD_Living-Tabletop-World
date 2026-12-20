@@ -38,8 +38,11 @@
       <div class="private-rule">${icon('lock')}Конец чтения · Только мастеру</div>
       <div class="margin-note"><span class="fine">Ход мастера</span>${para(cue.prompt)}</div>`;
   }
+  function hasRoutes(chapter, page) {
+    return chapter.number >= 2 && chapter.number <= 8 && chapter.pages.at(-1) === page;
+  }
   function onward(chapter, page) {
-    if (chapter.number < 2 || chapter.number > 8 || chapter.pages.at(-1) !== page) return '';
+    if (!hasRoutes(chapter, page)) return '';
     const choices = window.Lantern.thumbs.filter(
       (f) => f.chapter !== chapter && f.chapter.number >= 3 && f.chapter.number <= 9,
     );
@@ -57,6 +60,9 @@
           })
           .join('')}</nav>`,
     );
+  }
+  function decisionForm(page) {
+    return `<form data-decision><label>Решение и последствия · только мастеру<textarea name="decision" rows="3" maxlength="4000">${esc(decision(page))}</textarea></label><button class="paper-action" type="submit">Сохранить запись</button><span class="save-status" role="status"></span></form>${window.DecisionBook.button(window.Lantern.pages.find((f) => f.page === page).index)}`;
   }
   function guide(c, page, cue) {
     return (
@@ -101,14 +107,14 @@
       (c.number >= 9
         ? `<button class="paper-action" data-recall>${icon('quill')} Сверить решения группы</button>`
         : '') +
-      `<form data-decision><label>Решение и последствия<textarea name="decision" rows="3" maxlength="4000">${esc(decision(page))}</textarea></label><button class="paper-action" type="submit">Сохранить запись</button><span class="save-status" role="status"></span></form>`
+      decisionForm(page)
     );
   }
   function person(id) {
     const p = book.people.find((p) => p.key === id);
     if (!p) return '';
     return `<details class="person"><summary><img src="art/portrait-${esc(id)}.webp" alt=""><span>${esc(p.name)}</span>${icon('down')}</summary><div>
-      ${para(p.look)}${block('Голос и реплики', para(p.voice))}${block('Чего хочет', para(p.want))}${block('Что знает', list(p.knows) + para(p.boundary))}${block('Когда раскрыть тайну', para(p.secret) + para(p.reveal))}${para(p.offer)}${para(p.change)}
+      ${para(p.look)}${block('Голос и реплики', para(p.voice))}${block('Чего хочет', para(p.want))}${block('Что знает', list(p.knows) + para(p.boundary))}${block('Когда раскрыть тайну', para(p.secret) + para(p.reveal) + window.ClueBook.button(window.ClueBook.secret(p)))}${para(p.offer)}${para(p.change)}
       ${cast('portrait', id, 'Подготовить показ портрета')}</div></details>`;
   }
   function materials(c, page, cue, n, pending = 0) {
@@ -124,9 +130,9 @@
               .map((h) =>
                 fold(
                   h.title,
-                  para(h.text) +
-                    para(h.task) +
-                    cast('event', h.key.replace('handout-', ''), 'Подготовить показ'),
+                  cast('event', h.key.replace('handout-', ''), 'Подготовить показ') +
+                    para(h.text) +
+                    para(h.task),
                 ),
               )
               .join(''),
@@ -135,14 +141,31 @@
       (clues.length
         ? block(
             'Улики',
-            clues.map((q) => fold(q.name, para(q.appearance) + para(q.statement))).join(''),
+            clues
+              .map((q) =>
+                fold(
+                  q.name,
+                  para(q.appearance) +
+                    window.ClueBook.button(window.ClueBook.code(q)) +
+                    fold('Вывод · только мастеру', para(q.statement)),
+                ),
+              )
+              .join(''),
           )
         : '') +
       (puzzle
         ? fold(
             'Загадка и подсказки',
             para(puzzle.prompt) +
-              puzzle.hints.map((hint, i) => fold('Подсказка ' + (i + 1), para(hint))).join('') +
+              window.ClueBook.button('q' + c.number) +
+              puzzle.hints
+                .map((hint, i) =>
+                  fold(
+                    'Подсказка ' + (i + 1),
+                    para(hint) + window.ClueBook.button('h' + c.number + '-' + (i + 1)),
+                  ),
+                )
+                .join('') +
               fold('Показать решение', para(puzzle.solution)),
           )
         : '') +
@@ -153,7 +176,12 @@
           (c.detour ? block(c.detour.choice, para(c.detour.result)) : '') +
           c.guide.map((p) => block(p.title, para(p.text))).join(''),
       ) +
-      fold('Финал главы', paragraphs(c.ending) + block('Награды', list(c.reward)) + para(c.rest)) +
+      fold(
+        'Финал главы',
+        paragraphs(c.ending) +
+          block('Награды', list(c.reward) + '<loot-link source="Награда за главу"></loot-link>') +
+          para(c.rest),
+      ) +
       (c.number === book.routes.discovery.chapter
         ? fold(
             'Если герои разгадали тайну раньше',
@@ -179,7 +207,12 @@
               f.number + ' · ' + f.location,
               book.clues
                 .filter((q) => f.chapter.clues.includes(q.key))
-                .map((q) => block(q.name, para(q.statement)))
+                .map((q) =>
+                  block(
+                    q.name,
+                    para(q.statement) + window.ClueBook.button(window.ClueBook.code(q)),
+                  ),
+                )
                 .join(''),
             ),
           )
@@ -249,5 +282,14 @@
           .join(''),
     );
   }
-  window.TableReading = { story, guide, materials, decision, filterNotes };
+  window.TableReading = {
+    story,
+    guide,
+    materials,
+    decision,
+    filterNotes,
+    decisionForm,
+    hasRoutes,
+    onward,
+  };
 })();

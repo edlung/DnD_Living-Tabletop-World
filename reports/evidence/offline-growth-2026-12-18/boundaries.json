@@ -1,0 +1,44 @@
+{
+  "finn": {
+    "level": 5,
+    "entries": 16,
+    "operations": 55,
+    "xp": 6500,
+    "rejectedStaleLife": true,
+    "rejectedStalePowers": true,
+    "duplicateResolved": true,
+    "abilityCount": 22,
+    "lastCustomAfterRest": 2,
+    "states": ["Испуг"],
+    "temp": 12,
+    "teamOverflowRejected": true
+  },
+  "tess": {
+    "level": 5,
+    "entries": 16,
+    "operations": 55,
+    "xp": 6500,
+    "rejectedStaleLife": true,
+    "rejectedStalePowers": true,
+    "duplicateResolved": true,
+    "abilityCount": 22,
+    "lastCustomAfterRest": 2,
+    "states": ["Испуг"],
+    "temp": 12,
+    "teamOverflowRejected": true
+  },
+  "asya": {
+    "level": 5,
+    "entries": 16,
+    "operations": 55,
+    "xp": 6500,
+    "rejectedStaleLife": true,
+    "rejectedStalePowers": true,
+    "duplicateResolved": true,
+    "abilityCount": 22,
+    "lastCustomAfterRest": 2,
+    "states": ["Испуг"],
+    "temp": 12,
+    "teamOverflowRejected": true
+  }
+}

@@ -26,9 +26,11 @@
       extended(data)
         ? Math.max(
             3,
-            ...extensions.map((part) =>
-              Object.hasOwn(data.extras ?? {}, part.key) ? (part.version ?? 3) : 3,
-            ),
+            spec.format?.(data) ?? 1,
+            ...extensions.map(({ key, version = 3 }) => {
+              if (!Object.hasOwn(data.extras ?? {}, key)) return 3;
+              return typeof version === 'function' ? version(data.extras[key]) : version;
+            }),
           )
         : (spec.format?.(data) ?? 1);
     function snapshot() {
@@ -51,10 +53,11 @@
             Object.keys(extras).every((k) => extensions.some((part) => part.key === k)),
         );
       }
-      const plan = spec.updates(base);
+      const plan = spec.updates(base, extras);
       for (const part of extensions) {
         const value = Object.hasOwn(extras, part.key) ? extras[part.key] : null;
-        if (Object.hasOwn(extras, part.key)) valid(value !== null && part.valid(value));
+        if (Object.hasOwn(extras, part.key))
+          valid(value !== null && part.valid(value, base, extras));
         plan.push(part.entry(value));
       }
       return plan;
@@ -77,9 +80,10 @@
     if (!capture) return;
     try {
       const copy = capture();
-      return () => {
+      return (restoringDifferentCopy = false) => {
         try {
-          if (capture() === copy) return;
+          // The active scene, encounter and selected hero change only on reload.
+          if (!restoringDifferentCopy && capture() === copy) return;
         } catch {
           // Preserve the last known good state when storage becomes unavailable.
         }
@@ -100,6 +104,17 @@
     if (key.startsWith('hp-')) return before('Здоровье героя');
     if (key.startsWith('kit-')) return before('Рюкзак и заметки');
     if (key === 'world') return before('Путь и решения команды');
+    if (key === 'sheetDecisions') return before('Решения и последствия');
+    if (key === 'sheetClues') return before('Улики и тайны');
+    if (key === 'sheetContacts') return before('Знакомые и обещания');
+    if (key === 'sheetChart') return before('Карта с диска');
+    if (key === 'sheetPowers') return before('Способности героя');
+    if (key === 'sheetAdventure')
+      return before('Задания, время, погода, привалы, встречи и добыча');
+    if (key === 'inventory')
+      return before(
+        'Герои, казна, время, погода, привалы, встречи, добыча, купцы, мастерская и снаряжение',
+      );
     if (key === 'purse') return before('Общая казна');
     if (key === 'trail') return before('Дела, вечера и связи');
     if (key === 'bookmark') return before('Закладка');

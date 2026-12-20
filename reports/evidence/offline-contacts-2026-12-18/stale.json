@@ -1,0 +1,6 @@
+{
+  "heldAtRevision": 2,
+  "denied": { "seq": 3, "state": "open", "editor": "dm" },
+  "confirmed": { "seq": 4, "state": "done", "editor": "finn" },
+  "phonesAgree": true
+}

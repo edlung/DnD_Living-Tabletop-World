@@ -1,0 +1,214 @@
+{
+  "chromium": [
+    {
+      "role": "book",
+      "old": 16,
+      "oldRoundtrip": true,
+      "entries": [
+        {
+          "slot": 1,
+          "version": 17,
+          "weather": "rain",
+          "note": "Причал 1",
+          "tv": false,
+          "at": 1090
+        },
+        {
+          "slot": 2,
+          "version": 17,
+          "weather": "storm",
+          "note": "Причал 2",
+          "tv": true,
+          "at": 1080
+        },
+        {
+          "slot": 3,
+          "version": 17,
+          "weather": "heat",
+          "note": "Причал 3",
+          "tv": false,
+          "at": 1080
+        },
+        { "slot": 4, "version": 17, "weather": "fog", "note": "Причал 4", "tv": false, "at": 1080 },
+        {
+          "slot": 5,
+          "version": 17,
+          "weather": "snow",
+          "note": "Причал 5",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 6,
+          "version": 17,
+          "weather": "cloud",
+          "note": "Причал 6",
+          "tv": false,
+          "at": 1080
+        }
+      ],
+      "checkedOtherSlots": 6,
+      "restoredNewAndOld": true,
+      "quotaDenied": "draft retained",
+      "retryExtraRecords": 1
+    },
+    {
+      "role": "sheet",
+      "old": 16,
+      "oldRoundtrip": true,
+      "entries": [
+        {
+          "slot": 1,
+          "version": 17,
+          "weather": "rain",
+          "note": "Причал 1",
+          "tv": false,
+          "at": 1090
+        },
+        {
+          "slot": 2,
+          "version": 17,
+          "weather": "storm",
+          "note": "Причал 2",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 3,
+          "version": 17,
+          "weather": "heat",
+          "note": "Причал 3",
+          "tv": false,
+          "at": 1080
+        },
+        { "slot": 4, "version": 17, "weather": "fog", "note": "Причал 4", "tv": false, "at": 1080 },
+        {
+          "slot": 5,
+          "version": 17,
+          "weather": "snow",
+          "note": "Причал 5",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 6,
+          "version": 17,
+          "weather": "cloud",
+          "note": "Причал 6",
+          "tv": false,
+          "at": 1080
+        }
+      ],
+      "checkedOtherSlots": 6,
+      "restoredNewAndOld": true,
+      "quotaDenied": "draft retained",
+      "retryExtraRecords": 1
+    }
+  ],
+  "webkit": [
+    {
+      "role": "book",
+      "old": 16,
+      "oldRoundtrip": true,
+      "entries": [
+        {
+          "slot": 1,
+          "version": 17,
+          "weather": "rain",
+          "note": "Причал 1",
+          "tv": false,
+          "at": 1090
+        },
+        {
+          "slot": 2,
+          "version": 17,
+          "weather": "storm",
+          "note": "Причал 2",
+          "tv": true,
+          "at": 1080
+        },
+        {
+          "slot": 3,
+          "version": 17,
+          "weather": "heat",
+          "note": "Причал 3",
+          "tv": false,
+          "at": 1080
+        },
+        { "slot": 4, "version": 17, "weather": "fog", "note": "Причал 4", "tv": false, "at": 1080 },
+        {
+          "slot": 5,
+          "version": 17,
+          "weather": "snow",
+          "note": "Причал 5",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 6,
+          "version": 17,
+          "weather": "cloud",
+          "note": "Причал 6",
+          "tv": false,
+          "at": 1080
+        }
+      ],
+      "checkedOtherSlots": 6,
+      "restoredNewAndOld": true,
+      "quotaDenied": "draft retained",
+      "retryExtraRecords": 1
+    },
+    {
+      "role": "sheet",
+      "old": 16,
+      "oldRoundtrip": true,
+      "entries": [
+        {
+          "slot": 1,
+          "version": 17,
+          "weather": "rain",
+          "note": "Причал 1",
+          "tv": false,
+          "at": 1090
+        },
+        {
+          "slot": 2,
+          "version": 17,
+          "weather": "storm",
+          "note": "Причал 2",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 3,
+          "version": 17,
+          "weather": "heat",
+          "note": "Причал 3",
+          "tv": false,
+          "at": 1080
+        },
+        { "slot": 4, "version": 17, "weather": "fog", "note": "Причал 4", "tv": false, "at": 1080 },
+        {
+          "slot": 5,
+          "version": 17,
+          "weather": "snow",
+          "note": "Причал 5",
+          "tv": false,
+          "at": 1080
+        },
+        {
+          "slot": 6,
+          "version": 17,
+          "weather": "cloud",
+          "note": "Причал 6",
+          "tv": false,
+          "at": 1080
+        }
+      ],
+      "checkedOtherSlots": 6,
+      "restoredNewAndOld": true,
+      "quotaDenied": "draft retained",
+      "retryExtraRecords": 1
+    }
+  ]
+}

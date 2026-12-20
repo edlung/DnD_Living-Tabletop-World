@@ -1,0 +1,180 @@
+{
+  "old": {
+    "webkit": {
+      ".throw-caption .fine": 12,
+      ".throw-receipt .fine": 14,
+      ".arithmetic": 18,
+      "[data-roll-result]": 102.4,
+      "#fullscreen": "0",
+      ".motion-choice": "0",
+      "dmStatus": "На ТВ сейчас · Приглашение на Первую Звезду",
+      "marker": [621, -19, 38.390625, 38.390625]
+    }
+  },
+  "new": {
+    "webkit": {
+      ".throw-caption .fine": 25.92,
+      ".throw-receipt .fine": 25.92,
+      ".arithmetic": 28.8,
+      "[data-roll-result]": 108,
+      "#fullscreen": "0",
+      ".motion-choice": "0",
+      "dmStatus": "На ТВ сейчас · Итог броска · Приглашение на Первую Звезду",
+      "marker": [618.5, 39.6875, 43.1875, 43.1875]
+    }
+  },
+  "touch": {
+    "engines": ["chromium", "webkit"],
+    "sizes": [
+      [390, 844],
+      [844, 390],
+      [320, 480]
+    ],
+    "passed": [
+      "connect",
+      "battle",
+      "turn",
+      "rotate",
+      "returnToBattle",
+      "mapTap",
+      "zoom",
+      "reset",
+      "hide",
+      "readEntireHandout",
+      "show",
+      "hide"
+    ]
+  },
+  "map": {
+    "chromium": [
+      {
+        "width": 960,
+        "height": 540,
+        "count": 75,
+        "maxDrift": 0.013,
+        "margin": 0.0506
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0525
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0506
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0506
+      },
+      {
+        "width": 1720,
+        "height": 720,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0492
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "count": 75,
+        "maxDrift": 0.015,
+        "margin": 0.0506
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0506
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0496
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "count": 75,
+        "maxDrift": 0.014,
+        "margin": 0.0496
+      }
+    ],
+    "webkit": [
+      {
+        "width": 960,
+        "height": 540,
+        "count": 75,
+        "maxDrift": 0.195,
+        "margin": 0.0504
+      },
+      {
+        "width": 1024,
+        "height": 768,
+        "count": 75,
+        "maxDrift": 0.039,
+        "margin": 0.0525
+      },
+      {
+        "width": 1280,
+        "height": 720,
+        "count": 75,
+        "maxDrift": 0.094,
+        "margin": 0.0506
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "count": 75,
+        "maxDrift": 0.039,
+        "margin": 0.0506
+      },
+      {
+        "width": 1720,
+        "height": 720,
+        "count": 75,
+        "maxDrift": 0.094,
+        "margin": 0.0491
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "count": 75,
+        "maxDrift": 0.117,
+        "margin": 0.0506
+      },
+      {
+        "width": 3840,
+        "height": 2160,
+        "count": 75,
+        "maxDrift": 0.218,
+        "margin": 0.0506
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "count": 75,
+        "maxDrift": 0.195,
+        "margin": 0.0494
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "count": 75,
+        "maxDrift": 0.195,
+        "margin": 0.0494
+      }
+    ]
+  }
+}

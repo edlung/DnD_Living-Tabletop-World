@@ -1,0 +1,11 @@
+# Lighthouse team journal, 18 December 2026
+
+Use [the assessment](../../OFFLINE_QUESTS_2026-12-18.md) and `scripts/offline-table/verify-quests.mjs`. Reproduce with synthetic parties, disposable profiles and loopback only. Keep guest addresses, credentials, raw requests, receipts and complete saves out of the evidence. Screenshots are unmodified browser captures. Save later runs separately.
+
+- `before.json` and `mixed-old-*.jpg` cover the preceding XP edition. Save a task and recap in the book and inspect the connected sheet and personal notes.
+- `mixed-entry.jpg`, `mixed-small-list.jpg`, `mixed-small-note.jpg`, `mixed-team.jpg`, `mixed-finish.jpg` and `mixed-history.jpg` follow a shared boat task with three steps. Asya and Finn mark goals. Finn links a finding.
+- `sources.json`, `mixed-journal.jpg` and `mixed-from-desk.jpg` cover copying Tess’s wish, an evening and a decision. Redact the synthetic marker before sharing. Check guest replies for that marker and TV replies for any journal, goal or recap. Counts sample responses.
+- `mixed.json` and the stale, filtered, quota and conflict captures cover a separate run. Delay Asya’s checkmark, replace the target step in the book, release the request, then check three independent goals from three phones. Refuse a book write for Finn’s journal entry. Retry, edit simultaneously, review the fresh version and combine both texts. Use a Chromium book and display, WebKit Asya at 390 × 844, Finn at 320 × 568 and Tess at 375 × 812.
+- `legacy.json` uses v10 exports from both prior archives, then v11, v10 and v11 again. Check private records and XP, a half-finished task and a journal entry. `slots-mixed.json` cycles six parties per role, reloading and checking distinct texts and progress in reverse.
+- `layout-*.json` contains CSS pixel measurements for six phone views at ten sizes and three book views at five sizes. Use an unbroken 240-character title, a 120-character objective and a 1200-character note. `limits.json` checks the item counts, goal revisions, history, removal with linked entries and operations at the text limit.
+- `routes.json` summarizes two `verify-campaign.mjs` passes on the same route with distinct story choices. `archives.json` compares the delivered ZIPs to the tested build and candidate archives.

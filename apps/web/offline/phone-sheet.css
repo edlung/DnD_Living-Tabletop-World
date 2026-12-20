@@ -1,0 +1,490 @@
+.compact-role,
+.phone-only,
+.player-desk .hero-card .phone-only {
+  display: none;
+}
+.sheet-shortcuts {
+  display: contents;
+}
+
+/* Keep the most frequent actions within reach when the sheet is scrolled. */
+@media (max-width: 720px), (max-width: 960px) and (max-height: 559px) {
+  html:has(.player-desk) {
+    --phone-bar: calc(62px + env(safe-area-inset-bottom));
+    scroll-padding-bottom: calc(var(--phone-bar) + 12px);
+  }
+  body.player-desk {
+    padding-bottom: calc(var(--phone-bar) + 12px);
+  }
+  .player-desk .notice {
+    bottom: calc(var(--phone-bar) + 12px);
+  }
+  .player-desk .hero-card .phone-only {
+    display: inline-flex;
+  }
+  .player-desk .mast-inner {
+    min-height: 56px;
+    width: calc(100% - 24px);
+    padding: 6px 0;
+  }
+  .player-desk .mast nav {
+    width: 100%;
+    gap: 6px;
+  }
+  .player-desk .mast nav button,
+  .sheet-correction button {
+    min-height: 44px;
+  }
+  .player-desk .mast nav .motion-choice {
+    width: 44px;
+    height: 44px;
+  }
+  .player-desk .mast #choose-hero {
+    margin-left: auto;
+  }
+  .player-desk .mast .imprint,
+  .sheet-shortcuts .full-label {
+    display: none;
+  }
+  .player-desk .hero-card .hero-paper {
+    animation: none;
+  }
+  .player-desk .vitals {
+    grid-template-columns: minmax(186px, 1.95fr) minmax(0, 1fr) minmax(0, 1fr);
+    padding-block: 10px 14px;
+  }
+  .vitals > div {
+    gap: 5px;
+  }
+  .vitals > div:not(.hp-stat) strong {
+    line-height: 44px;
+  }
+  .player-desk .hp-stat [data-adjust-hp] {
+    text-decoration: none;
+    min-width: 90px;
+    flex-direction: column;
+    gap: 0;
+  }
+  [data-adjust-hp] span {
+    color: var(--copper);
+    font: 550 11px/1.3 var(--sans);
+  }
+  .player-desk .ability-heading {
+    margin: 13px 0 8px;
+  }
+  .player-desk .abilities {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .player-desk .abilities button {
+    padding: 4px 2px;
+    min-height: 60px;
+  }
+  .player-desk .abilities b {
+    font-size: 24px;
+  }
+  .path-tools {
+    grid-template-columns: 1fr 1fr;
+    margin: 12px 0 4px;
+  }
+  .path-tools .kit-opener {
+    justify-content: flex-start;
+    padding: 8px;
+    gap: 7px;
+    font-size: 14px;
+    line-height: 1.2;
+    min-height: 52px;
+  }
+  .path-tools .kit-opener svg:last-child {
+    display: none;
+  }
+  .player-lore {
+    margin-top: 8px;
+  }
+  .player-lore summary {
+    min-height: 44px;
+    padding: 10px 0;
+  }
+  .player-lore details {
+    scroll-margin-top: 6px;
+  }
+  .skill-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .player-desk .skill-actions p {
+    flex: 1;
+    margin: 0;
+    font: 13px/1.4 var(--sans);
+  }
+  .skill-actions button {
+    padding: 6px 9px;
+    min-height: 44px;
+  }
+  #skills .sheet-rolls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(178px, 45%), 1fr));
+    gap: 6px;
+  }
+  #skills button[data-skill] {
+    justify-content: space-between;
+    container-type: inline-size;
+    padding: 5px;
+    gap: 3px;
+    font: 550 14px/1.25 var(--sans);
+  }
+  [data-skill] span {
+    font-size: clamp(12px, 8.7cqi, 14px);
+    letter-spacing: -0.012em;
+    overflow-wrap: anywhere;
+  }
+  #skills [data-skill] svg {
+    display: none;
+  }
+  [data-skill] b {
+    color: #f9d18a;
+    font-variant-numeric: tabular-nums;
+  }
+  .player-desk .sheet-links {
+    margin-top: 8px;
+  }
+  .sheet-links [data-copies] {
+    width: 100%;
+  }
+  .sheet-shortcuts {
+    display: grid;
+    position: fixed;
+    z-index: 6;
+    inset: auto 0 0;
+    height: var(--phone-bar);
+    grid-template-columns: 1fr 1fr 1.16fr 0.9fr 1fr 1.03fr;
+    align-items: stretch;
+    padding: 4px max(4px, env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom))
+      max(4px, env(safe-area-inset-left));
+    background: #101f32;
+    box-shadow: 0 -6px 18px #050b183d;
+    border-top: 1px solid #ad9362;
+  }
+  .sheet-shortcuts button {
+    position: relative;
+    flex-direction: column;
+    border: 0;
+    border-radius: 6px;
+    color: #ffefd7;
+    padding: 0;
+    font: 600 12px/1.2 var(--sans);
+    background: none;
+    gap: 4px;
+    touch-action: manipulation;
+  }
+  .sheet-shortcuts button:is(:hover, :focus-visible) {
+    background: #2e4760;
+  }
+  .sheet-shortcuts [data-sheet-dice] {
+    background: #edc98a;
+    color: #122236;
+  }
+  .sheet-shortcuts [data-sheet-dice]:is(:hover, :focus-visible) {
+    color: #102133;
+    background: #ffe5ae;
+  }
+  .sheet-shortcuts svg,
+  .pocket-life {
+    height: 20px;
+    width: 20px;
+  }
+  .pocket-life {
+    width: auto;
+    gap: 3px;
+    align-items: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .pocket-life svg {
+    width: 14px;
+    color: #ffac84;
+  }
+  [data-phone-notes][data-draft]::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: calc(50% + 8px);
+    background: #f4b361;
+    border: 2px solid #101f32;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+  }
+  .sheet-shortcuts .visually-hidden {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+}
+
+/* In portrait place the name beside the painting instead of below a banner. */
+@media (max-width: 479px), (max-width: 720px) and (min-height: 560px) {
+  .player-desk .hero-card {
+    width: calc(100% - 28px);
+    display: grid;
+    grid-template-columns: clamp(78px, 25vw, 130px) minmax(0, 1fr);
+    margin: 14px auto 0;
+    gap: 0 16px;
+  }
+  .player-desk .hero-card .hero-art {
+    position: relative;
+    top: auto;
+    height: auto;
+    aspect-ratio: 3/4;
+    width: 100%;
+    border-radius: 70px 70px 7px 7px;
+    margin: 0;
+    outline-offset: 3px;
+    align-self: center;
+  }
+  .hero-art > img {
+    object-position: 50% 18%;
+  }
+  .hero-art-foot {
+    padding: 0;
+  }
+  .hero-art-foot > span,
+  .hero-art-foot [data-first-hero] span,
+  .hero-heading .running > span:first-child {
+    display: none;
+  }
+  .player-desk .hero-art-foot [data-first-hero] {
+    border: 0;
+    font-size: 13px;
+    padding: 0;
+    width: 100%;
+    background: linear-gradient(transparent, #0b1626 58%);
+    align-items: flex-end;
+    padding-bottom: 5px;
+  }
+  .hero-card .hero-paper {
+    display: contents;
+  }
+  .hero-paper > * {
+    grid-column: 1/-1;
+    min-width: 0;
+  }
+  .hero-paper .hero-heading {
+    grid-column: 2;
+    align-self: center;
+  }
+  .hero-heading .running {
+    font-size: 11px;
+    flex-direction: row-reverse;
+  }
+  .hero-paper .hero-heading h1 {
+    font-size: clamp(28px, 7.9vw, 42px);
+    line-height: 1.02;
+    margin-top: 5px;
+    text-wrap: balance;
+  }
+  .hero-paper .hero-heading .hero-byline {
+    font-size: 14px;
+    margin: 4px 0 0;
+  }
+  .hero-paper .hero-heading .hero-role {
+    margin: 4px 0 0;
+    font-size: 16px;
+  }
+  .hero-paper .vitals {
+    margin-top: 14px;
+  }
+}
+
+@media (max-width: 374px) {
+  .player-desk .hero-card {
+    width: calc(100% - 20px);
+    column-gap: 11px;
+  }
+  .player-desk .mast nav {
+    gap: 3px;
+  }
+  .player-desk .mast .gold-button,
+  .player-desk .mast .mast-link {
+    padding-inline: 5px;
+  }
+  .player-desk .mast-link svg {
+    display: none;
+  }
+  .player-desk .hero-card .vitals {
+    grid-template-columns: 177px 1fr 1.08fr;
+  }
+  .player-desk .hp-stat [data-adjust-hp] {
+    min-width: 80px;
+    width: 80px;
+  }
+  [data-adjust-hp] span {
+    line-height: 1;
+  }
+  .player-desk .hero-paper .vitals .fine {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  .player-desk .hero-paper .abilities button span {
+    font-size: 11.5px;
+  }
+  .player-desk .path-tools .kit-opener {
+    padding: 7px;
+    gap: 4px;
+    font-size: 13px;
+  }
+  .sheet-shortcuts button {
+    font-size: 11.5px;
+  }
+  .pocket-life {
+    gap: 1px;
+  }
+  #skills button[data-skill] {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 960px) and (max-height: 559px) {
+  html:has(.player-desk) {
+    --phone-bar: calc(52px + env(safe-area-inset-bottom));
+  }
+  .sheet-shortcuts button {
+    flex-direction: row;
+    gap: 6px;
+  }
+  .sheet-shortcuts [data-vitals] {
+    flex-direction: column;
+    gap: 0;
+  }
+  .player-desk .hero-heading .hero-role {
+    margin-bottom: 5px;
+  }
+  .player-desk .hero-card {
+    margin-top: 10px;
+    margin-bottom: 0;
+  }
+  .player-desk .hero-card .hero-art {
+    height: min(60dvh, 36vw);
+  }
+  .hero-paper .hero-heading h1 {
+    margin-top: 2px;
+    font-size: clamp(27px, 4.2vw, 36px);
+  }
+  .player-desk .vitals {
+    padding: 6px 0 9px;
+  }
+  .player-desk .hero-art-foot {
+    padding: 0 4px 8px;
+  }
+}
+@media (min-width: 480px) and (max-width: 559px) and (max-height: 559px) {
+  .player-desk .hero-card {
+    width: calc(100% - 24px);
+    grid-template-columns: 26% minmax(0, 1fr);
+    gap: 14px;
+  }
+  .player-desk .hero-card .vitals {
+    grid-template-columns: 180px 1fr 1.1fr;
+  }
+  .hero-paper .hero-heading .hero-role {
+    font-size: 15px;
+    margin-top: 1px;
+  }
+}
+@media (min-width: 680px) and (max-width: 960px) and (max-height: 559px) {
+  .player-desk .mast .imprint {
+    display: flex;
+    white-space: nowrap;
+  }
+  .player-desk .mast .imprint .fine {
+    display: none;
+  }
+}
+
+/* The smallest portrait and wider landscape screens use the same two rows of scores. */
+@media (max-width: 479px) and (max-height: 530px),
+  (min-width: 680px) and (max-width: 960px) and (max-height: 475px) {
+  .hero-heading .hero-role {
+    display: none;
+  }
+  .compact-role {
+    display: block;
+  }
+  .player-desk .abilities button {
+    min-height: 48px;
+    padding: 1px;
+  }
+  .player-desk .ability-heading {
+    margin: 7px 0 6px;
+  }
+  .player-desk .hero-paper .vitals {
+    margin-top: 8px;
+    padding-block: 4px 8px;
+  }
+  .player-desk .abilities b {
+    font-size: 21px;
+  }
+}
+@media (min-width: 680px) and (max-width: 960px) and (max-height: 475px) {
+  .player-desk .hero-card {
+    grid-template-columns: 22% minmax(0, 1fr);
+    gap: 20px;
+  }
+  .hero-card .hero-paper {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(310px, 55%);
+    align-items: center;
+  }
+  .hero-paper > * {
+    grid-column: 1/-1;
+    min-width: 0;
+  }
+  .hero-paper .hero-heading {
+    grid-column: 1;
+    padding-right: 6px;
+  }
+  .hero-paper .hero-heading h1 {
+    font-size: clamp(24px, 3.5vw, 32px);
+  }
+  .hero-paper .running {
+    flex-direction: row-reverse;
+    gap: 6px;
+    font-size: 10px;
+  }
+  .hero-paper .running > span:first-child {
+    display: none;
+  }
+  .player-desk .hero-paper .vitals {
+    grid-column: 2;
+    margin: 0;
+  }
+  .player-desk .hero-paper .vitals .fine {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+}
+@media (min-width: 480px) and (max-width: 679px) and (max-height: 359px) {
+  .hero-heading .running,
+  .hero-heading .hero-role {
+    display: none;
+  }
+  .compact-role {
+    display: block;
+  }
+  .player-desk .hero-paper .vitals {
+    padding-block: 3px 8px;
+  }
+  .player-desk .hero-heading .hero-byline {
+    margin: 0 0 2px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 540px) and (max-height: 559px) {
+  .sheet-shortcuts button {
+    gap: 3px;
+    font-size: 11.5px;
+  }
+}

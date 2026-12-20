@@ -38,31 +38,41 @@
   }
 
   // The local result can already be closed, or show another throw entirely.
+  const watching = new Map();
   let current;
   function stop() {
-    clearTimeout(current?.deadline);
+    if (current) current.node = null;
     current = null;
   }
-  function watch(node, id, prefix) {
+  function watch(node, id, prefix, update) {
     stop();
     if (!id) return;
-    current = {
-      node,
-      id,
-      prefix: prefix ? prefix + ' · ' : '',
-      deadline: setTimeout(() => receive(status(id, 'missed')), timeout),
-    };
-    node.textContent = current.prefix + 'Запрошен показ на ТВ';
+    current = { node, prefix: prefix ? prefix + ' · ' : '', update };
+    watching.set(id, current);
+    receivePending(id, 'Запрошен показ на ТВ', timeout);
+  }
+  function receivePending(id, text, wait, phase) {
+    const item = watching.get(id);
+    clearTimeout(item.deadline);
+    if (item.node) {
+      item.node.textContent = item.prefix + text;
+      if (phase) item.node.dataset.phase = phase;
+    }
+    item.update?.(text);
+    if (wait) item.deadline = setTimeout(() => receive(status(id, 'missed')), wait);
+    else {
+      watching.delete(id);
+      if (current === item) stop();
+    }
   }
   function receive(p) {
-    if (!current || !notice(p) || current.id !== p.id) return;
-    clearTimeout(current.deadline);
-    current.node.textContent = current.prefix + labels[p.phase];
-    current.node.dataset.phase = p.phase;
-    if (['done', 'missed', 'cancelled'].includes(p.phase)) stop();
+    if (!notice(p) || !watching.has(p.id)) return;
+    // A full queue may contain twelve 15-second displays ahead of this roll.
+    const wait = { queued: 300000, rolling: timeout, visible: 30000 }[p.phase];
+    receivePending(p.id, labels[p.phase], wait, p.phase);
   }
   function disconnected() {
-    if (current) receive(status(current.id, 'cancelled'));
+    for (const id of watching.keys()) receive(status(id, 'cancelled'));
   }
   // The book and a standalone player are both able to host a TV.
   function relay(send) {

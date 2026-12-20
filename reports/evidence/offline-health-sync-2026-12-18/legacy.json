@@ -1,0 +1,22 @@
+{
+  "versions": {
+    "sheet": 1,
+    "book": 8,
+    "after": 9
+  },
+  "explicitTransfer": {
+    "asya": {
+      "before": 24,
+      "after": 23,
+      "states": []
+    },
+    "tess": {
+      "before": 24,
+      "after": 11,
+      "states": []
+    }
+  },
+  "preservedSections": ["purse", "moves", "powers"],
+  "bagItemsAndVersionsUnchanged": true,
+  "privateNoteInSharedData": false
+}

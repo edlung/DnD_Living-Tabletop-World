@@ -1,0 +1,22 @@
+{
+  "concurrentDamage": {
+    "asya": -9,
+    "finn": -11
+  },
+  "afterLongRestAndBothReloads": {
+    "asya": 15,
+    "finn": 20,
+    "asyaTemporary": 6,
+    "asyaPowerUsesLeft": 2,
+    "inventoryUnchanged": true
+  },
+  "resumed": {
+    "damage": 3,
+    "health": 15,
+    "temp": 3,
+    "conditions": ["Метка на запястье"],
+    "coins": 7,
+    "history": ["damage", "temp", "add", "damage"],
+    "backup": 9
+  }
+}

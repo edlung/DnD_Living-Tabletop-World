@@ -1,0 +1,22 @@
+{
+  "chromium": {
+    "bookVersions": [7, 8],
+    "coins": 14,
+    "transfers": 1,
+    "bagsMovesAndPurseUnchanged": true,
+    "sheetVersions": [6, 8],
+    "individualMoveUsed": true,
+    "pairMoveUsed": true,
+    "healthAndStoryUnchangedAcrossBothRests": true
+  },
+  "webkit": {
+    "bookVersions": [7, 8],
+    "coins": 14,
+    "transfers": 1,
+    "bagsMovesAndPurseUnchanged": true,
+    "sheetVersions": [6, 8],
+    "individualMoveUsed": true,
+    "pairMoveUsed": true,
+    "healthAndStoryUnchangedAcrossBothRests": true
+  }
+}

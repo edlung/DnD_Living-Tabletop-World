@@ -1,0 +1,68 @@
+[
+  {
+    "engine": "chromium",
+    "variant": "first",
+    "scenes": 36,
+    "publicFrames": 31,
+    "checks": 16,
+    "battles": [
+      {
+        "title": "Смотрители причала",
+        "pieces": 5,
+        "health": {
+          "id": "dock-keeper-a",
+          "before": 10,
+          "after": 7
+        },
+        "round": 2,
+        "damage": 2
+      },
+      {
+        "title": "Страж повторения",
+        "pieces": 4,
+        "health": {
+          "id": "repeat-guardian",
+          "before": 32,
+          "after": 27
+        },
+        "round": 2
+      }
+    ],
+    "observations": [],
+    "network": [],
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "variant": "second",
+    "scenes": 36,
+    "publicFrames": 31,
+    "checks": 16,
+    "battles": [
+      {
+        "title": "Смотрители причала",
+        "pieces": 5,
+        "health": {
+          "id": "dock-keeper-a",
+          "before": 10,
+          "after": 7
+        },
+        "round": 2,
+        "damage": 5
+      },
+      {
+        "title": "Страж повторения",
+        "pieces": 4,
+        "health": {
+          "id": "repeat-guardian",
+          "before": 32,
+          "after": 27
+        },
+        "round": 2
+      }
+    ],
+    "observations": [],
+    "network": [],
+    "errors": []
+  }
+]

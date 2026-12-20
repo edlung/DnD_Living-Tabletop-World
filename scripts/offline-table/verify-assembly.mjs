@@ -67,7 +67,8 @@ assert.equal(book.chapters[9].clues.length, 4);
 assert.equal(book.handouts.length, 17);
 assert.equal(book.people.length, 9);
 assert.equal(book.chapters.filter((c) => c.puzzle).length, 12);
-assert.doesNotMatch(String(built.get('data/dm-book.js')), /предложить уровень [45]/);
+for (const level of [4, 5]) assert.ok(master.includes('предложить уровень ' + level));
+assert.doesNotMatch(master, /остаётся на 3-м уровне/);
 const checks = (await readdir(new URL('.', import.meta.url)))
   .filter((p) => /^verify.*\.mjs$/.test(p))
   .sort();

@@ -1,0 +1,124 @@
+.player-desk .hero-card [data-open-decisions] {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 18px;
+  min-height: 52px;
+  gap: 9px;
+  text-align: left;
+}
+[data-open-decisions] small {
+  display: block;
+  color: #f2cf93;
+  font: 13px/1.36 var(--sans);
+}
+.player-desk .hero-card [data-new-decision] {
+  background: #294038;
+  border-color: #ffcd73;
+}
+[data-new-decision] small:before {
+  content: '● ';
+  color: #ffcd73;
+}
+#panel [data-d-scene] {
+  margin: 6px 0;
+  min-height: 44px;
+  white-space: normal;
+  max-width: 100%;
+}
+.decisions :is([data-d-status], [data-d-error]):empty {
+  display: none;
+}
+.decisions .d-parent {
+  margin-block: 8px;
+  padding: 10px;
+  background: #f3ecd8;
+  max-height: 10em;
+  overflow: auto;
+}
+.decisions .d-source {
+  display: flex;
+  gap: 8px;
+  align-items: end;
+  flex-wrap: wrap;
+  background: #eee4c9;
+  border-radius: 8px;
+  padding: 10px;
+  margin-block: 8px;
+}
+#panel .decisions .d-source label {
+  margin: 0;
+  flex: 1 1 280px;
+}
+#panel .decisions .d-source button {
+  min-height: 46px;
+  flex: 1 1 auto;
+}
+#panel .decisions .i-card .d-wrap {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.decisions .d-preview {
+  display: block;
+  padding: 9px 10px 1px;
+  background: #e9f1e6;
+  border-left: 3px solid #207362;
+  margin-top: 10px;
+}
+.decisions .d-preview b {
+  font: 700 14px/1.4 var(--sans);
+  color: #154d43;
+}
+#panel .decisions .d-quiet {
+  margin-top: 10px;
+}
+.decisions [data-d-kind='pending'],
+.decisions .d-pending {
+  border-radius: 5px;
+  background: #ffe4b7;
+  color: #763b0e;
+  font: 700 14px/1.35 var(--sans);
+  padding: 4px 7px;
+}
+.decisions [data-d-kind='impact'] {
+  color: #4a3169;
+  background: #eee6fa;
+}
+.decisions [data-d-kind='effect'] {
+  color: #174867;
+  background: #deedf4;
+}
+.decisions .d-flow {
+  border-left: 2px solid #498473;
+  padding-left: 13px;
+  margin-left: 4px;
+}
+.decisions .d-flow article {
+  position: relative;
+}
+.decisions .d-flow article::before {
+  content: '';
+  position: absolute;
+  top: 25px;
+  left: -20px;
+  width: 10px;
+  height: 10px;
+  background: #226856;
+  border-radius: 50%;
+}
+#panel .decisions .d-flow article {
+  margin-top: 8px;
+}
+#panel .decisions .d-text {
+  font-size: 17px;
+}
+#panel .decisions button[data-d-remove] {
+  color: #852f28;
+  background: #fbdfd3;
+}
+@container (min-width:610px) {
+  .decisions [data-d-form],
+  .decisions [data-d-entry] {
+    padding: 18px;
+  }
+}

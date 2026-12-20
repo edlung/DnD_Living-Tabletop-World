@@ -1,0 +1,20 @@
+[
+  {
+    "engine": "chromium",
+    "route": "first",
+    "scenes": 36,
+    "checks": 16,
+    "observations": 0,
+    "errors": 0,
+    "network": 0
+  },
+  {
+    "engine": "webkit",
+    "route": "second",
+    "scenes": 36,
+    "checks": 16,
+    "observations": 0,
+    "errors": 0,
+    "network": 0
+  }
+]

@@ -1,0 +1,448 @@
+{
+  "engines": "Chromium book, WebKit touch sheets",
+  "contacts": 10,
+  "customFieldLengths": { "name": 80, "place": 100, "about": 320, "promise": 500 },
+  "stats": [
+    {
+      "view": "book / details",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / details",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 7,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / promise",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 6,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / directory",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 13,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 1024,
+      "height": 640,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 360,
+      "height": 740,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / directory",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 16,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / all due",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 5,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "sheet / details",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 4,
+      "minHeight": 44,
+      "overlap": 0
+    },
+    {
+      "view": "book / edit",
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "count": 8,
+      "minHeight": 44,
+      "overlap": 0
+    }
+  ]
+}

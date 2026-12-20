@@ -36,6 +36,7 @@
       <label>Что решили или пообещали<input maxlength="240" name="memory" placeholder="Слова героев, имя или срок"></label>
       <button class="subtle">Запомнить ход</button></form></details>`
      }
+     ${window.DecisionBook.button(f.index)}
     </article>`;
   }
   function bonds(data, frame) {

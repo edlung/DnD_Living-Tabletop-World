@@ -1,0 +1,24 @@
+[
+  {
+    "role": "book",
+    "file": "lighthouse-offline.zip",
+    "sha256": "8f123119172361b35cf2dba4f302946f9f259646b482b09b8f5f8f7c923ceca6",
+    "files": 335,
+    "hashEntries": 334,
+    "comparedBuildFiles": 333,
+    "bookOnlyFiles": 167,
+    "guideMatches": true,
+    "exactMatchWithTestedCandidate": true
+  },
+  {
+    "role": "player",
+    "file": "lighthouse-player.zip",
+    "sha256": "6d1baec739eeee1670d5b8ea7c1de39dd26e5b78fee56164baa22dc4e832f26c",
+    "files": 168,
+    "hashEntries": 167,
+    "comparedBuildFiles": 166,
+    "bookOnlyFiles": 0,
+    "guideMatches": true,
+    "exactMatchWithTestedCandidate": true
+  }
+]
