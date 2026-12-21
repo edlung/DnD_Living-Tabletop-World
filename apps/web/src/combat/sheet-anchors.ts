@@ -3,10 +3,6 @@ import { useLayoutEffect, type RefObject } from 'react';
 
 /** Between the figure and its slip (CSS pixels): clear of the name plate, wider than the square. */
 const GAP = 18;
-/** Kept free at the sheet's foot for its corner tags and the d20's tray. */
-const FOOT = 84;
-/** Kept free at the sheet's right for the bookmarks' tags. */
-const PARTS = 64;
 /** The sheet's rim and the paper's margin inside it. */
 const EDGE = 24;
 
@@ -38,12 +34,10 @@ const boxOf = (element: Element, origin: DOMRect): Box => {
 
 /**
  * Where the slip of the turn lies on the fight's sheet (docs/adr/0075-book-interface.md §31): beside
- * the figure whose turn it is, as a note laid beside a piece on a map. Of four sides — toward the
- * sheet's nearer edge first, then the other, then under and over the figure — level with it or
- * slid along that side, it takes the first spot that covers no figure and no name plate, nor what
- * is chosen (`target`); where every spot covers one, the spot that covers fewest. The stage is told the slip's corner (`--slip-x`, `--slip-y`,
- * from the stage's own corner) and the side (`data-actor-slip`); `styles/fight-concept-slips.css`
- * lays it there. A square not drawn tells nothing, and the slip keeps the sheet's foot.
+ * the figure whose turn it is. Try the side toward the centre first, then the outer side, below
+ * and above. Keep interactive panels, the chosen square, figures and their plates clear. When
+ * the map is crowded, minimise overlaps in that order. The sheet positions the slip using its
+ * corner (`--slip-x`, `--slip-y`) and side (`data-actor-slip`).
  */
 export function useSheetAnchors(
   panel: RefObject<HTMLElement | null>,
@@ -95,19 +89,34 @@ export function useSheetAnchors(
         ? board.querySelector(`.board-plate[data-entity="${CSS.escape(actorId)}"]`)
         : null;
       const own = plate ? boxOf(plate, origin) : square;
+      const figure = cell.querySelector('.token.is-current .token-figure');
+      const body = figure ? boxOf(figure, origin) : square;
       const at: Box = {
-        left: Math.min(square.left, own.left),
-        top: Math.min(square.top, own.top),
-        right: Math.max(square.right, own.right),
-        bottom: Math.max(square.bottom, own.bottom),
+        left: Math.min(square.left, own.left, body.left),
+        top: Math.min(square.top, own.top, body.top),
+        right: Math.max(square.right, own.right, body.right),
+        bottom: Math.max(square.bottom, own.bottom, body.bottom),
       };
       const width = slip.offsetWidth;
       const height = slip.offsetHeight;
-      const tools = board.querySelector('.board-controls');
-      const top = Math.max(room.top + EDGE, tools ? boxOf(tools, origin).bottom + 8 : 0);
-      const bottom = room.bottom - FOOT;
+      const world = host.closest('main') ?? host;
+      const obstacles = [
+        ...world.querySelectorAll(
+          '.board-controls, .combat-side, .active-card, .fight-quiet, .dm-turn-end, .book-foot, .book-parts, .outcome, .rest-banner-slot',
+        ),
+      ]
+        .filter((element) => {
+          const bounds = element.getBoundingClientRect();
+          if (bounds.width < 4 || bounds.height < 4) return false;
+          sizes.observe(element);
+          return true;
+        })
+        .map((element) => boxOf(element, origin));
+      const head = host.querySelector('.initiative');
+      const top = Math.max(room.top + EDGE, head ? boxOf(head, origin).bottom + 5 : 0);
+      const bottom = room.bottom - EDGE;
       const left = room.left + EDGE;
-      const right = room.right - PARTS;
+      const right = room.right - EDGE;
       const within = (px: number, py: number): Spot => {
         const cx = Math.min(Math.max(px, left), Math.max(left, right - width));
         const cy = Math.min(Math.max(py, top), Math.max(top, bottom - height));
@@ -126,18 +135,19 @@ export function useSheetAnchors(
         const py = side === 'under' ? at.bottom + GAP : at.top - GAP - height;
         return [middleX - width / 2, at.left, at.right - width].map((px) => within(px, py));
       };
-      const nearer: Side = at.left - room.left <= room.right - at.right ? 'left' : 'right';
-      const order: Side[] = [nearer, nearer === 'left' ? 'right' : 'left', 'under', 'over'];
+      const inward: Side = middleX < (room.left + room.right) / 2 ? 'right' : 'left';
+      const order: Side[] = [inward, inward === 'left' ? 'right' : 'left', 'under', 'over'];
       // What the slip leaves in view: every figure and plate, the chosen square most of all.
-      const marks = [...board.querySelectorAll('.token, .board-plate')].map((element) =>
+      const marks = [...board.querySelectorAll('.token-figure, .board-plate')].map((element) =>
         boxOf(element, origin),
       );
       const chosen = squareAt(targetX, targetY);
       const aim = chosen ? boxOf(chosen, origin) : null;
       const cost = (spot: Spot) =>
+        obstacles.filter((mark) => meets(mark, spot.box)).length * 100 +
         marks.filter((mark) => meets(mark, spot.box)).length +
         (aim && meets(aim, spot.box) ? 10 : 0) +
-        (meets(at, spot.box) ? 20 : 0);
+        (meets(at, spot.box) ? 1000 : 0);
       let side: Side = order[0] ?? 'right';
       let spot: Spot | null = null;
       let least = Number.POSITIVE_INFINITY;
@@ -160,13 +170,14 @@ export function useSheetAnchors(
     place();
     sizes.observe(host);
     sizes.observe(board);
-    arrivals.observe(host, { childList: true });
-    arrivals.observe(section, { childList: true });
+    arrivals.observe(host, { childList: true, subtree: true });
+    host.addEventListener('scroll', later, true);
     window.addEventListener('resize', later);
     return () => {
       sizes.disconnect();
       arrivals.disconnect();
       window.removeEventListener('resize', later);
+      host.removeEventListener('scroll', later, true);
       if (frame !== 0) cancelAnimationFrame(frame);
       forget();
     };
