@@ -1,3 +1,5 @@
+import { validIds } from '../remote/status.ts';
+import { describeVitals, vitals, readVitals } from '../remote/vitals.ts';
 import { soundOn } from '../sound.ts';
 import { readAsk, readGift, readHurt, readRest } from '../remote/hand.ts';
 import { readTurn, wordFor, type RemoteTurn, type TurnWord } from '../remote/turn.ts';
@@ -61,6 +63,7 @@ export function bindTell(host: HandHost): {
         line.append(text, round);
       }
     }
+    if (word !== 'none') hand.started();
     if (word === 'yours' && was !== 'yours') hum();
     was = word;
     if (word !== 'none')
@@ -70,7 +73,24 @@ export function bindTell(host: HandHost): {
   };
   return {
     heard: (word) => {
-      if (word.kind === 'turn') {
+      if (word.kind === 'health') {
+        const before = readVitals(word.body['before']),
+          book = readVitals(word.body['book']);
+        const matches = () =>
+          JSON.stringify(vitals({ ...host.kept(), max: host.kept().max ?? 0 })) ===
+          JSON.stringify(before);
+        if (!before || !book || book.max !== before.max || !matches()) return;
+        if (
+          window.confirm(
+            `Мастер предлагает сверить хиты. На листе ${describeVitals(before)}. Принять из книги ${describeVitals(book)}?`,
+          ) &&
+          matches()
+        ) {
+          host.save({ ...host.kept(), ...book });
+          host.refresh();
+          host.hurtConfirmed();
+        }
+      } else if (word.kind === 'turn') {
         const turn = readTurn(word.body);
         if (turn) show(turn);
       } else if (word.kind === 'gift') {
@@ -86,6 +106,8 @@ export function bindTell(host: HandHost): {
         // The DM asks for this phone's diary (offline Stage 1750).
         const ask = readDiaryAsk(word.body);
         if (ask) hand.diary(ask);
+      } else if (word.kind === 'withdraw') {
+        if (validIds(word.body['ids'])) hurts.withdraw(word.body['ids']);
       } else if (word.kind === 'hurt') {
         const hurt = readHurt(word.body);
         if (hurt) hurts.heard(hurt);
@@ -94,7 +116,8 @@ export function bindTell(host: HandHost): {
         if (pauseSeen(host.campaign)) hand.seen();
       } else if (word.kind === 'evening') {
         // «Закончить вечер» in the DM's book (playtest 2026-12-09, finding 14).
-        if (word.body['over'] === true) hand.over();
+        if (word.body['over'] === true && was === 'none') hand.over();
+        if (word.body['over'] === false) hand.started();
       } else if (word.kind === 'twice') hand.twice();
     },
     finishHurt: hurts.finishEdit,

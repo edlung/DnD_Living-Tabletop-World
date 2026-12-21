@@ -1,9 +1,12 @@
+import { recipients, type Seat } from './recipients.ts';
+
 /**
  * The relay's rooms (ADR 0077): who listens in a room and how often a room or an address may post.
  * Nothing here is stored beyond the listeners that are connected and a minute of counts; a roll is
  * passed to the listeners and forgotten. Pure: the clock is given, so the limits are testable.
  */
 export interface Listener {
+  readonly seat?: Seat | null;
   send(event: string, data: string): void;
 }
 
@@ -36,7 +39,8 @@ const MINUTE = 60_000;
 
 export type Join = { readonly ok: true; readonly leave: () => void } | { readonly ok: false };
 export type Post =
-  { readonly ok: true; readonly heard: number } | { readonly ok: false; readonly reason: 'busy' };
+  | { readonly ok: true; readonly heard: number; readonly ambiguous?: true }
+  | { readonly ok: false; readonly reason: 'busy' };
 
 export class Hub {
   readonly #limits: Limits;
@@ -91,8 +95,11 @@ export class Hub {
     )
       return { ok: false, reason: 'busy' };
     const members = this.#rooms.get(room);
-    for (const listener of members ?? []) listener.send(event, data);
-    return { ok: true, heard: members?.size ?? 0 };
+    if (!members) return { ok: true, heard: 0 };
+    const delivery = recipients([...members], event, data);
+    if (delivery.ambiguous) return { ok: true, heard: 0, ambiguous: true };
+    for (const listener of delivery.listeners) listener.send(event, data);
+    return { ok: true, heard: delivery.listeners.length };
   }
 
   #count(key: string, limit: number): boolean {
@@ -135,6 +142,9 @@ export function readPost(text: string): string | null {
     campaign: v['campaign'],
     who: v['who'],
     ...(short(v['hero'], 80) ? { hero: v['hero'] } : {}),
+    ...(typeof v['askId'] === 'string' && /^[a-z0-9]{6,16}$/.test(v['askId'])
+      ? { askId: v['askId'] }
+      : {}),
     ...(v['combat'] === true ? { combat: true } : {}),
     title: v['title'],
     result,
@@ -174,6 +184,10 @@ export function readStatus(text: string): string | null {
   // Which device speaks (offline Stage 1590): a short random word the card made for itself, so
   // that the book can tell two phones that opened one hero. Passed when well-formed, else left out.
   const device = v['device'];
+  const ids = (a: unknown) =>
+    Array.isArray(a) &&
+    a.length <= 32 &&
+    a.every((x: unknown) => typeof x === 'string' && /^[a-z0-9]{6,16}$/.test(x));
   const receipts = v['receipts'];
   const validReceipts =
     Array.isArray(receipts) &&
@@ -188,8 +202,13 @@ export function readStatus(text: string): string | null {
     campaign: v['campaign'],
     hero: v['hero'],
     hp: v['hp'],
+    ...(small(v['temp'], 999) ? { temp: v['temp'] } : {}),
     max: v['max'],
     saves: { ok: s['ok'], fail: s['fail'] },
+    ...(ids(v['pending']) ? { pending: v['pending'] } : {}),
+    ...(ids(v['asks']) ? { asks: v['asks'] } : {}),
+    ...(ids(v['skipped']) ? { skipped: v['skipped'] } : {}),
+    ...(ids(v['autoFailed']) ? { autoFailed: v['autoFailed'] } : {}),
     ...(validReceipts
       ? { receipts: receipts.map(({ id, lost }: { id: string; lost: number }) => ({ id, lost })) }
       : {}),
@@ -227,7 +246,7 @@ export function readKept(text: string, mustCarry = false): string | null {
     typeof x === 'number' && Number.isInteger(x) && x >= min && x <= max;
   const state = v['state'] ?? null;
   if (
-    v['v'] !== 1 ||
+    (v['v'] !== 1 && !(mustCarry && v['v'] === 2)) ||
     !short(v['campaign'], 80) ||
     !short(v['hero'], 80) ||
     !whole(v['level'], 1, 20) ||
@@ -392,7 +411,14 @@ export function readTell(text: string): string | null {
   const v = value as Record<string, unknown>;
   const { campaign, kind, body } = v;
   const to = v['to'] ?? null;
-  if (v['v'] !== 1 || typeof campaign !== 'string' || campaign.length === 0) return null;
+  // A sender can insist on addressed delivery. Pre-routing relays reject v2 instead of broadcasting.
+  if (
+    (v['v'] !== 1 && !(v['v'] === 2 && to !== null)) ||
+    typeof campaign !== 'string' ||
+    campaign.length === 0
+  )
+    return null;
+  if (kind === 'gift' && v['to'] === undefined) return null;
   if (campaign.length > 80 || typeof kind !== 'string' || !/^[a-z][a-z-]{1,19}$/.test(kind))
     return null;
   if (to !== null && (typeof to !== 'string' || to.length === 0 || to.length > 80)) return null;

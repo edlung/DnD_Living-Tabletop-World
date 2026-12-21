@@ -63,3 +63,44 @@ for (const size of tablets) {
     expect(body?.height ?? 0).toBeGreaterThan(size.height * 0.6);
   });
 }
+
+test('the dice tray leaves the three HP controls clickable with and without a request', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto('/#player-lighthouse-tess');
+  const controls = page.locator('.vitals .hp button');
+  await expect(controls).toHaveCount(3);
+  for (const pending of [false, true]) {
+    if (pending) {
+      await page.evaluate(() => {
+        localStorage.setItem(
+          'ltw-table:askqueue:lighthouse:tess',
+          JSON.stringify([{ id: '123abc123', kind: 'skill', skill: 'investigation' }]),
+        );
+      });
+      await page.reload();
+      await expect(page.locator('.hand-notice')).toContainText('Анализ');
+    }
+    for (const height of [800, 801, 900]) {
+      await page.setViewportSize({ width: 1440, height });
+      await expect
+        .poll(() =>
+          controls.evaluateAll(
+            (buttons) =>
+              buttons.filter((b) => {
+                const r = b.getBoundingClientRect();
+                return [0.2, 0.5, 0.8].every((y) =>
+                  [0.2, 0.5, 0.8].every((x) =>
+                    b.contains(
+                      document.elementFromPoint(r.left + x * r.width, r.top + y * r.height),
+                    ),
+                  ),
+                );
+              }).length,
+          ),
+        )
+        .toBe(3);
+    }
+  }
+});

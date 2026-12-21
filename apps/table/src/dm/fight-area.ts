@@ -30,6 +30,7 @@ export function burst(
   state: FightState,
   amount: number,
   hit: Readonly<Record<string, Caught>>,
+  by?: string,
 ): { readonly state: FightState; readonly checks: readonly string[] } {
   const whole = Math.max(0, Math.floor(amount));
   let next = state;
@@ -37,7 +38,7 @@ export function burst(
   for (const f of state.fighters) {
     const caught = hit[f.id];
     if (!caught) continue;
-    const done = damage(next, f.id, caught === 'half' ? Math.floor(whole / 2) : whole);
+    const done = damage(next, f.id, caught === 'half' ? Math.floor(whole / 2) : whole, by);
     next = done.state;
     if (done.concentration !== null)
       checks.push(`${f.name}: концентрация, Телосложение Сл ${String(done.concentration)}`);
@@ -51,10 +52,12 @@ const MARK: Readonly<Record<Caught, string>> = { full: 'весь', half: '½' };
 
 export function areaSlip(state: FightState, mode: Area, canAsk: boolean): Html {
   const marked = Object.values(mode.hit);
-  const head = h`<header class="slip-head"><div><span class="eyebrow">Бой</span><h3>Урон по области</h3></div></header>`;
+  const head = h`<header class="slip-head"><div><span class="eyebrow">Бой</span><h3>Урон по области</h3>${mode.by ? h`<p>${state.fighters.find((f) => f.id === mode.by)?.name} · ${mode.value || '…'} урона</p>` : ''}</div></header>`;
   if (mode.step === 'who')
     return h`<button type="button" class="slip-back" data-act="fight-idle">${icon('left')}<span>Назад</span></button>
     ${head}
+    <div class="by-row" role="group" aria-label="Источник урона"><button type="button" class="by-chip" data-act="fight-area-by" aria-pressed="${String(!mode.by)}">Окружение</button>
+    ${state.fighters.filter((x) => x.kind === 'hero').map((f) => h`<button type="button" class="by-chip" data-act="fight-area-by" data-id="${f.id}" aria-pressed="${String(mode.by === f.id)}">${f.name}</button>`)}</div>
     <p class="muted small">Кого задело: первое нажатие — весь урон, второе — половина (спасся), третье снимает отметку. Можно отмечать и на карте.</p>
     <ul class="area-list">${state.fighters
       .filter((f) => !isOut(f))
@@ -87,12 +90,31 @@ export function areaPress(
   ui: Ui,
 ): FightState | 'ui' | null {
   if (act === 'fight-area') {
-    ui.mode = { kind: 'area', step: 'who', value: '', hit: {} };
+    const source = ui.mode;
+    const roll =
+      source.kind === 'target'
+        ? source
+        : source.kind === 'result' && !source.attempt.applied
+          ? source.attempt
+          : null;
+    ui.mode = {
+      kind: 'area',
+      step: 'who',
+      hit: {},
+      value: roll?.damage ? String(roll.damage) : '',
+      ...(roll?.damage ? { by: roll.attacker } : {}),
+    };
     ui.notice = null;
     return 'ui';
   }
   const mode = ui.mode;
   if (mode.kind !== 'area') return null;
+  if (act === 'fight-area-by') {
+    const by = target.dataset['id'];
+    const { step, value, hit } = mode;
+    ui.mode = { kind: 'area', step, value, hit, ...(by ? { by } : {}) };
+    return 'ui';
+  }
   if (act === 'fight-area-pick') {
     ui.mode = toggled(mode, target.dataset['id'] ?? '');
     return 'ui';
@@ -109,7 +131,7 @@ export function areaPress(
     return 'ui';
   }
   if (act !== 'fight-area-apply' || !mode.value || !Object.keys(mode.hit).length) return null;
-  const done = burst(state, Number(mode.value), mode.hit);
+  const done = burst(state, Number(mode.value), mode.hit, mode.by);
   ui.mode = { kind: 'idle' };
   ui.notice = done.checks.length ? done.checks.join('; ') : null;
   return done.state;

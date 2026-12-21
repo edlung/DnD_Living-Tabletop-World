@@ -64,3 +64,13 @@ describe('damage to several figures at once', () => {
     expect(burst(state, 1, { keeper: 'half' }).state).toBe(state);
   });
 });
+
+it('credits both targets to a caster only when specified', () => {
+  const targets = { keeper: 'full', helper: 'half' } as const;
+  expect(
+    burst(state, 9, targets, 'finn')
+      .state.log?.filter((l) => l.by === 'finn')
+      .map((l) => l.amount),
+  ).toEqual([9, 4]);
+  expect(burst(state, 9, targets).state.log?.some((l) => l.by)).toBe(false);
+});

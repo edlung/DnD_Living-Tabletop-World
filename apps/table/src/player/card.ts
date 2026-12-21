@@ -15,8 +15,9 @@ import {
 } from '../sheet.ts';
 import { ABILITIES, ABILITY, CLASSES, SKILLS, WEAPONS, signed } from '../words.ts';
 import { closeThrow, openThrow } from './throw.ts';
-import { atLevel, MAX_LEVEL } from '../levels.ts';
-import { hurtReceipts } from './card-hurt.ts';
+import { atLevel, cardLevel, MAX_LEVEL } from '../levels.ts';
+import { pendingDamage, hurtReceipts } from './card-hurt.ts';
+import { noDice, requestStatus } from './card-hand.ts';
 import { bindCardLink } from './card-link.ts';
 import { listenCards } from '../remote/relay.ts';
 import { GROWTH_WORD } from '../remote/growth.ts';
@@ -132,7 +133,7 @@ function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number):
         return h`<div class="ability">
         <button type="button" class="ability-check" data-p="roll" data-formula="1к20${signed(m).replace('−', '-')}" data-label="Проверка: ${ABILITY[a].name}" data-d20="1" data-check="1">
           ${art ? h`<img class="ability-icon" src="${art}" alt="" />` : ''}<span class="ability-name">${ABILITY[a].name}</span><b>${signed(m)}</b><small>${s.abilities[a]}</small></button>
-        <button type="button" class="ability-save ${s.savingThrows.includes(a) ? 'is-proficient' : ''}" data-p="roll" data-formula="1к20${signed(save).replace('−', '-')}" data-label="Спасбросок: ${ABILITY[a].name}" data-d20="1" data-save="${a}">спас ${signed(save)}</button>
+        <button type="button" aria-label="Спасбросок: ${ABILITY[a].name} ${signed(save)}" class="ability-save ${s.savingThrows.includes(a) ? 'is-proficient' : ''}" data-p="roll" data-formula="1к20${signed(save).replace('−', '-')}" data-label="Спасбросок: ${ABILITY[a].name}" data-d20="1" data-save="${a}">спас ${signed(save)}</button>
       </div>`;
       },
     )}</div>
@@ -179,9 +180,14 @@ export function mountPlayer(
 ): () => void {
   // The hero's level: the code's or the table's, or what the player set on this phone, never below
   // the campaign's own (offline Stage 1310).
-  const lowest = Math.max(level(written.sheet), Math.min(MAX_LEVEL, from));
+  const printed = level(written.sheet);
   const levelKey = `herolevel:${campaign.id}:${written.key}`;
-  const at = Math.min(MAX_LEVEL, Math.max(lowest, store.get<number>(levelKey, lowest)));
+  const { lowest, at } = cardLevel(
+    printed,
+    from,
+    store.get<number | null>(levelKey, null),
+    !!joinedRoom(campaign.id) && levelLed(campaign.id),
+  );
   // The name the table gave the hero, from its QR code or the DM's book (offline Stage 1490).
   const hero: Hero = {
     ...written,
@@ -199,6 +205,7 @@ export function mountPlayer(
       ? { ...found, max }
       : { ...found, hp: Math.max(0, Math.min(max, found.hp + max - found.max)), max };
   store.set(key, kept);
+  store.set(`lastlevel:${campaign.id}:${hero.key}`, at);
   let mode: 'advantage' | 'disadvantage' | null = null;
   host.innerHTML = h`<div class="player">${cardMarkup(campaign, hero, kept, lowest)}</div>`.text;
   const root = must<HTMLElement>(host, '.player');
@@ -230,9 +237,12 @@ export function mountPlayer(
       campaign: campaign.id,
       hero: hero.key,
       hp: kept.hp,
+      temp: kept.temp ?? 0,
       max,
       saves: kept.saves ?? NO_SAVES,
       device: thisDevice(),
+      ...requestStatus(campaign.id, hero.key),
+      pending: pendingDamage(campaign.id, hero.key),
       receipts: hurtReceipts(campaign.id, hero.key),
       sentAt: Date.now(),
     }),
@@ -242,7 +252,7 @@ export function mountPlayer(
     },
   );
   const showLast = lastRoll(root);
-  const throwRoll = (spec: RollSpec, combat = false) => {
+  const throwRoll = (spec: RollSpec, combat = false, askId?: string) => {
     const { title, kind } = caption(spec.label);
     const who = kind ? `${hero.name} · ${kind}` : hero.name;
     const result = roll(spec);
@@ -256,7 +266,13 @@ export function mountPlayer(
     ).then(() => {
       showLast(kind ? `${title}: ${kind}` : title, result);
     });
-    link.tellTable({ v: 1, ...publicRoll, hero: hero.key, ...(combat ? { combat: true } : {}) });
+    link.tellTable({
+      v: 1,
+      ...publicRoll,
+      hero: hero.key,
+      ...(askId ? { askId } : {}),
+      ...(combat ? { combat: true } : {}),
+    });
     return result;
   };
   const comfort = bindComfort({
@@ -287,6 +303,7 @@ export function mountPlayer(
     refresh: () => {
       comfort.refresh();
     },
+    closeEdit: comfort.cancelHp,
     hurtConfirmed: link.tellSoon,
     hurt: (amount) => {
       save(takeDamage(kept, max, amount));
@@ -316,7 +333,7 @@ export function mountPlayer(
               campaign: campaign.id,
               hero: hero.key,
               bookName: written.name,
-              lowest,
+              lowest: printed,
               level: at,
               levelKey,
               stateKey: key,
@@ -352,13 +369,18 @@ export function mountPlayer(
       const result = cardRoll(target.dataset, hero.sheet, kept, mode);
       const notice = must<HTMLElement>(root, '.save-result');
       if (typeof result === 'string') {
+        const id = target.dataset['askId'];
+        if (id && target.dataset['save'] && sendsToTv(campaign.id)) {
+          noDice(campaign.id, hero.key, id, 'autoFailed');
+          link.tellSoon();
+        }
         notice.hidden = false;
         notice.textContent = result;
         notice.scrollIntoView({ block: 'nearest' });
         return;
       }
       notice.hidden = true;
-      throwRoll(result, target.hasAttribute('data-combat'));
+      throwRoll(result, target.hasAttribute('data-combat'), target.dataset['askId']);
       mode = null;
       paintMode();
     } else if (what === 'mode') {
@@ -399,6 +421,7 @@ export function mountPlayer(
         `.slot[data-level="${String(level)}"]`,
       )) {
         slot.classList.toggle('is-spent', Number(slot.dataset['i']) < (slots[level] ?? 0));
+        slot.setAttribute('aria-pressed', String(slot.classList.contains('is-spent')));
       }
     } else if (what === 'level') {
       store.set(levelKey, at + Number(target.dataset['delta'] ?? 0));

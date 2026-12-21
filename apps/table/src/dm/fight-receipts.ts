@@ -1,4 +1,5 @@
 import type { FightState } from '../link.ts';
+import { write } from './fight-state.ts';
 import { newId } from '../remote/hand.ts';
 import type { HurtReceipt } from '../remote/status.ts';
 
@@ -33,12 +34,41 @@ export function settleReceipts(
     lost += receipt.lost;
     return { ...line, accepted: receipt.lost };
   });
-  if (log.every((line, i) => line === before[i])) return state;
+  const late = (state.withdrawn ?? []).flatMap((row) => {
+    if (row.hero !== hero || before.some((l) => l.hurtId === row.id)) return [];
+    const receipt = receipts.find((r) => r.id === row.id);
+    return receipt ? [receipt] : [];
+  });
+  if (!late.length && log.every((line, i) => line === before[i])) return state;
+  lost += late.reduce((total, r) => total + r.lost, 0);
   const fighters =
     closed && lost > 0
       ? state.fighters.map((x) =>
           x === f && x.hp !== null ? { ...x, hp: Math.max(0, x.hp - lost) } : x,
         )
       : state.fighters;
-  return { ...state, fighters, log };
+  if (!late.length) return { ...state, fighters, log };
+  const withdrawn = state.withdrawn?.filter((row) => !late.some((r) => r.id === row.id)) ?? [];
+  return write(
+    { ...state, fighters, log, withdrawn },
+    ...late
+      .filter((r) => r.lost > 0)
+      .map((r) => ({
+        to: f.id,
+        hurtId: r.id,
+        accepted: r.lost,
+        text: `${f.name}: на листе уже снято ${String(r.lost)} до получения отмены. Согласуйте возврат с игроком.`,
+      })),
+  );
+}
+
+/** Only phone offers made by this step can be withdrawn. Confirmed HP stay with the player. */
+export function rolledBackOffers(before: FightState, now: FightState) {
+  const kept = new Set(before.log?.map((l) => l.hurtId));
+  return (now.log ?? []).flatMap((l) => {
+    if (!l.declared || !l.hurtId || !l.to || kept.has(l.hurtId)) return [];
+    const f = now.fighters.find((x) => x.id === l.to && x.kind === 'hero');
+    if (!f) return [];
+    return [{ id: l.hurtId, hero: f.source ?? f.id, name: f.name, lost: l.accepted }];
+  });
 }

@@ -21,6 +21,13 @@ Since offline Stage 1550 (ADR 0095) the book's small words to the cards share on
 …/tell`: `readTell` checks the envelope (`v`, `campaign`, `kind`, `to`, `body`) and passes the body
 as it is under the ordinary limit. A new word of the book's is a new `kind`, not a new route.
 
+`src/recipients.ts` routes `GET …/cards?campaign=…&hero=…` in a trusted room. A bare
+legacy stream gets public words only. An addressed `tell` or `restore` from a new book uses
+`v: 2` on POST so an earlier relay rejects it. Keep normalized SSE messages at v1. Never
+retry an addressed send as a broadcast. A personal gift needs one matching sheet. The
+`heard` count measures matched streams, not readers. No accounts or identity checks.
+Update the relay and clients together, then reopen older sheets.
+
 The client side is `apps/table/src/remote/`. The DM's book checks every roll again and counts its
 total itself: the relay is not trusted.
 

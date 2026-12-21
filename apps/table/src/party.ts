@@ -96,7 +96,7 @@ export function pressParty(campaign: Campaign, data: DOMStringMap): void {
 
 /** The level the campaign's heroes are written at (offline Stage 1310). */
 export const baseLevel = (campaign: Campaign): number =>
-  campaign.heroes[0] ? level(campaign.heroes[0].sheet) : 1;
+  campaign.heroes[0] ? (campaign.heroes[0].baseLevel ?? level(campaign.heroes[0].sheet)) : 1;
 
 /** The level this table has reached: the DM's choice, never below the campaign's own. */
 export function chosenLevel(campaign: Campaign): number {

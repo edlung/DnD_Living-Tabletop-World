@@ -10,6 +10,7 @@ import {
   distanceFt,
   freeCellNear,
   hurtAtZero,
+  moveCost,
   outcome,
   reachable,
   speedNow,
@@ -154,4 +155,13 @@ describe('the fight’s arithmetic (SRD 5.2.1)', () => {
     expect(deathSave({ ok: 2, fail: 2 }, 20)).toEqual({ saves: none, state: 'up' });
     expect(hurtAtZero({ ok: 1, fail: 0 }, true)).toEqual({ ok: 1, fail: 2 });
   });
+});
+
+it('charges difficult ground on the cheapest legal path including a detour', () => {
+  const from = { x: 0, y: 0 },
+    to = { x: 2, y: 0 };
+  const ground = { width: 3, height: 1, difficult: [{ x: 1, y: 0 }], blocked: [], taken: [] };
+  expect(moveCost(from, to, ground)).toBe(15);
+  expect(moveCost(from, to, { ...ground, height: 2 })).toBe(10);
+  expect(moveCost(from, to, { ...ground, height: 2, blocked: [{ x: 1, y: 1 }] })).toBe(15);
 });

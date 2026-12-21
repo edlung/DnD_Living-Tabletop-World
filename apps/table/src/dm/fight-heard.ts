@@ -1,7 +1,7 @@
 import type { Campaign } from '../data.ts';
 import { rollOnTable, type PublicRoll } from '../link.ts';
-import { isDown, type HeroStatus } from './fight-state.ts';
-import { encounterOf, lastHeard, local, takeStatus } from './fight-store.ts';
+import { differsFromPhone, attackBlocked, type HeroStatus } from './fight-state.ts';
+import { activeFight, encounterOf, lastHeard, local, takeStatus } from './fight-store.ts';
 import { heroAttacks, heroOf } from './fight-attacks.ts';
 import { ui } from './fight-ui.ts';
 import { keptD20 } from '../player/subclass.ts';
@@ -16,13 +16,11 @@ function cannotAttack(campaign: Campaign, heard: PublicRoll): boolean {
   if (!heard.combat && kind !== 'атака' && kind !== 'урон') return false;
   const hero = campaign.heroes.find((h) => (heard.hero ? h.key === heard.hero : h.name === name));
   if (!hero) return false;
-  const encounter = encounterOf(campaign, ui.encounter);
-  const fight = encounter && local(campaign, encounter);
-  const figure =
-    fight?.started && !fight.ended
-      ? fight.state.fighters.find((f) => f.kind === 'hero' && (f.source ?? f.id) === hero.key)
-      : undefined;
-  return figure && figure.hp !== null ? isDown(figure) : lastHeard(campaign.id, hero.key)?.hp === 0;
+  const figure = activeFight(campaign, ui.encounter)?.fighters.find(
+    (f) => f.kind === 'hero' && (f.source ?? f.id) === hero.key,
+  );
+  if (figure && attackBlocked(figure)) return true;
+  return (!figure || figure.hp === null) && lastHeard(campaign.id, hero.key)?.hp === 0;
 }
 
 /** Both the public throw and the DM's target choice use the same health check. */
@@ -32,7 +30,7 @@ export function acceptRoll(
   notice: (words: string) => void,
 ): boolean {
   if (cannotAttack(campaign, heard)) {
-    notice('Герой без сознания. Атака не принята.');
+    notice('Герой без сознания или недееспособен. Атака не принята.');
     return false;
   }
   rollOnTable(heard);
@@ -50,7 +48,7 @@ export function fightHeard(campaign: Campaign, heardRoll: PublicRoll): boolean {
   const hero = found.state.fighters.find(
     (f) => f.kind === 'hero' && (key ? (f.source ?? f.id) === key : f.name === name),
   );
-  if (!hero || isDown(hero)) return false;
+  if (!hero || attackBlocked(hero)) return false;
   const { total, natural } = heardRoll.result;
   if (kind === 'атака') {
     const sheet = heroOf(campaign, hero);
@@ -64,7 +62,24 @@ export function fightHeard(campaign: Campaign, heardRoll: PublicRoll): boolean {
     };
     return true;
   }
-  if (kind === 'урон') {
+  if (heardRoll.combat && heardRoll.title === 'Скрытая атака') {
+    const mode = ui.mode,
+      extra = Math.max(0, total);
+    if (
+      mode.kind === 'result' &&
+      mode.attempt.attacker === hero.id &&
+      !mode.attempt.applied &&
+      mode.attempt.damage !== null
+    ) {
+      ui.mode = { ...mode, attempt: { ...mode.attempt, extra } };
+      return true;
+    }
+    if (mode.kind === 'target' && mode.attacker === hero.id && mode.damage !== undefined) {
+      ui.mode = { ...mode, extra };
+      return true;
+    }
+  }
+  if (kind === 'урон' || (heardRoll.combat && kind?.startsWith('ячейкой '))) {
     const mode = ui.mode;
     if (
       mode.kind === 'result' &&
@@ -82,8 +97,20 @@ export function fightHeard(campaign: Campaign, heardRoll: PublicRoll): boolean {
 }
 
 /** A hero's status from a phone; true when the open fight changed. */
-export function fightStatus(campaign: Campaign, status: HeroStatus): boolean {
-  const changed = takeStatus(campaign, status);
+export function fightStatus(
+  campaign: Campaign,
+  status: HeroStatus,
+  notice?: (text: string) => void,
+): boolean {
+  const changed = takeStatus(campaign, status, notice);
+  const enc = encounterOf(campaign, ui.encounter);
+  const current = enc && local(campaign, enc);
+  const figure = current?.state.fighters.find((f) => (f.source ?? f.id) === status.hero);
+  if (figure && differsFromPhone(figure, status)) {
+    if (ui.mode.kind === 'idle')
+      ui.notice = `${figure.name}: хиты расходятся. Откройте карточку героя.`;
+    return true;
+  }
   if (changed && status.hp === 0) {
     const mode = ui.mode;
     const actor =

@@ -15,7 +15,7 @@ const withPhone = async (page: Page, browser: Browser) => {
   const phone = await context.newPage();
   await phone.goto(`/${link.slice(link.indexOf('#'))}`);
   await waitForLinkedPhone(phone);
-  return { phone, context };
+  return { phone, context, link };
 };
 
 test('the DM hands a player a found thing, coins, a note and a handout', async ({
@@ -33,12 +33,15 @@ test('the DM hands a player a found thing, coins, a note and a handout', async (
   await slip.getByLabel('Что это (необязательно)').fill('Тёплый на ощупь');
   await slip.getByLabel('Монеты', { exact: true }).fill('15');
   await slip.getByRole('button', { name: 'см' }).click();
-  await slip.getByLabel('Записка только этому игроку').fill('Смотритель подмигнул только тебе.');
+  await slip.getByLabel('Записка герою').fill('Смотритель подмигнул только тебе.');
   await slip.getByLabel('Раздатка из книги').selectOption({ index: 1 });
   await slip.getByRole('button', { name: 'Передать' }).click();
-  await expect(slip.locator('.hand-said')).toContainText('Телефонов на связи: 1', {
-    timeout: 10_000,
-  });
+  await expect(slip.locator('.hand-said')).toContainText(
+    'Отправлено на один лист. Прочтение не подтверждено.',
+    {
+      timeout: 10_000,
+    },
+  );
 
   // The phone says what came; the thing and the coins are already in their places.
   const notice = phone.locator('.hand-notice');
@@ -93,4 +96,111 @@ test('the DM asks a phone for a roll, and the card’s own button throws it', as
   await expect(phone.locator('.throw')).toBeVisible();
   await expect(phone.locator('.throw')).toContainText('Анализ');
   await context.close();
+});
+
+test('a player who deliberately skips a request is no longer shown as pending', async ({
+  page,
+  browser,
+}) => {
+  const { phone, context } = await withPhone(page, browser);
+  try {
+    const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
+    await page.locator('.bookmarks [data-act="contents"]').click();
+    await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
+    await page.locator('.dm .scene-list button').nth(1).click();
+    await page.locator('.dm .check-card [data-act="ask-roll"]').click();
+    const slip = page.locator('.ask-slip');
+    await slip.getByRole('button', { name: 'Интеллект (Анализ)' }).click();
+    await slip.getByRole('button', { name }).click();
+    await slip.getByRole('button', { name: 'Попросить', exact: true }).click();
+    await phone.locator('.hand-notice [data-notice="later"]').click();
+    const line = page.locator('.tray-log .request-list p').first();
+    await expect(line).toContainText('Пропустили — ' + name, { timeout: 10000 });
+    await expect(line).not.toContainText('Ждём ответа');
+    await expect(phone.locator('.throw')).toHaveCount(0);
+  } finally {
+    await context.close();
+  }
+});
+
+test('a duplicate hero blocks a personal letter and leaves the draft for the DM', async ({
+  page,
+  browser,
+}) => {
+  const { phone, context, link } = await withPhone(page, browser);
+  const extra = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  try {
+    const copy = await extra.newPage();
+    await copy.goto(`/${link.slice(link.indexOf('#'))}`);
+    await waitForLinkedPhone(copy);
+    await expect(phone.locator('.hand-notice')).toContainText('ещё один телефон', {
+      timeout: 10000,
+    });
+    await page.locator('.hero-page .hand-open').first().click();
+    const slip = page.getByRole('dialog', { name: 'Передать игроку' });
+    const note = slip.getByLabel('Записка герою');
+    await note.fill('Примета на двери');
+    const send = slip.getByRole('button', { name: 'Передать' });
+    await send.click();
+    await expect(slip.locator('.hand-said')).toContainText('несколько копий');
+    await expect(note).toHaveValue('Примета на двери');
+    await expect(send).toBeEnabled();
+    for (const card of [phone, copy]) await expect(card.locator('.from-dm li')).toHaveCount(0);
+    await copy.close();
+    await expect(async () => {
+      if (await send.isVisible()) await send.click();
+      await expect(slip.locator('.hand-said')).toContainText('Отправлено на один лист', {
+        timeout: 1000,
+      });
+    }).toPass({ timeout: 10000 });
+    await expect(phone.locator('.from-dm li')).toHaveCount(1);
+    await expect(note).toHaveValue('');
+  } finally {
+    await extra.close();
+    await context.close();
+  }
+});
+
+// WebKit sends the page's requests through the service worker, where page.route cannot see them.
+test.describe(() => {
+  test.use({ serviceWorkers: 'block' });
+  test('a lost reply and a retry do not credit a gift twice', async ({ page, browser }) => {
+    const { phone, context } = await withPhone(page, browser);
+    try {
+      await page.locator('.hero-page .hand-open').first().click();
+      const slip = page.getByRole('dialog', { name: 'Передать игроку' });
+      const coins = slip.getByLabel('Монеты', { exact: true });
+      const send = slip.getByRole('button', { name: 'Передать' });
+      await coins.fill('5');
+      const ids: string[] = [];
+      await page.route('**/rooms/*/tell', async (route) => {
+        const message = route.request().postDataJSON() as { kind: string; body: { id: string } };
+        if (message.kind === 'gift') {
+          ids.push(message.body.id);
+          if (ids.length === 1) {
+            await route.fetch();
+            await route.abort();
+            return;
+          }
+        }
+        await route.continue();
+      });
+      await send.click();
+      await expect(slip.locator('.hand-said')).toContainText('Нет подтверждения');
+      await expect(coins).toHaveValue('5');
+      await expect(phone.locator('.coin-gp b')).toHaveText('5');
+      await send.click();
+      await expect(slip.locator('.hand-said')).toContainText('Отправлено на один лист');
+      await expect(coins).toHaveValue('');
+      expect(ids).toHaveLength(2);
+      expect(ids[1]).toBe(ids[0]);
+      await coins.fill('5');
+      await send.click();
+      await expect(phone.locator('.coin-gp b')).toHaveText('10');
+      expect(ids).toHaveLength(3);
+      expect(ids[2]).not.toBe(ids[0]);
+    } finally {
+      await context.close();
+    }
+  });
 });

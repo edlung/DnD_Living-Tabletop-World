@@ -1,7 +1,7 @@
 import type { Campaign } from '../data.ts';
 import { gridOf, moveFighter } from './fight-state.ts';
 import { encounterOf, local, remember, save } from './fight-store.ts';
-import { farMove } from './fight-moved.ts';
+import { segment, farMove } from './fight-moved.ts';
 import { focus, ui } from './fight-ui.ts';
 import { pick } from './fight.ts';
 
@@ -55,8 +55,10 @@ export function bindBoardDrag(
       if (now.started) remember(campaign, now);
       // The acting figure dropped past its speed: the slip says so (finding 19).
       const figure = now.state.fighters.find((f) => f.id === id);
+      let cost: number | undefined;
       if (now.started && !now.ended && figure && now.state.fighters[now.state.turn]?.id === id) {
-        const far = farMove(campaign, encounter, figure, { x: p.cx, y: p.cy });
+        cost = segment(now.state, encounter, figure, { x: p.cx, y: p.cy }, [w, hgt]);
+        const far = farMove(campaign, encounter, figure, { x: p.cx, y: p.cy }, cost);
         // A target being chosen stays in hand: the word stands over its list. Any other slip the
         // DM has open is not taken away.
         if (ui.mode.kind === 'target' && ui.encounter === encounter.key) ui.notice = far;
@@ -66,7 +68,11 @@ export function bindBoardDrag(
           ui.notice = far;
         }
       }
-      save(campaign, { ...now, state: moveFighter(now.state, [w, hgt], id, p.cx, p.cy) }, false);
+      save(
+        campaign,
+        { ...now, state: moveFighter(now.state, [w, hgt], id, p.cx, p.cy, cost) },
+        false,
+      );
       redraw();
     };
     token.addEventListener('pointermove', move);

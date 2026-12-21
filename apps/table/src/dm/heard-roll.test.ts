@@ -49,3 +49,16 @@ it('does not judge another roll, or a way the book gave no difficulty', () => {
   expect(heardWords(roll('Бран', 'Скрытность', 20), check)).toBe('Бран · Скрытность: 20');
   expect(heardWords(roll('Бран', 'Атлетика', 20), check)).toBe('Бран · Атлетика: 20');
 });
+
+it('never guesses which of two difficulties to apply to the same skill', () => {
+  const ambiguous = {
+    line: '',
+    options: [
+      { check: { kind: 'skill', skill: 'insight' }, dc: 14 },
+      { check: { kind: 'skill', skill: 'insight' }, dc: 12 },
+    ],
+  };
+  expect(heardWords(roll('Бран', 'Проницательность', 12), ambiguous)).toBe(
+    'Бран · Проницательность: 12',
+  );
+});

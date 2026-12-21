@@ -1,5 +1,6 @@
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
 
+import { readSeat, type Seat } from './recipients.ts';
 import {
   cardsOf,
   Hub,
@@ -109,7 +110,12 @@ export function createRelay(options: RelayOptions): Server {
   const hub = options.hub ?? new Hub();
   const pingMs = options.pingMs ?? 20_000;
 
-  const listen = (req: IncomingMessage, res: ServerResponse, room: string) => {
+  const listen = (
+    req: IncomingMessage,
+    res: ServerResponse,
+    room: string,
+    seat: Seat | null = null,
+  ) => {
     res.writeHead(200, {
       'content-type': 'text/event-stream; charset=utf-8',
       'cache-control': 'no-store',
@@ -117,6 +123,7 @@ export function createRelay(options: RelayOptions): Server {
       'x-content-type-options': 'nosniff',
     });
     const joined = hub.join(room, {
+      seat,
       send: (event, data) => {
         res.write(`event: ${event}\ndata: ${data}\n\n`);
       },
@@ -186,7 +193,7 @@ export function createRelay(options: RelayOptions): Server {
       answer(res, 429, { error: 'busy' });
       return;
     }
-    answer(res, 200, { heard: sent.heard });
+    answer(res, 200, { heard: sent.heard, ...(sent.ambiguous ? { ambiguous: true } : {}) });
   };
 
   /** A table kept by a code: its ciphertext put and taken back. */
@@ -259,7 +266,12 @@ export function createRelay(options: RelayOptions): Server {
     } else if (match[2] === 'pause' && req.method === 'POST') {
       void post(req, res, room, 'pause');
     } else if (match[2] === 'cards' && req.method === 'GET') {
-      listen(req, res, cardsOf(room));
+      const seat = readSeat(url.searchParams);
+      if (seat === undefined) {
+        answer(res, 400, { error: 'seat' });
+        return;
+      }
+      listen(req, res, cardsOf(room), seat);
     } else if (match[2] === 'tv' && req.method === 'GET') {
       listen(req, res, tvOf(room));
     } else if (match[2] === 'screen' && req.method === 'POST') {

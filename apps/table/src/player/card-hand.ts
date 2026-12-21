@@ -1,6 +1,6 @@
 import { h, icon, store } from '../html.ts';
 import { sendDiary, type DiaryAsk } from '../remote/diary-share.ts';
-import { askLabel, giftWords, type Ask, type Gift, type Rest } from '../remote/hand.ts';
+import { readAsk, askLabel, giftWords, type Ask, type Gift, type Rest } from '../remote/hand.ts';
 import type { Kept } from './hero-state.ts';
 import { COINS, gainCoins, writeFound } from './purse.ts';
 
@@ -22,6 +22,7 @@ export interface HandHost {
   readonly refresh: () => void;
   /** Takes damage the DM's fight dealt: the card's own arithmetic, told to the table's book. */
   readonly hurt: (amount: number) => void;
+  readonly closeEdit: () => void;
   readonly hurtConfirmed: () => void;
 }
 
@@ -36,6 +37,33 @@ const MAX_LETTERS = 20;
 const MAX_SEEN = 60;
 const coinShort = (coin: string): string => COINS.find((c) => c.id === coin)?.short ?? coin;
 
+// Resolve a request without inventing dice or sending the reason for a failed save.
+type Outcome = { readonly id: string; readonly result: 'skipped' | 'autoFailed' };
+const outcomes = (campaign: string, hero: string) => `askout:${campaign}:${hero}`;
+export function noDice(
+  campaign: string,
+  hero: string,
+  id: string,
+  result: Outcome['result'],
+): void {
+  const key = outcomes(campaign, hero);
+  const previous = store.get<Outcome[]>(key, []);
+  if (!previous.some((row) => row.id === id))
+    store.set(key, [...previous, { id, result }].slice(-32));
+}
+export function requestStatus(campaign: string, hero: string) {
+  const done = store.get<Outcome[]>(outcomes(campaign, hero), []);
+  const ids = (kind: Outcome['result']) =>
+    done.filter((row) => row.result === kind).map((row) => row.id);
+  const skipped = ids('skipped');
+  const autoFailed = ids('autoFailed');
+  return {
+    asks: store.get<string[]>(`asked:${campaign}:${hero}`, []),
+    ...(skipped.length ? { skipped } : {}),
+    ...(autoFailed.length ? { autoFailed } : {}),
+  };
+}
+
 export function bindHand(host: HandHost): {
   readonly gift: (gift: Gift) => void;
   readonly ask: (ask: Ask) => void;
@@ -47,6 +75,7 @@ export function bindHand(host: HandHost): {
   readonly seen: () => void;
   /** The DM ended the evening (playtest finding 14). */
   readonly over: () => void;
+  readonly started: () => void;
   readonly stop: () => void;
 } {
   const { root, campaign, hero } = host;
@@ -73,12 +102,33 @@ export function bindHand(host: HandHost): {
           )}</ul></section>`.text
       : '';
   };
+  let ending = false;
   const say = (text: string, buttons: readonly (readonly [string, string])[]) => {
+    ending = false;
     notice.hidden = false;
     notice.innerHTML =
       h`<p>${text}</p><div class="hand-notice-row">${buttons.map(([act, label], i) => h`<button type="button" class="${i === 0 ? 'is-main' : ''}" data-notice="${act}">${label}</button>`)}</div>`.text;
   };
+  const queueKey = `askqueue:${campaign}:${hero}`;
+  const historyKey = `asked:${campaign}:${hero}`;
+  let queue = store
+    .get<Ask[]>(queueKey, [])
+    .map((x) => readAsk({ ...x }))
+    .filter((x): x is Ask => x !== null);
   let asked: Ask | null = null;
+  const showNext = () => {
+    if (!notice.hidden) return;
+    asked = queue[0] ?? null;
+    if (!asked) return;
+    say(
+      `Мастер просит бросок: ${askLabel(asked).replace(/^Проверка: /, '')}.${queue.length > 1 ? ` В очереди ещё ${queue.length - 1}.` : ''}`,
+      [
+        ['roll', 'Бросить'],
+        ['later', 'Пропустить'],
+      ],
+    );
+  };
+  showNext();
   let called: Rest['rest'] | null = null;
   let twiceAt = 0;
   let wanted: DiaryAsk | null = null;
@@ -99,12 +149,32 @@ export function bindHand(host: HandHost): {
     const act = pressed.dataset['notice'];
     notice.hidden = true;
     if (act === 'read') slot?.scrollIntoView({ block: 'start' });
+    if (
+      asked &&
+      (act === 'roll' || act === 'later') &&
+      pressed.parentElement?.querySelector('[data-notice="roll"]')
+    ) {
+      if (act === 'later') {
+        noDice(campaign, hero, asked.id, 'skipped');
+        host.hurtConfirmed();
+      }
+      queue = queue.slice(1);
+      store.set(queueKey, queue);
+    }
+    ending = false;
     if (act === 'roll' && asked) {
       const label = askLabel(asked);
       const button = [...root.querySelectorAll<HTMLElement>('[data-p="roll"][data-label]')].find(
         (b) => b.dataset['label'] === label,
       );
-      button?.click();
+      if (button) {
+        button.dataset['askId'] = asked.id;
+        try {
+          button.click();
+        } finally {
+          delete button.dataset['askId'];
+        }
+      }
     }
     if (act === 'diary-send' && wanted) {
       void sendDiary(wanted, host.hero).then((ok) => {
@@ -114,10 +184,20 @@ export function bindHand(host: HandHost): {
       });
     }
     if (act !== 'diary-send') wanted = null;
-    if (act === 'rest' && called)
-      root.querySelector<HTMLElement>(`[data-p="sheet"][data-sheet="${called}"]`)?.click();
+    if (act === 'rest' && called) {
+      const button = root.querySelector<HTMLElement>(`[data-p="sheet"][data-sheet="${called}"]`);
+      if (button) {
+        button.dataset['dmRest'] = 'true';
+        try {
+          button.click();
+        } finally {
+          delete button.dataset['dmRest'];
+        }
+      }
+    }
     asked = null;
     called = null;
+    showNext();
   };
   root.addEventListener('click', onClick);
   paintLetters();
@@ -154,11 +234,19 @@ export function bindHand(host: HandHost): {
       );
     },
     ask: (ask) => {
-      asked = ask;
-      say(`Мастер просит бросок: ${askLabel(ask).replace(/^Проверка: /, '')}.`, [
-        ['roll', 'Бросить'],
-        ['later', 'Не сейчас'],
-      ]);
+      const ids = store.get<string[]>(historyKey, []);
+      if (ids.includes(ask.id) || queue.some((q) => q.id === ask.id)) return;
+      if (queue.length >= 32) return;
+      queue.push(ask);
+      store.set(queueKey, queue);
+      store.set(historyKey, [...ids, ask.id].slice(-32));
+      host.hurtConfirmed();
+      if (ending) {
+        notice.hidden = true;
+        ending = false;
+      }
+      if (asked && notice.querySelector('[data-notice="roll"]')) notice.hidden = true;
+      showNext();
     },
     rest: (rest) => {
       // The DM calls it; the player rests on the card's own sheet (the dice, the features).
@@ -195,11 +283,21 @@ export function bindHand(host: HandHost): {
       if (waiting) waiting.textContent = words;
       say(words, [['ok', 'Понятно']]);
     },
+    started: () => {
+      if (ending) {
+        notice.hidden = true;
+        ending = false;
+        showNext();
+      }
+    },
     over: () => {
+      // A roll the DM asked for stays on screen; anything else gives way to the evening's end.
+      if (!notice.hidden && notice.querySelector('[data-notice="roll"]')) return;
       say(
         'Вечер окончен — спасибо за игру! Герой, его вещи и записи сохранены на этом телефоне: в следующий раз откройте ту же карточку.',
         [['ok', 'Понятно']],
       );
+      ending = true;
     },
     stop: () => {
       root.removeEventListener('click', onClick);

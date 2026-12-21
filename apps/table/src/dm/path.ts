@@ -121,3 +121,11 @@ export const pathNow = (campaign: Campaign, ribbonChapter: number | null): PathR
   const lines = journalOf(campaign);
   return pathOf(campaign, ribbonChapter ?? lastOpened(lines), marksOf(campaign), lines);
 };
+
+export function routeChoices(campaign: Campaign, n: number) {
+  const chapters = campaign.chapters;
+  const i = chapters.findIndex((x) => x.number === n);
+  if (i < 0) return [];
+  const key = chapters[i]?.freeOrder ?? chapters[i + 1]?.freeOrder;
+  return key ? chapters.filter((c) => c.freeOrder === key) : [];
+}

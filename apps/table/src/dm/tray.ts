@@ -44,7 +44,7 @@ export function trayMarkup(art: BookArt, aside = ''): string {
       <button type="button" class="tray-table" data-where="table">${icon('tv')}<span>На стол</span></button>
     </div>
     <button type="button" class="tray-log-toggle" data-log aria-expanded="false" aria-label="Последние броски">${icon('list')}</button>
-    <div class="tray-log" hidden><h4>Последние броски</h4><ol></ol></div>
+    <div class="tray-log" hidden><h4>Последние броски</h4><div data-requests></div><ol></ol></div>
     <div class="tray-side">${raw(aside)}</div>
   </footer>`.text;
 }

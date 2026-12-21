@@ -35,3 +35,35 @@ test('the DM levels the table up and the hero card follows', async ({ page }) =>
   await expect(phone.locator('.hp-now')).toHaveText('58');
   await phone.close();
 });
+
+test('an old level five code follows a DM correction to the printed level, including after a reload', async ({
+  page,
+  browser,
+}) => {
+  await page.goto('/#dm-lighthouse');
+  const step = page.getByRole('group', { name: 'Уровень героев' });
+  const up = step.getByRole('button', { name: 'Уровень выше' });
+  const down = step.getByRole('button', { name: 'Уровень ниже' });
+  await up.click();
+  await up.click();
+  await expect(step.locator('b')).toHaveText('5');
+  await page.locator('.bookmark[data-part="heroes"]').click();
+  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
+  expect(link).toMatch(/\.5~[A-Za-z0-9_-]{22}$/);
+  await page.locator('.bookmark[data-part="start"]').click();
+  await down.click();
+  await down.click();
+  await expect(step.locator('b')).toHaveText('3');
+  await expect(down).toBeDisabled();
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+  try {
+    const phone = await context.newPage();
+    await phone.goto('/' + link.slice(link.indexOf('#')));
+    await expect(phone.locator('.player-level b')).toHaveText('3', { timeout: 15000 });
+    await phone.reload();
+    await expect(phone.locator('.player-level b')).toHaveText('3');
+    await expect(phone.locator('.level-led')).toHaveText('ведёт мастер');
+  } finally {
+    await context.close();
+  }
+});

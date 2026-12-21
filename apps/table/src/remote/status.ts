@@ -10,6 +10,13 @@ export interface HurtReceipt {
   readonly lost: number;
 }
 
+export function validIds(value: unknown): value is string[] {
+  return (
+    Array.isArray(value) &&
+    value.length <= 32 &&
+    value.every((x: unknown) => typeof x === 'string' && /^[a-z0-9]{6,16}$/.test(x))
+  );
+}
 function readReceipts(value: unknown): HurtReceipt[] | undefined {
   if (!Array.isArray(value) || value.length > 32) return undefined;
   const receipts: HurtReceipt[] = [];
@@ -24,12 +31,17 @@ function readReceipts(value: unknown): HurtReceipt[] | undefined {
 }
 
 export interface RemoteStatus {
+  readonly pending?: readonly string[];
+  readonly asks?: readonly string[];
+  readonly skipped?: readonly string[];
+  readonly autoFailed?: readonly string[];
   readonly receipts?: readonly HurtReceipt[];
   readonly sentAt?: number;
   readonly v: 1;
   readonly campaign: string;
   readonly hero: string;
   readonly hp: number;
+  readonly temp?: number;
   readonly max: number;
   readonly saves: { readonly ok: number; readonly fail: number };
   /** The device that speaks: a random word of its own, kept on it (offline Stage 1590). */
@@ -85,9 +97,14 @@ export function readRemoteStatus(
   return {
     hero,
     hp,
+    ...(whole(m['temp'], 999) ? { temp: m['temp'] } : {}),
     max,
     saves: { ok, fail },
     at: now,
+    ...(validIds(m['pending']) ? { pending: m['pending'] } : {}),
+    ...(validIds(m['asks']) ? { asks: m['asks'] } : {}),
+    ...(validIds(m['skipped']) ? { skipped: m['skipped'] } : {}),
+    ...(validIds(m['autoFailed']) ? { autoFailed: m['autoFailed'] } : {}),
     ...(receipts ? { receipts } : {}),
     ...(device && whole(sentAt, Number.MAX_SAFE_INTEGER) ? { sentAt, device } : {}),
   };

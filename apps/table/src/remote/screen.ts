@@ -18,7 +18,7 @@ export interface RemoteScreen {
 }
 
 /** A figure's hit points as the TV draws them: 2 whole, 1 hurt (half or less), 0 down. */
-function shape(f: Fighter): Fighter {
+export function screenFighter(f: Fighter): Fighter {
   const marks = f.hp === null ? null : f.hp <= 0 ? 0 : f.maxHp && f.hp <= f.maxHp / 2 ? 1 : 2;
   return {
     id: f.id,
@@ -49,7 +49,7 @@ export function forRemote(state: TvState): TvState {
         encounter: fight.encounter,
         round: fight.round,
         turn: fight.turn,
-        fighters: fight.fighters.map(shape),
+        fighters: fight.fighters.map(screenFighter),
         event: fight.event ?? null,
       },
     },

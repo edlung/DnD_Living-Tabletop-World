@@ -1,3 +1,4 @@
+import { confirmRest } from './rest-check.ts';
 import type { Sheet } from '../data.ts';
 import { pointsToSlot, slotToPoints } from './font-of-magic.ts';
 import { must } from '../html.ts';
@@ -15,7 +16,7 @@ import {
 import { featuresAt } from './features.ts';
 import { conditionRow, itemsPanel, pursePanel } from './card-belongings.ts';
 import { pressBelongings } from './card-belongings-press.ts';
-import { speedOf } from './ailments.ts';
+import { unableToAttack, speedOf } from './ailments.ts';
 import type { Item } from '../data.ts';
 import {
   endShortRest,
@@ -63,6 +64,7 @@ export function bindComfort(host: ComfortHost): {
   readonly paintHp: () => void;
   /** Draws again what the kept state shows (after a change from outside: the DM's fight). */
   readonly refresh: () => void;
+  readonly cancelHp: () => void;
   readonly close: () => void;
 } {
   const { root, sheet, max } = host;
@@ -71,6 +73,7 @@ export function bindComfort(host: ComfortHost): {
   let value = '';
   let arg = '';
   let note: string | null = null;
+  let restApproved = false;
   let opener: HTMLElement | null = null;
 
   const paintHp = () => {
@@ -79,7 +82,7 @@ export function bindComfort(host: ComfortHost): {
     must<HTMLElement>(root, '.hp-note').innerHTML = hpNote(kept, max).text;
     root.classList.toggle('is-down', kept.hp === 0);
     for (const button of root.querySelectorAll<HTMLButtonElement>('button[data-combat]')) {
-      button.disabled = kept.hp === 0 || button.hasAttribute('data-spent');
+      button.disabled = unableToAttack(kept) || button.hasAttribute('data-spent');
     }
     must<HTMLElement>(root, '.death-slot').innerHTML =
       kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, host.gentle).text : '';
@@ -115,6 +118,7 @@ export function bindComfort(host: ComfortHost): {
     for (const s of root.querySelectorAll<HTMLElement>('.spell-book .slot')) {
       const level = Number(s.dataset['level'] ?? 0);
       s.classList.toggle('is-spent', Number(s.dataset['i']) < (kept.slots[level] ?? 0));
+      s.setAttribute('aria-pressed', String(s.classList.contains('is-spent')));
     }
   };
   // While a sheet is open the card under it does not answer: no press, no focus, not read aloud.
@@ -129,6 +133,7 @@ export function bindComfort(host: ComfortHost): {
       : '';
   };
   const openSheet = (kind: SheetKind, from: HTMLElement) => {
+    restApproved = from.dataset['dmRest'] === 'true';
     open = kind;
     value = '';
     arg = from.dataset['arg'] ?? '';
@@ -158,8 +163,8 @@ export function bindComfort(host: ComfortHost): {
   };
   const change = (next: Kept) => {
     host.save(next);
-    paintHp();
     paintParts();
+    paintHp();
   };
   const onKey = (event: KeyboardEvent) => {
     if (!open) return;
@@ -190,6 +195,10 @@ export function bindComfort(host: ComfortHost): {
 
   const press = (what: string, target: HTMLElement): boolean => {
     const kept = host.kept();
+    if (confirmRest(what, !!root.querySelector('.turn-line:not([hidden])'), restApproved)) {
+      if (!window.confirm('Бой ещё идёт. Мастер разрешил отдых в бою?')) return true;
+      restApproved = true;
+    }
     switch (what) {
       case 'sheet':
         openSheet((target.dataset['sheet'] ?? 'hp') as SheetKind, target);
@@ -264,7 +273,7 @@ export function bindComfort(host: ComfortHost): {
         const all = featuresAt(sheet);
         const feature = all.find((f) => f.id === target.dataset['id']);
         const action = feature?.action;
-        if (!action || (action.combat && kept.hp === 0)) return true;
+        if (!action || (action.combat && unableToAttack(kept))) return true;
         const pays = action.spends ? all.find((f) => f.id === action.spends) : undefined;
         if (pays?.uses && usesLeft(kept, pays.id, pays.uses.max) === 0) return true;
         const result = host.throwRoll(action.label, action.formula, action.combat);
@@ -302,9 +311,13 @@ export function bindComfort(host: ComfortHost): {
     press,
     paintHp,
     refresh: () => {
-      paintHp();
       paintParts();
+      paintHp();
       if (open === 'conditions') paintSheet();
+    },
+    // A withdrawal dismisses only the current edit. The card still needs its keyboard.
+    cancelHp: () => {
+      if (open === 'hp') close();
     },
     close: () => {
       document.removeEventListener('keydown', onKey);

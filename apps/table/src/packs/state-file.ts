@@ -14,6 +14,7 @@ export interface StateFile {
   readonly kind: typeof STATE_KIND;
   readonly version: 1;
   readonly saved: string;
+  readonly group?: string;
   readonly entries: Readonly<Record<string, string>>;
 }
 
@@ -30,20 +31,94 @@ export function saveState(storage: Storage, now = new Date()): StateFile {
 
 export class StateFileError extends Error {}
 
-/** The entries of a state file this table would take: checked, with the keys and JSON values only. */
-function accepted(text: string): { entries: [string, string][]; saved: string | null } {
-  if (text.length > LIMIT) throw new StateFileError('Файл состояния слишком большой.');
-  let file: Partial<StateFile>;
+// Positive list. Room IDs, joined URLs, the device's server code, pending
+// communications and other groups never travel with a single group.
+const parts = new Set(
+  (
+    'hero herolevel heroat heroname herohp heroclass herocopy heardclass fromdm gifts hurts hurt-receipts hurt-seen ' +
+    'page pagekey ribbon ribbonkey story storykey who level leveltold party journal notes played found steps-played outcomes postcards fight pace'
+  ).split(' '),
+);
+const groupPattern = /^([a-z0-9][a-z0-9-]{0,63})(?:\.([1-9]\d?))?$/;
+function metadata(text: string | null) {
   try {
-    file = JSON.parse(text) as Partial<StateFile>;
+    const value = JSON.parse(text ?? '{}') as { list?: unknown[] };
+    return Array.isArray(value.list)
+      ? value.list.flatMap((item) => {
+          const row = item as { n: number; name: string; made: number } | null;
+          return row &&
+            Number.isInteger(row.n) &&
+            row.n >= 0 &&
+            row.n <= 99 &&
+            typeof row.name === 'string'
+            ? [
+                {
+                  n: row.n,
+                  name: row.name.slice(0, 40),
+                  made: Number.isFinite(row.made) ? row.made : 0,
+                },
+              ]
+            : [];
+        })
+      : [];
+  } catch {
+    return [];
+  }
+}
+function belongs(key: string, group: string): boolean {
+  const [part, id] = key.slice(STATE_PREFIX.length).split(':');
+  return id === group && !!part && parts.has(part);
+}
+export function saveGroupState(storage: Storage, group: string, now = new Date()): StateFile {
+  const parsed = groupPattern.exec(group);
+  if (!parsed) throw new StateFileError('Не удалось определить группу.');
+  const n = Number(parsed[2] ?? 0),
+    groups = STATE_PREFIX + 'groups:' + (parsed[1] ?? '');
+  const entries: Record<string, string> = {};
+  for (let i = 0; i < storage.length; i++) {
+    const k = storage.key(i);
+    if (!k?.startsWith(STATE_PREFIX)) continue;
+    if (belongs(k, group)) entries[k] = storage.getItem(k) ?? '';
+  }
+  const own = metadata(storage.getItem(groups)).find((g) => g.n === n) ?? { n, name: '', made: 0 };
+  entries[groups] = JSON.stringify({ list: [own], active: n });
+  return { kind: STATE_KIND, version: 1, group, saved: now.toISOString(), entries };
+}
+
+/** The entries of a state file this table would take: checked, with the keys and JSON values only. */
+function accepted(text: string): {
+  entries: [string, string][];
+  saved: string | null;
+  parsed: RegExpExecArray | null;
+} {
+  if (text.length > LIMIT) throw new StateFileError('Файл состояния слишком большой.');
+  let file: Partial<StateFile> | null;
+  try {
+    file = JSON.parse(text) as Partial<StateFile> | null;
   } catch {
     throw new StateFileError('Это не файл состояния стола.');
   }
-  if (file.kind !== STATE_KIND || file.version !== 1 || typeof file.entries !== 'object') {
+  if (
+    !file ||
+    file.kind !== STATE_KIND ||
+    file.version !== 1 ||
+    !file.entries ||
+    typeof file.entries !== 'object' ||
+    Array.isArray(file.entries)
+  ) {
     throw new StateFileError('Это не файл состояния стола.');
   }
-  const entries = Object.entries(file.entries ?? {}).filter(([key, value]) => {
+  const { group } = file;
+  const parsed = typeof group === 'string' ? groupPattern.exec(group) : null;
+  if (group !== undefined && !parsed) throw new StateFileError('Неизвестная группа.');
+  const entries = Object.entries(file.entries).filter(([key, value]) => {
     if (!key.startsWith(STATE_PREFIX) || typeof value !== 'string') return false;
+    if (parsed && group) {
+      if (key === STATE_PREFIX + 'groups:' + (parsed[1] ?? '')) {
+        return metadata(value).some((g) => g.n === Number(parsed[2] ?? 0));
+      }
+      if (!belongs(key, group)) return false;
+    }
     try {
       JSON.parse(value);
       return true;
@@ -51,7 +126,7 @@ function accepted(text: string): { entries: [string, string][]; saved: string | 
       return false;
     }
   });
-  return { entries, saved: typeof file.saved === 'string' ? file.saved : null };
+  return { entries, parsed, saved: typeof file.saved === 'string' ? file.saved : null };
 }
 
 /** What a state file holds, before anything is written (offline Stage 1460): the DM is asked first. */
@@ -62,7 +137,24 @@ export function peekState(text: string): { count: number; saved: string | null }
 
 /** Writes a saved state back; answers how many entries it wrote. */
 export function loadState(storage: Storage, text: string): number {
-  const { entries } = accepted(text);
-  for (const [key, value] of entries) storage.setItem(key, value);
+  const { entries, parsed } = accepted(text);
+  for (const [key, value] of entries) {
+    if (parsed && key === STATE_PREFIX + 'groups:' + (parsed[1] ?? '')) {
+      const n = Number(parsed[2] ?? 0);
+      const own = metadata(value).find((g) => g.n === n);
+      if (own) {
+        const rest = metadata(storage.getItem(key)).filter((g) => g.n !== n);
+        if (
+          n !== 0 &&
+          !rest.some((g) => g.n === 0) &&
+          storage.getItem(STATE_PREFIX + 'journal:' + (parsed[1] ?? '')) !== null
+        )
+          rest.push({ n: 0, name: '', made: 0 });
+        storage.setItem(key, JSON.stringify({ active: n, list: [...rest, own] }));
+      }
+      continue;
+    }
+    storage.setItem(key, value);
+  }
   return entries.length;
 }

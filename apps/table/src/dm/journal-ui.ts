@@ -1,5 +1,9 @@
 import type { Campaign } from '../data.ts';
 import { h, icon, must, raw, store, type Html } from '../html.ts';
+import { rehearsing, setRehearsal } from './rehearsal.ts';
+import { sendTell, relayAvailable } from '../remote/relay.ts';
+import { tableRoom } from '../remote/room.ts';
+import { newId } from '../remote/hand.ts';
 import { onRoll, onState } from '../link.ts';
 import { onUpdated, UPDATED_WORDS } from '../offline.ts';
 import { takeCopy } from '../packs/state-copies.ts';
@@ -20,6 +24,7 @@ import {
   type EveningSummary,
 } from './journal.ts';
 import type { Leaf } from './leaves.ts';
+import { decisionPreview } from './postcards.ts';
 import { closeEvening } from './evening-close.ts';
 import { afterEvening } from './evening-save.ts';
 import { bindDiaries, diariesMarkup } from './diaries-ui.ts';
@@ -100,6 +105,8 @@ function openJournal(
     <div class="journal-body">
       ${on ? h`<p class="journal-now"><span>Вечер идёт: книга пишет журнал и считает время.</span>${tonight?.lines.length ? castButton(tonight, 'Итог вечера на ТВ', 'is-wide') : ''}<button type="button" class="paper-btn" data-journal="end">Закончить вечер</button></p>` : ''}
       ${last ? lastTimeMarkup(last, leaves, before ? toldLast(campaign, before) : null) : ''}
+      ${on ? decisionPreview(campaign, evenings(lines).at(-1) ?? []) : ''}
+      ${before ? decisionPreview(campaign, before) : ''}
       ${all.length === 0 ? h`<p class="muted">Журнал пуст. Начните вечер — книга сама запишет открытые сцены, показанное на телевизоре, броски на столе, бои и заметки. Пока вечер не начат, книгу можно читать заранее: в журнал это не попадёт.</p>` : ''}
       ${all.map((evening, i) => {
         const s = summarize(evening);
@@ -135,7 +142,7 @@ function openJournal(
       return;
     }
     if (target.closest('[data-journal="end"]')) {
-      if (closeEvening(campaign, leaves, null)) afterEvening(toast);
+      if (closeEvening(campaign, leaves, null)) afterEvening(toast, campaign.id);
       close(false);
       changed();
       openJournal(dm, campaign, leaves, opener, changed, toast);
@@ -239,7 +246,7 @@ export function bindJournal(
     });
   });
   const offState = onState(campaign.id, (state) => {
-    if (state.campaign !== campaign.id) return;
+    if (state.campaign !== campaign.id || rehearsing(campaign.id)) return;
     if (state.view.kind === 'cover' || state.view.kind === 'black') return;
     // «Итог вечера» and «Конец истории» close an evening: shown after its end, they begin no new
     // one (playtest 2026-12-09, finding 14).
@@ -265,6 +272,15 @@ export function bindJournal(
   // for a DM who was only trying the book.
   const offBegin = onEveningBegin((begun) => {
     if (begun.id !== campaign.id) return;
+    setRehearsal(campaign.id, false);
+    if (relayAvailable())
+      void sendTell(tableRoom(campaign.id), {
+        v: 1,
+        campaign: campaign.id,
+        kind: 'evening',
+        to: null,
+        body: { id: newId(), over: false },
+      });
     // The table as it was before the evening stays among the device's copies (offline Stage 1540).
     void takeCopy('evening');
     const start = evenings(journalOf(campaign)).at(-1)?.[0]?.at;
@@ -293,12 +309,14 @@ export function bindJournal(
       const now = Date.now();
       const started = startOf(campaign, chapter, now);
       const found = campaign.chapters.find((c) => c.number === chapter);
-      return found && started !== null ? paceMarkup(paceOf(found, leaf.page, started, now)) : '';
+      return found && started !== null
+        ? paceMarkup(paceOf(found, leaf.page, started, now), found.duration)
+        : '';
     },
     press: (act, leaf, index) => {
       if (act === 'evening-end') {
         // The table saved to the server by itself where it has a code (offline Stage 1740).
-        if (closeEvening(campaign, leaves, { leaf, index })) afterEvening(toast);
+        if (closeEvening(campaign, leaves, { leaf, index })) afterEvening(toast, campaign.id);
         return;
       }
       const chapter = story(leaf);

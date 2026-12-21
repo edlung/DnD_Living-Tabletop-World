@@ -1,3 +1,4 @@
+import { rolledBackOffers } from './fight-receipts.ts';
 import type { Hero } from '../data.ts';
 import type { FightState, Fighter } from '../link.ts';
 import { write } from './fight-state.ts';
@@ -31,6 +32,12 @@ export function setInitiative(state: FightState, id: string, init: number): Figh
  * and death saves are its player's, never the DM's to undo.
  */
 export function stepBack(before: FightState, now: FightState): FightState {
+  const withdrawn = [
+    ...(now.withdrawn ?? []),
+    ...rolledBackOffers(before, now)
+      .filter((row) => row.lost === undefined)
+      .map(({ id, hero }) => ({ id, hero })),
+  ].slice(-128);
   const current = new Map(now.fighters.map((f) => [f.id, f]));
   const log = before.log ?? [];
   const acknowledged = new Map(
@@ -38,17 +45,23 @@ export function stepBack(before: FightState, now: FightState): FightState {
   );
   const previousIds = new Set(log.map((l) => l.hurtId));
   const phoneLines = (now.log ?? []).filter((l) =>
-    l.hurtId ? !previousIds.has(l.hurtId) : l.lost !== undefined && !log.includes(l),
+    l.hurtId
+      ? l.accepted !== undefined && !previousIds.has(l.hurtId)
+      : l.lost !== undefined && !log.includes(l),
   );
   return {
     ...before,
+    withdrawn,
     log: [...log.map((l) => (l.hurtId ? (acknowledged.get(l.hurtId) ?? l) : l)), ...phoneLines],
     fighters: before.fighters.map((f): Fighter => {
       const live = current.get(f.id);
-      if (f.kind !== 'hero' || f.byDm || !live || live.byDm || live.heard === undefined) return f;
+      if (f.kind !== 'hero' || !live || live.byDm || live.heard === undefined) return f;
       return {
         ...f,
         hp: live.hp,
+        temp: live.temp ?? 0,
+        byDm: false,
+        manual: false,
         maxHp: live.maxHp,
         heard: live.heard,
         ...(live.saves ? { saves: live.saves } : {}),

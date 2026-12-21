@@ -1,3 +1,5 @@
+import { CONDITIONS, CONDITION_IDS } from '../fight/conditions.ts';
+import { rulesSpread } from './rules-page.ts';
 import { fold, stemsOf, wordAt } from '../stem.ts';
 import type { Campaign } from '../data.ts';
 import { extrasText } from './evening-extras.ts';
@@ -12,9 +14,19 @@ import { evening as eveningName } from '../words.ts';
  * Case, «ё» and extra spaces do not matter; a word that starts a title ranks first.
  */
 export type FindKind =
-  'evening' | 'scene' | 'person' | 'place' | 'hero' | 'fight' | 'clue' | 'handout' | 'note';
+  | 'rule'
+  | 'evening'
+  | 'scene'
+  | 'person'
+  | 'place'
+  | 'hero'
+  | 'fight'
+  | 'clue'
+  | 'handout'
+  | 'note';
 
 export const KIND_WORD: Readonly<Record<FindKind, string>> = {
+  rule: 'Правило',
   evening: 'Вечер',
   scene: 'Сцена',
   person: 'Человек',
@@ -77,6 +89,26 @@ export function leafKey(leaf: Leaf): string {
 export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: Notes): FindEntry[] {
   const at = (test: (leaf: Leaf) => boolean): number => Math.max(0, leaves.findIndex(test));
   const entries: FindEntry[] = [];
+  const rules = leaves.findIndex((l) => l.kind === 'reference' && l.rules);
+  if (rules >= 0) {
+    const where = 'Справочник · Как вести игру';
+    const page = rulesSpread(campaign.noDeathSaves === true);
+    for (const html of [page.left, page.right]) {
+      for (const section of html.text.matchAll(
+        /<section class="rules"><h3>(.*?)<\/h3>([\s\S]*?)<\/section>/g,
+      )) {
+        const text = (section[2] ?? '')
+          .replace(/<[^>]*>/g, ' ')
+          .replace(/\s+/g, ' ')
+          .trim();
+        entries.push({ kind: 'rule', title: section[1] ?? where, text, where, leaf: rules });
+      }
+    }
+    for (const id of CONDITION_IDS) {
+      const c = CONDITIONS[id];
+      entries.push({ kind: 'rule', title: c.name, where: 'Состояния', text: c.line, leaf: rules });
+    }
+  }
   for (const chapter of campaign.chapters) {
     const evening = eveningName(chapter.number);
     entries.push({

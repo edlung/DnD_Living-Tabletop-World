@@ -1,11 +1,9 @@
 import { hits } from '../words.ts';
 import type { HurtReceipt } from '../remote/status.ts';
-import type { Campaign, Encounter, Foe, Person } from '../data.ts';
+import type { Foe, Person } from '../data.ts';
 import { CONDITIONS, type Condition, type ConditionId } from '../fight/conditions.ts';
-import { concentrationDc, deathState, type DeathSaves } from '../fight/rules.ts';
+import { distanceFt, concentrationDc, deathState, type DeathSaves } from '../fight/rules.ts';
 import type { FightState, Fighter, LogLine } from '../link.ts';
-import { roll, type Words, cryptoWords } from '../roll.ts';
-import { initiativeRoll } from '../fight/initiative.ts';
 
 /**
  * A fight's rules at the table (offline Stages 1250 and 1340, ADR 0078), apart from the page so they
@@ -16,102 +14,13 @@ import { initiativeRoll } from '../fight/initiative.ts';
  * turn, a figure moved on the grid, and the log every change writes. Heroes' hit points come from
  * their players' phones (`heroStatus`), or the DM keeps them when no phone tells them (`keepHeroHp`).
  */
-export function freshFight(campaign: Campaign, encounter: Encounter): FightState {
-  const fighters: Fighter[] = encounter.combatants.map((c) => {
-    const hero = campaign.heroes.find((x) => x.key === c.entity);
-    const foe = encounter.foes[c.entity];
-    return {
-      id: c.entity,
-      name: hero?.name ?? foe?.name ?? c.entity,
-      side: c.side,
-      img: hero ? (hero.mini?.src ?? hero.img?.thumb ?? null) : (foe?.token?.src ?? null),
-      x: c.position.x,
-      y: c.position.y,
-      init: 0,
-      hp: foe ? foe.statBlock.hitPoints.max : null,
-      maxHp: foe ? foe.statBlock.hitPoints.max : null,
-      ac: foe ? foe.statBlock.armorClass : (hero?.sheet.armorClass ?? null),
-      kind: hero ? 'hero' : 'foe',
-      source: c.entity,
-      conditions: [],
-    };
-  });
-  return { encounter: encounter.key, round: 1, turn: 0, fighters, log: [], event: null };
-}
-
-/** A saved fight with every figure's picture taken from the book as it is now (a book's art can change). */
-export function withCurrentArt(
-  campaign: Campaign,
-  encounter: Encounter,
-  state: FightState,
-): FightState {
-  const art = new Map(freshFight(campaign, encounter).fighters.map((f) => [f.id, f.img]));
-  return {
-    ...state,
-    fighters: state.fighters.map((f) => ({
-      ...f,
-      img: art.has(f.id) ? (art.get(f.id) ?? null) : f.img,
-    })),
-  };
-}
-
-/**
- * A saved fight as Stage 1340 reads it (ADR 0078 §8): the book's current pictures, and what a fight
- * saved by Stage 1250 lacks — what each figure is, its conditions, the log, a hero's armour class.
- */
-export function upgradeSaved(
-  campaign: Campaign,
-  encounter: Encounter,
-  state: FightState,
-): FightState {
-  const art = withCurrentArt(campaign, encounter, state);
-  return {
-    ...art,
-    fighters: art.fighters.map((f) => {
-      const hero = campaign.heroes.find((h) => h.key === (f.source ?? f.id));
-      return {
-        ...f,
-        // A hero's name as the table has it now (offline Stage 1490).
-        name: hero?.name ?? f.name,
-        kind: f.kind ?? (hero ? 'hero' : 'foe'),
-        source: f.source ?? f.id,
-        conditions: f.conditions ?? [],
-        ac: f.ac ?? hero?.sheet.armorClass ?? null,
-      };
-    }),
-    log: state.log ?? [],
-    event: state.event ?? null,
-  };
-}
-
-/** The grid a fight is played on: its battle map's, or the battlefield's when there is no map. */
-export function gridOf(encounter: Encounter): readonly [number, number] {
-  return encounter.map?.grid ?? [encounter.battlefield.width, encounter.battlefield.height];
-}
-
-/** Rolls initiative for everyone and orders the fight by it. */
-export function rollInitiative(
-  campaign: Campaign,
-  encounter: Encounter,
-  words: Words = cryptoWords,
-): FightState {
-  const state = freshFight(campaign, encounter);
-  const rolled = state.fighters.map((f) => {
-    const hero = campaign.heroes.find((x) => x.key === f.id);
-    const spec = initiativeRoll(
-      hero?.sheet ?? encounter.foes[f.id]?.statBlock.initiativeBonus ?? 0,
-    );
-    const init = roll(spec, words).total;
-    return { fighter: { ...f, init }, bonus: spec.modifier };
-  });
-  rolled.sort(
-    (a, b) =>
-      b.fighter.init - a.fighter.init ||
-      b.bonus - a.bonus ||
-      Number(b.fighter.side === 'party') - Number(a.fighter.side === 'party'),
-  );
-  return { ...state, fighters: rolled.map((r) => r.fighter) };
-}
+export {
+  freshFight,
+  withCurrentArt,
+  upgradeSaved,
+  gridOf,
+  rollInitiative,
+} from './fight-lineup.ts';
 
 const MAX_LOG = 200;
 
@@ -140,6 +49,9 @@ export function isOut(f: Fighter | undefined): boolean {
 /** At 0 hit points, whoever it is. */
 export const isDown = (f: Fighter | undefined): boolean =>
   f !== undefined && f.hp !== null && f.hp <= 0;
+
+export const attackBlocked = (f: Fighter | undefined): boolean =>
+  !f || isDown(f) || !!f.conditions?.some((c) => CONDITIONS[c.id].incapacitated);
 
 /** The book keeps this figure's hit points: a foe's, or a hero's the DM took over. */
 export const keptHere = (f: Fighter): boolean =>
@@ -178,6 +90,9 @@ export function nextTurn(state: FightState): FightState {
   const count = state.fighters.length;
   if (count === 0) return state;
   let next = endTurnOf(state, state.turn);
+  const actor = state.fighters[state.turn];
+  if (actor?.walked || actor?.dash)
+    next = update(next, actor.id, (f) => ({ ...f, walked: 0, lastMove: 0, dash: false }));
   let turn = next.turn;
   let round = next.round;
   for (let step = 0; step < count; step += 1) {
@@ -229,6 +144,7 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
     ...x,
     hp,
     temp: temp - fromTemp,
+    ...(x.byDm ? { manual: true } : {}),
     concentrating: fell ? false : (x.concentrating ?? false),
   }));
   // A hero's hit is the table's to hear, without the numbers, as when a phone keeps them.
@@ -260,7 +176,11 @@ export function heal(state: FightState, id: string, amount: number): FightState 
     });
   const hp = Math.min(f.maxHp ?? f.hp + healed, f.hp + healed);
   const next = write(
-    update(state, id, (x) => ({ ...x, hp })),
+    update(state, id, (x) => ({
+      ...x,
+      hp,
+      ...(x.byDm ? { manual: true, saves: { ok: 0, fail: 0 } } : {}),
+    })),
     { text: `${f.name}: +${hits(healed)} (${String(hp)}/${String(f.maxHp ?? hp)})` },
   );
   return f.kind === 'hero' && f.hp === 0
@@ -414,17 +334,29 @@ export function moveFighter(
   id: string,
   x: number,
   y: number,
+  cost?: number,
 ): FightState {
   const [w, h] = grid;
   const cx = Math.max(0, Math.min(w - 1, Math.floor(x)));
   const cy = Math.max(0, Math.min(h - 1, Math.floor(y)));
   return {
     ...state,
-    fighters: state.fighters.map((f) => (f.id === id ? { ...f, x: cx, y: cy } : f)),
+    fighters: state.fighters.map((f, i) => {
+      if (f.id !== id) return f;
+      const moved = { ...f, x: cx, y: cy };
+      if (i !== state.turn) return moved;
+      const spent = cost ?? distanceFt(f, moved);
+      return { ...moved, walked: (f.walked ?? 0) + spent, lastMove: spent };
+    }),
   };
 }
 
 export interface HeroStatus {
+  readonly temp?: number;
+  readonly pending?: readonly string[];
+  readonly asks?: readonly string[];
+  readonly skipped?: readonly string[];
+  readonly autoFailed?: readonly string[];
   readonly receipts?: readonly HurtReceipt[];
   readonly sentAt?: number;
   readonly device?: string;
@@ -435,20 +367,49 @@ export interface HeroStatus {
   readonly at: number;
 }
 
+// An untouched, full-health placeholder can safely yield to a phone. A played
+// character needs agreement, including temporary HP and death saves.
+export function differsFromPhone(f: Fighter, status: HeroStatus): boolean {
+  if (!f.byDm || f.hp === null) return false;
+  const temp = f.temp ?? 0,
+    ok = f.saves?.ok ?? 0,
+    fail = f.saves?.fail ?? 0;
+  if (!f.manual && f.hp === f.maxHp && !temp && !ok && !fail && f.heard === undefined) return false;
+  return (
+    f.hp !== status.hp ||
+    f.maxHp !== status.max ||
+    temp !== (status.temp ?? 0) ||
+    ok !== status.saves.ok ||
+    fail !== status.saves.fail
+  );
+}
+
 /** A hero's hit points and death saves as the phone sent them; a fall or a death is told. */
-export function heroStatus(state: FightState, status: HeroStatus, accounted = 0): FightState {
+export function heroStatus(
+  state: FightState,
+  status: HeroStatus,
+  accounted = 0,
+  choosePhone = false,
+): FightState {
   const f = state.fighters.find((x) => x.kind === 'hero' && (x.source ?? x.id) === status.hero);
   if (!f) return state;
+  if (!choosePhone && differsFromPhone(f, status)) return state;
   const was = f.hp;
   const wasDead = f.saves ? deathState(f.saves) === 'dead' : false;
   let next = update(state, f.id, (x) => ({
     ...x,
     hp: status.hp,
+    temp: status.temp ?? 0,
+    manual: false,
     maxHp: status.max,
     saves: status.saves,
     heard: status.at,
     byDm: false,
   }));
+  if (f.byDm && (choosePhone || f.manual))
+    return write(next, {
+      text: `${f.name}: хиты переданы телефону (${String(status.hp)}/${String(status.max)})`,
+    });
   // What the phone took off, for the summary: the DM's number is only said (finding 12).
   if (was !== null && !f.byDm && f.heard !== undefined && status.hp + accounted < was)
     next = write(next, {
@@ -468,7 +429,7 @@ export function heroStatus(state: FightState, status: HeroStatus, accounted = 0)
 /**
  * The DM keeps a hero's hit points in this fight (offline Stage 1440): no phone tells them, or the
  * phone fell silent. From the numbers the fight already has, else from `hp`, else full at `max`;
- * the phone's next word takes them back (`heroStatus`).
+ * a matching status or an explicit decision hands them back (`heroStatus`).
  */
 export function keepHeroHp(state: FightState, id: string, max: number, hp?: number): FightState {
   const f = state.fighters.find((x) => x.id === id);
@@ -476,7 +437,13 @@ export function keepHeroHp(state: FightState, id: string, max: number, hp?: numb
   const top = Math.max(1, Math.round(f.maxHp ?? max));
   const from = Math.max(0, Math.min(top, Math.round(f.hp ?? hp ?? top)));
   return write(
-    update(state, id, (x) => ({ ...x, hp: from, maxHp: top, byDm: true })),
+    update(state, id, (x) => ({
+      ...x,
+      hp: from,
+      maxHp: top,
+      byDm: true,
+      manual: hp !== undefined || f.hp !== null,
+    })),
     { text: `${f.name}: хиты ведёт мастер (${String(from)}/${String(top)})` },
   );
 }

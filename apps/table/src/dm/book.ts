@@ -1,17 +1,16 @@
+import { bindRolls, noteOrigin } from './book-rolls.ts';
+import { bindPostcards, previewPostcards } from './postcards.ts';
 import { chooseLevel, chosenLevel, pressParty } from '../party.ts';
 import { dress, groupWords, type Campaign } from '../data.ts';
 import { DiceStage } from '../dice-stage.ts';
 import { setSound, soundOn } from '../sound.ts';
 import { h, icon, must, raw } from '../html.ts';
 import { current, onRoll, show, showBookOnNativeTv, tvAnswers, type TvView } from '../link.ts';
-import { listenRoom } from '../remote/relay.ts';
-import { tableRoom } from '../remote/room.ts';
 import { mountTv, type TvHandle } from '../tv/screen.ts';
 import { heroesSpread, peopleSpread, worldSpread } from './atlas.ts';
 import { personCard } from './cards.ts';
 import { callOnTv, castView } from './call.ts';
 import { bindBoardDrag } from './fight-drag.ts';
-import { acceptRoll, fightHeard, fightStatus } from './fight-heard.ts';
 import { fightAction, fightSheetOf, fightSpread, startFight, useRoller } from './fight.ts';
 import { type After, afterPress, redrawSheet, showTurn } from './fight-view.ts';
 import { BOOKMARKS, chapterOfLeaf, leavesOf, type Leaf, type SpreadView } from './leaves.ts';
@@ -24,12 +23,11 @@ import { showBigCode } from './big-code.ts';
 import { bindJournal } from './journal-ui.ts';
 import { keepPlace, placeOf } from './place.ts';
 import { drawBack, storyPlace, storyTarget } from './back.ts';
-import { checkAt, heardRoll } from './heard-roll.ts';
 import { bindRoom } from './room.ts';
 import { pathAction, redrawMark } from './path-ui.ts';
-import { copyAction, heroCopies } from './hero-copies.ts';
+import { copyAction } from './hero-copies.ts';
 import { keepAwake } from '../awake.ts';
-import { saveStateToFile } from '../keep-file.ts';
+import { chooseExport } from '../keep-file.ts';
 import { cluesSpread, pickRumour, referenceSpread } from './notes.ts';
 import { chapterSpread, contentsSpread, endingSpread, sceneSpread, titleSpread } from './story.ts';
 import { showStepNow, stepAction } from './script.ts';
@@ -101,6 +99,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   const pip = must<HTMLElement>(dm, '.pip');
   const tvHere = must<HTMLElement>(dm, '.tv-here');
   const privateDice = new DiceStage(dm, { campaign: () => campaign.id, who: 'Только вам' });
+  const stopPostcards = bindPostcards(dm, campaign);
   const tray = new Tray(must<HTMLElement>(dm, '.tray'), campaign, privateDice);
   // The fight's rolls are the DM's own, thrown briefly and kept in the tray's log (ADR 0078 §2).
   useRoller((spec) => tray.throw(spec, 'self', 1400));
@@ -162,27 +161,19 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
       );
     }),
     bindMonitor(dm, campaign, { here: () => placeHere(), openHere, toast }),
-    // Players' rolls from their phones (ADR 0077), thrown on the TV like the DM's public rolls; in
-    // a fight a hero's attack and damage wait on the sheet, and the heroes' hit points come in
-    // (ADR 0078).
-    listenRoom(tableRoom(campaign.id), campaign.id, {
-      roll: (heard) => {
-        if (!acceptRoll(campaign, heard, toast)) return;
-        if (fightHeard(campaign, heard)) redrawFight('slip');
-        // The roll in the DM's words, against the open scene's difficulty (playtest finding 11).
-        toast(heardRoll(dm, tray, heard, checkAt(campaign, leafAt(index))));
-      },
-      status: {
-        heroes: campaign.heroes.map((hero) => hero.key),
-        take: (status, device) => {
-          phones.heard(status.hero, device);
-          if (fightStatus(campaign, status)) redrawFight();
-        },
-      },
-      link: phones.link,
-      pause: phones.pause,
-      kept: { ...heroCopies(campaign), growth: growth.heard },
-    }),
+    bindRolls(
+      dm,
+      campaign,
+      phones,
+      tray,
+      toast,
+      redrawFight,
+      () => ({
+        index,
+        leaf: leafAt(index),
+      }),
+      growth.heard,
+    ),
     phones.stop,
     journal.stop,
   );
@@ -295,6 +286,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
     const target = (event.target as Element).closest<HTMLElement>('[data-act]');
     if (!target || !dm.contains(target)) return;
     const act = target.dataset['act'] ?? '';
+    if (act === 'ask-roll') noteOrigin(target, dm, index, leafAt(index));
     if (stepAction(campaign, act, target) || growth.press(act, target)) return;
     if (pathAction(campaign, act, target)) {
       redrawMark([leftBody, rightBody], target, () => {
@@ -340,9 +332,10 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
         );
         break;
       case 'save-state':
-        saveStateToFile();
-        toast('Состояние стола сохранено в файл.');
-        go(index);
+        chooseExport(campaign.id, (msg) => {
+          toast(msg);
+          go(index);
+        });
         break;
       case 'journal':
         journal.open(target);
@@ -383,6 +376,16 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
         const to = Number(target.dataset['to'] ?? 0);
         chooseLevel(campaign, to || chosenLevel(campaign) + Number(target.dataset['delta'] ?? 0));
         window.dispatchEvent(new HashChangeEvent('hashchange'));
+        break;
+      }
+      case 'postcards':
+        previewPostcards(target);
+        break;
+      case 'go-level': {
+        go(0);
+        const btn = dm.querySelector<HTMLElement>('[data-act="level"]:not([disabled])');
+        btn?.scrollIntoView({ block: 'center' });
+        btn?.focus();
         break;
       }
       case 'go-fight':
@@ -489,6 +492,7 @@ export function mountBook(host: HTMLElement, campaign: Campaign): () => void {
   showBookOnNativeTv(campaign.id);
 
   return () => {
+    stopPostcards();
     for (const cleanup of cleanups) cleanup();
     window.removeEventListener('keydown', onKey);
     window.clearTimeout(pipTimer);

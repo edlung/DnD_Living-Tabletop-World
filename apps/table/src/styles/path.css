@@ -126,3 +126,37 @@
     row-gap: 2px;
   }
 }
+
+.postcard-editor label,
+.decision-sheet {
+  display: grid;
+  gap: 6px;
+  margin-block: 10px;
+  padding: 10px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.postcard-editor textarea,
+.postcard-editor select {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  background: rgb(255 255 255 / 35%);
+  color: inherit;
+  padding: 8px;
+  font: inherit;
+}
+.decision-pages summary {
+  cursor: pointer;
+  padding: 8px 0;
+}
+.route-choice .cast-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.route-choice button {
+  flex: 1 1 12rem;
+  white-space: normal;
+}

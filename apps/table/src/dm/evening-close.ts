@@ -8,9 +8,10 @@ import { evening } from '../words.ts';
 import { castButton } from './cards.ts';
 import { endEvening, eveningOn, evenings, journalOf } from './journal.ts';
 import type { Leaf } from './leaves.ts';
-import { marksOf, togglePlayed } from './path.ts';
+import { routeChoices, marksOf, togglePlayed } from './path.ts';
 import { playedButton } from './path-ui.ts';
 import { keepPlace, placeOf } from './place.ts';
+import { decisionPreview } from './postcards.ts';
 import { toldStory, toldTonight } from './told.ts';
 
 /**
@@ -87,12 +88,19 @@ export function closeSection(campaign: Campaign, n: number, leaves: readonly Lea
     ${story?.lines.length ? castButton(story, 'Конец истории на ТВ', 'is-wide') : ''}
     ${castButton({ kind: 'cover' }, 'Заставка на ТВ', 'is-wide')}`;
   const apart = h`<button type="button" class="cast is-wide is-quiet" data-act="ribbon">${icon('ribbon')}<span>Заложить ленту</span></button>${playedButton(campaign, n)}`;
-  const onward = h`${nextChapter && next >= 0 ? h`<button type="button" class="primary" data-act="go" data-to="${next}">${icon('book')}<span>${evening(nextChapter.number)} · ${nextChapter.title}</span></button>` : ''}
+  const routes = routeChoices(campaign, n);
+  const choose = routes.some((c) => c.number !== n && available(c));
+  const options = choose
+    ? h`<section class="route-choice"><h3>Куда дальше?</h3><div class="cast-row">${routes.map((c) => h`<button type="button" class="paper-btn" data-act="go" data-to="${leaves.findIndex((l) => l.kind === 'chapter' && l.chapter === c.number)}">${evening(c.number)} · ${c.title} · ${c.number === n || !available(c) ? 'были' : 'ещё нет'}</button>`)}</div></section>`
+    : '';
+  const onward = choose
+    ? options
+    : h`${nextChapter && next >= 0 ? h`<button type="button" class="primary" data-act="go" data-to="${next}">${icon('book')}<span>${evening(nextChapter.number)} · ${nextChapter.title}</span></button>` : ''}
       ${revisit ? h`<button type="button" class="cast is-quiet" data-act="go" data-to="${leaves.findIndex((l) => l.kind === 'chapter' && l.chapter === revisit.number)}">Вернуться · ${evening(revisit.number)} · ${revisit.title}</button>` : ''}`;
   if (on)
     return h`<section class="close-evening" data-state="on"><h3>Закрыть вечер</h3>
       <p>Спросите у стола, что запомнилось, и нажмите один раз: лента ляжет на эту страницу, вечер будет отмечен сыгранным, журнал и часы остановятся, на телевизор выйдет итог${far ? ', а карточки игроков скажут «Вечер окончен»' : ''}.</p>
-      <button type="button" class="primary close-press" data-act="evening-end">${icon('check')}<span>Закончить вечер</span></button>
+      ${decisionPreview(campaign, last)}<button type="button" class="primary close-press" data-act="evening-end">${icon('check')}<span>Закончить вечер</span></button>
       <details class="dm-note close-apart"><summary>По отдельности</summary><div class="cast-row">${casts}${apart}</div></details>
     </section>`;
   if (ended)
@@ -103,7 +111,7 @@ export function closeSection(campaign: Campaign, n: number, leaves: readonly Lea
         ${played ? h`<li>${evening(n)} отмечен сыгранным.</li>` : ''}
         ${far ? h`<li>Карточкам игроков, что были на связи, сказано: «Вечер окончен».</li>` : ''}
       </ul>
-      <div class="cast-row">${casts}</div>
+      <div class="cast-row">${casts}</div>${decisionPreview(campaign, last)}
       ${onward}
       <details class="dm-note close-apart"><summary>Поправить ленту или отметку</summary><div class="cast-row">${apart}</div></details>
     </section>`;

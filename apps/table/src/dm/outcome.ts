@@ -83,7 +83,7 @@ export function consequences(campaign: Campaign, chapter: Chapter): Html {
       return h`<div class="${selected ? 'is-so' : ''}"><dt>${c.if}</dt><dd>${c.then}</dd>
         <button type="button" class="found-toggle outcome-toggle" data-act="outcome" data-chapter="${chapter.number}" data-line="${i}" aria-pressed="${String(selected)}" ${archived ? 'disabled' : ''}>${icon('check')}<span>${repeat ? 'Повторить этот исход' : 'Так вышло'}</span></button></div>`;
     })}</dl>
-    <div class="own-outcome"><label>Свой исход для стола<input maxlength="90" value="${own}" ${archived ? 'readonly' : ''}></label>
+    <div class="own-outcome"><label>Свой исход для стола<input value="${own}" ${archived ? 'readonly' : ''}><small data-count>${own.length} / 4000</small></label>
     <button type="button" class="paper-btn" data-act="outcome-own" data-chapter="${chapter.number}" ${archived ? 'disabled' : ''}>${own && current.includes(own) ? 'Обновить итог' : 'Добавить в итог'}</button>
     ${!archived && own && current.includes(own) ? h`<button type="button" class="paper-btn" data-act="outcome-remove" data-chapter="${chapter.number}">Убрать из итога</button>` : ''}</div>
     <p class="muted">${archived ? 'Здесь сохранён итог сыгранного вечера. В новой встрече можно выбрать решения заново.' : 'Во время встречи отмеченные решения появятся в «Итоге вечера». Пояснения остаются у мастера.'}</p>
@@ -116,8 +116,12 @@ export function outcomeAction(campaign: Campaign, act: string, target: HTMLEleme
     });
   if (act !== 'outcome') {
     const input = target.closest('.own-outcome')?.querySelector('input');
-    const words =
-      act === 'outcome-remove' ? '' : (input?.value ?? '').trim().replace(/\s+/g, ' ').slice(0, 90);
+    const words = act === 'outcome-remove' ? '' : (input?.value ?? '').trim().replace(/\s+/g, ' ');
+    if (input && words.length > 4000) {
+      input.setCustomValidity('Сократите исход до 4000 знаков. Текст остался в поле.');
+      input.reportValidity();
+      return false;
+    }
     if (!words && act !== 'outcome-remove') return true;
     if (own && own !== words && current.includes(own)) record(own, false);
     store.set(ownKey(campaign, chapter), words);

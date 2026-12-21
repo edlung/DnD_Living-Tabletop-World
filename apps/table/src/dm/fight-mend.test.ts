@@ -2,7 +2,17 @@ import { describe, expect, it } from 'vitest';
 
 import type { Campaign, Encounter, Hero } from '../data.ts';
 import type { FightState } from '../link.ts';
-import { damage, freshFight, heroStatus, leave, nextTurn } from './fight-state.ts';
+import { tagDeclarations, settleReceipts } from './fight-receipts.ts';
+import {
+  moveFighter,
+  keepHeroHp,
+  setTemp,
+  damage,
+  freshFight,
+  heroStatus,
+  leave,
+  nextTurn,
+} from './fight-state.ts';
 import { heroJoins, setInitiative, stepBack, whatWas } from './fight-mend.ts';
 
 const sheet = {
@@ -98,4 +108,68 @@ describe('mending a fight', () => {
     expect(back.event).toBe('Финн возвращается в бой (инициатива 12)');
     expect(heroJoins(back, finn, { x: 6, y: 5 }, 20)).toBe(back);
   });
+});
+
+it('does not revive a manually injured hero or silently replace temporary HP on late entry', () => {
+  const late = { hero: 'finn', hp: 20, max: 20, saves: { ok: 0, fail: 0 }, at: 123 };
+  const manual = keepHeroHp(fight(), 'finn', 20);
+  for (const hp of [0, 11]) {
+    const before = damage(manual, 'finn', 20 - hp).state;
+    const after = heroStatus(before, late);
+    expect(after.fighters[1]).toMatchObject({ hp, byDm: true });
+    expect(after.event).toBe(before.event);
+  }
+  expect(heroStatus(setTemp(manual, 'finn', 5), late).fighters[1]).toMatchObject({
+    temp: 5,
+    byDm: true,
+  });
+  expect(heroStatus(manual, late).fighters[1]?.byDm).toBe(false);
+});
+
+it('withdraws only the pending damage from the last step, leaving earlier offers and accepted damage', () => {
+  const start = heroStatus(fight(), {
+    hero: 'finn',
+    hp: 20,
+    max: 20,
+    saves: { ok: 0, fail: 0 },
+    at: 1,
+  });
+  const before = tagDeclarations(start, damage(start, 'finn', 3).state);
+  const hit = tagDeclarations(before, damage(before, 'finn', 4).state);
+  const id = hit.log?.at(-1)?.hurtId ?? '';
+  expect(id).toBeTruthy();
+  expect(stepBack(before, hit).log).toEqual(before.log);
+  const settled = settleReceipts(hit, 'finn', [{ id, lost: 4 }], false);
+  expect(stepBack(before, settled).log?.at(-1)?.accepted).toBe(4);
+});
+
+it('charges multiple moves in one turn, honors terrain and restores the previous distance on undo', () => {
+  const first = fight(),
+    f = first.fighters[0];
+  if (!f) throw Error('no fighter');
+  const a = moveFighter(first, [20, 20], f.id, 3, 0, 15);
+  const b = moveFighter(a, [20, 20], f.id, 6, 0, 15);
+  expect(b.fighters[0]?.walked).toBe(30);
+  expect(stepBack(a, b).fighters[0]?.walked).toBe(15);
+  expect(nextTurn(b).fighters[0]?.walked ?? 0).toBe(0);
+});
+
+it('counts a late phone acceptance after undo once and asks for reconciliation privately', () => {
+  const start = heroStatus(fight(), {
+    hero: 'finn',
+    hp: 20,
+    max: 20,
+    saves: { ok: 0, fail: 0 },
+    at: 1,
+  });
+  const hit = tagDeclarations(start, damage(start, 'finn', 5).state);
+  const receipts = [{ id: hit.log?.at(-1)?.hurtId ?? '', lost: 4 }];
+  const undone = stepBack(start, hit);
+  const confirmed = settleReceipts(undone, 'finn', receipts, true);
+  expect(confirmed.fighters[1]?.hp).toBe(16);
+  expect(confirmed.log?.at(-1)).toMatchObject({ to: 'finn', accepted: 4 });
+  expect(confirmed.log?.at(-1)?.text).toContain('Согласуйте');
+  expect(confirmed.event).toBe(undone.event);
+  expect(settleReceipts(confirmed, 'finn', receipts, true)).toBe(confirmed);
+  expect(settleReceipts(undone, 'asya', receipts, true)).toBe(undone);
 });

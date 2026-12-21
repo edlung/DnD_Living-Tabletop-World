@@ -36,6 +36,10 @@ export interface Fighter {
   readonly heard?: number;
   /** The DM keeps this hero's hit points in the fight: no phone tells them (offline Stage 1440). */
   readonly byDm?: boolean;
+  readonly manual?: boolean;
+  readonly walked?: number;
+  readonly lastMove?: number;
+  readonly dash?: boolean;
 }
 
 /** A line of the fight's log; a public one may be shown on the TV. */
@@ -63,6 +67,8 @@ export interface FightState {
   readonly turn: number;
   readonly fighters: readonly Fighter[];
   readonly log?: readonly LogLine[];
+  /** Offers cancelled on this DM device while their phone could still be offline. */
+  readonly withdrawn?: readonly { readonly id: string; readonly hero: string }[];
   /** The last public line, for the TV. */
   readonly event?: string | null;
 }
@@ -103,6 +109,7 @@ export interface TvState {
 export interface PublicRoll {
   readonly hero?: string;
   readonly combat?: true;
+  readonly askId?: string;
   readonly campaign: string;
   readonly result: RollResult;
   /** A player's roll from the relay (ADR 0077): whose it is, and what is rolled, for the TV. */
@@ -280,6 +287,11 @@ export function show(campaign: string, view: TvView, call: CheckCall | null = nu
 export function rollOnTable(roll: PublicRoll): void {
   // A player's roll may come to two tabs of the book at once (ADR 0077): thrown once.
   if (!fresh(`roll:${roll.campaign}:${roll.result.id}`)) return;
+  if (roll.askId) {
+    const publicRoll = { ...roll };
+    delete publicRoll.askId;
+    roll = publicRoll;
+  }
   send({ ltw: MARK, type: 'roll', roll });
   bus.dispatchEvent(new CustomEvent('roll', { detail: roll }));
 }

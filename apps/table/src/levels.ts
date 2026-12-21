@@ -153,3 +153,10 @@ export function atLevel(sheet: Sheet, target: number): Sheet {
       : {}),
   };
 }
+
+/** An offline code sets a floor. Once the DM leads, a correction can go back to the printed sheet. */
+export function cardLevel(written: number, from: number, saved: number | null, led: boolean) {
+  const initial = Math.max(written, Math.min(MAX_LEVEL, from));
+  const lowest = led ? written : initial;
+  return { lowest, at: Math.min(MAX_LEVEL, Math.max(lowest, saved ?? initial)) };
+}

@@ -246,13 +246,19 @@ describe('a fight at the table', () => {
     };
     let state = keepHeroHp(freshFight(campaign, encounter), 'finn', 20);
     state = damage(state, 'finn', 5).state;
-    state = heroStatus(state, {
-      hero: 'finn',
-      hp: 11,
-      max: 22,
-      saves: { ok: 0, fail: 0 },
-      at: 1000,
-    });
+    state = heroStatus(
+      state,
+      {
+        hero: 'finn',
+        hp: 11,
+        max: 22,
+        saves: { ok: 0, fail: 0 },
+        at: 1000,
+      },
+      0,
+      true,
+    ); // the DM explicitly chose this phone
+    expect(state.log?.at(-1)?.text).toContain('хиты переданы телефону');
     expect(finn(state)).toMatchObject({ hp: 11, maxHp: 22, byDm: false });
     expect(keptHere(finn(state))).toBe(false);
     expect(phoneSilent(finn(state), 1000 + 60_000)).toBe(false);

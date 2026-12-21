@@ -8,7 +8,7 @@ import { addBook, listBooks, removeBook, type ShelfBook } from './packs/library.
 import { findData, findMarkup, keepFromShelf, mountFind, paintKeeping } from './library-find.ts';
 import { KEEPING_WORDS, keeping, unsaved } from './keep.ts';
 import { saveStateToFile } from './keep-file.ts';
-import { forgetHero, myHeroesMarkup } from './my-heroes.ts';
+import { nameGroupHere, forgetHero, myHeroesMarkup } from './my-heroes.ts';
 import { canScan, nativeApp, scanHero } from './native.ts';
 import { onUpdated, UPDATED_WORDS } from './offline.ts';
 import { takeCopy } from './packs/state-copies.ts';
@@ -147,6 +147,13 @@ export async function mountShelf(app: HTMLElement): Promise<() => void> {
   const onClick = (event: MouseEvent) => {
     const target = event.target as Element;
     if (groups.press(target)) return;
+    const alias = target.closest<HTMLElement>('[data-alias]')?.dataset['alias'];
+    if (alias) {
+      const name = nameGroupHere(alias);
+      for (const item of app.querySelectorAll<HTMLElement>('[data-group-label]'))
+        if (item.dataset['groupLabel'] === alias) item.textContent = name;
+      return;
+    }
     const remove = target.closest<HTMLElement>('[data-remove]');
     const keep = target.closest<HTMLElement>('[data-keep]');
     const forget = target.closest<HTMLElement>('[data-forget]');

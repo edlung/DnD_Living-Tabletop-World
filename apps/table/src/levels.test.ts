@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import type { Sheet } from './data.ts';
-import { atLevel } from './levels.ts';
+import type { Campaign, Sheet } from './data.ts';
+import { atLevel, cardLevel } from './levels.ts';
+import { baseLevel } from './party.ts';
 import { level, proficiency } from './sheet.ts';
 
 const sheet = (classId: string, con: number, max: number, slots: number[]): Sheet =>
@@ -53,4 +54,20 @@ describe('a hero at a higher level (SRD 5.2.1)', () => {
     ]);
     expect(atLevel(sheet('cleric', 14, 24, []), 4).spellSlots.max.every((n) => n === 0)).toBe(true);
   });
+});
+
+it('keeps the written level as the floor when the DM opens a book already raised to five', () => {
+  const original = sheet('fighter', 16, 31, []);
+  const campaign = (hero: object) => ({ heroes: [hero] }) as unknown as Campaign;
+  expect(baseLevel(campaign({ sheet: original }))).toBe(3);
+  expect(baseLevel(campaign({ sheet: atLevel(original, 5), baseLevel: 3 }))).toBe(3);
+});
+
+it('uses the level in a code offline and allows a linked book to correct it down to the written level', () => {
+  expect(cardLevel(3, 5, null, false)).toEqual({ at: 5, lowest: 5 });
+  expect(cardLevel(3, 5, 4, false)).toEqual({ at: 5, lowest: 5 });
+  expect(cardLevel(3, 5, 4, true)).toEqual({ at: 4, lowest: 3 });
+  expect(cardLevel(3, 5, null, true)).toEqual({ at: 5, lowest: 3 });
+  expect(cardLevel(3, 5, 1, true)).toEqual({ at: 3, lowest: 3 });
+  expect(cardLevel(3, 5, 21, true)).toEqual({ at: 20, lowest: 3 });
 });

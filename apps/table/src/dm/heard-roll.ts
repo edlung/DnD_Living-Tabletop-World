@@ -19,13 +19,14 @@ const parts = (roll: PublicRoll) => {
 /** The way of the scene's check a roll is, when it is one with a difficulty. */
 export function heardWay(roll: PublicRoll, check: Check | null | undefined): Option | undefined {
   const { kind, title } = parts(roll);
-  return (check?.options ?? []).find((option) => {
+  const matches = (check?.options ?? []).filter((option) => {
     if (!option.dc) return false;
     const { kind: wanted, skill, ability } = option.check;
     if (wanted === 'skill') return !kind && SKILLS[skill ?? '']?.name === title;
     const named = ability && ability in ABILITY ? ABILITY[ability as Ability].name : null;
     return named === title && kind === (wanted === 'save' ? 'спасбросок' : 'проверка');
   });
+  return matches.every((m) => m.dc === matches[0]?.dc) ? matches[0] : undefined;
 }
 
 export function heardWords(roll: PublicRoll, check: Check | null | undefined): string {
@@ -52,8 +53,13 @@ export function heardRoll(
   tray: { heard: (total: number, words: string) => string },
   roll: PublicRoll,
   check: Check | null | undefined,
+  origin = '',
 ): string {
-  const words = tray.heard(roll.result.total, heardWords(roll, check));
+  const words = tray.heard(
+    roll.result.total,
+    (origin ? origin + ' · ' : '') + heardWords(roll, check),
+  );
+  if (origin) return words;
   // Under the «Бросок» steps that ask this very roll; another roll is the toast's and the log's.
   const way = heardWay(roll, check)?.check;
   if (way) {
@@ -62,7 +68,8 @@ export function heardRoll(
       : `[data-kind="${way.kind}"][data-ability="${way.ability ?? ''}"]`;
     for (const tools of root.querySelectorAll<HTMLElement>('.step-roll')) {
       const line = tools.querySelector<HTMLElement>('.step-heard');
-      if (!line || !tools.querySelector(`[data-act="call"]${mark}`)) continue;
+      const dc = heardWay(roll, check)?.dc;
+      if (!line || !tools.querySelector(`[data-act="call"]${mark}[data-dc="${dc}"]`)) continue;
       line.hidden = false;
       line.textContent = words;
     }

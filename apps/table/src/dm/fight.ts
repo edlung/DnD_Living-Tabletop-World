@@ -1,32 +1,22 @@
+import { attempt, spec, fighter } from './fight-attempt.ts';
 import type { Campaign } from '../data.ts';
-import { CONDITIONS, isCondition } from '../fight/conditions.ts';
-import {
-  attackMode,
-  attackRangeFt,
-  closeCritical,
-  coverBonus,
-  damageFormula,
-  distanceFt,
-  freeCellNear,
-  outcome,
-} from '../fight/rules.ts';
+import { isCondition } from '../fight/conditions.ts';
+import { attackRangeFt, damageFormula, distanceFt, freeCellNear } from '../fight/rules.ts';
 import { h, icon, raw } from '../html.ts';
 import { show, type FightState } from '../link.ts';
-import { parse, roll, type RollResult, type RollSpec } from '../roll.ts';
+import { roll, type RollResult, type RollSpec } from '../roll.ts';
 import { dmText } from './cards.ts';
 import { initiativeRoll } from '../fight/initiative.ts';
-import { critFrom, keptD20 } from '../player/subclass.ts';
 import {
+  attackBlocked,
   addCondition,
   delay,
   gridOf,
-  isDown,
   join,
   keepHeroHp,
   leave,
   removeCondition,
   setConcentration,
-  write,
 } from './fight-state.ts';
 import { gaugeLine } from './fight-gauge.ts';
 import { fightSheet, foeBlocks } from './fight-sheet.ts';
@@ -34,6 +24,8 @@ import { areaPress, toggled } from './fight-area.ts';
 import { attackOf } from './fight-attacks.ts';
 import { turnPress } from './fight-owed.ts';
 import { hurt, typed } from './fight-keys.ts';
+import { chooseHealth } from './health-choice.ts';
+import { allowMove } from './fight-moved.ts';
 import { heroJoins } from './fight-mend.ts';
 import {
   encounterOf,
@@ -46,7 +38,7 @@ import {
   undo,
   type Local,
 } from './fight-store.ts';
-import { focus, ui, type Attempt, type Keypad } from './fight-ui.ts';
+import { focus, ui, type Keypad } from './fight-ui.ts';
 import { defeatFork } from './forks.ts';
 import { riseAfter } from './fight-gentle.ts';
 import { summary } from './fight-summary.ts';
@@ -117,110 +109,6 @@ export function startFight(campaign: Campaign, key: string): void {
   start(campaign, encounter);
 }
 
-function spec(formula: string, label: string, mode: RollSpec['mode'] = null): RollSpec {
-  return { ...parse(formula, label), mode };
-}
-
-const fighter = (state: FightState, id: string | undefined) =>
-  state.fighters.find((f) => f.id === id);
-
-/** An attack's outcome against the target, rolled by the book (a foe's) or heard (a hero's). */
-function attempt(
-  campaign: Campaign,
-  found: Local,
-  attackerId: string,
-  targetId: string,
-  attackIndex: number | null,
-  heard?: { total: number; natural: 'twenty' | 'one' | null; face?: number | null },
-): FightState {
-  const encounter = encounterOf(campaign, found.state.encounter);
-  let state = found.state;
-  const a = fighter(state, attackerId);
-  const t = fighter(state, targetId);
-  if (!encounter || !a || !t) return state;
-  const block = attackOf(campaign, encounter, a, attackIndex);
-  const distance = distanceFt(a, t);
-  const coverCell = (encounter.battlefield.cover ?? []).find((c) => c.x === t.x && c.y === t.y);
-  const cover = coverBonus(coverCell?.level);
-  const enemyClose = state.fighters.some(
-    (f) =>
-      f.side !== a.side &&
-      !isDown(f) &&
-      distanceFt(a, f) <= 5 &&
-      !(f.conditions ?? []).some((c) => CONDITIONS[c.id].incapacitated),
-  );
-  const reasoned = attackMode({
-    attack: block ?? { reachFt: 1000 },
-    attacker: a.conditions ?? [],
-    target: t.conditions ?? [],
-    distance,
-    enemyClose,
-  });
-  let total: number;
-  let natural: 'twenty' | 'one' | null;
-  let face = heard?.face ?? null;
-  const label = block?.name ?? 'Атака';
-  if (block && !heard) {
-    const result = roller(
-      spec(
-        `1к20${block.bonus < 0 ? '' : '+'}${String(block.bonus)}`,
-        `${a.name}: ${block.name}`,
-        reasoned.mode,
-      ),
-    );
-    total = result.total;
-    natural = result.natural;
-    // A hero's weapon rolled by the book (playtest finding 10): the d20's face, for a Champion.
-    face = keptD20(result);
-  } else {
-    total = heard?.total ?? 0;
-    natural = heard?.natural ?? null;
-  }
-  const ac = (t.ac ?? 10) + cover;
-  let verdict = outcome(total, natural, ac);
-  // A Champion's 19 (18 from the 15th level) is a critical hit too (offline Stage 1410).
-  const sheet =
-    a.kind === 'hero' ? campaign.heroes.find((hero) => hero.key === a.source)?.sheet : null;
-  const champion = sheet && natural !== 'twenty' && face && face >= critFrom(sheet) ? face : null;
-  if (champion) verdict = 'critical';
-  if (verdict === 'hit' && closeCritical(t.conditions ?? [], distance)) verdict = 'critical';
-  const said =
-    verdict === 'miss'
-      ? `${a.name} промахивается по цели: ${t.name}`
-      : verdict === 'critical'
-        ? `${a.name}: критическое попадание по цели ${t.name}!`
-        : `${a.name} попадает по цели: ${t.name}`;
-  state = write(state, { text: said, public: true });
-  ui.lastTarget.set(a.id, t.id);
-  const tried: Attempt = {
-    attacker: a.id,
-    target: t.id,
-    attack: block ? attackIndex : null,
-    label,
-    total,
-    natural,
-    ac,
-    cover,
-    outcome: verdict,
-    ...(champion ? { champion } : {}),
-    // A hero rolled already: the reasons are said, the mode was the player's.
-    mode: block && !heard ? reasoned.mode : null,
-    reasons: block
-      ? [
-          ...(reasoned.outOfReach
-            ? [`цель дальше, чем достаёт атака (${String(distance)} фт)`]
-            : []),
-          ...reasoned.reasons,
-        ]
-      : [],
-    damage: null,
-    applied: false,
-  };
-  ui.mode = { kind: 'result', attempt: tried };
-  ui.picked = a.id;
-  return state;
-}
-
 /**
  * The fight's own presses. Returns `redraw` when the sheet changed, `page` when the leaf must be
  * drawn again (the fight ended or closed), false when the press was not the fight's.
@@ -236,6 +124,31 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
   const id = target.dataset['id'] ?? '';
   let state = found.state;
   const mode = ui.mode;
+  const attackerId =
+    mode.kind === 'result'
+      ? mode.attempt.attacker
+      : mode.kind === 'target'
+        ? mode.attacker
+        : mode.kind === 'keypad' && (mode.purpose === 'hit' || mode.purpose === 'attack')
+          ? (mode.attempt?.attacker ?? mode.target)
+          : null;
+  if (
+    (act === 'fight-attack' ||
+      act === 'fight-hero-damage' ||
+      (act === 'fight-keypad' && target.dataset['purpose'] === 'attack')) &&
+    attackBlocked(fighter(state, id))
+  )
+    return false;
+  if (
+    attackerId &&
+    attackBlocked(fighter(state, attackerId)) &&
+    act !== 'fight-idle' &&
+    act !== 'fight-undo'
+  ) {
+    ui.notice = 'Атака недоступна. Проверьте состояние героя.';
+    ui.mode = { kind: 'idle' };
+    return 'redraw';
+  }
   // Each step of the DM's can be taken back («Отменить», offline Stage 1460).
   const commit = (next: FightState) => {
     remember(campaign, found);
@@ -318,6 +231,25 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.mode = { ...mode, attacker: id };
       ui.picked = id;
       return 'redraw';
+    case 'fight-combine':
+      if (mode.kind === 'target' && mode.damage !== undefined && mode.extra)
+        ui.mode = { ...mode, damage: mode.damage + mode.extra, extra: 0 };
+      else if (
+        mode.kind === 'result' &&
+        mode.attempt.damage !== null &&
+        !mode.attempt.applied &&
+        mode.attempt.extra
+      )
+        ui.mode = {
+          ...mode,
+          attempt: { ...mode.attempt, damage: mode.attempt.damage + mode.attempt.extra, extra: 0 },
+        };
+      return 'redraw';
+    case 'fight-dash':
+    case 'fight-forced':
+      commit(allowMove(state, id, act === 'fight-dash'));
+      ui.notice = null;
+      return 'redraw';
     case 'fight-delay':
       commit(delay(state));
       ui.picked = null;
@@ -361,6 +293,13 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     case 'fight-hero-damage':
       ui.mode = { kind: 'keypad', target: id, purpose: 'hit', value: '' };
       return 'redraw';
+    case 'fight-hp-phone':
+    case 'fight-hp-offer': {
+      const next = chooseHealth(campaign.id, state, id, target, act === 'fight-hp-phone');
+      if (next === state) return false;
+      save(campaign, { ...found, state: next }, false);
+      return 'redraw';
+    }
     case 'fight-hero-keep': {
       const key = fighter(state, id)?.source ?? id;
       const sheet = campaign.heroes.find((hero) => hero.key === key)?.sheet;
@@ -462,7 +401,7 @@ export function pick(campaign: Campaign, found: Local, id: string, override = fa
   }
   if (mode.kind === 'target' && id !== mode.attacker) {
     const attacker = fighter(found.state, mode.attacker);
-    if (!attacker || isDown(attacker)) {
+    if (!attacker || attackBlocked(attacker)) {
       ui.mode = { kind: 'idle' };
       ui.notice = 'Герой без сознания и не атакует.';
       return true;
@@ -486,7 +425,7 @@ export function pick(campaign: Campaign, found: Local, id: string, override = fa
         ui.mode = { ...mode, far: id };
         return true;
       }
-      state = attempt(campaign, found, mode.attacker, id, mode.attack, mode.heard);
+      state = attempt(campaign, found, mode.attacker, id, mode.attack, roller, mode.heard);
     }
     remember(campaign, found);
     save(campaign, { ...found, state }, false);

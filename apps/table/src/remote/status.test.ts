@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { deviceWord, readDevice } from './status.ts';
+import { deviceWord, readDevice, readRemoteStatus } from './status.ts';
 
 describe('the device a hero’s status comes from', () => {
   it('is read only when well-formed', () => {
@@ -24,4 +24,13 @@ describe('the device a hero’s status comes from', () => {
     kept.set('device', 'NOT A WORD');
     expect(deviceWord(get, set)).not.toBe('NOT A WORD');
   });
+});
+
+it('reads optional no-dice results without discarding HP on an older or malformed status', () => {
+  const base = { v: 1, campaign: 'c', hero: 'finn', hp: 0, max: 31, saves: { ok: 0, fail: 0 } };
+  const read = (extra: object) => readRemoteStatus({ ...base, ...extra }, 'c', ['finn'], 5);
+  const marks = { skipped: ['abcdef123456'], autoFailed: ['aaaa1234'] };
+  expect(read(marks)).toEqual({ ...read({}), ...marks });
+  expect(read({ skipped: ['x!'], autoFailed: Array<string>(33).fill('abcdef') })).toEqual(read({}));
+  expect(read({ hero: 'other', ...marks })).toBeNull();
 });

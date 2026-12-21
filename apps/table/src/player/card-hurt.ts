@@ -16,7 +16,15 @@ const receiptKey = (campaign: string, hero: string) => `hurt-receipts:${campaign
 export const hurtReceipts = (campaign: string, hero: string): HurtReceipt[] =>
   store.get<HurtReceipt[]>(receiptKey(campaign, hero), []);
 
+export function pendingDamage(campaign: string, hero: string): string[] {
+  return store
+    .get<Hurt[]>(`hurtqueue:${campaign}:${hero}`, [])
+    .slice(0, 32)
+    .map((h) => h.id);
+}
+
 export function bindHurt(host: HandHost): {
+  readonly withdraw: (ids: readonly string[]) => void;
   readonly heard: (hurt: Hurt) => void;
   readonly finishEdit: (lost?: number) => void;
   readonly stop: () => void;
@@ -78,6 +86,19 @@ export function bindHurt(host: HandHost): {
       store.set(seenKey, [...seen, hurt.id].slice(-MAX_SEEN));
       waiting = [...waiting, hurt];
       store.set(queueKey, waiting);
+      paint();
+    },
+    withdraw: (ids) => {
+      const removed = new Set(ids);
+      const seen = store.get<string[]>(seenKey, []);
+      store.set(seenKey, [...new Set([...seen, ...ids])].slice(-MAX_SEEN));
+      const close = editing && removed.has(waiting[0]?.id ?? '');
+      waiting = waiting.filter((h) => !removed.has(h.id));
+      store.set(queueKey, waiting);
+      if (close) {
+        editing = false;
+        host.closeEdit();
+      }
       paint();
     },
     finishEdit: (lost) => {

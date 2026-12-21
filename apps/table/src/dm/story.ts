@@ -1,3 +1,4 @@
+import { postcards } from './postcards.ts';
 import { includeLine, splitLimits } from './limits.ts';
 import { sceneClues } from './scene-clues.ts';
 import { lengthFact } from '../length.ts';
@@ -251,8 +252,10 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
   const fights = campaign.encounters.filter((e) => page.encounters?.includes(e.key));
   const clues = sceneClues(campaign, chapter, page);
   const found = marksOf(campaign).found;
-  const handouts = campaign.handouts.filter((x) =>
-    page.text.toLowerCase().includes(x.title.toLowerCase().slice(0, 14)),
+  const handouts = campaign.handouts.filter(
+    (x) =>
+      !(n === 12 && index === 0 && x.key === 'handout-postcard') &&
+      page.text.toLowerCase().includes(x.title.toLowerCase().slice(0, 14)),
   );
   return {
     head: `${evening(n)} · ${chapter.title}`,
@@ -300,6 +303,7 @@ export function sceneSpread(campaign: Campaign, n: number, index: number): Sprea
         ${defeatFork(campaign, f.key)}</section>`;
       })}
       ${clues.length ? h`<section><h3>Улики здесь</h3><div class="chips">${clues.map((c) => h`<span class="clue-actions" role="group" aria-label="${c.name}"><button type="button" class="tag${found.includes(c.key) ? ' is-found' : ''}" data-act="clue" data-key="${c.key}">${found.includes(c.key) ? icon('check') : ''}${c.name}</button>${foundButton(campaign, c.key)}</span>`)}</div></section>` : ''}
+      ${postcards(campaign, n, index)}
       ${handouts.length ? h`<section><h3>Раздатка</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
     </div>`,
   };
