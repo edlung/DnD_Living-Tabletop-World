@@ -63,6 +63,7 @@ export function addLine(lines: readonly JournalLine[], line: JournalLine): Journ
     last &&
     last.kind === line.kind &&
     last.text === line.text &&
+    last.bright === line.bright &&
     line.at - last.at < SAME_WITHIN_MS
   )
     return [...lines];
@@ -98,7 +99,10 @@ export function write(
   extra: Where & { readonly begins?: boolean } = {},
   now: number = Date.now(),
 ): boolean {
-  const clean = text.replace(/\s+/g, ' ').trim().slice(0, 200);
+  const clean = text
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, extra.bright?.match(/^-?end:/) ? 4200 : 200);
   if (!clean) return false;
   const { begins = BEGINS[kind], ...where } = extra;
   let lines = journalOf(campaign);

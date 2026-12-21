@@ -1,3 +1,5 @@
+import { store } from '../html.ts';
+import { rolledBackOffers } from './fight-receipts.ts';
 import type { Campaign } from '../data.ts';
 import type { FightState } from '../link.ts';
 import { HURT_BY_MAX, HURT_MAX, newId } from '../remote/hand.ts';
@@ -25,4 +27,39 @@ export function tellHurt(campaign: Campaign, before: FightState | null, after: F
       },
     });
   }
+}
+
+// The relay stores nothing. Keep withdrawn IDs on the DM's device so an offline
+// phone can recover even if it saw an offer but missed the cancellation.
+function withdraw(campaign: string, to: string, ids: string[]): void {
+  if (!ids.length || !relayAvailable()) return;
+  void sendTell(tableRoom(campaign), { v: 1, campaign, to, kind: 'withdraw', body: { ids } });
+}
+const revokedKey = (campaign: string, hero: string) => `withdrawn:${campaign}:${hero}`;
+export function retract(campaign: string, before: FightState, now: FightState): string {
+  const offers = rolledBackOffers(before, now);
+  for (const o of offers) {
+    if (o.lost !== undefined) continue;
+    const key = revokedKey(campaign, o.hero);
+    store.set(key, [...store.get<string[]>(key, []), o.id].slice(-128));
+    withdraw(campaign, o.hero, [o.id]);
+  }
+  return offers
+    .map((o) =>
+      o.lost === undefined
+        ? ` ${o.name}: запрошена отмена, сверьте лист.`
+        : o.lost
+          ? ` ${o.name}: уже снято ${o.lost}. Согласуйте возврат с игроком.`
+          : '',
+    )
+    .join('');
+}
+export function checkWithdrawn(campaign: string, hero: string, open: readonly string[]): void {
+  if (!open.length) return;
+  const revoked = new Set(store.get<string[]>(revokedKey(campaign, hero), []));
+  withdraw(
+    campaign,
+    hero,
+    open.filter((id) => revoked.has(id)),
+  );
 }

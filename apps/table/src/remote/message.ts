@@ -9,6 +9,7 @@ import { MAX_DICE, MAX_MODIFIER, type DieResult, type RollResult, type Sides } f
 export interface RemoteRoll {
   readonly hero?: string;
   readonly combat?: true;
+  readonly askId?: string;
   readonly v: 1;
   readonly campaign: string;
   /** «Финн Меднолист · проверка» */
@@ -91,6 +92,9 @@ export function readRemoteRoll(value: unknown, campaign: string): PublicRoll | n
     title,
     result,
     ...(hero ? { hero } : {}),
+    ...(typeof m['askId'] === 'string' && /^[a-z0-9]{6,16}$/.test(m['askId'])
+      ? { askId: m['askId'] }
+      : {}),
     ...(m['combat'] === true ? { combat: true } : {}),
   };
 }

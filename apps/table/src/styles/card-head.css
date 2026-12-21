@@ -118,7 +118,7 @@
   }
 }
 
-@media (min-width: 960px) and (max-height: 800px) {
+@media (min-width: 960px) {
   .sheet-side {
     display: flex;
     flex-direction: column;
@@ -131,7 +131,7 @@
     order: -1;
   }
   .sheet-side .hero-plate {
-    max-height: min(24vh, 170px);
+    max-height: clamp(150px, calc(80vh - 430px), 560px);
   }
 }
 

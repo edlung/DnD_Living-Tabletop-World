@@ -113,7 +113,7 @@ function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
   return shell(
     'Короткий отдых',
     h`<p class="sheet-now">Хиты <b class="sheet-hp">${kept.hp}</b> из ${max}</p>
-    <div class="rest-dice">
+    <p class="sheet-hint">Каждая брошенная кость тратится сразу. Полученные хиты сохранятся при закрытии.</p><div class="rest-dice">
       <span>Кости хитов: <b>${dice.left}</b> из ${dice.total} · к${dice.sides} ${signed(mod(sheet.abilities.con))}</span>
       <button type="button" class="roll-pill" data-p="hit-die" ${why ? 'disabled' : ''}>Бросить кость хитов</button>
     </div>
@@ -121,7 +121,7 @@ function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
     ${returns.length ? h`<p>В конце отдыха вернутся: ${returns.join(', ')}.</p>` : ''}
     ${recovery && usesLeft(kept, recovery.id, 1) > 0 && sheet.spellSlots.max.some((n) => n > 0) ? h`<p class="sheet-hint">${recovery.name}: ${recovery.text}</p>` : ''}
     <div class="sheet-actions">
-      <button type="button" class="paper-btn is-quiet" data-p="sheet-close">Отмена</button>
+      <button type="button" class="paper-btn is-quiet" data-p="sheet-close">Закрыть</button>
       <button type="button" class="paper-btn is-primary" data-p="short-end">Отдых окончен</button>
     </div>`,
   );

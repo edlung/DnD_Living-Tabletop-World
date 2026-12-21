@@ -1,7 +1,14 @@
 import type { Campaign, Encounter, Foe } from '../data.ts';
 import { CONDITION_IDS, CONDITIONS } from '../fight/conditions.ts';
 import { DOWN_WORD } from './fight-gentle.ts';
-import { attackRangeFt, damageFormula, deathState, distanceFt, isRanged } from '../fight/rules.ts';
+import {
+  speedNow,
+  attackRangeFt,
+  damageFormula,
+  deathState,
+  distanceFt,
+  isRanged,
+} from '../fight/rules.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import type { FightState, Fighter } from '../link.ts';
 import { ABILITIES, ABILITY, damageType, hits as hitPoints, signed } from '../words.ts';
@@ -9,7 +16,8 @@ import { relayAvailable } from '../remote/relay.ts';
 import { attackOf, attacksOf, foeOf, heroOf } from './fight-attacks.ts';
 import { movesList } from './fight-gauge.ts';
 import { owedAsk } from './fight-owed.ts';
-import { isDown, isOut, keptHere, phoneSilent } from './fight-state.ts';
+import { healthChoice } from './health-choice.ts';
+import { attackBlocked, isOut, keptHere, phoneSilent } from './fight-state.ts';
 import type { Attempt, Keypad, Mode } from './fight-ui.ts';
 
 /**
@@ -87,7 +95,8 @@ export function figureSlip(
   const active = state.fighters[state.turn]?.id === f.id;
   const foe = f.kind === 'hero' ? null : foeOf(campaign, encounter, f);
   const hero = heroOf(campaign, f);
-  const speed = foe?.statBlock.speedFt ?? hero?.sheet.speedFt ?? 30;
+  const baseSpeed = foe?.statBlock.speedFt ?? hero?.sheet.speedFt ?? 30;
+  const speed = f.hp === 0 ? 0 : speedNow(baseSpeed, f.conditions ?? []);
   const attacks = attacksOf(campaign, encounter, f);
   const perAction = foe?.statBlock.attacksPerAction ?? hero?.sheet.attacksPerAction ?? 1;
   const kept = keptHere(f);
@@ -95,12 +104,30 @@ export function figureSlip(
       <span class="eyebrow">${SIDE[f.side]}${active ? h` · <b class="flag">Ходит</b>` : ''}</span>
       <h3>${f.name}</h3></div></header>
     ${notice ? h`<p class="slip-notice" role="status">${notice}</p>` : ''}
-    <div class="slip-stats">
+    ${healthChoice(campaign.id, f)}<div class="slip-stats">
       <div><span>КД</span><b>${f.ac ?? '—'}</b></div>
       ${hpBlock(f, campaign.noDeathSaves === true)}
       <div><span>Скорость</span><b>${speed}<small> фт</small></b></div>
       <div><span>Иниц.</span><button type="button" class="init-edit" data-act="fight-keypad" data-id="${f.id}" data-purpose="init" aria-label="Инициатива ${f.init}: изменить" title="Ввести инициативу, брошенную настоящим кубиком"><b>${f.init}</b>${icon('pen')}</button></div>
     </div>
+    ${
+      speed !== baseSpeed
+        ? h`<p class="muted small">Базовая скорость — ${baseSpeed} фт. Сейчас — ${speed} фт.</p>`
+        : ''
+    }
+    ${
+      active && f.walked
+        ? h`<p class="muted small">Пройдено ${f.walked} из ${speed * (f.dash ? 2 : 1)} фт${f.dash ? ' · рывок' : ''}</p>
+     ${
+       f.walked > speed * (f.dash ? 2 : 1)
+         ? h`<div class="slip-row">
+     ${!f.dash && speed ? h`<button type="button" class="paper-btn" data-act="fight-dash" data-id="${f.id}">Рывок</button>` : ''}
+     ${f.lastMove ? h`<button type="button" class="paper-btn" data-act="fight-forced" data-id="${f.id}">Вынужденное перемещение</button>` : ''}
+     </div>`
+         : ''
+     }`
+        : ''
+    }
     ${campaign.noDeathSaves && f.kind === 'hero' && f.hp === 0 ? h`<p class="slip-down" role="status">${DOWN_WORD}</p>` : ''}
     ${
       kept
@@ -114,15 +141,15 @@ export function figureSlip(
     ${
       phoneSilent(f)
         ? h`<div class="slip-takeover"><button type="button" class="paper-btn" data-act="fight-hero-keep" data-id="${f.id}">Вести хиты здесь</button>
-      <p class="muted small">Телефона нет или он молчит — книга поведёт хиты героя сама. Выйдет телефон на связь — его числа заменят эти.</p></div>`
+      <p class="muted small">Телефона нет или он молчит — книга поведёт хиты героя сама. При расхождении с телефоном вы выберете, какие числа оставить.</p></div>`
         : ''
     }
     ${conditionChips(f)}
     ${
       attacks.length
-        ? h`<section class="slip-attacks"><h4>Атаки${perAction > 1 ? h` <small>${perAction} за действие</small>` : ''}</h4>${hero ? h`<p class="muted small">У героя нет телефона: книга бросит за него.</p>` : ''}${attacks.map(
+        ? h`<section class="slip-attacks"><h4>Атаки${perAction > 1 ? h` <small>${perAction} за действие</small>` : ''}</h4>${hero ? h`<p class="muted small">${attackBlocked(f) ? 'Сейчас герой не может атаковать.' : 'Мастер может бросить за героя.'}</p>` : ''}${attacks.map(
             (a, index) =>
-              h`<button type="button" class="attack-btn" data-act="fight-attack" data-id="${f.id}" data-attack="${index}" ${isDown(f) ? 'disabled' : ''}>
+              h`<button type="button" class="attack-btn" data-act="fight-attack" data-id="${f.id}" data-attack="${index}" ${attackBlocked(f) ? 'disabled' : ''}>
                 <b>${a.name}</b><span>${signed(a.bonus)} к попаданию · ${damageFormula(a.damage).replace('-', '−')} ${damageType(a.damage.type)} · ${isRanged(a) ? `${String(a.normalRangeFt ?? attackRangeFt(a))}/${String(attackRangeFt(a))} фт` : `${String(a.reachFt ?? 5)} фт`}</span></button>`,
           )}</section>`
         : ''
@@ -131,8 +158,8 @@ export function figureSlip(
     ${
       f.kind === 'hero'
         ? h`<section class="slip-attacks"><h4>${attacks.length ? 'Бросок настоящими кубиками' : 'Атака героя'}</h4><p class="muted small">${attacks.length ? 'Игрок бросил сам — введите число, которое он назвал.' : 'Игрок бросает на телефоне — бросок придёт сюда сам. Без сети введите число, которое он назвал.'}</p>
-          <div class="slip-row"><button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="attack" ${isDown(f) ? 'disabled' : ''}>Атака: ввести число</button>
-          <button type="button" class="paper-btn is-hurt" data-act="fight-hero-damage" data-id="${f.id}" ${isDown(f) ? 'disabled' : ''}>Урон: ввести число</button></div></section>`
+          <div class="slip-row"><button type="button" class="paper-btn" data-act="fight-keypad" data-id="${f.id}" data-purpose="attack" ${attackBlocked(f) ? 'disabled' : ''}>Атака: ввести число</button>
+          <button type="button" class="paper-btn is-hurt" data-act="fight-hero-damage" data-id="${f.id}" ${attackBlocked(f) ? 'disabled' : ''}>Урон: ввести число</button></div></section>`
         : ''
     }
     ${
@@ -185,6 +212,7 @@ export function targetSlip(
         ? `${attack?.name ?? 'Атака'} ${String(mode.heard.total)}: по кому?`
         : `${attack?.name ?? 'Атака'}: по кому?`;
   return h`${back}<header class="slip-head">${face(attacker)}<div><span class="eyebrow">${attacker.name}</span><h3>${what}</h3></div></header>
+    ${mode.damage !== undefined ? damageChoices(mode.damage, mode.extra) : ''}
     ${owedAsk(state, mode)}
     ${notice ? h`<p class="slip-notice" role="status">${notice}</p>` : ''}
     ${
@@ -237,7 +265,7 @@ export function resultSlip(
             ? h`<p class="slip-done">${isHero ? `${target.name} получает ${String(a.damage)} урона — ${relayAvailable() ? 'число ушло на телефон игрока, он принимает его там' : 'игрок отмечает сам'}.` : `Снято: ${hitPoints(a.damage)}.`}</p>
               <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-idle">Готово</button></div>`
             : h`${owedAsk(state, { kind: 'result', attempt: a, asked })}<div class="damage-line"><span>Урон</span><b>${a.damage}</b></div>
-              <div class="slip-row"><button type="button" class="paper-btn is-primary is-hurt" data-act="fight-apply">${isHero ? `${target.name}: −${hitPoints(a.damage)}` : `Снять ${hitPoints(a.damage)}`}</button>
+              ${damageChoices(a.damage, a.extra)}<div class="slip-row"><button type="button" class="paper-btn is-primary is-hurt" data-act="fight-apply" >${isHero ? `${target.name}: −${hitPoints(a.damage)}` : `Снять ${hitPoints(a.damage)}`}</button>
               <button type="button" class="paper-btn" data-act="fight-keypad" data-id="${target.id}" data-purpose="hit">Другое число</button></div>`
         : h`<div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-idle">Готово</button></div>`
     }`;
@@ -325,4 +353,9 @@ export function endSlip(): Html {
   return h`${back}<header class="slip-head"><div><span class="eyebrow">Бой</span><h3>Закончить бой?</h3></div></header>
     <p>Книга покажет итог: раунды, кто пал, кто сколько нанёс и получил. Телевизор вернётся к месту.</p>
     <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-end">Закончить и подвести итог</button></div>`;
+}
+
+function damageChoices(amount: number, extra?: number): Html {
+  return h`<div class="slip-row">${extra ? h`<button type="button" class="paper-btn" data-act="fight-combine">Скрытая атака · добавить ${extra} (всего ${amount + extra})</button>` : ''}
+ <button type="button" class="paper-btn" data-act="fight-area">Применить ${amount} по области</button></div>`;
 }

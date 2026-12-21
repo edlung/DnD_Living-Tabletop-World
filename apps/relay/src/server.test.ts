@@ -188,7 +188,7 @@ describe('the relay over HTTP', () => {
 
   it('passes a hero’s kept state to the book and the book’s copy back to the cards (ADR 0088)', async () => {
     const book = await listen();
-    const card = await listen(`/relay/v1/rooms/${room}/cards`);
+    const card = await listen(`/relay/v1/rooms/${room}/cards?campaign=c&hero=finn`);
     const kept = `/relay/v1/rooms/${room}/kept`;
     const restore = `/relay/v1/rooms/${room}/restore`;
     // More than a roll's body: what a player wrote down rides along.
@@ -234,7 +234,7 @@ describe('the relay over HTTP', () => {
 
   it('passes the book’s word to the cards only, by its envelope (ADR 0095)', async () => {
     const book = await listen();
-    const card = await listen(`/relay/v1/rooms/${room}/cards`);
+    const card = await listen(`/relay/v1/rooms/${room}/cards?campaign=c&hero=tess`);
     const path = `/relay/v1/rooms/${room}/tell`;
     const message = {
       v: 1,
@@ -353,5 +353,51 @@ describe('the relay over HTTP', () => {
     book.res.destroy();
     card.res.destroy();
     tv.res.destroy();
+  });
+
+  it('only counts the addressed open card and preserves the common stream', async () => {
+    const base = `/relay/v1/rooms/${room}`;
+    const post = (message: object) =>
+      call('POST', base + '/tell', JSON.stringify(message), { origin: ORIGIN });
+    const other = await listen(base + '/cards?campaign=c&hero=tess');
+    const unbound = await listen(base + '/cards');
+    const letter = {
+      v: 1,
+      campaign: 'c',
+      kind: 'gift',
+      to: 'finn',
+      body: { id: 'aaa111', note: 'только Финну' },
+    };
+    const onOther = other.next('tell'),
+      onOld = unbound.next('tell');
+    expect((await post(letter)).text).toBe('{"heard":0}');
+    const card = await listen(base + '/cards?campaign=c&hero=finn');
+    const onCard = card.next('tell');
+    expect((await post({ ...letter, v: 2 })).text).toBe('{"heard":1}');
+    expect(JSON.parse(await onCard)).toEqual(letter);
+    const all = { ...letter, to: null, body: { id: 'bbb222', note: 'для всех' } };
+    expect((await post(all)).text).toBe('{"heard":3}');
+    expect(JSON.parse(await onOther)).toEqual(all);
+    expect(JSON.parse(await onOld)).toEqual(all);
+    for (const x of [card, other, unbound]) x.res.destroy();
+  });
+
+  it('keeps a personal gift off both copies of a hero and rejects ambiguous subscriptions', async () => {
+    const base = `/relay/v1/rooms/${room}`;
+    const path = base + '/cards?campaign=c&hero=finn';
+    const a = await listen(path),
+      b = await listen(path);
+    const letter = {
+      v: 2,
+      campaign: 'c',
+      kind: 'gift',
+      to: 'finn',
+      body: { id: 'aaa111', note: 'только Финну' },
+    };
+    const answer = await call('POST', base + '/tell', JSON.stringify(letter), { origin: ORIGIN });
+    expect(JSON.parse(answer.text)).toEqual({ heard: 0, ambiguous: true });
+    expect((await call('GET', path + '&hero=tess')).status).toBe(400);
+    a.res.destroy();
+    b.res.destroy();
   });
 });

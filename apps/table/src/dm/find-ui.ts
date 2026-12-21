@@ -14,6 +14,11 @@ let lastQuery = '';
 
 function resultButton(hit: FindHit): string {
   const { entry } = hit;
+  if (entry.kind === 'rule')
+    return h`<li><button type="button" class="find-hit" data-find="close">
+     <span class="find-kind">${entry.where}</span><b>${entry.title}</b>
+     <span class="find-snippet">${entry.text}</span><small>Закрыть и вернуться к игре</small>
+   </button></li>`.text;
   const act =
     entry.kind === 'person' && entry.key
       ? h`data-act="person" data-key="${entry.key}"`
@@ -81,6 +86,10 @@ export function openFind(
   field.addEventListener('input', paint);
   layer.addEventListener('click', (event) => {
     const hit = (event.target as Element).closest<HTMLElement>('.find-hit');
+    if (hit?.dataset['find'] === 'close') {
+      close();
+      return;
+    }
     if (hit) {
       // The book's own press opens it (it hears the click after this); the slip goes a moment
       // later so the press still finds its button in the book.

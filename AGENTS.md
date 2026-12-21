@@ -8,6 +8,11 @@ The model selected in the session does the work. `EFFORT_MATRIX.md` and work-ord
 
 # Living Tabletop World Agent Instructions
 
+Current owner instruction (2026-12-21) for game releases: deploy each new playable version to the
+existing VPS and verify the public game before reporting delivery. Only create ZIPs on explicit
+request. See the active section of `docs/PROJECT_WORKFLOW.md` for the Lighthouse site and checks.
+Keep deployment separate from tests and local builds.
+
 Owner request 2026-11-29 (`reviews/OWNER_OFFLINE_TABLE_2026-11-29.json`): the project's goal changed
 to offline play only — the DM's book, the TV as the DM's second screen, dice for the DM and for the
 table, the player's card with dice (`docs/OFFLINE_TABLE_PLAN.md`, ADR 0076 accepted). Stages

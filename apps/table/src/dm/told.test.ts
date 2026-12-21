@@ -3,7 +3,15 @@ import { describe, expect, it } from 'vitest';
 import type { Campaign } from '../data.ts';
 import { readScreenState } from '../remote/screen.ts';
 import type { JournalLine } from './journal.ts';
-import { row, TOLD_CHARS, TOLD_LINES, toldLast, toldStory, toldTonight } from './told.ts';
+import {
+  outcomePages,
+  row,
+  TOLD_CHARS,
+  TOLD_LINES,
+  toldLast,
+  toldStory,
+  toldTonight,
+} from './told.ts';
 
 const M = 60_000;
 const day = Date.UTC(2026, 11, 2, 18);
@@ -214,4 +222,23 @@ describe('the words on a far screen', () => {
     const cut = readScreenState(state({ ...view, title: 'я'.repeat(400) }), 'test')?.view;
     expect(cut?.kind === 'told' && cut.title.length).toBe(TOLD_CHARS);
   });
+});
+
+it('offers every outcome in full on bounded TV pages without private notes', () => {
+  const choices = ['А'.repeat(89), 'Б'.repeat(90), 'В'.repeat(91), 'Остров '.repeat(90).trim()];
+  const lines: JournalLine[] = choices.map((s, i) => ({
+    at: day + i,
+    kind: 'note',
+    text: 'Тайна',
+    bright: 'end:' + s,
+  }));
+  const pages = outcomePages(book, lines);
+  expect(pages.length).toBeGreaterThan(1);
+  const joined = pages.flatMap((p) => p.lines).join(' ');
+  for (const c of choices) expect(joined).toContain(c);
+  for (const p of pages) {
+    expect(p.lines.length).toBeLessThanOrEqual(TOLD_LINES);
+    expect(p.lines.every((l) => l.length <= TOLD_CHARS)).toBe(true);
+  }
+  expect(joined).not.toContain('Тайна');
 });

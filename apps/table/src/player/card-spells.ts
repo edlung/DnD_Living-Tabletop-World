@@ -12,14 +12,14 @@ import { upcastRolls } from './upcast.ts';
  * what the card rolls for it — the spell attack, the damage, the healing — or the saving throw its
  * target makes against the hero's spell save DC.
  */
-function slotRow(sheet: Sheet, kept: Kept, circle: number): Html {
+export function slotRow(sheet: Sheet, kept: Kept, circle: number): Html {
   const max = sheet.spellSlots.max[circle - 1] ?? 0;
   if (circle === 0 || max === 0)
     return h`<div class="slot-row"><span>${circleName(circle)}</span></div>`;
   return h`<div class="slot-row"><span>${circleName(circle)}</span>${Array.from(
     { length: max },
     (_v, i) =>
-      h`<button type="button" class="slot ${i < (kept.slots[circle - 1] ?? 0) ? 'is-spent' : ''}" data-p="slot" data-level="${circle - 1}" data-i="${i}" aria-label="Ячейка ${circle} круга"></button>`,
+      h`<button type="button" class="slot ${i < (kept.slots[circle - 1] ?? 0) ? 'is-spent' : ''}" data-p="slot" data-level="${circle - 1}" data-i="${i}" aria-pressed="${String(i < (kept.slots[circle - 1] ?? 0))}" aria-label="Ячейка ${circle} круга, ${i + 1} из ${max}"></button>`,
   )}</div>`;
 }
 

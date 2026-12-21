@@ -2,6 +2,21 @@
 
 Updated 2026-10-15. The owner's current AGENTS instructions take precedence over older process banners.
 
+## Game releases from 2026-12-21
+
+The owner requires every new playable version on the existing VPS. This supersedes earlier
+local-only delivery and ZIP requirements for this game. Build archives only on explicit request.
+The local build, CI and tests must never deploy. (Recorded by the session that built the portable
+Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
+
+1. Build the site with `pnpm run table:site` and test the edition with `pnpm run test:editions`.
+2. Publish at [the existing game](https://ltw.vardahei.tech/lighthouse/). The static site on
+   `vardahei-vps` uses `/opt/ltw-table/current` and a versioned release under `releases/`. Preserve
+   the shelf, other campaigns, existing downloads and relay. Keep the previous release for rollback.
+   A matching live version needs no redeployment.
+3. Run `pnpm run lighthouse:check-vps` against the public URL. Report the live release, link and
+   result. If publication or verification fails, report the actual running version and the blocker.
+
 ## Request — a short campaign for one player, 2026-12-20
 
 - Owner: «Сделай, только добавь мужского персонажа - игрока…»
@@ -110,6 +125,36 @@ The owner requested the merge into main and deployment to the existing VPS.
 See `work-orders/LIGHTHOUSE_SITE_2026-12-13.md`. The site build is `pnpm run table:site`.
 It includes the published Lighthouse fixes from PR 242, the offline shelf and its current packs.
 The three-hero game and illustrated references live under `editions/` with separate state.
+
+## Local playtest delivery follow-up, 2026-12-12
+
+`work-orders/TABLE_PLAYTEST_2026-12-12_RETEST_3.md` continues the previous playtest.
+The local relay matches the room, campaign and hero before delivering a personal gift.
+The book keeps the draft for retry. This is a trusted table with no identity check.
+Client and relay must be updated together. Real TCP and browser checks remain open.
+See `reports/TABLE_PLAYTEST_2026-12-12_RETEST_3.md` and `handoffs/TABLE_PLAYTEST_2026-12-12_RETEST_3.md`.
+On 2026-12-21 the owner said «Перенести и выложить»: all three passes were carried onto main
+(branch `claude/table-playtest-1212`) and deployed with the relay. The retest-3 report and handoff
+named above were never written; the routing change is covered by its unit tests and the table journeys.
+
+## Local playtest retest, 2026-12-12
+
+The owner continued the same playtest scope in `work-orders/TABLE_PLAYTEST_2026-12-12_RETEST_2.md`.
+The second local pass joins isolated book, player and TV clients via the relay over in-memory
+HTTP streams. It covers all six Lighthouse island orders and corrects request states, HP
+dialog keyboard handling, the DM's phone hint, level corrections with existing codes and group
+restore counts. The original handoff is a historical snapshot.
+See `reports/TABLE_PLAYTEST_2026-12-12_RETEST_2.md` and
+`handoffs/TABLE_PLAYTEST_2026-12-12_RETEST_2.md`. Real TCP and browser checks remain open.
+No merge or deployment.
+
+## Local playtest follow-up, 2026-12-12
+
+The owner's «приступай» after the 11 December session covers findings 01–20 for the table.
+Work order `work-orders/TABLE_PLAYTEST_2026-12-12.md` starts at `594533c8b`. The local client
+and relay changes are pending owner disposition. The network and browser checks remain open.
+See `reports/TABLE_PLAYTEST_2026-12-12.md` and `handoffs/TABLE_PLAYTEST_2026-12-12.md`.
+No merge or deployment.
 
 ## Request — the rest of the list, 2026-12-10
 

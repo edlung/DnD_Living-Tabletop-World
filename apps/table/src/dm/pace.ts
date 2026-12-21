@@ -37,7 +37,7 @@ export function paceOf(
 }
 
 /** The line at the top of a scene's left page, with «С этой минуты» to begin the count again. */
-export function paceMarkup(pace: Pace | null): string {
+export function paceMarkup(pace: Pace | null, duration?: string): string {
   if (!pace) return '';
   const state =
     pace.off > 0
@@ -46,7 +46,7 @@ export function paceMarkup(pace: Pace | null): string {
         ? `опережаете на ${spoken(-pace.off)}`
         : 'в графике';
   return h`<p class="pace" data-state="${pace.off > 0 ? 'late' : pace.off < 0 ? 'early' : 'ok'}">
-    <span>Вечер идёт ${spoken(pace.elapsed)} из ~${spoken(pace.total)} · по плану эта сцена с ${String(pace.from)}-й по ${String(pace.to)}-ю минуту · <b>${state}</b></span>
+    <span>Вечер идёт ${spoken(pace.elapsed)} · Сцены ${pace.total} мин${duration ? h` · Встреча с перерывами — ${duration}` : ''} · по плану эта сцена с ${String(pace.from)}-й по ${String(pace.to)}-ю минуту · <b>${state}</b></span>
     <button type="button" class="pace-reset" data-act="pace-reset" title="Начать отсчёт вечера с этой сцены">С этой минуты</button>
   </p>`.text;
 }

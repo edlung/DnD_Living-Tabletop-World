@@ -8,7 +8,7 @@ type Way = ReturnType<typeof waysOf>[number];
 /** «Попросить бросок на телефоне» by the ways given, where the table's phones are reachable. */
 export const askRoll = (ways: readonly Way[]): Html | '' =>
   ways.length && canHand()
-    ? h`<button type="button" class="cast is-wide is-quiet" data-act="ask-roll" data-ways="${JSON.stringify(ways.map((way) => way.check))}">${icon('people')}<span>Попросить бросок на телефоне</span></button>`
+    ? h`<button type="button" class="cast is-wide is-quiet" data-act="ask-roll" data-ways="${JSON.stringify(ways.map((way) => ({ ...way.check, dc: way.dc })))}">${icon('people')}<span>Попросить бросок на телефоне</span></button>`
     : '';
 
 /** The DM's own d20 for the scene, seen by the DM alone. */

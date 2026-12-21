@@ -2,7 +2,15 @@ import type { Sheet } from '../data.ts';
 import { CONDITIONS } from '../fight/conditions.ts';
 import { initiativeRoll } from '../fight/initiative.ts';
 import { parse, type RollSpec } from '../roll.ts';
-import { d20Penalty, failedSave, marked, rollMode, type Mode, type RollKind } from './ailments.ts';
+import {
+  unableToAttack,
+  d20Penalty,
+  failedSave,
+  marked,
+  rollMode,
+  type Mode,
+  type RollKind,
+} from './ailments.ts';
 import type { Kept } from './hero-state.ts';
 import { athleteEdge } from './subclass.ts';
 
@@ -13,7 +21,8 @@ export function cardRoll(
   kept: Kept,
   chosen: Mode,
 ): RollSpec | string {
-  if (kept.hp === 0 && data['combat'] !== undefined) return 'Герой без сознания и не атакует.';
+  if (unableToAttack(kept) && (data['combat'] !== undefined || data['label']?.endsWith(': атака')))
+    return kept.hp === 0 ? 'Герой без сознания и не атакует.' : 'Герой недееспособен и не атакует.';
   const isInitiative = data['label'] === 'Инициатива';
   const roll = isInitiative
     ? initiativeRoll(sheet)

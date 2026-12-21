@@ -130,7 +130,8 @@ export function listenCards(
 ): () => void {
   const at = base();
   if (!at || typeof EventSource === 'undefined') return () => undefined;
-  const source = new EventSource(`${at}${room}/cards`);
+  const seat = new URLSearchParams({ campaign, hero });
+  const source = new EventSource(`${at}${room}/cards?${seat.toString()}`);
   source.addEventListener('conditions', (event: MessageEvent<string>) => {
     try {
       const heard = readRemoteConditions(JSON.parse(event.data), campaign, hero);
@@ -178,7 +179,7 @@ export function sendConditions(room: string, message: RemoteConditions): Promise
 
 /** The book's word to the cards (ADR 0095): how many cards heard it. */
 export function sendTell(room: string, message: Tell): Promise<number | null> {
-  return post(room, 'tell', message);
+  return post(room, 'tell', message.to === null ? message : { ...message, v: 2 });
 }
 
 /** A card's kept state to the book, its asking for the book's copy (ADR 0088), or its path. */
@@ -188,7 +189,7 @@ export function sendKept(room: string, message: RemoteKept | CardGrowth): Promis
 
 /** The book's copy of a hero back to the cards (ADR 0088): how many cards heard it. */
 export function sendRestore(room: string, message: RemoteKept): Promise<number | null> {
-  return post(room, 'restore', message);
+  return post(room, 'restore', { ...message, v: 2 });
 }
 
 /** What the book shows, to the TVs on other devices (ADR 0092): how many screens heard it. */
@@ -267,7 +268,28 @@ function within(ms: number): AbortSignal {
   return stop.signal;
 }
 
+// v2 is required only for addressed posts. The new relay checks them and emits the existing
+// v1 event. An old relay will reject the post. Never retry in broadcast format.
+export type GiftDelivery = 'sent' | 'absent' | 'ambiguous' | 'unknown';
+export async function sendPersonalGift(
+  room: string,
+  campaign: string,
+  to: string,
+  body: Tell['body'],
+): Promise<GiftDelivery> {
+  const result = await submit(room, 'tell', { v: 2, campaign, kind: 'gift', to, body });
+  if (!result) return 'unknown';
+  if (result.ambiguous) return 'ambiguous';
+  return result.heard === 1 ? 'sent' : result.heard === 0 ? 'absent' : 'unknown';
+}
 async function post(room: string, path: string, body: unknown): Promise<number | null> {
+  return (await submit(room, path, body))?.heard ?? null;
+}
+async function submit(
+  room: string,
+  path: string,
+  body: unknown,
+): Promise<{ heard: number; ambiguous: boolean } | null> {
   const at = base();
   if (!at || !navigator.onLine) return null;
   try {
@@ -279,8 +301,11 @@ async function post(room: string, path: string, body: unknown): Promise<number |
       signal: within(4000),
     });
     if (!response.ok) return null;
-    const answer = (await response.json()) as { heard?: unknown };
-    return typeof answer.heard === 'number' ? answer.heard : null;
+    const answer = (await response.json()) as { heard?: unknown; ambiguous?: unknown };
+    const { heard } = answer;
+    return typeof heard === 'number' && Number.isSafeInteger(heard) && heard >= 0
+      ? { heard, ambiguous: answer.ambiguous === true }
+      : null;
   } catch {
     return null;
   }

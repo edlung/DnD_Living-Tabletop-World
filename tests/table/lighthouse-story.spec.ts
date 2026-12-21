@@ -128,7 +128,7 @@ test('the DM reads the selected route and can record retreat or the table’s ow
   await expect(tv.locator('.tv-stage > :last-child')).toContainText('Команда вернулась за грушами');
 });
 
-test('an island already played is offered as a return visit; the next chapter advances', async ({
+test("islands already played are marked in the DM's choice; the chosen island opens next", async ({
   page,
 }) => {
   await page.goto('/#dm-lighthouse');
@@ -148,9 +148,12 @@ test('an island already played is offered as a return visit; the next chapter ad
   await begin(page, 3);
   await ending(page);
   await page.getByRole('button', { name: 'Закончить вечер', exact: true }).click();
-  const next = page.locator('.close-evening button.primary');
-  await expect(next).toContainText('Цена хорошей истории');
-  await expect(page.locator('.close-evening')).toContainText('Вернуться');
+  // The islands go in any order: the DM picks the next one; those already played are marked.
+  const routes = page.locator('.close-evening .route-choice');
+  await expect(
+    routes.getByRole('button', { name: /Книга с двумя правдивыми концами · были/ }),
+  ).toBeVisible();
+  const next = routes.getByRole('button', { name: /Цена хорошей истории · ещё нет/ });
   await next.click();
   await expect(
     page.getByRole('heading', { name: 'Цена хорошей истории', exact: true }),

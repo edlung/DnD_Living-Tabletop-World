@@ -29,6 +29,7 @@ export const marked = (kept: Kept): readonly ConditionId[] => [
 /** The condition that resolves a Strength or Dexterity save without rolling. */
 export function failedSave(kept: Kept, ability: string | undefined): ConditionId | undefined {
   if (ability !== 'str' && ability !== 'dex') return undefined;
+  if (kept.hp === 0) return 'unconscious';
   return marked(kept).find((id) => CONDITIONS[id].failsStrDex);
 }
 
@@ -46,7 +47,10 @@ export const exhaustionOf = (kept: Kept): number =>
 /** What every d20 roll of the card loses to Exhaustion. */
 export const d20Penalty = (kept: Kept): number => -2 * exhaustionOf(kept);
 
+export const unableToAttack = (kept: Kept): boolean =>
+  kept.hp === 0 || marked(kept).some((id) => CONDITIONS[id].incapacitated);
 export function speedOf(kept: Kept, speedFt: number): number {
+  if (kept.hp === 0) return 0;
   const stopped = speedNow(
     speedFt,
     marked(kept).map((id) => ({ id, rounds: null })),
@@ -91,7 +95,8 @@ export function effectLine(kept: Kept): string {
   const parts: string[] = [];
   const attack = rollMode(kept, 'attack', null).mode;
   const check = rollMode(kept, 'check', null).mode;
-  if (attack === 'disadvantage') parts.push('атаки с помехой');
+  if (unableToAttack(kept)) parts.push('атаки недоступны');
+  else if (attack === 'disadvantage') parts.push('атаки с помехой');
   if (attack === 'advantage') parts.push('атаки с преимуществом');
   if (check === 'disadvantage') parts.push('проверки с помехой');
   const n = exhaustionOf(kept);

@@ -99,3 +99,13 @@ describe('search in the DM’s book (offline Stage 1370)', () => {
     expect(leafKey({ kind: 'world' })).toBe('world');
   });
 });
+
+it('finds the actual reference and the effect of a condition', () => {
+  const entries = buildIndex(book, leavesOf(book), {});
+  expect(search(entries, 'спасброски от смерти').some((x) => x.entry.kind === 'rule')).toBe(true);
+  expect(
+    search(entries, 'Парализован').some(
+      (x) => x.entry.kind === 'rule' && x.entry.text.includes('скорость'),
+    ),
+  ).toBe(true);
+});

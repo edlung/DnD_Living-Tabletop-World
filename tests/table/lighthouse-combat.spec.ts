@@ -152,7 +152,7 @@ test('the book rejects an attack sent before the hero was knocked out and delive
     await expect(phone.locator('[data-id="sneak-attack"][data-p="feature"]')).toBeDisabled();
     release();
     await expect(
-      page.getByText('Герой без сознания. Атака не принята.', { exact: true }),
+      page.getByText('Герой без сознания или недееспособен. Атака не принята.', { exact: true }),
     ).toBeVisible();
     await expect(page.locator('.target-list')).toHaveCount(0);
     await expect(page.getByRole('button', { name: 'Атака: ввести число' })).toBeDisabled();

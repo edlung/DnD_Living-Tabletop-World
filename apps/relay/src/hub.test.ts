@@ -90,3 +90,46 @@ describe('a hero’s status through the relay', () => {
     expect(JSON.parse(readStatus(JSON.stringify(status)) ?? '')).toEqual(status);
   });
 });
+
+it('forwards an opaque request ID, no check metadata, and bounded lists of open offers', () => {
+  const raw = {
+    v: 1,
+    campaign: 'c',
+    hero: 'finn',
+    who: 'Финн',
+    title: 'Анализ',
+    askId: '123abc456def',
+    dc: 10,
+    result: {},
+  };
+  expect(readPost(JSON.stringify(raw))).toContain('123abc456def');
+  expect(readPost(JSON.stringify(raw))).not.toContain('dc');
+  expect(readPost(JSON.stringify({ ...raw, askId: 'x!' }))).not.toContain('askId');
+});
+
+it('keeps temporary HP and bounded offer IDs without carrying invalid fields', () => {
+  const sample = {
+    v: 1,
+    campaign: 'book',
+    hero: 'finn',
+    hp: 0,
+    max: 31,
+    saves: { ok: 1, fail: 2 },
+  };
+  const send = (more: object): unknown =>
+    JSON.parse(readStatus(JSON.stringify({ ...sample, ...more })) ?? 'null');
+  const extras = { temp: 3, asks: ['12345678'], pending: ['123abc'] };
+  expect(send(extras)).toEqual({ ...sample, ...extras });
+  expect(send({ temp: -1, asks: ['xx!'], pending: Array<string>(33).fill('123abc') })).toEqual(
+    sample,
+  );
+});
+
+it('passes only short lists of IDs for requests resolved without dice', () => {
+  const base = { v: 1, campaign: 'c', hero: 'finn', hp: 0, max: 31, saves: { ok: 0, fail: 0 } };
+  const post = (extra: object): unknown =>
+    JSON.parse(readStatus(JSON.stringify({ ...base, ...extra })) ?? 'null');
+  const marks = { skipped: ['abcdef123456'], autoFailed: ['aaaa1234'] };
+  expect(post(marks)).toEqual({ ...base, ...marks });
+  expect(post({ skipped: ['oops!'], autoFailed: Array<string>(33).fill('123abc') })).toEqual(base);
+});

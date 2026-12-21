@@ -40,6 +40,7 @@ import './styles/script.css';
 import './styles/growth.css';
 import './styles/growth-book.css';
 import './styles/frame.css';
+import './styles/table-actions.css';
 import './styles/more-below.css';
 import './styles/tv-sofa.css';
 

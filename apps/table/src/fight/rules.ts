@@ -147,15 +147,15 @@ const key = (c: Cell) => `${String(c.x)}:${String(c.y)}`;
  * Every square the mover can end its move in with `speedFt` feet: 5 feet a step (a diagonal too),
  * 10 into difficult ground, never through an enemy, never stopping on another creature.
  */
-export function reachable(from: Cell, speedFt: number, ground: Ground): Cell[] {
+function distances(from: Cell, speedFt: number, ground: Ground, until?: Cell): Map<string, number> {
   const difficult = new Set(ground.difficult.map(key));
   const blocked = new Set(ground.blocked.map(key));
-  const taken = new Set(ground.taken.map(key));
   const best = new Map<string, number>([[key(from), 0]]);
   const queue: { cell: Cell; spent: number }[] = [{ cell: from, spent: 0 }];
   while (queue.length > 0) {
     queue.sort((a, b) => a.spent - b.spent);
     const { cell, spent } = queue.shift() as { cell: Cell; spent: number };
+    if (until && key(cell) === key(until)) break;
     if (spent > (best.get(key(cell)) ?? Infinity)) continue;
     for (let dx = -1; dx <= 1; dx += 1) {
       for (let dy = -1; dy <= 1; dy += 1) {
@@ -170,6 +170,14 @@ export function reachable(from: Cell, speedFt: number, ground: Ground): Cell[] {
       }
     }
   }
+  return best;
+}
+export function moveCost(from: Cell, to: Cell, ground: Ground): number {
+  return distances(from, Infinity, ground, to).get(key(to)) ?? distanceFt(from, to);
+}
+export function reachable(from: Cell, speedFt: number, ground: Ground): Cell[] {
+  const best = distances(from, speedFt, ground);
+  const taken = new Set(ground.taken.map(key));
   return [...best.keys()]
     .filter((k) => k !== key(from) && !taken.has(k))
     .map((k) => {

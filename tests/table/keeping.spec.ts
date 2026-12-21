@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
 /**
@@ -19,6 +20,7 @@ test('an evening’s ending saves the table to a file without going to the shelf
 
   const download = page.waitForEvent('download');
   await card.getByRole('button', { name: 'Сохранить состояние в файл' }).click();
+  await page.getByRole('button', { name: 'Все столы на устройстве' }).click();
   expect((await download).suggestedFilename()).toMatch(/^стол-\d{4}-\d{2}-\d{2}\.json$/);
   await expect(page.locator('.toast').last()).toContainText('Состояние стола сохранено в файл');
   await expect(page.locator('.dm .save-card')).toContainText('Последний файл —');
@@ -87,4 +89,31 @@ test('a page says when a newer version of the table took its place', async ({ pa
   await notice.getByRole('button', { name: 'Открыть заново' }).click();
   await expect(page.locator('.dm .spread')).toBeVisible();
   await expect(page.locator('.toast', { hasText: 'Стол обновился' })).toHaveCount(0);
+});
+
+test('the group download leaves room codes and the next group on this device', async ({ page }) => {
+  await page.goto('/#dm-lighthouse');
+  await page.locator('.bookmarks [data-act="contents"]').click();
+  await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
+  await page.locator('.dm .scene-list button').last().click();
+  await page.locator('.dm [data-act="next"]').click();
+  await page.evaluate(() => {
+    localStorage.setItem('ltw-table:room:lighthouse', JSON.stringify('code-PRIVATE'));
+    localStorage.setItem('ltw-table:notes:lighthouse.1', JSON.stringify({ text: 'other-PRIVATE' }));
+    localStorage.setItem('ltw-table:notes:lighthouse', JSON.stringify({ text: 'our-notes' }));
+  });
+  await page
+    .locator('.dm .save-card')
+    .getByRole('button', { name: 'Сохранить состояние в файл' })
+    .click();
+  const dialog = page.getByRole('dialog', { name: 'Состав файла' });
+  await expect(dialog).toContainText('Без кодов подключения');
+  const saving = page.waitForEvent('download');
+  await dialog.getByRole('button', { name: 'Только эта группа' }).click();
+  const file = await saving;
+  expect(file.suggestedFilename()).toMatch(/^группа-lighthouse-/);
+  const text = await readFile(await file.path(), 'utf8');
+  expect(text).toContain('our-notes');
+  expect(text).not.toMatch(/PRIVATE|room:lighthouse|notes:lighthouse\.1/);
+  await expect(page.locator('.dm .save-card')).toContainText('Файла ещё не было');
 });

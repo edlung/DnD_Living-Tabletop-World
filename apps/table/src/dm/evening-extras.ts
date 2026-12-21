@@ -57,7 +57,7 @@ export function checkWays(check: Check): Html {
 export function wayRows(ways: readonly Option[]): Html {
   return h`<ul class="check-ways" aria-label="Чем можно пройти проверку">${ways.map(
     (way) =>
-      h`<li><button type="button" class="check-way" ${callData(way.check)} title="Позвать к броску на ТВ">
+      h`<li><button type="button" class="check-way" data-dc="${way.dc ?? 0}" ${callData(way.check)} title="Позвать к броску на ТВ">
         <span class="way-name">${optionName(way.check) ?? ''}</span>${way.dc ? h`<b class="dc">Сл&nbsp;${way.dc}</b>` : ''}
         <span class="way-call">${icon('tv')}На ТВ</span></button></li>`,
   )}</ul>`;

@@ -1,3 +1,5 @@
+import { setRehearsal, rehearsing } from './rehearsal.ts';
+import { eveningOn, journalOf } from './journal.ts';
 import type { Campaign } from '../data.ts';
 import { h, icon, must } from '../html.ts';
 import {
@@ -29,6 +31,7 @@ export function monitorMarkup(): string {
     <div class="monitor-menu" hidden>
       <p class="monitor-help"></p>
       <p class="monitor-help monitor-phones-help" hidden></p>
+      <button type="button" data-monitor="practice" aria-pressed="false">${icon('tv')}<span>Репетиция показа</span></button>
       <button type="button" data-monitor="window">${icon('tv')}<span>Открыть окно телевизора</span></button>
       <button type="button" data-monitor="here">${icon('full')}<span>Телевизор в этой вкладке</span></button>
       <button type="button" data-monitor="far">${icon('cast')}<span>Телевизор на другом устройстве</span></button>
@@ -99,7 +102,24 @@ export function bindMonitor(
       return;
     }
     const what = button.dataset['monitor'];
+    if (what === 'practice') {
+      const on = !rehearsing(campaign.id);
+      setRehearsal(campaign.id, on);
+      hooks.toast(
+        on
+          ? 'Репетиция ТВ. Показы не начнут вечер и не попадут в журнал. Начало игры отключит репетицию.'
+          : 'Репетиция окончена. Показы снова записываются.',
+      );
+      close();
+      return;
+    }
     if (what === 'menu') {
+      const practice = must<HTMLButtonElement>(menu, '[data-monitor="practice"]');
+      practice.hidden = eveningOn(journalOf(campaign));
+      practice.setAttribute('aria-pressed', String(rehearsing(campaign.id)));
+      must<HTMLElement>(practice, 'span').textContent = rehearsing(campaign.id)
+        ? 'Завершить репетицию'
+        : 'Репетиция показа';
       menu.hidden = !menu.hidden;
       opener.setAttribute('aria-expanded', String(!menu.hidden));
       status();

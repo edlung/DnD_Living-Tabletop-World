@@ -130,7 +130,7 @@ export function toldLast(campaign: Campaign, evening: readonly JournalLine[]): T
     line('Побывали', scenes.slice(0, -1), ' → ', SCENES),
     line('Бои', fightsOf(evening), ', '),
     line('Нашли', marked(evening, 'clue:'), ', '),
-    line('Чем кончилось', recordedOutcomes(campaign, evening), '; '),
+    outcomeLine(campaign, evening),
     scenes.length ? `Остановились: ${scenes[scenes.length - 1] ?? ''}` : '',
   ]);
 }
@@ -152,7 +152,7 @@ export function toldTonight(campaign: Campaign, evening: readonly JournalLine[])
     line('Сцены', scenesOf(evening), ' → ', SCENES),
     line('Бои', fightsOf(evening), ', '),
     line('Улики', marked(evening, 'clue:'), ', '),
-    line('Чем кончилось', recordedOutcomes(campaign, evening), '; '),
+    outcomeLine(campaign, evening),
     line('Запомнится', momentsOf(evening), '; '),
   ]);
 }
@@ -184,3 +184,40 @@ export const TOLD_MARKS: Readonly<Record<Told['mark'], string>> = {
   tonight: 'Итог вечера',
   story: 'Конец истории',
 };
+
+/** Break at a word when possible. Keep each public screen inside the relay's existing limits. */
+export function fullPages(title: string, decisions: readonly string[]): Told[] {
+  const lines: string[] = [];
+  for (const words of decisions) {
+    let rest = words.trim();
+    while (rest.length > TOLD_CHARS) {
+      const blank = rest.lastIndexOf(' ', TOLD_CHARS);
+      let end = blank > 0 ? blank : TOLD_CHARS;
+      if (/[\uD800-\uDBFF]/.test(rest.charAt(end - 1))) end--;
+      lines.push(rest.slice(0, end));
+      rest = rest.slice(end).trimStart();
+    }
+    if (rest) lines.push(rest);
+  }
+  const pages: Told[] = [];
+  const perPage = 3;
+  for (let start = 0; start < lines.length; start += perPage) {
+    const num =
+      lines.length > perPage
+        ? ` · ${pages.length + 1} из ${Math.ceil(lines.length / perPage)}`
+        : '';
+    pages.push(told('tonight', title + num, null, lines.slice(start, start + perPage)));
+  }
+  return pages;
+}
+
+export function outcomePages(campaign: Campaign, lines: readonly JournalLine[]): Told[] {
+  return fullPages('Решения стола', recordedOutcomes(campaign, lines));
+}
+function outcomeLine(campaign: Campaign, lines: readonly JournalLine[]): string {
+  const decisions = recordedOutcomes(campaign, lines);
+  const full = decisions.join(' · ');
+  if (full.length + 15 <= TOLD_CHARS)
+    return decisions.length ? 'Чем кончилось: ' + decisions.join('; ') : '';
+  return `Решений за вечер — ${decisions.length}. Полный текст на отдельных страницах.`;
+}

@@ -73,6 +73,15 @@ test('damage from the DM’s fight reaches the hero’s phone and is taken there
   await expect(page.locator('.slip-hp.is-phone b').first()).toContainText(String(before - 7), {
     timeout: 10_000,
   });
+  // The DM withdraws the second request during editing. Future HP sheets still accept keys.
+  await page.locator('[data-act="fight-undo"]').click();
+  await expect(phone.getByRole('dialog', { name: /Хиты/ })).toBeHidden({ timeout: 10000 });
+  await phone.locator('.hp-open').click();
+  await phone.keyboard.press('1');
+  await expect(phone.locator('[data-p="hp-apply"][data-kind="damage"]')).toBeEnabled();
+  await phone.keyboard.press('Escape');
+  await expect(phone.getByRole('dialog', { name: /Хиты/ })).toBeHidden();
+  await expect(phone.locator('.hp-now')).toHaveText(String(before - 7));
   await phoneContext.close();
 });
 

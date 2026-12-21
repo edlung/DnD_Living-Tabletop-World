@@ -103,13 +103,17 @@ function marksOf(campaign: Campaign, encounter: Encounter, state: FightState, ui
     picked.conditions ?? [],
   );
   const others = state.fighters.filter((f) => f.id !== picked.id && !isOut(f));
-  const move = reachable(picked, speed, {
-    width: w,
-    height: hgt,
-    difficult: encounter.battlefield.difficult ?? [],
-    blocked: others.filter((f) => f.side !== picked.side && !isDown(f)),
-    taken: others,
-  });
+  const move = reachable(
+    picked,
+    Math.max(0, speed * (picked.dash ? 2 : 1) - (picked.walked ?? 0)),
+    {
+      width: w,
+      height: hgt,
+      difficult: encounter.battlefield.difficult ?? [],
+      blocked: others.filter((f) => f.side !== picked.side && !isDown(f)),
+      taken: others,
+    },
+  );
   return { move, picked: picked.id };
 }
 
@@ -162,17 +166,19 @@ function faces(state: FightState, picked: string | undefined): Html {
 
 function summarySheet(campaign: Campaign, encounter: Encounter, state: FightState): Html {
   const s = summary(state);
+  const fell = s.lines.filter((l) => l.fell).map((l) => l.name);
   const heroes = new Set(state.fighters.filter((f) => f.kind === 'hero').map((f) => f.id));
   return h`<div class="fsheet is-summary" data-encounter="${encounter.key}">
     <header class="fsheet-head"><div class="fsheet-title"><span class="eyebrow">Бой окончен · ${campaign.places[encounter.location]?.name ?? ''}</span><h2>${encounter.title}</h2></div></header>
     <div class="summary">
-      <p class="summary-lead">Раундов: <b>${s.rounds}</b>${s.fallen.length ? h` · Пали: <b>${s.fallen.join(', ')}</b>` : ' · Никто не пал'}</p>
+      <p class="summary-lead">Раундов: <b>${s.rounds}</b>${fell.length ? h` · Падали в бою: <b>${fell.join(', ')}</b>` : s.fallen.length ? '' : ' · Никто не пал'}${s.fallen.length ? h` · К концу боя без сознания или повержены: <b>${s.fallen.join(', ')}</b>` : fell.length ? ' · К концу все на ногах' : ''}</p>
       ${downNote(campaign, state)}
       <table class="summary-table"><thead><tr><th>Участник</th><th>Нанёс урона</th><th>Получил</th><th></th></tr></thead>
       <tbody>${s.lines.map((l) => h`<tr class="side-${l.side}"><td>${l.name}</td><td>${l.dealt}</td><td>${l.taken}${l.declared ? h` <small class="summary-said">объявлено ${l.declared}</small>` : ''}</td><td>${fate(l, heroes.has(l.id))}</td></tr>`)}</tbody></table>
       ${state.log?.some((l) => l.hurtId && l.accepted === undefined) ? h`<p class="muted small" role="status">Ожидается ответ игрока об уроне. Итог обновится, когда карточка подтвердит число.</p>` : ''}
       ${s.lines.some((l) => l.declared) ? h`<p class="muted small">«Объявлено» — урон, который мастер назвал герою с телефоном; «получил» — то, что игрок снял у себя.</p>` : ''}
-      <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на закладке «Герои».</p>
+      <p class="muted small">В книгах нет показателя опасности существ, поэтому опыт не считается: уровень героев мастер поднимает на странице «Начало».</p>
+      <div class="slip-row"><button type="button" class="paper-btn" data-act="go-level">Уровень стола</button></div>
       <div class="slip-row"><button type="button" class="paper-btn is-primary" data-act="fight-close">Закрыть итог</button>
       <button type="button" class="paper-btn" data-act="fight-resume">Вернуться в бой</button></div>
       ${(state.log ?? []).length ? h`<section class="summary-log"><h4 class="slip-sub">Журнал боя</h4><ol class="fight-log">${[...(state.log ?? [])].reverse().map((l) => h`<li class="${l.public ? '' : 'is-private'}"><small>р. ${l.round}</small> ${l.text}</li>`)}</ol></section>` : ''}
