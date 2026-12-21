@@ -17,6 +17,28 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
 3. Run `pnpm run lighthouse:check-vps` against the public URL. Report the live release, link and
    result. If publication or verification fails, report the actual running version and the blocker.
 
+## Request — review of every campaign and the first fixes, 2026-12-21
+
+- Owner: «Прочти все кампании в проекте. Определи проблемы. Предоставь план по решению проблем и
+  подготовь список улучшений.» The review of all 56 campaigns, its plan and the list of improvements
+  are in `reports/CAMPAIGN_LIBRARY_REVIEW_2026-12-21.md`.
+- On «Да, приступай» the first step was done: 27 of the 28 critical findings and the mechanical
+  mismatches (hero roles that named another class, one difficulty, one text kept in two versions),
+  one pull request per series — 249 fantasy, 250 mixed ages, 251 solo and shelf, 252 dark fantasy,
+  253 collection, 254 noir. Texts went through `scripts/campaign-text/spread.py` into every copy.
+- Status: **merged 2026-12-21** on the owner's «Да» (main fbc00a2d0) and **deployed** the same
+  evening on his «да» as static release `fbc00a2d00c3`: the live release `7f38d6ea909c` with 31
+  files replaced (29 books, the shelf's index, the service worker). The Lighthouse folder on the
+  site is another session's newer build and was left byte for byte as it was, so
+  `pnpm run lighthouse:check-vps` (which compares it with `editions/lighthouse`) fails before and
+  after. Checked on the site: all 18,019 files by SHA-256, 42 table journeys and 4 edition journeys,
+  each of the 29 books opened in a clean browser without errors.
+- Open: pull request 255 («Приговор под копирку» — a new rule, a counted stock of visits) waits for
+  the owner; Hollowmere's chronology (the old online stack) is not touched; `editions/illustrated`
+  keeps the old texts until it is regenerated as a whole; two iPad journeys fail now and then in
+  hosted CI (`lighthouse-combat.spec.ts:124`, `fight-phone.spec.ts:9`) and pass on a rerun — the
+  cause is not found. The plan's later steps are not authorized.
+
 ## Request — a short campaign for one player, 2026-12-20
 
 - Owner: «Сделай, только добавь мужского персонажа - игрока…»
