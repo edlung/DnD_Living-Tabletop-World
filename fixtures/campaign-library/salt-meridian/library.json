@@ -14,33 +14,33 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "c227ccc7b628ec519ff224dcfa922e1ce34e867e8a268fe57290fa5b37496409"
+   "digest": "a3df92717fda356ca74adb51ce46f555370de309cc572b7ba611a3588a157462"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "e7cdd96fe6e3097a00b90603c40cff70d55fcf17c542e6f64c949bd11af192ba"
+   "digest": "0ad2534d06718cfa56e2ca5594ba79bbba2f5735f2ac0c92bbc414106bc2e3d0"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "e2c5f6c3f18c347571ce828cfe13552b14b9dcff2d72a8d63c2a1e05e4bc5908"
+   "digest": "f53112edb537de93b19afdfd9d506af3ec7cc8cfe254785e3a2ea530da188c21"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "5e812d03898bebe8cb66cfb6254af65c2beee290ee474f961eff1d88b08c4659"
+   "digest": "a5c17cc8a41c38b0f309de4b12e165ab0a1f6a8a68d54e86693c8f6e10d3470f"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "23f93b07fa2ad2d33e64159151b26334d2e661901bf6e79ae91679891a6959ba"
+  "sha256": "6bf17cc47b81768678fe88968865422fa6117e7d0e3df7150ba5013eb4c8a73f"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -2165,7 +2165,7 @@
    "sha256": "d87320155762949b7ca56410f58b9922cbea1b03b4bf30b57467cc46bc7bfb1c",
    "originalSha256": "abffa47a00c359bd4ac8b090283e953eccc8cef94fb25694375a3981a3e65eda",
    "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as salt-meridian--chain-rock.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Цепной Камень» — Скала между Северным и Средним Устьями. На северном уступе ворот цепи, рычаг, корзина-противовес и сигнальная мачта; Камень режет протока с двумя каменными перемычками. На малой воде к нему ведёт осушка с южной косы; по ночам у ворота горят фонари сторожей.\n\nThe first reference image is the exact layout of the playable field: a 18 by 12 square grid drawn in the middle of the canvas filling it. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 18×12: столбцы A–R с запада, ряды 1–12 с севера. Отряд — на юге: высадка с лодки на J12, ряды 11–12. Противники — на севере, на уступе (ряды 1–5): ворот цепи I2, рычаг тормоза J2, корзина-противовес над обрывом у I1–J1, сигнальная мачта с флажным ящиком и фонарём O3, мерная веха C3; шлюпка флагмана пристаёт у северо-западного угла, A1–B1. Протока, ряды 6–8, — вода по пояс, трудная местность; посуху её переходят по двум соседним каменным перемычкам в столбцах K и L. У северного конца перемычек валун L4 — укрытие. Мокрый камень в бели, цепь в руку толщиной уходит в воду Среднего Устья, фонари сторожей. Рядом с полем лежит «Карта прорыва» с фишками.\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "prompt": "Generate one image and save it as salt-meridian--chain-rock.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Цепной Камень» — Скала между Северным и Средним Устьями. На северном уступе ворот цепи, рычаг, корзина-противовес и сигнальная мачта; Камень режет протока с двумя каменными перемычками. На малой воде к нему ведёт осушка с южной косы; по ночам у ворота горят фонари сторожей.\n\nThe first reference image is the exact layout of the playable field: a 18 by 12 square grid drawn in the middle of the canvas filling it. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 18×12: столбцы A–R с запада, ряды 1–12 с севера. Отряд — на юге: высадка с лодки на J12, ряды 11–12. Противники — на севере, на уступе (ряды 1–5): ворот цепи I2, рычаг тормоза J2, корзина-противовес за северным краем уступа напротив I1–J1, ниже кромки и вне поля, сигнальная мачта с флажным ящиком и фонарём O3, мерная веха C3; шлюпка флагмана пристаёт у северо-западного угла, A1–B1. Протока, ряды 6–8, — вода по пояс, трудная местность; посуху её переходят по двум соседним каменным перемычкам в столбцах K и L. У северного конца перемычек валун L4 — укрытие. Мокрый камень в бели, цепь в руку толщиной уходит в воду Среднего Устья, фонари сторожей. Рядом с полем лежит «Карта прорыва» с фишками.\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated age-of-sail fantasy adventure for older teens and adults, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Whale Arc, an archipelago of grey limestone islands around a shallow inner sea under two moons, a large pale elder moon and a smaller amber younger moon; small wooden sailing ships with patched canvas and tarred rope, salt drying in crusted rings on the rigging, strings of coloured signal flags snapping in the wind, shuttered lanterns and patrol lights reflected on black night water, sea mist drifting over flat reefs; palette of deep night-sea indigo and slate grey, weathered driftwood brown, tar black, sailcloth cream, salt-crust white, sun-faded signal red, ochre yellow and sea-glass green, with warm lantern amber; brisk salt-spray adventure, cunning and quiet courage; every person shown is clearly an adult. Signal flags show only plain colour fields and simple geometric shapes; papers, charts, seals and boards carry only blank or illegible marks. No gore, no wounds, no anatomy, no weapons pointed at the viewer; no firearms, no cannons, no gunpowder, no gunports. No franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
    "references": [
     "ref/salt-meridian--chain-rock.layout.png",
     "chain-rock.png"
