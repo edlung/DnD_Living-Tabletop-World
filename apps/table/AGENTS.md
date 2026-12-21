@@ -316,3 +316,10 @@ the evening's opening and ending), `growth-slip.ts` (the slip to write in) and `
 own routes. A part that a record can change is drawn inside `data-growth-part` and redrawn alone.
 The DM's texts (`beginning`, `threads`, `deedAt`, `skillAt`, `at`) are never drawn on the card, and
 nothing of the system goes to the TV. A hero's pacts are with the heroes at the table only.
+
+The card stays under a press (2026-12-21): a line that shows or hides in the card's head
+(`.player-head`: the turn's line, the last roll) goes through `player/card-steady.ts` `steadyHead`,
+which scrolls the page by what the card moved in the same task, so nothing shifts under a finger —
+a press that was down when the book's turn word came used to be lost. On a wide card (960 px and
+more) the side column is pinned under the head and still follows it. Journey
+`tests/table/turn.spec.ts`.

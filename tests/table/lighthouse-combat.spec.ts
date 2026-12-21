@@ -13,11 +13,20 @@ async function join(dm: Page, phone: Page, heroIndex = 0) {
   await waitForLinkedPhone(phone);
   await dm.locator('.bookmark[data-part="fights"]').click();
   await dm.getByRole('button', { name: 'Начать бой' }).first().click();
-  const pip = dm.locator('.pip [data-act="pip-close"]');
-  if (await pip.isVisible()) await pip.click();
+  await closePreview(dm);
   await dm.locator('.faces .face[aria-label^="' + name + '"]').click();
   await expect(dm.locator('.slip-hp.is-phone')).toBeVisible();
   return name;
+}
+/**
+ * The table's preview in the book's corner is out of the way. It hides by itself after 4.5 seconds
+ * (`dm/book.ts`): a press that started on it gives up instead of waiting for it to come back.
+ */
+async function closePreview(dm: Page) {
+  await dm
+    .locator('.pip [data-act="pip-close"]')
+    .click({ timeout: 2000 })
+    .catch(() => null);
 }
 async function declare(dm: Page, n: number) {
   await dm.locator('[data-act="fight-keypad"][data-purpose="damage"]').click();
@@ -138,15 +147,23 @@ test('the book rejects an attack sent before the hero was knocked out and delive
       .filter({ hasText: 'Короткий лук' })
       .locator('[data-d20]');
     await declare(page, max);
+    // The roll waits on the wire until the hero is down. The card gives a post up after four
+    // seconds (`remote/relay.ts`), and a slow browser needs longer than that for the knockout: the
+    // held roll goes on by the test's own request, so it reaches the relay whether the card still
+    // waits for the answer or not.
     await phone.route('**/rolls', async (route) => {
       await held;
-      await route.continue();
+      const response = await route.fetch().catch(() => null);
+      if (response) await route.fulfill({ response }).catch(() => undefined);
     });
     const thrown = phone.waitForRequest('**/rolls');
     await attack.tap();
     await thrown;
-    const close = phone.getByRole('button', { name: 'Закрыть результат' });
-    if (await close.isVisible()) await close.click();
+    // The thrown die's result closes by itself too: the press on it gives up when it is gone.
+    await phone
+      .getByRole('button', { name: 'Закрыть результат' })
+      .click({ timeout: 2000 })
+      .catch(() => null);
     await phone.getByRole('button', { name: 'Принять −' + String(max) }).tap();
     await expect(page.locator('.slip-hp.is-phone')).toContainText('0/' + String(max));
     await expect(phone.locator('[data-id="sneak-attack"][data-p="feature"]')).toBeDisabled();
@@ -184,8 +201,7 @@ test('the same sword reaches at five feet from the book and from the linked card
     expect(link).toContain('#hero-');
     await page.locator('.bookmark[data-part="fights"]').click();
     await page.getByRole('button', { name: 'Начать бой' }).first().click();
-    const pip = page.locator('.pip [data-act="pip-close"]');
-    if (await pip.isVisible()) await pip.click();
+    await closePreview(page);
     const select = async (name: string, weapon: string) => {
       await page.locator('.faces .face[aria-label^="' + name + '"]').click();
       await page.locator('[data-act="fight-attack"]').filter({ hasText: weapon }).click();
