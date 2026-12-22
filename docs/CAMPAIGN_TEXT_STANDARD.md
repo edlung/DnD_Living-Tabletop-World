@@ -245,6 +245,9 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   exception with its reason.
 - Every difficulty on a scene's check card stands in the scene's steps (`check-dc-script`). The
   steps may offer more rolls than the card.
+- The script asks for the roll before the first step that hangs on its result
+  (`outcome-before-roll`), and the scene's decision comes after it. A check that decides something
+  usually has to move up: `steps.py` replaces a scene's script whole.
 - Every clue and every handout is referred to somewhere in the book (`clue-unused`,
   `handout-unused`).
 - A handout is not given earlier than its `unlock` says (`handout-before-unlock`), and a thing
