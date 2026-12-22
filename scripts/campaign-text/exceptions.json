@@ -24,7 +24,8 @@
   "collection-2026/glass-republic": {
     "handouts.json[2].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
     "handouts.json[3].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
-    "handouts.json[4].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns"
+    "handouts.json[4].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
+    "title-relative-day:handouts.json[1].title": "the order keeps the name the curator gives it on evening 1 («Вчерашний приказ — забудьте»); evening 5 hands out its journal copy under the same name"
   },
   "collection-2026/hollow-choir": {
     "handouts.json[1].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
@@ -41,6 +42,9 @@
   },
   "dark-fantasy-2026/marrow-crown": {
     "sessions-1.json[1].scenes[2].play": "a battle or procedure setup scene; its lines are the rules the DM reads out"
+  },
+  "dark-fantasy-2026/salt-widows": {
+    "hero-class-word:cast.json.heroes[1].role": "«следопыт» is one of the four crew roles of this book (рулевой, следопыт, дозорный, бочкарь), open to any class; the sheet stays a rogue"
   },
   "moon-pearl": {
     "handouts.json[13].text": "a form, chart, tag or picture-card caption whose layout is the content",

@@ -1,8 +1,9 @@
 """Read-only audit of campaign prose against the D&D text standard (docs/CAMPAIGN_TEXT_STANDARD.md).
 
 Usage: python3 -B scripts/campaign-text/audit.py [--json OUT] [--samples N] [slug-filter]
-Walks every `campaigns/**/source/*.json` plus the built-in Russian adventures, reads string values
-by field, and reports rule hits per campaign. Reference fields (keys, ids, links) are skipped.
+Walks every `campaigns/**/source/*.json`, the shelf's books that have no sources (their DM book)
+and the built-in Russian adventures, reads string values by field, and reports rule hits per
+campaign. Reference fields (keys, ids, links) are skipped.
 """
 
 from __future__ import annotations
@@ -102,7 +103,15 @@ def sources() -> list[tuple[str, Path]]:
         p = ROOT / 'fixtures' / name
         if p.exists():
             out.append((f'builtin/{name}', p))
+    # A book of the shelf written straight into its DM book («Сломанное колесо», «Пропавший караван»).
+    written = {camp.split('/')[-1] for camp, _ in out}
+    for book in sorted((ROOT / 'fixtures/campaign-library').glob('*/book.json')):
+        if book.parent.name not in written:
+            out.append((f'shelf/{book.parent.name}', book.parent))
     return sorted(out)
+
+
+BOOK_ONLY = ('builtin/', 'shelf/')  # no `source/`: the DM book is the text
 
 
 def strings(obj, path='', field=''):
@@ -135,18 +144,20 @@ import depth  # noqa: E402  (its rules use the regexes above)
 import routes  # noqa: E402
 import dm_word  # noqa: E402
 import growth  # noqa: E402
+import layers  # noqa: E402
 
 
 def audit(filter_: str | None = None, samples: int = 3):
     hits: dict[str, Counter] = defaultdict(Counter)
     examples: dict[str, list] = defaultdict(list)
     narrative: dict[str, list[tuple[str, str]]] = defaultdict(list)
+    free: dict[str, tuple[int, int]] = {}
     for camp, d in sources():
         if filter_ and filter_ not in camp:
             continue
         files = sorted(p for p in d.rglob('*.json') if 'node_modules' not in p.parts)
-        if camp.startswith('builtin/'):
-            files = [p for p in files if p.name == 'book.json']
+        if camp.startswith(BOOK_ONLY):
+            files = [p for p in files if p.parent == d and p.name == 'book.json']
         data = {}
         for p in files:
             try:
@@ -196,6 +207,8 @@ def audit(filter_: str | None = None, samples: int = 3):
                     minimum = 60
                 if field == 'readAloud' and '.scenes[' in path:
                     minimum = None  # a scene's read-aloud has its own bounds (depth.py)
+                if camp.startswith('shelf/') and (path.startswith('.routes.') or '.pages[' in path):
+                    minimum = None  # in a DM book a page is a scene; the routes are checked there
                 if '.steps[' in path:
                     minimum = None  # a script step is a line of the scene, not a card (ADR 0110)
                 # A step's `text` is the DM's direction («бой — по вашему решению…»), the same
@@ -234,17 +247,24 @@ def audit(filter_: str | None = None, samples: int = 3):
                 examples[rule].append((camp, f'{p.name}{path}', detail))
 
         by_name = {p: v for p, v in data.items() if p.parent == d}
-        if not camp.startswith('builtin/'):
+        if not camp.startswith(BOOK_ONLY):
             for finding in depth.scene_findings(by_name):
                 deep(*finding)
             for finding in depth.formula_findings(by_name):
                 deep(*finding)
             for finding in routes.route_findings(camp, d):
                 deep(*finding)
+            for rule, p, path, detail in layers.findings(camp, d, by_name, strings):
+                if f'{rule}:{p.name}{path}' not in allowed:  # a layer exception names its rule
+                    deep(rule, p, path, detail)
+            free[camp] = layers.free_checks(by_name)
+        if camp.startswith('shelf/'):
+            for finding in layers.book_scene_findings(d / 'book.json', by_name[d / 'book.json']):
+                deep(*finding)
         for finding in depth.pocket_findings(camp, d, by_name):
             deep(*finding)
         pocket = depth.load_pocket(camp, d)
-        if camp.startswith('builtin/') and pocket is not None:
+        if camp.startswith(BOOK_ONLY) and pocket is not None:
             for path, field, s in strings(pocket):
                 if field in depth.NARRATIVE:
                     narrative[camp].append((f'book.json.pocket{path}', s))
@@ -276,20 +296,25 @@ def audit(filter_: str | None = None, samples: int = 3):
         tell(told[book][0], 'growth-title-taken', f'{growth.FILE} {where}', detail)
     for camp, where, detail in depth.cross_campaign_findings(narrative):
         tell(camp, 'cross-campaign-12-words', where, detail)
+    for camp, rule, where, detail in layers.free_findings(free, layers.baseline()):
+        tell(camp, rule, where, detail)
     return hits, examples
 
 
 def depth_summary(filter_: str | None = None) -> str:
     """Scene read-alouds written, in the target length, and pockets present (information only)."""
-    scenes = written = target = pockets = camps = 0
+    scenes = written = target = pockets = camps = free = checks = 0
     for camp, d in sources():
         if filter_ and filter_ not in camp:
             continue
         camps += 1
         pockets += depth.load_pocket(camp, d) is not None
-        if camp.startswith('builtin/'):
+        if camp.startswith(BOOK_ONLY):
             continue
         data = {p: json.loads(p.read_text('utf-8')) for p in d.glob('*.json')}
+        easy, asked = layers.free_checks(data)
+        free += easy
+        checks += asked
         for _, _, evening in depth.evenings(data):
             for scene in evening.get('scenes', []):
                 scenes += 1
@@ -299,7 +324,8 @@ def depth_summary(filter_: str | None = None) -> str:
                     lo, hi = depth.SCENE_TARGET
                     target += lo <= depth.words(text) <= hi
     return (f'scene read-alouds: {written} of {scenes} scenes, {target} within '
-            f'{depth.SCENE_TARGET[0]}–{depth.SCENE_TARGET[1]} words; pockets: {pockets} of {camps}')
+            f'{depth.SCENE_TARGET[0]}–{depth.SCENE_TARGET[1]} words; pockets: {pockets} of {camps}; '
+            f'checks with a way «без броска»: {free} of {checks}')
 
 
 def main():

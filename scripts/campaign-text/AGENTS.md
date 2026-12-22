@@ -7,9 +7,24 @@ the copies the table and the kept studio outputs hold.
 
 - `audit.py [slug]` — read-only findings: rules shorthand, internal keys, latin words, rules words
   in player text, directions to the DM inside a read-aloud text, texts below the standard's
-  minimum, scenes without NPC dialogue, the rehearsed routes' references. Exits 1 while
-  anything is left. `exceptions.json` names the texts kept short or laid out on purpose (forms,
-  charts, picture-card captions, battle setups), each with its reason; add one only with a reason.
+  minimum, scenes without NPC dialogue, the rehearsed routes' references, the layers of a book
+  that must agree (`layers.py`). Exits 1 while anything is left; hosted CI runs it in «Static
+  checks» (`pnpm run campaigns:text`). It reads every book with sources, the two built-in
+  adventures, and the shelf's books written straight into their DM book (`shelf/broken-wheel`,
+  `shelf/ravenford`: `fixtures/campaign-library/<id>/book.json`). `exceptions.json` names the texts
+  kept short or laid out on purpose (forms, charts, picture-card captions, battle setups), each
+  with its reason; add one only with a reason. An exception from a layer rule names the rule:
+  `"<rule>:<file><path>": "<reason>"`.
+- `layers.py` — the layer rules (review of 2026-12-21, stage B), read by the audit: `copy-drift` (a
+  source text missing from the DM book or the packages — change texts with `spread.py`),
+  `hero-class-word` (a hero's card against the table sheet's class), `check-dc-script` (a check
+  card's difficulty the scene's steps do not name), `clue-unused` and `handout-unused`,
+  `title-relative-day` («вчерашний» in the name of a thing played on several evenings),
+  `handout-before-unlock`, and the count of checks with a way «без броска» against
+  `free-checks.json` (`free-check-added`: the count of a book may only fall;
+  `free-check-baseline`: it fell — write the new number into the file). `COPIED` lists the fields
+  the copies hold word for word; a new field the copies rebuild goes nowhere, one they copy goes
+  there. Tests: `layers_test.py` (`pnpm run campaigns:text:test`).
 - `growth.py [<book> …]` — the texts of the heroes' paths and pacts (`growth.json` beside a book's
   editions, §10): the address the book uses, another hero's or a story person's name in a player's
   text, rules words and numbers, empty words, a question that asks nothing, a hero's gender,

@@ -45,6 +45,11 @@ jobs:
       - name: Context budget
         run: pnpm run context-budget
 
+      # The library's texts and their copies (docs/CAMPAIGN_TEXT_STANDARD.md): Python's standard
+      # library only, a few seconds.
+      - name: Campaign texts
+        run: pnpm run campaigns:text:test && pnpm run campaigns:text
+
   unit:
     name: Unit tests
     runs-on: ubuntu-24.04
