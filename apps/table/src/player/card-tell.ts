@@ -7,6 +7,7 @@ import { bindHand, type HandHost } from './card-hand.ts';
 import { readDiaryAsk } from '../remote/diary-share.ts';
 import { bindHurt } from './card-hurt.ts';
 import { pauseSeen } from './card-pause.ts';
+import { steadyHead } from './card-steady.ts';
 
 /**
  * What the card does with the book's word (offline Stage 1550, ADR 0095). For now the fight's
@@ -50,19 +51,21 @@ export function bindTell(host: HandHost): {
   const show = (turn: RemoteTurn | null) => {
     window.clearTimeout(stale);
     const word = turn ? wordFor(turn, hero) : 'none';
-    if (line) {
-      line.hidden = word === 'none' || !turn;
-      line.dataset['turn'] = word;
-      line.innerHTML = '';
-      if (turn && word !== 'none') {
-        const round = document.createElement('span');
-        round.className = 'turn-round';
-        round.textContent = `Раунд ${String(turn.round)}`;
-        const text = document.createElement('b');
-        text.textContent = WORDS[word](turn);
-        line.append(text, round);
-      }
-    }
+    // The line stands in the card's head: the card under it must not move with it.
+    if (line)
+      steadyHead(root, () => {
+        line.hidden = word === 'none' || !turn;
+        line.dataset['turn'] = word;
+        line.innerHTML = '';
+        if (turn && word !== 'none') {
+          const round = document.createElement('span');
+          round.className = 'turn-round';
+          round.textContent = `Раунд ${String(turn.round)}`;
+          const text = document.createElement('b');
+          text.textContent = WORDS[word](turn);
+          line.append(text, round);
+        }
+      });
     if (word !== 'none') hand.started();
     if (word === 'yours' && was !== 'yours') hum();
     was = word;

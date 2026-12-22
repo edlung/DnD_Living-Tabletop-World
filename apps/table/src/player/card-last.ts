@@ -1,4 +1,5 @@
 import type { RollResult } from '../roll.ts';
+import { steadyHead } from './card-steady.ts';
 import { sum } from './throw-math.ts';
 
 /**
@@ -15,18 +16,23 @@ export function lastRoll(root: HTMLElement): (title: string, result: RollResult)
   return (title, result) => {
     if (!line) return;
     window.clearTimeout(timer);
-    line.hidden = false;
-    line.dataset['natural'] = result.natural ?? '';
-    line.innerHTML = '';
-    const what = document.createElement('span');
-    what.textContent = title;
-    const total = document.createElement('b');
-    total.textContent = String(result.total);
-    const how = document.createElement('small');
-    how.textContent = sum(result);
-    line.append(what, total, how);
+    // The line stands in the card's head: the card under it must not move when it comes or goes.
+    steadyHead(root, () => {
+      line.hidden = false;
+      line.dataset['natural'] = result.natural ?? '';
+      line.innerHTML = '';
+      const what = document.createElement('span');
+      what.textContent = title;
+      const total = document.createElement('b');
+      total.textContent = String(result.total);
+      const how = document.createElement('small');
+      how.textContent = sum(result);
+      line.append(what, total, how);
+    });
     timer = window.setTimeout(() => {
-      line.hidden = true;
+      steadyHead(root, () => {
+        line.hidden = true;
+      });
     }, STAYS_MS);
   };
 }

@@ -230,3 +230,29 @@ live, and each takes something away. «Маяк Между Ветрами» has 
 
 The lengths are `GROWTH_LIMITS` in `scripts/table-packs/growth.ts`; `python3 -B
 scripts/campaign-text/growth.py <book>` checks the texts, and the audit checks every book.
+
+## 11. One story in every layer
+
+A book is told several times: the prose of a scene, its script steps, the handouts, the heroes'
+table sheets, the DM book and the packages the table reads. The review of 2026-12-21
+(`reports/CAMPAIGN_LIBRARY_REVIEW_2026-12-21.md`) found pairs of them that disagreed; the audit
+holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audit.
+
+- A source text and its copies are the same words (`copy-drift`): the story's files in the DM
+  book, the world's files in every package. Change a text with `spread.py`, never in one place.
+- A hero's card names no class other than the one on the hero's table sheet (`hero-class-word`;
+  ADR 0113 — the sheet is the class). A crew role or a trade that shares a class's word is an
+  exception with its reason.
+- Every difficulty on a scene's check card stands in the scene's steps (`check-dc-script`). The
+  steps may offer more rolls than the card.
+- Every clue and every handout is referred to somewhere in the book (`clue-unused`,
+  `handout-unused`).
+- A handout is not given earlier than its `unlock` says (`handout-before-unlock`), and a thing
+  played on more than one evening is not named «вчерашний» or «завтрашний» (`title-relative-day`).
+- The number of scene checks that offer a way «без броска» is recorded per book in
+  `scripts/campaign-text/free-checks.json` and may only fall (`free-check-added`): a new check
+  costs something, and a rewritten one gains a price. When a book's number falls, write it into
+  the file (`free-check-baseline`).
+
+Not checked by a rule, read by a person: whether a handout's text tells what the table learns only
+later, and a «вчера» inside a letter or a form — most of these are the story's own documents.

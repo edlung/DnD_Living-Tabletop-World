@@ -14,21 +14,21 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "3131b761b97141efbb481ea5adb6db49b2e2b000b427339b6ff2ec2aa1187286"
+   "digest": "82b052f5175e16dc993f53fc1d35ad6222aee013eb6bd683ac5d28306d95b292"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "b5957cd7dea4dd9e909faffb2e62b1a2e23c6ab74903a008362eb12c7a26db8b"
+   "digest": "4308698408a7c1f0598c6311d6bcd6796695b38670438033814f34379d770da5"
   },
   {
    "id": "without-boris",
    "players": 3,
    "label": "3 игрока, без героя «Борис Камнелист»",
    "file": "packages/without-boris.json",
-   "digest": "dfa2dd6e706675b22c88f2162f08a2a904facde943c76d25cd0ff30f2d0058a9"
+   "digest": "2963370c88c185b0380d7c98bab455b4f38f455f434a574bd73032813a883d51"
   },
   {
    "id": "without-nika",
@@ -42,7 +42,7 @@
    "players": 3,
    "label": "3 игрока, без героя «Яра Медуница»",
    "file": "packages/without-yara.json",
-   "digest": "55a5ca2bf60f5e34e6a03cdc59245689b1985a13ded5993f0e424a86784f945f"
+   "digest": "07382012fbcb00da1a1be23e9f95c78ab7160f8c50cb1fb808fb8c95bf866d79"
   }
  ],
  "book": {

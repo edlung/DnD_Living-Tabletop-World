@@ -17,6 +17,48 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
 3. Run `pnpm run lighthouse:check-vps` against the public URL. Report the live release, link and
    result. If publication or verification fails, report the actual running version and the blocker.
 
+## Request — review of every campaign and the first fixes, 2026-12-21
+
+- Owner: «Прочти все кампании в проекте. Определи проблемы. Предоставь план по решению проблем и
+  подготовь список улучшений.» The review of all 56 campaigns, its plan and the list of improvements
+  are in `reports/CAMPAIGN_LIBRARY_REVIEW_2026-12-21.md`.
+- On «Да, приступай» the first step was done: 27 of the 28 critical findings and the mechanical
+  mismatches (hero roles that named another class, one difficulty, one text kept in two versions),
+  one pull request per series — 249 fantasy, 250 mixed ages, 251 solo and shelf, 252 dark fantasy,
+  253 collection, 254 noir. Texts went through `scripts/campaign-text/spread.py` into every copy.
+- Status: **merged 2026-12-21** on the owner's «Да» (main fbc00a2d0) and **deployed** the same
+  evening on his «да» as static release `fbc00a2d00c3`: the live release `7f38d6ea909c` with 31
+  files replaced (29 books, the shelf's index, the service worker). The Lighthouse folder on the
+  site is another session's newer build and was left byte for byte as it was, so
+  `pnpm run lighthouse:check-vps` (which compares it with `editions/lighthouse`) fails before and
+  after. Checked on the site: all 18,019 files by SHA-256, 42 table journeys and 4 edition journeys,
+  each of the 29 books opened in a clean browser without errors.
+- The two iPad journeys that failed now and then in hosted CI (`lighthouse-combat.spec.ts:124`,
+  `fight-phone.spec.ts:9`) were fixed in pull request 257 (main d1692d3a9, merged by the owner
+  2026-12-22) and **deployed** on his «Выложить после CI» as static release `d1692d3a94cd`.
+- On «сделай Шаг B» (2026-12-22) the plan's stage B — the gate: `scripts/campaign-text/layers.py`
+  adds the layer rules to the audit (source against the DM book and the packages, a hero's card
+  against the table sheet's class, a check card's difficulty against the script steps, clues and
+  handouts nothing refers to, a handout given before its `unlock`, «вчерашний» in the name of a
+  thing played on several evenings, and the count of checks with a way «без броска», which may
+  only fall — 1,158 of 1,323 on that day); the audit now reads «Сломанное колесо» and «Пропавший
+  караван» and runs in hosted CI's «Static checks». The rules found seven places; five are fixed
+  in the same pull request through the text tools: a sentence that stood in the copies and not in the source
+  (`seventh-negative`), a question swapped in the DM book (`bellwether-hollow`), a sentence
+  doubled in every copy (`museum-midnight`), two handouts given earlier than their `unlock` said
+  (`clockwork-carnival`, `silent-frequency`); two more are exceptions with reasons (`salt-widows`,
+  `glass-republic`). Standard: `docs/CAMPAIGN_TEXT_STANDARD.md` §11. Status: **merged
+  2026-12-22** on the owner's «Слить после CI» (pull request 258, main 703af5a10, CI green) and
+  **deployed** the same day on his «да» as static release `703af5a10f24`: the live release
+  `d1692d3a94cd` with six files replaced (the five books' `book.json` and `packs/index.json`); the
+  Lighthouse folder stayed byte for byte. Checked on the site: all 18,021 files by SHA-256, the
+  five books opened in a clean browser with the corrected texts and no errors, 365 of 366 table
+  journeys and 4 edition journeys; the one that failed in the hour-long run
+  (`holds.spec.ts:106`, iPad) passed when its file was run alone — the cause was not looked for.
+- Open: pull request 255 («Приговор под копирку» — a new rule, a counted stock of visits) waits for
+  the owner; Hollowmere's chronology (the old online stack) is not touched; `editions/illustrated`
+  keeps the old texts until it is regenerated as a whole. The plan's stages C–F are not authorized.
+
 ## Request — a short campaign for one player, 2026-12-20
 
 - Owner: «Сделай, только добавь мужского персонажа - игрока…»
