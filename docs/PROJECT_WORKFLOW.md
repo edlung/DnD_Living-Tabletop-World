@@ -78,11 +78,20 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   it found on the book's side — Ильер in the Bazaar's scene instead of the glassmaker — is
   corrected. `growth.json` is read with each book's rework in stages C and D, not as a pass of its
   own. Merged 2026-12-22 on the owner's «Слить все три» (pull requests 260, 261 and 262, main
-  5a6585fc5, CI green); not deployed.
+  5a6585fc5, CI green).
 - The two iPad journeys: `groups.spec.ts:170` waited for a card that was already on the screen and
   left before the hero was kept (pull request 260, the journey only); `holds.spec.ts:106` did not
   fail in 260 runs under load and a slow network, and nothing was changed for it.
-- Pull request 255 («Приговор под копирку») is merged (main ce3804c32); not deployed.
+- Pull request 255 («Приговор под копирку») is merged (main ce3804c32).
+- **Deployed 2026-12-22** on the owner's «Слить и выложить»: pull requests 264 and 265 merged (main
+  7f518dd26) and the site moved to static release `7f518dd26046` — the release `703af5a10f24` with
+  52 files replaced or added: six books («Приговор под копирку», «Турнир под Кедровой Луной»,
+  «Почта Красной Дюны», «Сад украденной зимы», «Маяк», «Сломанное колесо»), the table's client with
+  the place for a master sheet, the shelf's index and the 40 illustrated session pages without «Если
+  Если». Checked: 18,024 files by SHA-256, the live Lighthouse folder byte for byte as before, the
+  six books opened in clean browsers with their new texts and no errors, 28 table
+  journeys and 4 edition journeys against the site. The
+  pilot's three books are not on the site.
 - **Stage C — the pilot of three books, ready for the owner's own reading:** «Десятина пепельных
   рыцарей» (pull request 266), «Поддельная весна» (267), «Бюро украденного дождя» (268). Each was
   reworked in three rounds, read after the first two by an independent critic with the review's own
@@ -94,7 +103,7 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   Nobody has played the books at a table.
 - Made for the pilot and used by the roll-out: the table shows a book's «Лист мастера» under
   «Начало» and on every evening's opening (pull request 265); the audit asks that a script calls
-  for the roll before the steps that hang on it (264).
+  for the roll before the steps that hang on it (264). Both merged and deployed.
 - What the pilot taught: a scene's script may be replaced whole (`steps.py`) and has to be once its
   check decides something; the faults that came back in every book were texts read aloud written
   for one lucky branch, promises no later evening paid, an ending or a state left out, and a secret
