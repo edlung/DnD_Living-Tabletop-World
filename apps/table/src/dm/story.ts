@@ -25,6 +25,7 @@ import { canHand } from './hand-ui.ts';
 import { closeSection } from './evening-close.ts';
 import { aftermath, consequences } from './outcome.ts';
 import type { Leaf, SpreadView } from './leaves.ts';
+import { eveningGuides, masterSheet } from './master-sheet.ts';
 import { marksOf, pathNow } from './path.ts';
 import { foundButton, pathList } from './path-ui.ts';
 import { endingPaths, eveningChances, sceneChances } from './growth-scene.ts';
@@ -88,6 +89,7 @@ export function titleSpread(campaign: Campaign, leaves: readonly Leaf[]): Spread
     </div>`,
     right: h`<div class="stack">
       ${plate(campaign.cover, { kind: 'cover' }, 'Заставка кампании')}
+      ${masterSheet(campaign)}
       <div class="two-lists">
         ${brief.include?.length ? h`<section><h3>В игре есть</h3><ul class="ticks">${brief.include.map((x) => h`<li>${includeLine(x)}</li>`)}</ul></section>` : ''}
         ${limits.never.length ? h`<section><h3>Чего не будет</h3><ul class="crosses">${limits.never.map((x) => h`<li>${x}</li>`)}</ul></section>` : ''}
@@ -216,6 +218,7 @@ export function chapterSpread(campaign: Campaign, n: number, leaves: readonly Le
       ${handouts.length ? h`<section><h3>Раздатки</h3>${handouts.map((x) => h`<div class="line-button is-static">${icon('scroll')}<span>${x.title}</span>${castButton({ kind: 'handout', handout: x.key }, '', 'is-small', x.title)}</div>`)}</section>` : ''}
       ${puzzleCard(chapter)}
       <details class="dm-note"><summary>Что нужно знать мастеру</summary>${dmText(chapter.dmNote)}</details>
+      ${masterSheet(campaign)}
       ${refusalFork(campaign, n)}
     </div>`,
   };
@@ -354,7 +357,7 @@ export function endingSpread(campaign: Campaign, n: number, leaves: readonly Lea
     right: h`<div class="stack">
       ${discoveryFork(campaign, n)}
       ${decisionFork(campaign, n)}
-      ${chapter.guide?.length ? h`<section><h3>Если пошло иначе</h3>${chapter.guide.map((g) => h`<div class="guide"><b>${g.title}.</b> ${g.text}</div>`)}</section>` : ''}
+      ${eveningGuides(chapter)}
       ${aftermath(campaign, chapter)}
       <section class="growth-here" data-growth-part="ending:${n}">${endingPaths(campaign, n)}</section>
       ${closeSection(campaign, n, leaves)}
