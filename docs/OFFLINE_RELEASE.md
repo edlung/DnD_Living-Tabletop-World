@@ -45,7 +45,12 @@ Lighthouse edition and both ZIPs, and copies the illustrated DM references after
 These extras are fetched on demand and have separate saves. `table:library` stays small enough for
 the native shells and omits the site links and extras.
 
-Upload the contents of `apps/table/dist/` to any HTTPS static host
+On the existing VPS, preserve the separately released `lighthouse/` directory when updating the
+shelf. Replacing it with the portable files would remove the hosted entry points for rooms and
+accounts. Follow the [release procedure](PROJECT_WORKFLOW.md#game-releases-from-2026-12-21)
+and run `pnpm run lighthouse:check-vps`.
+
+For a standalone installation, upload the contents of `apps/table/dist/` to an HTTPS static host
 (a folder on the existing VPS behind Caddy, GitHub Pages, Netlify, Cloudflare Pages). After the
 first open it works with the network off (service worker) with the starter book; every other book
 is on the shelf and is kept for play without a network with its «Сохранить для игры без сети»
