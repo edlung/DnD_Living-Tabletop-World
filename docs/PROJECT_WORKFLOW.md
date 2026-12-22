@@ -47,8 +47,14 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   (`seventh-negative`), a question swapped in the DM book (`bellwether-hollow`), a sentence
   doubled in every copy (`museum-midnight`), two handouts given earlier than their `unlock` said
   (`clockwork-carnival`, `silent-frequency`); two more are exceptions with reasons (`salt-widows`,
-  `glass-republic`). Standard: `docs/CAMPAIGN_TEXT_STANDARD.md` §11. Status: **pull request
-  open**, not merged, not deployed.
+  `glass-republic`). Standard: `docs/CAMPAIGN_TEXT_STANDARD.md` §11. Status: **merged
+  2026-12-22** on the owner's «Слить после CI» (pull request 258, main 703af5a10, CI green) and
+  **deployed** the same day on his «да» as static release `703af5a10f24`: the live release
+  `d1692d3a94cd` with six files replaced (the five books' `book.json` and `packs/index.json`); the
+  Lighthouse folder stayed byte for byte. Checked on the site: all 18,021 files by SHA-256, the
+  five books opened in a clean browser with the corrected texts and no errors, 365 of 366 table
+  journeys and 4 edition journeys; the one that failed in the hour-long run
+  (`holds.spec.ts:106`, iPad) passed when its file was run alone — the cause was not looked for.
 - Open: pull request 255 («Приговор под копирку» — a new rule, a counted stock of visits) waits for
   the owner; Hollowmere's chronology (the old online stack) is not touched; `editions/illustrated`
   keeps the old texts until it is regenerated as a whole. The plan's stages C–F are not authorized.
