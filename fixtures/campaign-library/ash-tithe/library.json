@@ -5,7 +5,7 @@
  "audience": "18+",
  "pitch": "Пепельные рыцари требуют от Низины трёх меж больше тепла, чем дают её очаги, — и почему-то ничего не берут сами: ждут, пока им подадут. Семеро соседей могут укрыть дворы, вывести людей из залога и помирить две разобщённые ячейки сопротивления. До Сведения очагов семь ночей. Что случится на Чёрной борозде в седьмую — и можно ли успеть раньше?",
  "tone": "Тяжесть оккупации, осторожная близость, упрямое гостеприимство. Насилие показывается через утраты и решения, без натуралистических подробностей. Победа измеряется живыми людьми и сохранёнными домами.",
- "duration": "8 сессий; 150 минут: вступление и повтор 10, три сцены по 35, перерыв 10, завершение и последствия 25. При тяжёлой теме пауза заменяет часть сцены, а не продлевает встречу.",
+ "duration": "8 сессий; 150 минут: вступление и повтор 10, три сцены по 35, перерыв 10, завершение и последствия 25. При тяжёлой теме пауза заменяет часть сцены, а не продлевает вечер.",
  "cover": "campaigns/dark-fantasy-2026/ash-tithe/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "0f6084e7fc4a7304f718fa64389f2f6fbbbdfc80fd0570656190cf82c2066ef6"
+   "digest": "3cb5a75b9503c37cbbdc521e5fd2948786edfc8f3d2203d5e41b9e265bbf200a"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "d3baa4fa487bee20af0a269fb7ccf9f71eab3dc7a381c00f801e26dc1acdff01"
+   "digest": "2796655a77f7fd9657dc0cd8238c449db7c1ec74c86aa82aa5b2a86900742fdd"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "8a7932e7a766cbddb9b6ec65719f66988fe69d36aa091c835b2eaba47b36b89d"
+   "digest": "3b856e68a2dc3650f7cc58f7d0f4be3ab71dfec2df3c72bff7c78f1200f55693"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "822c12f0833b33dd96d013ae91ce4abe3d52a774eb72ec50fe1e0237c4a7fc9e"
+   "digest": "6e0d60b527a5919f81f0a59d1cd40605f0b2a7d00286ebf4d8c50e927f77c739"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "afb4b01c559cfe79f3d744c3a306904feaaa63a35f8e993c756fba27053be6d5"
+   "digest": "787b983e905e0e9d90a971b9dac565075eb8ab4dff0a11362bd9796309a0876b"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "7bb2c416be0729b0239d64e26a0e08ea9c911924025af1bbcd2efb87befdc1ee"
+  "sha256": "e731e9df4d5fce733fa5ec15eeb21339019cf92fab67a0f4e2923ae6eb6cfc36"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
