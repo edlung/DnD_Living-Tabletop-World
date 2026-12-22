@@ -11,7 +11,7 @@ task needs.
 
 ## Process and product
 
-Game releases on the VPS (2026-12-21). Follow [the current workflow](PROJECT_WORKFLOW.md#game-releases-from-2026-12-21). Run `pnpm run lighthouse:check-vps` for the live Lighthouse edition: the read-only `scripts/offline-table/check-vps.mjs` compares the web files with `editions/lighthouse` and exercises the book, TV and phone.
+Game releases on the VPS. Follow [the current workflow](PROJECT_WORKFLOW.md#game-releases-from-2026-12-21). The read-only `pnpm run lighthouse:check-vps` uses `scripts/offline-table/hosted.sha256` and `vps-files.ts` to verify the published web release, then exercises the book, TV and phone in `check-vps.mjs`. Use `pnpm run test:editions` for the portable files in `editions/lighthouse`.
 
 | Task | Smallest starting set |
 |---|---|

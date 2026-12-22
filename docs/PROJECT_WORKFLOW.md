@@ -12,10 +12,20 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
 1. Build the site with `pnpm run table:site` and test the edition with `pnpm run test:editions`.
 2. Publish at [the existing game](https://ltw.vardahei.tech/lighthouse/). The static site on
    `vardahei-vps` uses `/opt/ltw-table/current` and a versioned release under `releases/`. Preserve
-   the shelf, other campaigns, existing downloads and relay. Keep the previous release for rollback.
+   the shelf, other campaigns, existing downloads and relay. The hosted Lighthouse has its own
+   release. Preserve its whole `lighthouse/` directory when updating the shelf. The portable folder
+   in `apps/table/dist/` lacks rooms, account pages and online saves. Keep the previous release for rollback.
    A matching live version needs no redeployment.
 3. Run `pnpm run lighthouse:check-vps` against the public URL. Report the live release, link and
    result. If publication or verification fails, report the actual running version and the blocker.
+
+The hosted check verifies every public file before opening the DM, TV and player views. Its
+reference for Lighthouse release `7f38d6ea909c` is the public subset of that release's original
+`SHA256SUMS`. For a new Lighthouse release, verify the tested artifact's checksum list against its
+release ID. Extract only public rows with `grep '  site/' SHA256SUMS > hosted.sha256`, preserving
+their order and LF endings. Review that file in `scripts/offline-table/` together with the new
+`release` and SHA-256 of the extracted file in `vps-files.ts`. Never derive the expected hashes
+from HTTP responses or the mutable current directory. Shelf-only releases keep this reference.
 
 ## Request — review of every campaign and the first fixes, 2026-12-21
 
