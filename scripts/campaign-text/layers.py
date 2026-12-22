@@ -10,6 +10,8 @@ findings with its own.
   packages and not in others: the source was changed without `spread.py`, or a copy by hand.
 - `hero-class-word`: a hero's card names a class other than the one on the table sheet (ADR 0113).
 - `check-dc-script`: a scene's check card names a difficulty its script steps do not.
+- `outcome-before-roll`: a script step waits for the check's result («при успехе проверки») but
+  stands before the step that asks for the roll.
 - `clue-unused`, `handout-unused`: a clue or a handout no other source file refers to.
 - `title-relative-day`: a handout's title or a clue's name says «вчерашний» or «завтрашний» while
   the thing is in play on more than one evening.
@@ -35,6 +37,9 @@ EVENING_FILE = re.compile(r'(?:sessions|act)-\d+\.json$')
 DC = re.compile(r'\bСл\s*(\d+)')
 FREE = re.compile(r'\b[Бб]ез броска\b')
 RELATIVE_DAY = re.compile(r'\b(?:позавчера|вчера|послезавтра|завтра(?!к))\w*', re.I)
+# What a step's `when` says when it hangs on the scene's check (pilot of stage C, 2026-12-22).
+OUTCOME = re.compile(r'(?:при|после) (?:успех|неудач|провал)\w* проверки'
+                     r'|проверк\w+ (?:не )?(?:удал|прошл|провал|сорвал)', re.I)
 UNLOCK_EVENING = re.compile(r'^Вечер (\d+)\b|\bв вечере (\d+) или поз')
 BASELINE = Path(__file__).parent / 'free-checks.json'
 
@@ -162,6 +167,12 @@ def scene_findings(told: list[tuple[Path, int, dict]]) -> Iterator[Finding]:
     for p, i, evening in told:
         for j, scene in enumerate(evening.get('scenes') or []):
             steps = scene.get('steps') or []
+            rolls = [k for k, step in enumerate(steps) if step.get('kind') == 'roll']
+            for k in range(rolls[0] if rolls else 0):
+                m = OUTCOME.search(steps[k].get('when') or '')
+                if m:
+                    yield ('outcome-before-roll', p, f'[{i}].scenes[{j}].steps[{k}].when',
+                           f'«{m.group(0)}», а бросок просит только шаг {rolls[0] + 1}')
             check = scene.get('check')
             if not steps or not isinstance(check, str):
                 continue
