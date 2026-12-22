@@ -55,9 +55,35 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   five books opened in a clean browser with the corrected texts and no errors, 365 of 366 table
   journeys and 4 edition journeys; the one that failed in the hour-long run
   (`holds.spec.ts:106`, iPad) passed when its file was run alone — the cause was not looked for.
-- Open: pull request 255 («Приговор под копирку» — a new rule, a counted stock of visits) waits for
-  the owner; Hollowmere's chronology (the old online stack) is not touched; `editions/illustrated`
-  keeps the old texts until it is regenerated as a whole. The plan's stages C–F are not authorized.
+- Owner 2026-12-22, «приступай к этим заданиям» (pull request 255, the plan's stages C–F, the two
+  iPad journeys that failed now and then) and his answers the same day: pull request 255 — «Слить
+  после CI»; after the pilot of stage C — a stop for his own check of the three books before the
+  roll-out of stage D; a book keeps its number of evenings, and the DM's guide may offer a shorter
+  run (which evenings to skip and what to retell); Hollowmere is not touched; of the six open
+  questions of `reports/CAMPAIGN_WEAK_BOOKS_2026-12-10.md` — the risky move of «Турнир под Кедровой
+  Луной» is rolled against Сл 15, the endings' conditions of «Почта Красной Дюны» are rewritten so
+  that the weight of earned facts decides, the stock of living lanterns in «Сад украденной зимы» is
+  reduced, and the ending's name in «Выходные у заклинаний», the rule of death in «Последний
+  перевозчик» and the two renamed scenes stay as they are; the portable Lighthouse's own text copy
+  — a report only.
+- **Stage F — text outside the reading** (this pull request): the kept session pages of five books
+  no longer print «Если Если» (234 places); the READMEs of 21 books say what their books say now
+  (classes of the heroes, numbers, mechanics, file lists; dated records left as written); the
+  audit and `dump.py` read the pocket's passers-by — 1,256 texts in 53 books stood under a key
+  that elsewhere names references, so no rule ran on them and the review's packs did not show
+  them (the books pass as they stand; two clue cards of «Сломанное колесо» were under the minimum
+  and got a sentence each); `reports/LIGHTHOUSE_PORTABLE_TEXT_DIFF_2026-12-22.md` compares the
+  portable Lighthouse's texts with the book (33 contradictions of fact, mostly in its rehearsed
+  routes and detours; every difficulty, clue, handout and fight number agrees), and the one slip
+  it found on the book's side — Ильер in the Bazaar's scene instead of the glassmaker — is
+  corrected. `growth.json` is read with each book's rework in stages C and D, not as a pass of its
+  own. Not merged, not deployed.
+- The two iPad journeys: `groups.spec.ts:170` waited for a card that was already on the screen and
+  left before the hero was kept (pull request 260, the journey only); `holds.spec.ts:106` did not
+  fail in 260 runs under load and a slow network, and nothing was changed for it.
+- Open: the pilot of stage C («Поддельная весна», «Бюро украденного дождя», «Десятина пепельных
+  рыцарей») is in work; stage D waits for the owner's check of it; `editions/illustrated` keeps
+  the old texts until it is regenerated as a whole.
 
 ## Request — a short campaign for one player, 2026-12-20
 

@@ -114,6 +114,11 @@ def sources() -> list[tuple[str, Path]]:
 BOOK_ONLY = ('builtin/', 'shelf/')  # no `source/`: the DM book is the text
 
 
+def holds_records(value) -> bool:
+    """A list of records under a key that elsewhere names references (the pocket's `people`)."""
+    return isinstance(value, list) and any(isinstance(x, dict) for x in value)
+
+
 def strings(obj, path='', field=''):
     if isinstance(obj, str):
         if not is_reference(field, obj):
@@ -123,7 +128,7 @@ def strings(obj, path='', field=''):
             yield from strings(v, f'{path}[{i}]', field)
     elif isinstance(obj, dict):
         for k, v in obj.items():
-            if not is_reference(k):
+            if not is_reference(k) or holds_records(v):
                 yield from strings(v, f'{path}.{k}', k)
 
 
@@ -211,6 +216,8 @@ def audit(filter_: str | None = None, samples: int = 3):
                     minimum = None  # in a DM book a page is a scene; the routes are checked there
                 if '.steps[' in path:
                     minimum = None  # a script step is a line of the scene, not a card (ADR 0110)
+                if camp.startswith('builtin/') and not s:
+                    minimum = None  # the first two books' clue cards carry no appearance at all
                 # A step's `text` is the DM's direction («бой — по вашему решению…»), the same
                 # wording in every book; the story lines of a step (look, line, bridge) stay checked.
                 if field in depth.NARRATIVE and not ('.steps[' in path and field == 'text'):
