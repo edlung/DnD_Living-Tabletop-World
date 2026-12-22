@@ -1,31 +1,9 @@
 // Explicit release check only. No credentials, saved browser profiles or live game rooms.
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
+import { parseArgs } from 'node:util';
 import { chromium, webkit, expect } from '@playwright/test';
-import files from '../../editions/files.json' with { type: 'json' };
+import { checkFiles, publishedFiles, release, site } from './vps-files.ts';
 import { showPlace } from './verify-stage.mjs';
-
-const site = 'https://ltw.vardahei.tech/lighthouse/';
-const build = new URL('../../editions/lighthouse/', import.meta.url);
-const digest = (bytes) => createHash('sha256').update(bytes).digest('hex');
-
-// The local network launcher's QR library is not part of the web edition. Compare the rest. A missing file can return the shelf HTML with HTTP 200.
-const assets = [...files.master, ...files.player].filter(
-  (name) => /\.(html|js|css|webp|woff2|wav)$/.test(name) && !name.startsWith('runtime/lan-qr'),
-);
-async function checkFiles(queue) {
-  for (const name of queue) {
-    const response = await fetch(new URL(name, site), {
-      redirect: 'error',
-      signal: AbortSignal.timeout(30000),
-    });
-    assert.equal(response.status, 200, name);
-    const actual = digest(new Uint8Array(await response.arrayBuffer()));
-    const expected = digest(await readFile(new URL(name, build)));
-    assert.equal(actual, expected, 'VPS file differs from the tested build: ' + name);
-  }
-}
 
 async function checkScreens(engine) {
   const browser = await engine.launch();
@@ -61,7 +39,11 @@ async function checkScreens(engine) {
   }
 }
 
-const queue = assets.values();
-await Promise.all(Array.from({ length: 4 }, () => checkFiles(queue)));
-process.stdout.write(site + ' matches the local build (' + assets.length + ' web files).\n');
+// This checkout ships the portable edition. Reject developer-only flags such as --candidate
+// so a check of the published release can never be mistaken for a check of a new build.
+parseArgs();
+const files = await publishedFiles();
+process.stdout.write(`Checking Lighthouse release ${release} at ${site}\n`);
+await checkFiles(files);
+process.stdout.write(`All ${files.size} published web files match.\n`);
 for (const engine of [chromium, webkit]) await checkScreens(engine);

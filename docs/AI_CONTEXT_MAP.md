@@ -11,7 +11,7 @@ task needs.
 
 ## Process and product
 
-Game releases on the VPS (2026-12-21). Follow [the current workflow](PROJECT_WORKFLOW.md#game-releases-from-2026-12-21). Run `pnpm run lighthouse:check-vps` for the live Lighthouse edition: the read-only `scripts/offline-table/check-vps.mjs` compares the web files with `editions/lighthouse` and exercises the book, TV and phone.
+Game releases on the VPS. Follow [the current workflow](PROJECT_WORKFLOW.md#game-releases-from-2026-12-21). The read-only `pnpm run lighthouse:check-vps` uses `scripts/offline-table/hosted.sha256` and `vps-files.ts` to verify the published web release, then exercises the book, TV and phone in `check-vps.mjs`. Use `pnpm run test:editions` for the portable files in `editions/lighthouse`.
 
 | Task | Smallest starting set |
 |---|---|
@@ -35,6 +35,7 @@ Game releases on the VPS (2026-12-21). Follow [the current workflow](PROJECT_WOR
 | The hero's card at the table | ADR 0079; `apps/table/AGENTS.md` (Stage 1350 paragraph): rules `apps/table/src/player/hero-state.ts`, `features.ts`; markup `card-parts.ts`, presses `card-comfort.ts`; the DM's phones badge `apps/table/src/dm/phones.ts`; journeys `tests/table/comfort.spec.ts` |
 | Belongings, conditions, the pause | ADR 0080; `apps/table/src/player/{purse,ailments,card-belongings,card-belongings-press}.ts`, `apps/table/src/awake.ts`, the pause in `dm/phones.ts` and `apps/relay/src/hub.ts`; journeys `tests/table/belongings.spec.ts` |
 | Search and notes in the DM's book | ADR 0081; `apps/table/src/dm/find.ts` (index, search), `find-ui.ts` (the slip), `margin.ts` (notes); journeys `tests/table/find.spec.ts` |
+| The book's master sheet | A `table-guide.json` entry titled «Лист мастера…», one section a line; `apps/table/src/dm/master-sheet.ts` shows it under «Начало» and on every evening's opening, the evening's other guides on its ending |
 | The evening's log and pace | ADR 0082; `apps/table/src/dm/journal.ts` (log, evenings, last time), `journal-ui.ts` (slip, toast, the book's hooks), `pace.ts`; journeys `tests/table/journal.spec.ts` |
 | Night page, type, table sound | ADR 0083; `apps/table/src/dm/room.ts`, `apps/table/src/ambience/` (soundscapes from ADR 0059), `styles/room.css`; journeys `tests/table/room.spec.ts` |
 | The DM's conditions on the phone | ADR 0084; book `apps/table/src/dm/tell-cards.ts`, card `remote/conditions.ts` + `listenCards` in `remote/relay.ts`, relay `cards`/`conditions` in `apps/relay/src/`; journey `tests/table/dm-conditions.spec.ts` |

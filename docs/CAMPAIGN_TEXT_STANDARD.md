@@ -245,6 +245,9 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   exception with its reason.
 - Every difficulty on a scene's check card stands in the scene's steps (`check-dc-script`). The
   steps may offer more rolls than the card.
+- The script asks for the roll before the first step that hangs on its result
+  (`outcome-before-roll`), and the scene's decision comes after it. A check that decides something
+  usually has to move up: `steps.py` replaces a scene's script whole.
 - Every clue and every handout is referred to somewhere in the book (`clue-unused`,
   `handout-unused`).
 - A handout is not given earlier than its `unlock` says (`handout-before-unlock`), and a thing
@@ -253,6 +256,13 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   `scripts/campaign-text/free-checks.json` and may only fall (`free-check-added`): a new check
   costs something, and a rewritten one gains a price. When a book's number falls, write it into
   the file (`free-check-baseline`).
+
+A campaign with a clock, counters or an ending that is counted has one **master sheet**: an entry of
+`table-guide.json` whose title begins with «Лист мастера». The table shows it under «Начало» and on
+every evening's opening. Its text is short sections, one a line, each beginning with its name
+(«Часы. …», «Ходы противника. …», «Что отмечать по вечерам. …», «Пример финала. …», «Короткий
+прогон. …» — which evenings a table with less time may skip and what to tell instead). A threshold
+stands there and in the scene that uses it, nowhere else.
 
 Not checked by a rule, read by a person: whether a handout's text tells what the table learns only
 later, and a «вчера» inside a letter or a form — most of these are the story's own documents.

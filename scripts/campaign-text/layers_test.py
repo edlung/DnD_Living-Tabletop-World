@@ -102,6 +102,24 @@ class CheckDifficulty(unittest.TestCase):
         self.assertEqual(self.found('Ловкость Сл 13.', []), [])
 
 
+class RollOrder(unittest.TestCase):
+    def found(self, *steps):
+        told = [(SRC / 'sessions-1.json', 0, evening(1, scenes=[{'steps': list(steps)}]))]
+        return [(f[0], f[2]) for f in layers.scene_findings(told)]
+
+    def test_a_step_that_hangs_on_a_roll_not_yet_asked_for(self):
+        roll = {'kind': 'roll', 'text': 'Харизма (Убеждение) Сл 12.'}
+        given = {'kind': 'clue', 'when': 'Если список отдали — при успехе проверки.'}
+        self.assertEqual(self.found(given, roll),
+                         [('outcome-before-roll', '[0].scenes[0].steps[0].when')])
+        self.assertEqual(self.found(roll, given), [])
+
+    def test_success_of_something_else_and_a_scene_without_a_roll(self):
+        self.assertEqual(self.found({'kind': 'do', 'when': 'Если спросят об успехе книги.'},
+                                    {'kind': 'roll', 'text': 'Сл 12.'}), [])
+        self.assertEqual(self.found({'kind': 'do', 'when': 'Если проверка не удалась.'}), [])
+
+
 class Props(unittest.TestCase):
     def found(self, handouts, clues, told):
         data = {SRC / 'handouts.json': handouts, SRC / 'clues.json': clues,
