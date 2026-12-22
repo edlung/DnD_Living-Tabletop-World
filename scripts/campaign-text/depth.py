@@ -27,11 +27,16 @@ POCKET_FIELDS = {
 # What the players hear from the pocket: no rules words there.
 POCKET_SPOKEN = {('rumours', 'text'), ('places', 'text'), ('people', 'look'), ('people', 'line')}
 TRUTHS = ('true', 'false', 'partial')
-# A built-in adventure keeps its pocket inside its book (the studio's separate files left with it).
+# A built-in adventure keeps its pocket inside its book (the studio's separate files left with it),
+# and so does a book of the shelf that has no sources (`shelf/<id>`).
 BUILT_IN_POCKETS = {
     'builtin/ravenford-ru': ROOT / 'fixtures/ravenford-ru/book.json',
     'builtin/hollowmere-ru': ROOT / 'fixtures/hollowmere-ru/book.json',
 }
+
+
+def in_book(camp: str) -> bool:
+    return camp in BUILT_IN_POCKETS or camp.startswith('shelf/')
 
 # Formulas a campaign may use, but not in every evening.
 ASK_EACH = re.compile(
@@ -209,7 +214,7 @@ def campaign_names(data: dict[Path, object]) -> tuple[set[str], set[str]]:
 
 
 def pocket_file(camp: str, src: Path) -> Path:
-    return BUILT_IN_POCKETS.get(camp, src / 'pocket.json')
+    return src / 'book.json' if in_book(camp) else src / 'pocket.json'
 
 
 def load_pocket(camp: str, src: Path):
@@ -218,7 +223,7 @@ def load_pocket(camp: str, src: Path):
     if not file.exists():
         return None
     data = json.loads(file.read_text('utf-8'))
-    return data.get('pocket') if camp in BUILT_IN_POCKETS else data
+    return data.get('pocket') if in_book(camp) else data
 
 
 def pocket_findings(camp: str, src: Path, data: dict[Path, object]):

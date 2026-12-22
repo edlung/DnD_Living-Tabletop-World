@@ -33,11 +33,25 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   `pnpm run lighthouse:check-vps` (which compares it with `editions/lighthouse`) fails before and
   after. Checked on the site: all 18,019 files by SHA-256, 42 table journeys and 4 edition journeys,
   each of the 29 books opened in a clean browser without errors.
+- The two iPad journeys that failed now and then in hosted CI (`lighthouse-combat.spec.ts:124`,
+  `fight-phone.spec.ts:9`) were fixed in pull request 257 (main d1692d3a9, merged by the owner
+  2026-12-22) and **deployed** on his «Выложить после CI» as static release `d1692d3a94cd`.
+- On «сделай Шаг B» (2026-12-22) the plan's stage B — the gate: `scripts/campaign-text/layers.py`
+  adds the layer rules to the audit (source against the DM book and the packages, a hero's card
+  against the table sheet's class, a check card's difficulty against the script steps, clues and
+  handouts nothing refers to, a handout given before its `unlock`, «вчерашний» in the name of a
+  thing played on several evenings, and the count of checks with a way «без броска», which may
+  only fall — 1,158 of 1,323 on that day); the audit now reads «Сломанное колесо» and «Пропавший
+  караван» and runs in hosted CI's «Static checks». The rules found seven places; five are fixed
+  in the same pull request through the text tools: a sentence that stood in the copies and not in the source
+  (`seventh-negative`), a question swapped in the DM book (`bellwether-hollow`), a sentence
+  doubled in every copy (`museum-midnight`), two handouts given earlier than their `unlock` said
+  (`clockwork-carnival`, `silent-frequency`); two more are exceptions with reasons (`salt-widows`,
+  `glass-republic`). Standard: `docs/CAMPAIGN_TEXT_STANDARD.md` §11. Status: **pull request
+  open**, not merged, not deployed.
 - Open: pull request 255 («Приговор под копирку» — a new rule, a counted stock of visits) waits for
   the owner; Hollowmere's chronology (the old online stack) is not touched; `editions/illustrated`
-  keeps the old texts until it is regenerated as a whole; two iPad journeys fail now and then in
-  hosted CI (`lighthouse-combat.spec.ts:124`, `fight-phone.spec.ts:9`) and pass on a rerun — the
-  cause is not found. The plan's later steps are not authorized.
+  keeps the old texts until it is regenerated as a whole. The plan's stages C–F are not authorized.
 
 ## Request — a short campaign for one player, 2026-12-20
 
