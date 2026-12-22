@@ -77,13 +77,32 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
   routes and detours; every difficulty, clue, handout and fight number agrees), and the one slip
   it found on the book's side — Ильер in the Bazaar's scene instead of the glassmaker — is
   corrected. `growth.json` is read with each book's rework in stages C and D, not as a pass of its
-  own. Not merged, not deployed.
+  own. Merged 2026-12-22 on the owner's «Слить все три» (pull requests 260, 261 and 262, main
+  5a6585fc5, CI green); not deployed.
 - The two iPad journeys: `groups.spec.ts:170` waited for a card that was already on the screen and
   left before the hero was kept (pull request 260, the journey only); `holds.spec.ts:106` did not
   fail in 260 runs under load and a slow network, and nothing was changed for it.
-- Open: the pilot of stage C («Поддельная весна», «Бюро украденного дождя», «Десятина пепельных
-  рыцарей») is in work; stage D waits for the owner's check of it; `editions/illustrated` keeps
-  the old texts until it is regenerated as a whole.
+- Pull request 255 («Приговор под копирку») is merged (main ce3804c32); not deployed.
+- **Stage C — the pilot of three books, ready for the owner's own reading:** «Десятина пепельных
+  рыцарей» (pull request 266), «Поддельная весна» (267), «Бюро украденного дождя» (268). Each was
+  reworked in three rounds, read after the first two by an independent critic with the review's own
+  brief, and read whole once more by a proof-reader who repaired and did not judge. Last readings,
+  before the third round (plot / twists / descriptions / dialogue / branches / play): 7/7/8/7/7/6,
+  8/7/8/8/7/7 and 7/6/8/8/6/6, no critical finding; the review had given 4/2/7/6/4/3, 4/3/7/7/4/3
+  and 4/5/7/6/4/4. The readings were made by another model than the review: on the unchanged text of
+  «Поддельная весна» it gave 5/4/7/6/4/4, so about a point of the weak aspects' rise is the model.
+  Nobody has played the books at a table.
+- Made for the pilot and used by the roll-out: the table shows a book's «Лист мастера» under
+  «Начало» and on every evening's opening (pull request 265); the audit asks that a script calls
+  for the roll before the steps that hang on it (264).
+- What the pilot taught: a scene's script may be replaced whole (`steps.py`) and has to be once its
+  check decides something; the faults that came back in every book were texts read aloud written
+  for one lucky branch, promises no later evening paid, an ending or a state left out, and a secret
+  a player's obvious question opens. By the agents'
+  own counts a book took about two million tokens with its readings, the first writers' part not
+  counted.
+- Open: stage D, the roll-out, waits for the owner's word after his own reading;
+  `editions/illustrated` keeps the old texts until it is regenerated as a whole.
 
 ## Request — a short campaign for one player, 2026-12-20
 
