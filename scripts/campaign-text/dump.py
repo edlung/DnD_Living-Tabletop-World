@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audit import ROOT, is_reference  # noqa: E402
+from audit import ROOT, holds_records, is_reference  # noqa: E402
 
 SKIP = {'art', 'srd', 'layout', 'scale', 'x', 'y', 'miles', 'road'}
 PARTS = {
@@ -44,6 +44,9 @@ def lines(obj, path=''):
     elif isinstance(obj, dict):
         for k, v in obj.items():
             if k in SKIP:
+                continue
+            if holds_records(v):
+                yield from lines(v, f'{path}.{k}')
                 continue
             if is_reference(k) and k not in ('key', 'location', 'participants', 'clues', 'handouts'):
                 continue

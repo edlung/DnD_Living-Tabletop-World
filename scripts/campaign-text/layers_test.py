@@ -150,6 +150,14 @@ class FreeChecks(unittest.TestCase):
         self.assertEqual(sorted(layers.baseline()), sorted(counted))
 
 
+class Records(unittest.TestCase):
+    def test_records_under_a_reference_name_are_read(self):
+        # `people` names references in a scene and holds the passers-by in the pocket.
+        pocket = {'people': [{'name': 'Агнесса', 'look': 'В плаще.'}], 'clues': ['ash', 'bell']}
+        self.assertEqual([(path, text) for path, _, text in audit.strings(pocket)],
+                         [('.people[0].name', 'Агнесса'), ('.people[0].look', 'В плаще.')])
+
+
 class ShelfBook(unittest.TestCase):
     def test_a_page_is_a_scene(self):
         book = {'chapters': [{'readAloud': 'Дорога идёт в гору.', 'pages': [{'readAloud': 'Коротко.'}, {}]}]}

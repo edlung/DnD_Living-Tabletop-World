@@ -176,10 +176,18 @@ test('a group’s address opens its TV, its picker and its cards', async ({ page
   await expect(finn).toBeVisible();
   await finn.click();
   await expect(page.locator('.hero-name-plate h1')).toHaveText('Финн Меднолист');
+  // A hit point off this group's Finn tells his card from the first group's below.
+  const hp = page.locator('.player .hp-now');
+  const whole = Number(await hp.textContent());
+  await page.getByRole('button', { name: 'Минус хит' }).click();
+  await expect(hp).toHaveText(String(whole - 1));
 
-  // The card is this group's: the same hero of the book's first group is another entry.
+  // The card is this group's: the same hero of the book's first group is another entry, with its
+  // own hit points. The whole Finn is the first group's card and not the second's, which stays on
+  // the screen while the book opens: a hero is kept among «Мои герои» when its card opens, and
+  // leaving for the shelf before that kept only one (2026-12-22, hosted CI on the iPad).
   await page.goto('/#player-lighthouse-finn');
-  await expect(page.locator('.player .vitals')).toBeVisible();
+  await expect(hp).toHaveText(String(whole));
   await page.goto('/#start');
   const mine = page.locator('.my-heroes .my-hero');
   await expect(mine).toHaveCount(2);
