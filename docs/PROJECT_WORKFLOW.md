@@ -100,9 +100,8 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   the place for a master sheet, the shelf's index and the 40 illustrated session pages without «Если
   Если». Checked: 18,024 files by SHA-256, the live Lighthouse folder byte for byte as before, the
   six books opened in clean browsers with their new texts and no errors, 28 table
-  journeys and 4 edition journeys against the site. The
-  pilot's three books are not on the site.
-- **Stage C — the pilot of three books, ready for the owner's own reading:** «Десятина пепельных
+  journeys and 4 edition journeys against the site.
+- **Stage C — the pilot of three books, merged and deployed 2026-12-22:** «Десятина пепельных
   рыцарей» (pull request 266), «Поддельная весна» (267), «Бюро украденного дождя» (268). Each was
   reworked in three rounds, read after the first two by an independent critic with the review's own
   brief, and read whole once more by a proof-reader who repaired and did not judge. Last readings,
@@ -120,7 +119,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   a player's obvious question opens. By the agents'
   own counts a book took about two million tokens with its readings, the first writers' part not
   counted.
-- Open: stage D, the roll-out, waits for the owner's word after his own reading;
+- **The pilot's books deployed 2026-12-22** on the owner's «слить и выложить» after the reading pages
+  were sent to him (main 77f70e899): static release `77f70e89926b`, the release before it with five
+  files replaced (the three `book.json`, `packs/index.json`, `sw.js`). Checked: 18,024 files by
+  SHA-256; all 24 evenings and 72 scenes of the three books opened on the site in an iPad browser
+  with no errors; `pnpm run lighthouse:check-vps` passes.
+- Open: stage D, the roll-out to the other books, waits for the owner's word;
   `editions/illustrated` keeps the old texts until it is regenerated as a whole.
 
 ## Request — a short campaign for one player, 2026-12-20
