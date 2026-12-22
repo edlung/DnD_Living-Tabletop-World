@@ -3,7 +3,7 @@
  "title": "Поддельная весна",
  "genre": "Детективный нуар о живописи и добровольном самообмане",
  "audience": "18+",
- "pitch": "В дождливом Вязовске покупательница приносит картину, которую продали как единственную работу известной художницы. В соседнем окне висит почти такая же весна. Нужно сравнить полотна, посетить мастерские и разобраться, кому действительно продали чужую подпись, а кому только удобное оправдание.",
+ "pitch": "В дождливом Вязовске хозяйка прачечной разворачивает картину, которую ей продали как единственную работу известной художницы, — а через улицу, в освещённой витрине, висит почти такой же жёлтый сад. Через восемь дней в том же салоне покажут следующий «единственный». До пятницы надо узнать, чьё имя должно стоять под этой весной, кто здесь ошибся, а кто солгал, — и кому об этом сказать, пока он ещё не заплатил.",
  "tone": "Мокрая шерсть, запах мыла и льняного полотна, жёлтый свет примерочных; негромкий стыд людей, которым нравится красивая вещь, но нужен чужой престиж.",
  "duration": "8 сессий; 180 минут: 15 минут открытия и повторения, три сцены по 45 минут, перерыв 15 минут и завершение 15 минут.",
  "cover": "campaigns/noir-2026/counterfeit-spring/illustrations/opening.webp",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "1bcd03e3247bcaa608bbe61d93e75082852353bfde92ffcbd62108c12444f036"
+   "digest": "46d81a68ba35616b946186d0ec35474a76baba373a6f0b792529f28d1be0fa64"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "d988f3e688d62d5ce518b042ed23cff7e36b05f8fd8017707032a036744c8358"
+   "digest": "05add4fc7790e033fc51c33ade4314c0b9923649bc56a8e5f912d069def36637"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "cbaeaef7bc17785bfee27ddbf9aa286da15798c3231ee77c41951e19242a37fe"
+   "digest": "5fb8d9a72e2b505cf37c8c3dbd6888813e601a7482354e5d1c2f45bbf697d0d3"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "26fcb01432689b6ebd2261758371599679761df940581ea700a66ef33ed9c7ed"
+   "digest": "749dbef80bf9dd65f1e51091a2fb5574acbdb09827f72ebc430b220fc7fcfe70"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "4817aab92636455b6b16189e9dae8e44627fd3ef90338f107e3f72affd6447f1"
+   "digest": "a30ce228e7fe15267a66fdd0cf15f367c416239b41152eb58d225f197c69038f"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "029eb2323edd9ee164ff28c491d3f26e423d0e24eaed0f70867b60bf014047cb"
+   "digest": "ad63acc8226736e9aeda5e4733a266c8ee295a18695c882e95d85b5c4076c556"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "9943df38d3cff802d343d91dd0e37135293c6c1e251baf11ff59b94bdf9e9d1e"
+  "sha256": "6793fb299d00163996b7293a6a5235d32c0f7a197e1f6a48f839f71ab77a6b9d"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1318,7 +1318,7 @@
    "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
    "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Работник багетной",
+   "prompt": "Campaign illustration: Носильщик салона",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1368,7 +1368,7 @@
    "sha256": "4054617d1eb79b87d736ab0dc97ade56815458ddd534138bff573ea6fc99df09",
    "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Работник багетной",
+   "prompt": "Campaign illustration: Носильщик салона",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1418,7 +1418,7 @@
    "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
    "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сотрудник частного показа",
+   "prompt": "Campaign illustration: Служитель частного показа",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1468,7 +1468,7 @@
    "sha256": "50915e393d339a6999bef343285127f4ec0adabacce84873beceb3cd36e722d1",
    "originalSha256": "fe17416e38b408561b62927c6a42b72c0ce60f0f553cd90a32bba1614ed5b3a1",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Сотрудник частного показа",
+   "prompt": "Campaign illustration: Служитель частного показа",
    "references": [],
    "subjects": {
     "3-players": [
