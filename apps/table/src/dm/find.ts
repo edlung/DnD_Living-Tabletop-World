@@ -5,6 +5,7 @@ import type { Campaign } from '../data.ts';
 import { extrasText } from './evening-extras.ts';
 import { forkTexts } from './forks.ts';
 import type { Leaf } from './leaves.ts';
+import { sheetOf } from './master-sheet.ts';
 import { evening as eveningName } from '../words.ts';
 
 /**
@@ -109,6 +110,15 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       entries.push({ kind: 'rule', title: c.name, where: 'Состояния', text: c.line, leaf: rules });
     }
   }
+  const sheet = sheetOf(campaign);
+  if (sheet)
+    entries.push({
+      kind: 'note',
+      title: 'Лист мастера',
+      where: 'Начало',
+      text: sheet.text,
+      leaf: at((l) => l.kind === 'title'),
+    });
   for (const chapter of campaign.chapters) {
     const evening = eveningName(chapter.number);
     entries.push({

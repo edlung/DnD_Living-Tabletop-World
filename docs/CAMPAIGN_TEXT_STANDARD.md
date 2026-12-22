@@ -254,5 +254,12 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   costs something, and a rewritten one gains a price. When a book's number falls, write it into
   the file (`free-check-baseline`).
 
+A campaign with a clock, counters or an ending that is counted has one **master sheet**: an entry of
+`table-guide.json` whose title begins with «Лист мастера». The table shows it under «Начало» and on
+every evening's opening. Its text is short sections, one a line, each beginning with its name
+(«Часы. …», «Ходы противника. …», «Что отмечать по вечерам. …», «Пример финала. …», «Короткий
+прогон. …» — which evenings a table with less time may skip and what to tell instead). A threshold
+stands there and in the scene that uses it, nowhere else.
+
 Not checked by a rule, read by a person: whether a handout's text tells what the table learns only
 later, and a «вчера» inside a letter or a form — most of these are the story's own documents.
