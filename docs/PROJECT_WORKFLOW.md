@@ -33,10 +33,18 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `work-orders/LIBRARY_ROLLOUT_2026-12-24.md`, his words and answers
   `reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`, queue and results `reports/LIBRARY_ROLLOUT.md`.
 - 52 books: 47 in full, 5 by their findings only; about three books a pull request, the weakest first.
-- Series 1 — «Ярмарка невозможных ремёсел», «Тихая коммутаторная», «Нулевая частота»:
-  **merged 2026-12-24** on the owner's «да» (pull request 272, main f0da4cd1c, CI green), **not
-  deployed**. Series 2 — «Приговор под копирку», «Цветение
-  базальта», «Белый пепел на манжетах»: in work.
+- Series 1 — «Ярмарка невозможных ремёсел», «Тихая коммутаторная», «Нулевая частота»: **merged
+  2026-12-24** on the owner's «да» (pull request 272, main f0da4cd1c, CI green on the request and on
+  main) and **deployed** the same night on his «Выложить на сайт» as static release `f0da4cd1c1c0`: the
+  live release `1b1130b65858` with six files replaced (the three `book.json`, `packs/index.json`,
+  `packs/pickings.json`, `sw.js`). Checked: all 18,948 files by SHA-256, the hosted Lighthouse's 616 byte
+  for byte as before (`lighthouse:check-vps` passes), every step of the three books opened on the site
+  (431, 395 and 389) without an error. Relay untouched.
+- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: in work.
+- Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
+  чудовищем»: designs. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
+  series: the client ties its paintings to the numbers of its steps
+  (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
