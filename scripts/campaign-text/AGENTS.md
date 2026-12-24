@@ -36,6 +36,11 @@ the copies the table and the kept studio outputs hold.
   (`source/table-routes.json`): sets the discovery's evening and clues, the lost fight's evening,
   a follow-up place in the source and the book, and checks them; the audit runs the same checks
   (`route-early-discovery`, `route-defeat-evening`, `route-unknown-*`, `route-book-copy`).
+- `refs.py <series>/<slug> <refs.json> [--check]` — the references no text tool reaches: who an
+  evening's list of people names (`participants`, in the source, the DM book and the packages), the
+  roll buttons of a scene's check (`checks`, which must repeat the difficulties of its line) and
+  which entry of `table-guide.json` is the master sheet (`sheet`: it moves to evening 1). Tests:
+  `refs_test.py`.
 - `dm_word.py [--check]` — the DM is «мастер» in every book, as on the table's pages (owner request
   2026-12-09): renames the DM's «ведущий» in the sources and every copy alike and refreshes the
   digests; its `KEEP` lists the story's own «ведущий» (a walker leading a mountain, a mule's
