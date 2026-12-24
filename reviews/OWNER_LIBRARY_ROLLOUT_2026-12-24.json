@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "source": "The owner's words as the local Claude Code session that merged and deployed the Master's Book passed them to the session that does this work; the earlier answers are those he gave on 2026-12-22 in the session of the library's review.",
+  "context": "Stage D of the plan in `reports/CAMPAIGN_LIBRARY_REVIEW_2026-12-21.md`: after the pilot of three books (pull requests 266–268, merged and deployed on his word) he starts the roll-out to the rest of the library.",
+  "words": ["займись доработкой оставшихся кампаний"],
+  "standing": [
+    "A book keeps its number of evenings; the DM's guide may offer a shorter run.",
+    "Hollowmere is not touched.",
+    "The files of `editions/lighthouse` are not touched.",
+    "The table plans the heroes' levels; the texts do not say otherwise.",
+    "Where the meaning of a book would change, he is asked first, with the recommended answer named."
+  ],
+  "answers": [
+    {
+      "date": "2026-12-24",
+      "book": "noir-2026/quiet-exchange",
+      "question": "Чем всё решается в последний вечер?",
+      "answer": "Сбор, она может победить",
+      "meaning": "The general meeting of the neighbours decides; those who were harmed stand up themselves. With too few voices Таисия is elected to the post."
+    },
+    {
+      "date": "2026-12-24",
+      "book": "mixed-ages-2026/silent-frequency",
+      "question": "Что на самом деле решает ложная подпись?",
+      "answer": "Подпись открывает воду",
+      "meaning": "When no request is open, the town lets the water down through the lower quarter at dawn; it did so forty years ago and keeps silent about it. By default nobody dies."
+    },
+    {
+      "date": "2026-12-24",
+      "book": "mixed-ages-2026/silent-frequency",
+      "question": "Насколько виноват Марк?",
+      "answer": "Узнал в полночь и скрыл",
+      "meaning": "He signed out of greed and habit, learnt at midnight what it brings and tries to get the people out without confessing; he can be persuaded."
+    }
+  ],
+  "limits": "Merging and deployment stay the owner's: this word does not give them."
+}
