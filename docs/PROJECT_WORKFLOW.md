@@ -33,9 +33,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `work-orders/LIBRARY_ROLLOUT_2026-12-24.md`, his words and answers
   `reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`, queue and results `reports/LIBRARY_ROLLOUT.md`.
 - 52 books: 47 in full, 5 by their findings only; about three books a pull request, the weakest first.
-- Series 1 — «Ярмарка невозможных ремёсел», «Тихая коммутаторная», «Нулевая частота»: ready, **not
-  merged, not deployed** (both are the owner's). Series 2 — «Приговор под копирку», «Цветение
-  базальта», «Белый пепел на манжетах»: in work, stacked on series 1.
+- Series 1 — «Ярмарка невозможных ремёсел», «Тихая коммутаторная», «Нулевая частота»:
+  **merged 2026-12-24** on the owner's «да» (pull request 272, main f0da4cd1c, CI green), **not
+  deployed**. Series 2 — «Приговор под копирку», «Цветение
+  базальта», «Белый пепел на манжетах»: in work.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
