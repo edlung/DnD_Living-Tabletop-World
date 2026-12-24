@@ -27,6 +27,16 @@ their order and LF endings. Review that file in `scripts/offline-table/` togethe
 `release` and SHA-256 of the extracted file in `vps-files.ts`. Never derive the expected hashes
 from HTTP responses or the mutable current directory. Shelf-only releases keep this reference.
 
+## Request — the rest of the library (stage D), 2026-12-24
+
+- Owner: «займись доработкой оставшихся кампаний». Work order
+  `work-orders/LIBRARY_ROLLOUT_2026-12-24.md`, his words and answers
+  `reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`, queue and results `reports/LIBRARY_ROLLOUT.md`.
+- 52 books: 47 in full, 5 by their findings only; about three books a pull request, the weakest first.
+- Series 1 — «Ярмарка невозможных ремёсел», «Тихая коммутаторная», «Нулевая частота»: ready, **not
+  merged, not deployed** (both are the owner's). Series 2 — «Приговор под копирку», «Цветение
+  базальта», «Белый пепел на манжетах»: in work, stacked on series 1.
+
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
 - Owner: «Задача - сделать тот самый совершенный дизайн для проекта. … Работаем над абсолютно новой

@@ -63,6 +63,23 @@ class Refs(unittest.TestCase):
         self.assertTrue(refs.in_package(wanted, old, package))
         self.assertEqual([s['clueKeys'] for s in package['situations']], [['card'], ['stub']])
 
+    def test_a_clue_lies_in_another_place_in_every_copy(self):
+        wanted = {'places': {'card': 'attic'}}
+        self.assertEqual(refs.problems(wanted, BOOK, GUIDE, {'attic'}), [])
+        self.assertEqual(refs.problems({'places': {'card': 'moon', 'nail': 'attic'}}, BOOK, GUIDE, {'attic'}),
+                         ["places.card: no place 'moon'", 'places.nail: no such clue'])
+        source = [{'key': 'card', 'location': 'hall', 'discovery': '…'}]
+        self.assertTrue(refs.in_source(wanted, source))
+        self.assertEqual(source[0]['location'], 'attic')
+        book = copy.deepcopy(BOOK)
+        book['clues'][0]['place'] = 'hall'
+        self.assertTrue(refs.in_book(wanted, book, None))
+        self.assertEqual(book['clues'][0]['place'], 'attic')
+        package = {'entities': [{'key': 'e-card', 'placement': {'location': 'hall', 'since': None}},
+                                {'key': 'card', 'placement': {'location': 'hall', 'since': None}}]}
+        self.assertTrue(refs.in_package(wanted, {}, package))
+        self.assertEqual([e['placement']['location'] for e in package['entities']], ['attic', 'hall'])
+
     def test_a_scene_names_its_people_in_their_case_forms(self):
         book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},
                            {'key': 'smith', 'name': 'Кузнец Егор'}],
