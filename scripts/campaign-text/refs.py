@@ -10,7 +10,9 @@
       check (`check.options` of the DM book; the line itself is prose and goes through `spread.py`).
       Every difficulty named here must stand in the check's line, and the line's first in the list;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
-      title must already begin with «Лист мастера», standard §11).
+      title must already begin with «Лист мастера», standard §11);
+  "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
+      which the book's search reads): found anew in every scene, as the book's builder did (ADR 0074).
 `--check` writes nothing. The digests in `library.json` and `verification.json` follow.
 """
 import json
@@ -26,7 +28,10 @@ ROOT = copies.ROOT
 SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', 'history', 'insight',
           'intimidation', 'investigation', 'medicine', 'nature', 'perception', 'performance',
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
-KEYS = {'participants', 'checks', 'sheet'}
+KEYS = {'participants', 'checks', 'sheet', 'names'}
+LETTER = 'А-Яа-яЁё'
+ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
+                           'ую ая ий ый').split(), key=len, reverse=True))
 
 
 def problems(refs: dict, book: dict, guide: list) -> list[str]:
@@ -61,6 +66,42 @@ def problems(refs: dict, book: dict, guide: list) -> list[str]:
     return out
 
 
+def stem(word: str) -> str:
+    """What stays of a name's word when its case ending goes."""
+    if len(word) >= 6 and re.search('(?:ий|ый|ая|ой|ия)$', word):
+        return word[:-2]
+    return word[:-1] if len(word) >= 4 and re.search('[аяоеиыуюйь]$', word) else word
+
+
+def forms(of: str) -> re.Pattern:
+    return re.compile(f'(?<![{LETTER}]){re.escape(of)}(?:{ENDINGS}|)(?![{LETTER}])')
+
+
+def names_in(book: dict) -> list[list[dict]]:
+    """The people each scene names, by every capitalised word of a name in its case forms. A stem two
+    people share, and a word the scenes also write in lower case (a trade), names nobody."""
+    texts = [page['text'] for chapter in book['chapters'] for page in chapter['pages']]
+    corpus = '\n'.join(texts)
+    owners: dict[str, list[str]] = {}
+    for person in book['people']:
+        for word in re.split(r'[\s-]+', person['name']):
+            of = stem(word)
+            if not re.fullmatch('[А-ЯЁ][а-яё]+', word) or len(of) < 2:
+                continue
+            if not forms(of[0].lower() + of[1:]).search(corpus) and person['key'] not in owners.setdefault(of, []):
+                owners[of].append(person['key'])
+    patterns = [(keys[0], forms(of)) for of, keys in owners.items() if len(keys) == 1]
+    out = []
+    for text in texts:
+        found: dict[str, set] = {}
+        for key, pattern in patterns:
+            for match in pattern.finditer(text):
+                found.setdefault(key, set()).add(match.group())
+        out.append([{'person': p['key'], 'words': sorted(found[p['key']])[:16]}
+                    for p in book['people'] if p['key'] in found])
+    return out
+
+
 def write(data, text: str) -> str:
     """The data in the shape the file already has: one compact line, or prettier's pages."""
     if '\n' not in text.strip():
@@ -87,6 +128,10 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
                                             for s, dc in refs['checks'][page['key']]]
+    if refs.get('names'):
+        pages = (page for chapter in book['chapters'] for page in chapter['pages'])
+        for page, names in zip(pages, names_in(book)):
+            page['people'] = names
     if sheet:
         entry = {'title': sheet['title'], 'text': sheet['text']}
         for chapter in book['chapters']:

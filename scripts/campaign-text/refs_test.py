@@ -44,6 +44,15 @@ class Refs(unittest.TestCase):
         self.assertEqual([s['participants'] for s in package['situations']],
                          [['vera', 'pavel'], ['vera', 'pavel'], ['vera']])
 
+    def test_a_scene_names_its_people_in_their_case_forms(self):
+        book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},
+                           {'key': 'smith', 'name': 'Кузнец Егор'}],
+                'chapters': [{'pages': [{'text': 'Марты нет. Павел ждёт Осееву, кузнец молчит.'},
+                                        {'text': 'Егора позвали. Марта Осеева молчит. Кузнец ушёл.'}]}]}
+        self.assertEqual(refs.names_in(book), [
+            [{'person': 'marta', 'words': ['Марты', 'Осееву']}, {'person': 'pavel', 'words': ['Павел']}],
+            [{'person': 'marta', 'words': ['Марта', 'Осеева']}, {'person': 'smith', 'words': ['Егора']}]])
+
     def test_a_file_keeps_its_shape(self):
         self.assertEqual(refs.write({'a': [1]}, '{"a":[2]}'), '{"a":[1]}')
         self.assertEqual(refs.write({'a': 1}, '{\n  "a": 2\n}\n'), '{\n  "a": 1\n}\n')
