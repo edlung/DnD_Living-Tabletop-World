@@ -38,8 +38,18 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `reports/GRIMOIRE_1…11`. The code is `apps/table/src/grimoire/` (its own `AGENTS.md`); packs,
   saved games, addresses and codes are those of the client before it. The relay has a new route
   (`/move`, ADR 0116) and answers the older client as before.
-- Status: on «сливай, выкладывай» (2026-12-24) the merge into main and the deployment of the client,
-  the packs and the relay are authorized. The native apps were not rebuilt.
+- Status: on «сливай, выкладывай» and «ну слей и выложи на сайт» (2026-12-24) pull request 270 was
+  **merged** (main 38fb090cc) and **deployed** the same evening: the relay first (`/move`; its former
+  source is `src.bak-20261224-grimoire`), then static release `38fb090cc771`, which is the live
+  release `77f70e89926b` with 5 files changed and 921 new. All 18,321 files compared by SHA-256; the
+  616 files of the hosted Lighthouse are byte for byte as they were (`lighthouse:check-vps` passes).
+  Checked on the site: the shelf, five books, the TV and a phone in a clean browser without an error;
+  43 journeys in the two browsers, of which one fell when four runs at once met the relay's limit of
+  150 posts a minute from one address, and passed by itself. The native apps were not rebuilt.
+- He did not wait for hosted CI, which was still playing the journeys. It found four things: the
+  chapters' page of the smallest phone (320 px) two pixels too wide with Linux's letters, and three
+  journeys that asked too strictly (an old sentence of the Lighthouse, a number on the TV read in two
+  questions, a file name's spaces). Mended in the pull request after it.
 
 ## Request — review of every campaign and the first fixes, 2026-12-21
 
