@@ -2,7 +2,12 @@
   "date": "2026-12-24",
   "source": "The owner's words as the local Claude Code session that merged and deployed the Master's Book passed them to the session that does this work; the earlier answers are those he gave on 2026-12-22 in the session of the library's review.",
   "context": "Stage D of the plan in `reports/CAMPAIGN_LIBRARY_REVIEW_2026-12-21.md`: after the pilot of three books (pull requests 266–268, merged and deployed on his word) he starts the roll-out to the rest of the library.",
-  "words": ["займись доработкой оставшихся кампаний"],
+  "words": [
+    "займись доработкой оставшихся кампаний",
+    "да",
+    "Выложить на сайт",
+    "Займись пока следующими книгами"
+  ],
   "standing": [
     "A book keeps its number of evenings; the DM's guide may offer a shorter run.",
     "Hollowmere is not touched.",
@@ -59,7 +64,42 @@
       "question": "Чья подпись стоит под согласием рабочих?",
       "answer": "Антон подписал за смену",
       "meaning": "The workers' own elected man signed for the shift, won everybody a premium and lied that no answer had come; the table decides what to do with that."
+    },
+    {
+      "date": "2026-12-24",
+      "book": "fantasy-2026/small-banner",
+      "question": "Что с Вельдой на самом деле?",
+      "answer": "Почти не видит",
+      "meaning": "She has all but lost her sight and hides it; the gift made for eyes is made over for hands. He was told that «Тихая коммутаторная» has a similar turn (the senior operator hides her hearing)."
+    },
+    {
+      "date": "2026-12-24",
+      "book": "dark-fantasy-2026/black-sun-forge",
+      "question": "За что Вейра мстит трём городам?",
+      "answer": "Ей не открыли ворота",
+      "meaning": "Twenty years ago her city burnt and the three neighbours rang their bells so as not to hear the refugees knock; the commanders hide it."
+    },
+    {
+      "date": "2026-12-24",
+      "book": "dark-fantasy-2026/black-sun-forge",
+      "question": "Кто нанёс первые два удара?",
+      "answer": "Соррен и Отта",
+      "meaning": "Both thought they were saving people; Соррен hides from the heroes that he has been here."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "fantasy-2026/dungeon-sanctuary",
+      "question": "Кто будит дом каждую общую ночь?",
+      "answer": "Вежливость соседей",
+      "meaning": "There is no monster: each secretly gives way to a neighbour and so wakes the next; the heroes find the whole round in an ambush."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "fantasy-2026/dungeon-sanctuary",
+      "question": "Почему дом стоит в списке подземелий?",
+      "answer": "Веста села на Арка",
+      "meaning": "Eighteen years ago the future inspector sat down on a bench that said «Встаньте, пожалуйста», and out of fright wrote every danger down; both are still ashamed."
     }
   ],
-  "limits": "Merging and deployment stay the owner's: this word does not give them."
+  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт». Each later series waits for his word."
 }
