@@ -39,7 +39,7 @@ test('an evening says its level, riddle, gains and rest; one press raises the ta
   await toPage(page, 6, 'ending');
   await expect(page.locator('.evening-reward li')).toHaveCount(3);
   await expect(page.locator('.ending')).toContainText('Когда отдохнуть.');
-  await expect(page.locator('.ending')).toContainText('уровень 4');
+  await expect(page.locator('.ending')).toContainText('до четвёртого уровня');
   expect(errors).toEqual([]);
 });
 

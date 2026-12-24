@@ -8,6 +8,26 @@ import { openBook, tab, tool } from './the-book.ts';
  * «себе» stays in the book. On a phone with reduced motion the result shows at once, without the
  * throw.
  */
+/** The number on the TV, read at once: on a slow machine the throw may be gone by the next question. */
+async function numberOn(tv: Page): Promise<{ value: number; letters: number; height: number }> {
+  const seen = await tv.waitForFunction(
+    () => {
+      const node = document.querySelector<HTMLElement>('.tv-words .slip.num h2');
+      if (!node?.offsetHeight || !/^\d+$/.test(node.textContent)) return null;
+      return {
+        value: Number(node.textContent),
+        letters: parseFloat(getComputedStyle(node).fontSize),
+        height: node.offsetHeight,
+      };
+    },
+    undefined,
+    { timeout: 20_000 },
+  );
+  const read = await seen.jsonValue();
+  if (!read) throw new Error('no number on the TV');
+  return read;
+}
+
 test('a roll for the table lands on the TV with its total', async ({ page }) => {
   const errors = await openBook(page);
   const tv = await tableOf(page);
@@ -18,13 +38,10 @@ test('a roll for the table lands on the TV with its total', async ({ page }) => 
   await expect(page.locator('.tray-formula')).toHaveText('2к6');
   await page.locator('.tray [data-where="table"]').click();
 
-  const total = tv.locator('.tv-words .slip.num h2');
-  await expect(total).toHaveText(/^\d+$/, { timeout: 20_000 });
-  const value = Number(await total.textContent());
+  const { value, letters } = await numberOn(tv);
   expect(value).toBeGreaterThanOrEqual(2);
   expect(value).toBeLessThanOrEqual(12);
   // Read from a sofa: its letters are a tenth of the TV's height.
-  const letters = await total.evaluate((node) => parseFloat(getComputedStyle(node).fontSize));
   expect(letters).toBeGreaterThanOrEqual(72);
   // The TV lets the throw go by itself, and its own words come back.
   await expect(tv.locator('.tv-words .slip.num')).toHaveCount(0, { timeout: 15_000 });
@@ -41,9 +58,7 @@ test('the number on the TV is at least a tenth of its height', async ({ page }) 
   await tv.setViewportSize({ width: 1280, height: 720 });
   await tool(page, 'dice');
   await page.locator('.tray [data-where="table"]').click();
-  const total = tv.locator('.tv-words .slip.num h2');
-  await expect(total).toBeVisible({ timeout: 20_000 });
-  expect(await total.evaluate((node: HTMLElement) => node.offsetHeight)).toBeGreaterThanOrEqual(72);
+  expect((await numberOn(tv)).height).toBeGreaterThanOrEqual(72);
 });
 
 test('a roll for the master alone stays in the book and closes with Esc', async ({ page }) => {

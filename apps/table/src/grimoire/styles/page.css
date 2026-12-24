@@ -265,7 +265,8 @@
 }
 .tocs button {
   display: grid;
-  grid-template-columns: 7em minmax(0, 1fr);
+  /* On the smallest phone the scene's name needs the room more than its picture. */
+  grid-template-columns: min(7em, 38%) minmax(0, 1fr);
   gap: 14px;
   align-items: center;
   width: 100%;
@@ -281,6 +282,7 @@
 .tocs b,
 .facesl b {
   display: block;
+  overflow-wrap: break-word;
   font: 400 1.2em/1.08 var(--got);
 }
 .tocs span,

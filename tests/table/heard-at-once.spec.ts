@@ -86,8 +86,12 @@ test('a spell cast on the phone is told in the fight, and another class wounds n
   await tab(page, 'story');
   await fight(page);
   const spell = phone.locator('.spell-book [data-p="cast"]:not([disabled])').first();
-  await phone.locator('.p-tabs [data-page="deeds"]').click();
-  await spell.click();
+  await expect(phone.locator('.p-tabs [data-page="field"]')).toBeVisible({ timeout: 20_000 });
+  // The hero's own turn opens the field: when it begins between two presses, the page is asked anew.
+  await expect(async () => {
+    await phone.locator('.p-tabs [data-page="deeds"]').click();
+    await spell.click({ timeout: 3_000 });
+  }).toPass({ timeout: 30_000 });
   const circles = phone.locator('.cast-circles button');
   if (await circles.count()) await circles.first().click();
   await expect(phone.locator('.cast-said')).toContainText('Ячейка');
