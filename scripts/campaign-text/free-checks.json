@@ -20,7 +20,7 @@
   "dark-fantasy-2026/salt-widows": 12,
   "dark-fantasy-2026/thorn-abbey": 24,
   "dark-fantasy-2026/winter-orchard": 23,
-  "fantasy-2026/basalt-bloom": 24,
+  "fantasy-2026/basalt-bloom": 0,
   "fantasy-2026/dragon-retirement": 23,
   "fantasy-2026/dungeon-sanctuary": 24,
   "fantasy-2026/familiar-school": 24,
@@ -44,12 +44,12 @@
   "moon-pearl": 21,
   "noir-2026/absent-voters": 23,
   "noir-2026/counterfeit-spring": 0,
-  "noir-2026/false-verdict": 23,
+  "noir-2026/false-verdict": 1,
   "noir-2026/last-round": 23,
   "noir-2026/quiet-exchange": 0,
   "noir-2026/rain-check": 24,
   "noir-2026/room-608": 23,
   "noir-2026/seventh-negative": 24,
   "noir-2026/strike-fund": 24,
-  "noir-2026/white-ash": 24
+  "noir-2026/white-ash": 0
 }
