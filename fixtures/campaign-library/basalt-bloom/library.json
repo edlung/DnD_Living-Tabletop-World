@@ -3,7 +3,7 @@
  "title": "Цветение базальта",
  "genre": "Фэнтези полевой экспедиции и волшебной геологии",
  "audience": "12+",
- "pitch": "В Чёрной складке камень готовится раскрыть полупрозрачные лепестки. Несколько дней за человеческую жизнь внутри горы возникают проходы, которых прежде не было. Вы — небольшая экспедиция: проложите путь, проверьте спорные наблюдения и решите, какую картину цветения сумеете унести наверх.",
+ "pitch": "В Чёрной складке раз в человеческую жизнь расцветает камень: восемь дней базальт раскрывает полупрозрачные лепестки, и внутри горы возникают проходы, которых прежде не было. Вы — небольшая экспедиция. Идите за светом, пока гора складывается у вас за спиной, и решите, какую правду о ней сумеете вынести наверх.",
  "tone": "Чувство открытия, тёмный камень и янтарный свет; честный спор исследователей, осторожная смелость и радость неполной карты.",
  "duration": "8 сессий; 3 часа: вступление или повторение 15 минут, три сцены по 45 минут, перерыв 10 минут, завершение 20 минут.",
  "cover": "campaigns/fantasy-2026/basalt-bloom/illustrations/opening.webp",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "5fd7b37d4a6f94044af4550f43f71428059a4d6f66a347186932fcaf0df56d89"
+   "digest": "fa1b7aa903dce28e3969abda45398ff0e225452b1225da43c2648db81bfbf35c"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "1f4e3beadb563def6cb814af045fd922dbcead7580351a3db8cda34d57326ba5"
+   "digest": "472b551f17a45f017c4f8533d0c5ac53ebd2595ae4962b7f51b38e6a732d9dd7"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "b5687cfe84eb89efc755dddff0a292611bd94c17bceb4118fd96bd78f60f732c"
+   "digest": "1615a2316ddcac7bcc8fff90d2449b57c0b5cabbe15458a2b6a26474fbaf0130"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "9b720fa7f69b1f427e546f959fc2529d9ca7e7c37663fcf4a8159e78406866e8"
+   "digest": "6add8dc2fc90b5def70036826e22725a003030bf5b619df94f15dc1c1b311d15"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "1bf0f40bf22c12d5de4859e6b47dea6acbb5009413cfcf56a10ca151b7b65116"
+   "digest": "31761e7249482ed1fe47d6205bb0ba2021d61f4d49804ca4e8abcb9e21220b8f"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "dc915e2c11afffde380b2bb2271874b8abb6de190cbeeedb0bc5bd7b71200c31"
+   "digest": "7db2cc919d158c409a4e45bcfb1a9bf44cfea48a30154dae4582c65785cc26b5"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "168fe438e2c04185b661a9886c90e53f34a2446b7c4d356fe8aae345c0401a90"
+  "sha256": "edd07674c1d68fe3d77256d7db30f73baf09b601c1cd66f9a5de5992679fa690"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
