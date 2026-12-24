@@ -1,8 +1,9 @@
 import { CONDITIONS, CONDITION_IDS } from '../fight/conditions.ts';
-import { rulesSpread } from './rules-page.ts';
+import { goodsText } from '../goods.ts';
+import { ADVICE, lawOf, ROUND, wordsOf } from './rules-words.ts';
 import { fold, stemsOf, wordAt } from '../stem.ts';
 import type { Campaign } from '../data.ts';
-import { extrasText } from './evening-extras.ts';
+import { gainsText, riddleText } from './evening-extras.ts';
 import { forkTexts } from './forks.ts';
 import type { Leaf } from './leaves.ts';
 import { sheetOf } from './master-sheet.ts';
@@ -24,6 +25,9 @@ export type FindKind =
   | 'fight'
   | 'clue'
   | 'handout'
+  | 'rumour'
+  | 'passer'
+  | 'spot'
   | 'note';
 
 export const KIND_WORD: Readonly<Record<FindKind, string>> = {
@@ -36,6 +40,9 @@ export const KIND_WORD: Readonly<Record<FindKind, string>> = {
   fight: 'Бой',
   clue: 'Улика',
   handout: 'Раздатка',
+  rumour: 'Слух',
+  passer: 'Человек',
+  spot: 'Место',
   note: 'Заметка',
 };
 
@@ -47,7 +54,7 @@ export interface FindEntry {
   readonly text: string;
   /** The spread it opens. */
   readonly leaf: number;
-  /** A person's or a clue's key, for its card or its place on the page. */
+  /** Its key among its kind, for its card or its place on the page. */
   readonly key?: string;
 }
 
@@ -63,6 +70,10 @@ export { fold };
 
 const join = (...parts: readonly (string | undefined | null | false)[]): string =>
   parts.filter((p): p is string => typeof p === 'string' && p.length > 0).join(' · ');
+
+/** The first words of something that has no name of its own. */
+const said = (text: string): string =>
+  text.length > 48 ? `${text.slice(0, 48).replace(/\s+\S*$/, '')}…` : text;
 
 /** The DM's notes keyed by `leafKey`. */
 export type Notes = Readonly<Record<string, string>>;
@@ -92,19 +103,24 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
   const entries: FindEntry[] = [];
   const rules = leaves.findIndex((l) => l.kind === 'reference' && l.rules);
   if (rules >= 0) {
-    const where = 'Справочник · Как вести игру';
-    const page = rulesSpread(campaign.noDeathSaves === true);
-    for (const html of [page.left, page.right]) {
-      for (const section of html.text.matchAll(
-        /<section class="rules"><h3>(.*?)<\/h3>([\s\S]*?)<\/section>/g,
-      )) {
-        const text = (section[2] ?? '')
-          .replace(/<[^>]*>/g, ' ')
-          .replace(/\s+/g, ' ')
-          .trim();
-        entries.push({ kind: 'rule', title: section[1] ?? where, text, where, leaf: rules });
-      }
-    }
+    const gentle = campaign.noDeathSaves === true;
+    for (const [title, text] of lawOf(gentle))
+      entries.push({ kind: 'rule', title, where: 'Правила', text, leaf: rules });
+    entries.push({
+      kind: 'rule',
+      title: 'Сколько стоит',
+      where: 'Правила',
+      text: goodsText(),
+      leaf: rules,
+    });
+    for (const [title, text] of [...ROUND, ...ADVICE, ...wordsOf(gentle)])
+      entries.push({
+        kind: 'rule',
+        title,
+        where: 'Как вести игру',
+        text,
+        leaf: rules,
+      });
     for (const id of CONDITION_IDS) {
       const c = CONDITIONS[id];
       entries.push({ kind: 'rule', title: c.name, where: 'Состояния', text: c.line, leaf: rules });
@@ -152,15 +168,19 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
         text: join(chapter.ending, ...(chapter.consequences ?? []).map((c) => `${c.if} ${c.then}`)),
         leaf: at((l) => l.kind === 'ending' && l.chapter === chapter.number),
       });
-    // The evening's puzzle, gains and rest (offline Stage 1520): the puzzle stands on the opening.
-    if (extrasText(chapter))
-      entries.push({
-        kind: 'evening',
-        title: `${evening}: загадка, награда, отдых`,
-        where: evening,
-        text: extrasText(chapter),
-        leaf: at((l) => l.kind === 'chapter' && l.chapter === chapter.number),
-      });
+    // The evening's puzzle stands on its opening, its gains and rest on its last page (Stage 1520).
+    for (const [title, text, kind] of [
+      ['загадка', riddleText(chapter), 'chapter'],
+      ['награда и отдых', gainsText(chapter), 'ending'],
+    ] as const)
+      if (text)
+        entries.push({
+          kind: 'evening',
+          title: `${evening}: ${title}`,
+          where: evening,
+          text,
+          leaf: at((l) => l.kind === kind && l.chapter === chapter.number),
+        });
   }
   // The turns the book wrote beside its main road, each on its evening's opening or ending.
   for (const turn of forkTexts(campaign))
@@ -191,6 +211,7 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       where: 'Мир',
       text: place.description,
       leaf: world,
+      key: place.key,
     });
   campaign.heroes.forEach((hero, i) => {
     entries.push({
@@ -199,6 +220,7 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       where: 'Герои',
       text: hero.description,
       leaf: at((l) => l.kind === 'heroes' && l.index === i - (i % 2)),
+      key: hero.key,
     });
     // The hero's two paths (ADR 0114), found by the path's name, the technique's or its words.
     for (const path of campaign.growth?.heroes[hero.key]?.paths ?? [])
@@ -235,7 +257,41 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       where: 'Раздатки',
       text: handout.text,
       leaf: clues,
+      key: handout.key,
     });
+  // What the book keeps for an hour without a scene: rumours, people and places at hand.
+  const spare = at((l) => l.kind === 'reference' && !l.rules);
+  const { rumours = [], people = [], places = [] } = campaign.pocket ?? {};
+  rumours.forEach((rumour, n) => {
+    entries.push({
+      kind: 'rumour',
+      title: said(rumour.text),
+      where: 'Справочник',
+      text: join(rumour.text, rumour.note),
+      leaf: spare,
+      key: String(n),
+    });
+  });
+  people.forEach((one, n) => {
+    entries.push({
+      kind: 'passer',
+      title: one.name,
+      where: 'Люди без сцены',
+      text: join(one.look, one.line, one.knows),
+      leaf: spare,
+      key: String(n),
+    });
+  });
+  places.forEach((one, n) => {
+    entries.push({
+      kind: 'spot',
+      title: one.name,
+      where: 'Места без сцены',
+      text: one.text,
+      leaf: spare,
+      key: String(n),
+    });
+  });
   leaves.forEach((leaf, i) => {
     const note = notes[leafKey(leaf)];
     if (note?.trim())
@@ -260,7 +316,7 @@ export function whereOf(campaign: Campaign, leaf: Leaf): string {
       return `${eveningName(leaf.chapter)} · ${page?.title ?? `сцена ${String(leaf.page + 1)}`}`;
     }
     case 'ending':
-      return `${eveningName(leaf.chapter)} · финал`;
+      return `${eveningName(leaf.chapter)} · конец вечера`;
     case 'fight':
       return campaign.encounters.find((e) => e.key === leaf.encounter)?.title ?? 'Бои';
     case 'people':

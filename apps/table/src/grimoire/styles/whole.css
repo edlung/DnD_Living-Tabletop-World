@@ -1,0 +1,156 @@
+/* What four tables asked for (work-orders/GRIMOIRE_7): a brawl of one's own, real dice, the whole truth. */
+/* The table's own fight: a field, a crowd counted by hand, and how hard it is. */
+.brawl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.brawl h3 {
+  margin: 8px 0 0;
+}
+.brawl .plates {
+  min-height: 0;
+}
+.brawlers {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17em), 1fr));
+  gap: 2px 24px;
+}
+.brawlers li {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) 40px 1.6em 40px;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  border-bottom: 1px dotted var(--rule, #7a5a30);
+}
+.brawlers img {
+  width: 38px;
+  height: 44px;
+  object-fit: contain;
+}
+.brawlers output {
+  text-align: center;
+  font: 400 1.2em/1 var(--got);
+}
+.brawlers .on output {
+  color: var(--red);
+}
+.brawlers .step {
+  width: 40px;
+  height: 40px;
+  color: var(--red);
+  font: 400 1.5em/1 var(--txt);
+}
+.brawlers .step:disabled {
+  opacity: 0.35;
+}
+/* What a table with real dice writes down by hand. */
+.throw-ways {
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+}
+.throw-ways label {
+  color: var(--ink-2);
+  font: italic 400 0.9em/1.1 var(--txt);
+}
+:is(.throw-ways, .mend-row) input {
+  width: 3em;
+  min-height: 36px;
+  padding: 2px 6px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  font: 400 1.15em/1 var(--got);
+  text-align: center;
+}
+.mend-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin: 2px 0 6px;
+}
+/* Three of one, three of the other: a fallen hero, and a spell that is held. */
+.slip-vigil {
+  margin: 6px 0 10px;
+  padding: 8px 12px 10px;
+  background: rgba(var(--ground-rgb), 0.07);
+  box-shadow: inset 3px 0 0 var(--red);
+}
+.vigil-marks {
+  display: inline-flex;
+  gap: 5px;
+  margin: 0 14px 0 4px;
+  vertical-align: middle;
+}
+.vigil-marks i {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--ink-2);
+  border-radius: 50%;
+}
+.vigil-marks .on {
+  background: var(--ink-2);
+}
+.vigil-marks.is-fail .on {
+  background: var(--red);
+  border-color: var(--red);
+}
+.brawlers input {
+  display: block;
+  width: 100%;
+  min-height: 30px;
+  padding: 0 2px;
+  color: var(--red);
+  background: none;
+  border: 0;
+  border-bottom: 1px dotted var(--ink-2);
+  font: italic 400 0.92em/1 var(--txt);
+}
+
+/* The truth, tonight's list and the prices: long things in short lines. */
+.secrets {
+  display: grid;
+  gap: 14px;
+}
+.secrets li {
+  display: grid;
+  grid-template-columns: 3.4em minmax(0, 1fr);
+  gap: 14px;
+}
+.secrets .face {
+  width: 3.2em;
+  height: 3.2em;
+  margin: 3px;
+}
+.secrets h3,
+.plan-of h3 {
+  margin: 0 0 2px;
+}
+.plan-of {
+  display: grid;
+  gap: 12px;
+}
+.tonight ul {
+  display: grid;
+  gap: 4px;
+  margin: 6px 0 4px;
+  padding-left: 0.9em;
+  border-left: 1px solid var(--red);
+}
+.goods h4 {
+  margin: 10px 0 2px;
+  font: 400 1.05em/1.1 var(--got);
+}
+.goods dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px dotted #7a5a3066;
+}
+.goods dd {
+  flex: none;
+}

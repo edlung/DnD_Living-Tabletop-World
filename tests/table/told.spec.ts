@@ -1,10 +1,16 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
+
+import { keptTable, tableOf } from './evening-steps.ts';
+import { begin, openBook, press, seen, tab } from './the-book.ts';
 
 /**
- * Offline Stage 1610 (ADR 0099): the table is told of its own evenings. «В прошлый раз» and «Итог
- * вечера» go from the journal to the TV as a card of words, the book's last evening adds «Конец
- * истории», and the journal prints as «Хроника». The DM's notes and the fallen never go with them.
+ * The table is told of its own evenings (ADR 0099): «В прошлый раз», «Итог вечера» and, after the
+ * book's last evening, «Конец истории» lie on the table as a leaf of the chronicle, and the chronicle
+ * prints. The master's notes, the numbers of rolls and the fallen never go with them.
  */
+// Several screens drawn by one machine: with less motion the table draws only what changes.
+test.use({ contextOptions: { reducedMotion: 'reduce' } });
+
 const day = Date.now() - 26 * 3_600_000;
 const M = 60_000;
 const yesterday = [
@@ -34,58 +40,40 @@ const yesterday = [
   { at: day + 150 * M, kind: 'end', text: 'Вечер закончен' },
 ];
 
-async function seed(page: Page, more: Record<string, unknown> = {}): Promise<void> {
-  await page.addInitScript(
-    ({ lines, extra }) => {
-      if (sessionStorage.getItem('seeded')) return;
-      localStorage.setItem('ltw-table:journal:lighthouse', JSON.stringify(lines));
-      for (const [key, value] of Object.entries(extra))
-        localStorage.setItem(`ltw-table:${key}`, JSON.stringify(value));
-      sessionStorage.setItem('seeded', '1');
-    },
-    { lines: yesterday, extra: more },
-  );
-}
-
-/** The TV of the same device, in a tab of its own. */
-async function tvOf(page: Page): Promise<Page> {
-  const tv = await page.context().newPage();
-  await tv.goto('/#tv-lighthouse');
-  await expect(tv.locator('.tv .tv-stage > *').last()).toBeVisible();
-  return tv;
-}
-
-test('«В прошлый раз» goes from the journal to the TV without the DM’s notes', async ({ page }) => {
-  await seed(page);
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.toast').getByRole('button', { name: 'В прошлый раз' }).click();
-  const slip = page.getByRole('dialog', { name: 'Журнал вечеров' });
+test('«В прошлый раз» goes to the table without the master’s notes', async ({ page }) => {
+  await keptTable(page, { 'journal:lighthouse': yesterday });
+  const errors = await openBook(page);
+  await tab(page, 'journal');
+  await press(page, '[data-act="journal"]');
+  const slip = page.getByRole('dialog', { name: 'Летопись вечеров' });
+  // The master reads the whole of it, and is told what the table will not get.
   await expect(slip.locator('.last-time')).toContainText('Секрет мастера: ключ у лиса');
   await expect(slip.locator('.told-hint')).toContainText('Заметки остаются у вас');
-  await slip.getByRole('button', { name: 'Напомнить столу на ТВ' }).click();
+  await slip.locator('.last-time [data-act="cast"]').click();
   await expect(slip).toHaveCount(0);
-  // Telling the table is the evening's first act.
-  await expect(page.locator('.toast').last()).toContainText('Вечер начат');
 
-  const tv = await tvOf(page);
-  // The newest layer: the one before it fades out under it.
-  const told = tv.locator('.tv-told').last();
-  await expect(told.locator('.tv-eyebrow')).toHaveText('В прошлый раз');
-  await expect(told.locator('h1')).toHaveText('Вечер первый · Вечер, который забыл закончиться');
-  await expect(told.locator('li')).toHaveText([
-    'Побывали Ваш стол на празднике',
-    'Бои Смотрители причала',
-    'Остановились Три одинаковых звона',
+  const tv = await tableOf(page);
+  const leaf = tv.locator('.t-leaf');
+  await expect(leaf).toHaveClass(/is-last/);
+  await expect(leaf.locator('header p')).toHaveText('В прошлый раз');
+  await expect(leaf.locator('h2')).toHaveText('Вечер, который забыл закончиться');
+  await expect(leaf.locator('.t-leaf-scenes span')).toHaveText([
+    'Ваш стол на празднике',
+    'Три одинаковых звона',
   ]);
-  await expect(told).not.toContainText('Секрет');
-  await expect(told).not.toContainText('пали');
-  await expect(told).not.toContainText('17');
+  await expect(leaf.locator('.t-leaf-lines li')).toHaveText(['Бои: Смотрители причала']);
+  await expect(leaf).not.toContainText('Секрет');
+  await expect(leaf).not.toContainText('пали');
+  await expect(leaf).not.toContainText('17');
   await tv.close();
 
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  await expect(slip.locator('.journal-evening').first().locator('li[data-kind="tv"]')).toHaveText(
-    /На ТВ: В прошлый раз/,
-  );
+  // Read while everyone sits down it begins nothing; told in an evening it is written down.
+  await tab(page, 'gather');
+  await begin(page);
+  await tab(page, 'journal');
+  await seen(page, '[data-act="cast"][data-view*="told"]').first().click();
+  await expect(page.locator('.annals li.is-tv').first()).toContainText('На столе: В прошлый раз');
+  expect(errors).toEqual([]);
 });
 
 test('an evening’s ending tells the table «Итог вечера», the book’s last one «Конец истории»', async ({
@@ -93,77 +81,72 @@ test('an evening’s ending tells the table «Итог вечера», the book�
 }) => {
   // The book stands at its last evening's ending, the table in the middle of that evening.
   const now = Date.now();
-  await page.addInitScript(
-    ({ lines }) => {
-      if (sessionStorage.getItem('seeded')) return;
-      localStorage.setItem('ltw-table:journal:lighthouse', JSON.stringify(lines));
-      localStorage.setItem('ltw-table:pagekey:lighthouse', JSON.stringify('ending:12'));
-      sessionStorage.setItem('seeded', '1');
-    },
-    {
-      lines: [
-        ...yesterday,
-        {
-          at: now - 50 * M,
-          kind: 'scene',
-          text: 'Вечер двенадцатый · Последний фонарь',
-          leaf: 'scene:12:0',
-          chapter: 12,
-        },
-        { at: now - 20 * M, kind: 'roll', text: 'Тэс: Ловкость — 12' },
-        { at: now - M, kind: 'tv', text: 'На ТВ: Карта мира' },
-      ],
-    },
-  );
-  await page.goto('/#dm-lighthouse');
+  await keptTable(page, {
+    'journal:lighthouse': [
+      ...yesterday,
+      {
+        at: now - 50 * M,
+        kind: 'scene',
+        text: 'Вечер двенадцатый · Последний фонарь',
+        leaf: 'scene:12:0',
+        chapter: 12,
+      },
+      { at: now - 20 * M, kind: 'roll', text: 'Тэс: Ловкость — 12' },
+      { at: now - M, kind: 'tv', text: 'На ТВ: Карта мира' },
+    ],
+    'pagekey:lighthouse': 'ending:12',
+  });
+  const errors = await openBook(page);
   const close = page.locator('.close-evening');
   await expect(close).toBeVisible();
-  const tv = await tvOf(page);
+  const tv = await tableOf(page);
   // While the evening goes on the one press is «Закончить вечер»; the rest is «По отдельности».
   await close.locator('.close-apart summary').click();
-  await close.getByRole('button', { name: 'Итог вечера на ТВ' }).click();
-  // The newest layer: the one before it fades out under it.
-  const told = tv.locator('.tv-told').last();
-  await expect(told.locator('.tv-eyebrow')).toHaveText('Итог вечера');
-  await expect(told.locator('li')).toHaveText([
-    /^За столом \d+ мин · бросков: 1$/,
-    'Сцены Последний фонарь',
+  await close.locator('[data-act="cast"][data-view*="tonight"]').click();
+  const leaf = tv.locator('.t-leaf');
+  await expect(leaf).toHaveClass(/is-tonight/);
+  await expect(leaf.locator('header p')).toHaveText('Вечер двенадцатый, сегодня за столом');
+  await expect(leaf.locator('li p')).toHaveText([
+    /^За столом: \d+ мин · бросков: 1$/,
+    'Сцены: Последний фонарь',
   ]);
 
-  await close.getByRole('button', { name: 'Конец истории на ТВ' }).click();
-  await expect(told.locator('.tv-eyebrow')).toHaveText('Конец истории');
-  await expect(told.locator('h1')).toHaveText('Маяк Между Ветрами');
-  await expect(told.locator('li').first()).toHaveText('Вечеров за столом 2');
-  await expect(told.locator('li').last()).toHaveText(/^Герои Финн Меднолист, Тэс Быстрый Стежок/);
+  await close.locator('[data-act="cast"][data-view*="story"]').click();
+  await expect(leaf).toHaveClass(/is-story/);
+  await expect(leaf.locator('header p')).toHaveText('Конец истории');
+  await expect(leaf.locator('h2')).toHaveText('Маяк Между Ветрами');
+  await expect(leaf.locator('li p').first()).toHaveText('Вечеров за столом: 2');
+  await expect(leaf.locator('li p').last()).toHaveText(
+    /^Герои: Финн Меднолист, Тэс Быстрый Стежок/,
+  );
+  await expect(leaf.locator('.t-leaf-faces li')).toHaveCount(4);
   await tv.close();
 
-  // The same words from the journal's slip while the evening goes on.
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  const slip = page.getByRole('dialog', { name: 'Журнал вечеров' });
-  await expect(slip.locator('.journal-now')).toContainText('Вечер идёт');
-  await expect(
-    slip.locator('.journal-now').getByRole('button', { name: 'Итог вечера на ТВ' }),
-  ).toBeVisible();
+  // The same words from the chronicle while the evening goes on.
+  await tab(page, 'journal');
+  await expect(page.locator('.leaf.r')).toContainText('Вечер идёт');
+  await expect(seen(page, '.leaf.r [data-act="cast"][data-view*="tonight"]')).toHaveCount(1);
+  expect(errors).toEqual([]);
 });
 
 test('an evening that is not the book’s last has no «Конец истории»', async ({ page }) => {
-  await seed(page, { 'pagekey:lighthouse': 'ending:1' });
-  await page.goto('/#dm-lighthouse');
+  await keptTable(page, { 'journal:lighthouse': yesterday, 'pagekey:lighthouse': 'ending:1' });
+  await openBook(page);
+  await tab(page, 'story');
+  // The evening played to this page is over: its summary stays to be shown again.
   const close = page.locator('.close-evening');
-  await expect(close).toBeVisible();
-  // The evening played to this spread is over: its summary stays to be shown (playtest finding 14).
   await expect(close).toHaveAttribute('data-state', 'ended');
-  await expect(close.getByRole('button', { name: 'Итог вечера на ТВ' })).toBeVisible();
-  await expect(close.getByRole('button', { name: 'Конец истории на ТВ' })).toHaveCount(0);
+  await expect(close.locator('[data-act="cast"][data-view*="tonight"]')).toBeVisible();
+  await expect(close.locator('[data-act="cast"][data-view*="story"]')).toHaveCount(0);
 });
 
-test('the journal prints as «Хроника», the table’s keepsake', async ({ page }) => {
+test('the chronicle prints, the table’s keepsake', async ({ page }) => {
   await page.goto('/#print-lighthouse');
-  const pick = page.getByLabel(/^Хроника/);
+  const pick = page.locator('.print-pick input[data-part="chronicle"]');
   await expect(pick).toBeDisabled();
   await expect(page.locator('.print-pick').first()).toContainText('Хроника (ещё не играли)');
 
-  await seed(page);
+  await keptTable(page, { 'journal:lighthouse': yesterday });
   await page.reload();
   await expect(page.locator('.print-pick').first()).toContainText('Хроника (встреч: 1)');
   await expect(page.locator('.print-page.chronicle')).toHaveCount(0);

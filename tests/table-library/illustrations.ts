@@ -2,6 +2,8 @@ import { hash } from 'node:crypto';
 
 import { expect, type APIRequestContext, type Page } from '@playwright/test';
 
+import { tab } from '../table/the-book.ts';
+
 interface Illustration {
   path: string;
   width: number;
@@ -67,14 +69,10 @@ export async function checkIllustrations(page: Page, request: APIRequestContext,
 }
 
 export async function checkOpenSpreads(page: Page) {
-  const spread = page.locator('.dm .spread');
+  const spread = page.locator('.bk .spread');
   let pictures = 0;
-  for (const part of ['opening', 'world', 'heroes']) {
-    if (part !== 'opening') {
-      const tab = page.locator(`.bookmark[data-part="${part}"]`);
-      await tab.click();
-      await expect(tab).toHaveClass(/is-open/);
-    }
+  for (const name of ['gather', 'story', 'world', 'heroes']) {
+    await tab(page, name);
     const count = await spread.locator('img[src]:visible').evaluateAll(async (elements) => {
       for (const element of elements) {
         const image = element as HTMLImageElement;

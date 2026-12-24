@@ -47,7 +47,13 @@ const PALETTES: Readonly<Record<string, Palette>> = {
   },
 };
 
-export const paletteOf = (campaign: string): Palette => PALETTES[campaign] ?? ASTRA;
+/** The dice of a page that dresses every book in its own colours (`grimoire/dress.ts`). */
+let worn: Palette | null = null;
+export function wearDice(palette: Palette | null): void {
+  worn = palette;
+}
+
+export const paletteOf = (campaign: string): Palette => worn ?? PALETTES[campaign] ?? ASTRA;
 
 const stones = new Map<string, Promise<HTMLImageElement | null>>();
 function stone(url: string): Promise<HTMLImageElement | null> {

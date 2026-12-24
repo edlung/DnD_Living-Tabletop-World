@@ -1,0 +1,494 @@
+/* The common table. Words lie on slips of old paper or stand in the dark over the painting. */
+.tv {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container: tv / size;
+  background: #000 center / cover no-repeat;
+  outline: 0;
+}
+.tv.is-idle {
+  cursor: none;
+}
+/* A browser without WebGL 2 shows the painting itself; in a fight the board lies over it. */
+.tv.is-flat[data-view='fight'] {
+  background-color: #0b0809;
+  background-blend-mode: soft-light;
+}
+.t-flat {
+  position: absolute;
+  left: 50%;
+  top: 24cqh;
+  width: min(94cqw, calc(64cqh * var(--shape)));
+  box-shadow:
+    0 0 0 0.8cqh var(--dark),
+    0 2cqh 5cqh #000;
+  transform: translate(-50%, 0);
+}
+.t-flat .ground {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.t-flat span {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  transition:
+    left 0.6s,
+    top 0.6s;
+}
+.t-flat span img,
+.t-flat span b {
+  width: 92%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 8%;
+  background: var(--dark);
+  border-radius: 50%;
+  box-shadow: 0 0 0 0.45cqh var(--pale);
+}
+.t-flat .side-hostile img,
+.t-flat .side-hostile b {
+  box-shadow: 0 0 0 0.45cqh var(--blood);
+}
+.t-flat .now img,
+.t-flat .now b {
+  box-shadow: 0 0 0 0.8cqh var(--flame);
+}
+.t-flat .down {
+  opacity: 0.45;
+}
+.tv.is-flat .world {
+  display: none;
+}
+/* The small table in the book comes through the painting that stands on it. */
+.world {
+  transition: opacity 0.35s;
+}
+.tv.is-coming .world {
+  opacity: 0;
+}
+.mirror .tv {
+  background-color: #0000;
+}
+.mirror-host {
+  display: contents;
+}
+.tv-full {
+  position: absolute;
+  right: 2cqw;
+  top: 2cqh;
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 16px;
+  color: var(--bone);
+  background: #0b0809cc;
+  border: 1px solid #b9a98a66;
+}
+.tv-full svg {
+  width: 24px;
+  height: 24px;
+}
+.tv-full span {
+  display: grid;
+  font-size: max(17px, 2.4cqh);
+  line-height: 1.15;
+  text-align: left;
+}
+.tv-full small {
+  color: var(--bone-2);
+  font: italic 400 0.76em/1.2 var(--txt);
+}
+.tv.is-idle .tv-full,
+:fullscreen .tv-full {
+  opacity: 0;
+}
+.tv-die {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+}
+.tv-die[data-live] {
+  opacity: 1;
+}
+.t-title {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1cqh;
+  padding: 0 8cqw;
+  text-align: center;
+  color: var(--pale);
+  background: radial-gradient(60% 46% at 50% 50%, #000000b8, #0000);
+  text-shadow: 0 0.4cqh 1.4cqh #000;
+  animation: rise 1.6s 0.3s both;
+}
+.t-title.low {
+  align-content: end;
+  padding-bottom: 6cqh;
+  background: linear-gradient(#0000 52%, #000000cc);
+}
+.t-title h1 {
+  font-size: min(12.5cqh, 9cqw);
+}
+.t-title p {
+  font: 400 min(3.8cqh, 3.6cqw) / 1.25 var(--txt);
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translate(0, 2cqh);
+  }
+}
+.slip {
+  position: absolute;
+  left: 50%;
+  bottom: 3.4cqh;
+  z-index: 5;
+  min-width: 26cqw;
+  max-width: 37cqw;
+  padding: 1.6cqh 3cqh 1.9cqh;
+  text-align: center;
+  color: var(--ink);
+  transform: translate(-50%, 0) rotate(-0.6deg);
+  animation: lay 0.7s cubic-bezier(0.2, 0.9, 0.3, 1) both;
+}
+.tv .slip::before,
+.tv .slip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  clip-path: polygon(
+    0.6% 4%,
+    12% 0,
+    31% 3%,
+    55% 0.5%,
+    78% 3%,
+    99% 1%,
+    100% 52%,
+    98.8% 97%,
+    71% 99%,
+    48% 96.5%,
+    22% 100%,
+    1% 97%,
+    0 46%
+  );
+}
+/* A torn edge cuts its own shadow off: the paper and the dark under it are two sheets. */
+.tv .slip::before {
+  background:
+    linear-gradient(112deg, rgba(var(--lamp-rgb), 0.26), #0000 42%, #1c0d053d),
+    var(--a-page) center / cover;
+  box-shadow: inset 0 0 3cqh #6b4a2a66;
+}
+.tv .slip::after {
+  z-index: -2;
+  background: #000;
+  opacity: 0.72;
+  filter: blur(1.3cqh);
+  clip-path: none;
+  transform: translate(0.8cqh, 1.5cqh);
+}
+@keyframes lay {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 5cqh) rotate(3deg);
+  }
+}
+.slip h2 {
+  font-size: min(5cqh, 4.4cqw);
+}
+.slip p {
+  margin-top: 0.4cqh;
+  font: 400 min(2.8cqh, 2.6cqw) / 1.2 var(--txt);
+}
+.slip.who {
+  left: 54.5%;
+}
+.slip.wide {
+  max-width: 74cqw;
+}
+.slip.tale h2 {
+  font: 400 min(3.5cqh, 3.2cqw) / 1.25 var(--txt);
+}
+.slip.tale {
+  max-width: 60cqw;
+}
+.slip.num h2 {
+  font-size: min(13cqh, 11cqw);
+  line-height: 0.92;
+}
+.sum-of {
+  display: block;
+  margin-top: 0.2cqh;
+  font: italic 400 min(2.9cqh, 2.6cqw) / 1.1 var(--txt);
+  opacity: 0.78;
+}
+.slip.good h2 {
+  color: var(--moss);
+}
+.slip.bad h2 {
+  color: var(--red);
+}
+.t-letter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+  top: 4cqh;
+  z-index: 5;
+  display: grid;
+  gap: 1.3cqh;
+  /* As wide as its longest line needs: a short note is a small sheet, a long letter a broad one. */
+  width: fit-content;
+  min-width: min(74cqw, 84cqh);
+  max-width: min(92cqw, 152cqh);
+  max-height: 92cqh;
+  padding: 4.4cqh 6cqh;
+  color: var(--ink);
+  background:
+    radial-gradient(90% 80% at 12% 0%, rgba(var(--lamp-rgb), 0.3), rgba(var(--lamp-rgb), 0) 74%),
+    radial-gradient(130% 130% at 30% 20%, #0000 52%, #1c0d0547 100%),
+    var(--a-page) center / cover;
+  box-shadow:
+    0.4cqh 0.6cqh 1cqh #000a,
+    1.6cqh 3cqh 8cqh #000;
+  font: 400 min(3.1cqh, 3cqw) / 1.3 var(--txt);
+  transform: rotate(-0.8deg);
+  animation: lay 0.9s both;
+}
+/* Folded cards with the order of turns. */
+.tents {
+  display: flex;
+  justify-content: center;
+  gap: 0.8cqh;
+}
+.tv .tents {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  align-items: start;
+}
+.tents li {
+  position: relative;
+  color: var(--ink);
+  background: var(--a-page) center / cover;
+  text-align: center;
+}
+/* A card is as wide as its name up to a measure; the picture is as high on every card. */
+.tv .tents li {
+  width: max-content;
+  min-width: 11.4cqh;
+  max-width: 15.6cqh;
+  padding: 0.7cqh 0.7cqh 1cqh;
+  box-shadow: 0.4cqh 0.8cqh 1.8cqh #000c;
+  font: 400 2.1cqh/1.15 var(--txt);
+}
+.tents img,
+.tents .veil {
+  width: 100%;
+  aspect-ratio: 1.15;
+  object-fit: cover;
+  object-position: 50% 8%;
+}
+.tv .tents img,
+.tv .tents .veil {
+  width: 0;
+  min-width: 100%;
+  height: 8.7cqh;
+  aspect-ratio: auto;
+}
+.tv .tents .now img,
+.tv .tents .now .veil {
+  height: 11.3cqh;
+}
+[data-face='machine'] .tv .tents b {
+  font-size: 1.74cqh;
+}
+.tents .veil {
+  display: grid;
+  place-items: center;
+  font: 400 5cqh/1 var(--got);
+  color: var(--bone);
+  background: #1d1413;
+}
+.tents b {
+  display: block;
+  overflow: hidden;
+  margin-top: 0.4cqh;
+  font: 400 2.2cqh/1.1 var(--got);
+}
+.tents small {
+  display: block;
+  font-size: 1.95cqh;
+  line-height: 1.1;
+  color: var(--ink-2);
+}
+.tv .tents .ail {
+  color: var(--red);
+  overflow-wrap: anywhere;
+}
+.tents .blood {
+  display: block;
+  height: 0.7cqh;
+  margin-top: 0.5cqh;
+  background: linear-gradient(90deg, var(--blood) calc(var(--k) * 100%), #0003 0);
+}
+.tv .tents .now {
+  min-width: 14.4cqh;
+  box-shadow:
+    0.4cqh 0.8cqh 1.8cqh #000c,
+    0 0 0 0.45cqh var(--gold),
+    0 0 3cqh 0.4cqh rgba(var(--lamp-rgb), 0.5);
+}
+.tents .down {
+  opacity: 0.5;
+  filter: grayscale(1);
+}
+.tents .veil {
+  text-transform: uppercase;
+}
+.side-hostile b {
+  color: var(--red);
+}
+/* A letter or the evening told again: read from the sofa. */
+.t-letter {
+  --fit: 1;
+  align-content: start;
+  overflow: hidden;
+  font-size: calc(min(4.05cqh, 3.7cqw) * var(--fit));
+}
+.t-letter h2 {
+  font-size: 1.36em;
+  line-height: 1.05;
+}
+.t-letter-text {
+  display: grid;
+  gap: 0.7em;
+}
+.t-letter-page {
+  position: absolute;
+  right: 5cqh;
+  bottom: 2.4cqh;
+  font-size: 0.8em;
+  color: var(--ink-2);
+  font-style: italic;
+}
+/* The places on a map that lies on the wood. */
+.t-pins {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+/* The map slides under the eye first, then its names are there. */
+.t-pins.is-coming {
+  animation: pins-in 0.4s 0.85s both;
+}
+@keyframes pins-in {
+  from {
+    opacity: 0;
+  }
+}
+.pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+.pin i {
+  display: block;
+  width: 1.5cqh;
+  height: 1.5cqh;
+  background: var(--red);
+  border: 0.3cqh solid var(--pale);
+  border-radius: 50%;
+  box-shadow: 0 0.3cqh 0.8cqh #000a;
+}
+.pin.is-here i {
+  width: 2.8cqh;
+  height: 2.8cqh;
+  background: var(--blood);
+}
+.pin b {
+  position: absolute;
+  left: 50%;
+  bottom: 120%;
+  padding: 0.6cqh 2cqh;
+  color: var(--ink);
+  font: 400 3.6cqh/1.1 var(--got);
+  white-space: nowrap;
+  background: var(--a-page) center / cover;
+  box-shadow: 0 0.6cqh 1.6cqh #000b;
+  transform: translate(-50%, 0);
+}
+
+/* The table laid over the master's own screen, for a device whose picture is mirrored to the TV. */
+.tv-here {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  background: #000;
+  opacity: 0;
+  transition: opacity 0.35s;
+}
+.tv-here.is-in {
+  opacity: 1;
+}
+.tv-here-table {
+  position: absolute;
+  inset: 0;
+}
+.tv-here-off {
+  position: absolute;
+  right: 18px;
+  top: 14px;
+  z-index: 9;
+  min-height: 44px;
+  padding: 6px 16px;
+  color: var(--pale-2);
+  background: #0d0705b8;
+  box-shadow: 0 0 0 1px #6b5230;
+  opacity: 0.35;
+  transition: opacity 0.2s;
+}
+.tv-here-off span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.tv-here:hover .tv-here-off,
+.tv-here-off:focus-visible {
+  opacity: 1;
+}
+@media (hover: none) {
+  .tv-here-off {
+    opacity: 0.7;
+  }
+}
+/* The TV of the app before a book is opened. */
+.tv-idle {
+  display: grid;
+  place-content: center;
+  gap: 1vmin;
+  height: 100%;
+  color: var(--bone-2);
+  text-align: center;
+  background: radial-gradient(60% 60% at 50% 60%, #2a150c, #0b0809);
+}
+.tv-idle b {
+  color: var(--gold);
+  font: 400 7vmin/1.1 var(--got);
+}
+.tv-idle span {
+  font: italic 400 2.6vmin/1.3 var(--txt);
+}

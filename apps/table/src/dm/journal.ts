@@ -30,6 +30,8 @@ export interface JournalLine {
    * of a roll and nothing the book says to the DM alone.
    */
   readonly bright?: string;
+  /** Who sat at the table when the evening began, by the heroes' keys: on one of its first lines. */
+  readonly party?: readonly string[];
 }
 
 export const MAX = 800;
@@ -45,9 +47,11 @@ const BEGINS: Readonly<Record<JournalKind, boolean>> = {
   end: false,
 };
 
-const keyOf = (campaign: Campaign): string => `journal:${campaign.id}`;
+type Named = Pick<Campaign, 'id'>;
+const keyOf = (campaign: Named): string => `journal:${campaign.id}`;
 
-export const journalOf = (campaign: Campaign): JournalLine[] =>
+/** The table's log; the shelf asks by the book's name alone. */
+export const journalOf = (campaign: Named): JournalLine[] =>
   store.get<JournalLine[]>(keyOf(campaign), []);
 
 /** Whether an evening goes on: its last line is not its end and is younger than the pause. */
@@ -114,7 +118,10 @@ export function write(
   const open = reading.get(campaign.id);
   if (!on && open && kind !== 'scene') lines = addLine(lines, { at: now, kind: 'scene', ...open });
   reading.delete(campaign.id);
-  store.set(keyOf(campaign), addLine(lines, { at: now, kind, text: clean, ...where }));
+  // A table asked for by its name alone (a test, the shelf) has no heroes to name.
+  const sat = (campaign as Partial<Campaign>).heroes;
+  const party = on || !sat ? {} : { party: sat.map((hero) => hero.key) };
+  store.set(keyOf(campaign), addLine(lines, { at: now, kind, text: clean, ...where, ...party }));
   if (!on) for (const told of beginnings) told(campaign);
   return true;
 }

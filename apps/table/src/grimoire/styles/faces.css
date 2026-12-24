@@ -1,0 +1,30 @@
+/* The letters of the campaigns' dresses (`dress.ts`). A browser asks only for those it shows. */
+@import '@fontsource/kurale/cyrillic-400.css';
+@import '@fontsource/kurale/latin-400.css';
+@import '@fontsource/philosopher/cyrillic-700.css';
+@import '@fontsource/philosopher/latin-700.css';
+@import '@fontsource/forum/cyrillic-400.css';
+@import '@fontsource/forum/latin-400.css';
+@import '@fontsource/oranienbaum/cyrillic-400.css';
+@import '@fontsource/oranienbaum/latin-400.css';
+@import '@fontsource/jura/cyrillic-700.css';
+@import '@fontsource/jura/latin-700.css';
+
+/* The letters of the machines are wide: words that stand close are set a step smaller. */
+[data-face='machine'] .tabs span {
+  font-size: clamp(12px, min(1.1vw, 1.75vh), 26px);
+}
+[data-face='machine'] .toTable,
+[data-face='machine'] .plate figcaption {
+  font-size: 0.88em;
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .bk .seals .seal {
+    min-width: 0;
+    font-size: 13.5px;
+  }
+  [data-face='machine'] .bk .seals .seal {
+    font-size: 12px;
+    letter-spacing: -0.01em;
+  }
+}

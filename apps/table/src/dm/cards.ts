@@ -1,45 +1,15 @@
-import type { Page, Person, Picture } from '../data.ts';
+import type { Page } from '../data.ts';
 import { esc, h, icon, raw, type Html } from '../html.ts';
 import type { TvView } from '../link.ts';
 
 /** Pieces every page of the DM's book uses: the cast button, the read-aloud box, links in text. */
 /**
- * «На ТВ». `what` names the thing for a screen reader — «На ТВ: Письмо Руны» — where a page has
+ * «На стол». `what` names the thing for a screen reader — «На стол: Письмо Руны» — where a page has
  * many such buttons or the button is an icon alone (playtest 2026-12-09, finding 28).
  */
-export function castButton(view: TvView, label = 'На ТВ', extra = '', what = ''): Html {
-  const name = what ? `${label || 'На ТВ'}: ${what}` : label ? '' : 'Показать на телевизоре';
-  return h`<button type="button" class="cast ${extra}" data-act="cast" data-view="${JSON.stringify(view)}" title="Показать на телевизоре" ${name ? raw(h`aria-label="${name}"`.text) : ''}>${icon('cast')}<span>${label}</span></button>`;
-}
-
-export function readAloud(text: string | undefined, title = 'Прочтите вслух'): Html {
-  if (!text) return raw('');
-  return h`<aside class="aloud"><span class="aloud-label">${icon('sound')}${title}</span>${dmText(text, [])}</aside>`;
-}
-
-/** A picture of the book with its cast button laid on it. */
-export function plate(
-  picture: Picture | null | undefined,
-  view: TvView | null,
-  caption: string,
-  big = true,
-): Html {
-  if (!picture) return raw('');
-  return h`<figure class="plate ${big ? 'is-big' : ''}">
-    <img src="${big ? picture.src : (picture.thumb ?? picture.src)}" alt="" loading="lazy" decoding="async" />
-    <figcaption><span>${caption}</span>${view ? castButton(view, 'На ТВ', '', caption) : ''}</figcaption>
-  </figure>`;
-}
-
-export function chip(person: Person | undefined): Html {
-  if (!person) return raw('');
-  const face = person.img?.thumb ?? person.mini?.src;
-  return h`<span class="chip">
-    <button type="button" class="chip-open" data-act="person" data-key="${person.key}">
-      ${face ? h`<img src="${face}" alt="" loading="lazy" />` : ''}<span>${person.name}</span>
-    </button>
-    ${castButton({ kind: 'portrait', person: person.key }, '', 'is-small', `портрет — ${person.name}`)}
-  </span>`;
+export function castButton(view: TvView, label = 'На стол', extra = '', what = ''): Html {
+  const name = what ? `${label || 'На стол'}: ${what}` : label ? '' : 'Положить на стол';
+  return h`<button type="button" class="cast ${extra}" data-act="cast" data-view="${JSON.stringify(view)}" title="Положить на стол" ${name ? raw(h`aria-label="${name}"`.text) : ''}>${icon('cast')}<span>${label}</span></button>`;
 }
 
 // No lookbehind anywhere in this file (offline Stage 1620): Safari before 16.4 refuses to load a
@@ -128,33 +98,3 @@ export function dmText(text: string, people: Page['people'] = []): Html {
     .join('');
   return raw(html);
 }
-
-/** A person's card on the right page: what the DM needs to play them (their secret marked). */
-export function personCard(person: Person, closable: boolean): Html {
-  const row = (label: string, value: string | undefined, extra = '') =>
-    value ? h`<div class="fact ${extra}"><dt>${label}</dt><dd>${value}</dd></div>` : raw('');
-  return h`<article class="person-card">
-    <header class="person-head">
-      ${person.img ? h`<img class="person-face" src="${person.img.thumb ?? person.img.src}" alt="" />` : person.mini ? h`<img class="person-face is-mini" src="${person.mini.src}" alt="" />` : ''}
-      <div><span class="eyebrow">Человек истории</span><h3>${person.name}</h3>
-      <div class="person-casts">${castButton({ kind: 'portrait', person: person.key }, 'Портрет на ТВ')}</div></div>
-      ${closable ? h`<button type="button" class="close" data-act="close-card" aria-label="Закрыть">${icon('close')}</button>` : ''}
-    </header>
-    <dl class="facts">
-      ${row('Как выглядит', person.look ?? person.description)}
-      ${row('Что о нём знают все', person.public)}
-      ${row('Чего хочет', person.want)}
-      ${row('Как говорит', person.voice, 'is-voice')}
-      ${person.knows?.length ? h`<div class="fact"><dt>Что знает</dt><dd><ul>${person.knows.map((k) => h`<li>${k}</li>`)}</ul></dd></div>` : ''}
-      ${row('Чего не сделает', person.boundary)}
-      ${row('Тайна', person.secret, 'is-secret')}
-      ${row('Когда раскрыть', person.reveal)}
-    </dl>
-  </article>`;
-}
-
-export const minutes = (n: number | undefined): string => (n ? `${String(n)} мин` : '');
-
-/** «Объявить отдых», for the pages that speak of rest; the press is `hand-ui.ts`'s. */
-export const restButton = (): Html =>
-  h`<button type="button" class="cast is-wide is-quiet rest-all" data-act="rest-all">${icon('moon')}<span>Объявить отдых</span></button>`;

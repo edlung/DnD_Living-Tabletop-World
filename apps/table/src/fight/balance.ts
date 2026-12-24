@@ -72,6 +72,16 @@ export const TARGET: Readonly<
   final: { rounds: 5, loss: 0.56 },
 };
 
+/** How hard a fight of the master's own is meant to be (ADR 0121, ADR 0124), in the count's own terms. */
+export type Strength = 'light' | 'ordinary' | 'hard';
+export const STRENGTHS: Readonly<
+  Record<Strength, { readonly kind: FightKind; readonly rounds: number; readonly loss: number }>
+> = {
+  light: { kind: 'ordinary', rounds: 2, loss: 0.15 },
+  ordinary: { kind: 'ordinary', rounds: 3.5, loss: 0.32 },
+  hard: { kind: 'final', rounds: 5, loss: 0.5 },
+};
+
 const mod = (score: number): number => Math.floor((score - 10) / 2);
 const proficiency = (level: number): number => 2 + Math.floor((level - 1) / 4);
 /** The chance a d20 + `bonus` meets `ac`: a 1 always misses, a 20 always hits. */
@@ -305,12 +315,12 @@ export function balanced<T extends Stats>(
   level: number,
   foes: Readonly<Record<string, T>>,
   kind: FightKind,
+  target: { readonly rounds: number; readonly loss: number } = TARGET[kind],
 ): { foes: Record<string, T>; gauge: Gauge } {
   const keys = Object.keys(foes);
   const written = keys.map((key) => foes[key]).filter((foe): foe is T => foe !== undefined);
   if (!written.length || !heroes.length)
     return { foes: { ...foes }, gauge: gauge(heroes, level, written, kind) };
-  const target = TARGET[kind];
   const prof = proficiency(level);
   // The leader: the foe with most hit points.
   const leader = [...written].sort((x, y) => y.hitPoints.max - x.hitPoints.max)[0];

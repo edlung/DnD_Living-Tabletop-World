@@ -174,6 +174,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: 'chain-shirt',
     shield: true,
     weapons: ['mace'],
+    spells: ['healing-word', 'detect-magic'],
     signs: ['целител', 'лекар', 'медик', 'знахар', 'травни'],
   },
   'cleric-guardian': {
@@ -183,6 +184,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: 'scale-mail',
     shield: true,
     weapons: ['warhammer'],
+    spells: ['healing-word', 'detect-magic'],
     signs: ['щит', 'кольчуг', 'страж', 'хранител', 'защитни'],
   },
   'cleric-pilgrim': {
@@ -192,6 +194,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: 'chain-shirt',
     shield: false,
     weapons: ['quarterstaff'],
+    spells: ['healing-word', 'detect-magic'],
     signs: ['посох', 'странни', 'паломни', 'путни', 'дорожн'],
   },
   'wizard-scholar': {
@@ -201,6 +204,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: null,
     shield: false,
     weapons: ['quarterstaff'],
+    spells: ['detect-magic', 'misty-step'],
     signs: ['книг', 'учён', 'тетрад', 'библиот', 'архив'],
   },
   'wizard-artificer': {
@@ -210,6 +214,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: null,
     shield: false,
     weapons: ['dagger', 'light-crossbow'],
+    spells: ['detect-magic', 'misty-step'],
     signs: ['линз', 'прибор', 'механ', 'мастерск', 'шестер', 'инструмент', 'оптич'],
   },
   'wizard-sage': {
@@ -219,6 +224,7 @@ export const FIRST_FOUR: Readonly<Record<string, Build>> = {
     armor: null,
     shield: false,
     weapons: ['quarterstaff'],
+    spells: ['detect-magic', 'misty-step'],
     signs: ['звёзд', 'трав', 'погод', 'ветер', 'сад', 'лес', 'наблюдат'],
   },
 };

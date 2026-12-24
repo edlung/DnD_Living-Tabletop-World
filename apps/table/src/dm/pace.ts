@@ -1,5 +1,4 @@
 import type { Chapter } from '../data.ts';
-import { h } from '../html.ts';
 import { spoken } from './journal.ts';
 
 /**
@@ -36,17 +35,6 @@ export function paceOf(
   return { elapsed, total, from, to, off };
 }
 
-/** The line at the top of a scene's left page, with «С этой минуты» to begin the count again. */
-export function paceMarkup(pace: Pace | null, duration?: string): string {
-  if (!pace) return '';
-  const state =
-    pace.off > 0
-      ? `отстаёте на ${spoken(pace.off)}`
-      : pace.off < 0
-        ? `опережаете на ${spoken(-pace.off)}`
-        : 'в графике';
-  return h`<p class="pace" data-state="${pace.off > 0 ? 'late' : pace.off < 0 ? 'early' : 'ok'}">
-    <span>Вечер идёт ${spoken(pace.elapsed)} · Сцены ${pace.total} мин${duration ? h` · Встреча с перерывами — ${duration}` : ''} · по плану эта сцена с ${String(pace.from)}-й по ${String(pace.to)}-ю минуту · <b>${state}</b></span>
-    <button type="button" class="pace-reset" data-act="pace-reset" title="Начать отсчёт вечера с этой сцены">С этой минуты</button>
-  </p>`.text;
-}
+/** How the evening goes against the plan, in a word or two. */
+export const paceWords = ({ off }: Pace): string =>
+  off > 0 ? `отстаёте на ${spoken(off)}` : off < 0 ? `опережаете на ${spoken(-off)}` : 'в графике';

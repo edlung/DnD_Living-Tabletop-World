@@ -1,0 +1,226 @@
+/* What goes to the printer (ADR 0087): the sheets' measure is the table's own (`styles/print.css`),
+   here they are set in the book's letters, and the desk they lie on is the book's own leather. */
+@import '../../styles/print.css';
+@import '../../styles/print-path.css';
+body[data-screen='print'] {
+  --font-ui: var(--txt);
+  --font-body: var(--txt);
+  --font-display: var(--got);
+  --font-hand: var(--hand);
+  overflow: auto;
+  color: var(--ink);
+  background: var(--night);
+}
+body[data-screen='print'] #app {
+  height: auto;
+  min-height: 100%;
+  overflow: visible;
+  background:
+    linear-gradient(#0009, #0006),
+    var(--a-leather) center / 700px;
+}
+.print-screen {
+  grid-template-columns: minmax(270px, 330px) minmax(0, 1fr);
+}
+.print-bar {
+  gap: 10px;
+  padding: 20px 24px 22px;
+  font: 400 19px/1.35 var(--txt);
+  background: var(--a-page) center / cover;
+  border-radius: 0;
+  box-shadow: 0 10px 34px #000c;
+}
+.print-bar h1 {
+  font: 400 1.9em/1.05 var(--got);
+}
+.print-bar h1 small {
+  color: var(--ink-2);
+  font: italic 400 0.52em/1.2 var(--txt);
+}
+.print-back {
+  gap: 8px;
+  justify-self: start;
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.print-pick {
+  gap: 0;
+  padding: 0;
+  border: 0;
+}
+.print-pick legend {
+  padding: 6px 0 2px;
+  font: 400 1.16em/1.1 var(--got);
+}
+.print-pick label {
+  gap: 12px;
+  min-height: 36px;
+  cursor: pointer;
+}
+/* A box drawn with the pen, and the pen's tick in it. */
+.print-pick input {
+  position: relative;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  border: 2px solid var(--ink-2);
+  border-radius: 46% 52% 48% 54%;
+}
+.print-pick input:checked {
+  border-color: var(--red);
+}
+.print-pick input:checked::after {
+  content: '✓';
+  position: absolute;
+  inset: -7px 0 0 2px;
+  color: var(--red);
+  font: 700 24px/1 var(--txt);
+}
+.print-pick input:disabled {
+  opacity: 0.5;
+}
+.print-pick input:disabled + span {
+  color: #6a5a45;
+}
+.print-pick label:hover input:not(:disabled) + span {
+  color: var(--red);
+}
+.print-count {
+  color: var(--ink-2);
+  font-style: italic;
+  font-weight: 400;
+}
+/* The one great press is a seal here as everywhere. */
+.print-go {
+  position: relative;
+  justify-content: flex-start;
+  min-height: 68px;
+  padding: 0 0 0 78px;
+  color: var(--ink);
+  font: 400 1.3em/1.1 var(--got);
+  background: none;
+}
+.print-go::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 68px;
+  height: 68px;
+  background: url('/grimoire/art/seal-letter.webp') center / contain no-repeat;
+  filter: var(--dye) drop-shadow(0 3px 3px #0007);
+  transition: transform 0.15s;
+}
+.print-go:hover:not(:disabled)::before {
+  transform: scale(1.08);
+}
+.print-go .icon {
+  display: none;
+}
+.print-hint {
+  color: var(--ink-2);
+  font-size: 0.86em;
+}
+/* A row of boxes is one thing: it is not broken over a line. */
+.ps-line {
+  line-height: 1.5;
+}
+/* On the paper: black ink, the book's letters, one ornament. */
+.print-page {
+  box-shadow: 0 10px 34px #000b;
+}
+.print-page h2 {
+  font: 400 25pt/1.02 var(--got);
+}
+.print-page h3 {
+  font: 400 12.5pt/1.15 var(--got);
+  letter-spacing: 0;
+  border-bottom: 1px solid #222;
+}
+.print-page .ps-eyebrow {
+  font: italic 400 9.5pt/1.2 var(--txt);
+  letter-spacing: 0;
+  text-transform: none;
+}
+.print-page :is(h1, h2, h3, h4) {
+  text-wrap: balance;
+}
+.ps-head {
+  position: relative;
+  padding-bottom: 5mm;
+}
+.ps-head::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 4mm;
+  background: #111;
+  -webkit-mask: url('/grimoire/art/o-line.webp') center / auto 100% repeat-x;
+  mask: url('/grimoire/art/o-line.webp') center / auto 100% repeat-x;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.ps-face {
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.4px #111;
+}
+.ps-title p {
+  font: italic 400 11pt/1.25 var(--txt);
+}
+.ps-vitals b {
+  font: 400 18pt/1 var(--got);
+}
+.ps-vitals span,
+.ps-vitals i,
+.ps-qr {
+  font-size: 7.4pt;
+}
+.ps-vitals div {
+  border-radius: 46% 52% 48% 54% / 12% 14% 11% 13%;
+}
+.pp-road h3 {
+  font: 400 15pt/1.1 var(--got);
+}
+.pp-word h4 {
+  font: 400 12pt/1.15 var(--got);
+}
+.handout-page h2 {
+  font: 400 30pt/1.05 var(--got);
+}
+@media (max-width: 900px) {
+  .print-screen {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media print {
+  body[data-screen='print'],
+  body[data-screen='print'] #app {
+    background: #fff;
+  }
+  .print-page {
+    box-shadow: none;
+  }
+}
+/* The book's letters stand high: a path keeps its one page. */
+.path-sheet {
+  font-size: 8.7pt;
+  line-height: 1.27;
+}
+.path-sheet .ps-head {
+  margin-bottom: 3mm;
+  padding-bottom: 4.4mm;
+}
+.path-sheet .pp-line {
+  height: 5.4mm;
+}
+.path-sheet .pp-road {
+  padding: 2.4mm 4mm;
+}
+.path-sheet .pp-word {
+  font-size: 8pt;
+  line-height: 1.25;
+}

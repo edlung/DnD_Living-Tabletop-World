@@ -1,0 +1,80 @@
+/* What a campaign's own dress changes beyond its colours and cloths (`dress.ts`). */
+[data-dress='own'] .seal img,
+[data-dress='own'] .toTable img,
+[data-dress='own'] .drop img {
+  filter: var(--dye) drop-shadow(0 2px 2px #0007);
+}
+[data-dress='own'] .plate.now .toTable img {
+  filter: var(--dye) brightness(0.82);
+}
+[data-dress='own'] .marks dt > img {
+  filter: var(--dye);
+}
+[data-dress='own'] .seal:hover:not(:disabled) img,
+[data-dress='own'] .toTable:hover img {
+  filter: var(--dye) drop-shadow(0 3px 3px #0008) brightness(1.15);
+}
+[data-dress='own'] .seal:disabled img {
+  filter: grayscale(1) opacity(0.55);
+}
+/* Its paper is clean: age is laid on it by the light of the page alone. */
+[data-dress='own'] .leaf {
+  background-size: auto, 420px;
+}
+/* The corner fittings are solid metal: the words at the head of a page keep clear of them. */
+[data-dress='own'] .corner {
+  width: clamp(54px, 6.6vw, 132px);
+}
+[data-dress='own'] .leaf.l .run {
+  padding-left: clamp(0px, 2vw, 40px);
+}
+[data-dress='own'] .leaf.r .run {
+  padding-right: clamp(0px, 1vw, 20px);
+}
+/* The band is painted in the middle of its picture. */
+[data-dress='own'] .ribbon {
+  right: calc(var(--band) / -2);
+  width: var(--band);
+}
+/* The skulls and thorns of the gothic tail-pieces give way to a thing from the campaign. */
+[data-dress='own'] .o-thorn,
+[data-dress='own'] .o-tail,
+[data-dress='own'] .o-head {
+  height: 74px;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  background: var(--emblem) center / contain no-repeat;
+}
+[data-dress='own'] .o-thorn {
+  background-image: var(--emblem-2);
+}
+/* Read by a candle: the same pages with the light down, for a dark room. */
+.dm[data-night='on'] .leaf {
+  --pen: #eba893;
+  --ink: #e4d3ae;
+  --ink-2: #bba985;
+  --red: var(--flame);
+  --red-rgb: 240, 178, 126;
+  background:
+    linear-gradient(#120c09e0, #120c09e0),
+    var(--a-page) center / 100% 100% #1a120d;
+}
+.dm[data-night='on'] .tabs .on {
+  color: var(--flame);
+  background:
+    linear-gradient(#120c09cc, #120c09cc),
+    var(--a-page) center / 300px;
+}
+.dm[data-night='on'] .margin1:not([src*='/packs/']) {
+  filter: invert(0.86) sepia(0.4);
+}
+.dm[data-night='on'] .drop {
+  opacity: 0.82;
+}
+.dm[data-night='on'] .note,
+.dm[data-night='on'] .tents li {
+  color: #1b110d;
+}
+.dm[data-night='on'] .note {
+  --ink: #1b110d;
+}

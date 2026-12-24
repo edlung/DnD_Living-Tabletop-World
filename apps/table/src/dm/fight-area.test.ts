@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Fighter, FightState } from '../link.ts';
-import { burst, toggled } from './fight-area.ts';
-import type { Mode } from './fight-ui.ts';
+import { areaPress, areaSlip, burst, saveForThem, toggled } from './fight-area.ts';
+import type { Mode, Ui } from './fight-ui.ts';
 
 const fighter = (id: string, more: Partial<Fighter> = {}): Fighter => ({
   id,
@@ -73,4 +73,51 @@ it('credits both targets to a caster only when specified', () => {
       .map((l) => l.amount),
   ).toEqual([9, 4]);
   expect(burst(state, 9, targets).state.log?.some((l) => l.by)).toBe(false);
+});
+
+describe('the saves against a spell', () => {
+  const area: Extract<Mode, { kind: 'area' }> = {
+    kind: 'area',
+    step: 'who',
+    value: '20',
+    hit: { keeper: 'full', helper: 'full', finn: 'full' },
+    ask: { ability: 'dex', dc: 13, title: 'Огненный шар' },
+    heard: {},
+  };
+
+  it('are thrown by the book for whoever has no phone, and decide the half', () => {
+    const next = saveForThem(state, area, (f) => (f.id === 'keeper' ? 13 : 5));
+    expect(next.hit).toEqual({ keeper: 'half', helper: 'full', finn: 'full' });
+    expect(next.heard).toEqual({ keeper: 13, helper: 5 });
+  });
+
+  it('are not thrown twice, nor where nobody asks for one', () => {
+    const once = saveForThem(state, area, () => 20);
+    expect(saveForThem(state, once, () => 1)).toEqual(once);
+    const plain = { ...area, ask: undefined } as unknown as typeof area;
+    expect(saveForThem(state, plain, () => 1)).toBe(plain);
+  });
+
+  it('tells the table of everyone the burst caught', () => {
+    expect(burst(state, 8, { keeper: 'full', finn: 'half' }).state.event).toBe(
+      'Удар по области задел: keeper, finn',
+    );
+  });
+});
+
+describe('a burst nobody was caught by', () => {
+  it('says so, and is written down for the table', () => {
+    const asked: typeof area = {
+      ...{ ...area, by: 'finn', value: '3', hit: { keeper: 'full' } },
+      ask: { title: 'Священное пламя', ability: 'dex', dc: 13, negates: true },
+    };
+    // Until somebody threw there is nothing to say of it.
+    expect(areaSlip(state, asked, false).text).not.toContain('Все спаслись');
+    const saved = saveForThem(state, asked, () => 18);
+    expect(areaSlip(state, saved, false).text).toContain('Все спаслись, урона нет.');
+    const ui = { mode: saved, notice: null } as unknown as Ui;
+    const next = areaPress('fight-area-none', {} as HTMLElement, state, ui);
+    expect(next).toMatchObject({ event: 'finn, Священное пламя: все спаслись, урона нет' });
+    expect(ui.mode.kind).toBe('idle');
+  });
 });

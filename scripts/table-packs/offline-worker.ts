@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
-import { join, relative, sep } from 'node:path';
+import { join, relative, resolve, sep } from 'node:path';
 
 import type { Plugin } from 'vite';
 
@@ -55,6 +55,23 @@ self.addEventListener('activate', (event) => {
       .then(() => self.clients.claim()),
   );
 });
+// The books' dresses and their list lie in a cache of their own (apps/table/src/grimoire/keep.ts,
+// ADR 0118): the list from the network while there is one, a picture from any cache first, and what
+// was fetched stays.
+const LISTS = ['grimoire/files.json', 'packs/pickings.json'];
+const dress = async (request, local) => {
+  const fresh = LISTS.includes(local);
+  const kept = await caches.match(request, { ignoreSearch: true, ignoreVary: true });
+  if (kept && !fresh) return kept;
+  try {
+    const answer = await fetch(request);
+    if (answer.ok && answer.status === 200)
+      await caches.open('ltw-grimoire').then((cache) => cache.put(request, answer.clone())).catch(() => undefined);
+    return answer;
+  } catch {
+    return kept || Response.error();
+  }
+};
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   const url = new URL(request.url);
@@ -63,6 +80,10 @@ self.addEventListener('fetch', (event) => {
   // Extras are separate documents. A failed download must never return the shelf's HTML.
   const local = url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (['lighthouse/', 'downloads/', 'illustrated/'].some((path) => local.startsWith(path))) return;
+  if (local.startsWith('grimoire/books/') || LISTS.includes(local)) {
+    event.respondWith(dress(request, local));
+    return;
+  }
   event.respondWith(
     caches.match(request, { ignoreSearch: true, ignoreVary: true }).then(
       (hit) => hit || fetch(request).catch(() => (request.mode === 'navigate' ? caches.match('./') : Response.error())),
@@ -77,13 +98,16 @@ export function offlineWorker(): Plugin {
     name: 'ltw:table-offline-worker',
     apply: 'build',
     configResolved(config) {
-      outDir = join(config.root, config.build.outDir);
+      outDir = resolve(config.root, config.build.outDir);
     },
     async closeBundle() {
       const kept = await precached(outDir);
       // A library's other books stay out of the first open: the DM keeps them one by one.
       const files = (await filesUnder(outDir)).filter((file) => {
-        const book = /^packs\/([^/]+)\//.exec(file.path)?.[1];
+        // The lists come fresh while there is a network, and stay once they were asked for.
+        if (file.path === 'grimoire/files.json' || file.path === 'packs/pickings.json')
+          return false;
+        const book = /^(?:packs|grimoire\/books)\/([^/]+)\//.exec(file.path)?.[1];
         return !book || !kept || kept.has(book);
       });
       const hash = createHash('sha256')

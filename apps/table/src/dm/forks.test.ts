@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Campaign, Chapter } from '../data.ts';
-import { checkWays, callTitle, extrasText, optionName, waysOf } from './evening-extras.ts';
+import { callTitle, gainsText, optionName, riddleText, waysOf } from './evening-extras.ts';
 import { decisionFork, defeatFork, discoveryFork, forkTexts, refusalFork } from './forks.ts';
 
 const chapter = (number: number, more: Partial<Chapter> = {}): Chapter => ({
@@ -119,21 +119,6 @@ describe('what a pack says of an evening', () => {
     expect(waysOf(null)).toEqual([]);
   });
 
-  it('shows several ways as rows with their own difficulty and call, one way as the wide button', () => {
-    const rows = checkWays(check).text;
-    expect(rows.match(/<li>/g)).toHaveLength(3);
-    expect(rows.match(/class="check-way"/g)).toHaveLength(3);
-    expect(rows).toContain('Сл&nbsp;13');
-    expect(rows).toContain('data-kind="save"');
-    const one = checkWays({
-      line: '',
-      options: [check.options[0] as (typeof check.options)[0]],
-    }).text;
-    expect(one).toContain('Позвать к броску на ТВ');
-    expect(one).not.toContain('<li>');
-    expect(checkWays({ line: 'Без бросков.' }).text).toBe('');
-  });
-
   it('reads the call from the pressed button', () => {
     expect(callTitle({ kind: 'skill', skill: 'stealth' })).toBe('Ловкость (Скрытность)');
     expect(callTitle({ skill: 'stealth' })).toBe('Ловкость (Скрытность)');
@@ -147,9 +132,8 @@ describe('what a pack says of an evening', () => {
       reward: ['Перемычка четырёх ветров'],
       rest: 'После спокойной ночи.',
     });
-    expect(extrasText(full)).toBe(
-      'Что сравнить? След. Остывание пирога. Перемычка четырёх ветров После спокойной ночи.',
-    );
-    expect(extrasText(chapter(2))).toBe('');
+    expect(riddleText(full)).toBe('Что сравнить? След. Остывание пирога.');
+    expect(gainsText(full)).toBe('Перемычка четырёх ветров После спокойной ночи.');
+    expect(riddleText(chapter(2)) + gainsText(chapter(2))).toBe('');
   });
 });

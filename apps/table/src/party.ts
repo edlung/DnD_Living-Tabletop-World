@@ -1,39 +1,77 @@
 import type { Campaign, Encounter } from './data.ts';
 import { recounted, tableDiffers } from './fight-recount.ts';
+import { withStrangers } from './growth/strangers.ts';
 import { classed, hasMagic } from './hero-class.ts';
 import { givenName } from './hero-names.ts';
 import { store } from './html.ts';
-import { atLevel, MAX_LEVEL } from './levels.ts';
+import { copyOf } from './dm/hero-health.ts';
+import { MAX_LEVEL } from './levels.ts';
+import { ownCode } from './own-code.ts';
+import { isOwn, liftKept, MOST_AT_TABLE, ownAsHero, ownHeroes, worldOf } from './own-heroes.ts';
+import { grownTo } from './risen.ts';
 import { level } from './sheet.ts';
-import { seated, toggled, twoMenOneWoman } from './who.ts';
-
-/**
- * How many play at this table (offline Stage 1300). A pack carries every party size its campaign
- * is written for — the heroes of that table and its fights, balanced for them — and the DM picks
- * one; the choice is kept on the device beside the book's place.
- */
-export interface Party {
-  readonly size: number;
-  readonly party: readonly string[];
-  readonly encounters: readonly Encounter[];
-}
+import { crowded, seated, toggled, twoMenOneWoman } from './who.ts';
 
 export const partySizes = (campaign: Campaign): readonly number[] =>
   (campaign.parties ?? []).map((p) => p.size);
+
+/** Everyone who could sit down: the book's heroes and the table's own behind them. */
+const everyone = (campaign: Campaign): string[] =>
+  campaign.roster?.map((hero) => hero.key) ?? [
+    ...campaign.heroes.map((hero) => hero.key),
+    ...ownHeroes(campaign.id).map((own) => own.key),
+  ];
+
+/**
+ * The sizes the table can be: those the book is written for, and up to eight while there is somebody
+ * of the table's own to take the seats beyond them (ADR 0122).
+ */
+export function tableSizes(campaign: Campaign): readonly number[] {
+  const sizes = partySizes(campaign);
+  const most = Math.max(0, ...sizes);
+  const people = everyone(campaign);
+  if (!most || !people.some(isOwn)) return sizes;
+  const more = Math.min(MOST_AT_TABLE, people.length) - most;
+  return [...sizes, ...Array.from({ length: Math.max(0, more) }, (_, i) => most + 1 + i)];
+}
 
 /** The size this device plays the book at: the DM's choice, else the book's own default. */
 export function chosenSize(campaign: Campaign): number {
   const sizes = partySizes(campaign);
   const kept = store.get<number | null>(`party:${campaign.id}`, null);
   if (kept !== null && sizes.includes(kept)) return kept;
+  // More than the book is written for, and those who made it so are gone: its largest table.
+  if (kept !== null && kept > Math.max(...sizes)) return Math.max(...sizes);
   return campaign.defaultSize ?? campaign.heroes.length;
 }
 
+/** Seats these heroes, in the roster's order. */
+export function seatAll(campaign: Campaign, who: readonly string[]): void {
+  store.set(`party:${campaign.id}`, who.length);
+  store.set(
+    `who:${campaign.id}`,
+    everyone(campaign).filter((key) => who.includes(key)),
+  );
+}
+
+/** Another number at the table (`campaign` as it is played, `atTable`). */
 export function chooseSize(campaign: Campaign, size: number): void {
-  if (!partySizes(campaign).includes(size)) return;
-  store.set(`party:${campaign.id}`, size);
-  // Another number: the book's own heroes for it, whoever was picked before.
-  store.set(`who:${campaign.id}`, null);
+  if (!tableSizes(campaign).includes(size)) return;
+  const playing = campaign.heroes.map((hero) => hero.key);
+  if (partySizes(campaign).includes(size) && !playing.some(isOwn)) {
+    store.set(`party:${campaign.id}`, size);
+    // The book's own heroes for it, whoever was picked before.
+    store.set(`who:${campaign.id}`, null);
+    return;
+  }
+  // Somebody's own hero stays, then whoever sits already; the table's own come before strangers.
+  const all = everyone(campaign);
+  const first = (list: readonly string[]) => [
+    ...list.filter(isOwn),
+    ...list.filter((key) => !isOwn(key)),
+  ];
+  const order = [...first(playing), ...first(all.filter((key) => !playing.includes(key)))];
+  seatAll(campaign, order.slice(0, size));
 }
 
 const listed = (campaign: Campaign) =>
@@ -55,23 +93,21 @@ export function defaultParty(campaign: Campaign, size: number): string[] {
 
 /** Who plays at this table: the DM's pick while it fits the book, else the book's offer. */
 export function chosenParty(campaign: Campaign): string[] {
-  const size = chosenSize(campaign);
   const kept = store.get<unknown>(`who:${campaign.id}`, null);
-  const keys = campaign.heroes.map((hero) => hero.key);
-  if (Array.isArray(kept) && kept.length === size && new Set(kept).size === size) {
-    const picked = keys.filter((key) => kept.includes(key));
-    if (picked.length === size) return picked;
+  if (Array.isArray(kept) && tableSizes(campaign).includes(kept.length)) {
+    const picked = everyone(campaign).filter((key) => kept.includes(key));
+    if (picked.length === kept.length) return picked;
   }
-  return defaultParty(campaign, size);
+  return defaultParty(campaign, chosenSize(campaign));
 }
 
 /** Whether a press on this hero in «Кто играет» can be: the number must stay the book's. */
 export const canToggle = (campaign: Campaign, key: string): boolean =>
   toggled(
-    (campaign.roster ?? campaign.heroes).map((h) => h.key),
+    everyone(campaign),
     campaign.heroes.map((h) => h.key),
     key,
-    partySizes(campaign),
+    tableSizes(campaign),
   ) !== null;
 
 /**
@@ -84,14 +120,12 @@ export function pressParty(campaign: Campaign, data: DOMStringMap): void {
     return;
   }
   const next = toggled(
-    (campaign.roster ?? campaign.heroes).map((h) => h.key),
+    everyone(campaign),
     campaign.heroes.map((h) => h.key),
     data['key'] ?? '',
-    partySizes(campaign),
+    tableSizes(campaign),
   );
-  if (!next) return;
-  store.set(`party:${campaign.id}`, next.length);
-  store.set(`who:${campaign.id}`, next);
+  if (next) seatAll(campaign, next);
 }
 
 /** The level the campaign's heroes are written at (offline Stage 1310). */
@@ -110,6 +144,18 @@ export function chooseLevel(campaign: Campaign, value: number): void {
 }
 
 /**
+ * How many levels above the book's own the table plays it: what the heroes brought with them, as long
+ * as the master has not lowered them.
+ */
+export const liftOf = (campaign: Campaign): number =>
+  Math.min(liftKept(campaign.id), chosenLevel(campaign) - baseLevel(campaign));
+
+/** The largest party the book has fights for, when more sit down than it was written for. */
+const nearest = (campaign: Campaign, size: number) =>
+  campaign.parties?.find((p) => p.size === size) ??
+  [...(campaign.parties ?? [])].sort((a, b) => b.size - a.size).find((p) => p.size < size);
+
+/**
  * The book as this table plays it: its party's heroes at the table's level and the fights written
  * for that party.
  */
@@ -118,36 +164,61 @@ export function atTable(
   who = chosenParty(campaign),
   at = chosenLevel(campaign),
 ): Campaign {
-  const party = campaign.parties?.find((p) => p.size === who.length);
+  const party = nearest(campaign, who.length);
   const magic = hasMagic(campaign);
+  const world = worldOf(campaign);
+  const lift = liftOf(campaign);
+  const own = ownHeroes(campaign.id).map((one) => ({
+    ...ownAsHero(campaign, one, world),
+    code: ownCode(campaign, one),
+  }));
+  const written = [...campaign.heroes, ...own];
   // The class the DM chose for a hero (offline Stage 1680), before the level.
-  const playing = (written: Campaign['heroes'][number]) => {
-    const hero = classed(campaign, written, magic);
+  const playing = (one: Campaign['heroes'][number]) => {
+    const hero = one.own ? one : classed(campaign, one, magic);
+    const grown = grownTo(hero, at, copyOf(campaign.id, hero.key)?.state.rises);
     return {
-      ...hero,
+      ...grown,
       // The name the table gave the hero (offline Stage 1490); the book's own is kept beside it.
       name: givenName(campaign.id, hero.key) ?? hero.name,
       bookName: hero.bookName ?? hero.name,
-      sheet: atLevel(hero.sheet, at),
       baseLevel: level(hero.sheet),
     };
   };
   // Everyone the book has, for «Кто играет»; the party in the book's order.
-  const roster = campaign.heroes.map(playing);
+  const roster = written.map(playing);
   const heroes = party ? roster.filter((hero) => who.includes(hero.key)) : roster;
   // A fight's seats go to the heroes at the table, whoever the book wrote it with.
   const keys = heroes.map((hero) => hero.key);
-  const written = (party?.encounters ?? campaign.encounters).map((fight) => ({
+  const seats = (fight: Encounter): Encounter => ({
     ...fight,
-    combatants: seated(fight.combatants, keys),
-  }));
+    combatants: crowded(
+      seated(fight.combatants, keys),
+      keys,
+      fight.map?.grid ?? [fight.battlefield.width, fight.battlefield.height],
+    ),
+  });
+  const fights = (party?.encounters ?? campaign.encounters).map(seats);
   // A class the DM chose changes the party: its fights are counted again for the heroes at the
   // table, at each fight's own level (offline Stage 1760).
-  const own = campaign.heroes
+  const base = written
     .filter((hero) => keys.includes(hero.key))
-    .map((hero) => classed(campaign, hero, magic));
-  const encounters = tableDiffers(own) ? recounted(written, own) : written;
-  return { ...campaign, heroes, roster, encounters, magic };
+    .map((hero) => (hero.own ? hero : classed(campaign, hero, magic)));
+  // A story of the master's own has no count but the table's: at the level the heroes are now.
+  const higher = campaign.mine ? at - baseLevel(campaign) : lift;
+  const encounters =
+    campaign.mine || tableDiffers(base) || lift ? recounted(fights, base, higher) : fights;
+  // A book for heroes who came higher than it begins rises with them (ADR 0122).
+  const chapters = lift
+    ? campaign.chapters.map((c) =>
+        c.level ? { ...c, level: Math.min(MAX_LEVEL, c.level + lift) } : c,
+      )
+    : campaign.chapters;
+  const growth = withStrangers(campaign.growth, campaign, ownHeroes(campaign.id));
+  return {
+    ...{ ...campaign, heroes, roster, encounters, chapters, magic },
+    ...(growth ? { growth } : {}),
+  };
 }
 
 /** The name the book itself gives a hero, whatever the table calls it. */

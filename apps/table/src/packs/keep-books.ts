@@ -76,9 +76,3 @@ export function keepBookOffline(id: string, version: string, progress?: Progress
   downloads.set(id, { version, listeners, done });
   return done;
 }
-
-export function keepOpened(id: string, version: string): void {
-  if (canKeepBooks() && navigator.onLine) {
-    void keepBookOffline(id, version).catch(() => undefined);
-  }
-}

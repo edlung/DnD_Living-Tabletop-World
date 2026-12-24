@@ -10,7 +10,11 @@ import { write } from './fight-state.ts';
  * rules are tested.
  */
 
-/** An initiative typed by the DM: the order follows it, the turn stays with the figure that has it. */
+/**
+ * An initiative typed by the DM: the order follows it, the turn stays with the figure that has it —
+ * unless nobody has acted yet: then the first of the new order begins (a table with real dice types
+ * its numbers over the book's, and must not lose the first round to it).
+ */
 export function setInitiative(state: FightState, id: string, init: number): FightState {
   const f = state.fighters.find((x) => x.id === id);
   const value = Math.max(0, Math.round(init));
@@ -20,10 +24,17 @@ export function setInitiative(state: FightState, id: string, init: number): Figh
     .map((x, at) => ({ x: x.id === id ? { ...x, init: value } : x, at }))
     .sort((a, b) => b.x.init - a.x.init || a.at - b.at)
     .map((entry) => entry.x);
-  const turn = Math.max(
-    0,
-    fighters.findIndex((x) => x.id === active),
-  );
+  const fresh =
+    state.round === 1 &&
+    state.turn === 0 &&
+    !state.log?.some((line) => line.public) &&
+    !state.fighters.some((x) => x.walked);
+  const turn = fresh
+    ? 0
+    : Math.max(
+        0,
+        fighters.findIndex((x) => x.id === active),
+      );
   return write({ ...state, fighters, turn }, { text: `${f.name}: инициатива ${String(value)}` });
 }
 
@@ -112,8 +123,13 @@ export function heroJoins(
   if (at < 0) at = state.fighters.length;
   const fighters = [...state.fighters.slice(0, at), fighter, ...state.fighters.slice(at)];
   const turn = at <= state.turn && state.fighters.length > 0 ? state.turn + 1 : state.turn;
+  // Whoever was in it before comes back; a newcomer comes in.
+  const was = (state.log ?? []).some((line) => line.text.includes(hero.name));
   return write(
     { ...state, fighters, turn },
-    { text: `${hero.name} возвращается в бой (инициатива ${String(init)})`, public: true },
+    {
+      text: `${hero.name} ${was ? 'возвращается' : 'вступает'} в бой (инициатива ${String(init)})`,
+      public: true,
+    },
   );
 }

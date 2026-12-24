@@ -1,5 +1,5 @@
 import type { Campaign, Chapter } from '../data.ts';
-import { h, icon, store, type Html } from '../html.ts';
+import { store } from '../html.ts';
 import { eveningOn, evenings, journalOf, write, type JournalLine } from './journal.ts';
 
 const keyOf = (campaign: Campaign): string => 'outcomes:' + campaign.id;
@@ -46,7 +46,8 @@ export function recordedOutcomes(
   return [...selected];
 }
 
-function selection(campaign: Campaign, chapter: Chapter) {
+/** What the table said of an evening's turns: now, before, and whether the evening is closed. */
+export function selection(campaign: Campaign, chapter: Chapter) {
   const log = journalOf(campaign);
   const prior = outcomesOf(campaign);
   const own = store.get<string>(ownKey(campaign, chapter), '');
@@ -73,36 +74,6 @@ function selection(campaign: Campaign, chapter: Chapter) {
   return { prior, own, on, archived, current, earlier };
 }
 
-export function consequences(campaign: Campaign, chapter: Chapter): Html {
-  const { own, on, archived, current, earlier } = selection(campaign, chapter);
-  const list = chapter.consequences ?? [];
-  return h`<section class="outcomes"><h3>Что из этого следует</h3>
-    <dl class="ifthen">${list.map((c, i) => {
-      const selected = current.includes(happened(c.if));
-      const repeat = on && !selected && earlier.includes(happened(c.if));
-      return h`<div class="${selected ? 'is-so' : ''}"><dt>${c.if}</dt><dd>${c.then}</dd>
-        <button type="button" class="found-toggle outcome-toggle" data-act="outcome" data-chapter="${chapter.number}" data-line="${i}" aria-pressed="${String(selected)}" ${archived ? 'disabled' : ''}>${icon('check')}<span>${repeat ? 'Повторить этот исход' : 'Так вышло'}</span></button></div>`;
-    })}</dl>
-    <div class="own-outcome"><label>Свой исход для стола<input value="${own}" ${archived ? 'readonly' : ''}><small data-count>${own.length} / 4000</small></label>
-    <button type="button" class="paper-btn" data-act="outcome-own" data-chapter="${chapter.number}" ${archived ? 'disabled' : ''}>${own && current.includes(own) ? 'Обновить итог' : 'Добавить в итог'}</button>
-    ${!archived && own && current.includes(own) ? h`<button type="button" class="paper-btn" data-act="outcome-remove" data-chapter="${chapter.number}">Убрать из итога</button>` : ''}</div>
-    <p class="muted">${archived ? 'Здесь сохранён итог сыгранного вечера. В новой встрече можно выбрать решения заново.' : 'Во время встречи отмеченные решения появятся в «Итоге вечера». Пояснения остаются у мастера.'}</p>
-  </section>`;
-}
-
-export function aftermath(campaign: Campaign, chapter: Chapter): Html {
-  const { current, own } = selection(campaign, chapter);
-  const selected = (chapter.consequences ?? []).filter((c) => current.includes(happened(c.if)));
-  return h`${
-    selected.length || (own && current.includes(own))
-      ? h`<section class="aftermath"><h3>После выбора стола</h3>
-    ${selected.map((c) => h`<p><b>${happened(c.if)}.</b> ${c.then}</p>`)}
-    ${own && current.includes(own) ? h`<p>${own}</p>` : ''}</section>`
-      : ''
-  }
-    ${chapter.detour ? h`<details class="dm-note"><summary>Пример одного из решений</summary><p><b>${chapter.detour.choice}</b> ${chapter.detour.result}</p></details>` : ''}`;
-}
-
 export function outcomeAction(campaign: Campaign, act: string, target: HTMLElement): boolean {
   if (!['outcome', 'outcome-own', 'outcome-remove'].includes(act)) return false;
   const chapter = campaign.chapters.find((c) => String(c.number) === target.dataset['chapter']);
@@ -115,7 +86,7 @@ export function outcomeAction(campaign: Campaign, act: string, target: HTMLEleme
       bright: (keep ? 'end:' : '-end:') + words,
     });
   if (act !== 'outcome') {
-    const input = target.closest('.own-outcome')?.querySelector('input');
+    const input = target.closest('.own-outcome')?.querySelector('textarea');
     const words = act === 'outcome-remove' ? '' : (input?.value ?? '').trim().replace(/\s+/g, ' ');
     if (input && words.length > 4000) {
       input.setCustomValidity('Сократите исход до 4000 знаков. Текст остался в поле.');

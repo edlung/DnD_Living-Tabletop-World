@@ -1,4 +1,5 @@
 import type { Ability } from './data.ts';
+import { h, type Html } from './html.ts';
 
 /** The demo's interface words (Russian; the product's own dictionaries are `apps/web/src/i18n/`). */
 export const ABILITY: Readonly<Record<Ability, { short: string; name: string }>> = {
@@ -50,10 +51,21 @@ export const CLASSES: Readonly<Record<string, string>> = {
 
 /** The SRD weapons the heroes carry: damage and the ability the attack uses. */
 export const WEAPONS: Readonly<
-  Record<string, { name: string; dice: string; type: string; finesse?: boolean; ranged?: boolean }>
+  Record<
+    string,
+    {
+      name: string;
+      dice: string;
+      type: string;
+      finesse?: boolean;
+      ranged?: boolean;
+      /** Thrown: its normal and its long range in feet. */
+      thrown?: readonly [number, number];
+    }
+  >
 > = {
   longsword: { name: 'Длинный меч', dice: '1к8', type: 'рубящий' },
-  handaxe: { name: 'Ручной топор', dice: '1к6', type: 'рубящий' },
+  handaxe: { name: 'Ручной топор', dice: '1к6', type: 'рубящий', thrown: [20, 60] },
   rapier: { name: 'Рапира', dice: '1к8', type: 'колющий', finesse: true },
   shortbow: { name: 'Короткий лук', dice: '1к6', type: 'колющий', ranged: true },
   quarterstaff: { name: 'Боевой посох', dice: '1к6', type: 'дробящий' },
@@ -62,10 +74,10 @@ export const WEAPONS: Readonly<
   warhammer: { name: 'Боевой молот', dice: '1к8', type: 'дробящий' },
   mace: { name: 'Булава', dice: '1к6', type: 'дробящий' },
   shortsword: { name: 'Короткий меч', dice: '1к6', type: 'колющий', finesse: true },
-  dagger: { name: 'Кинжал', dice: '1к4', type: 'колющий', finesse: true },
+  dagger: { name: 'Кинжал', dice: '1к4', type: 'колющий', finesse: true, thrown: [20, 60] },
   longbow: { name: 'Длинный лук', dice: '1к8', type: 'колющий', ranged: true },
   'light-crossbow': { name: 'Лёгкий арбалет', dice: '1к8', type: 'колющий', ranged: true },
-  spear: { name: 'Копьё', dice: '1к6', type: 'колющий' },
+  spear: { name: 'Копьё', dice: '1к6', type: 'колющий', thrown: [20, 60] },
   // A Monk's own (offline Stage 1633): its die grows with the level (`sheet.ts` `weaponRoll`).
   unarmed: { name: 'Безоружный удар', dice: '1к6', type: 'дробящий', finesse: true },
 };
@@ -105,6 +117,9 @@ export const evening = (n: number): string => `Вечер ${ORDINAL[n - 1] ?? St
 export const signed = (n: number): string => (n < 0 ? `−${String(-n)}` : `+${String(n)}`);
 
 export const mod = (score: number): number => Math.floor((score - 10) / 2);
+
+/** «4-й»: held together, or a narrow line breaks it at the hyphen. */
+export const ordinal = (n: number): Html => h`<span class="whole">${n}-й</span>`;
 
 /** Russian plural: 1 минута, 2 минуты, 5 минут. */
 export function plural(n: number, one: string, few: string, many: string): string {

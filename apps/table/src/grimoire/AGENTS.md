@@ -1,0 +1,125 @@
+# The Master's Book (`apps/table/src/grimoire`)
+
+Every screen of the table client since 2026-12-23 (ADR 0120). Owner's words
+`reviews/OWNER_GRIMOIRE_2026-12-23.json`, plan `docs/GRIMOIRE_PLAN.md`, prototype
+`docs/design/grimoire/`. What is authorized: the last work order `work-orders/GRIMOIRE_*.md`.
+
+- **What is drawn is here, what is known is beside.** Packs, played steps, evenings, fights, heroes, the
+  relay and the `TvView` messages live in `../dm`, `../fight`, `../player`, `../remote`, `../link.ts`.
+  Put no rule and no kept state here: extend that module. Its words are this book's words: the table
+  (not «ТВ»), the chronicle (not «журнал»), a hero's sheet (not «карточка»).
+- **Start** with `main.ts` (the routes). `view.ts` lays markup over the page
+  and changes only what differs: a list item carries `data-k`, a box somebody else draws into carries
+  `data-own`. `kit.ts` holds the small parts, `look.ts` the pictures of a book.
+- **`master/`** the book: `book.ts` presses and state, `desk.ts` what is open, `script.ts` a page's steps,
+  `story.ts` the left page, `card.ts` the right one, `check.ts`, `tools.ts`, `fight-leaf.ts` (over
+  `../dm/fight-slip.ts`), `leaves.ts` the bookmarks, `flip.ts` the turning page.
+- **`tv/` and `world/`** the table in WebGL 2: `setting.ts` turns a view into pieces, `board.ts` the
+  board of a fight and where the eye is over it, `words.ts` what is
+  written over it, `world/dice.ts` the glass dice, `world/air.ts` what hangs in the air, `world/pace.ts` shows less on a slow
+  device, `tv/flat.ts` the board from above for a TV without WebGL 2. In a fight the eye comes down to
+  whoever acts (`eyeAmong`) and goes back over the board (`eyeOver`). The TV gets no difficulty, secret or foe's hit points.
+- **The light** (step 11, ADR 0125). `world/world.ts` moves the pieces, `world/stage.ts` draws a moment: `facts.ts` reads a picture's
+  flames, base and light, `shaders.ts` lights it, `shade.ts` the lamps' shadows, `mist.ts`, `bursts.ts` (a deed of a fight), `after.ts` the
+  glow and the glass. `tv/altar.ts` is the folded altarpiece, `tv/air.ts` a campaign's dusk and mist, `tv/deeds.ts` finds what happened between two
+  states of a fight. What is changed there is looked at on a dark book, a pale one (`moon-pearl`, `paper-sea`) and a slow device
+  (frames made longer, so that `pace.ts` steps down). On pages the lamp is `styles/light.css`: `--lamp-rgb`, `--fall-s/m/l`; the light lies under the
+  words.
+- **Nothing goes dark between two states** (the owner, 2026-12-24). `main.ts` reads a page whole, then swaps it for the one on the glass in
+  one task: a screen has a function that prepares it and returns the one that draws it. The book drawn from anew (`openAnew`) keeps its pages'
+  nodes and its small table (`master/mirror.ts`: one for as long as the book is open). `ready.ts` decodes pictures and letters before a page and
+  fetches what the book can show next. A new picture gets `decoding="sync"`; an entrance never begins from an empty glass; a copy of a page takes
+  its canvases along (`world/still.ts`). `tests/table/no-blink.spec.ts` looks at every frame; for a new kind of change film it with
+  `~/.claude/skills/ui-layout-audit/flicker.mjs`.
+- **`player/`** the phone: `field.ts` the board in the hero's turn (ADR 0116); `sheet.ts` is another face over `../player/card.ts` (`mountPlayer(…, face)`).
+- **Every campaign has its own dress.** `looks/dresses.ts` names its letters, wax, lamps and air;
+  `dress.ts` puts them on the page as the styles' named colours and materials (`--red`, `--wax`,
+  `--a-page`…), so a style names a colour, never writes one. Cloth, paper, ribbon, tray and dice come
+  from the pack; the altarpiece, the portrait's frame, the table top, the cover, six things for the
+  table and the night's rest are its own pictures in `public/grimoire/books/<id>/`, cut by
+  `scripts/grimoire/dress.ts` (it also measures the frames' openings into `looks/holes.json`). «Аббатство
+  спящих шипов» wears the gothic dress the styles are written in, with pictures of single moments in
+  `looks/thorn-abbey.ts`. Every picture is made by the image model
+  (`~/Documents/living-tabletop-world-art/grimoire-dress-all-2026-12-23/`: `books.py` says what each book
+  is made of).
+- **`door/`** the way in: `shelf.ts` the bookcase, `blank.ts` a blank book (`#start-new`), `title.ts` a book's title page (`#start-<book>`) with
+  its groups (`groups.ts`), `drawer.ts` the housekeeping (`#start-drawer`): saving, copies, the code on
+  the server, play without a network, the check of the device, the diary. The case is put together of
+  painted parts that repeat without a seam (`scripts/grimoire/door.ts`), never of one stretched picture.
+- **Old phones and TVs** (ADR 0100): Chromium 94 and Safari 15.4. `table:floor` checks the build; write
+  `transform:`, not `translate:`/`rotate:`/`scale:`, and no `:has()`.
+- **Without a network** (ADRs 0118, 0120): the offline worker (`scripts/table-packs/offline-worker.ts`)
+  precaches the page, `public/grimoire/art` and the starter book with its dress; another book's dress is
+  kept with the book (`keep.ts`) by the list the build writes (`grimoire-files.ts`). A picture every book uses goes to `art/`, a book's own
+  to `books/<id>/`: from anywhere else it does not open offline.
+- **The native shells** (`window.ltwNative`, `../native.ts`): LTW DM's TV waits at `/display` and is told of the
+  book by `master/screens.ts`; LTW Player gets the scanner (`door/mine.ts`) and no master's or TV's
+  screens (`door/title.ts`). The site's editions (`door/editions.ts`) show in the site's build only.
+
+Checks: unit tests beside the modules; the journeys in `tests/table/` all drive these screens, with the
+presses named in `tests/table/the-book.ts`.
+
+- **The book explains itself** (step 3). `master/gather.ts` «Сбор», what is done before the first word;
+  `master/onward.ts` «Дальше», the one way through an evening; `master/casting.ts` a picture pressed
+  once more leaves the table; `master/glance.ts` the small table at the foot of a page;
+  `master/hints.ts` the former master's notes in the margin, one at a time; `master/notes.ts` the
+  master's own; `master/help.ts` «Памятка»; `master/keys.ts` the keys; `tv/cards.ts` the heroes' cards
+  (ADR 0117); `player/welcome.ts` the first minute on a phone. A new deed gets a word that says what it
+  does, a place in the reminder when it has a mark or a key of its own, and a note in the margin only
+  where people stop. Words name what is pressed by its shape («подчёркнутые слова»), never by its
+  colour: every book has another.
+- **The dice and the last page** (step 4). `master/dice-tray.ts` is the tray over the table's own
+  `dm/tray.ts`; the thrown die takes its colour from the die in the tray (`enamel.ts`, `wearDice` in
+  `../player/dice3d/faces.ts`). An evening ends on a leaf of the chronicle: `tv/leaf.ts` draws the
+  words of `dm/told.ts` with the paintings of the scenes they name (`leaf-scenes.ts`) on the book's own
+  bordered sheet (`look.folio()`), `master/closing.ts` is the master's page, and `gather.ts` `beginAt`
+  opens the next evening after it. «В прошлый раз» begins no evening (`bindJournal`'s `lastBegins`).
+- **The whole book** (step 5). Pages behind the bookmarks: `master/world.ts` «Мир» (the map keyed with
+  numbers, a place, what people say by chance, places without a scene), `finds.ts` «Находки»,
+  `paths.ts` a hero's path (over `../dm/growth-book.ts`), `about.ts` «О книге» with what will not be in
+  the game, `school.ts` for whoever leads for the first time; `turns.ts` what a book writes beside its
+  main road (a riddle, «Так и вышло», the other roads); `lists.ts` is pure and tested. A page without a
+  bookmark of its own names the one it lies behind (`BEHIND` in `desk.ts`). What the search found is
+  opened by `openAt`: a new kind of page is taught to it, or the search leads nowhere. The sheets of
+  paper are `../print/`, dressed by `styles/paper.css`.
+- **The frame means one thing**: what stands in it is said aloud (`.aloud`, `.say`). The step the table is
+  at has its number ringed. Do not mark anything else with a frame.
+- **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
+  eleven such things in all 55 books by comparing the presses of the two clients and the keys of a pack.
+- **Where a book cannot know, the master writes** (step 6): `own-words.ts` holds an evening's outcome in
+  the master's words and the lighthouse's three postcards. `screens.ts` is every way the table is seen: a second window, a TV of its own, this
+  very screen (`here.ts`).
+- **The ribbon is where the table is; an open page is what the master reads.** `beginAt` (`gather.ts`), the contents and
+  the head of a page go by the ribbon: something shown, played or thrown, or «Дальше», moves it, leafing does not.
+- **A part of the phone's sheet is brought into view with `bring`** (`../player/card-steady.ts`): `player/phone.ts` opens the
+  page it is on. What shows or hides a line in the head goes through `steadyHead`, what opens a page by itself through
+  `whenLifted`: nothing moves under a finger.
+- **A table may have no phones and throw its own dice** (step 7). Every throw the book asks for takes a number said
+  aloud as well (`check.ts` `toldSum`, the fight's keypad, `../dm/fight-vigil.ts` for the saves nobody else makes).
+  A hero's hit points are read from one place, `../dm/hero-health.ts`; ask nothing else for them.
+- **A rehearsal leaves no trace**: what a page writes with the table while the master tries it out belongs in the list
+  of `../dm/rehearsal.ts`, or it stays after the rehearsal.
+- **The table's own fight** (ADR 0121): `master/brawl.ts` over `../dm/own-fight.ts`. Look a fight up with `fightOf`, never in
+  `campaign.encounters`: the key may be the table's own.
+- **Heroes the book does not know** (ADR 0122): `master/guest.ts` over `../own-heroes.ts`, `master/past.ts` over
+  `../dm/veterans.ts`. They stand in `campaign.heroes` and `roster` like any other: ask `hero.own` only where the book's own
+  description is meant (a path and a pact they have too, `../growth/strangers.ts`), and never look a hero up in the pack by key. A face may come from another
+  book: `../faces.ts` answers once `meetFaces` was awaited. A name on a small label goes through `../short-names.ts`.
+- **A hero grows by choice** (ADR 0123): what was chosen is `Kept.rises`, the rules are `../rises.ts`, the page is
+  `../rise-page.ts` for the phone (`../player/card-rise.ts`) and the book (`../dm/hero-rise.ts`). Raise a sheet with `grownTo`
+  (`../risen.ts`), never with `atLevel` alone: that one knows the class, not the hero.
+- **Figures look at each other** (`facing.ts`): nearly every miniature is painted turned to the right, so `looks/facing.json` names
+  the pictures that are not (`l` to the left, `f` no side). A new book's figures are looked through once and named there; ask the
+  image model for figures turned to the right.
+- **A story of the master's own** (ADR 0124): `pen/` over `../story/`. The story is `OwnBook` (`../story/types.ts`), and every screen
+  gets the `Campaign` that `../story/bind.ts` makes of it: teach a page nothing about it but `campaign.mine`. A change goes through
+  `rewrite` (`pen/state.ts`), which keeps it, moves the table's marks (`../story/follow.ts`) and makes the open campaign anew in place;
+  the campaign object itself stays the same one. Words are written into fields with `data-pen="<of>:<key>:<field>"`
+  (`../story/edit.ts` `write` knows which there are). What is taken out goes through `takeOut` (`../story/gone.ts`), never by a
+  `drop…` of `edit.ts` alone, or it cannot come back. Whose dress a book wears is asked of `../story/worn.ts`, never of its id. What
+  comes from a file or another device goes through `../story/read.ts`.
+- **A page drawn anew by another device's word** goes through `drawAnew` (`../redraw.ts`): it waits for an open slip.
+- **On the phone** a critical blow's dice are doubled in one place (`../player/card-crit.ts`: call `paintCrit` after drawing
+  buttons that throw damage), a slot is spent by `../player/card-cast.ts`, a held spell tried by `card-focus.ts`.
+  The player's notes are for the player: no page of the master's shows `Kept.notes`.
+- **What finds faults here**: people with a story and only the screen (`work-orders/GRIMOIRE_7_2026-12-24.md` says how).

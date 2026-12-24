@@ -6,11 +6,10 @@ import { tableRoom } from '../remote/room.ts';
 import { note } from '../diary/diary.ts';
 
 /**
- * The players' phones in the DM's book (offline Stage 1350): a badge on the TV's miniature with how
- * many heroes' cards were heard in the last minute and a half (a card says its hit points every 30
- * seconds), red while the book has no link to the relay, and the same in words in the miniature's
- * menu. A link lost after it was there, and found again, is said once in a toast. Only the web
- * version has the relay (ADR 0077); the native apps show nothing.
+ * The players' phones in the master's book (offline Stage 1350): whose cards were heard in the last
+ * minute and a quarter (a card says its hit points every 30 seconds). A link lost after it was
+ * there, and found again, is said once in a toast. Only the web version has the relay (ADR 0077);
+ * the native apps show nothing.
  */
 const FRESH_MS = 75_000;
 const LOST_AFTER_MS = 5_000;
@@ -76,18 +75,14 @@ function pauseNotice(
     ok.addEventListener('click', () => {
       notice?.remove();
       notice = null;
-      delete root.dataset['pause'];
       seen();
     });
-    // A mark on the TV's miniature too, for a DM who looks there first.
-    root.dataset['pause'] = 'asked';
     ok.focus({ preventScroll: true });
   };
   return {
     show,
     stop: () => {
       notice?.remove();
-      delete root.dataset['pause'];
     },
   };
 }
@@ -112,11 +107,6 @@ export function bindPhones(
   });
   if (!relayAvailable())
     return { link: () => undefined, heard: () => undefined, pause: calls.show, stop: calls.stop };
-  const badge = must<HTMLElement>(root, '.monitor-phones');
-  const count = must<HTMLElement>(badge, 'b');
-  const help = must<HTMLElement>(root, '.monitor-phones-help');
-  const heroes = new Set(campaign.heroes.map((hero) => hero.key));
-  const seen = new Map<string, number>();
   const doubled = new Map<string, { readonly times: number; readonly at: number }>();
   let up: boolean | null = null;
   let everUp = false;
@@ -124,21 +114,6 @@ export function bindPhones(
 
   const paint = () => {
     const now = Date.now();
-    const n = [...seen].filter(([hero, at]) => heroes.has(hero) && now - at < FRESH_MS).length;
-    const state = up === false ? 'down' : n > 0 ? 'ok' : 'quiet';
-    const words =
-      state === 'down'
-        ? 'Нет связи с телефонами игроков: их броски и хиты не придут — пусть называют их вслух.'
-        : state === 'ok'
-          ? `Телефоны на связи: слышно героев — ${String(n)} из ${String(heroes.size)}.`
-          : 'Связь с телефонами есть, но карточки героев пока молчат. Игрок открывает свою по QR-коду со страницы «Герои».';
-    badge.hidden = false;
-    badge.dataset['state'] = state;
-    count.textContent = state === 'down' ? '!' : String(n);
-    badge.title = words;
-    badge.setAttribute('aria-label', words);
-    help.hidden = false;
-    help.textContent = words;
     // The Heroes page's lines, and two phones on one hero said once to the DM and to both cards.
     for (const line of root.querySelectorAll<HTMLElement>('.hero-seat[data-hero]')) {
       const seat = seatOf(campaign.id, line.dataset['hero'] ?? '', now);
@@ -176,7 +151,6 @@ export function bindPhones(
         if (up !== true) note('link', 'связь с телефонами есть');
         up = true;
         everUp = true;
-        paint();
         return;
       }
       if (lost || up === false) return;
@@ -187,12 +161,10 @@ export function bindPhones(
           toast('Связь с телефонами игроков пропала: пусть называют броски и хиты вслух.');
         up = false;
         note('link', 'связь с телефонами прервалась');
-        paint();
       }, LOST_AFTER_MS);
     },
     heard: (hero, device) => {
       const now = Date.now();
-      seen.set(hero, now);
       const key = `${campaign.id}:${hero}`;
       const devices = seats.get(key) ?? new Map<string, number>();
       devices.set(device ?? '', now);

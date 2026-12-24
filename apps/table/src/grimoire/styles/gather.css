@@ -1,0 +1,539 @@
+/* «Сбор» and «Памятка»: what is done before the first word, and what every mark of the book does. */
+.gather {
+  display: grid;
+  gap: 0.7em;
+}
+.gather > li {
+  display: grid;
+  grid-template-columns: 2.2em minmax(0, 1fr);
+  gap: 0 0.5em;
+  align-items: start;
+}
+.gather-mark {
+  display: grid;
+  place-items: center;
+  width: 1.9em;
+  height: 1.9em;
+  color: var(--ink-2);
+  font: 400 1em/1 var(--got);
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+}
+.is-done > .gather-mark {
+  color: var(--pale);
+  font: 700 1.15em/1 var(--txt);
+  background: var(--ground);
+  border-color: var(--ground);
+}
+.gather h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 0.8em;
+  font: 400 1.32em/1.35 var(--got);
+}
+.gather h3 small {
+  color: var(--ink-2);
+  font: italic 400 0.66em/1.2 var(--txt);
+}
+.gather .is-done h3 small {
+  color: var(--red);
+}
+.seat-count {
+  display: inline-flex;
+  gap: 2px;
+  font-style: normal;
+  font-size: 1.35em;
+}
+.gather .who-list {
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 3.6em));
+  gap: 6px 2px;
+}
+.gather .who-list button {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3px;
+  justify-items: center;
+  min-height: 0;
+  text-align: center;
+}
+.gather .who-list .face {
+  width: 2.3em;
+  height: 2.3em;
+}
+.gather .who-list b {
+  overflow: hidden;
+  max-width: 100%;
+  font-size: max(12.5px, 0.68em);
+}
+.gather .who-list small {
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--ink-2);
+  font: italic 400 max(12px, 0.62em)/1.1 var(--txt);
+  letter-spacing: -0.03em;
+  text-overflow: ellipsis;
+}
+/* The longest trade («Волшебник») keeps its last letters between its neighbours. */
+.gather .who-list li {
+  min-width: 0;
+}
+.gather .who-list small {
+  max-width: calc(100% + 10px);
+  margin: 0 -5px;
+}
+.gather .soft {
+  margin-top: 5px;
+  font-size: 0.92em;
+  line-height: 1.25;
+}
+.gather-phones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 2px 0 4px;
+}
+.gather-phones button {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  min-width: 4em;
+  color: var(--ink);
+}
+.gather-phones .face {
+  width: 3em;
+  height: 3em;
+  filter: grayscale(0.85) brightness(0.72);
+  transition: filter 0.4s;
+}
+.gather-phones .is-here .face {
+  filter: none;
+  box-shadow:
+    0 0 0 3px var(--gold),
+    0 0 18px var(--flame);
+}
+.gather-phones .lit {
+  position: absolute;
+  left: calc(50% + 0.75em);
+  top: 1.75em;
+  display: none;
+  padding: 0.12em;
+  color: var(--pale);
+  background: var(--ground);
+  border-radius: 50%;
+}
+.gather-phones .is-here .lit {
+  display: block;
+}
+.gather-phones .gl {
+  display: block;
+  width: 1.1em;
+  height: 1.1em;
+}
+.gather-phones b {
+  margin-top: 4px;
+  font: 400 0.95em/1.1 var(--got);
+}
+.gather-phones .qr {
+  display: none;
+}
+.gather-phones button:hover b {
+  color: var(--red);
+  text-decoration: underline;
+}
+/* The way on, under the step that is open. */
+.onward {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5em;
+  width: 100%;
+  min-height: 40px;
+  padding-right: 4px;
+  color: var(--red);
+  font: 400 1.14em/1.1 var(--got);
+  text-align: right;
+}
+.onward span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.onward .orn {
+  flex: none;
+  width: 46px;
+  height: 20px;
+  transition: transform 0.15s;
+}
+.onward:hover {
+  color: var(--blood);
+}
+.onward:hover .orn {
+  transform: translate(5px, 0);
+}
+/* The small table at the foot of a page. */
+.glance {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 17em;
+  color: var(--ink);
+  text-align: left;
+}
+.glance-glass {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: clamp(64px, 5.6vw, 132px);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  color: var(--pale);
+  background: #060404;
+  border: 3px solid var(--dark);
+  border-radius: 7px 7px 3px 3px;
+  box-shadow:
+    0 0 0 1px var(--gold),
+    0 3px 8px #0008;
+}
+.glance-glass img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.glance-glass .gl {
+  width: 45%;
+  height: 70%;
+}
+.is-shut > .glance-glass {
+  opacity: 0.55;
+  filter: grayscale(1);
+}
+.glance-words {
+  display: grid;
+  min-width: 0;
+}
+.glance small {
+  color: var(--ink-2);
+  font: italic 400 var(--fs-small) / 1.15 var(--txt);
+}
+.glance b {
+  overflow: hidden;
+  font: 400 clamp(15px, 1.12vw, 27px) / 1.15 var(--got);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.glance:hover b {
+  color: var(--red);
+  text-decoration: underline;
+}
+/* The former master's hand. */
+.marg {
+  display: flex;
+  align-items: center;
+  gap: 4px 14px;
+  margin: 4px 0 0;
+  padding: 6px 4px 4px 14px;
+  color: var(--pen);
+  background: linear-gradient(90deg, rgba(var(--red-rgb), 0.09), #0000);
+  border-left: 3px double currentcolor;
+  transform: rotate(-0.35deg);
+  animation: pen-in 0.7s ease-out;
+}
+.marg p {
+  flex: 1;
+  font: 400 1.12em/1.2 var(--hand);
+}
+.marg .ink {
+  flex: none;
+  color: var(--pen);
+  font: 400 1em/1.2 var(--hand);
+}
+@keyframes pen-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+  }
+}
+.own-note {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-top: 0.9em;
+  color: var(--ink);
+}
+.own-note .gl {
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+  margin-top: 0.3em;
+  color: var(--ink-2);
+}
+.own-note textarea {
+  flex: 1;
+  min-width: 0;
+  min-height: 34px;
+  padding: 3px 2px;
+  overflow: hidden;
+  color: var(--ink);
+  font: 400 1em/1.35 var(--txt);
+  background: none;
+  border: 0;
+  border-bottom: 1px dotted var(--ink-2);
+  outline: none;
+  resize: none;
+}
+.own-note textarea::placeholder {
+  color: var(--ink-2);
+  opacity: 1;
+}
+.own-note textarea:focus {
+  border-bottom: 2px solid var(--red);
+}
+/* The reminder. */
+.how-goes {
+  display: grid;
+  gap: 0.62em;
+  counter-reset: go;
+}
+.how-goes li {
+  display: grid;
+  grid-template-columns: 1.7em minmax(0, 1fr);
+  line-height: 1.3;
+  counter-increment: go;
+}
+.how-goes li::before {
+  content: counter(go);
+  color: var(--red);
+  font: 400 1.5em/0.95 var(--got);
+}
+.how-goes b {
+  font: 400 1.05em/1.2 var(--got);
+}
+.marks div,
+.keys div {
+  display: grid;
+  grid-template-columns: 5.4em minmax(0, 1fr);
+  gap: 0 0.8em;
+  align-items: center;
+  padding: 0.28em 0;
+  line-height: 1.25;
+}
+.marks dt {
+  display: grid;
+  justify-items: center;
+}
+.marks dd b {
+  font: 400 1.05em/1.2 var(--got);
+}
+.marks dt > img {
+  width: 2.5em;
+  height: 2.5em;
+  object-fit: contain;
+}
+.marks .orn {
+  width: 58px;
+  height: 25px;
+  color: var(--red);
+}
+.mini-ribbon {
+  display: block;
+  width: 1.2em;
+  height: 2.3em;
+  overflow: hidden;
+}
+.mini-ribbon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 100%;
+}
+.mini-glance {
+  display: grid;
+  place-items: center;
+  width: 3.4em;
+  aspect-ratio: 16 / 9;
+  color: var(--pale);
+  background: #060404;
+  border: 3px solid var(--dark);
+  border-radius: 7px 7px 3px 3px;
+  box-shadow: 0 0 0 1px var(--gold);
+}
+.mini-glance .gl {
+  width: 1.4em;
+  height: 1.4em;
+}
+.keys {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11.5em), 1fr));
+  gap: 0 14px;
+}
+.keys div {
+  grid-template-columns: 4em minmax(0, 1fr);
+}
+.keys dt {
+  display: flex;
+  gap: 5px;
+  justify-content: flex-end;
+}
+.keys kbd {
+  padding: 0.16em 0.5em;
+  font: 400 0.86em/1.2 var(--txt);
+  background: #fff6;
+  border: 1px solid #6b5230;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marg {
+    animation: none;
+  }
+}
+
+/* The one great seal of the gathering. */
+.begin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 34px;
+  margin: 0.5em 0 0.3em;
+}
+.begin .seal.big {
+  gap: 16px;
+  font: 400 1.7em/1.1 var(--got);
+}
+.begin.is-two .seal.big {
+  font-size: 1.36em;
+}
+.begin.is-two .seal.big img {
+  width: clamp(60px, 4.8vw, 110px);
+  height: clamp(60px, 4.8vw, 110px);
+}
+.begin .seal.big img {
+  width: clamp(76px, 6.4vw, 150px);
+  height: clamp(76px, 6.4vw, 150px);
+}
+
+/* Beside a tail-piece the small table keeps its words whole. */
+.glance + .orn {
+  margin-inline: auto;
+}
+.lfoot > .glance:first-child {
+  flex: none;
+}
+
+.only1.begin {
+  display: none;
+}
+@media (max-width: 700px) {
+  .lfoot .only1.begin {
+    display: flex;
+    flex: 1 1 100%;
+    justify-content: center;
+    margin: 0;
+  }
+  .lfoot .begin .seal.big {
+    font-size: 24px;
+  }
+  .lfoot .begin .seal.big img {
+    width: 62px;
+    height: 62px;
+  }
+  .gather .ink.main {
+    font-size: 1.12em;
+  }
+  .gather .words > .ink {
+    margin-right: 8px;
+  }
+}
+@media (max-width: 1000px) {
+  .gather .who-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .gather-phones {
+    gap: 6px 4px;
+  }
+  .gather-phones button {
+    min-width: 3.4em;
+  }
+}
+/* The ways to read and to learn stay in view under the seal. */
+@media (max-height: 940px) {
+  .card[data-k='gather-r'] .mirror {
+    width: min(100%, 50vh);
+    margin-inline: auto;
+  }
+}
+/* A low window keeps the three deeds and the seal on the page. */
+@media (max-height: 800px) {
+  .gather {
+    gap: 0.35em;
+  }
+  .gather .who-list + .soft {
+    display: none;
+  }
+  .card[data-k='gather-r'] .mirror {
+    width: min(100%, 52vh);
+    margin-inline: auto;
+  }
+  /* The ways to a screen stay in view under the table. */
+  .card[data-k='mirror'] .mirror {
+    width: min(100%, 56vh);
+    margin-inline: auto;
+  }
+}
+
+/* Lower still, what is said gives way to what is pressed. */
+@media (max-height: 740px) {
+  .card[data-k='gather-r'] .begin + .soft {
+    display: none;
+  }
+}
+@media (max-height: 700px) {
+  .gather .words + .soft,
+  .gather p.soft:not(:only-child) {
+    display: none;
+  }
+  .card[data-k='gather-r'] .mirror {
+    width: min(100%, 41vh);
+  }
+  .card[data-k='mirror'] .mirror {
+    width: min(100%, 46vh);
+  }
+}
+/* The page an evening closes on: the leaf on the table is the picture of the page. */
+.closing .mirror {
+  width: min(100%, 96vh);
+  margin: 6px auto 10px;
+}
+/* The three postcards the lighthouse ends with. */
+.postcard {
+  margin-top: 0.4em;
+}
+.postcard .own-note {
+  margin-top: 0;
+}
+.postcard .own-note b {
+  margin-top: 0.3em;
+}
+.postcard select {
+  max-width: 13em;
+  min-height: 34px;
+  padding: 2px 4px;
+  color: var(--red);
+  font: 400 1em/1.2 var(--txt);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  border-radius: 0;
+}
+.postcard option {
+  color: #1c120a;
+  background: #efe4c8;
+}

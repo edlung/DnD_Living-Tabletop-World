@@ -106,7 +106,7 @@ export function giftWords(gift: Gift, coinShort: (coin: Coin) => string): string
   const parts = [
     gift.found ? `находку «${gift.found.name}»` : '',
     gift.coins ? `${String(gift.coins.n)} ${coinShort(gift.coins.coin)}` : '',
-    gift.handout ? `раздатку «${gift.handout.title}»` : '',
+    gift.handout ? `«${gift.handout.title}»` : '',
     gift.note ? 'записку' : '',
   ].filter(Boolean);
   return parts.join(', ');

@@ -1,7 +1,6 @@
-import { dieFace, type BookArt } from '../art.ts';
 import type { Campaign } from '../data.ts';
 import type { DiceStage } from '../dice-stage.ts';
-import { h, icon, must, raw } from '../html.ts';
+import { h, must } from '../html.ts';
 import { rollOnTable } from '../link.ts';
 import {
   formulaOf,
@@ -22,32 +21,6 @@ import { signed } from '../words.ts';
  * whole table (on the TV, over its dimmed picture).
  */
 const SIDES: readonly Sides[] = [4, 6, 8, 10, 12, 20, 100];
-
-/** The dice tray; `aside` (the sound and the TV's miniature) closes its row on the right. */
-export function trayMarkup(art: BookArt, aside = ''): string {
-  return h`<footer class="tray" aria-label="Кубики мастера">
-    <button type="button" class="tray-fold" data-fold aria-expanded="false" aria-label="Кубики: показать набор">${icon('dice')}<span class="tray-fold-word">к20</span></button>
-    <div class="tray-dice" role="group" aria-label="Кубики">${SIDES.map(
-      (s) =>
-        h`<button type="button" class="die-button" data-die="${s}" aria-label="Добавить к${s}">${dieFace(art, s)}<b class="die-count" hidden></b></button>`,
-    )}</div>
-    <div class="tray-mod" role="group" aria-label="Модификатор">
-      <button type="button" data-mod="-1" aria-label="Меньше">${icon('minus')}</button><output class="tray-mod-value">+0</output><button type="button" data-mod="1" aria-label="Больше">${icon('plus')}</button>
-    </div>
-    <div class="tray-mode" role="group" aria-label="Преимущество или помеха">
-      <button type="button" data-mode="advantage" aria-pressed="false">Преим.</button><button type="button" data-mode="disadvantage" aria-pressed="false">Помеха</button>
-    </div>
-    <output class="tray-formula" aria-live="polite">к20</output>
-    <button type="button" class="tray-clear" data-clear aria-label="Сбросить кубики">${icon('close')}</button>
-    <div class="tray-go">
-      <button type="button" class="tray-self" data-where="self">${icon('lock')}<span>Себе</span></button>
-      <button type="button" class="tray-table" data-where="table">${icon('tv')}<span>На стол</span></button>
-    </div>
-    <button type="button" class="tray-log-toggle" data-log aria-expanded="false" aria-label="Последние броски">${icon('list')}</button>
-    <div class="tray-log" hidden><h4>Последние броски</h4><div data-requests></div><ol></ol></div>
-    <div class="tray-side">${raw(aside)}</div>
-  </footer>`.text;
-}
 
 export class Tray {
   readonly #root: HTMLElement;

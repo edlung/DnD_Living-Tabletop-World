@@ -1,0 +1,405 @@
+/* The hero's sheet on the player's phone. */
+.player {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  margin: 0 auto;
+  font-size: 19px;
+  background: var(--a-leather) center / cover;
+}
+.player-scroll {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.p-head {
+  display: grid;
+  /* One row as tall as the head: a long trade must not push the portrait over the bookmarks. */
+  grid-template: minmax(0, 1fr) / auto minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  height: clamp(176px, 27vh, 300px);
+  padding: 10px 14px 8px 10px;
+}
+.p-head .arched {
+  height: 100%;
+  min-height: 0;
+}
+.p-name {
+  font-size: 17px;
+  line-height: 1.2;
+}
+.p-name h1 {
+  font-size: clamp(25px, 7.4vw, 34px);
+  color: var(--gold);
+}
+/* A long name keeps the head's measure: the press under it stays clear of the bookmarks. */
+.p-name h1.is-long {
+  font-size: clamp(21px, 5.9vw, 28px);
+  line-height: 1.02;
+}
+/* The longest a table can give (forty letters) keeps to three lines. */
+.p-name h1.is-longer {
+  display: -webkit-box;
+  overflow: hidden;
+  font-size: 18px;
+  line-height: 1.05;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.p-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 6px;
+}
+.p-facts span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.p-facts strong {
+  font: 400 23px/1 var(--got);
+}
+.p-name .ink {
+  color: var(--flame);
+}
+.vial {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 0.24;
+  min-width: 52px;
+}
+.vial > img,
+.vial i {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.vial > img,
+.vial i img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+/* The glass body takes the middle of the picture; the blood stands as high as life does. */
+.vial i {
+  clip-path: inset(calc(14% + 72% * (1 - var(--k, 1))) 0 0 0);
+  transition: clip-path 0.8s;
+}
+.vial b {
+  position: absolute;
+  left: 50%;
+  bottom: 22%;
+  font: 400 30px/1 var(--got);
+  color: var(--pale);
+  text-shadow:
+    0 0 4px #000,
+    0 0 8px #000;
+  transform: translate(-50%, 0);
+}
+.hp-note {
+  position: absolute;
+  left: 50%;
+  bottom: 12%;
+  display: grid;
+  justify-items: center;
+  font-size: 14px;
+  line-height: 1.1;
+  color: var(--pale);
+  text-shadow:
+    0 0 3px #000,
+    0 0 6px #000;
+  white-space: nowrap;
+  transform: translate(-50%, 0);
+}
+.hp-note small {
+  font-size: inherit;
+}
+.player a:not(.choose a) {
+  color: var(--red);
+}
+.turn-line,
+.last-roll {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 16px;
+  color: var(--ink);
+  background: var(--a-page) center / cover;
+}
+.turn-line b {
+  font: 400 1.2em/1.1 var(--got);
+}
+.turn-line[data-turn='yours'] {
+  color: var(--pale);
+  background:
+    linear-gradient(rgba(var(--ground-rgb), 0.94), rgba(var(--ground-rgb), 0.94)),
+    var(--a-velvet) center / 400px;
+}
+.turn-round {
+  font-style: italic;
+}
+.last-roll {
+  justify-content: flex-start;
+  border-top: 1px dotted #6b5230;
+}
+.last-roll b {
+  font: 400 1.5em/1 var(--got);
+  color: var(--red);
+}
+.last-roll small {
+  color: var(--ink-2);
+}
+.tv-heard:empty,
+.keep-line:empty {
+  display: none;
+}
+.tv-heard {
+  padding: 4px 16px;
+  color: var(--bone-2);
+  font-style: italic;
+}
+/* The master's word: a slip of paper with one thing to do. */
+.hand-notice,
+.hurt-notice {
+  display: grid;
+  gap: 8px;
+  margin: 4px 10px 10px;
+  padding: 14px 16px 12px;
+  color: var(--ink);
+  background: var(--a-page) center / cover;
+  box-shadow: 0 6px 18px #000a;
+  transform: rotate(-0.5deg);
+}
+.hand-notice p,
+.hurt-notice p {
+  font: 400 1.24em/1.15 var(--got);
+}
+.hand-notice-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 22px;
+}
+.hand-notice button,
+.hurt-notice button {
+  min-height: 44px;
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hand-notice .is-main,
+.hurt-notice .is-main {
+  min-height: 72px;
+  padding: 0 10px 0 82px;
+  color: var(--ink);
+  font: 400 1.4em/1 var(--got);
+  text-decoration: none;
+  background: var(--a-d20, url('/grimoire/art/die-20.webp')) 0 50% / 72px no-repeat;
+}
+/* A die is for a throw only: a letter is opened by its seal, a rest by the fire. */
+.hand-notice .is-main:not([data-notice='roll']) {
+  --seal: url('/grimoire/art/seal-candle.webp');
+  position: relative;
+  background: none;
+}
+.hand-notice .is-main[data-notice='read'] {
+  --seal: url('/grimoire/art/seal-letter.webp');
+}
+.hand-notice .is-main[data-notice='rest'] {
+  --seal: url('/grimoire/art/seal-camp.webp');
+}
+.hand-notice .is-main:not([data-notice='roll'])::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: calc(50% - 34px);
+  width: 68px;
+  height: 68px;
+  background: var(--seal) center / contain no-repeat;
+  filter: var(--dye, none);
+}
+.hurt-notice .is-main {
+  background: none;
+}
+.p-tabs {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 3px;
+  padding: 0 10px;
+}
+.p-tabs button {
+  min-height: 44px;
+  padding: 0 4px;
+  font: 400 19px/1 var(--got);
+  text-align: center;
+  color: var(--pale);
+  background:
+    linear-gradient(#0000 50%, #0008),
+    var(--a-velvet) center / 340px var(--cloth);
+  clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%);
+}
+.p-tabs .on {
+  color: var(--red);
+  background: var(--a-page) center / 300px;
+}
+.sheet {
+  flex: 1;
+  min-height: 0;
+  /* What is brought into view stops under the row of jumps, not behind it. */
+  scroll-padding-top: 46px;
+  padding: 14px 14px 26px;
+  color: var(--ink);
+  background:
+    linear-gradient(#1c0d054d, #1c0d0500 12px),
+    linear-gradient(90deg, #2a180a33, #0000 5%, #0000 95%, #2a180a3d),
+    radial-gradient(130% 56% at 28% 0%, rgba(var(--lamp-rgb), 0.3), rgba(var(--lamp-rgb), 0) 74%),
+    linear-gradient(#fff4d650, #fff4d650),
+    var(--a-page) center / cover;
+  line-height: 1.3;
+}
+.p-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.player h2 {
+  font-size: 25px;
+}
+.player h2 small {
+  color: var(--ink-2);
+  font: italic 400 16px/1.2 var(--txt);
+}
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+/* A deed is a line of the sheet: what it is, and what to throw. */
+.weapons,
+.spells,
+.feature-list,
+.items {
+  display: grid;
+}
+.weapon,
+.spell,
+.feature,
+.item {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 2px 12px;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px dotted #6b523099;
+}
+.spell.is-plain,
+.feature {
+  grid-template-columns: minmax(0, 1fr);
+}
+/* A thing stands beside its picture where it has one, and takes the line where it has none. */
+.item {
+  display: flex;
+  gap: 12px;
+}
+.item img {
+  flex: none;
+}
+.item > div {
+  flex: 1;
+  min-width: 0;
+}
+.weapon img,
+.spell img,
+.item img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+.weapon h3,
+.spell h3,
+.feature h3,
+.item h3,
+.from-dm h3,
+.found-head {
+  font-size: 1.14em;
+}
+.weapon p,
+.spell-cast,
+.feature-from {
+  color: var(--ink-2);
+  font: italic 400 0.86em/1.2 var(--txt);
+}
+.feature p,
+.spell p,
+.item p {
+  font-size: 0.94em;
+}
+.weapon .roll-pill,
+.spell-rolls,
+.feature .roll-pill,
+.feature-uses {
+  grid-column: 1 / -1;
+}
+/* The weapon over its two throws, whatever the length of its name. */
+.weapon {
+  grid-template-columns: 52px auto minmax(0, 1fr);
+}
+.weapon img {
+  grid-row: 1 / 3;
+}
+.weapon > div {
+  grid-column: 2 / -1;
+}
+.weapon .roll-pill {
+  grid-column: 2;
+}
+.weapon .is-damage {
+  grid-column: 3;
+  margin-left: 14px;
+}
+.roll-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--red);
+  font: 400 1.04em/1.1 var(--got);
+  background: linear-gradient(var(--red), var(--red)) 0 calc(100% - 8px) / 100% 1px no-repeat;
+}
+.roll-pill:disabled {
+  opacity: 0.45;
+}
+.spell-rolls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+}
+.spell-save {
+  color: var(--ink-2);
+  font-style: italic;
+}
+.slot-row,
+.feature-uses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 2px;
+}
+.slot-row > span {
+  margin-right: 10px;
+  font: 400 1.2em/1 var(--got);
+}
+.feature-uses small {
+  margin-left: 8px;
+  color: var(--ink-2);
+}

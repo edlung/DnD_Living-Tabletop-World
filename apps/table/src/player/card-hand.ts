@@ -1,3 +1,4 @@
+import { bring } from './card-steady.ts';
 import { h, icon, store } from '../html.ts';
 import { sendDiary, type DiaryAsk } from '../remote/diary-share.ts';
 import { readAsk, askLabel, giftWords, type Ask, type Gift, type Rest } from '../remote/hand.ts';
@@ -74,7 +75,7 @@ export function bindHand(host: HandHost): {
   /** The DM pressed «Понятно» on this card's call for a pause (playtest finding 4). */
   readonly seen: () => void;
   /** The DM ended the evening (playtest finding 14). */
-  readonly over: () => void;
+  readonly over: (final?: boolean) => void;
   readonly started: () => void;
   readonly stop: () => void;
 } {
@@ -148,7 +149,7 @@ export function bindHand(host: HandHost): {
     if (!pressed) return;
     const act = pressed.dataset['notice'];
     notice.hidden = true;
-    if (act === 'read') slot?.scrollIntoView({ block: 'start' });
+    if (act === 'read' && slot) bring(slot);
     if (
       asked &&
       (act === 'roll' || act === 'later') &&
@@ -290,11 +291,18 @@ export function bindHand(host: HandHost): {
         showNext();
       }
     },
-    over: () => {
+    over: (final = false) => {
       // A roll the DM asked for stays on screen; anything else gives way to the evening's end.
       if (!notice.hidden && notice.querySelector('[data-notice="roll"]')) return;
+      // A sheet left open (a rest that was over long ago) must not hide the goodbye; one with a
+      // half-written word in it stays.
+      const sheet = root.querySelector<HTMLElement>('.sheet-slot');
+      if (sheet && !sheet.querySelector('input, textarea'))
+        sheet.querySelector<HTMLElement>('[data-p="sheet-close"]')?.click();
       say(
-        'Вечер окончен — спасибо за игру! Герой, его вещи и записи сохранены на этом телефоне: в следующий раз откройте ту же карточку.',
+        final
+          ? 'История рассказана — спасибо за игру! Герой, его вещи, записи и летопись останутся на этом телефоне на память.'
+          : 'Вечер окончен — спасибо за игру! Герой, его вещи и записи сохранены на этом телефоне: в следующий раз откройте тот же лист.',
         [['ok', 'Понятно']],
       );
       ending = true;

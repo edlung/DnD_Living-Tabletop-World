@@ -1,93 +1,79 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+import { fight, openBook, still, tab } from './the-book.ts';
 
 /**
- * Offline Stage 1300: the book carries every party size its campaign is written for. The DM picks
- * how many play on the front page; the heroes and the fights follow, and the choice stays.
+ * Who sits at the table (offline Stage 1300): the book carries every party size its campaign is
+ * written for and every hero it has. The master picks how many and who on «Сбор»; the heroes, the
+ * fights and the TV follow, and the choice stays.
  */
-test('the DM picks the party size and the book follows', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
-  const sizes = page.getByRole('group', { name: 'Сколько игроков за столом' });
-  await expect(sizes.getByRole('button')).toHaveText(['3', '4']);
-  await expect(sizes.getByRole('button', { name: '4' })).toHaveAttribute('aria-pressed', 'true');
-  // Every hero's page: the heroes' spreads, turned until the part ends.
-  const heroNames = async () => {
-    await page.locator('.bookmark[data-part="heroes"]').click();
-    const names: string[] = [];
-    for (let i = 0; i < 6; i += 1) {
-      names.push(...(await page.locator('.hero-page h3').allTextContents()));
-      const head = await page.locator('.dm-running:not(.is-narrow)').textContent();
-      if (!head?.includes('Герои')) break;
-      await page.keyboard.press('ArrowRight');
-    }
-    return [...new Set(names)];
-  };
-  expect(await heroNames()).toContain('Мика Переплёт');
+const size = (page: Page, n: number) =>
+  page.locator(`.seat-count [data-act="party"][data-size="${String(n)}"]`);
+const hero = (page: Page, name: string) => page.locator(`.who-list button[aria-label^="${name},"]`);
+const chosen = (page: Page) => page.locator('.who-list button[aria-pressed="true"]');
+const names = async (page: Page): Promise<string[]> => {
+  await tab(page, 'heroes');
+  return page.locator('.leaf.l .facesl button > span:not(.face) > b').allInnerTexts();
+};
 
-  const front = () => page.getByRole('button', { name: 'Начало', exact: true }).click();
-  await front();
-  await sizes.getByRole('button', { name: '3' }).click();
-  await expect(sizes.getByRole('button', { name: '3' })).toHaveAttribute('aria-pressed', 'true');
+test('the master picks the party size and the book follows', async ({ page }) => {
+  const errors = await openBook(page);
+  await expect(page.locator('.seat-count button')).toHaveText(['3', '4']);
+  await expect(size(page, 4)).toHaveAttribute('aria-pressed', 'true');
+  expect(await names(page)).toContain('Мика Переплёт');
+
+  await tab(page, 'gather');
+  await size(page, 3).click();
+  await expect(size(page, 3)).toHaveAttribute('aria-pressed', 'true');
   // Three: two men and a woman (offline Stage 1630) — the gnome stays, the healer steps aside.
-  const three = await heroNames();
-  expect(three).toEqual(['Финн Меднолист', 'Тэс Быстрый Стежок', 'Мика Переплёт']);
+  expect(await names(page)).toEqual(['Финн Меднолист', 'Тэс Быстрый Стежок', 'Мика Переплёт']);
 
   await page.reload();
-  await front();
-  await expect(
-    page
-      .getByRole('group', { name: 'Сколько игроков за столом' })
-      .getByRole('button', { name: '3' }),
-  ).toHaveAttribute('aria-pressed', 'true');
+  await tab(page, 'gather');
+  await expect(size(page, 3)).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.gather-phones li')).toHaveCount(3);
+  expect(errors).toEqual([]);
 });
 
-test('the DM picks who plays from every hero the book has', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
-  const who = page.getByRole('group', { name: 'Кто играет' });
-  const hero = (name: string) => who.getByRole('button', { name: new RegExp(`^${name}`) });
-  await expect(who.getByRole('button')).toHaveCount(4);
+test('the master picks who plays from every hero the book has', async ({ page }) => {
+  const errors = await openBook(page);
+  await expect(page.locator('.who-list button')).toHaveCount(4);
   // Four play: everyone is in, and nobody else can come.
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(4);
+  await expect(chosen(page)).toHaveCount(4);
 
   // One steps aside: three play, and the number follows.
-  await hero('Финн Меднолист').click();
-  await expect(hero('Финн Меднолист')).toHaveAttribute('aria-pressed', 'false');
-  await expect(
-    page
-      .getByRole('group', { name: 'Сколько игроков за столом' })
-      .getByRole('button', { name: '3' }),
-  ).toHaveAttribute('aria-pressed', 'true');
+  await hero(page, 'Финн Меднолист').click();
+  await expect(hero(page, 'Финн Меднолист')).toHaveAttribute('aria-pressed', 'false');
+  await expect(size(page, 3)).toHaveAttribute('aria-pressed', 'true');
   // Three is the book's least: nobody of the three can leave before another comes.
-  await expect(hero('Ася Вереск')).toBeDisabled();
-  await expect(hero('Финн Меднолист')).toBeEnabled();
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  await expect(page.locator('.hero-page h3').first()).toHaveText('Тэс Быстрый Стежок');
+  await expect(hero(page, 'Ася Вереск')).toBeDisabled();
+  await expect(hero(page, 'Финн Меднолист')).toBeEnabled();
+  expect((await names(page))[0]).toBe('Тэс Быстрый Стежок');
 
   // The pick stays after the page is opened again; another number brings the book's own heroes.
   await page.reload();
-  await page.getByRole('button', { name: 'Начало', exact: true }).click();
-  await expect(hero('Финн Меднолист')).toHaveAttribute('aria-pressed', 'false');
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(3);
-  const sizes = page.getByRole('group', { name: 'Сколько игроков за столом' });
-  await sizes.getByRole('button', { name: '4' }).click();
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(4);
-  await sizes.getByRole('button', { name: '3' }).click();
-  await expect(hero('Ася Вереск')).toHaveAttribute('aria-pressed', 'false');
-  await expect(hero('Мика Переплёт')).toHaveAttribute('aria-pressed', 'true');
+  await tab(page, 'gather');
+  await expect(hero(page, 'Финн Меднолист')).toHaveAttribute('aria-pressed', 'false');
+  await expect(chosen(page)).toHaveCount(3);
+  await size(page, 4).click();
+  await expect(chosen(page)).toHaveCount(4);
+  await size(page, 3).click();
+  await expect(hero(page, 'Ася Вереск')).toHaveAttribute('aria-pressed', 'false');
+  await expect(hero(page, 'Мика Переплёт')).toHaveAttribute('aria-pressed', 'true');
+  expect(errors).toEqual([]);
 });
 
 test('a fight seats the heroes who play, not the ones the book wrote it with', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
-  await page
-    .getByRole('group', { name: 'Сколько игроков за столом' })
-    .getByRole('button', { name: '3' })
-    .click();
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).click();
-  await expect(page.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  const party = page.locator('.faces li.side-party .face');
+  const errors = await openBook(page);
+  await size(page, 3).click();
+  await still(page);
+  await fight(page);
+  const party = page.locator('.bk .tents li.side-party button');
   await expect(party).toHaveCount(3);
   // Three: Финн, Тэс and Мика (two men and a woman) — each a hero with a face, none a bare key.
   for (const name of ['Финн Меднолист', 'Тэс Быстрый Стежок', 'Мика Переплёт'])
-    await expect(page.locator(`.faces .face[aria-label^="${name},"]`)).toHaveCount(1);
-  await expect(page.locator('.faces .face[aria-label^="asya"]')).toHaveCount(0);
+    await expect(page.locator(`.bk .tents button[aria-label^="${name},"] img`)).toHaveCount(1);
+  await expect(page.locator('.bk .tents button[aria-label^="asya"]')).toHaveCount(0);
+  await expect(page.locator('.bk .tents button[aria-label^="Ася"]')).toHaveCount(0);
+  expect(errors).toEqual([]);
 });

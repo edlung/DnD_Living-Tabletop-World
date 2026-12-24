@@ -68,6 +68,7 @@ it('shows each hero exactly once and never turns a skip into a failure or an ans
   expect(responseWords(two, (x) => x)).toBe(
     'Ответили — tess · Пропустили — mika · Ждём ответа — finn',
   );
+  expect(responseWords({ ...two, totals: { tess: 17 } }, (x) => x)).toContain('Ответили — tess 17');
   expect(applyMark(two, 'tess', 'skipped')).toBe(two);
   expect(applyMark(two, 'mika', 'answered')).toBe(two);
   expect(applyMark(two, 'finn', 'autoFailed')).toBe(two);

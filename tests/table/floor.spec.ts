@@ -1,7 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
 
+import { heroCode, openBook } from './the-book.ts';
+
 /**
- * Offline Stage 1620 (ADR 0100): the floor under the card and the TV. No old browser runs here, so
+ * The floor under a hero's sheet and the table on a TV (ADR 0100). No old browser runs here, so
  * a new one is made to forget what an old one never had: the `@supports` blocks the build wrote
  * for `color-mix()`, container units and `dvh` are taken out of the page, and
  * `DecompressionStream` and `AbortSignal.timeout` are taken away. What is left is what an iPhone
@@ -15,8 +17,8 @@ interface Seen {
   readonly font: number;
 }
 
-/** Takes the modern `@supports` blocks out; answers how many went. */
-const forgetNewCss = (page: Page): Promise<number> =>
+/** Takes the modern `@supports` blocks out; answers how many went, and what is still modern. */
+const forgetNewCss = (page: Page): Promise<{ gone: number; left: string[] }> =>
   page.evaluate(() => {
     let gone = 0;
     const walk = (holder: CSSStyleSheet | CSSGroupingRule) => {
@@ -28,8 +30,14 @@ const forgetNewCss = (page: Page): Promise<number> =>
         } else if (rule instanceof CSSGroupingRule) walk(rule);
       }
     };
-    for (const sheet of document.styleSheets) walk(sheet);
-    return gone;
+    const left: string[] = [];
+    for (const sheet of document.styleSheets) {
+      walk(sheet);
+      for (const rule of sheet.cssRules)
+        if (/color-mix\(|\d(?:cq[wh]|dvh)\b/.test(rule.cssText))
+          left.push(rule.cssText.slice(0, 160));
+    }
+    return { gone, left };
   });
 
 /** Every drawn element's colours and type size, as numbers. */
@@ -110,53 +118,59 @@ async function asOld(page: Page, hash: string, ready: string) {
   // Pictures and the page's own fade-in settle before the first look.
   await settled(page);
   const before = await look(page);
-  expect(await forgetNewCss(page)).toBeGreaterThan(100);
+  const { gone, left } = await forgetNewCss(page);
+  // The build wrote a plain twin for everything new, or an old browser would drop the rule.
+  expect(gone).toBeGreaterThan(40);
+  expect(left).toEqual([]);
   await settled(page);
   const after = await look(page);
   expect(after).toHaveLength(before.length);
   return lost(before, after);
 }
 
-test('a hero’s card keeps its look without the new CSS', async ({ page }) => {
-  const { gone, far, type } = await asOld(page, '#player-lighthouse-finn', '.player .vitals');
+test('a hero’s sheet keeps its look without the new CSS', async ({ page }) => {
+  const { gone, far, type } = await asOld(page, '#player-lighthouse-finn', '.player .vial');
   expect(gone).toEqual([]);
+  expect(far).toEqual([]);
   expect(type).toEqual([]);
-  // A mix of two colours becomes the heavier one: a few edges differ, nothing more.
-  expect(far.length).toBeLessThanOrEqual(6);
 });
+
+/** The table on the TV with this lying on it from the first moment. */
+const laid = (page: Page, view: unknown) =>
+  page.addInitScript((view) => {
+    const state = { campaign: 'lighthouse', seq: 1, call: null, view };
+    localStorage.setItem('ltw-offline:tv', JSON.stringify(state));
+  }, view);
 
 test('the TV keeps its look and its sizes without the new CSS', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 720 });
-  await page.addInitScript(() => {
-    const state = {
-      campaign: 'lighthouse',
-      seq: 1,
-      call: null,
-      view: { kind: 'title', chapter: 1 },
-    };
-    localStorage.setItem('ltw-offline:tv', JSON.stringify(state));
-  });
-  const { gone, far, type } = await asOld(page, '#tv-lighthouse', '.tv-title-block h1');
+  await laid(page, { kind: 'title', chapter: 1 });
+  const { gone, far, type } = await asOld(page, '#tv-lighthouse', '.tv-words h1');
   expect(gone).toEqual([]);
   expect(far).toEqual([]);
   // The TV's screen is its own container: the viewport's units are the same sizes.
   expect(type).toEqual([]);
-  const title = await page
-    .locator('.tv-title-block h1')
-    .evaluate((h) => getComputedStyle(h).fontSize);
+  const title = await page.locator('.tv-words h1').evaluate((h) => getComputedStyle(h).fontSize);
   expect(parseFloat(title)).toBeGreaterThan(50);
+});
+
+test('the heroes’ cards on the TV keep their look without the new CSS', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await laid(page, { kind: 'seats', heroes: ['finn', 'tess', 'asya', 'mika'], ready: ['finn'] });
+  const { gone, far, type } = await asOld(page, '#tv-lighthouse', '.t-seats li');
+  expect(gone).toEqual([]);
+  expect(far).toEqual([]);
+  expect(type).toEqual([]);
 });
 
 test('a phone without the new calls opens a hero’s code and reaches the book', async ({
   page,
   browser,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const hero = page.locator('.hero-page').first();
-  const link = (await hero.locator('svg.qr').getAttribute('data-link')) ?? '';
-  expect(link).toContain('#hero-');
-  const name = (await hero.locator('h3').textContent()) ?? '';
+  await openBook(page);
+  const code = await heroCode(page);
+  expect(code).toContain('#hero-');
+  const name = await page.locator('.leaf.r .hero-page h2').innerText();
 
   const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
   await context.addInitScript(() => {
@@ -165,13 +179,13 @@ test('a phone without the new calls opens a hero’s code and reaches the book',
     Reflect.deleteProperty(AbortSignal, 'timeout');
   });
   const phone = await context.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
+  await phone.goto(`/${code}`);
   expect(await phone.evaluate(() => typeof DecompressionStream)).toBe('undefined');
-  await expect(phone.locator('.hero-name-plate h1')).toHaveText(name);
+  await expect(phone.locator('.p-head h1')).toHaveText(name);
   await forgetNewCss(phone);
-  await expect(phone.locator('.player .vitals')).toBeVisible();
+  await expect(phone.locator('.player .vial')).toBeVisible();
   // Its status goes over the relay with a timer in place of `AbortSignal.timeout`.
-  await expect(hero.locator('.hero-seat')).toHaveText('Телефон игрока на связи', {
+  await expect(page.locator('.leaf.r .hero-seat')).toHaveText('Телефон игрока на связи', {
     timeout: 10_000,
   });
   await context.close();

@@ -4,7 +4,6 @@ import type { Campaign, Encounter } from '../data.ts';
 import type { FightState, Fighter } from '../link.ts';
 import {
   addCondition,
-  changeHp,
   damage,
   delay,
   freshFight,
@@ -85,10 +84,12 @@ describe('a fight at the table', () => {
   });
 
   it('shows a saved fight with the pictures the book has now, keeping the rest', () => {
-    const saved = changeHp(freshFight(campaign, encounter), 'keeper', -4);
+    const saved = freshFight(campaign, encounter);
     const stale = {
       ...saved,
-      fighters: saved.fighters.map((f) => (f.id === 'keeper' ? { ...f, img: 'img/old.webp' } : f)),
+      fighters: saved.fighters.map((f) =>
+        f.id === 'keeper' ? { ...f, img: 'img/old.webp', hp: 6 } : f,
+      ),
     };
     const fresh = freshFight(campaign, encounter).fighters.find((f) => f.id === 'keeper');
     const now = withCurrentArt(campaign, encounter, stale).fighters.find((f) => f.id === 'keeper');
@@ -108,7 +109,7 @@ describe('a fight at the table', () => {
 
   it('passes over a fallen foe and counts rounds', () => {
     let state = freshFight(campaign, encounter);
-    state = changeHp(state, 'keeper', -99);
+    state = damage(state, 'keeper', 99).state;
     expect(state.fighters[2]?.hp).toBe(0);
     state = nextTurn(state);
     expect([state.turn, state.round]).toEqual([1, 1]);
@@ -116,13 +117,11 @@ describe('a fight at the table', () => {
     expect([state.turn, state.round]).toEqual([0, 2]);
   });
 
-  it('keeps a foe between 0 and full, and leaves heroes alone', () => {
+  it('keeps a foe between 0 and full', () => {
     let state = freshFight(campaign, encounter);
-    state = changeHp(state, 'keeper', -4);
-    state = changeHp(state, 'keeper', 10);
+    state = damage(state, 'keeper', 4).state;
+    state = heal(state, 'keeper', 10);
     expect(state.fighters[2]?.hp).toBe(10);
-    state = changeHp(state, 'asya', -5);
-    expect(state.fighters[0]?.hp).toBeNull();
   });
 
   it('keeps a moved figure on the grid', () => {
@@ -136,7 +135,7 @@ describe('a fight at the table', () => {
     expect(hit.state.fighters[2]).toMatchObject({ hp: 8, temp: 0 });
     state = damage(hit.state, 'keeper', 20, 'finn').state;
     expect(state.fighters[2]?.hp).toBe(0);
-    expect(state.event).toBe('Смотритель повержен');
+    expect(state.event).toBe('Смотритель падает');
     expect(heal(state, 'keeper', 4).fighters[2]?.hp).toBe(4);
     const result = summary(state);
     expect(result.fallen).toEqual(['Смотритель']);
@@ -147,7 +146,7 @@ describe('a fight at the table', () => {
   it('tells a hit on a hero to the table and leaves the hit points to the phone', () => {
     const state = damage(freshFight(campaign, encounter), 'finn', 6, 'keeper').state;
     expect(state.fighters[1]?.hp).toBeNull();
-    expect(state.event).toBe('Финн получает 6 урона от: Смотритель');
+    expect(state.event).toBe('Смотритель → Финн: 6 урона');
   });
 
   it('asks for a concentration check after damage, ends it when incapacitated', () => {
@@ -225,7 +224,7 @@ describe('a fight at the table', () => {
     state = damage(state, 'finn', 9, 'keeper').state;
     expect(at(state, 'finn')).toMatchObject({ hp: 15, temp: 0 });
     // The table hears the hit without the numbers; the summary still counts it.
-    expect(state.event).toBe('Финн получает 9 урона от: Смотритель');
+    expect(state.event).toBe('Смотритель → Финн: 9 урона');
     expect(summary(state).lines.find((l) => l.name === 'Финн')?.taken).toBe(9);
     const fallen = damage(state, 'finn', 40);
     expect(fallen.fell).toBe(true);
@@ -297,4 +296,19 @@ describe('a fight at the table', () => {
     ]);
     expect([state.round, state.turn, state.log]).toEqual([2, 1, []]);
   });
+});
+
+it('takes another maximum from the phone as another sheet, not as a wound', () => {
+  const finn: Fighter = {
+    ...{ id: 'finn', name: 'Финн', side: 'party', img: null, x: 1, y: 1, init: 1, ac: 13 },
+    ...{ hp: 24, maxHp: 24, kind: 'hero', source: 'finn', heard: 1 },
+  };
+  const state: FightState = { encounter: 'dock', round: 1, turn: 0, fighters: [finn] };
+  const told = { hero: 'finn', saves: { ok: 0, fail: 0 }, at: 2 };
+  // A bard of 24 hit points became a sorcerer of 23.
+  const changed = heroStatus(state, { ...told, hp: 23, max: 23 });
+  expect(changed.fighters[0]).toMatchObject({ hp: 23, maxHp: 23 });
+  expect(changed.log ?? []).toEqual([]);
+  // And a wound under the new maximum is a wound still.
+  expect(heroStatus(state, { ...told, hp: 20, max: 23 }).log?.[0]).toMatchObject({ lost: 3 });
 });

@@ -1,0 +1,187 @@
+/* Red ink, seals, words ringed with the pen. */
+.ink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  color: var(--red);
+  font-size: 1em;
+  text-align: left;
+  text-decoration: none;
+}
+/* The pen goes under the words, on every line they take. */
+.ink > span {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.26em;
+}
+.ink:hover > span {
+  text-decoration-thickness: 2px;
+}
+.ink.main {
+  font: 400 1.24em/1.15 var(--got);
+}
+.ink .gl {
+  width: 1.15em;
+  height: 1.15em;
+}
+.seal {
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  min-width: 60px;
+  color: var(--ink);
+  font: 400 var(--fs-small, 16px)/1.1 var(--got);
+  text-align: center;
+}
+.seal img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  transition:
+    transform 0.15s,
+    filter 0.15s;
+}
+.seal:hover:not(:disabled) img {
+  transform: scale(1.08);
+}
+.seal:active:not(:disabled) img {
+  transform: scale(0.95);
+}
+.seal.on span {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.seal:disabled {
+  color: #6a5a45;
+}
+.seal:disabled img {
+  filter: grayscale(0.9) opacity(0.55);
+}
+.seal.big {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  font-size: 21px;
+  text-align: left;
+}
+.seal.big img {
+  width: 64px;
+  height: 64px;
+}
+.do1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 4px;
+}
+/* Two lines of red ink in one row are two deeds. */
+.words > .ink {
+  margin-right: 18px;
+}
+.word {
+  position: relative;
+  min-height: 32px;
+  padding: 3px 9px 4px;
+  line-height: 1.2;
+  border: 2px solid transparent;
+  border-radius: 50% 46% 52% 44% / 60% 52% 58% 50%;
+}
+.word:hover {
+  color: var(--red);
+}
+/* The ring is drawn by hand: never quite round. */
+.word.on {
+  color: var(--red);
+  border-color: var(--red);
+  border-width: 2px 2.5px 1.5px 2px;
+  transform: rotate(-0.6deg);
+}
+.blood {
+  display: block;
+  height: 5px;
+  margin-top: 4px;
+  background: linear-gradient(90deg, var(--blood) calc(var(--k) * 100%), #2a18102e 0);
+}
+/* Deeds and belongings are small drawings with a line of words. */
+.moves {
+  display: grid;
+  gap: 2px;
+}
+.soft {
+  color: var(--ink-2);
+  font-style: italic;
+}
+.good {
+  color: var(--moss);
+}
+.bad {
+  color: var(--red);
+}
+.pen {
+  display: grid;
+  gap: 2px;
+}
+.pen .ink {
+  justify-self: start;
+}
+:is(.pen input, .pen textarea) {
+  width: 100%;
+  min-height: 40px;
+  padding: 4px 2px;
+  color: var(--ink);
+  font: italic 400 1.15em/1.2 var(--txt);
+  background: none;
+  border: 0;
+  border-bottom: 2px solid var(--ink-2);
+  border-radius: 0;
+}
+.code {
+  display: block;
+}
+details > summary {
+  min-height: 32px;
+  color: var(--red);
+  cursor: pointer;
+}
+.orn.o-thorn {
+  width: 100%;
+  height: 40px;
+}
+.orn.o-tail {
+  width: 100%;
+  height: 56px;
+}
+.orn.o-line {
+  width: 100%;
+  height: 16px;
+}
+.orn.o-head {
+  width: 130px;
+  height: 56px;
+}
+/* The smallest phone: a long word of ink goes on under itself, and nothing runs past the page. */
+@media (max-width: 380px) {
+  .words .ink {
+    max-width: 100%;
+    white-space: normal;
+  }
+  .seal.big {
+    max-width: 100%;
+  }
+  .seal.big > span {
+    min-width: 0;
+    white-space: normal;
+  }
+}
+.in-line {
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

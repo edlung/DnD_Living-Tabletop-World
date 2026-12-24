@@ -1,53 +1,59 @@
 import { expect, test } from '@playwright/test';
 
-import { waitForLinkedPhone } from './linked-phone.ts';
+import { heroWithPhone, sheetPage } from './hero-phone.ts';
+import { fight, openBook, press, tab } from './the-book.ts';
 
 /**
- * Offline Stage 1400 (ADR 0084): a condition the DM puts on a hero in the fight reaches the hero's
- * phone over the relay — marked as the DM's, counted in the card's rolls — and goes when the DM
- * takes it off.
+ * A condition the master puts on a hero in the fight (ADR 0084) reaches the hero's phone over the
+ * relay — marked as the master's, counted in the sheet's rolls — and goes when the master takes it
+ * off.
  */
-test('the DM’s condition on a hero reaches the hero’s phone and leaves it', async ({
+test('the master’s condition on a hero reaches the hero’s phone and leaves it', async ({
   page,
   browser,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
-
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
-  await waitForLinkedPhone(phone);
-
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).click();
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
-  await page.locator(`.faces .face[aria-label^="${name}"]`).click();
-  await page.locator('[data-act="fight-conditions"]').click();
-  await page.locator('[data-rounds="2"]').click();
-  await page.locator('[data-condition="poisoned"]').click();
+  const errors = await openBook(page);
+  const phone = await heroWithPhone(page, browser);
+  await tab(page, 'story');
+  await fight(page);
+  // The hero's turn opens the board on the phone: whose turn it is does not hang on the dice here.
+  const now = page.locator('.bk .tents .now');
+  for (let i = 0; i < 12 && (await now.locator('b').textContent()) !== 'Финн'; i += 1) {
+    const was = await now.getAttribute('data-k');
+    await press(page, '[data-act="fight-next"]');
+    await expect(now).not.toHaveAttribute('data-k', was ?? '');
+  }
+  await expect(phone.locator('.p-tabs [data-page="field"]')).toHaveClass(/on/, {
+    timeout: 15_000,
+  });
+  const hero = '.bk .tents button[aria-label^="Финн"]';
+  await press(page, hero);
+  await press(page, '[data-act="fight-conditions"]');
+  await press(page, '[data-rounds="2"]');
+  await press(page, '[data-condition="poisoned"]');
 
   const tag = phone.locator('.cond-tag.is-dm');
   await expect(tag).toHaveText('Отравлен · 2 р.', { timeout: 10_000 });
   await expect(phone.locator('.cond-effect')).toContainText('атаки с помехой');
-  await phone.locator('.weapon .roll-pill:not(.is-damage)').first().click();
-  await expect(phone.locator('.throw-receipt .fine')).toContainText('с помехой');
-  await phone.getByRole('button', { name: 'Закрыть результат' }).click();
+  // Counted wherever the player strikes from: beside the board, and on the first page.
+  for (const attack of ['.p-field [data-combat]', '.weapon .roll-pill:not(.is-damage)']) {
+    if (attack.startsWith('.weapon')) await sheetPage(phone, 'deeds');
+    await phone.locator(attack).first().click();
+    await expect(phone.locator('.throw-receipt .fine')).toContainText('с помехой');
+    await phone.getByRole('button', { name: 'Закрыть результат' }).click();
+  }
+  await expect(tag).toBeVisible();
 
-  // The player cannot take the DM's off; the DM can.
+  // The player cannot take the master's off; the master can.
   await phone.locator('.cond-open').click();
   await expect(phone.locator('.card-cond.is-dm')).toBeDisabled();
   await phone.keyboard.press('Escape');
-  // The phone's attack waits on the DM's slip for its target: back to the hero first.
-  await page.locator('.slip-back').click();
-  await page.locator(`.faces .face[aria-label^="${name}"]`).click();
-  await page.locator('[data-act="fight-uncondition"][data-condition="poisoned"]').click();
+  // The phone's attack waits on the master's page for its target: back to the hero first.
+  await press(page, '.slip-back');
+  await press(page, hero);
+  await press(page, '[data-act="fight-uncondition"][data-condition="poisoned"]');
   await expect(tag).toHaveCount(0, { timeout: 10_000 });
   await expect(phone.locator('.cond-none')).toBeVisible();
-  await phoneContext.close();
+  await phone.context().close();
+  expect(errors).toEqual([]);
 });

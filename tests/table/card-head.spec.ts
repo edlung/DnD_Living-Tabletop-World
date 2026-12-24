@@ -1,137 +1,115 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+import { leaf, notesRead } from './phone-sheet.ts';
 
 /**
- * Offline Stage 1560: a shorter way through the hero's card on a phone — the portrait is a banner
- * and the hit points are on the first screen, the attacks and the spells come before the
- * abilities, and a row of jumps under the header stays in view and takes the player to a part.
+ * The way through a hero's sheet on a phone: the hit points and what a turn needs first stand on the
+ * first screen, and a row of bookmarks under the head stays in view and opens each part at its top.
  */
 test.use({ viewport: { width: 390, height: 844 } });
 
-test('the card’s first screen holds the hit points; the jumps stay and lead to each part', async ({
+const PAGES = [
+  ['deeds', 'Дела', '.panel.attacks'],
+  ['skills', 'Навыки', '.skills'],
+  ['bag', 'Вещи', '.panel.purse'],
+  ['diary', 'Дневник', '.story-of'],
+] as const;
+
+const box = async (page: Page, selector: string) => {
+  const found = await page.locator(selector).first().boundingBox();
+  if (!found) throw new Error(`no ${selector}`);
+  return found;
+};
+const bookmarks = (page: Page) => page.locator('.p-tabs button:visible');
+async function openSheet(page: Page, hero: string): Promise<void> {
+  await notesRead(page);
+  await page.goto(`/#player-lighthouse-${hero}`);
+  await expect(page.locator('.weapon').first()).toBeVisible();
+  await expect(page.locator('.p-welcome')).toHaveCount(0);
+}
+/** The bookmarks stand on one line, each a full target, none past the screen's edge or another. */
+async function onOneLine(page: Page): Promise<void> {
+  const boxes = await bookmarks(page).evaluateAll((buttons: Element[]) =>
+    buttons.map((button) => {
+      const at = button.getBoundingClientRect();
+      const whole = button.scrollWidth <= button.clientWidth;
+      return { top: Math.round(at.top), left: at.left, right: at.right, height: at.height, whole };
+    }),
+  );
+  expect(boxes).toHaveLength(PAGES.length);
+  expect(new Set(boxes.map((at) => at.top)).size).toBe(1);
+  boxes.forEach((at, i) => {
+    expect(at.whole).toBe(true);
+    expect(at.height).toBeGreaterThanOrEqual(40);
+    expect(at.left).toBeGreaterThanOrEqual((boxes[i - 1]?.right ?? 0) - 1);
+    expect(at.right).toBeLessThanOrEqual(391);
+  });
+}
+
+test('the first screen holds the hit points and the attacks; the bookmarks stay and open each part', async ({
   page,
 }) => {
-  await page.goto('/#player-lighthouse-asya');
-  await expect(page.locator('.player .vitals')).toBeVisible();
-  const box = async (selector: string) => {
-    const found = await page.locator(selector).first().boundingBox();
-    if (!found) throw new Error(`no ${selector}`);
-    return found;
-  };
-  // The first screen, above the dice: the name, the hit points.
-  const dice = await box('.player-dice');
-  const vitals = await box('.vitals');
-  expect(vitals.y + vitals.height).toBeLessThan(dice.y);
-  expect((await box('.hero-plate')).height).toBeLessThan(270);
-
-  // The order of the long column: what a turn needs first.
+  await openSheet(page, 'asya');
+  const dice = await box(page, '.player-dice');
+  for (const first of ['.p-name h1', '.vial', '.cond-open', '.panel.attacks']) {
+    const at = await box(page, first);
+    expect(at.y, first).toBeGreaterThanOrEqual(0);
+    expect(at.y + at.height, first).toBeLessThanOrEqual(dice.y);
+  }
+  // A caster's spells begin on the first screen too, before the class's features and the rests.
+  expect((await box(page, '.spell-book h2')).y).toBeLessThan(dice.y);
   const order = await page
-    .locator('.sheet-main > .panel')
+    .locator('.p-page[data-of="deeds"] > .panel')
     .evaluateAll((panels: Element[]) =>
       panels.map((panel) => [...panel.classList].filter((name) => name !== 'panel').join(' ')),
     );
-  expect(order.slice(0, 5)).toEqual([
-    'attacks',
-    'features',
-    'spell-book',
-    'checks',
-    'skills-panel',
-  ]);
+  expect(order).toEqual(['attacks', 'spell-book', 'features', 'rests']);
 
-  // Six jumps for a cleric with a path of her own, on one line, each a full target. The line holds
-  // them in the wider system font of a Linux runner too.
-  const jumps = page.locator('.card-jumps button:visible');
-  await expect(jumps).toHaveText(['Атаки', 'Магия', 'Умения', 'Проверки', 'Вещи', 'Путь']);
-  await expect(page.locator('.card-jumps')).not.toHaveClass(/is-rows/);
-  const row = await box('.card-jumps');
-  const line = (await box('.card-jumps button')).y;
-  for (const jump of await jumps.all()) {
-    const at = await jump.boundingBox();
-    expect(at?.height).toBeGreaterThanOrEqual(40);
-    expect(at?.y).toBeCloseTo(line, 0);
-    expect((at?.x ?? 0) + (at?.width ?? 0)).toBeLessThanOrEqual(row.x + row.width + 1);
-  }
+  await expect(bookmarks(page)).toHaveText(PAGES.map(([, word]) => word));
+  await onOneLine(page);
 
-  // A jump brings its part right under the head, which stays where it was.
-  for (const [word, part] of [
-    ['Проверки', '.panel.checks'],
-    ['Вещи', '.panel.purse'],
-    ['Путь', '.panel.growth'],
-    ['Атаки', '.panel.attacks'],
-  ] as const) {
-    await page.locator('.card-jumps button', { hasText: word }).click();
-    // The scroll is smooth: wait until the part has come to rest right under the head (a look
-    // while it still moves would find it behind the head or far below).
-    await expect
-      .poll(
-        async () => {
-          const head = await box('.player-head');
-          const offset = (await box(part)).y - (head.y + head.height);
-          return offset >= -1 && offset < 24;
-        },
-        { timeout: 10_000 },
-      )
-      .toBe(true);
-    expect((await box('.player-head')).y).toBeLessThanOrEqual(1);
+  // Far down a page the head and the bookmarks are where they were, and the next one opens at its top.
+  const head = await box(page, '.p-tabs');
+  for (const [name, word, part] of [...PAGES.slice(1), PAGES[0]]) {
+    await page.locator('.sheet').evaluate((sheet) => {
+      sheet.scrollTop = sheet.scrollHeight;
+    });
+    expect((await box(page, '.p-tabs')).y).toBe(head.y);
+    await expect(page.locator('.hp-now')).toBeInViewport();
+    await bookmarks(page).filter({ hasText: word }).click();
+    await expect(page.locator(`.p-tabs [data-page="${name}"]`)).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    await expect(page.locator('.p-page:visible')).toHaveCount(1);
+    const offset = (await box(page, part)).y - (head.y + head.height);
+    expect(offset, part).toBeGreaterThanOrEqual(-1);
+    expect(offset, part).toBeLessThan(120);
   }
 });
 
-test('words wider than the line put the jumps in two rows of three, none past the edge', async ({
-  page,
-}) => {
+test('words wider than the line leave every bookmark within the screen', async ({ page }) => {
   // Wider letters stand for a wider system font or larger text: an Android maker's font, a setting.
   await page.addInitScript(() => {
     addEventListener('DOMContentLoaded', () => {
       const wide = document.createElement('style');
-      wide.textContent = '.card-jumps button { letter-spacing: 0.2em; }';
+      wide.textContent = '.p-tabs button { letter-spacing: 0.2em; }';
       document.head.append(wide);
     });
   });
-  await page.goto('/#player-lighthouse-asya');
-  const jumps = page.locator('.card-jumps button:visible');
-  await expect(jumps).toHaveCount(6);
-  await expect(page.locator('.card-jumps')).toHaveClass(/is-rows/);
-  const row = await page.locator('.card-jumps').boundingBox();
-  if (!row) throw new Error('no jumps');
-  const boxes = await jumps.evaluateAll((buttons: Element[]) =>
-    buttons.map((button) => {
-      const at = button.getBoundingClientRect();
-      return { y: Math.round(at.y), left: at.left, right: at.right, height: at.height };
-    }),
-  );
-  const tops = [...new Set(boxes.map((at) => at.y))];
-  expect(tops.map((y) => boxes.filter((at) => at.y === y).length)).toEqual([3, 3]);
-  for (const at of boxes) {
-    expect(at.height).toBeGreaterThanOrEqual(40);
-    expect(at.left).toBeGreaterThanOrEqual(row.x - 1);
-    expect(at.right).toBeLessThanOrEqual(row.x + row.width + 1);
-  }
-
-  // The taller head still lets a jump bring its part right under it.
-  await page.locator('.card-jumps button', { hasText: 'Путь' }).click();
-  await expect
-    .poll(
-      async () => {
-        const head = await page.locator('.player-head').boundingBox();
-        const part = await page.locator('.panel.growth').first().boundingBox();
-        if (!head || !part) return false;
-        const offset = part.y - (head.y + head.height);
-        return offset >= -1 && offset < 24;
-      },
-      { timeout: 10_000 },
-    )
-    .toBe(true);
+  await openSheet(page, 'asya');
+  await onOneLine(page);
 });
 
-test('a hero without spells has no jump to them', async ({ page }) => {
-  await page.goto('/#player-lighthouse-finn');
-  await expect(page.locator('.card-jumps button:visible')).toHaveText([
-    'Атаки',
-    'Умения',
-    'Проверки',
-    'Вещи',
-    'Путь',
-  ]);
-  // The abilities and the saving throws roll as before, from their panel.
-  await page.locator('.panel.checks .ability-save').first().click();
-  await expect(page.locator('.throw')).toBeVisible();
+test('one press brings a caster to the class’s features and to the rests', async ({ page }) => {
+  await openSheet(page, 'asya');
+  for (const [word, part] of [
+    ['Умения', '.panel.features h2'],
+    ['Отдых', '.panel.rests h2'],
+  ] as const) {
+    // From the top of the page, where its bookmark opens it.
+    await leaf(page, 'deeds');
+    await page.locator('.player').getByRole('button', { name: word, exact: true }).click();
+    await expect(page.locator(part)).toBeInViewport();
+  }
 });

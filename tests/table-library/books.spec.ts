@@ -5,8 +5,9 @@ import { expect, test, type Page } from '@playwright/test';
 import expected from '../../fixtures/campaign-library/index.json' with { type: 'json' };
 import { isPackPath } from '../../apps/table/src/packs/format.ts';
 import type { ShelfEntry } from '../../apps/table/src/packs/shelf.ts';
-import { waitForOfflineWorker } from '../table/offline-book.ts';
+import { missingDress, waitForOfflineWorker } from '../table/offline-book.ts';
 import { keepOnReturn } from '../table/return-to-shelf.ts';
+import { press } from '../table/the-book.ts';
 import { checkIllustrations, checkOpenSpreads } from './illustrations.ts';
 
 let catalogue: ShelfEntry[];
@@ -19,7 +20,7 @@ test.beforeAll(async ({ request }) => {
   await expect(precache).toBeOK();
   catalogue = (await index.json()) as ShelfEntry[];
   starters = (await precache.json()) as string[];
-  expect(new Set(expected.campaigns).size).toBe(54);
+  expect(new Set(expected.campaigns).size).toBe(expected.campaigns.length);
   expect(catalogue.map((book) => book.id).sort()).toEqual([...expected.campaigns].sort());
   expect(starters).toContain('lighthouse');
   expect(starters.length).toBeLessThan(catalogue.length);
@@ -75,35 +76,37 @@ for (const id of expected.campaigns) {
     const pictures = files.filter((path) => path !== 'book.json');
     expect(pictures.length).toBeGreaterThan(0);
 
-    const tile = page.locator(`.shelf-book[data-book="${id}"]`);
-    const open = tile.getByRole('link', { name: 'Книга мастера', exact: true });
-    const saved = tile.getByText('Сохранена для игры без сети', { exact: true });
+    const said = page.locator('.title-keep');
+    const open = async () => {
+      await page.goto(`/#start-${id}`);
+      await expect(said).toContainText('Открывается и без интернета');
+      await press(page, '.ways [data-act="dm"]');
+      await expect(page.locator('.bk')).toBeVisible();
+      await expect(page).toHaveTitle(book.title);
+    };
 
     await test.step('Return to the shelf and finish saving', async () => {
       if (starters.includes(id)) {
         await page.goto('/');
         await waitForOfflineWorker(page);
-        await expect(saved).toBeVisible();
-        await open.click();
-        await expect(page.locator('.dm-campaign')).toHaveText(book.title);
-        await page.getByRole('link', { name: 'К выбору книги' }).click();
+        await open();
       } else {
         await keepOnReturn(page, book, files, true);
       }
-      await expect(saved).toBeVisible();
-      await expect(page.locator('.shelf-book')).toHaveCount(expected.campaigns.length);
+      expect(await missingDress(page, id)).toEqual([]);
+      await page.goto('/#start');
+      await expect(page.locator('.stand')).toHaveCount(expected.campaigns.length);
       expect(await connectivity(page)).toEqual({ online: true, status: 200 });
     });
 
     await test.step('Reopen from the offline shelf and reload the book', async () => {
       await context.setOffline(true);
       await page.reload({ waitUntil: 'domcontentloaded' });
-      await expect(saved).toBeVisible();
-      await open.click();
-      await expect(page.locator('.dm-campaign')).toHaveText(book.title);
+      await expect(page.locator(`.stand[href="#start-${id}"]`)).not.toHaveClass(/is-away/);
+      await open();
       await page.reload({ waitUntil: 'domcontentloaded' });
-      await expect(page.locator('.dm-campaign')).toHaveText(book.title);
-      await expect(page.locator('.dm .spread')).toBeVisible();
+      await expect(page.locator('.bk')).toBeVisible();
+      await expect(page).toHaveTitle(book.title);
       expect(await connectivity(page)).toEqual({ online: false, status: null });
       const text = await page.evaluate(async (url) => {
         const response = await fetch(url, { cache: 'no-store' });

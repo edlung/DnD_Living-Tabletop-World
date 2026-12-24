@@ -1,6 +1,9 @@
-import { bookOf, groupName, groupOpen } from './groups.ts';
+import { groupName, groupOpen } from './groups.ts';
 import type { Growth } from './growth/types.ts';
+import type { OwnHero } from './own-heroes.ts';
+import type { FeatId } from './rises.ts';
 import type { ShelfEntry } from './packs/shelf.ts';
+import { wornBy } from './story/worn.ts';
 
 /**
  * A book as the table reads it: a pack's `book.json` (made from the repository by
@@ -58,6 +61,13 @@ export interface Step {
   readonly clue?: string;
   readonly handout?: string;
   readonly bridge?: string;
+  /** What is tried in this step itself, when the scene has no check of its own (ADR 0124). */
+  readonly ways?: Check['options'];
+  /** What comes of it, told apart: the page says the one that came. */
+  readonly won?: string;
+  readonly lost?: string;
+  /** The fight this step is. */
+  readonly fight?: string;
 }
 
 export interface Chapter {
@@ -175,6 +185,8 @@ export interface Sheet {
   /** A book without arms (offline Stage 1631): a class's features are named in the book's tone. */
   readonly plain?: boolean;
   readonly speedFt: number;
+  /** The feats the hero chose (ADR 0123, `rises.ts`). */
+  readonly feats?: readonly FeatId[];
   /** Attacks with one Attack action (a fighter's Extra Attack from level 5). */
   readonly attacksPerAction?: number;
   readonly savingThrows: readonly Ability[];
@@ -209,6 +221,10 @@ export interface Hero {
   readonly bookClass?: string;
   /** Written beside the book's editions (offline Stage 1630): for the party a book offers first. */
   readonly gender?: 'm' | 'f';
+  /** Not the book's: a hero of the table's own (ADR 0122). */
+  readonly own?: OwnHero;
+  /** The sheet at its level before what the hero chose was laid over it (`risen.ts`). */
+  readonly bare?: Sheet;
 }
 
 export interface StatBlock {
@@ -274,6 +290,8 @@ export interface Encounter {
     readonly loss: number;
     /** Counted again on the device for the table's own heroes (offline Stage 1760). */
     readonly recounted?: true;
+    /** What a fight of the master's own is meant to be, when its kind does not say it (ADR 0124). */
+    readonly aim?: { readonly rounds: number; readonly loss: number };
   };
 }
 
@@ -322,6 +340,11 @@ export interface Campaign {
    * is the player's hero and a companion the DM leads, its party of one the hero alone.
    */
   readonly solo?: boolean;
+  /**
+   * A story the master wrote (ADR 0124, `story/`): the campaign whose binding it wears, and the one its
+   * heroes come from. Its fights are always counted at the table.
+   */
+  readonly mine?: { readonly wears: string; readonly from: string };
   readonly materials: Readonly<Record<string, string>>;
   /** The controls painted for this book (`dice-d20`, `skill-stealth` …), by path or address. */
   readonly ui: Readonly<Record<string, string>>;
@@ -387,7 +410,7 @@ export function dress(element: HTMLElement, book: Campaign | ShelfEntry): void {
   const url = (name: string) =>
     m[name] ? `url("${new URL(m[name], document.baseURI).href}")` : 'none';
   // A group of the book (offline Stage 1600) wears the book's own binding.
-  element.dataset['campaign'] = bookOf(book.id);
+  element.dataset['campaign'] = wornBy(book.id);
   element.dataset['lettering'] = book.lettering;
   element.style.setProperty('--accent', book.accent);
   // Its twin of three numbers, for browsers without `color-mix()` (offline Stage 1620).

@@ -1,0 +1,429 @@
+/* The pen over a story of the master's own (ADR 0124): the page keeps its own letters, and what can be written
+   on is a line, never a box. */
+.run .run-pen {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  margin-left: auto;
+}
+.run .run-pen .gl {
+  width: 1.15em;
+  height: 1.15em;
+}
+.wr {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  align-content: start;
+  max-width: 46em;
+}
+.wr-over {
+  color: var(--ink-2);
+  font: italic 400 1em/1.1 var(--txt);
+}
+.wr-field {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+}
+.wr-name {
+  color: var(--ink-2);
+  font: italic 400 0.86em/1.2 var(--txt);
+}
+.wr-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 34px;
+  padding: 4px 2px 5px;
+  overflow: hidden;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px dotted var(--ink-2);
+  border-radius: 0;
+  font: 400 1em/1.36 var(--txt);
+  resize: none;
+}
+.wr-field ::placeholder {
+  color: var(--ink-2);
+  font-style: italic;
+  opacity: 1;
+}
+.wr-field textarea:focus {
+  outline: none;
+  border-bottom: 1px solid var(--red);
+  box-shadow: 0 1px 0 var(--red);
+}
+.wr-title textarea {
+  min-height: 44px;
+  font: 400 1.75em/1.1 var(--got);
+}
+.wr-title ::placeholder {
+  font-style: normal;
+  opacity: 0.8;
+}
+/* What is said aloud stands in the same red frame it will be read in. */
+.wr-aloud textarea {
+  padding: 6px 0.6em 8px 0.66em;
+  border-bottom: 0;
+  background: linear-gradient(90deg, rgba(var(--red-rgb), 0.12), rgba(var(--red-rgb), 0.03));
+  box-shadow: inset 3px 0 0 var(--red);
+  font-size: 1.05em;
+}
+.wr-aloud textarea:focus {
+  border-bottom: 0;
+  box-shadow:
+    inset 3px 0 0 var(--red),
+    0 0 0 1px var(--red);
+}
+.wr-letter textarea {
+  padding: 8px 0.8em 10px;
+  border: 1px solid rgba(var(--red-rgb), 0.45);
+  background: #fff6dc66;
+}
+.wr-more textarea {
+  font-size: 0.95em;
+}
+/* Where it is: the painting itself, small, pressed to choose another. */
+.wr-where {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  justify-self: start;
+  max-width: 100%;
+  min-height: 52px;
+  padding: 4px 12px 4px 4px;
+  text-align: left;
+}
+.wr-where img {
+  width: 84px;
+  height: 56px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--ink);
+}
+.wr-where .gl {
+  width: 30px;
+  height: 30px;
+  margin: 0 8px;
+  color: var(--red);
+}
+.wr-where span {
+  display: grid;
+  gap: 2px;
+}
+.wr-where small {
+  color: var(--ink-2);
+  font: italic 400 0.86em/1.1 var(--txt);
+}
+.wr-where b {
+  font: 400 1.15em/1.1 var(--got);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.wr-where.is-empty b {
+  color: var(--red);
+}
+.wr-where:hover,
+.wr-where.on {
+  background: rgba(var(--red-rgb), 0.08);
+}
+/* Line by line. */
+.wr-lines {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.wr-line {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 0 10px;
+  padding: 2px 0 4px;
+}
+.wr-line > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  min-width: 0;
+}
+.wr-mark {
+  display: grid;
+  place-items: center;
+  align-self: start;
+  width: 44px;
+  height: 44px;
+  color: var(--ink);
+}
+.wr-mark .face {
+  width: 42px;
+  height: 42px;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.wr-mark .gl {
+  width: 26px;
+  height: 26px;
+}
+.wr-line.on .wr-mark {
+  color: var(--red);
+}
+.wr-line.on .wr-mark .face {
+  box-shadow: 0 0 0 3px var(--red);
+}
+.wr-line.on::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: var(--red);
+}
+.wr-of {
+  justify-self: start;
+  min-height: 30px;
+  padding: 2px 0;
+  text-align: left;
+  color: var(--red);
+}
+.wr-of b {
+  font: 400 1.14em/1.1 var(--got);
+}
+.wr-of em {
+  color: var(--ink-2);
+}
+.wr-named textarea {
+  font: 400 1.14em/1.1 var(--got);
+  color: var(--red);
+}
+/* The hands a line is moved by are there while the pen is at it. */
+.wr-tools {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2px;
+}
+.wr-line > .wr-tools {
+  grid-column: 2;
+}
+.wr-tools button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: var(--red);
+  font:
+    400 20px/1 'Old Standard TT',
+    serif;
+}
+.wr-tools button:hover:not(:disabled) {
+  background: rgba(var(--red-rgb), 0.1);
+}
+.wr-tools button:disabled {
+  opacity: 0.35;
+}
+.wr-add {
+  padding-top: 4px;
+}
+/* Scenes in their order. */
+.wr-scenes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  margin: 8px 0 12px;
+}
+.wr-scenes li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px dotted var(--ink-2);
+}
+.wr-go {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 4px;
+  text-align: left;
+}
+.wr-go img {
+  width: 76px;
+  height: 52px;
+  object-fit: cover;
+}
+.wr-go span {
+  display: grid;
+  gap: 2px;
+}
+.wr-go b {
+  font: 400 1.12em/1.1 var(--got);
+}
+.wr-go small {
+  color: var(--ink-2);
+  font: italic 400 0.88em/1.2 var(--txt);
+}
+.wr-go:hover {
+  background: rgba(var(--red-rgb), 0.08);
+}
+/* The library laid out. */
+.wr-find {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+}
+.wr-find label {
+  flex: 1 1 14em;
+  max-width: 26em;
+  color: var(--ink);
+}
+.wr-find input {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 2px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  border-radius: 0;
+  font: 400 1.05em/1.2 var(--txt);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.wr-find input::placeholder {
+  color: var(--ink-2);
+  font-style: italic;
+  opacity: 1;
+}
+.wr-find input:focus {
+  outline: none;
+  border-bottom-color: var(--red);
+  box-shadow: 0 1px 0 var(--red);
+}
+.wr-try {
+  margin: 4px 0 10px;
+}
+.wr-pick section {
+  margin-bottom: 14px;
+}
+.wr-pick h3 {
+  margin: 0 0 6px;
+}
+.plates.lent {
+  flex: none;
+  min-height: 0;
+}
+:is(.plates.lent, .plates.own-places) span {
+  white-space: normal;
+}
+.plates.lent small {
+  display: block;
+  margin-top: 3px;
+  color: var(--pale-2);
+  font: italic 400 0.86em/1.15 var(--txt);
+  opacity: 0.86;
+}
+.plates.are-faces {
+  grid-template-columns: repeat(auto-fill, minmax(min(30%, 6.4em), 1fr));
+}
+.plates.are-faces img {
+  aspect-ratio: 4 / 5;
+  object-position: 50% 12%;
+}
+.plates.are-foes img {
+  object-fit: contain;
+  background: radial-gradient(circle at 50% 60%, #6d543a, #1d130d 78%);
+}
+.plates.own-places {
+  flex: none;
+  min-height: 0;
+  margin-bottom: 12px;
+}
+/* A fight's field, chosen. */
+.wr-field-map {
+  display: grid;
+  grid-template-columns: minmax(0, 11em) minmax(0, 1fr);
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 4px;
+  text-align: left;
+}
+.wr-field-map img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.wr-field-map span {
+  display: grid;
+  justify-items: start;
+  gap: 4px;
+}
+.wr-field-map b {
+  font: 400 1.15em/1.1 var(--got);
+}
+.wr-field-map small {
+  color: var(--red);
+  font-size: 0.95em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.wr-field-map:hover {
+  background: rgba(var(--red-rgb), 0.08);
+}
+.wr .shrine .wr-title textarea {
+  font-size: 1.4em;
+}
+.words .word small {
+  color: var(--ink-2);
+  font: italic 400 0.84em/1 var(--txt);
+}
+
+@media (max-width: 700px) {
+  .wr-field-map {
+    grid-template-columns: minmax(0, 8.4em) minmax(0, 1fr);
+  }
+  /* A name needs the whole line; how many stands under it. */
+  .wr-foes li {
+    grid-template-columns: 38px 40px 2em 40px minmax(0, 1fr);
+    padding: 6px 0;
+  }
+  .wr-foes li > span {
+    grid-column: 2 / -1;
+  }
+  .wr-foes li > .step:first-of-type {
+    grid-column: 2;
+  }
+}
+.secrets-found li {
+  padding: 4px 0;
+}
+@media (max-width: 360px) {
+  .leaf.l .run {
+    gap: 8px;
+  }
+  .run .run-pen .gl {
+    display: none;
+  }
+}
+/* «Убранное»: what was taken out, each with the way back. */
+.wr-gone {
+  margin-top: 18px;
+}
+.wr-gone li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 40px;
+  border-bottom: 1px dotted var(--ink-2);
+}
+.wr-gone small {
+  color: var(--ink-2);
+  font: italic 400 0.88em/1.2 var(--txt);
+}

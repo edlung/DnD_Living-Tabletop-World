@@ -2,11 +2,10 @@ import type { Campaign, Hero } from '../data.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import { chosenPath, heroStage, pactStage } from '../growth/rows.ts';
 import { rowsOf } from '../growth/store.ts';
-import { pairKey, type Growth } from '../growth/types.ts';
+import { pairKey, type Growth, type HeroRow } from '../growth/types.ts';
 import { faceOf, PACT_LEAD, pactMarkup, pathMarkup, stepsMarkup } from '../growth/view.ts';
 import { heroState, quoted, shortName } from '../growth/words.ts';
 import { evening } from '../words.ts';
-import type { SpreadView } from './leaves.ts';
 import { scenePlayed } from './script.ts';
 
 /**
@@ -69,12 +68,34 @@ function seed(growth: Growth, campaign: Campaign, hero: Hero): Html {
     <p>${text ?? ''}</p>${stage === 'done' ? '' : h`<p class="muted">${GO_ON}</p>`}</section>`;
 }
 
+/** For a hero no book knows: what kind of scene the next step wants (ADR 0123). */
+export function anywhereFor(
+  growth: Growth,
+  row: HeroRow | undefined,
+  hero: string,
+): readonly { readonly title: string; readonly text: string }[] {
+  const path = chosenPath(growth, hero, row);
+  const stage = heroStage(row);
+  if (path)
+    return path.anywhere && stage === 'skill'
+      ? [{ title: path.skill, text: path.anywhere.skill }]
+      : [];
+  return (growth.heroes[hero]?.paths ?? []).flatMap((one) =>
+    one.anywhere && !row?.deeds?.[one.key] ? [{ title: one.title, text: one.anywhere.deed }] : [],
+  );
+}
+
 /** The scenes where the hero's next step can be played: the ones still ahead first. */
 function chances(growth: Growth, campaign: Campaign, hero: Hero): Html {
   const row = rowsOf(campaign).heroes[hero.key];
   const path = chosenPath(growth, hero.key, row);
   const stage = heroStage(row);
   if (stage === 'gift' || stage === 'done') return raw('');
+  const anywhere = anywhereFor(growth, row, hero.key);
+  if (anywhere.length)
+    return h`<section><h3>${path ? `Где пригодится ${quoted(path.skill)}` : 'Где сыграть поступок'}</h3>
+      <p class="growth-lead">Книга этого героя не знает, поэтому сцену выбираете вы. Подойдёт:</p>
+      <ul class="growth-anywhere">${anywhere.map((one) => h`<li>${path ? '' : h`<b>${quoted(one.title)}:</b> `}${one.text}.</li>`)}</ul></section>`;
   const found = path
     ? Object.entries(path.skillAt).map(([key, text]) => ({ key, text, about: '' }))
     : (growth.heroes[hero.key]?.paths ?? [])
@@ -125,14 +146,6 @@ export function pathSide(campaign: Campaign, key: string): Html {
             ${others.map((other) => pactMarkup(look, other))}</section>`
         : ''
     }`;
-}
-
-export function growthSpread(campaign: Campaign, hero: string): SpreadView {
-  return {
-    head: 'Герои · путь',
-    left: h`<article class="growth-page" data-growth-part="page:${hero}">${pathPage(campaign, hero)}</article>`,
-    right: h`<div class="stack growth-side" data-growth-part="side:${hero}">${pathSide(campaign, hero)}</div>`,
-  };
 }
 
 /** On the hero's page: how the path stands, and the way to its spread. */

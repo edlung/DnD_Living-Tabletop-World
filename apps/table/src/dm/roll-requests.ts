@@ -13,6 +13,8 @@ export interface RequestLine {
   readonly scene: string;
   readonly seen: readonly string[];
   readonly answered: readonly string[];
+  /** What came, by hero: the list says it beside the name. */
+  readonly totals?: Readonly<Record<string, number>>;
   readonly skipped?: readonly string[];
   readonly autoFailed?: readonly string[];
 }
@@ -45,10 +47,17 @@ export function markRequests(
   hero: string,
   ids: readonly string[],
   field: Mark,
+  total?: number,
 ): void {
   if (!ids.length) return;
   const previous = requests(campaign);
-  const next = previous.map((r) => (ids.includes(r.id) ? applyMark(r, hero, field) : r));
+  const next = previous.map((r) => {
+    if (!ids.includes(r.id)) return r;
+    const marked = applyMark(r, hero, field);
+    return marked === r || total === undefined
+      ? marked
+      : { ...marked, totals: { ...marked.totals, [hero]: total } };
+  });
   if (next.some((row, i) => row !== previous[i])) store.set(key(campaign), next);
 }
 export function matchesRequest(req: RequestLine, roll: PublicRoll): boolean {
@@ -66,7 +75,11 @@ export function responseWords(r: RequestLine, name: (hero: string) => string): s
   const show = (label: string, keys?: readonly string[]) => {
     if (keys?.length) words.push(`${label} — ${keys.map(name).join(', ')}`);
   };
-  show('Ответили', r.answered);
+  const came = (hero: string): string => {
+    const total = r.totals?.[hero];
+    return total === undefined ? name(hero) : `${name(hero)} ${String(total)}`;
+  };
+  if (r.answered.length) words.push(`Ответили — ${r.answered.map(came).join(', ')}`);
   show('Пропустили', r.skipped);
   show('Автоматический провал', r.autoFailed);
   show(

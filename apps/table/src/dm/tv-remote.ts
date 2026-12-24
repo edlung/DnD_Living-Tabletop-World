@@ -1,9 +1,11 @@
 import type { Campaign } from '../data.ts';
 import { h, icon, must, store } from '../html.ts';
 import { current, sendFar, type PublicRoll, type TvState } from '../link.ts';
+import { toldOwn } from '../own-code.ts';
 import { relayAvailable, sendScreen } from '../remote/relay.ts';
 import { tableRoom, withRoom } from '../remote/room.ts';
 import { forRemote } from '../remote/screen.ts';
+import { sliceOf } from '../story/slice.ts';
 import { qr } from './atlas.ts';
 
 /**
@@ -37,6 +39,16 @@ export function bindFarTv(campaign: Campaign, heard: () => void = () => undefine
     return () => undefined;
   }
   const room = tableRoom(campaign.id);
+  // A far screen keeps nothing of this table: it is told who sits at it.
+  const company = {
+    who: campaign.heroes.map((hero) => hero.key),
+    names: Object.fromEntries(
+      campaign.heroes
+        .filter((hero) => !hero.own && hero.name !== hero.bookName)
+        .map((hero) => [hero.key, hero.name]),
+    ),
+    own: toldOwn(campaign),
+  };
   const post = (type: 'state' | 'roll', body: unknown) => {
     void sendScreen(room, { v: 1, campaign: campaign.id, type, body }).then((count) => {
       screens = count;
@@ -44,7 +56,10 @@ export function bindFarTv(campaign: Campaign, heard: () => void = () => undefine
     });
   };
   const state = (s: TvState | null) => {
-    if (s?.campaign === campaign.id) post('state', forRemote(s));
+    if (s?.campaign !== campaign.id) return;
+    // A story of the master's own is told with what lies on the table: the screen has no book of it.
+    const story = sliceOf(campaign, s.view);
+    post('state', { ...forRemote(s), company, ...(story ? { story } : {}) });
   };
   sendFar((message) => {
     if (message.type === 'state') state(message.state);
@@ -61,7 +76,7 @@ export function bindFarTv(campaign: Campaign, heard: () => void = () => undefine
 }
 
 /**
- * The slip from the TV's menu: what it is for, the switch, and — while on — the address as a QR
+ * The slip from the page of the table: what it is for, the switch, and — while on — the address as a QR
  * code and in words, with how many screens hear the book. `changed` binds the sending again.
  */
 export function openFarTv(dm: HTMLElement, campaign: Campaign, changed: () => void): void {
@@ -94,7 +109,7 @@ export function openFarTv(dm: HTMLElement, campaign: Campaign, changed: () => vo
   const close = () => {
     layer.remove();
     window.removeEventListener('keydown', onKey, true);
-    dm.querySelector<HTMLElement>('[data-monitor="menu"]')?.focus();
+    dm.querySelector<HTMLElement>('[data-act="g-far"]')?.focus();
   };
   const onKey = (event: KeyboardEvent) => {
     if (event.key !== 'Escape') return;

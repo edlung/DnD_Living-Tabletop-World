@@ -45,7 +45,7 @@ function screenSize(): Probe {
   const height = window.innerHeight;
   const words = `Окно ${String(width)} × ${String(height)}, плотность ×${String(window.devicePixelRatio)}.`;
   return width < 320
-    ? probe('screen', 'Экран', 'weak', `${words} Уже 320 точек карточка тесна.`, ['player'])
+    ? probe('screen', 'Экран', 'weak', `${words} Уже 320 точек листу героя тесно.`, ['player'])
     : probe('screen', 'Экран', 'info', words);
 }
 
@@ -60,7 +60,7 @@ function storage(): Probe {
         'storage',
         'Память страницы',
         'ok',
-        'Книга помнит страницу и бои, карточка — хиты и ячейки.',
+        'Книга помнит страницу и бои, лист героя помнит хиты и ячейки.',
       );
   } catch {
     // Said below.
@@ -153,7 +153,7 @@ function dice(): Probe {
     'dice',
     '3D-кубики',
     'weak',
-    'Видеокарта браузеру недоступна: кубики рисуются без неё, медленнее и проще.',
+    'Видеокарта браузеру недоступна: кубики проще, а стол на телевизоре лежит плоско, видом сверху.',
   );
 }
 

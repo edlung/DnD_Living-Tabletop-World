@@ -1,68 +1,47 @@
 import { h, type Html } from '../html.ts';
+import { bring } from './card-steady.ts';
 
 /**
- * The card's jumps (offline Stage 1560): a row under the card's header that stays in view and
- * takes the player to a part of the long card with one press — the attacks, the spells, the class
- * features, the checks, the belongings, the hero's path. A part the hero does not have (no spells, no features)
- * shows no jump. The head's height is told to the styles (`--head-h`), so that a part lands under
- * the head and not behind it. The jumps stand on one line when their words fit it, and in even rows
- * when the device's font is wider (a Linux font, an Android maker's, larger text): a jump never hides
- * past the row's edge.
+ * A caster's first page is long: the spells stand between the attacks and what the class can do. A row
+ * of jumps stays at its head and takes the player to a part with one press. A part the hero does not
+ * have shows no jump. The diary has such a row too.
  */
-const PARTS: readonly (readonly [string, string, string])[] = [
+type Parts = readonly (readonly [string, string, string])[];
+const DEEDS: Parts = [
   ['attacks', 'Атаки', '.panel.attacks'],
   ['magic', 'Магия', '.panel.spell-book'],
   ['features', 'Умения', '.panel.features'],
-  ['checks', 'Проверки', '.panel.checks'],
-  ['things', 'Вещи', '.panel.purse'],
-  ['path', 'Путь', '.panel.growth'],
+  ['rests', 'Отдых', '.panel.rests'],
 ];
+/** The diary holds the hero: who that is, what stays from before, what the player writes, what was, where to. */
+const DIARY: Parts = [
+  ['who', 'Кто вы', '.panel.story-of'],
+  ['lasting', 'Прошлое', '.panel.lasting'],
+  ['notes', 'Записи', '.panel.own-notes'],
+  ['annals', 'Что было', '.panel.hero-annals'],
+  ['path', 'Путь', '.growth'],
+];
+const PARTS: Parts = [...DEEDS, ...DIARY];
 
-export function jumpsNav(): Html {
-  return h`<nav class="card-jumps" aria-label="Разделы карточки">${PARTS.map(
+export const jumpsNav = (page: 'deeds' | 'diary' = 'deeds'): Html =>
+  h`<nav class="p-jumps" aria-label="Части страницы">${(page === 'diary' ? DIARY : DEEDS).map(
     ([part, word]) => h`<button type="button" data-jump="${part}">${word}</button>`,
   )}</nav>`;
-}
 
 export function bindJumps(root: HTMLElement): () => void {
-  const head = root.querySelector<HTMLElement>('.player-head');
-  const nav = root.querySelector<HTMLElement>('.card-jumps');
   const partOf = (part: string | undefined): HTMLElement | null => {
     const found = PARTS.find(([key]) => key === part);
     return found ? root.querySelector<HTMLElement>(found[2]) : null;
   };
-  const paint = () => {
-    for (const button of root.querySelectorAll<HTMLElement>('[data-jump]'))
-      button.hidden = partOf(button.dataset['jump']) === null;
-  };
-  // The row wraps when the words do not fit one line; wrapped, it is set in rows of equal columns.
-  const fit = () => {
-    if (!nav) return;
-    nav.classList.remove('is-rows');
-    const shown = [...nav.querySelectorAll<HTMLElement>('button:not([hidden])')];
-    const top = shown[0]?.offsetTop;
-    if (!shown.some((button) => button.offsetTop !== top)) return;
-    nav.style.setProperty('--jump-columns', String(Math.ceil(shown.length / 2)));
-    nav.classList.add('is-rows');
-  };
-  const measure = () => {
-    fit();
-    if (head) root.style.setProperty('--head-h', `${String(Math.ceil(head.offsetHeight))}px`);
-  };
+  for (const button of root.querySelectorAll<HTMLElement>('[data-jump]'))
+    button.hidden = partOf(button.dataset['jump']) === null;
   const onClick = (event: MouseEvent) => {
     const button = (event.target as Element).closest<HTMLElement>('[data-jump]');
     const part = button ? partOf(button.dataset['jump']) : null;
-    if (!part) return;
-    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    part.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' });
+    if (part) bring(part);
   };
-  paint();
-  measure();
-  const watch = typeof ResizeObserver === 'undefined' || !head ? null : new ResizeObserver(measure);
-  if (watch && head) watch.observe(head);
   root.addEventListener('click', onClick);
   return () => {
-    watch?.disconnect();
     root.removeEventListener('click', onClick);
   };
 }

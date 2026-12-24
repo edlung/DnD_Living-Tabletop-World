@@ -1,7 +1,10 @@
 import { confirmRest } from './rest-check.ts';
 import type { Sheet } from '../data.ts';
 import { pointsToSlot, slotToPoints } from './font-of-magic.ts';
-import { must } from '../html.ts';
+import { h, must } from '../html.ts';
+import { castWith, circlesFor, paintCast } from './card-cast.ts';
+import { damageNow, paintCrit } from './card-crit.ts';
+import { acBonus } from './purse.ts';
 import type { RollResult } from '../roll.ts';
 import { mod, signed } from '../words.ts';
 import { downMarkup, NO_SAVES } from './death.ts';
@@ -16,6 +19,8 @@ import {
 import { featuresAt } from './features.ts';
 import { conditionRow, itemsPanel, pursePanel } from './card-belongings.ts';
 import { pressBelongings } from './card-belongings-press.ts';
+import { lastingToggled, repaintLasting } from './card-own.ts';
+import type { RiseHost } from './card-rise.ts';
 import { unableToAttack, speedOf } from './ailments.ts';
 import type { Item } from '../data.ts';
 import {
@@ -57,6 +62,12 @@ export interface ComfortHost {
   /** The book has a path for this hero (ADR 0114): «Как играть» says what it is. */
   readonly paths: boolean;
   readonly hpClosed: (lost?: number) => void;
+  /** What a hero of a new level chooses (`card-rise.ts`). */
+  readonly rise: RiseHost;
+  /** The player gives the hero another name. */
+  readonly rename: (name: string) => void;
+  /** The hero was wounded: a spell that is held may be lost. */
+  readonly hurt: (amount: number) => void;
 }
 
 export function bindComfort(host: ComfortHost): {
@@ -120,6 +131,10 @@ export function bindComfort(host: ComfortHost): {
       s.classList.toggle('is-spent', Number(s.dataset['i']) < (kept.slots[level] ?? 0));
       s.setAttribute('aria-pressed', String(s.classList.contains('is-spent')));
     }
+    paintCast(root, sheet, kept);
+    paintCrit(root);
+    const ac = root.querySelector('.ac-now');
+    if (ac) ac.textContent = String(sheet.armorClass + acBonus(kept));
   };
   // While a sheet is open the card under it does not answer: no press, no focus, not read aloud.
   const behind = () =>
@@ -127,25 +142,36 @@ export function bindComfort(host: ComfortHost): {
   const paintSheet = () => {
     for (const el of behind()) el.inert = open !== null;
     root.classList.toggle('has-sheet', open !== null);
+    slot.dataset['open'] = open ?? '';
     slot.innerHTML = open
-      ? sheetMarkup(open, sheet, host.kept(), max, { value, arg, note }, host.gentle, host.paths)
-          .text
+      ? sheetMarkup(
+          open,
+          sheet,
+          host.kept(),
+          max,
+          { value, arg, note, ...(open === 'rise' ? { page: host.rise.page() } : {}) },
+          host.gentle,
+          host.paths,
+        ).text
       : '';
   };
   const openSheet = (kind: SheetKind, from: HTMLElement) => {
     restApproved = from.dataset['dmRest'] === 'true';
     open = kind;
     value = '';
-    arg = from.dataset['arg'] ?? '';
+    arg = from.dataset['arg'] ?? from.dataset['id'] ?? '';
     note = null;
     opener = from;
+    if (kind === 'rise') host.rise.open(Number(arg));
     paintSheet();
     // The first control the sheet is for, in this order (not the order on the page: the close
     // button comes first there).
     const first = [
       '.found-name',
+      '.rise-kinds [aria-pressed="true"]',
       '.keypad button',
       '.card-cond',
+      '.cast-circles button',
       '.sheet-actions .is-primary',
       '.sheet-x',
     ]
@@ -196,16 +222,61 @@ export function bindComfort(host: ComfortHost): {
   const press = (what: string, target: HTMLElement): boolean => {
     const kept = host.kept();
     if (confirmRest(what, !!root.querySelector('.turn-line:not([hidden])'), restApproved)) {
-      if (!window.confirm('Бой ещё идёт. Мастер разрешил отдых в бою?')) return true;
+      // Said on the sheet itself: the second press is the player's word that the master agreed.
       restApproved = true;
+      note =
+        'Бой ещё идёт. Отдыхают в бою, только если разрешил мастер. Разрешил? Нажмите ещё раз.';
+      paintSheet();
+      return true;
     }
     switch (what) {
+      case 'name-save':
+        host.rename(slot.querySelector<HTMLInputElement>('.hero-called')?.value ?? '');
+        return true;
+      case 'cast': {
+        const id = target.dataset['id'] ?? '';
+        const circles = circlesFor(sheet, kept, id);
+        const chosen = Number(target.dataset['circle'] ?? circles[0]?.circle ?? 0);
+        if (!target.dataset['circle'] && circles.length > 1) {
+          openSheet('cast', target);
+          return true;
+        }
+        const done = castWith(sheet, kept, id, chosen);
+        change(done.kept);
+        if (open === 'cast') close();
+        // Cast from beside the board, the word of it is said there.
+        root.dispatchEvent(new CustomEvent('ltw-cast', { detail: done.said }));
+        const card = root.querySelector(`[data-spell="${id}"]`);
+        for (const old of root.querySelectorAll('.cast-said')) old.remove();
+        card?.insertAdjacentHTML(
+          'beforeend',
+          h`<p class="cast-said" role="status">${done.said}</p>`.text,
+        );
+        return true;
+      }
       case 'sheet':
         openSheet((target.dataset['sheet'] ?? 'hp') as SheetKind, target);
         return true;
       case 'sheet-close':
         close();
         return true;
+      case 'rise': {
+        if (host.rise.press(target)) {
+          close();
+          // The card is drawn again with the grown sheet, as after a level's change.
+          window.dispatchEvent(new HashChangeEvent('hashchange'));
+          return true;
+        }
+        const { rise = '', id = '' } = target.dataset;
+        const { scrollTop = 0 } = slot.querySelector('.player-sheet') ?? {};
+        paintSheet();
+        const page = slot.querySelector('.player-sheet');
+        if (page) page.scrollTop = scrollTop;
+        slot
+          .querySelector<HTMLElement>(`[data-rise="${rise}"][data-id="${id}"]`)
+          ?.focus({ preventScroll: true });
+        return true;
+      }
       case 'key':
         typeKey(target.dataset['key'] ?? '');
         return true;
@@ -221,6 +292,7 @@ export function bindComfort(host: ComfortHost): {
               : gainTemp(kept, n),
         );
         close(kind === 'damage' ? kept.hp - host.kept().hp : undefined);
+        if (kind === 'damage') host.hurt(n);
         return true;
       }
       case 'hp':
@@ -253,9 +325,8 @@ export function bindComfort(host: ComfortHost): {
         const feature = featuresAt(sheet).find((f) => f.id === id);
         if (!feature?.uses) return true;
         const left = usesLeft(kept, id, feature.uses.max);
-        // The marks fill from the left: a press on a full mark spends down to it, on a spent one gives
-        // back up to it.
-        const nextLeft = i < left ? i : i + 1;
+        // One press, one use: a full mark is spent, a spent one comes back.
+        const nextLeft = i < left ? left - 1 : Math.min(feature.uses.max, left + 1);
         change(markUse(kept, id, feature.uses.max - nextLeft));
         return true;
       }
@@ -276,13 +347,21 @@ export function bindComfort(host: ComfortHost): {
         if (!action || (action.combat && unableToAttack(kept))) return true;
         const pays = action.spends ? all.find((f) => f.id === action.spends) : undefined;
         if (pays?.uses && usesLeft(kept, pays.id, pays.uses.max) === 0) return true;
-        const result = host.throwRoll(action.label, action.formula, action.combat);
+        const result = host.throwRoll(
+          action.label,
+          damageNow(action.label, action.formula, feature.id),
+          action.combat,
+        );
         let next = kept;
         if (pays?.uses) next = markUse(next, pays.id, (next.uses?.[pays.id] ?? 0) + 1);
         if (action.heals) next = heal(next, max, result.total);
         change(next);
         return true;
       }
+      case 'lasting':
+        host.save(lastingToggled(kept, Number(target.dataset['i'] ?? 0)));
+        repaintLasting(root, host.kept());
+        return true;
       case 'inspired': {
         const on = !(kept.inspired === true);
         host.save({ ...kept, inspired: on });

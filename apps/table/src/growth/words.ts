@@ -1,4 +1,5 @@
 import type { Campaign } from '../data.ts';
+import { figureName } from '../short-names.ts';
 import { givenName } from '../hero-names.ts';
 import {
   chosenPath,
@@ -48,7 +49,7 @@ export const heroName = (campaign: Campaign, key: string): string =>
 
 /** A first name, as the table calls the hero; the whole name when two begin alike. */
 export function shortName(campaign: Campaign, key: string): string {
-  const first = (hero: string) => heroName(campaign, hero).split(' ')[0] ?? '';
+  const first = (hero: string) => figureName(heroName(campaign, hero));
   const mine = first(key);
   const alike = campaign.heroes.filter((hero) => hero.key !== key && first(hero.key) === mine);
   return alike.length ? heroName(campaign, key) : mine;

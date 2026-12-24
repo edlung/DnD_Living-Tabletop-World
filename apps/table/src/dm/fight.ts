@@ -2,10 +2,9 @@ import { attempt, spec, fighter } from './fight-attempt.ts';
 import type { Campaign } from '../data.ts';
 import { isCondition } from '../fight/conditions.ts';
 import { attackRangeFt, damageFormula, distanceFt, freeCellNear } from '../fight/rules.ts';
-import { h, icon, raw } from '../html.ts';
 import { show, type FightState } from '../link.ts';
 import { roll, type RollResult, type RollSpec } from '../roll.ts';
-import { dmText } from './cards.ts';
+import { saveBonus } from '../sheet.ts';
 import { initiativeRoll } from '../fight/initiative.ts';
 import {
   attackBlocked,
@@ -18,10 +17,8 @@ import {
   removeCondition,
   setConcentration,
 } from './fight-state.ts';
-import { gaugeLine } from './fight-gauge.ts';
-import { fightSheet, foeBlocks } from './fight-sheet.ts';
-import { areaPress, toggled } from './fight-area.ts';
-import { attackOf } from './fight-attacks.ts';
+import { areaPress, saveForThem, toggled } from './fight-area.ts';
+import { attackOf, burstsOf, foeOf, heroOf, sneakOf } from './fight-attacks.ts';
 import { turnPress } from './fight-owed.ts';
 import { hurt, typed } from './fight-keys.ts';
 import { chooseHealth } from './health-choice.ts';
@@ -39,12 +36,11 @@ import {
   type Local,
 } from './fight-store.ts';
 import { focus, ui, type Keypad } from './fight-ui.ts';
-import { defeatFork } from './forks.ts';
 import { riseAfter } from './fight-gentle.ts';
 import { summary } from './fight-summary.ts';
 import { write as writeJournal } from './journal.ts';
-import type { SpreadView } from './leaves.ts';
-import { fightBoard } from '../tv/views.ts';
+import { fightName } from './own-fight.ts';
+import { vigilPress } from './fight-vigil.ts';
 
 /**
  * A fight in the DM's book (offline Stages 1250, 1340; ADR 0078). Before it starts: a spread — how
@@ -59,46 +55,6 @@ import { fightBoard } from '../tv/views.ts';
 let roller: (spec: RollSpec) => RollResult = (spec) => roll(spec);
 export function useRoller(fn: (spec: RollSpec) => RollResult): void {
   roller = fn;
-}
-
-export function fightSpread(campaign: Campaign, key: string): SpreadView {
-  const encounter = encounterOf(campaign, key);
-  if (!encounter) return { head: 'Бои', left: raw(''), right: raw('') };
-  const found = local(campaign, encounter);
-  const head = `Бой · ${encounter.title}`;
-  if (found.started) {
-    focus(key);
-    return {
-      head,
-      left: raw(''),
-      right: raw(''),
-      sheet: fightSheet(campaign, encounter, found, ui),
-    };
-  }
-  return {
-    head,
-    left: h`<span class="eyebrow">Бой · ${campaign.places[encounter.location]?.name ?? ''}</span>
-      <h2 class="scene-title">${encounter.title}</h2>
-      ${gaugeLine(campaign, encounter)}
-      <div class="cast-row is-narrow-start"><button type="button" class="primary" data-act="start-fight" data-key="${key}">${icon('sword')}<span>Начать бой</span></button></div>
-      <section class="how"><h3>Как вести бой</h3>${dmText(encounter.trigger)}</section>
-      ${defeatFork(campaign, key)}
-      <section><h3>Противники</h3>${foeBlocks(encounter)}</section>`,
-    right: h`<div class="fight-panel" data-encounter="${key}">
-      <div class="fight-board-wrap">${fightBoard(campaign, found.state, true)}</div>
-      <p class="muted small">Фигуры можно переставлять пальцем или мышью — телевизор повторит.</p>
-      <div class="cast-row"><button type="button" class="primary" data-act="start-fight" data-key="${key}">${icon('sword')}<span>Начать бой</span></button></div>
-      <p class="muted">«Начать бой» бросит инициативу всем (героям — по их Ловкости), разложит бой на весь лист книги и выведет карту на телевизор.</p>
-    </div>`,
-  };
-}
-
-/** The sheet of the fight now open, for a redraw without turning the page. */
-export function fightSheetOf(campaign: Campaign, key: string): string | null {
-  const encounter = encounterOf(campaign, key);
-  if (!encounter) return null;
-  const found = local(campaign, encounter);
-  return found.started ? fightSheet(campaign, encounter, found, ui).text : null;
 }
 
 export function startFight(campaign: Campaign, key: string): void {
@@ -161,6 +117,12 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     commit(area);
     return 'redraw';
   }
+  // The saves nobody else makes: against death, and for a held spell.
+  const vigil = vigilPress(act, target, state, { campaign, encounter, ui, roll: roller });
+  if (vigil) {
+    if (vigil !== state) commit(vigil);
+    return 'redraw';
+  }
   // The turn passes — unless damage waits to be applied (playtest 2026-12-09, finding 2).
   const passed = turnPress(act, state, ui);
   if (passed === 'ui') return 'redraw';
@@ -183,7 +145,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       writeJournal(
         campaign,
         'fight',
-        `Бой «${encounter.title}» окончен: раундов ${String(after.rounds)}${fallen}`,
+        `${fightName(encounter)} окончен: раундов ${String(after.rounds)}${fallen}`,
         stood.length
           ? { bright: `${stood.map((l) => l.name).join(', ')} — с 0 хитов снова на ногах` }
           : {},
@@ -208,7 +170,8 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.mode = { kind: 'end' };
       return 'redraw';
     case 'fight-idle':
-      ui.mode = { kind: 'idle' };
+      ui.mode = (mode.kind === 'join' ? ui.waits : null) ?? { kind: 'idle' };
+      ui.waits = null;
       ui.notice = null;
       return 'redraw';
     case 'fight-notes':
@@ -218,6 +181,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.mode = { kind: 'log' };
       return 'redraw';
     case 'fight-join-open':
+      if (mode.kind === 'area' || mode.kind === 'target' || mode.kind === 'result') ui.waits = mode;
       ui.mode = { kind: 'join' };
       return 'redraw';
     case 'fight-pick':
@@ -273,6 +237,45 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.mode = { kind: 'result', attempt: { ...mode.attempt, damage: Math.max(0, result.total) } };
       return 'redraw';
     }
+    case 'fight-sneak': {
+      if (mode.kind !== 'result' || mode.attempt.damage === null) return false;
+      const by = fighter(state, mode.attempt.attacker);
+      const arm = attackOf(campaign, encounter, by, mode.attempt.attack)?.name;
+      const dice = by && sneakOf(heroOf(campaign, by), arm, mode.attempt.outcome === 'critical');
+      if (!dice) return false;
+      const extra = roller(spec(dice, `${by.name}: Скрытая атака`)).total;
+      const total = mode.attempt.damage + extra;
+      ui.mode = { ...mode, attempt: { ...mode.attempt, damage: total, sneaked: true } };
+      return 'redraw';
+    }
+    case 'fight-cast': {
+      const by = fighter(state, id);
+      const hero = by && heroOf(campaign, by);
+      const burst = hero ? burstsOf(hero)[Number(target.dataset['burst'] ?? 0)] : undefined;
+      if (!by || !burst || attackBlocked(by)) return false;
+      const thrown = roller(spec(burst.formula, `${by.name}: ${burst.name}`)).total;
+      ui.mode = {
+        kind: 'area',
+        step: 'who',
+        by: by.id,
+        value: String(Math.max(0, thrown)),
+        hit: {},
+        ask: { ability: burst.save, dc: burst.dc, title: burst.name, negates: burst.negates },
+      };
+      return 'redraw';
+    }
+    case 'fight-area-saves': {
+      if (mode.kind !== 'area' || !mode.ask) return false;
+      const { ability } = mode.ask;
+      ui.mode = saveForThem(state, mode, (f) => {
+        const hero = heroOf(campaign, f);
+        const bonus = hero
+          ? saveBonus(hero.sheet, ability)
+          : (foeOf(campaign, encounter, f)?.statBlock.savingThrows?.[ability] ?? 0);
+        return roll(spec(`1к20${bonus < 0 ? '' : '+'}${String(bonus)}`, f.name)).total;
+      });
+      return 'redraw';
+    }
     case 'fight-apply': {
       if (mode.kind !== 'result' || mode.attempt.damage === null) return false;
       commit(hurt(state, mode.attempt.target, mode.attempt.damage, mode.attempt.attacker));
@@ -325,7 +328,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     case 'fight-rounds': {
       if (mode.kind !== 'conditions') return false;
       const r = target.dataset['rounds'];
-      ui.mode = { ...mode, rounds: r === 'none' ? null : Number(r) };
+      ui.mode = { ...mode, rounds: r === 'none' ? null : Number(r), named: true };
       return 'redraw';
     }
     case 'fight-condition': {
@@ -335,7 +338,13 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       commit(
         has
           ? removeCondition(state, mode.target, condition)
-          : addCondition(state, mode.target, condition, mode.rounds),
+          : // One lies until one stands up: only a number the DM named ends it by itself.
+            addCondition(
+              state,
+              mode.target,
+              condition,
+              condition === 'prone' && !mode.named ? null : mode.rounds,
+            ),
       );
       ui.picked = mode.target;
       ui.mode = { kind: 'idle' };
@@ -381,8 +390,9 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       } else return false;
       commit(state);
       const added = state.fighters.find((f) => f.x === cell.x && f.y === cell.y);
-      ui.picked = added?.id ?? null;
-      ui.mode = { kind: 'idle' };
+      ui.picked = ui.waits ? null : (added?.id ?? null);
+      ui.mode = ui.waits ?? { kind: 'idle' };
+      ui.waits = null;
       return 'redraw';
     }
     default:

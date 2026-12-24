@@ -23,6 +23,9 @@ export function checkStyles(file: string, css: string): FloorFinding[] {
       if (up.type === 'atrule' && (up as AtRule).name === 'supports') return;
     found.push({ file, what: `outside @supports: ${decl.prop}: ${decl.value.slice(0, 80)}` });
   });
+  root.walkDecls(/^(?:translate|rotate|scale)$/, (decl) => {
+    found.push({ file, what: `${decl.prop}: as a property of its own (Chromium before 104)` });
+  });
   root.walkAtRules('media', (rule) => {
     if (/[<>]/.test(rule.params)) found.push({ file, what: `a range in @media ${rule.params}` });
   });

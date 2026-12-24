@@ -1,52 +1,101 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
+
+import { leafTo, sceneName, toPage } from './evening-steps.ts';
+import { openBook, press, seen, still } from './the-book.ts';
 
 /**
- * A scene as a script (ADR 0110, owner 2026-12-06): numbered steps in the order of play; a
- * person comes in with a look read aloud, a voice and a first line; a step's number marks it
- * played, a played step folds, the next is the one the table is on, and the book opens there
- * again after a reload; the last step turns to the next scene.
+ * A scene is played step by step (ADR 0110): numbered steps in the order of play over the pages of
+ * the scene; someone comes in with words to say and answers to give; a step's number marks it
+ * played, the next one is ringed, the book opens there again after a reload, and the scene's end
+ * leads to the next scene.
  */
+/** The numbers of the scene's steps, page after page. */
+async function numbers(page: Page): Promise<string[]> {
+  const all: string[] = [];
+  for (let i = 0; i < 8; i += 1) {
+    all.push(...(await page.locator('.spread > .leaf.l .st .tick').allInnerTexts()));
+    const name = await page.locator('.st').first().getAttribute('data-k');
+    const spread = name?.split('-')[1];
+    await press(page, '.turn.next');
+    const now = await page.locator('.st').first().getAttribute('data-k');
+    if (now?.split('-')[1] !== spread) break;
+  }
+  await press(page, '.turn.back');
+  return all;
+}
+const tick = (page: Page, n: number) => page.locator(`.spread > .leaf.l .st .tick[data-n="${n}"]`);
+
 test('a scene is played step by step, and the book remembers the step the table is on', async ({
   page,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  const dm = page.locator('.dm');
-  await page.locator('.bookmarks [data-act="contents"]').click();
-  await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
-  await expect(dm.locator('.chapter-title')).toBeVisible();
-  // The opening's own script: Shpul's talk and the step that leads to the first scene.
-  await expect(dm.locator('.script .step.is-talk')).toContainText('Если спросят');
-  await expect(dm.locator('.script .step.is-end')).toContainText('Конец вступления');
+  const errors = await openBook(page);
+  await toPage(page, 1, 'opening');
+  // The opening's own script: Shpul's talk with its answers, and the step that leads on.
+  await leafTo(page, '.st.k-talk');
+  await page.locator('.st.k-talk .open').click();
+  await expect(page.locator('.st.k-talk .asks')).toContainText('Спросят: кто ты такой');
+  await expect(page.locator('.leaf.r .qa')).toContainText('Почтовый лис, курьер');
+  await expect(page.locator('.leaf.r')).toContainText('О пустой кассете для записей Шпуль сегодня');
+  await leafTo(page, '.st.k-end');
 
-  await dm.locator('.scene-list button').nth(1).click();
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
-  const steps = dm.locator('.script > li.step');
-  await expect(steps).toHaveCount(10);
-  await expect(steps.first()).toContainText('Прочтите вслух');
-  const baker = steps.nth(3);
-  await expect(baker).toContainText('Пекарь');
-  await expect(baker).toContainText('по ситуации');
-  await expect(baker.locator('.say').first()).toContainText('Я третий раз выношу последний пирог');
-  await expect(dm.locator('.script details.other')).toHaveCount(2);
+  await toPage(page, 1, 2);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
+  expect(await numbers(page)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9', '10']);
 
-  // Three steps played: they fold, the fourth is the one the table is on.
-  for (const n of [1, 2, 3])
-    await dm.getByRole('button', { name: `Шаг ${n}: отметить сыгранным` }).click();
-  await expect(dm.locator('.script > li.step.is-done')).toHaveCount(3);
-  await expect(dm.locator('.script > li.step.is-done .step-body').first()).toBeHidden();
-  await expect(dm.locator('.script > li.step.is-now')).toHaveAttribute('data-n', '3');
+  await toPage(page, 1, 2);
+  await expect(page.locator('.st .aloud').first()).toBeVisible();
+  const baker = page.locator('.spread > .leaf.l .st', { hasText: 'Пекарь' }).filter({
+    has: page.locator('.tick[data-n="3"]'),
+  });
+  await leafTo(page, '.tick[data-n="3"]');
+  await expect(baker).toHaveClass(/\bmaybe\b/);
+  await expect(baker.locator('em')).toContainText('Если с ним заговорят');
+  await expect(baker.locator('.say')).toContainText('Я третий раз выношу последний пирог');
+  await baker.locator('.open').click();
+  await expect(page.locator('.leaf.r')).toContainText('повтор он помнит и совсем ему не рад');
+
+  // Five steps played: each number is an ink mark, the sixth is the one the table is on.
+  for (const n of [0, 1, 2, 3, 4]) {
+    await toPage(page, 1, 2);
+    await leafTo(page, `.tick[data-n="${n}"]`);
+    await tick(page, n).click();
+    await still(page);
+  }
+  await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', '5');
 
   await page.reload();
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
-  await expect(dm.locator('.script > li.step.is-done')).toHaveCount(3);
-  await expect(dm.locator('.script > li.step.is-now')).toBeInViewport();
+  await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', '5');
+  await expect(page.locator('.st.on')).toBeInViewport();
 
-  // A press on a played step's mark gives it back.
-  await dm.getByRole('button', { name: 'Шаг 2: сыгран, вернуть' }).click();
-  await expect(dm.locator('.script > li.step.is-done')).toHaveCount(2);
-  await expect(dm.locator('.script > li.step.is-now')).toHaveAttribute('data-n', '1');
+  // The marks stay, and a press on a played step's mark gives it back.
+  await toPage(page, 1, 2);
+  await leafTo(page, '.tick[data-n="1"]');
+  await expect(tick(page, 1)).toHaveAttribute('aria-pressed', 'true');
+  await tick(page, 1).click();
+  await expect(tick(page, 1)).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', '1');
 
   // The scene's end turns to the next scene.
-  await dm.locator('.step-next').click();
-  await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
+  await leafTo(page, '.st.k-end');
+  await page.locator('.st.k-end .open').click();
+  await expect(seen(page, '.onward').first()).toContainText('Пристань и маленький выбор');
+  await press(page, '.onward');
+  await expect(sceneName(page)).toHaveText('Пристань и маленький выбор');
+  expect(errors).toEqual([]);
+});
+
+test('a scene led by «Дальше» opens again at its own step', async ({ page }) => {
+  await openBook(page);
+  await toPage(page, 1, 2);
+  // Past the steps that wait for the table to come to them, up to the check.
+  for (let i = 0; i < 12; i += 1) {
+    if ((await page.locator('.st.on').getAttribute('class'))?.includes('k-roll')) break;
+    await press(page, '.onward');
+  }
+  await expect(page.locator('.st.on')).toHaveClass(/k-roll/);
+  const step = await page.locator('.st.on .tick').getAttribute('data-n');
+  await page.reload();
+  await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', step ?? '');
+  await page.locator('.st.on .tick').click();
+  await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', String(Number(step) + 1));
 });

@@ -1,34 +1,43 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
+import { fight, heroCode, openBook, phoneAt, press } from './the-book.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
+import { landed, leaf } from './phone-sheet.ts';
 
 /**
- * Offline Stage 1550 (ADR 0095): the fight's turn reaches the players' phones over the relay — who
- * acts and the round, «Вы следующий» for the hero right after, «Ваш ход!» for the hero whose turn
- * it is — and leaves them when the fight ends.
+ * The fight's turn reaches the players' phones over the relay (ADR 0095) — who acts and the round,
+ * «Вы следующий» for the hero right after, «Ваш ход!» for the hero whose turn it is — and leaves them
+ * when the fight ends. A finger that is down when the line comes still presses what it was on.
  */
+/** The order of turns in the book: who acts now, and who is after. */
+async function turnOf(page: Page, name: string): Promise<'yours' | 'next' | 'other'> {
+  const labels = await page
+    .locator('.bk .tents button')
+    .evaluateAll((tents) => tents.map((tent) => tent.getAttribute('aria-label') ?? ''));
+  const at = labels.findIndex((label) => label.endsWith(', ходит'));
+  expect(at).toBeGreaterThanOrEqual(0);
+  if (labels[at]?.startsWith(name)) return 'yours';
+  return labels[(at + 1) % labels.length]?.startsWith(name) ? 'next' : 'other';
+}
+
+async function endFight(page: Page): Promise<void> {
+  await press(page, '[data-act="fight-end-ask"]');
+  await press(page, '[data-act="fight-end"]');
+}
+
 test('a hero’s phone says whose turn it is, and when it is the hero’s own', async ({
   page,
   browser,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
-
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
+  const errors = await openBook(page);
+  const code = await heroCode(page);
+  const name = await page.locator('.leaf.r .hero-page h2').innerText();
+  const phone = await phoneAt(browser, code);
   await waitForLinkedPhone(phone);
   const line = phone.locator('.turn-line');
   await expect(line).toBeHidden();
 
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).first().click();
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
+  await fight(page);
 
   // The fight goes on: the line names who acts and the round; no number of the fight is on it.
   await expect(line).toBeVisible({ timeout: 10_000 });
@@ -38,78 +47,80 @@ test('a hero’s phone says whose turn it is, and when it is the hero’s own', 
   // Turn by turn until it is this hero's: the turn before says «Вы следующий», then «Ваш ход!».
   const words: string[] = [];
   for (let step = 0; step < 8; step += 1) {
-    const labels = await page
-      .locator('.faces .face')
-      .evaluateAll((faces) => faces.map((face) => face.getAttribute('aria-label') ?? ''));
-    const at = labels.findIndex((label) => label.endsWith(', ходит'));
-    const mine = labels[at]?.startsWith(name) ?? false;
-    const after = labels[(at + 1) % labels.length]?.startsWith(name) ?? false;
-    const word = mine ? 'yours' : after ? 'next' : 'other';
+    const word = await turnOf(page, name);
     await expect(line).toHaveAttribute('data-turn', word, { timeout: 10_000 });
     words.push(word);
-    if (mine) break;
-    await page.getByRole('button', { name: 'Следующий ход' }).click();
+    if (word === 'yours') break;
+    const now = page.locator('.bk .tents .now');
+    const was = (await now.getAttribute('data-k')) ?? '';
+    await press(page, '[data-act="fight-next"]');
+    await expect(now).not.toHaveAttribute('data-k', was);
   }
   expect(words.at(-1)).toBe('yours');
   await expect(line.locator('b')).toHaveText('Ваш ход!');
   if (words.length > 1) expect(words.at(-2)).toBe('next');
 
   // The fight ends: the line leaves the phone.
-  await page.getByRole('button', { name: 'Закончить бой' }).click();
-  await page.locator('[data-act="fight-end"]').click();
+  await endFight(page);
   await expect(line).toBeHidden({ timeout: 10_000 });
-  await phoneContext.close();
+  expect(errors).toEqual([]);
+  await phone.context().close();
 });
 
-/**
- * 2026-12-21: the turn's line comes into the card's head, and the head stands in the page's flow.
- * The card used to go down with it: a press whose finger was down when the line came was up on
- * another place, and the press was lost (`player/card-steady.ts`). The card stays where it is.
- */
+/** A fight begun on a phone whose sheet lies open at a button, with a finger already on it. */
+async function fingerDown(page: Page, phone: Page, selector: string) {
+  await waitForLinkedPhone(phone);
+  // The book's first word to the sheet (the level it leads) is in: the sheet is drawn as it stays.
+  await leaf(phone, 'diary');
+  await expect(phone.locator('.player-level')).toContainText('ведёт мастер', {
+    timeout: 10_000,
+  });
+  await leaf(phone, 'deeds');
+  await expect(phone.locator('.turn-line')).toBeHidden();
+  const button = phone.locator(selector).first();
+  await button.scrollIntoViewIfNeeded();
+  const at = await button.boundingBox();
+  if (!at) throw new Error(`${selector} was not drawn`);
+  await phone.mouse.move(at.x + at.width / 2, at.y + at.height / 2);
+  await phone.mouse.down();
+  await fight(page);
+  await expect(phone.locator('.turn-line')).toBeVisible({ timeout: 10_000 });
+  return { button, at };
+}
+
 test('a press that is down when the turn’s line comes still lands on its button', async ({
   page,
   browser,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
-  await waitForLinkedPhone(phone);
-  // The book's first word to the card (the level it leads) is in: the card is drawn as it stays.
-  await expect(phone.locator('.level-led')).toBeVisible({ timeout: 10_000 });
-  const line = phone.locator('.turn-line');
-  await expect(line).toBeHidden();
-  const hp = Number(await phone.locator('.hp-now').textContent());
-  const minus = phone.getByRole('button', { name: 'Минус хит' });
-  const at = await minus.boundingBox();
-  if (!at) throw new Error('«Минус хит» was not drawn');
-
-  // The finger goes down on «−», and while it is down the fight starts in the DM's book.
-  await phone.mouse.move(at.x + at.width / 2, at.y + at.height / 2);
-  await phone.mouse.down();
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).first().click();
-  await expect(line).toBeVisible({ timeout: 10_000 });
-
-  // The line is there and the button is still under the finger: the press takes one hit point.
-  const after = await minus.boundingBox();
+  await openBook(page);
+  const phone = await phoneAt(browser, await heroCode(page));
+  // Even dice in the book: Tess is the quickest, so the fight does not begin with this hero's turn
+  // (that one opens the board on the phone by itself).
+  await page.evaluate(() => {
+    const real = crypto.getRandomValues.bind(crypto);
+    Object.defineProperty(crypto, 'getRandomValues', {
+      configurable: true,
+      value: (array: Uint32Array<ArrayBuffer>) =>
+        array instanceof Uint32Array ? array.fill(9) : real(array),
+    });
+  });
+  const { button, at } = await fingerDown(page, phone, '.stats [data-p="roll"]');
+  // The line is there and the button is still under the finger: the press throws the check.
+  const after = await button.boundingBox();
   expect(Math.abs((after?.y ?? 0) - at.y)).toBeLessThanOrEqual(1);
   await phone.mouse.up();
-  await expect(phone.locator('.hp-now')).toHaveText(String(hp - 1));
+  await expect(phone.locator('.throw')).toHaveAttribute('aria-label', 'Бросок: Сила');
+  await landed(phone);
 
-  // Further down the card the line leaves with the fight, and the card stays there too (a browser
-  // that anchors the scroll by itself is not helped a second time).
-  await phone.evaluate(() => {
-    window.scrollTo(0, 400);
+  // Further down the sheet the line leaves with the fight, and the sheet stays there too.
+  await phone.locator('.sheet').evaluate((sheet) => {
+    sheet.scrollTop = 400;
   });
-  const attacks = phone.locator('.panel.attacks');
-  const down = (await attacks.boundingBox())?.y ?? 0;
-  await page.getByRole('button', { name: 'Закончить бой' }).click();
-  await page.locator('[data-act="fight-end"]').click();
-  await expect(line).toBeHidden({ timeout: 10_000 });
-  expect(Math.abs(((await attacks.boundingBox())?.y ?? 0) - down)).toBeLessThanOrEqual(1);
-  await phoneContext.close();
+  const features = phone.locator('.panel.features');
+  const down = (await features.boundingBox())?.y ?? 0;
+  await endFight(page);
+  await expect(phone.locator('.turn-line')).toBeHidden({ timeout: 10_000 });
+  // A scroll is set in whole points: two lines that left leave a point of difference at most each.
+  expect(Math.abs(((await features.boundingBox())?.y ?? 0) - down)).toBeLessThanOrEqual(2);
+  await phone.context().close();
 });

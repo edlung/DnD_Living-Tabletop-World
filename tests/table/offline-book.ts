@@ -40,3 +40,25 @@ export async function missingBookFiles(page: Page, id: string, files: string[]) 
     { id, files },
   );
 }
+
+/** The pictures of a book's own dress this device did not keep (`ltw-grimoire`, ADR 0118). */
+export async function missingDress(page: Page, id: string): Promise<string[]> {
+  return page.evaluate(async (id) => {
+    const cache = await caches.open('ltw-grimoire');
+    const answer =
+      (await fetch('grimoire/files.json').catch(() => null)) ??
+      (await cache.match('grimoire/files.json'));
+    const list = (await answer?.json()) as Record<string, Record<string, string>> | undefined;
+    const dress = Object.keys(list?.[id] ?? {});
+    // The starter book's dress lies with the page itself, in the worker's own cache.
+    const kept = await Promise.all(dress.map((path) => caches.match(path)));
+    return dress.length ? dress.filter((_, i) => !kept[i]) : ['no dress is listed'];
+  }, id);
+}
+
+/** The version of the whole copy this device keeps of a book; undefined while there is none. */
+export const keptVersion = (page: Page, id: string): Promise<string | undefined> =>
+  page.evaluate(async (id) => {
+    const cache = await caches.open('ltw-table-books');
+    return (await cache.match(`packs/${id}/.kept-version`))?.text();
+  }, id);

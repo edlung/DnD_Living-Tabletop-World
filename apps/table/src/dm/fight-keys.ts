@@ -16,10 +16,8 @@ const fighter = (state: FightState, id: string | undefined) =>
 export function hurt(state: FightState, target: string, amount: number, by?: string): FightState {
   const result = damage(state, target, amount, by);
   const t = fighter(result.state, target);
-  ui.notice =
-    result.concentration !== null && t
-      ? `${t.name} держит концентрацию: спасбросок Телосложения, Сл ${String(result.concentration)}`
-      : null;
+  ui.notice = null;
+  ui.hold = result.concentration !== null && t ? { id: t.id, dc: result.concentration } : null;
   return result.state;
 }
 

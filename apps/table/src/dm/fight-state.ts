@@ -89,7 +89,8 @@ function endTurnOf(state: FightState, index: number): FightState {
 export function nextTurn(state: FightState): FightState {
   const count = state.fighters.length;
   if (count === 0) return state;
-  let next = endTurnOf(state, state.turn);
+  // What the last one did was told in their turn; what ends with the turn is told now.
+  let next = endTurnOf({ ...state, event: null }, state.turn);
   const actor = state.fighters[state.turn];
   if (actor?.walked || actor?.dash)
     next = update(next, actor.id, (f) => ({ ...f, walked: 0, lastMove: 0, dash: false }));
@@ -104,19 +105,16 @@ export function nextTurn(state: FightState): FightState {
   return round > state.round ? write(next, { text: `Раунд ${String(round)}` }) : next;
 }
 
-/** A foe's hit points changed by `delta`, kept between 0 and the maximum; heroes are left alone. */
-export function changeHp(state: FightState, id: string, delta: number): FightState {
-  const f = state.fighters.find((x) => x.id === id);
-  if (!f || !keptHere(f)) return state;
-  return delta < 0 ? damage(state, id, -delta).state : heal(state, id, delta);
-}
-
 export interface Damaged {
   readonly state: FightState;
   /** The concentration saving throw's difficulty, when the creature was concentrating. */
   readonly concentration: number | null;
   readonly fell: boolean;
 }
+
+/** «Смотритель → Финн: 6 урона»: names stay as they are, whoever they belong to. */
+const woundWords = (name: string, dealt: number, by: string | undefined): string =>
+  by ? `${by} → ${name}: ${String(dealt)} урона` : `${name} получает ${String(dealt)} урона`;
 
 /**
  * Damage to a creature whose hit points the book keeps: temporary hit points take it first, the
@@ -131,7 +129,7 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
   const byName = state.fighters.find((x) => x.id === by)?.name;
   const from = by ? { by } : {};
   if (f.hp === null || !keptHere(f)) {
-    const text = `${f.name} получает ${String(dealt)} урона${byName ? ` от: ${byName}` : ''}`;
+    const text = woundWords(f.name, dealt, byName);
     const said = f.kind === 'hero' ? { declared: true } : {};
     const next = write(state, { text, public: true, ...from, to: id, amount: dealt, ...said });
     return { state: next, concentration, fell: false };
@@ -151,7 +149,7 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
   next = write(next, {
     text:
       f.kind === 'hero'
-        ? `${f.name} получает ${String(dealt)} урона${byName ? ` от: ${byName}` : ''}`
+        ? woundWords(f.name, dealt, byName)
         : `${f.name}: −${hits(dealt)} (${String(hp)}/${String(f.maxHp ?? hp)})`,
     ...(f.kind === 'hero' ? { public: true } : {}),
     ...from,
@@ -159,7 +157,7 @@ export function damage(state: FightState, id: string, amount: number, by?: strin
     amount: dealt,
   });
   if (fell) {
-    const text = f.kind === 'hero' ? `${f.name} падает без сознания` : `${f.name} повержен`;
+    const text = f.kind === 'hero' ? `${f.name} падает без сознания` : `${f.name} падает`;
     next = write(next, { text, public: true, fell: id });
   }
   return { state: next, concentration: fell ? null : concentration, fell };
@@ -411,11 +409,13 @@ export function heroStatus(
       text: `${f.name}: хиты переданы телефону (${String(status.hp)}/${String(status.max)})`,
     });
   // What the phone took off, for the summary: the DM's number is only said (finding 12).
-  if (was !== null && !f.byDm && f.heard !== undefined && status.hp + accounted < was)
+  // Another class or level moves the maximum, and the hit points with it: that is no wound.
+  const stood = was === null ? 0 : Math.max(0, was + status.max - (f.maxHp ?? status.max));
+  if (was !== null && !f.byDm && f.heard !== undefined && status.hp + accounted < stood)
     next = write(next, {
-      text: `${f.name}: на телефоне −${String(was - status.hp - accounted)} (${String(status.hp)}/${String(status.max)})`,
+      text: `${f.name}: на телефоне −${String(stood - status.hp - accounted)} (${String(status.hp)}/${String(status.max)})`,
       to: f.id,
-      lost: was - status.hp - accounted,
+      lost: stood - status.hp - accounted,
     });
   if (was !== null && was > 0 && status.hp === 0)
     next = write(next, { text: `${f.name} падает без сознания`, public: true, fell: f.id });

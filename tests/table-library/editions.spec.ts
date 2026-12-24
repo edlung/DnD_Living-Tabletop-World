@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 async function openEdition(page: Page, name: string) {
   const opened = page.context().waitForEvent('page');
-  await page.locator('.site-editions').getByRole('link', { name, exact: true }).click();
+  await page.locator('.is-editions').getByRole('link', { name, exact: true }).click();
   return opened;
 }
 
@@ -11,9 +11,7 @@ test('the three-hero book, TV and player work separately from the shelf', async 
   const playerScripts: string[] = [];
   page.context().on('weberror', (error) => errors.push(error.error().message));
   await page.goto('/');
-  const shelf = page.locator('.shelf-book[data-book="lighthouse"]');
-  await expect(shelf.locator('[data-open="dm"]')).toHaveAttribute('href', '#dm-lighthouse');
-  await expect(shelf.locator('[data-open="player"]')).toHaveAttribute('href', '#player-lighthouse');
+  await expect(page.locator('.stand[href="#start-lighthouse"]')).toBeVisible();
   const dm = await openEdition(page, 'Стол мастера');
   await expect(dm.getByRole('heading', { name: 'Ваш стол на празднике' })).toBeVisible();
   await dm.getByRole('button', { name: /^Экран стола/ }).click();
@@ -36,8 +34,8 @@ test('the three-hero book, TV and player work separately from the shelf', async 
   expect(errors).toEqual([]);
 
   await page.setViewportSize({ width: 360, height: 780 });
-  await page.locator('.site-editions summary').click();
-  await expect(page.locator('.site-editions [download]')).toHaveCount(2);
+  await page.locator('.is-editions summary').click();
+  await expect(page.locator('.is-editions [download]')).toHaveCount(2);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
@@ -48,7 +46,7 @@ test('illustrated books are linked and optional files stay out of the first down
   const worker = await request.get('/sw.js');
   expect(await worker.text()).not.toMatch(/"\.\/(?:illustrated|downloads|lighthouse)\//);
   await page.goto('/');
-  const books = await openEdition(page, 'Иллюстрированные материалы 55 кампаний для мастера');
+  const books = await openEdition(page, 'Открыть');
   await expect(books.locator('a.cover')).toHaveCount(55);
   await books.locator('a[href="lighthouse.html"]').click();
   await expect(books.locator('h1')).toContainText('Маяк Между Ветрами');

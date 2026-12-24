@@ -1,109 +1,158 @@
 import { expect, test } from '@playwright/test';
 
+import { keptTable, sceneName, toPage } from './evening-steps.ts';
+import { begin, openBook, press, seen, still, tab } from './the-book.ts';
+
 /**
- * Offline Stage 1380 (ADR 0082): the evening's log written by the book itself, «в прошлый раз» when
- * the book opens on a new evening, and the pace line on a scene.
+ * The chronicle writes itself (ADR 0082, ADR 0093): what a new evening is told of the last one, that
+ * reading ahead leaves no line, that the table's first act begins an evening and a press ends it,
+ * and that an evening which was only a try is taken out.
  */
+const DAY = 26 * 3_600_000;
+
 test('a book opened on a new evening tells what happened last time and opens where it stopped', async ({
   page,
 }) => {
-  const day = Date.now() - 26 * 3_600_000;
-  const lines = [
-    { at: day, kind: 'scene', text: 'Вечер первый', leaf: 'chapter:1', chapter: 1 },
-    { at: day + 600_000, kind: 'fight', text: 'Бой «Смотрители причала» окончен: раундов 3' },
-    {
-      at: day + 1_800_000,
-      kind: 'scene',
-      text: 'Вечер первый · вторая сцена',
-      leaf: 'scene:1:1',
-      chapter: 1,
-    },
-  ];
-  await page.addInitScript((seed) => {
-    if (sessionStorage.getItem('seeded')) return;
-    localStorage.setItem('ltw-table:journal:lighthouse', JSON.stringify(seed));
-    sessionStorage.setItem('seeded', '1');
-  }, lines);
-  await page.goto('/#dm-lighthouse');
-  await expect(page.locator('.toast')).toContainText('Прошлый вечер за столом');
-  await page.locator('.toast').getByRole('button', { name: 'В прошлый раз' }).click();
-  const slip = page.getByRole('dialog', { name: 'Журнал вечеров' });
+  const at = Date.now() - DAY;
+  await keptTable(page, {
+    'journal:lighthouse': [
+      { at, kind: 'scene', text: 'Вечер первый', leaf: 'chapter:1', chapter: 1 },
+      { at: at + 600_000, kind: 'fight', text: 'Бой «Смотрители причала» окончен: раундов 3' },
+      {
+        at: at + 1_800_000,
+        kind: 'scene',
+        text: 'Вечер первый · вторая сцена',
+        leaf: 'scene:1:1',
+        chapter: 1,
+      },
+    ],
+  });
+  const errors = await openBook(page);
+  // The first page offers to tell the table of the last evening; nothing is begun by opening.
+  await expect(page.locator('.gather')).toBeVisible();
+  await expect(seen(page, '[data-act="cast"][data-view*="told"]').first()).toBeVisible();
+  await tab(page, 'journal');
+  await press(page, '[data-act="journal"]');
+  const slip = page.getByRole('dialog', { name: 'Летопись вечеров' });
   const last = slip.locator('.last-time');
   await expect(last).toContainText('Остановились: Вечер первый · вторая сцена');
   await expect(last).toContainText('Бой «Смотрители причала» окончен');
-  await last.getByRole('button', { name: 'Открыть, где остановились' }).click();
+  await last.locator('[data-act="go"]').click();
   await expect(slip).toHaveCount(0);
-  await expect(page.locator('.page.left .page-body')).toContainText('Сцена 2 из');
+  await still(page);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
 
-  // The new evening is not begun yet: the DM may be reading. Once begun from the middle of a
-  // chapter it is on time, not «ahead».
-  await expect(page.locator('.pace.is-idle')).toContainText('Вечер не начат');
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  await expect(page.locator('.toast').last()).toContainText('Вечер начат');
+  // The new evening is not begun yet: the master may be reading. It begins from this very scene.
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await tab(page, 'gather');
+  await expect(seen(page, '[data-act="g-begin"]').first()).toContainText('Три одинаковых звона');
+  await begin(page);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер идёт');
+  expect(errors).toEqual([]);
+});
+
+test('a scene says how the evening goes against the book’s plan', async ({ page }) => {
+  await openBook(page);
+  await toPage(page, 1, 2);
+  await tab(page, 'gather');
+  await press(page, '[data-act="g-begin"][data-at]');
+  // Begun from the middle of a chapter it is on time, not «ahead».
+  await expect(page.locator('.pace')).toContainText('в графике');
+  // Half an hour later than the scene's own stretch the page says so.
+  await page.evaluate(() => {
+    const key = 'ltw-table:journal:lighthouse';
+    const lines = JSON.parse(localStorage.getItem(key) ?? '[]') as { at: number }[];
+    const back = lines.map((line) => ({ ...line, at: line.at - 80 * 60_000 }));
+    localStorage.setItem(key, JSON.stringify(back));
+  });
+  await page.reload();
+  await expect(page.locator('.pace')).toContainText('отстаёте на');
+  // «С этой минуты» counts anew from this scene.
+  await press(page, '[data-act="pace-reset"]');
   await expect(page.locator('.pace')).toContainText('в графике');
 });
 
 test('reading ahead is not logged; the table’s first act begins the evening, a press ends it', async ({
   page,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="story"]').click();
-  // Offline Stage 1530 (ADR 0093): the evening's opening and a scene read ahead of the evening.
-  await expect(page.locator('.pace.is-idle')).toContainText('книгу можно читать заранее');
-  await page.locator('[data-act="next"]').click();
-  await expect(page.locator('.pace.is-idle')).toBeVisible();
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  const slip = page.getByRole('dialog', { name: 'Журнал вечеров' });
-  await expect(slip).toContainText('Журнал пуст');
+  const errors = await openBook(page);
+  await tab(page, 'story');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await toPage(page, 1, 1);
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await tab(page, 'journal');
+  await expect(page.locator('.annals li')).toHaveCount(0);
+  await press(page, '[data-act="journal"]');
+  const slip = page.getByRole('dialog', { name: 'Летопись вечеров' });
+  await expect(slip).toContainText('Летопись пуста');
   await expect(slip.locator('.journal-evening')).toHaveCount(0);
   await page.keyboard.press('Escape');
 
   // A picture on the TV is the table's act: the evening begins with the scene open then.
-  await page.locator('.page.right .cast').first().click();
+  await tab(page, 'story');
+  await seen(page, '.toTable').first().click();
   await expect(page.locator('.toast').last()).toContainText('Вечер начат');
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  const evening = slip.locator('.journal-evening').first();
-  await expect(evening.locator('li[data-kind="scene"]')).toHaveCount(1);
-  await expect(evening.locator('li[data-kind="tv"]').first()).toContainText('На ТВ:');
-  await expect(slip.locator('.journal-now')).toContainText('Вечер идёт');
-  await page.keyboard.press('Escape');
-
-  await page.locator('[data-act="next"]').click();
-  await expect(page.locator('.pace')).not.toHaveClass(/is-idle/);
-  await page.getByRole('button', { name: 'С этой минуты' }).click();
-  await expect(page.locator('.pace')).toContainText('в графике');
+  await tab(page, 'journal');
+  await expect(page.locator('.annals li.is-scene')).toHaveCount(1);
+  await expect(page.locator('.annals li.is-scene')).toContainText('Ваш стол на празднике');
+  await expect(page.locator('.annals li.is-tv').first()).toContainText('На столе:');
+  await expect(page.locator('.leaf.r')).toContainText('Вечер идёт');
 
   // «Закончить вечер»: the next scene opened is reading again, and the evening is «в прошлый раз».
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  await slip.getByRole('button', { name: 'Закончить вечер' }).click();
+  await press(page, '[data-act="evening-end"]');
+  await tab(page, 'journal');
+  await expect(page.locator('.annals li.is-end')).toContainText('Вечер закончен');
+  await press(page, '[data-act="journal"]');
   await expect(slip.locator('.journal-now')).toHaveCount(0);
   await expect(slip.locator('.last-time')).toBeVisible();
-  await expect(slip.locator('li[data-kind="end"]')).toHaveText(/Вечер закончен/);
   await page.keyboard.press('Escape');
-  await expect(page.locator('.pace.is-idle')).toBeVisible();
+  const lines = await page.locator('.annals li').count();
+  await toPage(page, 1, 2);
+  await expect(page.locator('.leaf.r .run')).not.toContainText('Вечер идёт');
+  await tab(page, 'journal');
+  await expect(page.locator('.annals li')).toHaveCount(lines);
+  expect(errors).toEqual([]);
 });
 
 test('an evening that was only a try of the book is taken out', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="story"]').click();
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  // The toast's own way back.
+  await openBook(page);
+  await tab(page, 'story');
+  await seen(page, '.toTable').first().click();
+  // The notice's own way back.
   await page.locator('.toast').last().getByRole('button', { name: 'Это проба' }).click();
-  await expect(page.locator('.pace.is-idle')).toBeVisible();
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  const slip = page.getByRole('dialog', { name: 'Журнал вечеров' });
-  await expect(slip).toContainText('Журнал пуст');
-  await page.keyboard.press('Escape');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await tab(page, 'journal');
+  await expect(page.locator('.annals li')).toHaveCount(0);
 
-  // And the slip's: the first press asks, the second takes the evening out.
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
+  // And the slip's, for an evening begun by its seal: the first press asks, the second takes it out.
+  await tab(page, 'gather');
+  await begin(page);
+  await tab(page, 'journal');
+  await press(page, '[data-act="journal"]');
+  const slip = page.getByRole('dialog', { name: 'Летопись вечеров' });
   const drop = slip.locator('[data-journal="drop"]');
   await drop.click();
   await expect(drop).toHaveText('Нажмите ещё раз — записи этого вечера сотрутся');
   await expect(slip.locator('.journal-evening')).toHaveCount(1);
   await drop.click();
-  await expect(slip).toContainText('Журнал пуст');
+  await expect(slip).toContainText('Летопись пуста');
   await page.keyboard.press('Escape');
-  await expect(page.locator('.pace.is-idle')).toBeVisible();
+  await expect(page.locator('.leaf.r')).toContainText('Вечер не начат');
+  await expect(page.locator('.annals li')).toHaveCount(0);
+});
+
+test('the evening begins at the page the master has opened', async ({ page }) => {
+  await openBook(page);
+  await begin(page);
+  await toPage(page, 1, 'ending');
+  await press(page, '.close-evening [data-act="evening-end"]');
+  await toPage(page, 1, 2);
+  await tab(page, 'gather');
+  // The great seal goes on by the book; the page that lies open can be begun with as well.
+  await expect(seen(page, '[data-act="g-begin"]').first()).toContainText('Начать вечер второй');
+  const here = '[data-act="g-begin"][data-at]';
+  await expect(seen(page, here)).toContainText('Три одинаковых звона');
+  await press(page, here);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
 });

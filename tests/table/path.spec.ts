@@ -1,52 +1,79 @@
 import { expect, test } from '@playwright/test';
 
-/**
- * Offline Stage 1420 (ADR 0086): the path through the evenings on the contents page — where the
- * ribbon lies, the evenings marked played, the next by the book, the clues the table found and the
- * days the log saw an evening. Marks are the DM's and stay through a reload.
- */
-test('the contents page shows the path and follows the DM’s marks', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.getByRole('button', { name: 'Оглавление' }).click();
-  const rows = page.locator('.path-row');
-  await expect(page.locator('.path-sum')).toContainText('Сыграно 0 из 12 вечеров');
-  await expect(rows.first()).toHaveClass(/is-next/);
-  await expect(rows.first().locator('.path-hint')).toHaveText('Дальше по книге');
+import { toPage } from './evening-steps.ts';
+import { begin, openBook, press, seen, tab } from './the-book.ts';
 
-  // The first evening: open it, find a clue, lay the ribbon at its end and mark it played.
-  await rows.first().locator('.path-go').click();
-  // The evening is begun, so that the log sees it (offline Stage 1530).
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  for (let i = 0; i < 12 && !(await page.locator('.close-evening').isVisible()); i += 1)
-    await page.keyboard.press('ArrowRight');
+/**
+ * The path through the evenings (ADR 0086): where the table is, the evenings marked played, the next
+ * one by the book and the finds the table has. The marks are the master's and stay through a reload.
+ */
+test('the contents show the path and follow the master’s marks', async ({ page }) => {
+  const errors = await openBook(page);
+  const rows = page.locator('.toc > li');
+  await tab(page, 'contents');
+  await expect(rows).toHaveCount(12);
+  await expect(page.locator('.toc li.told')).toHaveCount(0);
+  await expect(page.locator('.toc li.here')).toHaveCount(0);
+
+  // The first evening: begin it, go to its end, lay the ribbon there and mark it played by hand.
+  await tab(page, 'gather');
+  await begin(page);
+  await toPage(page, 1, 'ending');
+  await expect(page.locator('.leaf.l .ribbon')).toHaveCount(0);
   // The single steps of «Закончить вечер» stay under «По отдельности» (playtest finding 14).
   await page.locator('.close-evening .close-apart summary').click();
-  await page.getByRole('button', { name: 'Заложить ленту' }).click();
-  await page.locator('.close-evening .close-apart summary').click();
-  await page.locator('.played-mark').click();
+  await press(page, '.close-evening [data-act="ribbon"]');
+  await expect(page.locator('.leaf.l .ribbon')).toBeVisible();
+  await press(page, '.close-evening .played-mark');
   await expect(page.locator('.played-mark')).toHaveAttribute('aria-pressed', 'true');
-  await page.locator('.bookmark[data-part="clues"]').click();
-  // How a clue is found is said in Russian, not as the data's method word.
-  await expect(page.locator('#clue-harbor-log')).toContainText('Как найти. Осмотреть место.');
-  await expect(page.locator('#clue-harbor-log')).not.toContainText('inspect');
-  const found = page.locator('#clue-harbor-log .found-toggle');
+
+  // How a find is made is said in Russian, not as the data's method word.
+  await tab(page, 'journal');
+  await press(page, '[data-act="g-tab"][data-tab="finds"]');
+  await press(page, '[data-act="g-find"][data-key="harbor-log"]');
+  await expect(page.locator('.leaf.r')).toContainText('Как найти. Осмотреть место.');
+  await expect(page.locator('.leaf.r')).not.toContainText('inspect');
+  const found = page.locator('.finds .tick[data-key="harbor-log"]');
   await found.click();
   await expect(found).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.leaf.l .tool')).toContainText('Найдено 1 из 22');
 
-  await page.getByRole('button', { name: 'Оглавление' }).click();
-  await expect(page.locator('.path-sum')).toContainText('Сыграно 1 из 12 вечеров');
-  await expect(page.locator('.path-sum')).toContainText('дальше по книге: Вечер второй');
-  await expect(rows.first()).toHaveClass(/is-here/);
-  await expect(rows.first().locator('.path-hint')).toContainText(
-    'Лента здесь · сыгран · улики: найдено 1 из 2 · в журнале:',
-  );
-  await expect(rows.nth(1).locator('.path-hint')).toHaveText('Дальше по книге');
+  await tab(page, 'contents');
+  await expect(rows.first()).toHaveClass(/\btold\b/);
+  await expect(rows.first()).toHaveClass(/\bhere\b/);
+  await expect(rows.first()).toContainText('сыгран');
+  await expect(rows.nth(1)).not.toContainText('сыгран');
 
-  // «Сыгран» beside an evening on the contents page, kept through a reload.
-  await rows.nth(1).locator('.played-toggle').click();
+  // Another evening played without this book is marked at its own end, and it stays.
+  await toPage(page, 2, 'ending');
+  await page.locator('.close-evening .close-apart summary').click();
+  await press(page, '.close-evening .played-mark');
   await page.reload();
-  await page.getByRole('button', { name: 'Оглавление' }).click();
-  await expect(rows.nth(1).locator('.played-toggle')).toHaveAttribute('aria-pressed', 'true');
-  await expect(rows.nth(2).locator('.path-hint')).toHaveText('Дальше по книге');
-  await expect(page.locator('.path-sum')).toContainText('Сыграно 2 из 12 вечеров');
+  await tab(page, 'contents');
+  await expect(page.locator('.toc li.told')).toHaveCount(2);
+  await expect(rows.nth(1)).toHaveClass(/\btold\b/);
+  await tab(page, 'journal');
+  await expect(seen(page, '[data-act="g-tab"][data-tab="finds"]').first()).toContainText('1 из 22');
+  expect(errors).toEqual([]);
+});
+
+test('the contents say what is next, what was found and when it was played', async ({ page }) => {
+  await openBook(page);
+  const rows = page.locator('.toc > li');
+  await tab(page, 'contents');
+  await expect(page.locator('.leaf.l')).toContainText('Сыграно 0 из 12 вечеров');
+  await expect(rows.first()).toContainText('дальше по книге');
+  await tab(page, 'gather');
+  await begin(page);
+  await toPage(page, 1, 'ending');
+  await page.locator('.close-evening .close-apart summary').click();
+  await press(page, '.close-evening .played-mark');
+  await tab(page, 'journal');
+  await press(page, '[data-act="g-tab"][data-tab="finds"]');
+  await page.locator('.finds .tick[data-key="harbor-log"]').click();
+  await tab(page, 'contents');
+  await expect(page.locator('.leaf.l')).toContainText('Сыграно 1 из 12 вечеров');
+  await expect(rows.first()).toContainText('найдено 1 из 2');
+  await expect(rows.first()).toContainText(String(new Date().getDate()));
+  await expect(rows.nth(1)).toContainText('дальше по книге');
 });

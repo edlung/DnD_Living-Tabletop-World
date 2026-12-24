@@ -36,9 +36,18 @@ export class StateFileError extends Error {}
 const parts = new Set(
   (
     'hero herolevel heroat heroname herohp heroclass herocopy heardclass fromdm gifts hurts hurt-receipts hurt-seen ' +
-    'page pagekey ribbon ribbonkey story storykey who level leveltold party journal notes played found steps-played outcomes postcards fight pace'
+    'page pagekey ribbon ribbonkey story storykey who level leveltold party journal notes played found steps-played outcomes postcards fight pace growth rumours given ownfights ownheroes lift ownsaid'
   ).split(' '),
 );
+/** The words of a story the master wrote (ADR 0124): every group of it plays the same ones. */
+const STORY = `${STATE_PREFIX}ownbook:`;
+const written = (text: string | null): number => {
+  try {
+    return Number((JSON.parse(text ?? '{}') as { changed?: unknown }).changed) || 0;
+  } catch {
+    return 0;
+  }
+};
 const groupPattern = /^([a-z0-9][a-z0-9-]{0,63})(?:\.([1-9]\d?))?$/;
 function metadata(text: string | null) {
   try {
@@ -78,7 +87,8 @@ export function saveGroupState(storage: Storage, group: string, now = new Date()
   for (let i = 0; i < storage.length; i++) {
     const k = storage.key(i);
     if (!k?.startsWith(STATE_PREFIX)) continue;
-    if (belongs(k, group)) entries[k] = storage.getItem(k) ?? '';
+    // The story itself goes along with the group that plays it (ADR 0124).
+    if (belongs(k, group) || k === STORY + (parsed[1] ?? '')) entries[k] = storage.getItem(k) ?? '';
   }
   const own = metadata(storage.getItem(groups)).find((g) => g.n === n) ?? { n, name: '', made: 0 };
   entries[groups] = JSON.stringify({ list: [own], active: n });
@@ -117,7 +127,7 @@ function accepted(text: string): {
       if (key === STATE_PREFIX + 'groups:' + (parsed[1] ?? '')) {
         return metadata(value).some((g) => g.n === Number(parsed[2] ?? 0));
       }
-      if (!belongs(key, group)) return false;
+      if (!belongs(key, group) && key !== STORY + (parsed[1] ?? '')) return false;
     }
     try {
       JSON.parse(value);
@@ -154,6 +164,8 @@ export function loadState(storage: Storage, text: string): number {
       }
       continue;
     }
+    // One group's file never takes back what was written into its story since.
+    if (parsed && key.startsWith(STORY) && written(storage.getItem(key)) > written(value)) continue;
     storage.setItem(key, value);
   }
   return entries.length;

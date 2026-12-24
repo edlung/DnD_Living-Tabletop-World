@@ -37,9 +37,21 @@ const DEFAULT: Choice = {
   skip: [],
 };
 
+const onceKey = (campaign: string): string => `print-once:${campaign}`;
+/** «Напечатать хронику»: the next printing opens with this part alone. */
+export function printOnly(campaign: string, part: Part): void {
+  store.set(onceKey(campaign), part);
+}
+
 export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
   const key = `print:${campaign.id}`;
-  let choice: Choice = { ...DEFAULT, ...store.get<Partial<Choice>>(key, {}) };
+  const kept: Choice = { ...DEFAULT, ...store.get<Partial<Choice>>(key, {}) };
+  // A link that names one thing opens with that thing alone; what was chosen before stays kept.
+  const only = store.get<string | null>(onceKey(campaign.id), null);
+  store.drop(onceKey(campaign.id));
+  let choice: Choice = isPart(only ?? undefined)
+    ? { ...kept, ...Object.fromEntries(PARTS.map((part) => [part, part === only])) }
+    : kept;
   const played = chronicleEvenings(campaign);
   host.innerHTML = h`<div class="print-screen">
     <div class="print-bar" role="region" aria-label="Что напечатать">
@@ -75,11 +87,12 @@ export function mountPrint(host: HTMLElement, campaign: Campaign): () => void {
     }
     const picked = campaign.heroes.filter((x) => !choice.skip.includes(x.key));
     const heroes = choice.heroes ? picked : [];
-    const paths = choice.paths && campaign.growth ? picked : [];
+    // A hero of the table's own has no path in the book (ADR 0122).
+    const paths = choice.paths ? picked.filter((x) => campaign.growth?.heroes[x.key]) : [];
     const handouts = choice.handouts ? campaign.handouts.length : 0;
     const chronicle = choice.chronicle && played > 0;
     pages.innerHTML =
-      h`${picked.map((hero) => h`${choice.heroes ? heroSheet(campaign, hero) : ''}${paths.length ? pathSheet(campaign, hero) : ''}`)}${choice.memo ? dmMemo(campaign) : ''}${choice.handouts ? handoutPages(campaign) : ''}${chronicle ? chroniclePage(campaign) : ''}`.text;
+      h`${picked.map((hero) => h`${choice.heroes ? heroSheet(campaign, hero) : ''}${paths.includes(hero) ? pathSheet(campaign, hero) : ''}`)}${choice.memo ? dmMemo(campaign) : ''}${choice.handouts ? handoutPages(campaign) : ''}${chronicle ? chroniclePage(campaign) : ''}`.text;
     const parts = [
       heroes.length
         ? `${String(heroes.length)} ${plural(heroes.length, 'лист героя', 'листа героев', 'листов героев')}`

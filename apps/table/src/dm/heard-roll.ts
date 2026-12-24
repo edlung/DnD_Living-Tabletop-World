@@ -44,35 +44,11 @@ export function checkAt(campaign: Campaign, leaf: Leaf): Check | null | undefine
   return campaign.chapters.find((c) => c.number === leaf.chapter)?.pages[leaf.page]?.check;
 }
 
-/**
- * A roll heard from a phone: into the tray's log and under the open scene's «Бросок» steps that
- * ask it. Answers the words, for the book's toast.
- */
-export function heardRoll(
-  root: HTMLElement,
+/** A roll heard from a phone: into the tray's log. Answers the words, for the book's toast. */
+export const heardRoll = (
   tray: { heard: (total: number, words: string) => string },
   roll: PublicRoll,
   check: Check | null | undefined,
   origin = '',
-): string {
-  const words = tray.heard(
-    roll.result.total,
-    (origin ? origin + ' · ' : '') + heardWords(roll, check),
-  );
-  if (origin) return words;
-  // Under the «Бросок» steps that ask this very roll; another roll is the toast's and the log's.
-  const way = heardWay(roll, check)?.check;
-  if (way) {
-    const mark = way.skill
-      ? `[data-skill="${way.skill}"]`
-      : `[data-kind="${way.kind}"][data-ability="${way.ability ?? ''}"]`;
-    for (const tools of root.querySelectorAll<HTMLElement>('.step-roll')) {
-      const line = tools.querySelector<HTMLElement>('.step-heard');
-      const dc = heardWay(roll, check)?.dc;
-      if (!line || !tools.querySelector(`[data-act="call"]${mark}[data-dc="${dc}"]`)) continue;
-      line.hidden = false;
-      line.textContent = words;
-    }
-  }
-  return words;
-}
+): string =>
+  tray.heard(roll.result.total, (origin ? origin + ' · ' : '') + heardWords(roll, check));

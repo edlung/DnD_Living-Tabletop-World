@@ -1,25 +1,18 @@
-import { fileURLToPath } from 'node:url';
-
 import { expect, test } from '@playwright/test';
 
+import { armour, crownOnShelf, trade } from './phone-sheet.ts';
+
 /**
- * Offline Stage 1633 (ADR 0105): the Monk. A rogue of a book that has two becomes a Monk: bare
- * hands that strike on Dexterity, focus points, an armour class without armour by Wisdom, ten
- * feet more of speed.
+ * The Monk (ADR 0105). A rogue of a book that has two becomes a Monk: bare hands that strike on
+ * Dexterity, focus points, an armour class without armour by Wisdom, ten feet more of speed.
  */
-const crown = fileURLToPath(
-  new URL('../../apps/table/packs-out/marrow-crown.ltwbook', import.meta.url),
-);
-
-test('a Monk’s card strikes with the bare hand and counts its focus', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('input[data-add]').setInputFiles(crown);
-  await expect(page.locator('.shelf-book[data-book="marrow-crown"]')).toBeVisible();
-
-  await page.goto('/#player-marrow-crown-sana-mel');
-  await expect(page.locator('.player')).toContainText('Монах, 3 уровень · Воин открытой ладони');
+test('a Monk’s sheet strikes with the bare hand and counts its focus', async ({ page }) => {
+  const crown = await crownOnShelf(page);
+  await page.goto(`/#player-${crown}-sana-mel`);
+  await expect(trade(page)).toHaveText('Монах, 3 уровень. Воин открытой ладони');
   // Unarmored Defense: 10 + Dexterity 3 + Wisdom 3.
-  await expect(page.locator('.vital.shield b')).toHaveText('16');
+  await expect(armour(page)).toHaveText('16');
+  await expect(page.locator('.speed-now')).toHaveText('40');
   const hand = page.locator('.weapon', { hasText: 'Безоружный удар' });
   await expect(hand).toContainText('Атака +5');
   await expect(hand).toContainText('Урон 1к6+3');

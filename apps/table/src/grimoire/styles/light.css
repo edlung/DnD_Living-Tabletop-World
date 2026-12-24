@@ -1,0 +1,62 @@
+/*
+ * One lamp lights the book, the title page and the phone, as the lamps light the table on the TV
+ * (ADR 0125): it stands beyond the left shoulder, so every shadow falls to the right and down, and
+ * the far corner of a page is the darkest. The lamp has the colour of the campaign's lamps.
+ */
+:root {
+  --lamp-rgb: 255, 194, 118;
+  /* Red ink where the paper is darkest: at the head of a page, beside its corners. */
+  --red-2: #5c0d0b;
+  /* What lies on the paper, what is laid on it, what stands over it. */
+  --fall-s: 1px 1px 1px #1c0d0547, 2px 3px 4px #1c0d0540;
+  --fall-m: 1px 2px 2px #1c0d055c, 4px 7px 12px #1c0d054d;
+  --fall-l: 2px 3px 3px #1c0d0566, 8px 14px 26px #1c0d0566;
+}
+/*
+ * A leaf of an open book is not flat: it rises before it goes down into the binding. The light lies
+ * on the paper, under the words, so that no word is paler for it.
+ */
+.leaf::before {
+  --glow: rgba(var(--lamp-rgb), 0.34), rgba(var(--lamp-rgb), 0) 74%;
+  --dusk: #1c0d0500 54%, #1c0d0524 100%;
+  /* The fold keeps to the margin: no word stands in it, however narrow the page. */
+  --fold: clamp(18px, 2.6vw, 56px);
+  --into:
+    #0000 calc(100% - var(--fold) * 1.05), #3a240f33 calc(100% - var(--fold) * 0.6),
+    #2a180a80 calc(100% - var(--fold) * 0.24), #1c0d05b8 100%;
+}
+.leaf.l::before {
+  background:
+    linear-gradient(90deg, #2a180a33, #0000 2.4%, var(--into)),
+    linear-gradient(90deg, #0000 60%, #fffaea59 86%, #0000 97%),
+    radial-gradient(110% 74% at 34% 2%, var(--glow)),
+    radial-gradient(150% 130% at 46% 14%, var(--dusk));
+}
+.leaf.r::before {
+  background:
+    linear-gradient(270deg, #2a180a33, #0000 2.4%, var(--into)),
+    linear-gradient(270deg, #0000 62%, #fffaea3d 88%, #0000 97%),
+    radial-gradient(90% 60% at 0% 0%, var(--glow)), radial-gradient(140% 130% at 8% 8%, var(--dusk));
+}
+.player {
+  background:
+    radial-gradient(110% 34% at 18% 0%, rgba(var(--lamp-rgb), 0.2), rgba(var(--lamp-rgb), 0) 76%),
+    var(--a-leather) center / cover;
+}
+/* A picture that has not come yet: paper, where a dark box would be a blink. */
+.plate img[data-live-wait],
+.night img[data-live-wait],
+.plates img[data-live-wait],
+.tocs img[data-live-wait] {
+  background: #a39372;
+}
+/* Wax stands over the paper and shines where the lamp finds it. */
+.seal img {
+  filter: drop-shadow(1px 1px 0.5px #1c0d0599) drop-shadow(3px 5px 4px #1c0d0552);
+}
+.seal:hover:not(:disabled) img {
+  filter: drop-shadow(2px 2px 1px #1c0d0580) drop-shadow(5px 9px 7px #1c0d0552) brightness(1.18);
+}
+.seal:active:not(:disabled) img {
+  filter: drop-shadow(1px 1px 0.5px #1c0d0599) brightness(0.96);
+}

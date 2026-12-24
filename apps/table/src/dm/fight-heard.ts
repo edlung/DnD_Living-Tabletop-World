@@ -1,8 +1,18 @@
 import type { Campaign } from '../data.ts';
 import { rollOnTable, type PublicRoll } from '../link.ts';
 import { differsFromPhone, attackBlocked, type HeroStatus } from './fight-state.ts';
-import { activeFight, encounterOf, lastHeard, local, takeStatus } from './fight-store.ts';
-import { heroAttacks, heroOf } from './fight-attacks.ts';
+import {
+  activeFight,
+  encounterOf,
+  lastHeard,
+  local,
+  remember,
+  save,
+  takeStatus,
+} from './fight-store.ts';
+import { moveHeard, tellField } from './tell-field.ts';
+import type { RemoteMove } from '../remote/field.ts';
+import { burstsOf, heroAttacks, heroOf } from './fight-attacks.ts';
 import { ui } from './fight-ui.ts';
 import { keptD20 } from '../player/subclass.ts';
 
@@ -37,6 +47,23 @@ export function acceptRoll(
   return true;
 }
 
+/** A player led the own figure (`remote/field.ts`): it goes there when the hero can. */
+export function figureLed(campaign: Campaign, move: RemoteMove): boolean {
+  const encounter = encounterOf(campaign, move.fight);
+  if (!encounter) return false;
+  const found = local(campaign, encounter);
+  if (!found.started || found.ended) return false;
+  const state = moveHeard(campaign, encounter, found.state, move);
+  if (!state) {
+    // The phone showed the step at once: it hears where the figure really stands.
+    tellField(campaign, encounter, found.state, true, true);
+    return false;
+  }
+  remember(campaign, found);
+  save(campaign, { ...found, state }, false);
+  return true;
+}
+
 export function fightHeard(campaign: Campaign, heardRoll: PublicRoll): boolean {
   const encounter = encounterOf(campaign, ui.encounter);
   if (!encounter || !heardRoll.who) return false;
@@ -48,8 +75,42 @@ export function fightHeard(campaign: Campaign, heardRoll: PublicRoll): boolean {
   const hero = found.state.fighters.find(
     (f) => f.kind === 'hero' && (key ? (f.source ?? f.id) === key : f.name === name),
   );
-  if (!hero || attackBlocked(hero)) return false;
+  if (!hero) return false;
   const { total, natural } = heardRoll.result;
+  // A save thrown while the burst waits: its number stands beside the hero; a spell's difficulty
+  // decides at once between the whole damage and half of it, and the DM may press it otherwise.
+  if (ui.mode.kind === 'area' && kind === 'спасбросок') {
+    const { ask, hit } = ui.mode;
+    const saved = ask ? total >= ask.dc : null;
+    const caught =
+      saved === null ? hit[hero.id] : !saved ? 'full' : ask?.negates ? undefined : 'half';
+    const next = Object.fromEntries(Object.entries(hit).filter(([id]) => id !== hero.id));
+    ui.mode = {
+      ...ui.mode,
+      heard: { ...ui.mode.heard, [hero.id]: total },
+      hit: caught ? { ...next, [hero.id]: caught } : next,
+    };
+    return true;
+  }
+  if (attackBlocked(hero)) return false;
+  // A spell its targets save against: the damage waits for who is caught and how they threw.
+  const caster = heroOf(campaign, hero);
+  const burst =
+    kind === 'урон' || kind?.startsWith('ячейкой ')
+      ? caster && burstsOf(caster).find((x) => x.name === heardRoll.title)
+      : null;
+  if (burst) {
+    ui.picked = hero.id;
+    ui.mode = {
+      kind: 'area',
+      step: 'who',
+      by: hero.id,
+      value: String(Math.max(0, total)),
+      hit: {},
+      ask: { ability: burst.save, dc: burst.dc, title: burst.name, negates: burst.negates },
+    };
+    return true;
+  }
   if (kind === 'атака') {
     const sheet = heroOf(campaign, hero);
     const weapon = sheet ? heroAttacks(sheet).findIndex((a) => a.name === heardRoll.title) : -1;

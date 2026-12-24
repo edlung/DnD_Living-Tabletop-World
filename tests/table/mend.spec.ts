@@ -1,160 +1,160 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 
+import {
+  acting,
+  endFight,
+  figure,
+  hitPoints,
+  named,
+  nameOf,
+  next,
+  slip,
+  startFight,
+  turns,
+  typed,
+} from './fight-hand.ts';
 import { importedBook, importedId } from './imported-book.ts';
+import { press } from './the-book.ts';
 
 /**
- * Offline Stage 1460: the DM's mistakes are his to take back. In a fight «Отменить» undoes the last
- * step (a damage, a turn, a figure taken out), an initiative rolled with real dice is typed over
- * the book's, a hero taken out joins again and an ending pressed too early is taken back. On the
- * shelf a book is removed and a state file loaded only after the DM says so.
+ * Offline Stage 1460: the master's mistakes are his to take back. In a fight «Шаг назад» undoes the
+ * last step (a damage, a turn, a figure taken out), an initiative rolled with real dice is typed over
+ * the book's, a hero taken out joins again and an ending pressed too early is taken back. At the
+ * bookcase a book is removed and a state file loaded only after the master says so.
  */
-
-async function startFight(page: Page): Promise<void> {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).click();
-  await expect(page.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
-}
-
-async function type(page: Page, number: string): Promise<void> {
-  for (const key of number) await page.locator(`.keypad [data-key="${key}"]`).click();
-  await page.locator('.keypad [data-key="ok"]').click();
-}
-
-test('«Отменить» takes back a damage, a turn and a figure taken out', async ({ page }) => {
-  await startFight(page);
-  const undo = page.getByRole('button', { name: 'Отменить последнее действие' });
+test('«Шаг назад» takes back a damage, a turn and a figure taken out', async ({ page }) => {
+  const errors = await startFight(page);
+  const undo = page.locator('[data-act="fight-undo"]');
   await expect(undo).toBeDisabled();
-  const turn = page.locator('.faces li.is-turn .face');
-  const first = await turn.getAttribute('data-id');
+  const first = (await acting(page).getAttribute('data-id')) ?? '';
 
-  await page.locator('.faces li.side-hostile .face').first().click();
-  const hp = page.locator('.slip .slip-hp b');
-  const full = await hp.innerText();
-  await page.getByRole('button', { name: 'Урон', exact: true }).click();
-  await type(page, '4');
-  await expect(hp).not.toHaveText(full);
+  await figure(page, 'hostile').click();
+  const full = await hitPoints(page).innerText();
+  await typed(page, 'damage', '4');
+  await expect(hitPoints(page)).not.toHaveText(full);
   await undo.click();
-  await expect(page.locator('.slip-notice')).toContainText('Отменено:');
-  await page.locator('.faces li.side-hostile .face').first().click();
-  await expect(hp).toHaveText(full);
+  await expect(slip(page).locator('.slip-notice')).toContainText('Отменено:');
+  await figure(page, 'hostile').click();
+  await expect(hitPoints(page)).toHaveText(full);
   await expect(undo).toBeDisabled();
 
-  await page.locator('[data-act="fight-next"]').click();
-  await expect(turn).not.toHaveAttribute('data-id', first ?? '');
+  await press(page, '[data-act="fight-next"]');
+  await expect(acting(page)).not.toHaveAttribute('data-id', first);
   await undo.click();
-  await expect(turn).toHaveAttribute('data-id', first ?? '');
-  await expect(page.locator('.slip-notice')).toContainText('переход хода');
+  await expect(acting(page)).toHaveAttribute('data-id', first);
+  await expect(slip(page).locator('.slip-notice')).toContainText('переход хода');
 
-  const figures = await page.locator('.faces li').count();
-  await page.locator('.faces li.side-hostile .face').first().click();
-  await page.getByRole('button', { name: 'Убрать из боя' }).click();
-  await expect(page.locator('.faces li')).toHaveCount(figures - 1);
+  const figures = await turns(page).count();
+  await figure(page, 'hostile').click();
+  await slip(page).locator('[data-act="fight-leave"]').click();
+  await expect(turns(page)).toHaveCount(figures - 1);
   await undo.click();
-  await expect(page.locator('.faces li')).toHaveCount(figures);
+  await expect(turns(page)).toHaveCount(figures);
+  expect(errors).toEqual([]);
 });
 
 test('an initiative rolled with real dice is typed over the book’s', async ({ page }) => {
   await startFight(page);
-  const last = page.locator('.faces li').last().locator('.face');
-  const id = await last.getAttribute('data-id');
-  const active = await page.locator('.faces li.is-turn .face').getAttribute('data-id');
+  const last = turns(page).last().locator('button');
+  const id = (await last.getAttribute('data-id')) ?? '';
   await last.click();
-  await page.locator('.slip .init-edit').click();
-  await expect(page.locator('.slip h3')).toHaveText('Инициатива');
-  await type(page, '30');
-  await expect(page.locator('.faces li').first().locator('.face')).toHaveAttribute(
-    'data-id',
-    id ?? '',
+  await slip(page).locator('.init-edit').click();
+  await expect(slip(page).locator('h3')).toHaveText('Инициатива');
+  await page.locator('.keypad [data-key="3"]').click();
+  await page.locator('.keypad [data-key="0"]').click();
+  await page.locator('.keypad [data-key="ok"]').click();
+  const top = turns(page).first().locator('button');
+  await expect(top).toHaveAttribute('data-id', id);
+  await expect(top).toHaveAttribute('aria-label', /инициатива 30/);
+  // Nobody has acted yet: a table that throws its own dice begins with whoever is first now.
+  await expect(acting(page)).toHaveAttribute('data-id', id);
+  // Once a turn has passed, another number moves the order and not the turn.
+  await next(page);
+  const now = (await acting(page).getAttribute('data-id')) ?? '';
+  await turns(page).last().locator('button').click();
+  await slip(page).locator('.init-edit').click();
+  for (const key of ['3', '5', 'ok']) await page.locator(`.keypad [data-key="${key}"]`).click();
+  await expect(turns(page).first().locator('button')).toHaveAttribute(
+    'aria-label',
+    /инициатива 35/,
   );
-  await expect(page.locator('.faces li').first().locator('.face-init')).toHaveText('30');
-  // The turn stays with the figure that had it.
-  await expect(page.locator('.faces li.is-turn .face')).toHaveAttribute('data-id', active ?? '');
+  await expect(acting(page)).toHaveAttribute('data-id', now);
 });
 
 test('a hero taken out joins again, and an ending pressed too early is taken back', async ({
   page,
 }) => {
   await startFight(page);
-  const figures = await page.locator('.faces li').count();
-  await page.locator('.faces li.side-party .face').first().click();
-  const name = await page.locator('.slip .slip-head h3').innerText();
-  await page.getByRole('button', { name: 'Убрать из боя' }).click();
-  await expect(page.locator('.faces li')).toHaveCount(figures - 1);
-  await page.locator('[data-act="fight-join-open"]').click();
-  await page.locator('[data-act="fight-join"][data-kind="hero"]', { hasText: name }).click();
-  await expect(page.locator('.faces li')).toHaveCount(figures);
-  await expect(page.locator(`.faces .face[aria-label^="${name},"]`)).toBeVisible();
+  const figures = await turns(page).count();
+  const name = await nameOf(figure(page, 'party'));
+  await figure(page, 'party').click();
+  await slip(page).locator('[data-act="fight-leave"]').click();
+  await expect(turns(page)).toHaveCount(figures - 1);
+  await expect(named(page, name)).toHaveCount(0);
+  await press(page, '[data-act="fight-join-open"]');
+  const away = slip(page).locator('[data-act="fight-join"][data-kind="hero"]');
+  await away.filter({ hasText: name }).click();
+  await expect(turns(page)).toHaveCount(figures);
+  await expect(named(page, `${name},`)).toBeVisible();
   // Nobody is left to join: the list of heroes is gone.
-  await page.locator('[data-act="fight-join-open"]').click();
-  await expect(page.locator('[data-act="fight-join"][data-kind="hero"]')).toHaveCount(0);
+  await press(page, '[data-act="fight-join-open"]');
+  await expect(
+    slip(page).locator('[data-act="fight-join"][data-kind="foe"]').first(),
+  ).toBeVisible();
+  await expect(away).toHaveCount(0);
 
-  await page.locator('[data-act="fight-end-ask"]').click();
-  await page.locator('[data-act="fight-end"]').click();
-  await expect(page.locator('.summary-lead')).toBeVisible();
-  await page.getByRole('button', { name: 'Вернуться в бой' }).click();
-  await expect(page.locator('.fsheet .faces li')).toHaveCount(figures);
-  await expect(page.locator('.summary-lead')).toHaveCount(0);
+  await endFight(page);
+  await press(page, '[data-act="fight-resume"]');
+  await expect(turns(page)).toHaveCount(figures);
+  await expect(page.locator('.sum-table')).toHaveCount(0);
 });
 
-test('the shelf asks before a book is removed or a state file loaded', async ({ page }) => {
+test('the bookcase asks before a book is taken off it or a state file loaded', async ({ page }) => {
   await page.goto('/');
-  const shelf = page.locator('.shelf-book');
-  await expect(page.locator('.shelf-book[data-book="lighthouse"]')).toBeVisible();
-  const bookCount = await shelf.count();
-  await page.locator('input[data-add]').setInputFiles(await importedBook());
-  await expect(shelf).toHaveCount(bookCount + 1);
-  const remove = page.locator(`[data-remove="${importedId}"]`);
+  await expect(page.locator('a.stand[href="#start-lighthouse"]')).toBeVisible();
+  await page.goto('/#start-drawer');
+  await page.locator('input[data-x="add"]').setInputFiles(await importedBook());
+  await expect(page.locator('.drawer-parts')).toContainText('стоит на полке');
+  await page.goto('/#start');
+  const added = page.locator(`a.stand[href="#start-${importedId}"]`);
+  await added.click();
+  const remove = page.locator('.title-keep [data-act="off"]');
   await remove.click();
-  await expect(remove).toContainText('Нажмите ещё раз');
-  await expect(shelf).toHaveCount(bookCount + 1);
+  await expect(remove).toHaveText('Точно убрать?');
+  await page.locator('a.back').click();
+  await expect(added).toBeVisible();
+  await added.click();
   await remove.click();
-  await expect(shelf).toHaveCount(bookCount);
-  await expect(remove).toHaveCount(0);
+  await remove.click();
+  await expect(page.locator('a.stand[href="#start-lighthouse"]')).toBeVisible();
+  await expect(added).toHaveCount(0);
 
+  // A state file waits for the master's word, and the table that was there lies among the copies.
   const file = {
     kind: 'ltw-table-state',
     version: 1,
     saved: '2026-12-01T19:00:00.000Z',
     entries: { 'ltw-table:page:lighthouse': '7' },
   };
-  const load = async () => {
-    await page.locator('input[data-load]').setInputFiles({
+  const kept = () => page.evaluate(() => localStorage.getItem('ltw-table:page:lighthouse'));
+  await page.goto('/#start-drawer');
+  const load = () =>
+    page.locator('input[data-x="load"]').setInputFiles({
       name: 'стол.json',
       mimeType: 'application/json',
       buffer: Buffer.from(JSON.stringify(file)),
     });
-  };
-  const kept = () => page.evaluate(() => localStorage.getItem('ltw-table:page:lighthouse'));
   const before = await kept();
+  expect(before).not.toBe('7');
   await load();
-  const note = page.locator('.shelf-note');
-  await expect(note).toContainText('В файле 1 записей от 01.12.2026');
-  await note.getByRole('button', { name: 'Оставить как есть' }).click();
-  await expect(note).toHaveText('Состояние стола осталось как было.');
+  const asks = page.locator('.drawer-asks');
+  await expect(asks).toContainText('1 декабря');
+  await asks.locator('[data-act="x-no"]').click();
+  await expect(asks).toHaveCount(0);
+  await expect(page.locator('.drawer-parts')).toContainText('Всё осталось как было.');
   expect(await kept()).toBe(before);
   await load();
-  await note.getByRole('button', { name: 'Загрузить' }).click();
-  await expect(note).toHaveText('Состояние загружено: 1 записей.');
+  await asks.locator('[data-act="x-load"]').click();
+  await expect(page.locator('.drawer-parts')).toContainText('Прежняя лежит среди копий');
   expect(await kept()).toBe('7');
-
-  // A table that holds something is kept among the device's copies before a file takes its place
-  // (offline Stage 1540).
-  await page.locator('input[data-load]').setInputFiles({
-    name: 'стол.json',
-    mimeType: 'application/json',
-    buffer: Buffer.from(JSON.stringify({ ...file, entries: { 'ltw-table:page:lighthouse': '9' } })),
-  });
-  await note.getByRole('button', { name: 'Загрузить' }).click();
-  await expect(note).toHaveText(
-    'Состояние загружено: 1 записей. Прежнее осталось среди копий стола.',
-  );
-  expect(await kept()).toBe('9');
-  await expect(page.locator('.shelf-copies summary')).toContainText(': 1');
-  await page.locator('.shelf-copies summary').click();
-  await expect(page.locator('.shelf-copies li')).toContainText('перед загрузкой файла');
 });

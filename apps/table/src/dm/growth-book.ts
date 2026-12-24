@@ -28,6 +28,8 @@ interface Host {
   readonly leaves: readonly Leaf[];
   readonly go: (index: number) => void;
   readonly toast: Toast;
+  /** A book that draws its own pages does it here; the parts are not laid in place then. */
+  readonly drawn?: () => void;
 }
 
 export interface GrowthBook {
@@ -64,12 +66,16 @@ function partOf(campaign: Campaign, address: string): Html | null {
   }
 }
 
-export function bindGrowthBook({ dm, campaign, leaves, go, toast }: Host): GrowthBook {
+export function bindGrowthBook({ dm, campaign, leaves, go, toast, drawn }: Host): GrowthBook {
   const growth = campaign.growth;
   const keys = campaign.heroes.map((hero) => hero.key);
   const pages = () => [...dm.querySelectorAll<HTMLElement>('[data-growth-part]')];
 
   const repaint = () => {
+    if (drawn) {
+      drawn();
+      return;
+    }
     for (const place of pages()) {
       const html = partOf(campaign, place.dataset['growthPart'] ?? '');
       if (html) redraw(place, html.text);

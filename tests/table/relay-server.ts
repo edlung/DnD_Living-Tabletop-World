@@ -11,7 +11,8 @@ import { TableStore } from '../../apps/relay/src/tables.ts';
  */
 const OFTEN = 100_000;
 
-const tables = new TableStore('test-results/relay-tables');
+// A home puts its table on the server thirty times an hour at most; several whole runs do more.
+const tables = new TableStore('test-results/relay-tables', { perHour: OFTEN });
 await tables.ready();
 const server = createRelay({
   origins: ['http://127.0.0.1:4620'],

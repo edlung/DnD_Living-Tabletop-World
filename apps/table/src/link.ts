@@ -1,9 +1,10 @@
 import { bookOf } from './groups.ts';
 import { current, remember } from './tv/frames.ts';
-export { current } from './tv/frames.ts';
 import type { Condition } from './fight/conditions.ts';
 import type { DeathSaves } from './fight/rules.ts';
+import type { OwnHero } from './own-heroes.ts';
 import type { RollResult } from './roll.ts';
+export { current } from './tv/frames.ts';
 
 /**
  * What the TV shows, and how the DM's book tells it (docs/OFFLINE_TABLE_PLAN.md §3). No server: the
@@ -71,13 +72,21 @@ export interface FightState {
   readonly withdrawn?: readonly { readonly id: string; readonly hero: string }[];
   /** The last public line, for the TV. */
   readonly event?: string | null;
+  /** The last blows, for the TV: on whom and from whom, never how hard (`remote/struck.ts`). */
+  readonly struck?: Struck;
+}
+export interface Struck {
+  /** Grows with every blow of a round. */
+  readonly n: number;
+  readonly last: readonly { readonly at: string; readonly by?: string }[];
 }
 
 export type TvView =
   | { readonly kind: 'cover' }
   | { readonly kind: 'black' }
   | { readonly kind: 'title'; readonly chapter: number }
-  | { readonly kind: 'scene'; readonly place: string }
+  /** `plate`: a painting of the book's own for this moment (`grimoire/look.ts`), beside the place. */
+  | { readonly kind: 'scene'; readonly place: string; readonly plate?: string }
   | { readonly kind: 'portrait'; readonly person: string }
   | { readonly kind: 'item'; readonly item: string }
   | { readonly kind: 'map'; readonly here: string | null }
@@ -90,6 +99,17 @@ export type TvView =
       readonly title: string;
       readonly lines: readonly string[];
       readonly place: string | null;
+      /** Who played, for a screen that draws their faces. */
+      readonly heroes?: readonly string[];
+    }
+  /**
+   * The heroes' cards laid out for the players to sit down (`grimoire/`, step 3): who plays, and
+   * whose phone is here already. A screen that does not know it shows the cover.
+   */
+  | {
+      readonly kind: 'seats';
+      readonly heroes: readonly string[];
+      readonly ready: readonly string[];
     }
   | { readonly kind: 'fight'; readonly fight: FightState };
 
@@ -99,7 +119,18 @@ export interface CheckCall {
   readonly detail: string;
 }
 
+/**
+ * Who sits at the table, told to a screen of another device, which keeps nothing of it (ADR 0122): the
+ * party, the names the table gave, and the heroes the book does not know.
+ */
+export interface Company {
+  readonly who: readonly string[];
+  readonly names: Readonly<Record<string, string>>;
+  readonly own: readonly OwnHero[];
+}
+
 export interface TvState {
+  readonly company?: Company;
   readonly campaign: string;
   readonly view: TvView;
   readonly call: CheckCall | null;
@@ -274,7 +305,7 @@ window.addEventListener('message', (event: MessageEvent) => {
   if (event.origin === location.origin && isMessage(event.data)) receive(event.data);
 });
 
-/** The DM sends a picture to the TV (and to this tab's own monitor). */
+/** The DM sends a picture to the TV (and to the small table in the book). */
 export function show(campaign: string, view: TvView, call: CheckCall | null = null): TvState {
   const state: TvState = { campaign, view, call, seq: (current(campaign)?.seq ?? 0) + 1 };
   remember(state);
@@ -317,17 +348,6 @@ export function onRoll(group: string, listener: (roll: PublicRoll) => void): () 
   bus.addEventListener('roll', handler);
   return () => {
     bus.removeEventListener('roll', handler);
-  };
-}
-
-export function onBeat(group: string, listener: () => void): () => void {
-  channelFor(group);
-  const beat = (e: Event) => {
-    if ((e as CustomEvent<string>).detail === group) listener();
-  };
-  bus.addEventListener('beat', beat);
-  return () => {
-    bus.removeEventListener('beat', beat);
   };
 }
 

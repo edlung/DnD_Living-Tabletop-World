@@ -1,5 +1,8 @@
 import type { Campaign } from '../data.ts';
 import { classOnDevice, hasMagic } from '../hero-class.ts';
+import { toldOwn } from '../own-code.ts';
+import { everOwn } from '../own-heroes.ts';
+import { OWN_WORD } from '../player/card-own.ts';
 import { relayAvailable, sendTable, sendTell } from '../remote/relay.ts';
 import { tableRoom } from '../remote/room.ts';
 import { level } from '../sheet.ts';
@@ -37,6 +40,16 @@ export function tellTable(campaign: Campaign, soon = 400): void {
         kind: 'class',
         to: null,
         body: { classes: Object.fromEntries(chosen), magic: hasMagic(campaign) },
+      });
+    // The table's own heroes: who they are and whose face they have (ADR 0122).
+    const own = toldOwn(campaign);
+    if (own.length || everOwn(campaign.id))
+      void sendTell(tableRoom(campaign.id), {
+        v: 1,
+        campaign: campaign.id,
+        kind: OWN_WORD,
+        to: null,
+        body: { heroes: own },
       });
   }, soon);
 }

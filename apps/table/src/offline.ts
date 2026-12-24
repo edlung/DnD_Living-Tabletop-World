@@ -16,9 +16,6 @@ export const UPDATED_WORDS =
 let updated = false;
 const listeners = new Set<() => void>();
 
-/** Whether a newer version took this page's place since it was opened. */
-export const wasUpdated = (): boolean => updated;
-
 /** Told once when it happens; a listener added after it is told at once. */
 export function onUpdated(listener: () => void): () => void {
   if (updated) listener();

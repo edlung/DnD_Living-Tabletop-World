@@ -1,0 +1,220 @@
+/* The grimoire's own ground: black leather, old parchment, one red ink (docs/GRIMOIRE_PLAN.md). */
+@import '@fontsource/old-standard-tt/cyrillic-400.css';
+@import '@fontsource/old-standard-tt/cyrillic-400-italic.css';
+@import '@fontsource/old-standard-tt/cyrillic-700.css';
+@import '@fontsource/old-standard-tt/latin-400.css';
+@import '@fontsource/old-standard-tt/latin-400-italic.css';
+@import '@fontsource/old-standard-tt/latin-700.css';
+@import '@fontsource/unifrakturcook/latin-700.css';
+@import '@fontsource/marck-script/cyrillic-400.css';
+@import '@fontsource/marck-script/latin-400.css';
+@font-face {
+  font-family: 'LTW Gotik';
+  src: url('./gotik.ttf') format('truetype');
+  font-display: swap;
+}
+:root {
+  --night: #0b0809;
+  --hide: #16100f;
+  --bone: #e9dcbd;
+  --bone-2: #b9a98a;
+  --ink: #1b110d;
+  --ink-2: #4c3626;
+  --red: #8c1512;
+  --blood: #a91d18;
+  --gold: #d8ab5a;
+  /* What a campaign's dress may change (`dress.ts`): wax, cloth, the dark of a drawer, light words on
+     it, and the numbers of the first three for a wash of them. */
+  --wax: #7d1410;
+  --ground: #7d1410;
+  --ground-rgb: 125, 20, 16;
+  --cloth: #4a0f0e;
+  --cloth-2: #2a0d0c;
+  --dark: #17100d;
+  --flame: #f0b27e;
+  --pale: #f6e7c4;
+  --pale-2: #ead9b4;
+  --red-rgb: 140, 21, 18;
+  --wax-rgb: 125, 20, 16;
+  --dark-rgb: 26, 13, 11;
+  --a-page: url('/grimoire/art/page.webp');
+  --a-leather: url('/grimoire/art/leather.webp');
+  --a-velvet: url('/grimoire/art/velvet.webp');
+  --a-tray: linear-gradient(#0000, #0000);
+  --dye: none;
+  --moss: #3e5a37;
+  --got: 'LTW Gotik', 'UnifrakturCook', 'Old Standard TT', serif;
+  --txt: 'Old Standard TT', 'Times New Roman', serif;
+  /* What is written by hand: the notes in the margin, and their ink. */
+  --hand: 'Marck Script', 'Old Standard TT', cursive;
+  --pen: #7a1f12;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  overflow: hidden;
+  color: var(--bone);
+  background: var(--night);
+  font: 400 19px/1.4 var(--txt);
+  -webkit-font-smoothing: antialiased;
+}
+#app {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--night);
+}
+#app.is-opening:empty {
+  background: radial-gradient(90% 90% at 34% 18%, #4d3220, #24160e 70%);
+}
+#app.is-slow {
+  cursor: progress;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  padding: 0;
+  text-align: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+button:disabled {
+  cursor: default;
+}
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+figure {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--got);
+  font-weight: 400;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+img {
+  display: block;
+  -webkit-user-drag: none;
+}
+:focus-visible {
+  outline: 3px solid var(--blood);
+  outline-offset: 2px;
+}
+.scroll {
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #7d6a50 transparent;
+}
+.scroll[data-live-more] {
+  -webkit-mask-image: linear-gradient(#000 calc(100% - 34px), #0000);
+  mask-image: linear-gradient(#000 calc(100% - 34px), #0000);
+}
+.sr,
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.gl,
+.orn {
+  display: inline-block;
+  flex: none;
+  background: currentColor;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
+}
+.gl {
+  width: 22px;
+  height: 22px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.world {
+  position: absolute;
+  inset: 0;
+  background: #000;
+}
+.world canvas,
+.tv-die canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.face {
+  display: block;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.face img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* A pack's portrait shows more of the person than a round face has room for. */
+.face.of-pack img {
+  object-position: 50% 0;
+  transform: scale(1.35);
+  transform-origin: 50% 8%;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+.away {
+  display: grid;
+  place-content: center;
+  gap: 12px;
+  height: 100%;
+  padding: 24px;
+  text-align: center;
+}
+.away b {
+  font: 400 1.6em/1.15 var(--got);
+}
+.away a {
+  color: var(--gold);
+}
+svg.icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+/* A figure painted the other way than its opponent stands (`facing.ts`). */
+img.turned {
+  transform: scaleX(-1);
+}

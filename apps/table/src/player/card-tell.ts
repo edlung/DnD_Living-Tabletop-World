@@ -1,7 +1,10 @@
 import { validIds } from '../remote/status.ts';
+import { askAgree } from './card-agree.ts';
+import { keepTold, paintAnnals, readTold } from './card-annals.ts';
 import { describeVitals, vitals, readVitals } from '../remote/vitals.ts';
 import { soundOn } from '../sound.ts';
 import { readAsk, readGift, readHurt, readRest } from '../remote/hand.ts';
+import { heardField } from '../remote/field.ts';
 import { readTurn, wordFor, type RemoteTurn, type TurnWord } from '../remote/turn.ts';
 import { bindHand, type HandHost } from './card-hand.ts';
 import { readDiaryAsk } from '../remote/diary-share.ts';
@@ -83,19 +86,22 @@ export function bindTell(host: HandHost): {
           JSON.stringify(vitals({ ...host.kept(), max: host.kept().max ?? 0 })) ===
           JSON.stringify(before);
         if (!before || !book || book.max !== before.max || !matches()) return;
-        if (
-          window.confirm(
-            `Мастер предлагает сверить хиты. На листе ${describeVitals(before)}. Принять из книги ${describeVitals(book)}?`,
-          ) &&
-          matches()
-        ) {
+        void askAgree(
+          host.root,
+          `Мастер предлагает сверить хиты. На листе ${describeVitals(before)}, в книге ${describeVitals(book)}. Взять из книги?`,
+          'Взять',
+          'Оставить свои',
+        ).then((agreed) => {
+          if (!agreed || !matches()) return;
           host.save({ ...host.kept(), ...book });
           host.refresh();
           host.hurtConfirmed();
-        }
+        });
       } else if (word.kind === 'turn') {
         const turn = readTurn(word.body);
         if (turn) show(turn);
+      } else if (word.kind === 'field') {
+        heardField(word.body);
       } else if (word.kind === 'gift') {
         const gift = readGift(word.body);
         if (gift) hand.gift(gift);
@@ -119,7 +125,12 @@ export function bindTell(host: HandHost): {
         if (pauseSeen(host.campaign)) hand.seen();
       } else if (word.kind === 'evening') {
         // «Закончить вечер» in the DM's book (playtest 2026-12-09, finding 14).
-        if (word.body['over'] === true && was === 'none') hand.over();
+        const story = readTold(word.body['story']);
+        if (story) {
+          keepTold(host.campaign, story);
+          paintAnnals(host.root, host.campaign);
+        }
+        if (word.body['over'] === true && was === 'none') hand.over(story?.final === true);
         if (word.body['over'] === false) hand.started();
       } else if (word.kind === 'twice') hand.twice();
     },

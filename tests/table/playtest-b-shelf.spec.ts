@@ -1,29 +1,34 @@
-import { fileURLToPath } from 'node:url';
-
 import { expect, test, type Page } from '@playwright/test';
+
+import { packFile, putOnShelf } from './imported-book.ts';
+import { openBook, press, seen, still, tab } from './the-book.ts';
 
 /**
  * The playtest of 2026-12-09, findings 20, 22, 27 and 28: the shelf and the book find a word in
- * another of its forms, an empty shelf says so with the way back, a book's length is written in
- * one form; the title page opens the evening from its top and a page says there is more below;
- * the wording slips; the «На ТВ» buttons carry names, and typed fields are in upright type.
+ * another of its forms, an empty shelf says so with the way back, a book's length is written in one
+ * form; the way into the evening stands on the first screen and a page says there is more below; the
+ * wording; what is laid on the table is named; a typed note is in upright type.
  */
-const wheel = fileURLToPath(
-  new URL('../../apps/table/packs-out/broken-wheel.ltwbook', import.meta.url),
-);
+const TITLES = ['', 'Ночь в «Сломанном колесе»', 'Зимний караван', 'Соляной меридиан'];
 
 async function asLibrary(page: Page): Promise<void> {
   await page.route('**/packs/index.json', async (route) => {
     const answer = await route.fetch();
     const [first] = (await answer.json()) as Record<string, unknown>[];
-    const titles = ['', 'Ночь в «Сломанном колесе»', 'Зимний караван', 'Соляной меридиан'];
     const books = Array.from({ length: 8 }, (_, i) => ({
       ...first,
       id: i === 0 ? first?.['id'] : `book-${String(i)}`,
-      title: i === 0 ? first?.['title'] : (titles[i] ?? `Книга ${String(i)}`),
+      title: i === 0 ? first?.['title'] : (TITLES[i] ?? `Книга ${String(i)}`),
     }));
     await route.fulfill({ json: books });
   });
+}
+
+/** Opens the search and types into it; answers the line that counts what was found. */
+async function look(page: Page, words: string) {
+  const find = page.getByRole('dialog', { name: 'Поиск по книге' });
+  await find.getByRole('searchbox').fill(words);
+  return find.locator('.book-find-count');
 }
 
 test('the shelf finds a book by another form of its word, and says when nothing fits', async ({
@@ -31,94 +36,95 @@ test('the shelf finds a book by another form of its word, and says when nothing 
 }) => {
   await asLibrary(page);
   await page.goto('/');
-  const tiles = page.locator('.shelf-book:not([hidden])');
-  await expect(tiles).toHaveCount(8);
-  // Who holds what is said before the books.
-  expect(
-    await page.evaluate(() => {
-      const roles = document.querySelector('.devices');
-      const shelf = document.querySelector('.shelf');
-      return Boolean(
-        roles && shelf && roles.compareDocumentPosition(shelf) & Node.DOCUMENT_POSITION_FOLLOWING,
-      );
-    }),
-  ).toBe(true);
-  // One form for every book's length.
-  for (const line of await page.locator('.shelf-length').allInnerTexts())
-    expect(line).toMatch(/^\d+ вечер\S* · (по |около )?[\d,–]+ (час\S*|ч \d+ мин)$/);
-
+  const standing = page.locator('.boards .stand');
+  await expect(standing).toHaveCount(8);
   const field = page.getByRole('searchbox', { name: 'Найти книгу' });
   await field.fill('колесо');
-  await expect(tiles).toHaveCount(1);
-  await expect(tiles.first()).toContainText('Сломанном колесе');
+  await expect(standing).toHaveCount(1);
+  await expect(standing).toContainText('Сломанном колесе');
   await field.fill('караваны');
-  await expect(tiles).toHaveCount(1);
+  await expect(standing).toHaveCount(1);
+  await expect(standing).toContainText('Зимний караван');
 
   await field.fill('дракон');
-  await expect(tiles).toHaveCount(0);
-  const none = page.locator('.find-none');
-  await expect(none).toContainText('Таких книг на полке нет');
-  await none.getByRole('button', { name: 'Сбросить' }).click();
-  await expect(tiles).toHaveCount(8);
+  await expect(standing).toHaveCount(0);
+  const none = page.locator('.case-none');
+  await expect(none).toContainText('Такой книги на полке нет');
+  await none.locator('[data-act="all"]').click();
+  await expect(standing).toHaveCount(8);
   await expect(field).toHaveValue('');
-  await expect(none).toBeHidden();
+  await expect(none).toHaveCount(0);
 });
 
-test('the one-evening book: the way in at the top, the lists, the wording, the search', async ({
+test('the one-evening book: the way in on the first screen, its length, the wording', async ({
   page,
 }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/');
-  await page.locator('input[data-add]').setInputFiles(wheel);
-  const tile = page.locator('.shelf-book[data-book="broken-wheel"]');
-  await expect(tile.locator('.shelf-length')).toHaveText('1 вечер · 2–3 часа');
-  await page.goto('/#dm-broken-wheel');
+  await putOnShelf(page, packFile('broken-wheel'));
+  await page.goto('/#start-broken-wheel');
+  const title = page.locator('.title-leaf');
+  await expect(title).toContainText('1 вечер 2–3 часа, игроков 3–5, а со своими героями до 8.');
+  // The way into the evening stands above the fold, on the title page and in the book.
+  await expect(page.locator('[data-act="dm"]')).toBeInViewport({ ratio: 1 });
+  await page.locator('[data-act="dm"]').click();
+  await expect(page.locator('.gather')).toBeVisible();
+  await still(page);
+  await expect(seen(page, '[data-act="g-begin"]')).toBeInViewport({ ratio: 1 });
 
-  // The way into the evening stands above the fold; the page says there is more below.
-  const open = page.locator('.title-start').getByRole('button', { name: 'Открыть вечер первый' });
-  await expect(open).toBeInViewport();
-  const left = page.locator('.page.left');
-  await expect(left).toHaveAttribute('data-more', '');
-  await left.locator('.page-body').evaluate((el) => {
-    el.scrollTop = el.scrollHeight;
+  // A page that goes on below its edge says so, until it is read to the end.
+  await press(page, '[data-act="g-tab"][data-tab="about"]');
+  const left = page.locator('.leaf.l .body');
+  await expect(left).toHaveAttribute('data-live-more', '');
+  await left.evaluate((page) => {
+    page.scrollTop = page.scrollHeight;
   });
-  await expect(left).not.toHaveAttribute('data-more', '');
+  await expect(left).not.toHaveAttribute('data-live-more', '');
 
-  // The pause is an agreement, not something the game leaves out; the party in the table's words.
-  const right = page.locator('.page.right');
-  await expect(right.locator('.crosses')).not.toContainText('Пауза');
-  await expect(right.locator('.agreed-list')).toContainText('Пауза, пропуск и смена описания');
-  await expect(right.locator('.ticks')).toContainText(/\d игрок\S* и мастер/);
-  await expect(right.locator('.ticks')).not.toContainText('ведущий');
-  // The cover's «На ТВ» says what it shows.
-  await expect(
-    right.getByRole('button', { name: 'На ТВ: Заставка кампании', exact: true }),
-  ).toBeVisible();
+  // The pause is an agreement, not something the game leaves out; one word for the master.
+  const right = page.locator('.leaf.r');
+  const after = (head: string) => right.locator(`h3:has-text("${head}") + ul`);
+  await expect(after('Чего не будет')).not.toContainText('Пауза');
+  await expect(after('Как остановить сцену')).toContainText('Пауза, пропуск и смена описания');
+  await expect(page.locator('.bk')).not.toContainText(/ведущ/i);
+  await expect(left).toContainText('1 вечер 2–3 часа');
 
-  // The contents number its entries as the pages' corners do.
-  await page.locator('.bookmark[data-act="contents"]').click();
-  const entry = page.locator('.toc-page').last();
-  const said = Number(await entry.innerText());
+  // The contents open the page they name.
+  await tab(page, 'contents');
+  const entry = right.locator('.tocs li').nth(2).locator('button');
+  const name = await entry.locator('b').innerText();
   await entry.click();
-  await expect(page.locator('.page.left .folio-n')).toHaveText(String(said));
+  await still(page);
+  await expect(page.locator('.scenehead')).toHaveText(name);
+});
 
-  // The book's search finds a word in another form, and the dice are written the table's way.
-  await page.getByRole('button', { name: 'Поиск по книге' }).click();
-  const find = page.getByRole('dialog', { name: 'Поиск по книге' });
-  await find.getByRole('searchbox').fill('засовы');
-  await expect(find.locator('.book-find-count')).toContainText('Найдено');
-  await find.getByRole('searchbox').fill('1d6');
-  await expect(find.locator('.book-find-count')).toHaveText('Ничего не нашлось.');
-  await find.getByRole('searchbox').fill('1к6 + 3');
-  await expect(find.locator('.book-find-count')).toContainText('Найдено');
-  await find.getByRole('searchbox').fill('ведущему');
-  await expect(find.locator('.book-find-count')).toHaveText('Ничего не нашлось.');
+test('the search finds a word in another form, and the dice are written the table’s way', async ({
+  page,
+}) => {
+  await putOnShelf(page, packFile('broken-wheel'));
+  const errors = await openBook(page, 'broken-wheel');
+  await tab(page, 'contents');
+  await press(page, '[data-act="search"]');
+  await expect(await look(page, 'засовы')).toContainText('Найдено');
+  await expect(await look(page, '1d6')).toHaveText('Ничего не нашлось.');
+  await expect(await look(page, '1к6 + 3')).toContainText('Найдено');
+  await expect(await look(page, 'ведущему')).toHaveText('Ничего не нашлось.');
   await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog', { name: 'Поиск по книге' })).toHaveCount(0);
 
-  // A typed note is in the book's upright type.
-  await page.locator('[data-act="note"]').click();
+  // Everything that can be laid on the table says what it is.
+  await tab(page, 'table');
+  const plates = page.locator('.leaf.r .plates button');
+  await expect(plates.filter({ hasText: 'Обложка' })).toHaveCount(1);
+  expect(await plates.count()).toBeGreaterThan(5);
+  for (const plate of await plates.all()) await expect(plate).toHaveAccessibleName(/\S/);
+  expect(errors).toEqual([]);
+});
+
+test('a typed note is in the book’s upright type', async ({ page }) => {
+  await openBook(page);
+  await tab(page, 'story');
   const family = await page
-    .locator('.note-field textarea')
-    .evaluate((el) => getComputedStyle(el).fontFamily);
-  expect(family).not.toContain('Bad Script');
+    .locator('[data-note]')
+    .evaluate((field) => getComputedStyle(field).fontFamily);
+  expect(family).not.toMatch(/Script|cursive/);
 });

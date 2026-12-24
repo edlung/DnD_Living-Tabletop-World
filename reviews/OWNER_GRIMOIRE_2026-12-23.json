@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-23",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-22 and 2026-12-23, and his answers on a question card there; this record is written by that session.",
+  "context": "The owner asked for a completely new web version of the design and was shown eight working prototypes one after another. The eighth, «Книга мастера» (`docs/design/grimoire/`), answers a brief of his own. The plan of its move into the game is `docs/GRIMOIRE_PLAN.md`.",
+  "words": [
+    "Задача - сделать тот самый совершенный дизайн для проекта. Интерфейс мастера, интерфейс игрока, интерфейс общего экрана и все что касается проекта. Приложения для mac os, ipad os, android не берем во внимание. Старые наработки тоже вычеркиваем. Работаем над абсолютно новой веб-версией. Зайди так далеко, насколько сможешь в своей безграничной фантазии. Придерживайся стиля DnD.",
+    "Сделай еще идею - Книга мастера для мастера, на личных телефонах персонаж игрока, на тв - сцены, бой и так далее, чтобы максимально походило на реальную настольную игру. Стиль - готик дарк фэнтэзи.",
+    "Да, берём",
+    "Продолжаем разработку. Идем к совершенству и эстетическому удовольствию.",
+    "Продолжаем разработку проекта. Идем к совершенству и эстетическому удовольствию, добиваемся удобства и понимания как со всем взаимодействовать и как всем управлять. Использование проекта должно быть приятным в использовании. \"Вылизываем\" продукт.",
+    "Продолжаем разработку. Идем к совершенству и эстетическому удовольствию без ущерба для удобства и понимания. Использование портала должно быть приятным в использовании. \"Вылизываем\" продукт.",
+    "Продолжаем разработку. Идем к совершенству и эстетическому удовольствию без ущерба для удобства и понимания. Использование портала должно быть приятным в использовании. \"Вылизываем\" и \"полируем\" продукт.",
+    "Делаем основной",
+    "Продолжаем \"вылизывать\" и \"полировать\" продукт. Функционала хватает чтобы продукт считался логически завершенным?",
+    "Да, делай",
+    "Продолжаем развивать проект",
+    "я заметил что противники не стоят друг к другу лицом. разверни так где требуется. я увидел только на карте боя",
+    "Развиваем проект дальше",
+    "Над чем работаем дальше?",
+    "когда выбираешь число игроков в \"Кто за столом\", на секунду черный экран. проверь все перелистывания, переключения чтобы ничего не мерцало и не темнело",
+    "Оставить как есть",
+    "сливай, выкладывай"
+  ],
+  "answers": [
+    {
+      "question": "Во что одеть остальные кампании «Книги мастера»?",
+      "answer": "Своя у каждой",
+      "meaning": "One construction for every book (grimoire, altarpiece, table), made of its own campaign's material; dark fantasy books are gothic."
+    },
+    {
+      "question": "С чего начать перенос «Книги мастера» в настоящую игру?",
+      "answer": "Один вечер целиком",
+      "meaning": "Step 1 of the plan: evening one of «Аббатство спящих шипов» on the three screens with the game's own rules. The present version stays on the site as it is; the new one has its own address."
+    },
+    {
+      "question": "Что сделать следующим большим шагом в «Книге мастера»?",
+      "answer": "Своя история",
+      "meaning": "Step 10 (2026-12-24): a blank book on the shelf that the master writes: evenings, scenes, words to read aloud. Places, people and creatures come from the whole library, painted already. The TV, the phones and the fights work in it as in the library's own books."
+    },
+    {
+      "question": "Над чем работаем дальше в «Книге мастера»?",
+      "answer": "Поработай над эффектами, тенями, геометрией, мягким светом, атмосферой",
+      "meaning": "Step 11 (2026-12-24), his own words instead of the four choices offered: the light, shadows, depth and air of the table on the TV, the effects of a fight, and the same light on the book and the phone."
+    }
+  ],
+  "decision": "Step 1 of `docs/GRIMOIRE_PLAN.md` was authorized by the second answer. After its report he wrote, the same day, «Продолжаем разработку. Идем к совершенству и эстетическому удовольствию.»: the following steps go on, with the look first; the question of a pull request in that report was not answered. A commit, a pull request, a merge and a deployment stay the owner's. After the report of step 2 he wrote the last of the words above: the next step is ease of use and understanding (`work-orders/GRIMOIRE_3_2026-12-23.md`); the question of a pull request was again not answered. After the report of step 3 he wrote the last of the words above: beauty and ease together, over the whole portal (`work-orders/GRIMOIRE_4_2026-12-23.md`). After the report of step 4 he wrote the last of the words above, with «и \"полируем\"»: the book is made whole and polished (`work-orders/GRIMOIRE_5_2026-12-23.md`); the change-over to it as the default (step 8) was not named and is not taken. After the report of step 5, which ended with the question «Делаем новую книгу основной?» and had said that nothing changes on the site until he decides to deploy it, he wrote the last of the words above: step 8 of the plan, the change-over, is authorized (`work-orders/GRIMOIRE_6_2026-12-23.md`). A commit, a pull request, a merge, a deployment and new builds of the native apps stay his. On 2026-12-24, after the report of the change-over, which ended with the question whether to save the new book to the repository and put it on the site, he wrote the last of the words above: polishing goes on, and he asks whether the functions are enough for the product to count as whole (`work-orders/GRIMOIRE_7_2026-12-24.md`). The question of the repository and the site was not answered: a commit, a pull request, a merge, a deployment and new builds of the native apps stay his. After the report of step 7 the same day, which answered that question (yes for leading a story from the shelf to its end; two things are missing, and both concern heroes: a hero of the table's own, and the same heroes in the next book) and ended with «Делать следующим шагом своего героя и переход героев в следующую книгу?», he wrote the last of the words above: both are authorized (`work-orders/GRIMOIRE_8_2026-12-24.md`). A commit, a pull request, a merge, a deployment and new builds of the native apps stay his. After the report of step 8 the same day, which named the gaps that were left and ended with the question whether to save the new version to the repository, he wrote the last of the words above: the development goes on (`work-orders/GRIMOIRE_9_2026-12-24.md`); the question of the repository was not answered. A commit, a pull request, a merge, a deployment and new builds of the native apps stay his. The same day, after the report of step 9, he saw that opponents on the battle map do not face each other and asked to turn them wherever it is needed (`apps/table/src/grimoire/facing.ts`). After the report of step 10 the same day he asked what to work on next and answered the card in his own words: effects, shadows, geometry, soft light, atmosphere (`work-orders/GRIMOIRE_11_2026-12-24.md`). A commit, a pull request, a merge, a deployment and new builds of the native apps stay his. The same day, after the report of step 11 (and a question whether the table can go to a TV over AirPlay), he saw a black screen for a second when the number of players is chosen, and asked that no turning page and no switch flicker or go dark (`reports/GRIMOIRE_11_2026-12-24.md`, last section). The same day he asked where the answers to the questions of a talk are; offered to print them on the left page, he answered «Оставить как есть»: they stay on the right page. Then, with the whole work still uncommitted, he wrote «сливай, выкладывай»: the commit, the pull request, the merge into main and the deployment of the client, its packs and its relay to the site are authorized. New builds of the native apps were not named."
+}

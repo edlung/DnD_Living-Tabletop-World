@@ -33,7 +33,7 @@ export function castView(campaign: Campaign, view: TvView, say: (text: string) =
       : -1;
   const page = (shown + 1) % pages;
   say(
-    `Раздатка на ТВ: страница ${String(page + 1)} из ${String(pages)}. «На ТВ» ещё раз — ${page + 1 < pages ? 'следующая' : 'снова первая'}.`,
+    `Записка на стол: страница ${String(page + 1)} из ${String(pages)}. «На стол» ещё раз — ${page + 1 < pages ? 'следующая' : 'снова первая'}.`,
   );
   return page ? { ...view, page } : view;
 }

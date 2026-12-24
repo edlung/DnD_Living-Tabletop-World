@@ -17,7 +17,8 @@ export default defineConfig({
   retries: 0,
   workers: liveURL ? 1 : 2,
   timeout: liveURL || process.env['CI'] ? 120_000 : 60_000,
-  expect: { timeout: liveURL ? 25_000 : 8_000 },
+  // A hosted runner has no video card: the table on the TV is drawn by the processor there.
+  expect: { timeout: liveURL || process.env['CI'] ? 25_000 : 8_000 },
   reporter: 'list',
   use: {
     baseURL: liveURL || 'http://127.0.0.1:4620',

@@ -223,7 +223,16 @@ export function readStatus(text: string): string | null {
  * and the book's copy back to the cards (ADR 0088).
  */
 export type RelayEvent =
-  'roll' | 'status' | 'pause' | 'conditions' | 'kept' | 'restore' | 'table' | 'screen' | 'tell';
+  | 'roll'
+  | 'status'
+  | 'pause'
+  | 'conditions'
+  | 'kept'
+  | 'restore'
+  | 'table'
+  | 'screen'
+  | 'tell'
+  | 'move';
 
 /**
  * A hero's kept state (offline Stage 1440, ADR 0088): from a card to the book (`kept`; `state` is
@@ -283,6 +292,28 @@ export function readPause(text: string): string | null {
   if (v['v'] !== 1 || typeof campaign !== 'string' || campaign.length === 0 || campaign.length > 80)
     return null;
   return JSON.stringify({ v: 1, campaign });
+}
+
+/**
+ * A player leads the own figure in the hero's turn (docs/GRIMOIRE_PLAN.md, step 2): the book, the
+ * hero, the fight and the square. The book itself says whether the hero may go there; the object is
+ * written anew so nothing else rides along.
+ */
+export function readMove(text: string): string | null {
+  let value: unknown;
+  try {
+    value = JSON.parse(text);
+  } catch {
+    return null;
+  }
+  if (typeof value !== 'object' || value === null) return null;
+  const { v, campaign, hero, fight, x, y } = value as Record<string, unknown>;
+  const name = (s: unknown): s is string => typeof s === 'string' && s.length > 0 && s.length <= 80;
+  const square = (n: unknown): n is number =>
+    typeof n === 'number' && Number.isInteger(n) && n >= 0 && n < 60;
+  if (v !== 1 || !name(campaign) || !name(hero) || !name(fight) || !square(x) || !square(y))
+    return null;
+  return JSON.stringify({ v: 1, campaign, hero, fight, x, y });
 }
 
 /** The cards' side of a room (ADR 0084): phones listen there, so a book's listeners count alone. */

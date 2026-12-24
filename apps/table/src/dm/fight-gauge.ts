@@ -1,6 +1,7 @@
 import type { Campaign, Encounter, StatBlock } from '../data.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import { chosenLevel } from '../party.ts';
+import { isOwnFight } from './own-fight.ts';
 import { plural } from '../words.ts';
 
 /**
@@ -20,10 +21,16 @@ export function gaugeLine(campaign: Campaign, encounter: Encounter): Html {
       : table < gauge.level
         ? `Стол сейчас на ${String(table)}-м уровне — бой будет тяжелее: книга ведёт этот вечер на ${String(gauge.level)}-м.`
         : '';
-  return h`<p class="fight-gauge" data-kind="${gauge.kind}">${icon('sword')}<span><b>${gauge.kind === 'final' ? 'Финальный бой книги: трудный.' : 'Обычный бой.'}</b>
+  return h`<p class="fight-gauge" data-kind="${gauge.kind}">${icon('sword')}<span><b>${isOwnFight(encounter.key) ? '' : gauge.kind === 'final' ? 'Финальный бой книги: трудный.' : 'Обычный бой.'}</b>
     Расчёт для ${gauge.heroes} ${plural(gauge.heroes, 'героя', 'героев', 'героев')} ${gauge.level}-го уровня: около ${rounds} ${plural(rounds, 'раунда', 'раундов', 'раундов')}, отнимет ${
-      gauge.loss >= 50 ? 'больше половины' : gauge.loss >= 40 ? 'почти половину' : 'около трети'
-    } хитов партии. ${gauge.recounted ? 'Пересчитан под классы героев за этим столом. ' : ''}${other}</span></p>`;
+      gauge.loss >= 50
+        ? 'больше половины'
+        : gauge.loss >= 40
+          ? 'почти половину'
+          : gauge.loss >= 25
+            ? 'около трети'
+            : 'малую часть'
+    } хитов партии. ${gauge.recounted ? 'Пересчитан под героев за этим столом. ' : ''}${other}</span></p>`;
 }
 
 /** A foe's moves, under its attacks: on the fight's page and on the foe's slip. */

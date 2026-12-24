@@ -77,7 +77,7 @@ const whole = (value: unknown, min: number, max: number): value is number =>
 const list = (value: unknown, max: number): value is unknown[] =>
   Array.isArray(value) && value.length <= max;
 
-function asSheet(value: unknown): Sheet | null {
+export function asSheet(value: unknown): Sheet | null {
   const s = value as Partial<Record<keyof Sheet, unknown>> | null;
   if (!s || typeof s !== 'object') return null;
   const abilities = s.abilities as Record<string, unknown> | undefined;
@@ -156,12 +156,6 @@ export function asHeroCode(value: unknown): HeroCode | null {
   return ok ? (c as HeroCode) : null;
 }
 
-export function toBase64Url(bytes: Uint8Array): string {
-  let binary = '';
-  for (const byte of bytes) binary += String.fromCharCode(byte);
-  return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-}
-
 export function fromBase64Url(code: string): Uint8Array<ArrayBuffer> {
   if (!/^[A-Za-z0-9_-]{1,8000}$/.test(code)) throw new HeroCodeError('Код героя повреждён.');
   const binary = atob(code.replace(/-/g, '+').replace(/_/g, '/'));
@@ -230,28 +224,21 @@ export function heroFromCode(
         },
     ),
   };
-  const campaign: Campaign =
-    book ??
-    ({
-      id: code.book.id,
-      title: code.book.title,
-      accent: code.book.accent,
-      lettering: code.book.lettering,
-      ...(code.book.noDeathSaves ? { noDeathSaves: true } : {}),
-      brief: {},
-      world: {},
-      materials: {},
-      ui: {},
-      cover: null,
-      worldMap: null,
-      places: {},
-      people: [],
-      heroes: [hero],
-      items: {},
-      encounters: [],
-      chapters: [],
-      clues: [],
-      handouts: [],
-    } satisfies Campaign);
+  const { noDeathSaves, ...words } = code.book;
+  const campaign: Campaign = book ?? {
+    ...bareBook(words),
+    ...(noDeathSaves ? { noDeathSaves } : {}),
+    heroes: [hero],
+  };
   return { campaign, hero };
 }
+
+/** A book this device does not have: its name and its colours are all a sheet needs. */
+export const bareBook = (
+  words: Pick<Campaign, 'id' | 'title' | 'accent' | 'lettering'>,
+): Campaign => ({
+  ...words,
+  ...{ brief: {}, world: {}, materials: {}, ui: {}, cover: null, worldMap: null },
+  ...{ places: {}, people: [], heroes: [], items: {}, encounters: [] },
+  ...{ chapters: [], clues: [], handouts: [] },
+});

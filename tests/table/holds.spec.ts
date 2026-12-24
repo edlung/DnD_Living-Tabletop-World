@@ -1,15 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { onDemandBook, waitForOfflineWorker } from './offline-book.ts';
+import { keptVersion, missingDress, onDemandBook, waitForOfflineWorker } from './offline-book.ts';
+import { still } from './the-book.ts';
 
 /**
- * Offline Stage 1440: the evening holds when something is missing. A book the device did not keep
- * says why it will not open without a network instead of waiting for ever, and the shelf marks it;
- * a book the DM opens with a network is kept for the next time; the DM keeps the hit points of a
- * hero with no phone, from fight to fight; on a narrow screen a figure's slip comes into view and
- * the sheet stays where the DM is.
+ * The evening holds when the network does not: a book the device did not keep says why it will not
+ * open instead of waiting for ever, and the shelf marks it; a book the master opens with a network
+ * is kept for the next time.
  */
-
 async function withFarBook(page: Page): Promise<void> {
   await page.route('**/packs/index.json', async (route) => {
     const answer = await route.fetch();
@@ -18,21 +16,10 @@ async function withFarBook(page: Page): Promise<void> {
   });
 }
 
-async function startFight(page: Page): Promise<void> {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).click();
-  await expect(page.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
-}
-
-async function type(page: Page, number: string): Promise<void> {
-  for (const key of number) await page.locator(`.keypad [data-key="${key}"]`).click();
-  await page.locator('.keypad [data-key="ok"]').click();
-}
+const goTo = (page: Page, hash: string) =>
+  page.evaluate((to) => {
+    location.hash = to;
+  }, hash);
 
 test.describe('without a network', () => {
   // The page's own requests, not a worker's cache: a book that was never kept.
@@ -41,37 +28,54 @@ test.describe('without a network', () => {
   test('a book the device did not keep says why it will not open', async ({ page, context }) => {
     await withFarBook(page);
     await page.goto('/');
-    await expect(page.locator('.shelf-book')).toHaveCount(2);
+    const standing = page.locator('.boards .stand');
+    await expect(standing).toHaveCount(2);
     await context.setOffline(true);
-    await page.evaluate(() => {
-      location.hash = '#dm-far-book';
-    });
+    await goTo(page, '#dm-far-book');
     const said = page.getByRole('alert');
-    await expect(said).toContainText('Книга не открылась.');
+    await expect(said).toContainText('Книга не открылась');
     await expect(said).toContainText('нет сети, а эта книга не сохранена');
-    await expect(said).toContainText('Сохранить для игры без сети');
+    await expect(said).toContainText('Когда будет интернет');
     // A player is told the way that needs no book.
-    await page.evaluate(() => {
-      location.hash = '#player-far-book';
-    });
+    await goTo(page, '#player-far-book');
     await expect(said).toContainText('QR-код героя');
     await said.getByRole('link', { name: 'К полке' }).click();
-    await expect(page.locator('.shelf-book')).toHaveCount(2);
+    await expect(standing).toHaveCount(2);
   });
 
-  test('the shelf marks the books that will not open', async ({ page, context }) => {
+  test('the advice for the next time names the button as it is called', async ({
+    page,
+    context,
+    request,
+  }) => {
+    await onDemandBook(page, request);
     await withFarBook(page);
-    await page.goto('/');
-    const far = page.locator('.shelf-book[data-book="far-book"]');
-    await expect(far.getByRole('button', { name: 'Сохранить для игры без сети' })).toBeVisible();
+    await page.goto('/#start-lighthouse');
+    const button = await page.locator('.title-keep [data-act="keep"]').innerText();
     await context.setOffline(true);
-    await expect(far.locator('.is-away')).toHaveText(
-      'Без сети не откроется: книга не сохранена на этом устройстве',
-    );
-    await expect(page.locator('.shelf-book[data-book="lighthouse"] .is-kept')).toBeVisible();
-    await context.setOffline(false);
-    await expect(far.getByRole('button', { name: 'Сохранить для игры без сети' })).toBeVisible();
+    await goTo(page, '#dm-far-book');
+    await expect(page.getByRole('alert')).toContainText(button.trim());
   });
+});
+
+test('the shelf marks the books that will not open while there is no network', async ({
+  page,
+  context,
+}) => {
+  await withFarBook(page);
+  await page.goto('/');
+  const far = page.locator('.stand[href="#start-far-book"]');
+  const near = page.locator('.stand[href="#start-lighthouse"]');
+  await expect(far).toBeVisible();
+  await waitForOfflineWorker(page);
+  await expect(far).not.toHaveClass(/is-away/);
+  await context.setOffline(true);
+  await expect(far).toHaveClass(/is-away/);
+  await expect(far.locator('small')).toHaveText('нужна сеть');
+  await expect(far.locator('small')).toHaveCSS('opacity', '1');
+  await expect(near).not.toHaveClass(/is-away/);
+  await context.setOffline(false);
+  await expect(far).not.toHaveClass(/is-away/);
 });
 
 test('an automatically kept book opens again without a network', async ({
@@ -80,75 +84,22 @@ test('an automatically kept book opens again without a network', async ({
   request,
 }) => {
   const book = await onDemandBook(page, request);
-  await page.goto('/');
-  const tile = page.locator(`.shelf-book[data-book="${book.id}"]`);
-  await expect(tile.locator('[data-keep]')).toBeVisible();
+  await page.goto(`/#start-${book.id}`);
+  const said = page.locator('.title-keep');
+  await expect(said.locator('[data-act="keep"]')).toBeVisible();
   await waitForOfflineWorker(page);
-  await tile.getByRole('link', { name: 'Книга мастера' }).click();
-  await expect(page.locator('.dm .spread')).toBeVisible();
-  await expect
-    .poll(
-      () =>
-        page.evaluate(async (id) => {
-          const cache = await caches.open('ltw-table-books');
-          return (await cache.match(`packs/${id}/.kept-version`))?.text();
-        }, book.id),
-      { timeout: 45_000 },
-    )
-    .toBe(book.version);
+  // Nothing is pressed for it: the book was opened, and that is enough.
+  await page.locator('.ways [data-act="dm"]').click();
+  await expect(page.locator('.bk')).toBeVisible();
+  await expect.poll(() => keptVersion(page, book.id), { timeout: 45_000 }).toBe(book.version);
+  await expect.poll(() => missingDress(page, book.id), { timeout: 45_000 }).toEqual([]);
   await context.setOffline(true);
   await page.reload();
-  await expect(page.locator('.dm .spread')).toBeVisible();
-  await page.getByRole('link', { name: 'К выбору книги' }).click();
-  await expect(tile.locator('.is-kept')).toBeVisible();
-});
-
-test('the DM keeps the hit points of a hero with no phone, from fight to fight', async ({
-  page,
-}) => {
-  await startFight(page);
-  await page.locator('.faces li.side-party .face').first().click();
-  const name = await page.locator('.slip .slip-head h3').innerText();
-  const hp = page.locator('.slip .slip-hp');
-  // No phone ever spoke for the hero: the book keeps the hit points from the fight's start
-  // (playtest 2026-12-09, finding 10), with no press per hero.
-  await expect(hp).toContainText('ведёт мастер');
-  const [now, max] = (await hp.locator('b').innerText()).split('/').map(Number);
-  expect(now).toBe(max);
-  await page.getByRole('button', { name: 'Урон', exact: true }).click();
-  await type(page, '7');
-  await expect(hp.locator('b')).toHaveText(`${String((max ?? 0) - 7)}/${String(max)}`);
-  await expect(page.getByRole('button', { name: 'Вести хиты здесь' })).toHaveCount(0);
-
-  // The next fight of the evening: the hero comes as it left.
-  await page.locator('[data-act="fight-end-ask"]').click();
-  await page.locator('[data-act="fight-end"]').click();
-  await page.getByRole('button', { name: 'Закрыть итог' }).click();
-  await page.getByRole('button', { name: 'Начать бой' }).click();
-  await expect(page.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  await page.locator(`.faces .face[aria-label^="${name},"]`).click();
-  await expect(hp.locator('b')).toHaveText(`${String((max ?? 0) - 7)}/${String(max)}`);
-  await expect(hp).toContainText('ведёт мастер');
-});
-
-test.describe('a narrow screen', () => {
-  test.use({ viewport: { width: 766, height: 799 } });
-
-  test('a figure’s slip comes into view and the sheet stays where the DM is', async ({ page }) => {
-    await startFight(page);
-    const sheet = page.locator('.fsheet');
-    const head = page.locator('.fsheet .slip .slip-head');
-    await expect(head).not.toBeInViewport();
-    await page.locator('.faces li.side-hostile .face').first().click();
-    await expect(head).toBeInViewport();
-    // A press in the slip: the sheet does not jump back to the map.
-    await page.locator('[data-act="fight-conditions"]').click();
-    await expect(page.locator('.slip h3')).toHaveText('Состояние');
-    await expect(page.locator('.slip h3')).toBeInViewport();
-    expect(await sheet.evaluate((el) => el.scrollTop)).toBeGreaterThan(0);
-    // The next turn: back to the faces and the map.
-    await page.locator('[data-act="fight-next"]').click();
-    await expect.poll(() => sheet.evaluate((el) => el.scrollTop)).toBe(0);
-    await expect(page.locator('.faces')).toBeInViewport();
-  });
+  await expect(page.locator('.bk')).toBeVisible();
+  await still(page);
+  await page.locator('.leaf.l .run a[href="#start"]').click();
+  const stand = page.locator(`.stand[href="#start-${book.id}"]`);
+  await expect(stand).not.toHaveClass(/is-away/);
+  await stand.click();
+  await expect(said).toContainText('Открывается и без интернета');
 });
