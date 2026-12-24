@@ -4,17 +4,6 @@ import { buildFor, chooseBuild, chosenBuild, CLASS_ORDER } from '../hero-class.t
 import { h, icon } from '../html.ts';
 import { CLASSES } from '../words.ts';
 
-/**
- * A hero's class on its page in the DM's book (offline Stage 1680, ADR 0107): «Класс» beside the
- * name opens a slip of the twelve classes; a press gives the hero that class, built for what the
- * book says of the hero, and the book opens again with it everywhere — the page, «Кто играет», the
- * fight, the printed sheet and the hero's QR code. The book's own class takes the choice off.
- */
-export function classButton(heroKey: string): string {
-  return h`<button type="button" class="cast is-quiet class-edit" data-act="hero-class" data-hero="${heroKey}" aria-label="Класс героя: изменить" title="Дать герою класс, который выбрал игрок">${icon('sword')}<span>Класс</span></button>`
-    .text;
-}
-
 export function classAction(campaign: Campaign, act: string, target: HTMLElement): boolean {
   if (act !== 'hero-class') return false;
   const hero = campaign.heroes.find((x) => x.key === target.dataset['hero']);

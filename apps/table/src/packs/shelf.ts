@@ -21,7 +21,14 @@ export interface ShelfEntry {
   readonly audience?: string;
   /** How many players the book is for (offline Stage 1300): a book for one has one among them (ADR 0115). */
   readonly sizes?: readonly number[];
-  readonly heroes: readonly { key: string; name: string; img: Picture | null }[];
+  /** `gender` and `trade` (the class) since ADR 0122: whom to choose a face from. */
+  readonly heroes: readonly {
+    key: string;
+    name: string;
+    img: Picture | null;
+    gender?: 'm' | 'f';
+    trade?: string;
+  }[];
 }
 
 export interface BookLike {
@@ -36,7 +43,13 @@ export interface BookLike {
   readonly audience?: string;
   readonly solo?: boolean;
   readonly parties?: readonly { readonly size: number }[];
-  readonly heroes: readonly { key: string; name: string; img: Picture | null }[];
+  readonly heroes: readonly {
+    key: string;
+    name: string;
+    img: Picture | null;
+    gender?: 'm' | 'f';
+    sheet?: { readonly classes?: readonly { readonly classId: string }[] };
+  }[];
 }
 
 /** The tables a book is for: the party of two in a book for one is the player and the companion. */
@@ -60,6 +73,13 @@ export function shelfOf(book: BookLike, version: string): ShelfEntry {
     genre: text(book.genre),
     audience: text(book.audience),
     sizes: sizesOf(book),
-    heroes: book.heroes.map((hero) => ({ key: hero.key, name: hero.name, img: hero.img })),
+    heroes: book.heroes.map((hero) => {
+      const trade = hero.sheet?.classes?.[0]?.classId;
+      return {
+        ...{ key: hero.key, name: hero.name, img: hero.img },
+        ...(hero.gender ? { gender: hero.gender } : {}),
+        ...(trade ? { trade } : {}),
+      };
+    }),
   };
 }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { lengthFact, lengthLine } from './length.ts';
+import { lengthLine } from './length.ts';
 
 describe('a book’s length in one form', () => {
   it('reads sessions and minutes', () => {
@@ -43,12 +43,7 @@ describe('a book’s length in one form', () => {
     );
   });
 
-  it('keeps a line it cannot read, and the details after the colon', () => {
+  it('keeps a line it cannot read', () => {
     expect(lengthLine('Как пойдёт. Обычно долго.')).toBe('Как пойдёт');
-    expect(lengthFact('8 сессий; 180 минут: вступление 15, три сцены по 45')).toBe(
-      '8 вечеров · по 3 часа: вступление 15, три сцены по 45',
-    );
-    expect(lengthFact('Как пойдёт.')).toBe('Как пойдёт.');
-    expect(lengthFact(undefined)).toBeUndefined();
   });
 });

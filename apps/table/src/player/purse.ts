@@ -26,7 +26,14 @@ export interface Found {
   readonly id: string;
   readonly name: string;
   readonly note?: string;
+  /** What it adds to the armour class while the hero has it on (a ring of protection, a shield). */
+  readonly ac?: number;
 }
+export const MAX_AC = 5;
+
+/** What the things the hero wears add to the armour class. */
+export const acBonus = (kept: Pick<Kept, 'found'>): number =>
+  (kept.found ?? []).reduce((sum, item) => sum + (item.ac ?? 0), 0);
 
 export const MAX_COINS = 999_999;
 export const NAME_MAX = 80;
@@ -72,11 +79,16 @@ function freshId(): string {
 }
 
 /** A found thing written down, or changed when `id` names one already there; no name, no change. */
-export function writeFound(kept: Kept, name: string, note: string, id?: string): Kept {
+export function writeFound(kept: Kept, name: string, note: string, id?: string, ac = 0): Kept {
   const n = clean(name, NAME_MAX);
   if (!n) return kept;
   const text = clean(note, NOTE_MAX);
-  const item: Found = { id: id ?? freshId(), name: n, ...(text ? { note: text } : {}) };
+  const item: Found = {
+    id: id ?? freshId(),
+    name: n,
+    ...(text ? { note: text } : {}),
+    ...(ac > 0 ? { ac: Math.min(MAX_AC, whole(ac)) } : {}),
+  };
   const list = kept.found ?? [];
   return {
     ...kept,

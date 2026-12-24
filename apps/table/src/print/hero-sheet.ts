@@ -12,9 +12,11 @@ import {
   spellPower,
   weaponRoll,
 } from '../sheet.ts';
-import { ABILITIES, ABILITY, SKILLS, WEAPONS, signed } from '../words.ts';
+import { risesOwed } from '../rises.ts';
+import { ABILITIES, ABILITY, ordinal, SKILLS, WEAPONS, signed } from '../words.ts';
 import { circleName, spellDice, SPELLS, spellsOf } from '../player/spells.ts';
 import { heroLink, qr } from '../dm/atlas.ts';
+import { copyOf } from '../dm/hero-health.ts';
 import { featuresAt, RECHARGE } from '../player/features.ts';
 import { classLine } from '../player/subclass.ts';
 
@@ -25,7 +27,9 @@ import { classLine } from '../player/subclass.ts';
  * numbers are the card's own (`sheet.ts`, `features.ts`, `subclass.ts`).
  */
 const boxes = (n: number): Html =>
-  raw(Array.from({ length: n }, () => '<span class="box" aria-hidden="true"></span>').join(''));
+  raw(
+    `<span class="boxes${n > 6 ? ' is-long' : ''}">${'<span class="box" aria-hidden="true"></span>'.repeat(n)}</span>`,
+  );
 
 /** A spell in a few words for paper: its name and what is rolled or saved. */
 function spellWords(
@@ -50,6 +54,14 @@ export function heroSheet(campaign: Campaign, hero: Hero): Html {
   const power = spellPower(s);
   const features = featuresAt(s);
   const spells = spellsOf(s, hero.spells);
+  // A hero who came from another story has their things and what stays with them in the copy (ADR 0122).
+  const kept = copyOf(campaign.id, hero.key)?.state;
+  const { found = [], lasting = [] } = (hero.own ? kept : undefined) ?? {};
+  const owed = risesOwed(s, kept?.rises);
+  const items = [
+    ...hero.items,
+    ...found.map(({ name, note = '' }) => ({ name, description: note })),
+  ];
   const die = HIT_DIE[s.classes[0]?.classId ?? ''] ?? 8;
   const skills = Object.entries(SKILLS).sort((a, b) => a[1].name.localeCompare(b[1].name, 'ru'));
   // A hero of a high level has many features: their words go a step smaller so the sheet stays
@@ -57,13 +69,14 @@ export function heroSheet(campaign: Campaign, hero: Hero): Html {
   const words =
     features.reduce((n, f) => n + f.name.length + f.text.length, 0) +
     spells.reduce((n, sp) => n + spellWords(s, sp.id, power).length, 0) +
-    hero.items.reduce((n, item) => n + item.description.length, 0);
+    items.reduce((n, item) => n + item.description.length, 0) +
+    lasting.reduce((n, one) => n + one.title.length + one.text.length, 0);
   return h`<section class="print-page hero-sheet${words > 1500 ? ' is-dense' : ''}" aria-label="Лист героя: ${hero.name}">
     <header class="ps-head">
       ${hero.img ? h`<img class="ps-face" src="${hero.img.thumb ?? hero.img.src}" alt="" />` : ''}
       <div class="ps-title"><span class="ps-eyebrow">${campaign.title}</span><h2>${hero.name}</h2>
         <p>${classLine(s)}</p></div>
-      <figure class="ps-qr">${qr(heroLink(campaign, hero), `QR-код карточки героя ${hero.name}`)}<figcaption>Карточка на телефоне</figcaption></figure>
+      <figure class="ps-qr">${qr(heroLink(campaign, hero), `QR-код листа героя ${hero.name}`)}<figcaption>Лист на телефоне</figcaption></figure>
     </header>
     <div class="ps-vitals">
       <div><b>${s.armorClass}</b><span>КД</span></div>
@@ -106,7 +119,7 @@ export function heroSheet(campaign: Campaign, hero: Hero): Html {
         <ul class="ps-features">${features.map(
           (f) =>
             h`<li><b>${f.name}</b>${f.from ? h` <small>${f.from}</small>` : ''}. ${f.text}${f.uses ? h` <span class="ps-uses">${boxes(f.uses.max)} <small>${RECHARGE[f.uses.recharge]}</small></span>` : ''}</li>`,
-        )}</ul>
+        )}</ul>${owed.length ? h`<p class="ps-line ps-rise">${owed.map((at, i) => h`${i ? ', ' : ''}${ordinal(at)}`)} уровень, на выбор: +2 к одной характеристике, по +1 к двум или черта <u></u></p>` : ''}
         ${
           power && spells.length
             ? h`<h3>Заклинания <small>атака ${signed(power.attack)} · Сл ${power.dc}</small></h3>
@@ -120,7 +133,8 @@ export function heroSheet(campaign: Campaign, hero: Hero): Html {
           )}`
             : ''
         }
-        ${hero.items.length ? h`<h3>Снаряжение</h3><ul class="ps-items">${hero.items.map((item) => h`<li><b>${item.name}.</b>${item.description && item.description !== item.name ? h` ${item.description}` : ''}</li>`)}</ul>` : ''}
+        ${items.length ? h`<h3>Снаряжение</h3><ul class="ps-items">${items.map((item) => h`<li><b>${item.name}.</b>${item.description && item.description !== item.name ? h` ${item.description}` : ''}</li>`)}</ul>` : ''}
+        ${lasting.length ? h`<h3>Из прошлых историй</h3><ul class="ps-items">${lasting.map((one) => h`<li><b>${one.title}.</b> ${one.text}</li>`)}</ul>` : ''}
       </div>
     </div>
   </section>`;

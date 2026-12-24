@@ -1,105 +1,127 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 
+import { leafTo, sceneName, tableOf, toPage } from './evening-steps.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
+import { heroCode, openBook, phoneAt, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
- * The playtest of 2026-12-09, findings 5, 6, 9 and 11: a scene's last step keeps «Дальше» in view;
- * the book leads back to the scene from a clue, from «История» and from a fight's summary, and
- * marks the played scenes; the «Бросок» step carries the check's buttons; a player's roll is said
- * to the DM with the scene's difficulty.
+ * The playtest of 2026-12-09, findings 5, 6, 9 and 11: a «Проверка» step calls the table by either
+ * of its ways; the scene's last step keeps the way on; the book leads back to the scene from another
+ * bookmark, from a find and from a fight's summary, and marks the played scenes; a player's roll is
+ * said to the master with the scene's difficulty.
  */
-async function openScene(page: Page, n: number): Promise<void> {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmarks [data-act="contents"]').click();
-  await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
-  await page.locator('.dm .scene-list button').nth(n).click();
-}
+// Several screens drawn by one machine: with less motion the table draws only what changes.
+test.use({ contextOptions: { reducedMotion: 'reduce' } });
 
-test('the DM keeps the place: «Дальше», the way back, the played scenes', async ({ page }) => {
+test('the master keeps the place: the way on, the way back, the played scenes', async ({
+  page,
+}) => {
   await page.setViewportSize({ width: 1280, height: 800 });
-  await openScene(page, 1);
-  const dm = page.locator('.dm');
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
+  const errors = await openBook(page);
+  const tv = await tableOf(page);
+  await toPage(page, 1, 2);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
 
-  // The «Бросок» step has the check's own buttons: each way calls the table on the TV.
-  const roll = dm.locator('.script .step.is-roll .step-roll');
-  await expect(roll.locator('.check-way')).toHaveCount(2);
-  await expect(roll.getByRole('button', { name: 'Бросить себе к20' })).toBeVisible();
-  await roll.locator('.check-way').first().click();
-  await expect(dm.locator('.pip')).toBeVisible();
-  await dm.locator('.pip [data-act="pip-close"]').click();
+  // The «Проверка» step has the scene's own two ways: the chosen one calls the table on the TV.
+  await leafTo(page, '.st.k-roll');
+  await page.locator('.st.k-roll .open').click();
+  const ways = page.locator('.leaf.r [data-act="g-way"]');
+  await expect(ways).toHaveCount(2);
+  await expect(ways.nth(0)).toHaveText(/^Мудрость \(Внимательность\), Сл\s10$/);
+  await expect(ways.nth(1)).toHaveText(/^Интеллект \(Анализ\), Сл\s10$/);
+  await ways.nth(1).click();
+  await page.locator('.leaf.r [data-act="g-who"]').first().click();
+  await press(page, '[data-act="g-ask"]');
+  await expect(tv.locator('.tv-words .slip h2')).toHaveText('Анализ');
+  await expect(tv.locator('body')).not.toContainText(/Сл\s?\d|сложност/i);
+  await press(page, '[data-act="g-ask-done"]');
+  await tv.close();
 
-  // The last step ticked: its way on stays.
-  await dm.locator('.script .step.is-end .step-n').click();
-  await expect(dm.locator('.script .step.is-end')).toHaveClass(/is-done/);
-  const onward = dm.locator('.script .step.is-end .step-next');
-  await expect(onward).toBeVisible();
-  await expect(onward).toContainText('Дальше: Пристань и маленький выбор');
+  // The scene's last step ticked: its way on stays.
+  await leafTo(page, '.st.k-end');
+  await page.locator('.st.k-end .open').click();
+  await expect(seen(page, '.onward')).toContainText('К сцене «Пристань и маленький выбор»');
 
-  // A clue opens «Улики»; the way back is at the top of the page.
-  await dm.locator('.script .step.is-clue [data-act="clue"]').first().click();
-  await expect(dm.locator('.page-title').first()).toHaveText('Что можно найти');
-  const back = dm.locator('.page.left .back-to-story');
-  await expect(back).toHaveText('К сцене «Три одинаковых звона»');
-  await back.click();
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
+  // Another bookmark, then the scene's own again: the book lies open where the table was.
+  await tab(page, 'people');
+  await tab(page, 'story');
+  await expect(page.locator('.st.k-end')).toHaveClass(/\bon\b/);
+  await press(page, '.onward');
+  await expect(sceneName(page)).toHaveText('Пристань и маленький выбор');
+  await tab(page, 'contents');
+  await expect(page.locator('.tocs li:nth-child(3)')).toContainText('сыграна');
+  await expect(page.locator('.tocs li:nth-child(2)')).not.toContainText('сыграна');
+  await expect(page.locator('.tocs button.on')).toContainText('Пристань и маленький выбор');
 
-  // «История» from elsewhere in the book opens the scene the table was at, not the opening.
-  await page.locator('.bookmark[data-part="people"]').click();
-  await page.locator('.bookmark[data-part="story"]').click();
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
-  // Inside the story it opens the evening's opening, where the scene is marked played.
-  await page.locator('.bookmark[data-part="story"]').click();
-  await expect(dm.locator('.chapter-title')).toBeVisible();
-  await expect(dm.locator('.scene-list li.is-played')).toContainText('Три одинаковых звона');
-  await expect(dm.locator('.scene-list li.is-played')).toContainText('сыграна');
+  // A find opened from the search leads back to the scene by its bookmark.
+  await page.keyboard.press('/');
+  await page.getByRole('searchbox').fill('журнал пристани');
+  await page.locator('.find-hit', { hasText: 'Улика' }).first().click();
+  await still(page);
+  await expect(page.locator('.finds')).toBeVisible();
+  await tab(page, 'story');
+  await expect(sceneName(page)).toHaveText('Пристань и маленький выбор');
 
-  // A fight started from its scene: closing its summary returns to the scene.
-  await dm.locator('.scene-list button').nth(2).click();
-  await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
-  await dm.locator('.fight-card [data-act="start-fight"]').click();
-  await expect(dm.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  await dm.locator('[data-act="fight-end-ask"]').click();
-  await dm.locator('[data-act="fight-end"]').click();
-  // The summary has one way out, and it leads back to the scene.
-  await dm.getByRole('button', { name: 'Закрыть итог' }).click();
-  await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
-  await page.locator('.bookmark[data-part="story"]').click();
-  await expect(dm.locator('.scene-list li.is-here')).toContainText('остановились здесь');
+  // A fight begun from its scene: putting its summary away returns to the scene.
+  await press(page, '.fights [data-act="g-war"]');
+  await expect(page.locator('.tents li').first()).toBeVisible();
+  await page.locator('[data-act="fight-end-ask"]').filter({ visible: true }).first().click();
+  await page.locator('[data-act="fight-end"]').filter({ visible: true }).first().click();
+  await press(page, '[data-act="fight-close"]');
+  await expect(sceneName(page)).toHaveText('Пристань и маленький выбор');
+  expect(errors).toEqual([]);
 });
 
-test('a player’s roll is said to the DM with the scene’s difficulty', async ({ page, browser }) => {
+test('a player’s roll is said to the master with the scene’s difficulty', async ({
+  page,
+  browser,
+}) => {
   await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
+  const errors = await openBook(page);
+  const phone = await phoneAt(browser, await heroCode(page), { reducedMotion: 'reduce' });
   await waitForLinkedPhone(phone);
+  const name = (await page.locator('.leaf.r .hero-page h2').textContent()) ?? '';
+  await toPage(page, 1, 2);
+  await expect(sceneName(page)).toHaveText('Три одинаковых звона');
 
-  await page.locator('.bookmarks [data-act="contents"]').click();
-  await page.locator('.dm .page.left button', { hasText: 'Вечер первый' }).click();
-  await page.locator('.dm .scene-list button').nth(1).click();
-  await expect(page.locator('.dm .scene-title')).toHaveText('Три одинаковых звона');
-
+  await phone.locator('.p-tabs [data-page="skills"]').click();
   await phone.getByRole('button', { name: /^Внимательность/ }).click();
   const total = phone.locator('.throw.is-done [data-roll-result]');
   await expect(total).toHaveText(/^-?\d+$/, { timeout: 25_000 });
   const rolled = Number(await total.innerText());
   const words = `${name} · Внимательность: ${String(rolled)} против Сл 10 — ${rolled >= 10 ? 'успех' : 'провал'}`;
 
-  // On the «Бросок» step the DM reads from, and in the tray's log with a mark on its button.
-  await expect(page.locator('.dm .step-heard')).toHaveText(words, { timeout: 10_000 });
+  // Said once over the page, and kept among the last throws with a mark until they are opened.
+  await expect(page.locator('.toast').filter({ hasText: words })).toBeVisible({ timeout: 10_000 });
+  await tool(page, 'dice');
   const toggle = page.locator('.tray-log-toggle');
   await expect(toggle).toHaveAttribute('data-news', '');
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
   await toggle.click();
   await expect(page.locator('.tray-log li.player').first()).toContainText(words);
   await expect(toggle).not.toHaveAttribute('data-news', '');
-  await phoneContext.close();
+  expect(errors).toEqual([]);
+  await phone.context().close();
+});
+
+test('a throw that answers the open «Проверка» step stands on its page', async ({
+  page,
+  browser,
+}) => {
+  await openBook(page);
+  const phone = await phoneAt(browser, await heroCode(page), { reducedMotion: 'reduce' });
+  await waitForLinkedPhone(phone);
+  await toPage(page, 1, 2);
+  await leafTo(page, '.st.k-roll');
+  await page.locator('.st.k-roll .open').click();
+  await phone.locator('.p-tabs [data-page="skills"]').click();
+  await phone.getByRole('button', { name: /^Внимательность/ }).click();
+  const total = phone.locator('.throw.is-done [data-roll-result]');
+  await expect(total).toHaveText(/^-?\d+$/, { timeout: 25_000 });
+  const rolled = Number(await total.innerText());
+  const card = page.locator('.leaf.r .card');
+  await expect(card.locator('h2')).toHaveText('Внимательность');
+  await expect(card).toContainText('Сложность 10');
+  await expect(card.locator('.rolls strong')).toHaveText(String(rolled));
+  await expect(card.locator('.fate')).toHaveText(rolled >= 10 ? /^Успех/ : /^Неудача/);
+  await phone.context().close();
 });

@@ -2,7 +2,7 @@ import { expect, it } from 'vitest';
 import type { Campaign } from '../data.ts';
 import { routeChoices } from './path.ts';
 import { postcardDefaults, postcardPages } from './postcards.ts';
-import { paceMarkup } from './pace.ts';
+import { paceWords } from './pace.ts';
 
 const book = {
   id: 'lighthouse',
@@ -27,11 +27,12 @@ it('can compose postcards only from confirmed public decisions', () => {
   const words = postcardDefaults(book, [...lines, { at: 5, kind: 'note', text: 'План мастера' }]);
   expect(words.join(' ')).toContain('Яблоко Пому');
   expect(words).toHaveLength(3);
-  expect(JSON.stringify(postcardPages(words))).not.toMatch(/секрет|План мастера|___/);
-  expect(postcardPages(['', '', ''])).toHaveLength(0);
+  expect(JSON.stringify(words.map(postcardPages))).not.toMatch(/секрет|План мастера|___/);
+  expect(postcardPages('', 0)).toHaveLength(0);
 });
-it('distinguishes scenes from an evening including breaks', () => {
-  expect(
-    paceMarkup({ elapsed: 10, from: 0, to: 35, off: 0, total: 140 }, '180–240 минут с паузами'),
-  ).toContain('180–240');
+it('says how the evening goes against the plan', () => {
+  const plan = { elapsed: 40, from: 35, to: 70, total: 140 };
+  expect(paceWords({ ...plan, off: 0 })).toBe('в графике');
+  expect(paceWords({ ...plan, off: 12 })).toBe('отстаёте на 12 мин');
+  expect(paceWords({ ...plan, off: -9 })).toBe('опережаете на 9 мин');
 });

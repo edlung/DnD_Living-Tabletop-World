@@ -1,3 +1,4 @@
+import { readMove, type RemoteMove } from './field.ts';
 import type { HeroStatus } from '../dm/fight-state.ts';
 import type { PublicRoll } from '../link.ts';
 import { readRemoteRoll, type RemoteRoll } from './message.ts';
@@ -8,6 +9,7 @@ import type { CardGrowth } from './growth.ts';
 import { readRemoteKept, type RemoteKept } from './kept.ts';
 import { readRemoteTable, type HeardTable, type RemoteTable } from './table.ts';
 import { readTell, type Tell } from './tell.ts';
+import { readSlice, type Slice } from '../story/slice.ts';
 import { readScreenRoll, readScreenState, type RemoteScreen } from './screen.ts';
 import type { TvState } from '../link.ts';
 
@@ -36,6 +38,11 @@ export interface RoomHandlers {
   readonly link?: (up: boolean) => void;
   /** A call for a pause from someone at the table, without a name (offline Stage 1360). */
   readonly pause?: () => void;
+  /** A player leads the figure of one of the book's `heroes` in its turn. */
+  readonly move?: {
+    readonly heroes: readonly string[];
+    readonly take: (move: RemoteMove) => void;
+  };
   /** A card's kept state of one of the book's `heroes`, or its asking for the book's copy (ADR 0088). */
   readonly kept?: {
     readonly heroes: readonly string[];
@@ -54,7 +61,7 @@ export function listenRoom(room: string, campaign: string, on: RoomHandlers): ()
   const at = base();
   if (!at || typeof EventSource === 'undefined') return () => undefined;
   const source = new EventSource(`${at}${room}/events`);
-  const { link, status, pause, kept } = on;
+  const { link, status, pause, kept, move } = on;
   if (link) {
     source.addEventListener('open', () => {
       link(true);
@@ -88,6 +95,15 @@ export function listenRoom(room: string, campaign: string, on: RoomHandlers): ()
         if (value?.['v'] === 1 && value['campaign'] === campaign) pause();
       } catch {
         // Not a call: ignored.
+      }
+    });
+  if (move)
+    source.addEventListener('move', (event: MessageEvent<string>) => {
+      try {
+        const heard = readMove(JSON.parse(event.data), campaign, move.heroes);
+        if (heard) move.take(heard);
+      } catch {
+        // Not a move: ignored.
       }
     });
   if (kept)
@@ -207,6 +223,8 @@ export function listenScreen(
   on: {
     readonly state: (state: TvState) => void;
     readonly roll: (roll: PublicRoll) => void;
+    /** What the book tells of a story this screen does not have, before each state (ADR 0124). */
+    readonly story?: (story: Slice) => void;
     readonly link?: (up: boolean) => void;
   },
 ): () => void {
@@ -221,6 +239,8 @@ export function listenScreen(
       if (m?.['v'] !== 1 || m['campaign'] !== campaign) return;
       if (m['type'] === 'state') {
         const state = readScreenState(m['body'], campaign);
+        const story = readSlice((m['body'] as { story?: unknown } | null)?.story, campaign);
+        if (state && story) on.story?.(story);
         if (state) on.state(state);
       } else if (m['type'] === 'roll') {
         const roll = readScreenRoll(m['body'], campaign);
@@ -248,6 +268,11 @@ export function sendRoll(room: string, roll: RemoteRoll): Promise<number | null>
 /** A call for a pause (offline Stage 1360): the book only, never the hero; a roll's answer. */
 export function sendPause(room: string, campaign: string): Promise<number | null> {
   return post(room, 'pause', { v: 1, campaign });
+}
+
+/** A hero's figure led to a square by its player; the book decides whether it goes there. */
+export function sendMove(room: string, move: RemoteMove): Promise<number | null> {
+  return post(room, 'move', move);
 }
 
 /** A hero's status to the table's book (ADR 0078); the same answer as a roll's. */

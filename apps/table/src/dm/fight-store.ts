@@ -1,19 +1,24 @@
 import { write } from './journal.ts';
 import { tellCards } from './tell-cards.ts';
+import { tellField } from './tell-field.ts';
 import { tellTurn } from './tell-turn.ts';
 import { tagDeclarations, settleReceipts } from './fight-receipts.ts';
 import { checkWithdrawn, retract, tellHurt } from './tell-hurt.ts';
 import { stepBack, whatWas } from './fight-mend.ts';
+import { allFights, fightName, fightOf, forgetOwnFight, isOwnFight } from './own-fight.ts';
 import type { Campaign, Encounter } from '../data.ts';
 import { store } from '../html.ts';
 import { screenFighter } from '../remote/screen.ts';
-import { current, show, type FightState } from '../link.ts';
+import { struckOf } from '../remote/struck.ts';
+import { current, show, type Fighter, type FightState } from '../link.ts';
+import { armourOf, byMaster, healthOf, keepByMaster, type ByMaster } from './hero-health.ts';
 import {
   freshFight,
   heroStatus,
   keepHeroHp,
   rollInitiative,
   upgradeSaved,
+  write as writeLine,
   type HeroStatus,
 } from './fight-state.ts';
 
@@ -42,19 +47,9 @@ const heard = new Map<string, HeroStatus>();
  * The hit points the DM keeps for heroes with no phone (offline Stage 1440), per book: a hero hurt
  * in one fight comes to the next as it left. A matching status or the DM’s decision releases the hero.
  */
-interface ByDm {
-  readonly hp: number;
-  readonly max: number;
-  readonly temp: number;
-  readonly saves?: HeroStatus['saves'];
-  readonly manual?: boolean;
-}
-const byDmKey = (campaign: Campaign) => `herohp:${campaign.id}`;
-const byDmOf = (campaign: Campaign) => store.get<Record<string, ByDm>>(byDmKey(campaign), {});
-
 function rememberByDm(campaign: Campaign, state: FightState): void {
-  const was = byDmOf(campaign);
-  const next = new Map(Object.entries(was));
+  const was = byMaster(campaign);
+  const next = new Map<string, ByMaster>(Object.entries(was));
   for (const f of state.fighters) {
     if (f.kind !== 'hero') continue;
     const hero = f.source ?? f.id;
@@ -69,7 +64,7 @@ function rememberByDm(campaign: Campaign, state: FightState): void {
     else if (f.heard) next.delete(hero);
   }
   const kept = Object.fromEntries(next);
-  if (JSON.stringify(kept) !== JSON.stringify(was)) store.set(byDmKey(campaign), kept);
+  if (JSON.stringify(kept) !== JSON.stringify(was)) keepByMaster(campaign, kept);
 }
 
 /**
@@ -77,10 +72,10 @@ function rememberByDm(campaign: Campaign, state: FightState): void {
  * again, temporary ones gone. Answers how many heroes it was.
  */
 export function restByDm(campaign: Campaign): number {
-  const kept = Object.entries(byDmOf(campaign));
+  const kept = Object.entries(byMaster(campaign));
   if (!kept.length) return 0;
-  store.set(
-    byDmKey(campaign),
+  keepByMaster(
+    campaign,
     Object.fromEntries(
       kept.map(([hero, was]) => [
         hero,
@@ -92,7 +87,7 @@ export function restByDm(campaign: Campaign): number {
 }
 
 export function encounterOf(campaign: Campaign, key: string | null | undefined): Encounter | null {
-  return campaign.encounters.find((e) => e.key === key) ?? null;
+  return fightOf(campaign, key);
 }
 
 /** A saved fight, read with the book's current pictures and the fields Stage 1340 added. */
@@ -129,18 +124,65 @@ export function activeFight(campaign: Campaign, selected: string | null): FightS
   const shown = current(campaign.id)?.view;
   const onTv = shown?.kind === 'fight' ? active(shown.fight.encounter) : null;
   if (onTv) return onTv;
-  const running = campaign.encounters.map((e) => active(e.key)).filter((x) => x !== null);
+  const running = allFights(campaign)
+    .map((e) => active(e.key))
+    .filter((x) => x !== null);
   return running.length === 1 ? (running[0] ?? null) : null;
+}
+
+/** A line for everybody about a hero in the fight that goes on; false when they are in none. */
+export function sayInFight(
+  campaign: Campaign,
+  hero: string,
+  words: (name: string) => string,
+): boolean {
+  const state = activeFight(campaign, null);
+  const f = state?.fighters.find((x) => x.kind === 'hero' && (x.source ?? x.id) === hero);
+  if (!state || !f) return false;
+  save(
+    campaign,
+    { started: true, state: writeLine(state, { text: words(f.name), public: true }) },
+    false,
+  );
+  return true;
+}
+
+/** The fight without those who got up from the table; the turn stays with whoever has it, or passes on. */
+export function without(state: FightState, who: readonly string[]): FightState {
+  const stays = (f: Fighter) => f.kind !== 'hero' || who.includes(f.source ?? f.id);
+  const fighters = state.fighters.filter(stays);
+  if (fighters.length === state.fighters.length) return state;
+  const before = state.fighters.slice(0, state.turn).filter(stays).length;
+  return { ...state, fighters, turn: fighters.length ? before % fighters.length : 0 };
+}
+
+/**
+ * A fight is kept by the number of heroes at the table. When somebody sits down or gets up in the
+ * middle of one (`who` plays from now on), it goes on (ADR 0122): a newcomer joins it with
+ * «Добавить бойца».
+ */
+export function carryFight(campaign: Campaign, who: readonly string[]): void {
+  const state = activeFight(campaign, null);
+  if (!state) return;
+  const from = keyOf(campaign, state.encounter);
+  const to = `${campaign.id}:${String(who.length)}:${state.encounter}`;
+  const next: Local = { started: true, state: without(state, who) };
+  fights.delete(from);
+  store.drop(`fight:${from}`);
+  fights.set(to, next);
+  store.set(`fight:${to}`, next);
 }
 
 /** What the TV gets: no log but its last public line (foes' numbers stay in the book). */
 export function forTv(state: FightState): FightState {
+  const struck = struckOf(state);
   return {
     encounter: state.encounter,
     round: state.round,
     turn: state.turn,
     fighters: state.fighters.map(screenFighter),
     event: state.event ?? null,
+    ...(struck ? { struck } : {}),
   };
 }
 
@@ -164,10 +206,21 @@ export function save(campaign: Campaign, next: Local, cast: boolean): void {
   tellCards(campaign, next.state, next.started && !next.ended);
   // …and whose turn it is (offline Stage 1550).
   tellTurn(campaign, next.state, next.started && !next.ended);
+  tellField(
+    campaign,
+    encounterOf(campaign, next.state.encounter),
+    next.state,
+    next.started && !next.ended,
+  );
   // …and the damage a hero took, when the phone keeps the hero's hit points (playtest finding 3).
   if (next.started && !next.ended) tellHurt(campaign, before, next.state);
   if (next.started) rememberByDm(campaign, next.state);
 }
+
+const seen = (state: FightState, id: string, now: Partial<Fighter>): FightState => ({
+  ...state,
+  fighters: state.fighters.map((f) => (f.id === id ? { ...f, ...now } : f)),
+});
 
 /** Return a running encounter to the TV. Only a fresh encounter rolls initiative. */
 export function start(campaign: Campaign, encounter: Encounter): Local {
@@ -179,46 +232,33 @@ export function start(campaign: Campaign, encounter: Encounter): Local {
   let state = rollInitiative(campaign, encounter);
   for (const hero of campaign.heroes) {
     const status = lastHeard(campaign.id, hero.key);
-    if (status && !byDmOf(campaign)[hero.key]) state = heroStatus(state, status);
+    if (status && !byMaster(campaign)[hero.key]) state = heroStatus(state, status);
   }
-  // Heroes the DM kept by hand in an earlier fight and no phone has spoken for since.
-  for (const [hero, kept] of Object.entries(byDmOf(campaign))) {
-    const f = state.fighters.find((x) => x.kind === 'hero' && (x.source ?? x.id) === hero);
-    const sheet = campaign.heroes.find((x) => x.key === hero)?.sheet;
-    if (!f || f.hp !== null || !sheet) continue;
-    state = keepHeroHp(
-      state,
-      f.id,
-      sheet.hitPoints.max,
-      kept.hp === 0 ? 0 : kept.hp + (sheet.hitPoints.max - kept.max),
-    );
-    state = {
-      ...state,
-      fighters: state.fighters.map((x) =>
-        x.id === f.id
-          ? {
-              ...x,
-              temp: kept.temp,
-              manual: kept.manual ?? kept.hp !== kept.max,
-              ...(kept.saves ? { saves: kept.saves } : {}),
-            }
-          : x,
-      ),
-    };
-    const status = lastHeard(campaign.id, hero);
-    if (status) state = heroStatus(state, status);
-  }
-  // A hero no phone ever spoke for is the book's from the first round (playtest 2026-12-09,
-  // finding 10): no press per hero per fight; a matching status takes the hero back.
+  // A hero no phone speaks for is the book's from the first round (playtest 2026-12-09, finding 10),
+  // and comes as wounded as the last fight, the master or the phone's last word left the hero; a
+  // matching status takes the hero back.
   for (const f of state.fighters) {
-    const sheet = campaign.heroes.find((x) => x.key === (f.source ?? f.id))?.sheet;
-    if (f.kind === 'hero' && f.hp === null && sheet)
-      state = keepHeroHp(state, f.id, sheet.hitPoints.max);
+    const hero = campaign.heroes.find((x) => x.key === (f.source ?? f.id));
+    if (f.kind !== 'hero' || !hero) continue;
+    state = seen(state, f.id, { ac: armourOf(campaign, hero) });
+    if (f.hp !== null) continue;
+    const was = healthOf(campaign, hero);
+    const { hp, max, temp, saves } = was;
+    state =
+      was.by === 'nobody'
+        ? keepHeroHp(state, f.id, max)
+        : seen(keepHeroHp(state, f.id, max, hp), f.id, {
+            temp,
+            manual: byMaster(campaign)[hero.key]?.manual ?? hp !== max,
+            ...(saves ? { saves } : {}),
+          });
+    const status = lastHeard(campaign.id, hero.key);
+    if (status) state = heroStatus(state, status);
   }
   const next = { started: true, state };
   steps.delete(keyOf(campaign, encounter.key));
   save(campaign, next, true);
-  write(campaign, 'fight', `Бой «${encounter.title}» начат`);
+  write(campaign, 'fight', `${fightName(encounter)} начат`);
   return next;
 }
 
@@ -226,6 +266,8 @@ export function start(campaign: Campaign, encounter: Encounter): Local {
 export function reset(campaign: Campaign, encounter: Encounter): void {
   steps.delete(keyOf(campaign, encounter.key));
   save(campaign, { started: false, state: freshFight(campaign, encounter) }, false);
+  // The table's own fight was made for once.
+  if (isOwnFight(encounter.key)) forgetOwnFight(campaign, encounter.key);
 }
 
 /**
@@ -256,7 +298,7 @@ export function takeStatus(
   }
   heard.set(`${campaign.id}:${status.hero}`, status);
   let changed = false;
-  for (const encounter of campaign.encounters) {
+  for (const encounter of allFights(campaign)) {
     const key = keyOf(campaign, encounter.key);
     const found = savedFight(campaign, encounter);
     if (!found?.started) continue;

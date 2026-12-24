@@ -1,7 +1,18 @@
 import { TOLD_CHARS, TOLD_LINES } from '../dm/told.ts';
 import { isCondition, type Condition } from '../fight/conditions.ts';
-import type { CheckCall, Fighter, FightState, PublicRoll, TvState, TvView } from '../link.ts';
+import { cleanName } from '../hero-names.ts';
+import { readToldOwn } from '../own-code.ts';
+import type {
+  CheckCall,
+  Company,
+  Fighter,
+  FightState,
+  PublicRoll,
+  TvState,
+  TvView,
+} from '../link.ts';
 import { readRollResult } from './message.ts';
+import { readStruck, struckOf } from './struck.ts';
 
 /**
  * What the DM's book shows, for a TV on another device (offline Stage 1500, ADR 0092). The book
@@ -41,6 +52,7 @@ export function screenFighter(f: Fighter): Fighter {
 export function forRemote(state: TvState): TvState {
   if (state.view.kind !== 'fight') return state;
   const fight = state.view.fight;
+  const struck = struckOf(fight);
   return {
     ...state,
     view: {
@@ -51,6 +63,7 @@ export function forRemote(state: TvState): TvState {
         turn: fight.turn,
         fighters: fight.fighters.map(screenFighter),
         event: fight.event ?? null,
+        ...(struck ? { struck } : {}),
       },
     },
   };
@@ -114,12 +127,14 @@ function readFight(value: unknown): FightState | null {
   if (fighters.some((x) => x === null) || !whole(f['turn'], 0, Math.max(0, list.length - 1)))
     return null;
   const event = typeof f['event'] === 'string' ? f['event'].slice(0, 200) : null;
+  const struck = readStruck(f['struck']);
   return {
     encounter: f['encounter'],
     round: f['round'],
     turn: f['turn'],
     fighters: fighters as Fighter[],
     event,
+    ...(struck ? { struck } : {}),
   };
 }
 
@@ -134,7 +149,10 @@ function readView(value: unknown): TvView | null {
     case 'title':
       return whole(v['chapter'], 0, 999) ? { kind: 'title', chapter: v['chapter'] } : null;
     case 'scene':
-      return key(v['place']) ? { kind: 'scene', place: v['place'] } : null;
+      if (!key(v['place'])) return null;
+      return typeof v['plate'] === 'string' && /^[a-z0-9-]{1,40}$/.test(v['plate'])
+        ? { kind: 'scene', place: v['place'], plate: v['plate'] }
+        : { kind: 'scene', place: v['place'] };
     case 'portrait':
       return key(v['person']) ? { kind: 'portrait', person: v['person'] } : null;
     case 'item':
@@ -154,13 +172,22 @@ function readView(value: unknown): TvView | null {
       if (!(place === null || key(place))) return null;
       const words = (lines as unknown[]).filter((line): line is string => typeof line === 'string');
       if (words.length !== lines.length) return null;
+      const heroes = Array.isArray(v['heroes'])
+        ? (v['heroes'] as unknown[]).slice(0, 12).filter(key)
+        : [];
       return {
         kind: 'told',
         mark,
         title: title.slice(0, TOLD_CHARS),
         lines: words.map((line) => line.slice(0, TOLD_CHARS)),
         place,
+        ...(heroes.length ? { heroes } : {}),
       };
+    }
+    case 'seats': {
+      const keys = (x: unknown): string[] =>
+        Array.isArray(x) ? (x as unknown[]).slice(0, 12).filter(key) : [];
+      return { kind: 'seats', heroes: keys(v['heroes']), ready: keys(v['ready']) };
     }
     case 'fight': {
       const fight = readFight(v['fight']);
@@ -182,7 +209,22 @@ export function readScreenState(value: unknown, campaign: string): TvState | nul
     c && typeof c['title'] === 'string' && typeof c['detail'] === 'string'
       ? { title: c['title'].slice(0, 120), detail: c['detail'].slice(0, 200) }
       : null;
-  return { campaign, view, call, seq: s['seq'] };
+  const company = readCompany(s['company']);
+  return { campaign, view, call, seq: s['seq'], ...(company ? { company } : {}) };
+}
+
+/** Who sits at the table: keys, short names, heroes in the few words of `own-code.ts`. */
+function readCompany(value: unknown): Company | null {
+  const c = record(value);
+  if (!c || !Array.isArray(c['who'])) return null;
+  const names: Record<string, string> = {};
+  for (const [hero, name] of Object.entries(record(c['names']) ?? {}).slice(0, 12))
+    if (key(hero) && typeof name === 'string' && cleanName(name)) names[hero] = cleanName(name);
+  return {
+    who: (c['who'] as unknown[]).slice(0, 12).filter(key),
+    names,
+    own: readToldOwn(c['own']),
+  };
 }
 
 /** A roll for the table read anew: the dice checked and the total counted here again. */

@@ -1,5 +1,5 @@
 import type { Campaign, Encounter } from '../data.ts';
-import { distanceFt, moveCost, speedNow, type Cell } from '../fight/rules.ts';
+import { distanceFt, moveCost, reachable, speedNow, type Cell } from '../fight/rules.ts';
 import type { FightState, Fighter } from '../link.ts';
 import { gridOf, isOut, isDown } from './fight-state.ts';
 import { foeOf, heroOf } from './fight-attacks.ts';
@@ -16,15 +16,37 @@ export function farMove(
   to: Cell,
   cost = distanceFt(figure, to),
 ): string | null {
-  const foe = figure.kind === 'hero' ? null : foeOf(campaign, encounter, figure);
-  const hero = heroOf(campaign, figure);
-  const speed = speedNow(
-    foe?.statBlock.speedFt ?? hero?.sheet.speedFt ?? 30,
-    figure.conditions ?? [],
-  );
+  const speed = speedOf(campaign, encounter, figure);
   const went = (figure.walked ?? 0) + cost;
   if (went <= speed * (figure.dash ? 2 : 1)) return null;
-  return `${figure.name}: ${String(went)} фт при скорости ${String(speed)} фт. Если это не рывок — «Отменить» вернёт фигуру.`;
+  return `${figure.name}: ${String(went)} фт при скорости ${String(speed)} фт. Если это не рывок — «Шаг назад» вернёт фигуру.`;
+}
+
+const speedOf = (campaign: Campaign, encounter: Encounter, figure: Fighter): number =>
+  speedNow(
+    (figure.kind === 'hero' ? null : foeOf(campaign, encounter, figure))?.statBlock.speedFt ??
+      heroOf(campaign, figure)?.sheet.speedFt ??
+      30,
+    figure.conditions ?? [],
+  );
+
+/** The squares the acting figure can still go to with what is left of its speed. */
+export function stepsOf(
+  campaign: Campaign,
+  encounter: Encounter,
+  state: FightState,
+  figure: Fighter,
+): Cell[] {
+  const others = state.fighters.filter((f) => f.id !== figure.id && !isOut(f));
+  const [width, height] = gridOf(encounter);
+  const left = speedOf(campaign, encounter, figure) * (figure.dash ? 2 : 1) - (figure.walked ?? 0);
+  return reachable(figure, Math.max(0, left), {
+    width,
+    height,
+    difficult: encounter.battlefield.difficult ?? [],
+    blocked: others.filter((f) => f.side !== figure.side && !isDown(f)),
+    taken: others,
+  });
 }
 
 export function segment(

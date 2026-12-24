@@ -86,6 +86,14 @@ export const store = {
       // The page works without it.
     }
   },
+  /** Takes the entry off: the next reader gets its own fallback. */
+  drop(key: string): void {
+    try {
+      localStorage.removeItem(`${STATE_PREFIX}${key}`);
+    } catch {
+      // The page works without it.
+    }
+  },
 };
 
 /** Small line icons drawn for the demo (stroke = currentColor). */

@@ -1,10 +1,12 @@
 import { BUILDS } from '../builds/builds.ts';
 import type { Hero } from '../data.ts';
 import { hearClass, readClassWord } from '../hero-class.ts';
-import { giveName, givenName } from '../hero-names.ts';
+import { cleanName, giveName, givenName } from '../hero-names.ts';
+import type { Kept } from './hero-state.ts';
 import { CLASSES } from '../words.ts';
-import { store } from '../html.ts';
+import { h, store } from '../html.ts';
 import { sayNext } from './card-keep.ts';
+import { drawAnew } from '../redraw.ts';
 
 /**
  * The table's word on the card (offline Stage 1490, ADR 0091): the level the DM's table has
@@ -17,6 +19,9 @@ const ledKey = (campaign: string) => `leveltold:${campaign}`;
 /** Whether the DM's book has told this phone the table's level. */
 export const levelLed = (campaign: string): boolean => store.get<boolean>(ledKey(campaign), false);
 
+/** In the place of the player's own «−» and «+» once the master leads the level. */
+export const LED = h`<p class="soft level-led">Уровень ведёт мастер.</p>`;
+
 interface Hooks {
   readonly root: HTMLElement;
   readonly campaign: string;
@@ -28,6 +33,20 @@ interface Hooks {
   readonly level: number;
   readonly levelKey: string;
   readonly stateKey: string;
+  readonly kept: () => Kept;
+  readonly save: (next: Kept) => void;
+}
+
+/** Renames the hero on this phone; the book hears it with the hero's next copy and gives it to all. */
+export function callHero(
+  o: Pick<Hooks, 'campaign' | 'hero' | 'bookName' | 'stateKey' | 'kept' | 'save'>,
+  name: string,
+): void {
+  const wanted = cleanName(name) || o.bookName;
+  giveName(o.campaign, o.hero, wanted, o.bookName);
+  o.save({ ...o.kept(), called: wanted });
+  sayNext(o.stateKey, `Теперь героя зовут ${wanted}.`);
+  window.dispatchEvent(new HashChangeEvent('hashchange'));
 }
 
 export function tableHeard(
@@ -42,6 +61,15 @@ export function tableHeard(
     said.push(`Мастер ведёт уровень стола: теперь ${String(heard.level)}.`);
   }
   const before = givenName(o.campaign, o.hero);
+  // A name the player gave waits until the book has taken it; then the master may change it again.
+  const { called } = o.kept();
+  if (called !== undefined && called !== (heard.name ?? o.bookName))
+    heard = { ...heard, name: called };
+  else if (called !== undefined) {
+    const next = { ...o.kept() };
+    delete next.called;
+    o.save(next);
+  }
   giveName(o.campaign, o.hero, heard.name ?? '', o.bookName);
   const after = givenName(o.campaign, o.hero);
   if (after !== before) said.push(`Имя героя за этим столом: ${after ?? o.bookName}.`);
@@ -49,17 +77,14 @@ export function tableHeard(
     // Nothing changed but who leads the level: said in place, without drawing the card again (a
     // throw or an open sheet is not cut short).
     if (first) {
-      const row = o.root.querySelector<HTMLElement>('.player-level');
-      for (const button of row?.querySelectorAll('[data-p="level"]') ?? []) button.remove();
-      row
-        ?.querySelector('b')
-        ?.insertAdjacentHTML('afterend', '<small class="level-led">ведёт мастер</small>');
+      const own = o.root.querySelector<HTMLElement>('.player-level .p-level');
+      if (own) own.outerHTML = LED.text;
     }
     return;
   }
   sayNext(o.stateKey, said.join(' '));
   // The card is drawn again with the level and the name, as after its own level's change.
-  window.dispatchEvent(new HashChangeEvent('hashchange'));
+  drawAnew();
 }
 
 /**
@@ -85,7 +110,7 @@ export function classHeard(
   hearClass(campaign, hero.key, word);
   if (comes === shown) return;
   sayNext(stateKey, `Мастер дал герою класс: ${CLASSES[comes] ?? comes}.`);
-  window.dispatchEvent(new HashChangeEvent('hashchange'));
+  drawAnew();
 }
 
 /** The book's words to the card with the class taken first (offline Stage 1730). */

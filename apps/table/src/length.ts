@@ -79,12 +79,3 @@ export function lengthLine(duration: string): string {
   if (!time) return evenings;
   return `${evenings} · ${count === 1 || time.startsWith('около') ? '' : 'по '}${time}`;
 }
-
-/** The brief's whole line with its head in the one form: what follows the colon stays. */
-export function lengthFact(duration: string | undefined): string | undefined {
-  if (!duration) return duration;
-  const line = lengthLine(duration);
-  const colon = duration.indexOf(':');
-  if (line === (duration.split('.')[0] ?? '')) return duration;
-  return colon < 0 ? line : `${line}:${duration.slice(colon + 1)}`;
-}

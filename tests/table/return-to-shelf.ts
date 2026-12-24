@@ -1,10 +1,20 @@
 import { expect, type Page } from '@playwright/test';
 
-import { missingBookFiles, waitForOfflineWorker } from './offline-book.ts';
+import {
+  keptVersion,
+  missingBookFiles,
+  missingDress,
+  waitForOfflineWorker,
+} from './offline-book.ts';
+import { still } from './the-book.ts';
 
 declare function holdLastBookFile(): Promise<void>;
 
-/** Return before the last cache write, then let the real transfer finish on the shelf. */
+/**
+ * Closes the book before its last file is kept, then lets the real transfer finish: on the shelf it
+ * goes on by itself, after a reload the book's title page takes it up. Ends on the title page of
+ * the kept book.
+ */
 export async function keepOnReturn(
   page: Page,
   book: { id: string; version: string },
@@ -36,36 +46,34 @@ export async function keepOnReturn(
       return add.call(this, batch);
     };
   }, `/packs/${book.id}/${last}`);
-  const tile = page.locator(`.shelf-book[data-book="${book.id}"]`);
+  const said = page.locator('.title-keep');
+  const shelf = page.locator('.case');
   try {
-    await page.goto('/');
-    await expect(tile.locator('[data-keep]')).toBeVisible();
+    await page.goto(`/#start-${book.id}`);
+    await expect(said.locator('[data-act="keep"]')).toBeVisible();
     await waitForOfflineWorker(page);
-    await tile.getByRole('link', { name: 'Книга мастера' }).click();
-    const back = page.getByRole('link', { name: 'К выбору книги' });
-    await expect(back).toBeVisible();
+    await page.locator('.ways [data-act="dm"]').click();
+    await expect(page.locator('.bk')).toBeVisible();
+    await still(page);
     await started.promise;
     const missing = await missingBookFiles(page, book.id, files);
     expect(missing).toContain(last);
     expect(missing).not.toContain('book.json');
-    await back.click();
-    await expect(tile.locator('[data-keep]')).toBeVisible();
+    await page.locator('.leaf.l .run a[href="#start"]').click();
+    await expect(shelf).toBeVisible();
     if (reload) {
       await page.reload({ waitUntil: 'domcontentloaded' });
-      await expect(tile.locator('[data-keep]')).toBeVisible();
+      await expect(shelf).toBeVisible();
+      await page.goto(`/#start-${book.id}`);
+      await expect(said).toContainText('Сохраняю для игры без интернета');
     }
-    await expect(tile.locator('.is-kept')).toHaveCount(0);
+    expect(await keptVersion(page, book.id)).toBeUndefined();
   } finally {
     gate.resolve(undefined);
   }
-  await expect(tile.locator('.is-kept')).toHaveText('Сохранена для игры без сети', {
-    timeout: 90_000,
-  });
-  const version = await page.evaluate(
-    async (id) =>
-      (await (await caches.open('ltw-table-books')).match(`packs/${id}/.kept-version`))?.text(),
-    book.id,
-  );
-  expect(version).toBe(book.version);
+  await expect.poll(() => keptVersion(page, book.id), { timeout: 90_000 }).toBe(book.version);
+  await page.goto(`/#start-${book.id}`);
+  await expect(said).toContainText('Открывается и без интернета', { timeout: 90_000 });
   expect(await missingBookFiles(page, book.id, files)).toEqual([]);
+  expect(await missingDress(page, book.id)).toEqual([]);
 }

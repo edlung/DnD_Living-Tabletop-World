@@ -1,0 +1,203 @@
+/* Pages made of pictures: the night's rest, what can be laid on the table, the folded map. */
+.night {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  /* The page cuts what stands over its edge: the frame is kept inside it. */
+  margin: 7px 7px 4px;
+  box-shadow:
+    0 0 0 6px var(--dark),
+    0 0 0 7px #6b5230,
+    var(--fall-l);
+}
+.night img {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 46vh, 720px);
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+/* A narrow page keeps room for the ways to rest and for everyone's hit points. */
+@media (max-width: 900px) {
+  .night img {
+    height: clamp(170px, 31vh, 340px);
+  }
+}
+.night figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 3.4em 1.1em 0.8em;
+  color: var(--pale);
+  text-shadow: 0 1px 4px #000;
+  background: linear-gradient(#0000, #080504d9 62%);
+}
+.night h2 {
+  font-size: 2em;
+}
+.two-ways {
+  justify-content: space-around;
+  width: 100%;
+}
+.resting {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 22px;
+  width: 100%;
+}
+.resting li {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+}
+.resting .face {
+  width: 3em;
+  height: 3em;
+}
+.resting b {
+  font: 400 1em/1.1 var(--got);
+}
+.resting small b {
+  display: block;
+  color: var(--ink);
+  font: 400 1.3em/1.1 var(--got);
+}
+.resting small {
+  text-align: center;
+  color: var(--ink-2);
+  font: italic 400 0.86em/1.1 var(--txt);
+}
+/* Small plates in a dark mount: the one that lies on the table is lit. */
+.plates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(46%, 8.2em), 1fr));
+  gap: 14px 16px;
+  align-content: start;
+  flex: 0 1 auto;
+  min-height: 180px;
+  padding: 4px 4px 10px;
+}
+.plates button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 5px 5px 0;
+  color: var(--pale-2);
+  background: var(--dark);
+  box-shadow: var(--fall-m);
+  transition: transform 0.15s;
+}
+.plates button:hover {
+  transform: translate(0, -3px);
+}
+.plates img,
+.plates i {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.plates .is-face img {
+  object-position: 50% 12%;
+}
+.plates i {
+  background: radial-gradient(circle at 50% 60%, #2a1b12, #000 70%);
+}
+.plates span {
+  display: block;
+  overflow: hidden;
+  padding: 5px 4px 6px;
+  font: 400 0.92em/1.12 var(--got);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.plates .on {
+  box-shadow:
+    0 0 0 3px var(--gold),
+    var(--fall-m);
+}
+/* A map folded into the back of the contents. */
+.fold-map {
+  flex: 1 1 0;
+  min-height: 112px;
+  margin-top: 6px;
+}
+.fold-map button {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: var(--fall-m);
+  transform: rotate(-0.4deg);
+}
+.fold-map img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The folds: light on one side of each, shade on the other. */
+.fold-map button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      #0000 24.4%,
+      #fff5 24.8%,
+      #0004 25.2%,
+      #0000 27%,
+      #0000 49.4%,
+      #fff5 49.8%,
+      #0004 50.2%,
+      #0000 52%,
+      #0000 74.4%,
+      #fff5 74.8%,
+      #0004 75.2%,
+      #0000 77%
+    ),
+    linear-gradient(#0000 48.6%, #fff4 49.6%, #0004 50.4%, #0000 53%);
+}
+/* At the head of the map: the page fades at its foot. */
+.fold-map span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 1;
+  padding: 5px 14px 6px;
+  color: var(--pale);
+  font: 400 1em/1.1 var(--got);
+  background: rgba(var(--dark-rgb), 0.88);
+}
+.fold-map button:hover span {
+  color: var(--flame);
+}
+.nights {
+  display: grid;
+  gap: 4px;
+  width: 100%;
+}
+.nights li {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: baseline;
+  padding: 3px 0;
+  border-bottom: 1px dotted #6b523080;
+}
+.nights b {
+  font: 400 1em/1.1 var(--got);
+  color: var(--red);
+}
+.nights small {
+  color: var(--ink-2);
+}
+
+/* The fields to choose from keep their whole names. */
+.fields span {
+  overflow: visible;
+  white-space: normal;
+}

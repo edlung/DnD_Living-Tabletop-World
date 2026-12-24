@@ -1,197 +1,198 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { waitForLinkedPhone } from './linked-phone.ts';
+import { begin, heroCode, openBook, phoneAt, press, seen, tab } from './the-book.ts';
 
 /**
- * Offline Stage 1600 (ADR 0098): one book led for several groups of players on one device. The
- * shelf begins the book for a new group from its first page; each group keeps its own table — the
- * journal, the open page, the room on the relay and the codes for the phones — and the shelf opens
- * the group the DM's book was last opened for.
+ * One book led for several groups of players on one device (ADR 0098). The title page begins the
+ * book for a new group from its first page; each group keeps its own table — the chronicle, the open
+ * page, the room on the relay and the codes for the phones — and the shelf opens the group the
+ * master's book was last opened for.
  */
-const tileOf = (page: Page) => page.locator('.shelf-book[data-book="lighthouse"]');
-const windowOf = (page: Page) => page.getByRole('dialog', { name: /Группы игроков/ });
+const rows = (page: Page) => page.locator('.title-groups li');
+const row = (page: Page, name: string) => rows(page).filter({ hasText: name });
 
-async function begin(page: Page, name: string): Promise<void> {
-  await tileOf(page)
-    .getByRole('button', { name: /^(Группы игроков|Группа:)/ })
-    .click();
-  const groups = windowOf(page);
-  await groups.getByLabel('Новая группа — книга с первой страницы').fill(name);
-  await groups.getByRole('button', { name: 'Начать для новой группы' }).click();
-  await expect(groups.locator('.groups-note')).toContainText(
-    `Группа «${name}» начата с первой страницы`,
+const titlePage = async (page: Page): Promise<void> => {
+  await page.goto('/#start-lighthouse');
+  await expect(page.locator('.title-leaf h1')).toBeVisible();
+};
+
+async function newGroup(page: Page, name: string): Promise<void> {
+  const fold = page.locator('details[data-k="group-new"]');
+  await fold.locator('summary').click();
+  await fold.getByLabel('Как зовут новую группу').fill(name);
+  await fold.locator('[data-act="group-add"]').click();
+  await expect(row(page, name).locator('[data-act="group"]')).toHaveAttribute(
+    'aria-pressed',
+    'true',
   );
 }
+
+/** What this device keeps of the book's second group. */
+const keptOfSecond = (page: Page) =>
+  page.evaluate(() => Object.keys(localStorage).filter((key) => key.includes(':lighthouse.1')));
 
 test('a book begins anew for a second group, and each group keeps its own table', async ({
   page,
   browser,
+  context,
 }) => {
   // The first group plays an evening.
-  await page.goto('/#dm-lighthouse');
-  await expect(page.locator('.book-group')).toHaveCount(0);
-  await page.locator('.bookmark[data-part="story"]').click();
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  await expect(page.locator('.toast').last()).toContainText('Вечер начат');
+  const errors = await openBook(page);
+  await begin(page);
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер идёт');
 
-  await page.goto('/#start');
-  const tile = tileOf(page);
-  await tile.getByRole('button', { name: 'Группы игроков' }).click();
-  const groups = windowOf(page);
-  const rows = groups.locator('.groups-list li');
-  await expect(rows).toHaveCount(1);
-  await expect(rows.first()).toContainText('Первая группа');
-  await expect(rows.first()).toContainText(/1 вечер, последний \d+ /);
-  // A book's last group cannot be taken off.
-  await expect(groups.getByRole('button', { name: 'Убрать' })).toHaveCount(0);
-  await groups.getByRole('button', { name: 'Закрыть' }).click();
-  await expect(groups).toBeHidden();
-
-  await begin(page, 'Четверг');
-  await expect(rows).toHaveCount(2);
-  await expect(rows.nth(1)).toContainText('Четверг');
-  await expect(rows.nth(1)).toContainText('её открывают кнопки на полке · ещё не играли');
-  await groups.getByRole('button', { name: 'Закрыть' }).click();
-  await expect(tile.getByRole('button', { name: 'Группа: Четверг' })).toBeVisible();
-  await expect(tile.getByRole('link', { name: 'Телевизор' })).toHaveAttribute(
+  // One group is no choice: nothing to pick, and it cannot be taken off.
+  await titlePage(page);
+  await expect(rows(page)).toHaveCount(0);
+  await expect(page.locator('[data-act="group-off"]')).toHaveCount(0);
+  await newGroup(page, 'Четверг');
+  await expect(rows(page)).toHaveCount(2);
+  await expect(row(page, 'Первая группа')).toContainText(/1 вечер, последний \d+ /);
+  await expect(row(page, 'Четверг')).toContainText('ещё не играли');
+  // The page speaks of the chosen group: a hero's sheet, the table, the book open for it.
+  await expect(page.locator('.who-sits a').first()).toHaveAttribute(
     'href',
-    '#tv-lighthouse.1',
+    /^#player-lighthouse\.1-/,
   );
-  await expect(tile.getByRole('link', { name: 'Экран игрока' })).toHaveAttribute(
-    'href',
-    '#player-lighthouse.1',
-  );
+  const [tv] = await Promise.all([
+    context.waitForEvent('page'),
+    page.locator('.ways [data-act="tv"]').click(),
+  ]);
+  await expect(tv).toHaveURL(/#tv-lighthouse\.1$/);
+  await tv.close();
 
-  // The new group's book: the first page, no evening, its name on the title page.
-  await tile.getByRole('link', { name: 'Книга мастера' }).click();
+  // The new group's book: the first page, no evening, its name at the page's head.
+  await page.locator('.ways [data-act="dm"]').click();
   await expect(page).toHaveURL(/#dm-lighthouse\.1$/);
-  await expect(page.locator('.book-group')).toHaveText('Группа игроков: Четверг');
-  await expect(page).toHaveTitle(/Четверг/);
-  await page.locator('.bookmark[data-part="story"]').click();
-  await expect(page.locator('.pace.is-idle')).toContainText('Вечер не начат');
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  await expect(page.getByRole('dialog', { name: 'Журнал вечеров' })).toContainText('Журнал пуст');
-  await page.keyboard.press('Escape');
+  await expect(page.locator('.leaf.l .run')).toContainText('Четверг');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await tab(page, 'journal');
+  await expect(page.locator('.leaf.l .annals')).toHaveCount(0);
+  await expect(page.locator('.leaf.l')).toContainText('Пока чисто');
 
   // Its codes carry the group and its own room; a phone that opens one reaches this group's book.
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const hero = page.locator('.hero-page').first();
-  const link = (await hero.locator('svg.qr').getAttribute('data-link')) ?? '';
-  expect(link).toMatch(/#hero-[A-Za-z0-9_-]+\.\.\.1~[A-Za-z0-9_-]{22}$/);
-  const rooms = await page.evaluate(() => [
-    localStorage.getItem('ltw-table:room:lighthouse'),
-    localStorage.getItem('ltw-table:room:lighthouse.1'),
-  ]);
-  expect(rooms[0]).toBeTruthy();
-  expect(rooms[1]).toBeTruthy();
-  expect(rooms[1]).not.toBe(rooms[0]);
-  expect(link.endsWith(`~${JSON.parse(rooms[1] ?? '""') as string}`)).toBe(true);
-
-  const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await context.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
-  await waitForLinkedPhone(phone);
-  await expect(hero.locator('.hero-seat')).toHaveText('Телефон игрока на связи', {
+  const code = await heroCode(page);
+  expect(code).toMatch(/^#hero-[A-Za-z0-9_-]+\.\.\.1~[A-Za-z0-9_-]{22}$/);
+  const [first, second] = await page.evaluate(() =>
+    ['lighthouse', 'lighthouse.1'].map((id) => {
+      const kept = localStorage.getItem(`ltw-table:room:${id}`);
+      return kept === null ? null : (JSON.parse(kept) as string);
+    }),
+  );
+  expect(first).toBeTruthy();
+  expect(second).toBeTruthy();
+  expect(second).not.toBe(first);
+  expect(code.endsWith(`~${second ?? ''}`)).toBe(true);
+  const phone = await phoneAt(browser, code);
+  await expect(phone.locator('.player')).toHaveAttribute('data-link', 'ok', { timeout: 30_000 });
+  await expect(page.locator('.leaf.r .hero-seat')).toHaveText('Телефон игрока на связи', {
     timeout: 10_000,
   });
-  expect(
-    await phone.evaluate(() =>
-      Object.keys(localStorage).some((key) => key.includes(':lighthouse.1')),
-    ),
-  ).toBe(true);
-  await context.close();
+  expect((await keptOfSecond(phone)).length).toBeGreaterThan(0);
+  await phone.context().close();
 
-  // Back on the shelf the first group opens where it was: its evening still goes on.
-  await page.goto('/#start');
-  await tile.getByRole('button', { name: 'Группа: Четверг' }).click();
-  await rows.first().getByRole('link', { name: 'Открыть книгу' }).click();
+  // Back on the title page the first group opens where it was: its evening still goes on.
+  await titlePage(page);
+  await row(page, 'Первая группа').locator('[data-act="group"]').click();
+  await page.locator('.ways [data-act="dm"]').click();
   await expect(page).toHaveURL(/#dm-lighthouse$/);
-  await expect(page).toHaveTitle(/Первая группа/);
-  await expect(page.locator('.dm-campaign')).toContainText('· Первая группа');
-  await page.getByRole('button', { name: 'Журнал вечеров' }).click();
-  await expect(
-    page.getByRole('dialog', { name: 'Журнал вечеров' }).locator('.journal-now'),
-  ).toContainText('Вечер идёт');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер идёт');
+  await tab(page, 'heroes');
+  await expect(page.locator('.leaf.l .run')).toContainText('Первая группа');
+  // The case lays out the group the book was last opened for.
   await page.goto('/#start');
-  await expect(tile.getByRole('button', { name: 'Группа: Первая группа' })).toBeVisible();
-  await expect(tile.getByRole('link', { name: 'Книга мастера' })).toHaveAttribute(
-    'href',
-    '#dm-lighthouse',
-  );
+  await expect(page.locator('.lying-book')).toHaveAttribute('href', '#dm-lighthouse');
+  expect(errors).toEqual([]);
 });
 
 test('a group is named, and taken off the device only after a second press', async ({ page }) => {
-  await page.goto('/#start');
-  await begin(page, 'Суббота');
-  const groups = windowOf(page);
-  const rows = groups.locator('.groups-list li');
-
-  await rows.first().getByRole('button', { name: 'Назвать' }).click();
-  const field = rows.first().getByLabel('Название группы');
+  await titlePage(page);
+  await newGroup(page, 'Суббота');
+  await row(page, 'Первая группа').locator('[data-act="group"]').click();
+  await page.locator('[data-act="group-name"]').click();
+  const field = page.getByLabel('Как зовут эту группу');
   await expect(field).toBeFocused();
   await field.fill('Дети');
-  await rows.first().getByRole('button', { name: 'Сохранить' }).click();
-  await expect(rows.first().locator('.group-name b')).toHaveText('Дети');
+  await page.locator('[data-act="group-named"]').click();
+  await expect(row(page, 'Дети')).toHaveCount(1);
+  await expect(row(page, 'Первая группа')).toHaveCount(0);
 
   // The new group plays something, so there is a table to lose.
-  await rows.nth(1).getByRole('link', { name: 'Открыть книгу' }).click();
-  await page.locator('.bookmark[data-part="story"]').click();
-  await page.getByRole('button', { name: 'Начать вечер' }).click();
-  await expect(page.locator('.toast').last()).toContainText('Вечер начат');
-  await page.locator('[data-act="next"]').click();
-  const kept = () =>
-    page.evaluate(() => Object.keys(localStorage).filter((key) => key.includes(':lighthouse.1')));
-  expect((await kept()).length).toBeGreaterThan(0);
+  await row(page, 'Суббота').locator('[data-act="group"]').click();
+  await page.locator('.ways [data-act="dm"]').click();
+  await expect(page).toHaveURL(/#dm-lighthouse\.1$/);
+  await begin(page);
+  await press(page, '.onward');
+  expect((await keptOfSecond(page)).length).toBeGreaterThan(0);
 
-  await page.goto('/#start');
-  await tileOf(page).getByRole('button', { name: 'Группа: Суббота' }).click();
-  const remove = rows.nth(1).getByRole('button', { name: 'Убрать' });
+  await titlePage(page);
+  const remove = page.locator('[data-act="group-off"]');
   await remove.click();
-  await expect(rows.nth(1).locator('[data-group-remove]')).toHaveText(
-    'Нажмите ещё раз — стол этой группы сотрётся',
-  );
-  await expect(rows).toHaveCount(2);
-  await rows.nth(1).locator('[data-group-remove]').click();
-  await expect(rows).toHaveCount(1);
-  await expect(groups.locator('.groups-note')).toContainText(
-    'Группа «Суббота» убрана с этого устройства. Стол, каким он был, остался среди копий на полке.',
-  );
-  expect(await kept()).toEqual([]);
-  await groups.getByRole('button', { name: 'Закрыть' }).click();
-  await expect(tileOf(page).getByRole('button', { name: 'Группы игроков' })).toBeVisible();
-  await expect(tileOf(page).getByRole('link', { name: 'Книга мастера' })).toHaveAttribute(
-    'href',
-    '#dm-lighthouse',
-  );
-  await page.locator('.shelf-copies summary').click();
-  await expect(page.locator('.shelf-copies li').first()).toContainText('перед удалением группы');
+  await expect(remove).toHaveText('Точно убрать её стол?');
+  await expect(rows(page)).toHaveCount(2);
+  await remove.click();
+  await expect(rows(page)).toHaveCount(0);
+  expect(await keptOfSecond(page)).toEqual([]);
+  await expect(page.locator('.who-sits a').first()).toHaveAttribute('href', /^#player-lighthouse-/);
+  // The table as it was lies among the device's copies.
+  await page.goto('/#start-drawer');
+  const copies = page.locator('details[data-k="copies"]');
+  await copies.locator('summary').click();
+  await expect(copies.locator('li').first()).toContainText('перед тем, как убрать группу');
 });
 
-test('a group’s address opens its TV, its picker and its cards', async ({ page }) => {
+test('a group’s address opens its table, its choice of heroes and its sheets', async ({ page }) => {
   await page.goto('/#tv-lighthouse.2');
-  await expect(page.locator('.tv .tv-stage > *')).toBeVisible();
+  await expect(page.locator('.tv-words h1')).toBeVisible();
 
   await page.goto('/#player-lighthouse.2');
-  const finn = page.locator('.picker-hero[href="#player-lighthouse.2-finn"]');
-  await expect(finn).toBeVisible();
-  await finn.click();
-  await expect(page.locator('.hero-name-plate h1')).toHaveText('Финн Меднолист');
-  // A hit point off this group's Finn tells his card from the first group's below.
+  await page.locator('.player.choose a[href="#player-lighthouse.2-finn"]').click();
+  await expect(page.locator('.p-head h1')).toHaveText('Финн Меднолист');
+  // A hit point off this group's Finn tells his sheet from the first group's below.
   const hp = page.locator('.player .hp-now');
-  const whole = Number(await hp.textContent());
-  await page.getByRole('button', { name: 'Минус хит' }).click();
+  const whole = Number(await hp.innerText());
+  await page.locator('.vial.hp-open').click();
+  await page.keyboard.type('1');
+  await page.locator('[data-p="hp-apply"][data-kind="damage"]').click();
   await expect(hp).toHaveText(String(whole - 1));
 
-  // The card is this group's: the same hero of the book's first group is another entry, with its
-  // own hit points. The whole Finn is the first group's card and not the second's, which stays on
-  // the screen while the book opens: a hero is kept among «Мои герои» when its card opens, and
-  // leaving for the shelf before that kept only one (2026-12-22, hosted CI on the iPad).
+  // The sheet is this group's: the same hero of the book's first group is another one, whole. It is
+  // on the screen before the case is opened: a hero is listed there when its sheet opens.
   await page.goto('/#player-lighthouse-finn');
   await expect(hp).toHaveText(String(whole));
   await page.goto('/#start');
-  const mine = page.locator('.my-heroes .my-hero');
-  await expect(mine).toHaveCount(2);
-  await expect(mine.nth(1)).toHaveAttribute('href', '#player-lighthouse.2-finn');
-  // Opening a TV or a card lists no group on the shelf: only the DM's book does.
-  await expect(tileOf(page).getByRole('button', { name: 'Группы игроков' })).toBeVisible();
+  await expect(page.locator('.lying.is-mine .lying-book')).toHaveAttribute(
+    'href',
+    '#player-lighthouse-finn',
+  );
+  const others = page.locator('.mine-more');
+  await others.locator('summary').click();
+  await expect(others.locator('li')).toHaveCount(1);
+  await expect(others.locator('li a')).toHaveAttribute('href', '#player-lighthouse.2-finn');
+  // Two sheets of one hero are told apart by their groups.
+  await expect(others.locator('li')).toContainText('Группа 3');
+  await others.locator('li a').click();
+  await expect(hp).toHaveText(String(whole - 1));
+
+  // Opening a table or a sheet lists no group: only the master's book does.
+  await titlePage(page);
+  await expect(seen(page, '.title-groups li')).toHaveCount(0);
+});
+
+test('the window of a group’s book carries the group’s name', async ({ page }) => {
+  await titlePage(page);
+  await newGroup(page, 'Четверг');
+  await page.locator('.ways [data-act="dm"]').click();
+  await expect(page.locator('.bk')).toBeVisible();
+  await expect(page).toHaveTitle(/Четверг/);
+});
+
+test('a group taken off says where its table remains', async ({ page }) => {
+  await titlePage(page);
+  await newGroup(page, 'Суббота');
+  const remove = page.locator('[data-act="group-off"]');
+  await remove.click();
+  await remove.click();
+  await expect(rows(page)).toHaveCount(0);
+  await expect(page.locator('.title-groups [role="status"]')).toContainText(/копи/);
 });

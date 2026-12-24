@@ -1,6 +1,7 @@
 import { isCondition } from '../fight/conditions.ts';
 import { setExhaustion, exhaustionOf, toggleCondition } from './ailments.ts';
 import type { Kept } from './hero-state.ts';
+import { letGo } from './card-focus.ts';
 import { dropFound, gainCoins, isCoin, spendCoins, spendRefusal, writeFound } from './purse.ts';
 
 /**
@@ -43,13 +44,14 @@ export function pressBelongings(what: string, target: HTMLElement, at: Belonging
     case 'found-save': {
       const name = at.slot.querySelector<HTMLInputElement>('.found-name');
       const note = at.slot.querySelector<HTMLTextAreaElement>('.found-note');
+      const ac = Number(at.slot.querySelector<HTMLSelectElement>('.found-ac')?.value ?? 0);
       if (!name?.value.trim()) {
         name?.setAttribute('aria-invalid', 'true');
         name?.focus();
         return true;
       }
       at.change(
-        writeFound(kept, name.value, note?.value ?? '', target.dataset['arg'] || undefined),
+        writeFound(kept, name.value, note?.value ?? '', target.dataset['arg'] || undefined, ac),
       );
       at.close();
       return true;
@@ -70,7 +72,7 @@ export function pressBelongings(what: string, target: HTMLElement, at: Belonging
       refocus(at, `[data-p="exhaustion"][data-delta="${target.dataset['delta'] ?? ''}"]`);
       return true;
     case 'concentrating':
-      at.change({ ...kept, concentrating: !(kept.concentrating === true) });
+      at.change(kept.concentrating ? letGo(kept) : { ...kept, concentrating: true });
       refocus(at, '[data-p="concentrating"]');
       return true;
     case 'pause-send':

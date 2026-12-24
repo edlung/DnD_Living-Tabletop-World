@@ -13,6 +13,13 @@ const STAYS_MS = 120_000;
 export function lastRoll(root: HTMLElement): (title: string, result: RollResult) => void {
   const line = root.querySelector<HTMLElement>('.last-roll');
   let timer = 0;
+  const away = () => {
+    window.clearTimeout(timer);
+    steadyHead(root, () => {
+      if (line) line.hidden = true;
+    });
+  };
+  line?.addEventListener('click', away);
   return (title, result) => {
     if (!line) return;
     window.clearTimeout(timer);
@@ -26,14 +33,12 @@ export function lastRoll(root: HTMLElement): (title: string, result: RollResult)
       const total = document.createElement('b');
       total.textContent = String(result.total);
       const how = document.createElement('small');
-      how.textContent = sum(result);
+      // One die and nothing to add: the number says it all.
+      how.textContent = result.dice.length === 1 && !result.modifier ? '' : sum(result);
       line.append(what, total, how);
+      line.title = 'Коснитесь, чтобы убрать';
     });
-    timer = window.setTimeout(() => {
-      steadyHead(root, () => {
-        line.hidden = true;
-      });
-    }, STAYS_MS);
+    timer = window.setTimeout(away, STAYS_MS);
   };
 }
 

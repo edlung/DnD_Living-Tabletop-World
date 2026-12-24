@@ -1,0 +1,195 @@
+/* A blank book on the shelf, and the page it is begun on (ADR 0124): bindings, heroes, a name. */
+/* The bindings of the library, side by side. */
+.bindings h4 {
+  margin: 14px 0 6px;
+  font: italic 400 1em/1.1 var(--txt);
+  color: var(--ink-2);
+}
+.bindings ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 10px;
+}
+.bindings button {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  padding: 0;
+}
+.bindings img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 3px #0008);
+}
+.bindings button:hover img {
+  transform: translate(0, -2px);
+}
+.bindings .on {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+/* On paper the choice is written in ink. */
+.companies .case-choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 0;
+  max-width: 26em;
+}
+.companies .case-choice span {
+  color: var(--ink-2);
+}
+.companies .case-choice select {
+  max-width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  background:
+    linear-gradient(45deg, #0000 50%, var(--red) 50%) calc(100% - 9px) 55% / 6px 6px no-repeat,
+    linear-gradient(-45deg, #0000 50%, var(--red) 50%) calc(100% - 3px) 55% / 6px 6px no-repeat;
+  border-bottom-color: var(--ink-2);
+  text-overflow: ellipsis;
+}
+.title-keep > span {
+  flex: 1 1 12em;
+}
+.company-faces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  margin: 12px 0 8px;
+}
+.company-faces li {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  width: 5.2em;
+  text-align: center;
+}
+.company-faces .face {
+  width: 3.2em;
+  height: 3.2em;
+}
+.company-faces b {
+  font: 400 0.98em/1.1 var(--got);
+}
+.company-faces small {
+  color: var(--ink-2);
+  font: italic 400 0.84em/1.1 var(--txt);
+}
+
+/* The bookcase: a blank book, alone or among the master's own. */
+.blank-book img {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 8px 10px #000a);
+  transition: transform 0.2s;
+}
+.blank-book:hover img {
+  transform: translate(0, -4px);
+}
+.case-blank .blank-book {
+  width: calc(var(--w) * 1.5);
+  max-width: 46vw;
+}
+.case-blank h2 {
+  font-family: var(--got);
+}
+.case-blank div > p:not(.words) {
+  max-width: 34em;
+}
+.boards .blank-book {
+  width: 100%;
+  color: var(--pale);
+  text-align: center;
+  text-decoration: none;
+}
+.boards .blank-book b {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--gold);
+  font: italic 400 1.05em/1.2 var(--txt);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.blank-cover {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  padding: 8%;
+}
+.blank-cover .tome {
+  width: min(100%, 24em);
+}
+/* The seal that opens the book stays in view however far the bindings go. */
+.blank-foot {
+  position: sticky;
+  bottom: -1em;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 18px;
+  margin: 18px -8px 0;
+  padding: 14px 8px 10px;
+  background:
+    linear-gradient(#fff4d650, #fff4d650),
+    var(--a-page) center / 420px #cfc3a4;
+  border-top: 1px dotted var(--ink-2);
+}
+.blank-foot small {
+  flex: 1 1 12em;
+  color: var(--ink-2);
+  font: italic 400 0.94em/1.25 var(--txt);
+}
+.wr-noplace {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 52px;
+  color: var(--ink-2);
+  border: 1px dashed var(--ink-2);
+}
+.blank-name {
+  display: grid;
+  gap: 2px;
+  margin: 14px 0 4px;
+}
+.blank-name span {
+  color: var(--ink-2);
+  font: italic 400 0.94em/1.1 var(--txt);
+}
+.blank-name input {
+  width: 100%;
+  min-height: 48px;
+  padding: 4px 2px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  border-radius: 0;
+  font: 400 1.7em/1.1 var(--got);
+}
+.blank-name ::placeholder {
+  color: var(--ink-2);
+  opacity: 0.85;
+}
+.blank-name input:focus {
+  outline: none;
+  border-bottom-color: var(--red);
+  box-shadow: 0 1px 0 var(--red);
+}
+@media (max-width: 700px) {
+  .case-blank .blank-book {
+    width: 34vw;
+  }
+  .case-blank .ink span {
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blank-book img {
+    transition: none;
+  }
+}

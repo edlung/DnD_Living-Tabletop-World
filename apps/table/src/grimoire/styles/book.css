@@ -1,0 +1,415 @@
+.grimoire {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.bk-host {
+  position: absolute;
+  inset: 0;
+}
+/* The grimoire lies open over the whole screen. */
+.bk {
+  --edge: 20px;
+  --tabs: clamp(48px, 3.5vw, 88px);
+  --fs: calc(clamp(17px, 1.02vw + 7.4px, 34px) * var(--letters, 1));
+  /* Running heads, the words under seals, small marks. */
+  --fs-small: max(15px, calc(var(--fs) * 0.73));
+  position: absolute;
+  inset: 0;
+  color: var(--ink);
+  background: var(--a-leather) center / cover;
+  font-size: var(--fs);
+}
+.corner {
+  position: absolute;
+  z-index: 6;
+  width: clamp(96px, 11vw, 190px);
+  pointer-events: none;
+  filter: drop-shadow(0 4px 6px #000a);
+}
+.corner.tl {
+  left: 0;
+  top: 0;
+}
+.corner.tr {
+  right: 0;
+  top: 0;
+  transform: scale(-1, 1);
+}
+.corner.bl {
+  left: 0;
+  bottom: 0;
+  transform: scale(1, -1);
+}
+.corner.br {
+  right: 0;
+  bottom: 0;
+  transform: scale(-1, -1);
+}
+.spread {
+  position: absolute;
+  inset: 16px var(--tabs) 18px var(--edge);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  perspective: 2600px;
+  perspective-origin: 50% 42%;
+  /* The block of pages under the open leaf. */
+  box-shadow:
+    -3px 3px 0 -1px #b9a883,
+    -4px 4px 0 -1px #5c4a34,
+    -6px 6px 0 -1px #c2b28d,
+    -7px 7px 0 -1px #5c4a34,
+    -9px 9px 0 -1px #b3a27d,
+    3px 3px 0 -1px #b9a883,
+    4px 4px 0 -1px #5c4a34,
+    6px 6px 0 -1px #c2b28d,
+    7px 7px 0 -1px #5c4a34,
+    9px 9px 0 -1px #b3a27d,
+    0 16px 34px #000;
+}
+.leaf {
+  position: relative;
+  display: grid;
+  /* The running head, the page, a note in the margin when there is one, the foot. */
+  grid-template: 30px minmax(0, 1fr) / minmax(0, 1fr);
+  grid-auto-rows: auto;
+  min-width: 0;
+  min-height: 0;
+  padding: 12px clamp(20px, 2.6vw, 56px) 8px;
+  color: var(--ink);
+  background:
+    linear-gradient(#fff4d650, #fff4d650),
+    var(--a-page) center / 100% 100% #cfc3a4;
+}
+.leaf::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.leaf > * {
+  position: relative;
+}
+.run {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font: italic 400 var(--fs-small)/1.2 var(--txt);
+  color: var(--ink-2);
+}
+/* The words at the head of a page stand on one line, links and all. */
+.run > * {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.run button,
+.run a {
+  min-height: 28px;
+  white-space: nowrap;
+  color: var(--red-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.run span {
+  display: block;
+  min-height: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.body {
+  position: relative;
+  min-height: 0;
+  padding: 2px 4px 12px 4px;
+  margin-left: -4px;
+}
+/* How the evening goes is a part of its line. */
+.run .pace {
+  display: inline;
+}
+.run .rehearsal {
+  color: var(--red);
+}
+.lfoot,
+.rfoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 84px;
+}
+.turn {
+  flex: none;
+  width: 66px;
+  height: 56px;
+  color: var(--red);
+}
+.turn .orn {
+  width: 62px;
+  height: 26px;
+}
+/* The hands that leaf are of black ink: the red one leads the evening on. */
+.leaf .turn {
+  color: var(--ink-2);
+}
+.leaf .turn:hover:not(:disabled) {
+  color: var(--red);
+}
+.turn.back .orn {
+  transform: scale(-1, 1);
+}
+.turn:hover:not(:disabled) {
+  color: var(--blood);
+}
+.turn.next:hover:not(:disabled) .orn {
+  transform: translate(5px, 0);
+}
+.turn.back:hover:not(:disabled) .orn {
+  transform: translate(-5px, 0) scale(-1, 1);
+}
+.turn .orn {
+  transition: transform 0.15s;
+}
+.turn:disabled {
+  opacity: 0.25;
+}
+.party {
+  --w: clamp(38px, 3.4vw, 84px);
+  display: flex;
+  gap: clamp(4px, 0.7vw, 18px);
+  margin-left: auto;
+}
+.party button {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  width: var(--w);
+}
+.party .face {
+  width: var(--w);
+  height: var(--w);
+  box-shadow:
+    0 0 0 2px var(--ink),
+    0 2px 6px #0006;
+}
+.party b {
+  margin-top: 2px;
+  font: 400 clamp(17px, 1.25vw, 30px) / 1 var(--got);
+}
+/* A candle burns by whoever has the sheet open on a phone. */
+.party .lit {
+  position: absolute;
+  right: -3px;
+  top: calc(var(--w) * 0.6);
+  display: grid;
+  place-items: center;
+  width: max(17px, calc(var(--w) * 0.4));
+  height: max(17px, calc(var(--w) * 0.4));
+  color: var(--flame);
+  background: var(--dark);
+  border-radius: 50%;
+}
+.party .lit .gl {
+  width: 72%;
+  height: 72%;
+}
+.party .low b {
+  color: var(--red);
+}
+.party .low .face {
+  box-shadow:
+    0 0 0 3px var(--blood),
+    0 2px 6px #0006;
+}
+.party .out .face {
+  filter: grayscale(1) brightness(0.6);
+}
+.party button:hover .face {
+  box-shadow:
+    0 0 0 3px var(--red),
+    0 2px 6px #0006;
+}
+.seals {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  gap: 2px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+/* On a narrow or a wide desk everything on the foot of a page keeps its measure. */
+.seals .seal {
+  font-size: clamp(14px, 1.1vw, 26px);
+}
+.seals .seal img {
+  width: clamp(40px, 3.6vw, 88px);
+  height: clamp(40px, 3.6vw, 88px);
+}
+.seals {
+  max-width: 34vw;
+}
+.only1 {
+  display: none;
+}
+@media (max-height: 700px) {
+  .bk .margin1 {
+    display: none;
+  }
+  .lfoot,
+  .rfoot {
+    min-height: 66px;
+  }
+}
+@media (max-width: 900px) {
+  .turn {
+    width: 44px;
+  }
+  .turn .orn {
+    width: 42px;
+  }
+  .leaf {
+    padding-inline: 16px;
+  }
+  .lfoot,
+  .rfoot {
+    gap: 4px;
+  }
+}
+/* These stand on the left page only when the book is held one page at a time. */
+.lfoot .seals,
+.lfoot .turn.next {
+  display: none;
+}
+.orn.foot1 {
+  height: 30px;
+  margin: 0 auto;
+  opacity: 0.7;
+}
+/* Bookmarks: strips of cloth between the pages. */
+.tabs {
+  position: absolute;
+  right: 0;
+  top: clamp(56px, 9vh, 110px);
+  bottom: clamp(56px, 9vh, 110px);
+  z-index: 7;
+  display: grid;
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 5px;
+  width: calc(var(--tabs) - 7px);
+}
+.tabs button {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  color: var(--pale);
+  background:
+    linear-gradient(90deg, #0009, #0000 30%),
+    var(--a-velvet) center / 340px var(--cloth);
+  clip-path: polygon(0 0, 100% 5%, 100% 95%, 0 100%);
+}
+.tabs button:nth-child(even) {
+  background:
+    linear-gradient(90deg, #0009, #0000 30%),
+    linear-gradient(#0f0b0b99, #0f0b0b99),
+    var(--a-velvet) center / 340px var(--cloth-2);
+}
+.tabs span {
+  font: 400 clamp(13px, min(1.32vw, 1.84vh), 30px) / 1 var(--got);
+  writing-mode: vertical-rl;
+}
+/* The machine's letters are wide: the longest name keeps its mark. */
+[data-face='machine'] .tabs span {
+  font-size: clamp(12px, min(1.2vw, 1.66vh), 27px);
+}
+.tabs button:hover {
+  color: #fff;
+  filter: brightness(1.35);
+}
+.tabs button.on {
+  color: var(--red-2);
+  background:
+    linear-gradient(90deg, #3a240f55, #0000 40%),
+    var(--a-page) center / 300px;
+  margin-left: -9px;
+}
+.ribbon {
+  position: absolute !important;
+  right: -19px;
+  top: -16px;
+  z-index: 4;
+  width: 34px;
+  height: 58%;
+  object-fit: fill;
+  pointer-events: none;
+  filter: drop-shadow(3px 4px 3px #0008);
+}
+/* A leaf on its way over. */
+.turning {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+.is-laid *,
+.is-laid *::before,
+.is-laid *::after {
+  animation-delay: -60s !important;
+}
+/* What is copied onto a turning leaf does not begin its motions again. */
+.turning *,
+.turning *::before,
+.turning *::after {
+  animation: none !important;
+  transition: none !important;
+}
+.turning .under {
+  position: absolute;
+  top: 0;
+}
+.turning .under .leaf {
+  height: 100%;
+}
+.hinge,
+.strip {
+  position: absolute;
+  top: 0;
+  transform-style: preserve-3d;
+  transform-origin: 0 50%;
+}
+.face-side,
+.rear-side {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  backface-visibility: hidden;
+}
+.rear-side {
+  transform: rotateY(180deg);
+}
+/* The shade of the bend: a sheet of its own, not the small signs on the page (they are `<i>` too). */
+.face-side > i,
+.rear-side > i {
+  position: absolute;
+  inset: 0;
+  background: #1a0d05;
+  opacity: var(--dark, 0);
+}
+.turning .ribbon {
+  display: none;
+}
+.ribbon.is-over {
+  right: auto;
+  z-index: 9;
+  transform: none;
+}
+/* A finished fight has nothing to do at its foot. */
+.rfoot:empty {
+  min-height: 0;
+}

@@ -1,0 +1,506 @@
+/* What is written and glued on the right page, and on the spreads behind the bookmarks. */
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 100%;
+}
+/* An evening's last page: the plate, then what followed and one press to close it. */
+.ending .card {
+  min-height: 0;
+  margin-bottom: 16px;
+}
+.tool h2 {
+  font-size: 1.9em;
+}
+.tool p {
+  color: var(--ink-2);
+  font-style: italic;
+  line-height: 1.25;
+}
+.plate {
+  position: relative;
+  flex: none;
+  padding: 7px 7px 0;
+  background: var(--dark);
+  box-shadow:
+    0 0 0 1px #6b5230,
+    var(--fall-l);
+  transform: rotate(-0.35deg);
+}
+.plate > img {
+  width: 100%;
+  height: clamp(150px, 37vh, 560px);
+  object-fit: cover;
+}
+.plate.low > img {
+  height: clamp(130px, 23vh, 360px);
+}
+.plate.of-person > img {
+  object-position: 50% 16%;
+}
+.plate figcaption {
+  /* The seal and its word stand at the right: a long name goes on under itself. */
+  padding: 6px calc(5em + 78px) 8px 8px;
+  font: 400 1.05em/1.1 var(--got);
+  color: var(--pale-2);
+}
+.toTable {
+  position: absolute;
+  right: 6px;
+  bottom: -12px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--pale-2);
+  font: 400 1em/1 var(--got);
+}
+.toTable > span {
+  display: grid;
+  justify-items: end;
+}
+/* Two words stand in the mount's own band, clear of the painting. */
+.plate.now .toTable > span {
+  transform: translate(0, 4px);
+}
+.toTable small {
+  color: var(--gold);
+  font: italic 400 0.7em/1 var(--txt);
+}
+.toTable img {
+  order: 2;
+  width: 74px;
+  height: 74px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 4px #000b);
+  transition: transform 0.15s;
+}
+.toTable:hover img {
+  transform: scale(1.09);
+}
+.toTable:active img {
+  transform: scale(0.92);
+}
+.toTable:focus-visible {
+  outline-color: var(--gold);
+}
+.plate.now .toTable img {
+  filter: grayscale(0.4) brightness(0.7);
+}
+.plate.now {
+  box-shadow:
+    0 0 0 3px var(--gold),
+    var(--fall-l);
+}
+.how {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding-top: 6px;
+  line-height: 1.34;
+}
+.how > * {
+  max-width: 100%;
+}
+.how b {
+  color: var(--ink);
+  font-weight: 700;
+}
+.how .say {
+  font-size: 1.06em;
+}
+.look {
+  font-style: italic;
+}
+.hush {
+  padding: 10px 14px 11px;
+  color: var(--pale-2);
+  background:
+    linear-gradient(rgba(var(--dark-rgb), 0.8), rgba(var(--dark-rgb), 0.8)),
+    var(--a-velvet) center / 500px;
+  box-shadow: inset 0 0 0 1px #7a5a30;
+}
+.hush b {
+  color: var(--flame);
+}
+.hush :is(.ink, .ref) {
+  color: var(--flame);
+}
+.hush :is(.soft, .muted) {
+  color: var(--bone-2);
+}
+.hush p + p {
+  margin-top: 6px;
+}
+.qa div + div {
+  margin-top: 8px;
+}
+.qa dt {
+  color: var(--red);
+  font-style: italic;
+}
+.qa dd {
+  margin: 0;
+}
+.note {
+  display: grid;
+  gap: 8px;
+  padding: 14px 18px;
+  font-style: italic;
+  background: #fbf0d3a6;
+  box-shadow:
+    var(--fall-m),
+    inset 0 0 0 1px #b99c6a;
+  transform: rotate(0.4deg);
+}
+.who4 {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+.who4 button {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+}
+.who4 .face {
+  width: min(100%, clamp(48px, 5.8vw, 96px));
+  height: auto;
+  aspect-ratio: 1;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.who4 b {
+  margin-top: 6px;
+  font: 400 1em/1.1 var(--got);
+}
+.who4 small {
+  color: var(--ink-2);
+}
+.who4 .on .face {
+  box-shadow: 0 0 0 5px var(--blood);
+}
+.who4 .on b {
+  color: var(--red);
+}
+.who4 button:hover .face {
+  box-shadow: 0 0 0 4px var(--red);
+}
+.rolls {
+  display: grid;
+  gap: 6px;
+}
+.rolls li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.rolls .face {
+  width: 54px;
+  height: 54px;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.rolls p {
+  flex: 1;
+  line-height: 1.15;
+}
+.rolls b {
+  display: block;
+  font: 400 1.1em/1.1 var(--got);
+}
+.rolls small {
+  color: var(--ink-2);
+}
+.rolls strong {
+  font: 400 2.3em/1 var(--got);
+}
+.fate {
+  font: 400 1.7em/1 var(--got);
+}
+.margin1 {
+  align-self: center;
+  width: auto;
+  max-width: 62%;
+  height: clamp(110px, 20vh, 220px);
+  object-fit: contain;
+}
+.margin1.is-big {
+  max-width: 80%;
+  height: clamp(180px, 42vh, 460px);
+  margin: 2vh auto 0;
+}
+.sum {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.sum strong {
+  font: 400 3.6em/1 var(--got);
+}
+/* Behind the bookmarks. */
+.toc {
+  display: grid;
+  gap: 2px;
+}
+.toc li {
+  display: grid;
+  grid-template-columns: 1.7em minmax(0, 1fr);
+  align-items: baseline;
+  padding: 0.28em 0;
+  color: var(--ink-2);
+  border-bottom: 1px dotted #6b523080;
+}
+.toc b {
+  font: 400 1.2em/1 var(--got);
+  color: var(--red);
+}
+.toc .here {
+  color: var(--ink);
+}
+.tocs,
+.facesl {
+  display: grid;
+  gap: 8px;
+}
+.tocs button {
+  display: grid;
+  grid-template-columns: 7em minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+}
+.tocs img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  box-shadow:
+    0 0 0 3px var(--dark),
+    var(--fall-m);
+}
+.tocs b,
+.facesl b {
+  display: block;
+  font: 400 1.2em/1.08 var(--got);
+}
+.tocs span,
+.facesl span {
+  line-height: 1.22;
+}
+.tocs em {
+  display: block;
+  color: var(--red);
+}
+.tocs button:hover b,
+.facesl button:hover b,
+.tocs .on b,
+.facesl .on b {
+  color: var(--red);
+}
+.facesl button {
+  display: grid;
+  grid-template-columns: 4.2em minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 4px 0;
+}
+.facesl .face {
+  width: 4.2em;
+  height: 4.2em;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.facesl .on .face {
+  box-shadow: 0 0 0 4px var(--blood);
+}
+.facesl strong {
+  font: 400 1.7em/1 var(--got);
+}
+.facesl strong small {
+  font: 400 0.5em/1 var(--txt);
+  color: var(--ink-2);
+}
+.shrine {
+  display: grid;
+  grid-template-columns: minmax(0, 11em) minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+}
+.shrine h2 {
+  font-size: 1.7em;
+}
+.shrine > div {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.arched {
+  position: relative;
+  aspect-ratio: 0.667;
+}
+.arched > img:first-child {
+  position: absolute;
+  left: 11%;
+  top: 14%;
+  width: 78%;
+  height: 81%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  /* The shoulders of the picture stay under the pointed arch. */
+  border-radius: 50% 50% 0 0 / 36% 36% 0 0;
+}
+.arched .frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.moves.two {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11em), 1fr));
+  width: 100%;
+}
+.annals {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 0;
+  align-content: start;
+  min-height: 200px;
+}
+.annals li {
+  display: grid;
+  grid-template-columns: 3.1em minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  line-height: 1.3;
+}
+.annals button {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  line-height: 1.2;
+}
+.annals img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.annals .bad img {
+  filter: grayscale(0.7) brightness(0.75);
+}
+.annals button:hover,
+.annals .on {
+  color: var(--red);
+}
+.nums {
+  display: grid;
+  gap: 3px;
+  font-size: 0.86em;
+}
+.nums small {
+  display: inline-block;
+  width: 4em;
+  color: var(--ink-2);
+}
+.mirror {
+  position: relative;
+  background: center / cover no-repeat;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 7px var(--dark),
+    0 0 0 8px #6b5230,
+    var(--fall-l);
+}
+.mirror-in {
+  position: absolute !important;
+  inset: 0;
+}
+.law {
+  display: grid;
+  gap: 9px;
+  align-content: start;
+  /* As high as its words: what follows stands under it, and the page scrolls. */
+  flex: none;
+  line-height: 1.26;
+}
+.law dt {
+  font: 400 1.12em/1.1 var(--got);
+  color: var(--red);
+}
+.law dd {
+  margin: 0;
+}
+.law.two {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11em), 1fr));
+  gap: 8px 18px;
+  font-size: 0.92em;
+}
+.toc button {
+  display: grid;
+  grid-template-columns: 1.7em minmax(0, 1fr) auto;
+  gap: 0 10px;
+  align-items: baseline;
+  width: 100%;
+  min-height: 32px;
+}
+.toc li {
+  display: block;
+}
+.toc em {
+  color: var(--red);
+  font-size: 0.86em;
+}
+.toc .on span,
+.toc button:hover span {
+  color: var(--red);
+}
+.toc .told {
+  opacity: 0.8;
+}
+.dots {
+  display: grid;
+  gap: 6px;
+}
+.dots li {
+  position: relative;
+  padding-left: 1.1em;
+}
+.dots li::before {
+  content: '';
+  position: absolute;
+  left: 0.1em;
+  top: 0.5em;
+  width: 0.42em;
+  height: 0.42em;
+  background: var(--red);
+  transform: rotate(45deg);
+}
+@media (max-width: 1100px) {
+  .shrine {
+    grid-template-columns: minmax(0, 8em) minmax(0, 1fr);
+    align-items: start;
+  }
+  .seal {
+    min-width: 0;
+    font-size: 15px;
+  }
+}
+@media (max-width: 350px) {
+  .shrine {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shrine .arched {
+    width: 8em;
+  }
+  .facesl button {
+    grid-template-columns: 3em minmax(0, 1fr) auto;
+    gap: 8px;
+    font-size: 0.92em;
+  }
+  .facesl .face {
+    width: 3em;
+    height: 3em;
+  }
+}

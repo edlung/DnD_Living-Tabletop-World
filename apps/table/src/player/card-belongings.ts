@@ -1,7 +1,14 @@
 import { CONDITIONS } from '../fight/conditions.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import type { Item } from '../data.ts';
-import { CARD_CONDITIONS, effectLine, exhaustionOf, fromDm, MAX_EXHAUSTION } from './ailments.ts';
+import {
+  CARD_CONDITIONS,
+  effectLine,
+  exhaustionOf,
+  fromDm,
+  MAX_EXHAUSTION,
+  marked,
+} from './ailments.ts';
 import type { Kept } from './hero-state.ts';
 import { COINS, coinsOf, NAME_MAX, NOTE_MAX, worthGp, type Coin } from './purse.ts';
 
@@ -14,6 +21,14 @@ import { COINS, coinsOf, NAME_MAX, NOTE_MAX, worthGp, type Coin } from './purse.
 const gp = (n: number): string => n.toLocaleString('ru-RU', { maximumFractionDigits: 2 });
 
 /** The marked conditions as tags under the vitals, and what the card does with them. */
+/** What ails the hero and what comes of it, in a line: for the page of the board. */
+export function ailing(kept: Kept): string {
+  const names = marked(kept).map((id) => CONDITIONS[id].name);
+  if (exhaustionOf(kept)) names.push(`Истощение ${String(exhaustionOf(kept))}`);
+  const comes = effectLine(kept);
+  return names.length ? `${names.join(', ')}.${comes ? ` ${comes}` : ''}` : '';
+}
+
 export function conditionRow(kept: Kept): Html {
   const dm = kept.fromDm?.conditions ?? [];
   const dmIds = new Set(dm.map((c) => c.id));
@@ -31,7 +46,10 @@ export function conditionRow(kept: Kept): Html {
   const n = exhaustionOf(kept);
   if (n > 0) tags.push({ name: `Истощение ${String(n)}`, dm: dmIds.has('exhaustion') });
   if (kept.concentrating || kept.fromDm?.concentrating)
-    tags.push({ name: 'Концентрация', dm: kept.fromDm?.concentrating === true });
+    tags.push({
+      name: kept.concentrating && kept.focus ? `Держит: ${kept.focus}` : 'Концентрация',
+      dm: kept.fromDm?.concentrating === true,
+    });
   const line = effectLine(kept);
   const words = tags.map((t) => (t.dm ? `${t.name} (от мастера)` : t.name));
   return h`<div class="cond-row">
@@ -56,7 +74,7 @@ export function itemsPanel(items: readonly Item[], kept: Kept): Html {
   return h`<section class="panel items-panel" aria-label="Снаряжение"><h2>Снаряжение</h2>
     ${items.length ? h`<div class="items">${items.map((item) => h`<article class="item">${item.img ? h`<img src="${item.img.thumb ?? item.img.src}" alt="" />` : ''}<div><h3>${item.name}</h3>${item.description && item.description !== item.name ? h`<p>${item.description}</p>` : ''}</div></article>`)}</div>` : ''}
     <h3 class="found-head">Найдено</h3>
-    ${found.length ? h`<ul class="found-list">${found.map((f) => h`<li><button type="button" class="found-item" data-p="sheet" data-sheet="found" data-arg="${f.id}"><b>${f.name}</b>${f.note ? h`<span>${f.note}</span>` : ''}</button></li>`)}</ul>` : h`<p class="muted found-empty">Пока ничего. Запишите, что герой нашёл, получил или купил.</p>`}
+    ${found.length ? h`<ul class="found-list">${found.map((f) => h`<li><button type="button" class="found-item" data-p="sheet" data-sheet="found" data-arg="${f.id}"><b>${f.name}${f.ac ? h` <small>+${f.ac} КД</small>` : ''}</b>${f.note ? h`<span>${f.note}</span>` : ''}</button></li>`)}</ul>` : h`<p class="muted found-empty">Пока ничего. Запишите, что герой нашёл, получил или купил.</p>`}
     <button type="button" class="paper-btn found-add" data-p="sheet" data-sheet="found" data-arg="">${icon('plus')}<span>Записать находку</span></button>
   </section>`;
 }
@@ -66,7 +84,7 @@ export function coinSheet(kept: Kept, coin: Coin, value: string, why: string | n
   return h`<p class="sheet-now">В кошельке <b>${coinsOf(kept, c?.id ?? 'gp')}</b> ${c?.short ?? 'зм'}</p>
     <output class="keypad-value" aria-live="polite" aria-label="Число">${value || '0'}</output>
     <div class="keypad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => h`<button type="button" data-p="key" data-key="${n}">${n}</button>`)}
-      <button type="button" data-p="key" data-key="clear" aria-label="Стереть всё">C</button>
+      <button type="button" data-p="key" data-key="clear" aria-label="Стереть всё">×</button>
       <button type="button" data-p="key" data-key="0">0</button>
       <button type="button" data-p="key" data-key="back" aria-label="Стереть цифру">⌫</button></div>
     ${why ? h`<p class="sheet-warn" role="alert">${why}</p>` : ''}
@@ -80,6 +98,7 @@ export function foundSheet(kept: Kept, id: string): Html {
   const f = (kept.found ?? []).find((x) => x.id === id);
   return h`<label class="sheet-field"><span>Что это</span><input class="found-name" type="text" maxlength="${NAME_MAX}" value="${f?.name ?? ''}" autocomplete="off" required /></label>
     <label class="sheet-field"><span>Заметка <small>(необязательно)</small></span><textarea class="found-note" maxlength="${NOTE_MAX}" rows="3">${f?.note ?? ''}</textarea></label>
+    <label class="sheet-field"><span>Прибавляет к КД <small>(пока надето)</small></span><select class="found-ac">${[0, 1, 2, 3].map((n) => h`<option value="${n}" ${n === (f?.ac ?? 0) ? 'selected' : ''}>${n ? `+${String(n)}` : 'ничего'}</option>`)}</select></label>
     <div class="sheet-actions">
       ${f ? h`<button type="button" class="paper-btn is-quiet is-hurt found-drop" data-p="found-drop" data-arg="${f.id}">Убрать</button>` : ''}
       <button type="button" class="paper-btn is-quiet" data-p="sheet-close">Отмена</button>

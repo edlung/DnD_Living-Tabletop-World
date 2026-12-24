@@ -33,7 +33,8 @@ export const saveBonus = (sheet: Sheet, ability: Ability): number =>
   abilityMod(sheet, ability) + (sheet.savingThrows.includes(ability) ? proficiency(sheet) : 0);
 
 export const initiative = (sheet: Sheet): number =>
-  abilityMod(sheet, 'dex') + jackOfAllTrades(sheet);
+  abilityMod(sheet, 'dex') +
+  (sheet.feats?.includes('alert') ? proficiency(sheet) : jackOfAllTrades(sheet));
 
 export const passivePerception = (sheet: Sheet): number => 10 + skillBonus(sheet, 'perception');
 

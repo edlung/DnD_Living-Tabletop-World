@@ -20,14 +20,16 @@ export interface AttackShape {
   readonly reachFt?: number;
   readonly normalRangeFt?: number;
   readonly longRangeFt?: number;
+  /** A melee weapon that can be thrown: near it strikes, farther it flies. */
+  readonly thrown?: true;
 }
 
 export const isRanged = (attack: AttackShape): boolean =>
-  attack.kind === 'ranged' || attack.normalRangeFt !== undefined;
+  attack.kind === 'ranged' || (attack.normalRangeFt !== undefined && !attack.thrown);
 
 /** How far an attack reaches at all (a ranged one to its long range). */
 export function attackRangeFt(attack: AttackShape): number {
-  if (isRanged(attack)) return attack.longRangeFt ?? attack.normalRangeFt ?? 30;
+  if (isRanged(attack) || attack.thrown) return attack.longRangeFt ?? attack.normalRangeFt ?? 30;
   return attack.reachFt ?? 5;
 }
 
@@ -69,7 +71,7 @@ export function attackMode(input: {
       else down.push('цель сбита с ног, удар издали');
     }
   }
-  const ranged = isRanged(attack);
+  const ranged = isRanged(attack) || (attack.thrown === true && distance > (attack.reachFt ?? 5));
   const outOfReach = distance > attackRangeFt(attack);
   if (ranged) {
     const normal = attack.normalRangeFt ?? attackRangeFt(attack);

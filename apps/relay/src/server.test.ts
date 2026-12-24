@@ -159,6 +159,25 @@ describe('the relay over HTTP', () => {
     book.res.destroy();
   });
 
+  it('passes a figure a player leads with the book only, written anew', async () => {
+    const book = await listen();
+    const card = await listen(`/relay/v1/rooms/${room}/cards`);
+    const heard = book.next('move');
+    const path = `/relay/v1/rooms/${room}/move`;
+    const move = { v: 1, campaign: 'c', hero: 'finn', fight: 'dock-keepers', x: 4, y: 7 };
+    const sent = JSON.stringify({ ...move, hp: 3 });
+    expect((await call('POST', path, sent, { origin: ORIGIN })).text).toBe('{"heard":1}');
+    expect(JSON.parse(await heard)).toEqual(move);
+    for (const wrong of [{ x: -1 }, { y: 2.5 }, { x: 60 }, { hero: '' }, { fight: 7 }, { v: 2 }])
+      expect(
+        (await call('POST', path, JSON.stringify({ ...move, ...wrong }), { origin: ORIGIN }))
+          .status,
+      ).toBe(400);
+    expect((await call('POST', path, sent)).status).toBe(403);
+    book.res.destroy();
+    card.res.destroy();
+  });
+
   it('passes the heroes’ conditions only to the cards’ side of the room (ADR 0084)', async () => {
     const book = await listen();
     const card = await listen(`/relay/v1/rooms/${room}/cards`);

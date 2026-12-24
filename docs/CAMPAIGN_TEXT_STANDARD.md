@@ -197,7 +197,9 @@ audit checks the references; `scripts/campaign-text/routes.py` sets them, `sprea
 
 `assets/table-editions/growth.json` (ADR 0114) gives every hero two paths and every two heroes of a
 book a pact. A path is one of two honest answers to what troubles this hero; both are good ways to
-live, and each takes something away. «Маяк Между Ветрами» has the sample.
+live, and each takes something away. «Маяк Между Ветрами» has the sample. Heroes no book knows have theirs in the client
+(ADR 0123, `apps/table/src/growth/tales.ts`, `given-words.ts`), by the same rules; a new title is checked against those too
+(`scripts/table-packs/strangers.test.ts`).
 
 | Field                            | Who reads it | What it is                                                                                                                                  |
 | -------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |

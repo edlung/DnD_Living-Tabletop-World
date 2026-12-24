@@ -5,7 +5,7 @@ import { rowsOf } from '../growth/store.ts';
 import { pairKey, pairOf, type Growth, type GrowthRows } from '../growth/types.ts';
 import { faceOf, memoMarkup, press } from '../growth/view.ts';
 import { heroState, pairNames, pactState, quoted, shortName } from '../growth/words.ts';
-import { whereWritten } from './growth-page.ts';
+import { anywhereFor, whereWritten } from './growth-page.ts';
 
 /**
  * The heroes' paths where the DM runs the evening (ADR 0114): on a scene's right page what can be
@@ -122,7 +122,17 @@ export function eveningChances(campaign: Campaign, chapter: Chapter): Html {
     if (stage === 'choose')
       return [{ key, head: name, text: 'Поступок сыгран: пора выбрать путь.' }];
     if (stage === 'gift' && path) return [{ key, head: `${name} · наследие`, text: path.gift }];
-    return [];
+    // A hero no book knows: the scene is the master's to choose, so the evening says what to look for.
+    const [one] = anywhereFor(growth, row, key);
+    return one
+      ? [
+          {
+            key,
+            head: `${name} · ${path ? 'приём' : 'поступок'}`,
+            text: `Ищите случай: ${one.text}.`,
+          },
+        ]
+      : [];
   });
   if (tonight.length + waiting.length === 0) return raw('');
   return h`<h3>Пути героев сегодня</h3><div class="growth-wheres">

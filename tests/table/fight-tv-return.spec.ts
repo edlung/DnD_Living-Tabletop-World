@@ -1,93 +1,134 @@
 import { expect, test, type Page } from '@playwright/test';
 
-async function scene(dm: Page) {
-  await dm.locator('.bookmarks [data-act="contents"]').click();
-  await dm.locator('.page.left button', { hasText: 'Вечер первый' }).click();
-  await dm.locator('.scene-list button', { hasText: 'Пристань и маленький выбор' }).click();
-}
+import {
+  acting,
+  calm,
+  endFight,
+  figure,
+  hitPoints,
+  named,
+  nameOf,
+  next,
+  round,
+  slip,
+  startFight,
+  turns,
+  tvWindow,
+  typed,
+} from './fight-hand.ts';
+import { press, seen, tab, tool } from './the-book.ts';
 
-const storedFight = (dm: Page) =>
-  dm.evaluate(() => {
+/**
+ * A fight is not lost by looking elsewhere: the master shows the world's map in the middle of it,
+ * plays on, reloads the book, and brings the same encounter back to the TV; ended, its table of
+ * blows waits until it is put away.
+ */
+test.use(calm);
+
+const storedFight = (book: Page) =>
+  book.evaluate(() => {
     const key = Object.keys(localStorage).find((key) => key.startsWith('ltw-table:fight:'));
     if (!key) throw new Error('No saved encounter');
     return localStorage.getItem(key);
   });
+const showMap = async (book: Page): Promise<void> => {
+  await tab(book, 'table');
+  await press(book, '.plates [data-act="cast"][data-view*=\'"map"\']');
+};
+const fieldToTable = (book: Page) => press(book, '.leaf.r .run [data-act="cast"]');
 
-test('the DM can show the world map, play on, reload and return the same encounter to the TV', async ({
-  page: dm,
+test('the master shows the world map, plays on, reloads and returns the same fight to the TV', async ({
+  page: book,
   context,
 }) => {
-  await dm.goto('/#dm-lighthouse');
-  const tv = await context.newPage();
-  await tv.goto('/#tv-lighthouse');
-  await scene(dm);
-  await dm.locator('.fight-card .primary').click();
-  const faces = dm.locator('.faces li');
-  const board = tv.locator('.tv-stage > .tv-fight:not(.is-leaving)');
-  await expect(board).toBeVisible();
-  const initial = await faces.count();
+  const tv = await tvWindow(context);
+  const errors = await startFight(book);
+  const screen = tv.locator('.tv');
+  const order = tv.locator('.tv-words .tents li');
+  const initial = await turns(book).count();
   expect(initial).toBeGreaterThan(2);
+  await expect(order).toHaveCount(initial);
 
-  await dm.locator('.faces li.side-hostile .face').first().click();
-  const hp = dm.locator('.slip .slip-hp b');
-  const full = await hp.innerText();
-  await dm.getByRole('button', { name: 'Урон', exact: true }).click();
-  await dm.locator('.keypad [data-key="2"]').click();
-  await dm.locator('.keypad [data-key="ok"]').click();
-  await expect(hp).not.toHaveText(full);
-  await dm.locator('[data-act="fight-conditions"]').click();
-  await dm.locator('[data-rounds="none"]').click();
-  await dm.locator('[data-condition="prone"]').click();
-  await expect(board.locator('.token-tag')).toHaveText('Сбит с ног');
+  const foe = await nameOf(figure(book, 'hostile'));
+  await figure(book, 'hostile').click();
+  const full = await hitPoints(book).innerText();
+  await typed(book, 'damage', '2');
+  await expect(hitPoints(book)).not.toHaveText(full);
+  const hurt = await hitPoints(book).innerText();
+  await slip(book).locator('[data-act="fight-conditions"]').click();
+  await slip(book).locator('[data-rounds="none"]').click();
+  await slip(book).locator('[data-condition="prone"]').click();
+  await expect(book.locator('.board .token.is-marked em')).toHaveText('Сбит с ног');
 
-  await dm.locator('[data-monitor="menu"]').click();
-  await dm.locator('[data-monitor="map"]').click();
-  const map = tv.locator('.tv-stage > .tv-map:not(.is-leaving)');
-  await expect(map).toBeVisible();
-  await dm.locator('[data-act="fight-join-open"]').click();
-  await dm.locator('[data-act="fight-join"][data-kind="foe"]').first().click();
-  await expect(faces).toHaveCount(initial + 1);
-  for (let i = 0; i < initial + 2; i++) await dm.locator('[data-act="fight-next"]').click();
-  await expect(dm.locator('.round-label b')).toHaveText('2');
-  await expect(map).toBeVisible();
-  const saved = await storedFight(dm);
-  const initiative = await faces.locator('.face-init').allTextContents();
-  const active = await faces.evaluateAll((rows) =>
-    rows.findIndex((row) => row.classList.contains('is-turn')),
-  );
-  expect(active).toBeGreaterThanOrEqual(0);
+  await showMap(book);
+  await expect(screen).toHaveAttribute('data-view', 'map');
+  await tab(book, 'story');
+  await press(book, '[data-act="fight-join-open"]');
+  await slip(book).locator('[data-act="fight-join"][data-kind="foe"]').first().click();
+  await expect(turns(book)).toHaveCount(initial + 1);
+  while ((await round(book)) < 2) await next(book);
+  await next(book);
+  expect(await round(book)).toBe(2);
+  await expect(screen).toHaveAttribute('data-view', 'map');
+  const saved = await storedFight(book);
+  const names = () =>
+    turns(book)
+      .locator('button')
+      .evaluateAll((all) => all.map((x) => x.getAttribute('aria-label')));
+  const initiative = await names();
+  const active = await acting(book).getAttribute('data-id');
 
-  await dm.reload();
-  await expect(faces).toHaveCount(initial + 1);
-  await expect(map).toBeVisible();
-  await dm.locator('.fsheet [data-act="cast"]').click();
-  await expect(board.locator('.tv-order li')).toHaveCount(initial + 1);
-  await expect(board.locator('.tv-fight-head')).toContainText('раунд 2');
-  await dm.locator('[data-monitor="menu"]').click();
-  await dm.locator('[data-monitor="map"]').click();
-  await expect(map).toBeVisible();
+  // The book closed and opened again: the fight where it was, the map still on the TV.
+  await book.reload();
+  await expect(turns(book)).toHaveCount(initial + 1);
+  await expect(screen).toHaveAttribute('data-view', 'map');
+  await fieldToTable(book);
+  await expect(order).toHaveCount(initial + 1);
+  await expect(tv.locator('.tv-words')).toContainText('аунд 2');
+  await showMap(book);
+  await expect(screen).toHaveAttribute('data-view', 'map');
 
-  await scene(dm);
-  await expect(dm.locator('.fight-card .primary')).toHaveText('Продолжить бой');
-  await dm.locator('.fight-card .primary').click();
-  await expect(board).toBeVisible();
-  await expect(faces).toHaveCount(initial + 1);
-  await expect(dm.locator('.round-label b')).toHaveText('2');
-  expect(await faces.locator('.face-init').allTextContents()).toEqual(initiative);
-  expect(await storedFight(dm)).toBe(saved);
-  await expect(board.locator('.tv-order li')).toHaveCount(initial + 1);
-  await expect(board.locator('.tv-order li').nth(active)).toHaveClass(/is-turn/);
-  await expect(board.locator('.token-tag')).toHaveText('Сбит с ног');
-  await expect(board).not.toContainText(/\d+\s*\/\s*\d+/);
+  await tab(book, 'story');
+  await fieldToTable(book);
+  await expect(screen).toHaveAttribute('data-view', 'fight');
+  expect(await round(book)).toBe(2);
+  expect(await names()).toEqual(initiative);
+  expect(await storedFight(book)).toBe(saved);
+  await expect(acting(book)).toHaveAttribute('data-id', active ?? '');
+  await expect(order).toHaveCount(initial + 1);
+  await expect(tv.locator('.tv-words .tents .now')).toHaveAttribute('data-k', active ?? '');
+  // The one who joined carries the same name with a number, and may act before the first.
+  await named(book, `${foe},`).click();
+  await expect(hitPoints(book)).toHaveText(hurt);
+  await expect(slip(book).locator('.cond-chip')).toContainText('Сбит с ног');
+  await expect(screen).not.toContainText(/\d+\s*(?:\/|из)\s*\d+/);
 
-  await dm.locator('[data-act="fight-end-ask"]').click();
-  await dm.getByRole('button', { name: 'Закончить и подвести итог' }).click();
-  await scene(dm);
-  await expect(dm.locator('.fight-card .primary')).toHaveText('Итог боя');
-  await dm.locator('.fight-card .primary').click();
-  await expect(dm.locator('.summary-lead')).toContainText('Раундов: 2');
-  await expect(dm.locator('.summary-table tbody tr')).toHaveCount(initial + 1);
-  await dm.getByRole('button', { name: 'Закрыть итог' }).click();
-  await scene(dm);
-  await expect(dm.locator('.fight-card .primary')).toHaveText('Начать бой');
+  // Ended, the table of blows waits: after a reload it is found where the fight was begun.
+  await endFight(book);
+  await book.reload();
+  await tab(book, 'story');
+  await tool(book, 'fight');
+  await expect(seen(book, '[data-act="g-war"]')).toHaveText('Итог боя');
+  await press(book, '[data-act="g-war"]');
+  await expect(book.locator('.leaf.l .tool')).toContainText('Раундов: 2');
+  await expect(book.locator('.sum-table tbody tr')).toHaveCount(initial + 1);
+  await press(book, '[data-act="fight-close"]');
+  await tool(book, 'fight');
+  await expect(seen(book, '[data-act="g-war"]')).toHaveText('Разложить поле');
+  expect(errors).toEqual([]);
+});
+
+test('a scene is read in the middle of a fight, and leads back to the same fight', async ({
+  page: book,
+}) => {
+  await startFight(book);
+  await next(book);
+  const active = await acting(book).getAttribute('data-id');
+  await tab(book, 'contents');
+  await press(book, '.tocs button:has-text("Пристань и маленький выбор")');
+  await expect(book.locator('.leaf.l .scenehead')).toHaveText('Пристань и маленький выбор');
+  await tool(book, 'fight');
+  await expect(seen(book, '[data-act="g-war"]')).toHaveText('Вернуться к полю');
+  await press(book, '[data-act="g-war"]');
+  await expect(acting(book)).toHaveAttribute('data-id', active ?? '');
 });

@@ -2,6 +2,7 @@ import { h, icon, store } from '../html.ts';
 import { keeping } from '../keep.ts';
 import { copyFor, type RemoteKept } from '../remote/kept.ts';
 import { sendKept } from '../remote/relay.ts';
+import { drawAnew } from '../redraw.ts';
 import { joinedRoom } from '../remote/room.ts';
 import type { Kept } from './hero-state.ts';
 
@@ -25,6 +26,8 @@ interface Hooks {
   /** What this phone had kept before the card opened, if anything. */
   readonly had: Kept | null;
   readonly kept: () => Kept;
+  /** The book's state in place of the card's own, before the card is drawn with it. */
+  readonly adopt: (next: Kept) => void;
 }
 
 export interface Keep {
@@ -145,15 +148,24 @@ export function bindKeep(o: Hooks): Keep {
     restore: (heard) => {
       if (!heard.state || heard.at <= at) return;
       const mine = o.kept();
-      store.set(o.stateKey, { ...heard.state, ...(mine.fromDm ? { fromDm: mine.fromDm } : {}) });
-      store.set(atKey, heard.at);
+      o.adopt({ ...heard.state, ...(mine.fromDm ? { fromDm: mine.fromDm } : {}) });
+      // The card may stand as it is a while yet (`drawAnew`): what it changes follows from here.
+      at = heard.at;
+      last = signature();
+      store.set(atKey, at);
       if (heard.level > o.level) store.set(o.levelKey, heard.level);
-      sayNext(
-        o.stateKey,
-        'Книга мастера вернула героя: хиты, деньги и находки — как в прошлый раз.',
+      // Only the words about the hero are new: nothing was lost and nothing is given back.
+      const told = heard.state;
+      const same = (['hp', 'coins', 'found', 'slots'] as const).every(
+        (part) => JSON.stringify(mine[part] ?? null) === JSON.stringify(told[part] ?? null),
       );
+      if (!same)
+        sayNext(
+          o.stateKey,
+          'Книга мастера вернула героя: хиты, деньги и находки — как в прошлый раз.',
+        );
       // The card is drawn again with what came back, as after a level's change.
-      window.dispatchEvent(new HashChangeEvent('hashchange'));
+      drawAnew();
     },
     stop: () => {
       window.clearTimeout(timer);

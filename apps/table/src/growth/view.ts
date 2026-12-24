@@ -1,7 +1,7 @@
 import type { Campaign, Hero } from '../data.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import { canChoose, canGoBack, chosenPath, heroStage, moveOf, pactStage } from './rows.ts';
-import { heroState, pactState, quoted, shortName, STEPS } from './words.ts';
+import { pactState, quoted, shortName, STEPS } from './words.ts';
 import {
   pairKey,
   type Growth,
@@ -157,12 +157,3 @@ export function pactMarkup(look: Look, other: string, open = false): Html {
 
 export const PACT_LEAD =
   'Два героя дают друг другу слово и держат его — или вместе исправляют то, что сорвалось. За это паре один общий ход на всё приключение.';
-
-/** What the hero has ready, in a few words: for the card's heading and the book's lines. */
-export function standing(look: Look, companions: readonly string[]): string {
-  const row = look.rows.heroes[look.hero];
-  const ready = companions.some(
-    (other) => pactStage(look.rows.pacts[pairKey(look.hero, other)]) === 'move',
-  );
-  return `${heroState(row)}${ready ? ' · есть общий ход' : ''}`;
-}

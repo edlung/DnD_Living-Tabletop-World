@@ -1,6 +1,8 @@
 import { isCondition, type ConditionId } from '../fight/conditions.ts';
-import type { Kept } from '../player/hero-state.ts';
-import { isCoin, NAME_MAX, NOTE_MAX, type Coin, type Found } from '../player/purse.ts';
+import type { Kept, Lasting } from '../player/hero-state.ts';
+import { readRises } from '../rises.ts';
+import { NAME_MAX as HERO_NAME_MAX } from '../hero-names.ts';
+import { isCoin, MAX_AC, NAME_MAX, NOTE_MAX, type Coin, type Found } from '../player/purse.ts';
 
 /**
  * A hero's kept state between a card and the table's book (offline Stage 1440, ADR 0088). A phone's
@@ -30,6 +32,11 @@ const text = (x: unknown, max: number): x is string =>
 const record = (x: unknown): Record<string, unknown> | null =>
   typeof x === 'object' && x !== null && !Array.isArray(x) ? (x as Record<string, unknown>) : null;
 
+/** The player's own notes: two or three pages of a phone. */
+export const NOTES_MAX = 2000;
+/** A few sentences about a hero the book does not know, and what stays from the stories before. */
+export const ABOUT_MAX = 600;
+export const LASTING_MAX = 12;
 const MAX_FOUND = 60;
 const MAX_USES = 40;
 
@@ -41,6 +48,8 @@ export function cleanCopy(value: unknown): HeroCopy | null {
     .slice(0, 10)
     .map((n) => (whole(n, 20) ? n : 0));
   const saves = record(v['saves']);
+  const rises = readRises(v['rises']);
+  const cast = record(v['cast']);
   const uses: Record<string, number> = {};
   for (const [id, n] of Object.entries(record(v['uses']) ?? {}).slice(0, MAX_USES))
     if (/^[a-z0-9-]{1,48}$/.test(id) && whole(n, 99)) uses[id] = n;
@@ -59,7 +68,21 @@ export function cleanCopy(value: unknown): HeroCopy | null {
       id: f['id'],
       name: f['name'],
       ...(text(f['note'], NOTE_MAX) ? { note: f['note'] } : {}),
+      ...(whole(f['ac'], MAX_AC) && f['ac'] > 0 ? { ac: f['ac'] } : {}),
     });
+  }
+  const lasting: Lasting[] = [];
+  for (const item of (Array.isArray(v['lasting']) ? (v['lasting'] as unknown[]) : []).slice(
+    0,
+    LASTING_MAX,
+  )) {
+    const l = record(item);
+    if (l && text(l['title'], 120) && text(l['text'], 700))
+      lasting.push({
+        title: l['title'],
+        text: l['text'],
+        ...(l['spent'] === true ? { spent: true } : {}),
+      });
   }
   const conditions = (Array.isArray(v['conditions']) ? (v['conditions'] as unknown[]) : [])
     .filter((id): id is ConditionId => typeof id === 'string' && isCondition(id))
@@ -80,6 +103,15 @@ export function cleanCopy(value: unknown): HeroCopy | null {
     ...(conditions.length ? { conditions } : {}),
     ...(whole(v['exhaustion'], 6) ? { exhaustion: v['exhaustion'] } : {}),
     ...(typeof v['concentrating'] === 'boolean' ? { concentrating: v['concentrating'] } : {}),
+    ...(text(v['focus'], 80) ? { focus: v['focus'] } : {}),
+    ...(cast && text(cast['id'], 48) && whole(cast['at'], Number.MAX_SAFE_INTEGER)
+      ? { cast: { id: cast['id'], at: cast['at'] } }
+      : {}),
+    ...(text(v['notes'], NOTES_MAX) ? { notes: v['notes'] } : {}),
+    ...(text(v['called'], HERO_NAME_MAX) ? { called: v['called'] } : {}),
+    ...(text(v['about'], ABOUT_MAX) ? { about: v['about'] } : {}),
+    ...(lasting.length ? { lasting } : {}),
+    ...(rises.length ? { rises } : {}),
   };
 }
 

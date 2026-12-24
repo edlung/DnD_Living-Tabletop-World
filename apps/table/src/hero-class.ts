@@ -50,7 +50,7 @@ export const hasMagic = (campaign: Pick<Campaign, 'heroes' | 'magic'>): boolean 
   campaign.magic ?? campaign.heroes.some((hero) => hero.spells.length > 0);
 
 /** The pictures a book already has for a weapon, a spell or a thing, by its id or its name. */
-function artOf(
+export function artOf(
   campaign: Pick<Campaign, 'heroes'>,
   pick: (hero: Hero) => readonly {
     readonly id?: string;

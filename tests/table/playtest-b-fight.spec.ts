@@ -1,149 +1,135 @@
 import { expect, test, type Page } from '@playwright/test';
 
+import {
+  acting,
+  codeOf,
+  drag,
+  endFight,
+  figure,
+  named,
+  nameOf,
+  slip,
+  startFight,
+  type,
+  typed,
+} from './fight-hand.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
+import { fight, openBook, phoneAt, press, seen, tab } from './the-book.ts';
 
 /**
- * The playtest of 2026-12-09, findings 12, 19 and 25: the fight's summary counts what came off hit
- * points, a typed damage can be given to the hero who dealt it, opponents stand first among the
- * targets, a move past the speed is said, and a hero's page shows the hit points the phone has.
+ * The playtest of 2026-12-09, findings 12, 19 and 25: the fight's table of blows counts what came
+ * off hit points, a typed damage can be given to the hero who dealt it, opponents stand first among
+ * the targets, a move past the speed is said, and a hero's page shows the hit points the phone has.
  */
-async function startFight(page: Page): Promise<void> {
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await page.getByRole('button', { name: 'Начать бой' }).first().click();
-  await expect(page.locator('.spread.is-sheet .fsheet')).toBeVisible();
-  await page
-    .locator('.pip [data-act="pip-close"]')
-    .click({ timeout: 2000 })
-    .catch(() => null);
-}
-
-async function type(page: Page, number: string): Promise<void> {
-  for (const key of number) await page.locator(`.keypad [data-key="${key}"]`).click();
-  await page.locator('.keypad [data-key="ok"]').click();
+/** The acting figure led to the far side of the map: farther than any walking speed. */
+async function farAway(page: Page): Promise<void> {
+  const id = (await acting(page).getAttribute('data-id')) ?? '';
+  const token = page.locator(`.board [data-token="${id}"]`);
+  const [board, from] = [await page.locator('.board').boundingBox(), await token.boundingBox()];
+  if (!board || !from) throw new Error('no board');
+  const y = from.y + from.height / 2;
+  const left = from.x + from.width / 2 < board.x + board.width / 2;
+  await drag(page, token, { x: left ? board.x + board.width - 12 : board.x + 12, y });
 }
 
 test('a typed damage goes to opponents first and to the hero who dealt it', async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/#dm-lighthouse');
   await startFight(page);
-  const heroes = page.locator('.faces li.side-party .face');
-  const first = ((await heroes.nth(0).getAttribute('aria-label')) ?? '').split(',')[0] ?? '';
-  const second = ((await heroes.nth(1).getAttribute('aria-label')) ?? '').split(',')[0] ?? '';
-  await heroes.nth(0).click();
-  await page.getByRole('button', { name: 'Урон: ввести число' }).click();
+  const first = await nameOf(figure(page, 'party', 0));
+  const second = await nameOf(figure(page, 'party', 1));
+  await figure(page, 'party', 0).click();
+  await slip(page).locator('[data-act="fight-hero-damage"]').click();
   await type(page, '6');
-  const slip = page.locator('.slip');
-  await expect(slip.locator('h3')).toHaveText('Урон 6: по кому?');
+  await expect(slip(page).locator('h3')).toHaveText('Урон 6: по кому?');
   // Opponents first; the hero's own side stands under «Свои».
-  const lists = slip.locator('.target-list');
+  const lists = slip(page).locator('.target-list');
   await expect(lists.first().locator('.target-btn.side-party')).toHaveCount(0);
   await expect(lists.first().locator('.target-btn.side-hostile').first()).toBeVisible();
-  await expect(slip.locator('.target-own')).toHaveText('Свои');
-  await expect(slip.locator('.target-list.is-own .target-btn.side-hostile')).toHaveCount(0);
+  await expect(slip(page).locator('.target-own')).toHaveText('Свои');
+  await expect(slip(page).locator('.target-list.is-own .target-btn.side-hostile')).toHaveCount(0);
   // The number was another hero's: one press, and the slip is that hero's.
-  const chips = slip.locator('.by-row .by-chip');
+  const chips = slip(page).locator('.by-row .by-chip');
   await expect(chips.first()).toHaveAttribute('aria-pressed', 'true');
   await chips.nth(1).click();
-  await expect(slip.locator('.slip-head .eyebrow')).toHaveText(second);
-  await expect(slip.locator('.by-row .by-chip').nth(1)).toHaveAttribute('aria-pressed', 'true');
-  await slip.locator('.target-btn.side-hostile').first().click();
+  await expect(slip(page).locator('.slip-head .eyebrow')).toHaveText(second);
+  await expect(chips.nth(1)).toHaveAttribute('aria-pressed', 'true');
+  await slip(page).locator('.target-btn.side-hostile').first().click();
 
-  await page.locator('[data-act="fight-end-ask"]').click();
-  await page.locator('[data-act="fight-end"]').click();
-  const rows = page.locator('.fsheet.is-summary .summary-table tbody tr');
+  const rows = await endFight(page);
   await expect(rows.filter({ hasText: second }).locator('td').nth(1)).toHaveText('6');
   await expect(rows.filter({ hasText: first }).locator('td').nth(1)).toHaveText('0');
 });
 
 test('the acting figure dropped past its speed is said on the slip', async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/#dm-lighthouse');
   await startFight(page);
-  const id = (await page.locator('.faces li.is-turn .face').getAttribute('data-id')) ?? '';
-  const token = page.locator(`.fsheet .board [data-token="${id}"]`);
-  const board = await page.locator('.fsheet .board').boundingBox();
-  const from = await token.boundingBox();
-  if (!board || !from) throw new Error('no board');
-  const start = { x: from.x + from.width / 2, y: from.y + from.height / 2 };
-  // To the far side of the map: farther than any walking speed.
-  const farX = start.x < board.x + board.width / 2 ? board.x + board.width - 12 : board.x + 12;
-  await page.mouse.move(start.x, start.y);
-  await page.mouse.down();
-  await page.mouse.move((start.x + farX) / 2, start.y, { steps: 4 });
-  await page.mouse.move(farX, start.y, { steps: 4 });
-  await page.mouse.up();
-  const notice = page.locator('.slip .slip-notice');
+  await farAway(page);
+  const notice = slip(page).locator('.slip-notice');
   await expect(notice).toContainText('при скорости');
-  await expect(notice).toContainText('«Отменить» вернёт фигуру');
-  await page.locator('[data-act="fight-undo"]').click();
+  await expect(notice).toContainText('«Шаг назад» вернёт фигуру');
+  await press(page, '[data-act="fight-undo"]');
   await expect(notice).toContainText('Отменено');
 });
 
 test('a far move while a target is being chosen leaves the list in hand', async ({ page }) => {
-  await page.goto('/#dm-lighthouse');
   await startFight(page);
-  const turn = page.locator('.faces li.is-turn .face');
-  const id = (await turn.getAttribute('data-id')) ?? '';
-  await turn.click();
-  await page.locator('.slip [data-act="fight-attack"]').first().click();
-  await expect(page.locator('.target-list .target-btn').first()).toBeVisible();
-  const token = page.locator(`.fsheet .board [data-token="${id}"]`);
-  const board = await page.locator('.fsheet .board').boundingBox();
-  const from = await token.boundingBox();
-  if (!board || !from) throw new Error('no board');
-  const start = { x: from.x + from.width / 2, y: from.y + from.height / 2 };
-  const farX = start.x < board.x + board.width / 2 ? board.x + board.width - 12 : board.x + 12;
-  await page.mouse.move(start.x, start.y);
-  await page.mouse.down();
-  await page.mouse.move((start.x + farX) / 2, start.y, { steps: 4 });
-  await page.mouse.move(farX, start.y, { steps: 4 });
-  await page.mouse.up();
+  await acting(page).click();
+  await slip(page).locator('[data-act="fight-attack"]').first().click();
+  await expect(slip(page).locator('.target-list .target-btn').first()).toBeVisible();
+  await farAway(page);
   // The word is said, and the targets are still there to press.
-  await expect(page.locator('.slip .slip-notice')).toContainText('при скорости');
-  await expect(page.locator('.target-list .target-btn').first()).toBeVisible();
+  await expect(slip(page).locator('.slip-notice')).toContainText('при скорости');
+  await expect(slip(page).locator('.target-list .target-btn').first()).toBeVisible();
 });
 
-test('the summary counts what the phone took, and the hero’s page shows its hit points', async ({
+/** The master names two numbers for a hero with a phone; the player takes the first of them. */
+async function twoNumbers(book: Page, phone: Page, name: string): Promise<number> {
+  await waitForLinkedPhone(phone);
+  const max = Number(await phone.locator('.hp-now').textContent());
+  await fight(book);
+  await named(book, name).click();
+  await expect(slip(book).locator('.slip-hp.is-phone')).toContainText('с телефона', {
+    timeout: 10_000,
+  });
+  await typed(book, 'damage', '7');
+  await typed(book, 'damage', '5');
+  await phone.locator('.hurt-notice').getByRole('button', { name: 'Принять −7' }).click();
+  await expect(slip(book).locator('.slip-hp.is-phone b')).toContainText(String(max - 7), {
+    timeout: 10_000,
+  });
+  return max;
+}
+
+test('the table of blows counts what the phone took, and the hero’s page shows its hit points', async ({
   page,
   browser,
 }) => {
-  await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
-  await waitForLinkedPhone(phone);
-  const max = Number(await phone.locator('.hp-now').textContent());
+  await openBook(page);
+  const phone = await phoneAt(browser, await codeOf(page, 'Финн'));
+  const name = 'Финн';
+  const max = await twoNumbers(page, phone, name);
+  const row = (await endFight(page)).filter({ hasText: name });
+  await expect(row.locator('td').nth(2)).toHaveText(/^\s*7\b/);
+  // What the hero walks away with, and nothing about a fall.
+  await expect(row.locator('td').nth(3)).toHaveText(`${String(max - 7)} / ${String(max)}`);
+  await expect(row.locator('td').nth(4)).toHaveText('');
 
-  await startFight(page);
-  await page.locator(`.faces .face[aria-label^="${name}"]`).click();
-  await expect(page.locator('.slip-hp.is-phone')).toContainText('с телефона', { timeout: 10_000 });
-  for (const amount of ['7', '5']) {
-    await page.locator('[data-act="fight-keypad"][data-purpose="damage"]').click();
-    await type(page, amount);
-  }
-  // The player takes the first number and lets the second lie.
-  const notice = phone.locator('.hurt-notice');
-  await notice.getByRole('button', { name: 'Принять −7' }).click();
-  await expect(page.locator('.slip-hp.is-phone b').first()).toContainText(String(max - 7), {
-    timeout: 10_000,
-  });
-  await page.locator('[data-act="fight-end-ask"]').click();
-  await page.locator('[data-act="fight-end"]').click();
-  const row = page.locator('.fsheet.is-summary .summary-table tbody tr').filter({ hasText: name });
-  await expect(row.locator('td').nth(2)).toContainText('7');
-  await expect(row.locator('.summary-said')).toHaveText('объявлено 12');
-  await expect(page.locator('.fsheet.is-summary .summary-lead')).toContainText('Никто не пал');
+  // The heroes' page: the hit points of the copy the phone sent, not the sheet's maximum alone.
+  await press(page, '[data-act="fight-close"]');
+  await tab(page, 'heroes');
+  await expect(
+    seen(page, '.leaf.l [data-act="g-hero"]').filter({ hasText: name }).locator('strong b'),
+  ).toHaveText(`${String(max - 7)} / ${String(max)}`, { timeout: 15_000 });
+  await phone.context().close();
+});
 
-  // The hero's page: the hit points of the copy the phone sent, not the sheet's maximum alone.
-  await page.getByRole('button', { name: 'Закрыть итог' }).click();
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  await expect(page.locator('.hero-page .hero-hp b').first()).toHaveText(
-    `${String(max - 7)} / ${String(max)}`,
-    { timeout: 15_000 },
-  );
-  await phoneContext.close();
+test('the table of blows says what was named to a phone, and that nobody fell', async ({
+  page,
+  browser,
+}) => {
+  await openBook(page);
+  const phone = await phoneAt(browser, await codeOf(page, 'Финн'));
+  await twoNumbers(page, phone, 'Финн');
+  const row = (await endFight(page)).filter({ hasText: 'Финн' });
+  await expect(row.locator('td').nth(2)).toContainText('объявлено 12');
+  await expect(page.locator('.leaf.l .card')).toContainText('Никто не пал');
+  await phone.context().close();
 });

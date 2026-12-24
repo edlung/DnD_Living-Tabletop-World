@@ -7,6 +7,7 @@ import { mod } from '../words.ts';
 import type { Condition, ConditionId } from '../fight/conditions.ts';
 import { featuresAt, type Recharge } from './features.ts';
 import type { Coin, Found } from './purse.ts';
+import type { Rise } from '../rises.ts';
 
 /**
  * What a hero's card keeps on the player's phone (offline Stages 1250, 1340 and 1350), and the SRD
@@ -36,11 +37,32 @@ export interface Kept {
   readonly conditions?: readonly ConditionId[];
   readonly exhaustion?: number;
   readonly concentrating?: boolean;
+  /** The spell the hero holds, when the card cast it. */
+  readonly focus?: string;
+  /** The last spell cast with «Сотворить», for the master to see. */
+  readonly cast?: { readonly id: string; readonly at: number };
+  /** What the player writes for themself; the book keeps it with the hero and shows it to nobody. */
+  readonly notes?: string;
+  /** The name the player gave the hero, until the master's book has taken it. */
+  readonly called?: string;
+  /** Who the hero is, in the player's own words: a hero the book does not know (ADR 0122). */
+  readonly about?: string;
+  /** What stays with the hero from the stories before this one. */
+  readonly lasting?: readonly Lasting[];
+  /** How the hero grew at the levels that ask (ADR 0123). */
+  readonly rises?: readonly Rise[];
   /** What the DM's fight puts on the hero (offline Stage 1400): kept apart from the player's marks. */
   readonly fromDm?: {
     readonly conditions: readonly Condition[];
     readonly concentrating: boolean;
   };
+}
+
+/** A technique or a gift a hero brought from another story; `spent` once it was used in this one. */
+export interface Lasting {
+  readonly title: string;
+  readonly text: string;
+  readonly spent?: boolean;
 }
 
 const whole = (n: number): number => Math.max(0, Math.round(Number.isFinite(n) ? n : 0));
@@ -138,13 +160,20 @@ export const endShortRest = (sheet: Sheet, kept: Kept): Kept => {
   return sheet.classes[0]?.classId === 'warlock' ? { ...next, slots: [] } : next;
 };
 
+/** Eight hours of sleep: no spell is held through them. */
+function withoutFocus(kept: Kept): Kept {
+  const next = { ...kept, concentrating: false };
+  delete next.focus;
+  return next;
+}
+
 /**
  * A Long Rest (SRD 5.2.1): all hit points and Hit Point Dice back, every spell slot and feature use,
  * death saves cleared, temporary hit points gone, one level of Exhaustion fewer. Heroic
  * Inspiration, coins, found things and the other conditions stay as they were.
  */
 export const longRest = (kept: Kept, max: number): Kept => ({
-  ...kept,
+  ...withoutFocus(kept),
   hp: max,
   slots: [],
   max,

@@ -24,8 +24,8 @@ function resultButton(hit: FindHit): string {
       ? h`data-act="person" data-key="${entry.key}"`
       : entry.kind === 'clue' && entry.key
         ? h`data-act="clue" data-key="${entry.key}"`
-        : h`data-act="go" data-to="${entry.leaf}"`;
-  return h`<li><button type="button" class="find-hit" ${act} data-leaf="${entry.leaf}">
+        : h`data-act="go" data-to="${entry.leaf}" data-kind="${entry.kind}" ${entry.key === undefined ? '' : h`data-key="${entry.key}"`}`;
+  return h`<li><button type="button" class="find-hit" ${act} data-leaf="${entry.leaf}" data-words="${hit.match ? `${hit.before.slice(-18)}${hit.match}${hit.after.slice(0, 18)}` : ''}" data-match="${hit.match}">
     <span class="find-kind">${KIND_WORD[entry.kind]}</span>
     <b>${entry.title}</b><small>${entry.where}</small>
     ${hit.match ? h`<span class="find-snippet">${hit.before}<mark>${hit.match}</mark>${hit.after}</span>` : ''}

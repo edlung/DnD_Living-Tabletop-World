@@ -1,3 +1,4 @@
+import type { Ability } from '../data.ts';
 import type { Mode as RollMode, Outcome } from '../fight/rules.ts';
 
 /**
@@ -25,6 +26,8 @@ export interface Attempt {
   readonly damage: number | null;
   readonly applied: boolean;
   readonly extra?: number;
+  /** The Sneak Attack was thrown by the book for this blow. */
+  readonly sneaked?: boolean;
 }
 
 export type Keypad = 'damage' | 'heal' | 'temp' | 'attack' | 'hit' | 'init';
@@ -64,7 +67,13 @@ export type Mode =
       /** The attack whose damage is typed (`hit` from an outcome). */
       readonly attempt?: Attempt;
     }
-  | { readonly kind: 'conditions'; readonly target: string; readonly rounds: number | null }
+  | {
+      readonly kind: 'conditions';
+      readonly target: string;
+      readonly rounds: number | null;
+      /** The DM named the number of rounds. */
+      readonly named?: boolean;
+    }
   /** Damage to several figures at once (offline Stage 1580): who is caught, whole or by half. */
   | {
       readonly kind: 'area';
@@ -72,6 +81,15 @@ export type Mode =
       readonly step: 'who' | 'how';
       readonly value: string;
       readonly hit: Readonly<Record<string, 'full' | 'half'>>;
+      /** What a save asks for, when a spell asks it: «Ловкость, Сл 13». */
+      readonly ask?: {
+        readonly ability: Ability;
+        readonly dc: number;
+        readonly title: string;
+        /** Whoever saves takes nothing (a cantrip), not half. */ readonly negates?: boolean;
+      };
+      /** The saves the phones answered with, by figure. */
+      readonly heard?: Readonly<Record<string, number>>;
     }
   | { readonly kind: 'join' }
   | { readonly kind: 'log' }
@@ -87,6 +105,10 @@ export interface Ui {
   readonly lastTarget: Map<string, string>;
   /** A line the slip shows once: a concentration check to make, a damage told to a player. */
   notice: string | null;
+  /** Whoever holds a spell and was hurt: the save that keeps it waits (`fight-vigil.ts`). */
+  hold: { readonly id: string; readonly dc: number } | null;
+  /** What waits for its target while somebody is let into the fight. */
+  waits: Mode | null;
 }
 
 export const ui: Ui = {
@@ -95,6 +117,8 @@ export const ui: Ui = {
   mode: { kind: 'idle' },
   lastTarget: new Map(),
   notice: null,
+  hold: null,
+  waits: null,
 };
 
 /** A fresh sheet for another fight. */
@@ -105,4 +129,6 @@ export function focus(encounter: string): void {
   ui.mode = { kind: 'idle' };
   ui.lastTarget.clear();
   ui.notice = null;
+  ui.hold = null;
+  ui.waits = null;
 }

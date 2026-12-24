@@ -27,6 +27,18 @@ describe('the built styles under their floor', () => {
     expect(found[3]).toContain(':has()');
   });
 
+  it('name a shift, a turn or a scale written as a property of its own', () => {
+    const found = what(
+      checkStyles(
+        'a.css',
+        '.x{translate:-50% 0;rotate:3deg}.y{transform:translate(-50%) scale(2)}',
+      ),
+    );
+    expect(found).toHaveLength(2);
+    expect(found[0]).toContain('translate:');
+    expect(found[1]).toContain('rotate:');
+  });
+
   it('do not take a font’s bytes for a unit', () => {
     expect(
       checkStyles('a.css', '@font-face{src:url(data:font/woff2;base64,AA1cqhBB2dvhCC)}'),

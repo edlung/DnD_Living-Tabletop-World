@@ -1,110 +1,125 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
+
+import { leafTo, sceneName, tableOf, toPage } from './evening-steps.ts';
+import { openBook, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
- * Offline Stage 1520: the book shows what its pack already says — the evening's length and level
- * by the book with one press to raise the table, the puzzle with hints, what the table gains and
- * when a rest fits, the turns beside the main road (a refusal, a fight lost, an early discovery,
- * the decision the book leads to), and every way a scene's check can be made. Stage 1510: the
- * fight stands on the scene that names it.
+ * The book shows what its pack says (offline Stages 1510, 1520): the evening's level with one press
+ * to raise the table, the riddle with its hints, what the table takes away and when a rest fits, the
+ * turns beside the main road (a refusal, a fight lost, an early discovery, the decision the story
+ * leads to), every way a check can be made, and the fight on the scene that names it.
  */
-const openEvening = async (page: Page, name: string) => {
-  await page.locator('.bookmarks [data-act="contents"]').click();
-  await page.locator('.dm .page.left button', { hasText: name }).click();
-  await expect(page.locator('.dm .chapter-title')).toBeVisible();
-};
+// Several screens drawn by one machine: with less motion the table draws only what changes.
+test.use({ contextOptions: { reducedMotion: 'reduce' } });
 
-test('an evening says its length, level, puzzle, gains and rest; one press raises the table', async ({
+test('an evening says its level, riddle, gains and rest; one press raises the table', async ({
   page,
 }) => {
-  await page.goto('/#dm-lighthouse');
-  const dm = page.locator('.dm');
-  await openEvening(page, 'Вечер седьмой');
-  await expect(dm.locator('.evening-facts')).toContainText('Вечер по книге: 150–190 минут');
-  await expect(dm.locator('.evening-facts')).toContainText('Уровень героев по книге: 4');
-  await expect(dm.locator('.level-hint')).toContainText('стол сейчас на 3-м');
+  const errors = await openBook(page);
+  await toPage(page, 7, 'opening');
+  const card = page.locator('.leaf.r .card');
+  await expect(card).toContainText('Герои 4 уровня');
+  await expect(card).toContainText('Этот вечер написан для 4 уровня, а герои на 3.');
 
-  const puzzle = dm.locator('.puzzle-card');
-  await expect(puzzle).toContainText('Загадка вечера');
-  await expect(puzzle.locator('details')).not.toHaveAttribute('open', '');
-  await puzzle.locator('summary').click();
-  await expect(puzzle.locator('.hints li')).toHaveCount(3);
-  await expect(puzzle).toContainText('Разгадка.');
+  const riddle = page.locator('.riddle');
+  await expect(riddle).toContainText('Загадка вечера');
+  await expect(riddle.locator('details')).not.toHaveAttribute('open', '');
+  await riddle.locator('summary').click();
+  await expect(riddle.locator('.hints li')).toHaveCount(3);
+  await expect(riddle).toContainText('Разгадка.');
 
   // The press raises the table's level; the book opens again and asks no more.
-  await dm.getByRole('button', { name: 'Поднять уровень стола до 4' }).click();
-  await expect(page.locator('.dm .level-hint')).toHaveCount(0);
-  await page.locator('.bookmarks [data-act="part"]', { hasText: 'Начало' }).click();
-  await expect(page.locator('.dm .level-step b')).toHaveText('4');
+  await press(page, '[data-act="level"][data-to="4"]');
+  await expect(page.locator('[data-act="level"][data-to="4"]')).toHaveCount(0);
+  await expect(page.locator('.leaf.r')).not.toContainText('а герои на 3');
+  await tab(page, 'heroes');
+  await expect(page.locator('.level-row strong')).toHaveText('4');
 
-  // The evening's ending: what the table gains, and the rest.
-  await openEvening(page, 'Вечер шестой');
-  await page.locator('.dm .scene-list button').last().click();
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(page.locator('.dm .evening-reward li')).toHaveCount(3);
-  await expect(page.locator('.dm .evening-rest')).toContainText('уровень 4');
+  // The evening's ending: what the table takes away, and the rest.
+  await toPage(page, 6, 'ending');
+  await expect(page.locator('.evening-reward li')).toHaveCount(3);
+  await expect(page.locator('.ending')).toContainText('Когда отдохнуть.');
+  await expect(page.locator('.ending')).toContainText('уровень 4');
+  expect(errors).toEqual([]);
+});
+
+test('an evening says how long it is by the book', async ({ page }) => {
+  await openBook(page);
+  await toPage(page, 7, 'opening');
+  await expect(page.locator('.leaf.r .card')).toContainText('150–190 минут');
+  await toPage(page, 11, 'opening');
+  await expect(page.locator('.leaf.r .card')).toContainText(
+    '180–240 минут с обязательными паузами',
+  );
 });
 
 test('a fight stands on its scene with what follows a defeat; a check shows every way', async ({
   page,
-  context,
 }) => {
-  const tv = await context.newPage();
-  await tv.setViewportSize({ width: 1280, height: 720 });
-  await tv.goto('/#tv-lighthouse');
-  await expect(tv.locator('.tv .tv-stage > *')).toBeVisible();
-
-  await page.goto('/#dm-lighthouse');
-  const dm = page.locator('.dm');
-  await openEvening(page, 'Вечер первый');
+  const errors = await openBook(page);
+  const tv = await tableOf(page);
+  await toPage(page, 1, 'opening');
   // The refusal stands on the first evening's opening, closed until asked for.
-  const refusal = dm.locator('[data-fork="refusal"]');
+  const refusal = page.locator('[data-fork="refusal"]');
   await expect(refusal).toContainText('Если герои откажутся от дела');
+  await expect(refusal).not.toHaveAttribute('open', '');
   await refusal.locator('summary').click();
   await expect(refusal).toContainText('Следующий шаг стола.');
   await expect(refusal).toContainText('(Фонарная Гавань)');
 
-  // The feast has no fight; the gate has it, with the book's words for a defeat.
-  await dm.locator('.scene-list button').first().click();
-  await expect(dm.locator('.scene-title')).toHaveText('Ваш стол на празднике');
-  await expect(dm.locator('.fight-card')).toHaveCount(0);
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(dm.locator('.scene-title')).toHaveText('Три одинаковых звона');
+  // The feast has no fight, nor has the scene after it.
+  await toPage(page, 1, 1);
+  await expect(sceneName(page)).toHaveText('Ваш стол на празднике');
+  await expect(page.locator('.fights')).toHaveCount(0);
+  await toPage(page, 1, 2);
+  await expect(page.locator('.fights')).toHaveCount(0);
 
-  // Two ways to make the check, each with its difficulty; a press calls that roll on the TV.
-  const ways = dm.locator('.check-card .check-way');
+  // Two ways to make the check, each with its difficulty; the chosen one is called on the TV.
+  await leafTo(page, '.st.k-roll');
+  await page.locator('.st.k-roll .open').click();
+  const ways = page.locator('.leaf.r [data-act="g-way"]');
   await expect(ways).toHaveCount(2);
   await expect(ways.nth(0)).toContainText('Мудрость (Внимательность)');
-  await expect(ways.nth(1)).toContainText('Интеллект (Анализ)');
-  await expect(ways.nth(1).locator('.dc')).toHaveText(/Сл\s10/);
+  await expect(ways.nth(1)).toHaveText(/^Интеллект \(Анализ\), Сл\s10$/);
   await ways.nth(1).click();
-  await expect(tv.locator('.tv-call')).toContainText('Интеллект (Анализ)');
+  await expect(page.locator('.leaf.r .tool')).toContainText('Сложность 10');
+  await page.locator('.leaf.r [data-act="g-who"]').first().click();
+  await press(page, '[data-act="g-ask"]');
+  await expect(tv.locator('.tv-words .slip')).toContainText('Анализ');
+  await expect(tv.locator('body')).not.toContainText(/Сл\s?\d|сложност/i);
 
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(dm.locator('.scene-title')).toHaveText('Пристань и маленький выбор');
-  const fight = dm.locator('.fight-card');
-  await expect(fight).toContainText('Бой: Смотрители причала');
-  const defeat = fight.locator('[data-fork="defeat"]');
+  // The gate has the fight under each of its steps, with the book's words for a defeat.
+  await toPage(page, 1, 3);
+  await expect(sceneName(page)).toHaveText('Пристань и маленький выбор');
+  await expect(page.locator('.fights')).toContainText('Бой: Смотрители причала');
+  await tool(page, 'fight');
+  await expect(page.locator('.leaf.r h2').first()).toHaveText('Смотрители причала');
+  const defeat = page.locator('[data-fork="defeat"]');
+  await expect(defeat).not.toHaveAttribute('open', '');
   await defeat.locator('summary').click();
   await expect(defeat).toContainText('Смотрители выталкивают нас на безопасную площадь');
   await expect(defeat).toContainText('Следующий шаг стола.');
 
   // The early discovery stands on the ending of the evening its clues are found by (the fourth);
   // the last evening's ending carries the book's decision.
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(dm.locator('[data-fork="discovery"]')).toHaveCount(0);
-  await openEvening(page, 'Вечер четвёртый');
-  await page.locator('.dm .scene-list button').last().click();
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(dm.locator('[data-fork="discovery"]')).toContainText('Если стол сам сложит улики');
-  await openEvening(page, 'Вечер двенадцатый');
-  await page.locator('.dm .scene-list button').last().click();
-  await page.locator('.dm [data-act="next"]').click();
-  await expect(dm.locator('[data-fork="decision"]')).toContainText(
+  await toPage(page, 1, 'ending');
+  await expect(page.locator('.close-evening')).toBeVisible();
+  await expect(page.locator('[data-fork="discovery"]')).toHaveCount(0);
+  await toPage(page, 4, 'ending');
+  await expect(page.locator('[data-fork="discovery"]')).toContainText('Если стол сам сложит улики');
+  await toPage(page, 12, 'ending');
+  await expect(page.locator('[data-fork="decision"]')).toContainText(
     'Решение, к которому ведёт книга',
   );
 
-  // The search finds a turn by its words and opens its page.
-  await page.locator('.bookmarks [data-act="search"]').click();
-  await page.locator('.find-slip input').fill('выталкивают нас на безопасную площадь');
-  await expect(page.locator('.find-results li').first()).toContainText('если герои проиграют бой');
+  // The search finds a turn by its words.
+  await page.keyboard.press('/');
+  await page.getByRole('searchbox').fill('выталкивают нас на безопасную площадь');
+  const hit = page.locator('.find-results li').first();
+  await expect(hit).toContainText('если герои проиграют бой');
+  await hit.locator('.find-hit').click();
+  await still(page);
+  await expect(page.locator('.leaf.l .run')).toContainText('Вечер первый');
+  await expect(seen(page, '.story')).toHaveCount(1);
+  expect(errors).toEqual([]);
 });

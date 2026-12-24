@@ -1,0 +1,123 @@
+{
+  "absent-voters": {
+    "l": "mini-avren-nell mini-rem-dorn"
+  },
+  "acorn-express": {
+    "l": "mini-tosh token-gardener-a token-gardener-c token-porter-a"
+  },
+  "bellwether-hollow": {
+    "f": "foe-mill-hushers-foe-1 foe-mill-hushers-foe-2 foe-mill-hushers-foe-3 foe-mill-hushers-foe-4 foe-mill-hushers-foe-5 mini-echo-keeper"
+  },
+  "black-sun-forge": {
+    "l": "mini-darel-vey mini-sera-nem",
+    "f": "mini-teyr-ust"
+  },
+  "cedar-tournament": {
+    "f": "mini-pao"
+  },
+  "clockwork-carnival": {
+    "l": "token-token-usher"
+  },
+  "copper-canyon": {
+    "l": "mini-denis-skat mini-tamara-ven mini-vera-solm"
+  },
+  "counterfeit-spring": {
+    "l": "mini-grigory-shumov"
+  },
+  "dream-orchestra": {
+    "f": "foe-quarry-echoes-foe-1 foe-quarry-echoes-foe-2 foe-quarry-echoes-foe-3 foe-quarry-echoes-foe-4 foe-quarry-echoes-foe-5 foe-reprise-arcs-foe-1 foe-reprise-arcs-foe-2 foe-reprise-arcs-foe-3 foe-reprise-arcs-foe-4 foe-reprise-arcs-foe-5 foe-tide-splashes-foe-1 foe-tide-splashes-foe-2 foe-tide-splashes-foe-3 foe-tide-splashes-foe-4 foe-tide-splashes-foe-5"
+  },
+  "ember-crown": {
+    "l": "mini-sunya-fert mini-tarna-brik mini-vonda-kress token-coal-tower-breach-foe-4"
+  },
+  "false-verdict": {
+    "l": "mini-oskar-lin mini-roman-vek"
+  },
+  "familiar-school": {
+    "l": "mini-ruba"
+  },
+  "glass-republic": {
+    "l": "token-white-thread-cordon-foe-8"
+  },
+  "hollow-choir": {
+    "l": "token-garden-glass-foe-4",
+    "f": "token-token-ghoul"
+  },
+  "lantern-court": {
+    "l": "mini-mora mini-solvi",
+    "f": "mini-ari"
+  },
+  "lantern-mere": {
+    "f": "foe-ink-shapes-foe-1 foe-ink-shapes-foe-2 foe-ink-shapes-foe-3 foe-ink-shapes-foe-4 foe-ink-shapes-foe-5 mini-yarin-tale"
+  },
+  "last-ferryman": {
+    "l": "mini-mara-sel"
+  },
+  "lighthouse": {
+    "l": "mini-spool",
+    "f": "token-repeat-guardian"
+  },
+  "marrow-crown": {
+    "l": "token-camp-spinners-foe-2 token-fissure-spinners-foe-4 token-token-follower token-token-nest token-token-spinner",
+    "f": "mini-erna-vey mini-yar-osok token-forest-hollowed-foe-2 token-teeth-hollowed-foe-2 token-teeth-hollowed-foe-3 token-token-hollowed"
+  },
+  "moon-pearl": {
+    "l": "token-auction-hall-foe-2 token-quay-chase-foe-1 token-quay-chase-foe-2"
+  },
+  "mountain-wedding": {
+    "f": "mini-loman token-bridge-chips-foe-2 token-throat-dust-foe-5 token-token-dust token-token-loman-top"
+  },
+  "paper-sea": {
+    "f": "foe-comic-folds-foe-1 foe-comic-folds-foe-2 foe-comic-folds-foe-3 foe-comic-folds-foe-4 foe-comic-folds-foe-5 foe-final-folds-foe-1 foe-final-folds-foe-2 foe-final-folds-foe-3 foe-final-folds-foe-4 foe-final-folds-foe-5"
+  },
+  "quiet-exchange": {
+    "l": "mini-lidia-radova",
+    "f": "mini-semen-vorot"
+  },
+  "rain-check": {
+    "l": "token-depot-shot-foe-2 token-depot-shot-foe-4 token-depot-shot-foe-5 token-dock-catchers-foe-3 token-market-scouts-foe-3",
+    "f": "token-depot-shot-foe-3 token-dock-catchers-foe-4 token-dock-catchers-foe-6 token-market-scouts-foe-4 token-token-loader token-token-watchman"
+  },
+  "ravenford": {
+    "l": "foe-hryk foe-night-loading-boatman-1 foe-night-loading-boatman-2 foe-night-loading-watcher-1 foe-night-loading-watcher-2 foe-road-ambush-goblin-1 foe-road-ambush-goblin-2 foe-white-kiln-stoker-1 foe-white-kiln-watcher-1 foe-white-kiln-watcher-2 mini-captain-thorne mini-elowen-starwhisper mini-mira-vale mini-orin-stonebeard mini-tobin-knox"
+  },
+  "root-city": {
+    "f": "foe-support-trial-foe-1 foe-support-trial-foe-2 foe-support-trial-foe-3 foe-support-trial-foe-4 foe-support-trial-foe-5"
+  },
+  "salt-meridian": {
+    "l": "token-chain-rock-battle-foe-6 token-knot-pier-foe-3 token-knot-pier-foe-4 token-laska-boarding-foe-5 token-laska-boarding-foe-7 token-reef-lanterns-foe-3 token-reef-lanterns-foe-4",
+    "f": "token-chain-rock-battle-foe-2 token-knot-pier-foe-5 token-laska-boarding-foe-2 token-laska-boarding-foe-3 token-reef-lanterns-foe-2"
+  },
+  "salt-widows": {
+    "l": "token-brine-break-foe-2 token-brine-break-foe-3 token-brine-break-foe-4 token-brine-break-foe-5 token-radan-in-brine-foe-3 token-token-predator",
+    "f": "token-net-deck-foe-2 token-token-raider"
+  },
+  "sky-archipelago": {
+    "f": "token-eagle-aerie-foe-4 token-white-gyrfalcon-boarding-foe-4"
+  },
+  "small-banner": {
+    "f": "foe-ribbon-holders-foe-1 foe-ribbon-holders-foe-2 foe-ribbon-holders-foe-3 foe-ribbon-holders-foe-4 foe-ribbon-holders-foe-5 foe-ribbon-holders-foe-6"
+  },
+  "storm-kitchen": {
+    "f": "foe-gust-knots-foe-1 foe-gust-knots-foe-2 foe-gust-knots-foe-3 foe-gust-knots-foe-4 foe-gust-knots-foe-5 foe-gust-knots-foe-6 mini-tim-seam"
+  },
+  "strike-fund": {
+    "f": "mini-tamara-vyazova mini-zlata-tikhova"
+  },
+  "thorn-abbey": {
+    "l": "m-cloak-1 m-cloak-2 m-cloak-3 m-elsen m-gardener m-illa m-nerin m-rada m-siv m-torv m-water-1 m-water-2",
+    "f": "foe-root-waterbearers-foe-1 foe-root-waterbearers-foe-2 foe-root-waterbearers-foe-3 foe-root-waterbearers-foe-4 foe-root-waterbearers-foe-5 m-deya m-water-3 mini-mira-siv"
+  },
+  "velvet-ledger": {
+    "f": "token-bank-doors-foe-4 token-token-spy"
+  },
+  "white-ash": {
+    "f": "mini-oleg-berest"
+  },
+  "winter-caravan": {
+    "l": "token-fire-on-the-tarn-foe-2 token-pack-on-the-ford-foe-3"
+  },
+  "winter-orchard": {
+    "f": "foe-lamp-wickers-foe-1 foe-lamp-wickers-foe-2 foe-lamp-wickers-foe-3 foe-lamp-wickers-foe-4 foe-lamp-wickers-foe-5 foe-white-ushers-foe-1 foe-white-ushers-foe-2 foe-white-ushers-foe-3 foe-white-ushers-foe-4 foe-white-ushers-foe-5 mini-lev-measure"
+  }
+}

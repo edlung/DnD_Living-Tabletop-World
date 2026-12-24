@@ -27,6 +27,20 @@ their order and LF endings. Review that file in `scripts/offline-table/` togethe
 `release` and SHA-256 of the extracted file in `vps-files.ts`. Never derive the expected hashes
 from HTTP responses or the mutable current directory. Shelf-only releases keep this reference.
 
+## Request — the Master's Book, a completely new web client, 2026-12-22
+
+- Owner: «Задача - сделать тот самый совершенный дизайн для проекта. … Работаем над абсолютно новой
+  веб-версией.» Of eight prototypes he took the eighth, «Книга мастера» (2026-12-23: «Да, берём»);
+  later «Делаем основной» made it the only client (ADR 0120). All his words and answers are in
+  `reviews/OWNER_GRIMOIRE_2026-12-23.json`, the plan in `docs/GRIMOIRE_PLAN.md`, the design in
+  `docs/design/grimoire/`.
+- Eleven steps, 2026-12-23 and 24: ADRs 0116–0125, `work-orders/GRIMOIRE_1…11`,
+  `reports/GRIMOIRE_1…11`. The code is `apps/table/src/grimoire/` (its own `AGENTS.md`); packs,
+  saved games, addresses and codes are those of the client before it. The relay has a new route
+  (`/move`, ADR 0116) and answers the older client as before.
+- Status: on «сливай, выкладывай» (2026-12-24) the merge into main and the deployment of the client,
+  the packs and the relay are authorized. The native apps were not rebuilt.
+
 ## Request — review of every campaign and the first fixes, 2026-12-21
 
 - Owner: «Прочти все кампании в проекте. Определи проблемы. Предоставь план по решению проблем и

@@ -1,5 +1,5 @@
-import type { Chapter } from '../data.ts';
-import { h, icon, type Html } from '../html.ts';
+import type { Campaign, Chapter } from '../data.ts';
+import { h, icon, store, type Html } from '../html.ts';
 import type { Coin } from '../player/purse.ts';
 
 /**
@@ -24,15 +24,25 @@ export function coinsEach(line: string): { readonly coin: Coin; readonly n: numb
   return coin && n >= 1 ? { coin, n } : null;
 }
 
+/** What was handed out already, kept with the table: the page is drawn anew, the mark stays. */
+const givenKey = (campaign: Campaign): string => `given:${campaign.id}`;
+const given = (campaign: Campaign): string[] => store.get<string[]>(givenKey(campaign), []);
+export function markGiven(campaign: Campaign, chapter: number, line: number): void {
+  const mark = `${String(chapter)}:${String(line)}`;
+  if (!given(campaign).includes(mark)) store.set(givenKey(campaign), [...given(campaign), mark]);
+}
+
 /** «Что стол получает»: each line with its press, where the book can reach the phones. */
-export function rewardList(chapter: Chapter, far: boolean): Html {
+export function rewardList(campaign: Campaign, chapter: Chapter, far: boolean): Html {
   const reward = chapter.reward ?? [];
   if (!reward.length) return h``;
+  const out = given(campaign);
+  const done = (i: number) => out.includes(`${String(chapter.number)}:${String(i)}`);
   return h`<section class="evening-reward"><h3>Что стол получает</h3>
     <ul class="ticks reward-lines">${reward.map(
       (line, i) =>
-        h`<li><span>${line}</span>${far ? h`<button type="button" class="cast is-quiet reward-give" data-act="reward-give" data-chapter="${chapter.number}" data-line="${i}" aria-label="Выдать столу: ${line.slice(0, 60)}">${icon('scroll')}<span>Выдать столу</span></button>` : ''}</li>`,
+        h`<li><span>${line}</span>${far ? h`<button type="button" class="cast is-quiet reward-give ${done(i) ? 'is-given' : ''}" data-act="reward-give" data-chapter="${chapter.number}" data-line="${i}" aria-label="Выдать столу: ${line.slice(0, 60)}">${icon('scroll')}<span>${done(i) ? 'Выдано · ещё раз' : 'Выдать столу'}</span></button>` : ''}</li>`,
     )}</ul>
-    ${far ? '' : h`<p class="muted">Без связи с телефонами игроки записывают награду сами: «Найдено» и кошелёк на карточке.</p>`}
+    ${far ? '' : h`<p class="muted">Без связи с телефонами игроки записывают награду сами: «Найдено» и кошелёк на листе.</p>`}
   </section>`;
 }

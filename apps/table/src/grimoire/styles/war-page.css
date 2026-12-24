@@ -1,0 +1,244 @@
+/* Damage to several at once: who is caught, whole or by half. */
+.area-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11.5em), 1fr));
+  gap: 2px 18px;
+  width: 100%;
+}
+.area-pick {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  border-bottom: 1px dotted #6b523080;
+}
+.area-pick span {
+  font: 400 1.08em/1.15 var(--got);
+}
+.area-pick b {
+  color: var(--ink-2);
+  font: italic 400 0.94em/1.2 var(--txt);
+}
+.area-pick.is-full,
+.area-pick.is-half {
+  background: linear-gradient(90deg, rgba(var(--red-rgb), 0.14), rgba(var(--red-rgb), 0));
+}
+.area-pick.is-full b,
+.area-pick.is-half b,
+.area-pick.is-full span {
+  color: var(--red);
+}
+/* Whoever the page tells of stands on it, as in an old bestiary. */
+.bk .acting {
+  position: absolute;
+  right: 4%;
+  bottom: 6px;
+  z-index: 0;
+  width: auto;
+  max-width: 40%;
+  height: clamp(130px, 34vh, 480px);
+  object-fit: contain;
+  object-position: 100% 100%;
+  filter: drop-shadow(-6px 10px 8px #2a180a80);
+  pointer-events: none;
+}
+.bk .war > .slip {
+  position: relative;
+  left: auto;
+  bottom: auto;
+  z-index: 1;
+}
+@media (min-width: 1900px) and (min-height: 1000px) {
+  .board {
+    --tall: 60vh;
+  }
+}
+@media (max-width: 900px) {
+  .token b {
+    right: 0;
+    bottom: 0;
+  }
+  .bk .acting {
+    height: 21vh;
+  }
+  .at-war .rfoot .seals {
+    justify-content: space-between;
+    width: 100%;
+    max-width: none;
+  }
+  .at-war .rfoot .seals .seal {
+    min-width: 0;
+    font-size: 13px;
+  }
+  .at-war .leaf.r .run {
+    gap: 4px 12px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 700px) {
+  .board {
+    width: min(100%, calc(46vh * var(--shape)));
+  }
+}
+.at-war .annals {
+  flex: none;
+  min-height: 0;
+}
+/* Where the words need its place the figure steps aside (`standAside`). */
+.bk .acting[data-live-stand='small'] {
+  height: clamp(96px, 19vh, 280px);
+}
+.bk .acting[data-live-stand='aside'] {
+  visibility: hidden;
+}
+.at-war .annals li {
+  display: grid;
+  grid-template-columns: 2em minmax(0, 1fr);
+  gap: 8px;
+  padding: 3px 0;
+}
+.at-war .run {
+  justify-content: flex-start;
+  gap: 4px 22px;
+}
+.at-war .leaf.l .run {
+  justify-content: space-between;
+}
+.run .ink,
+.run .cast.ink {
+  min-height: 28px;
+  background: none;
+}
+.bk .fight-gauge svg {
+  margin-right: 8px;
+}
+
+.at-war .seals {
+  align-items: flex-start;
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .bk.at-war .rfoot .seals .seal {
+    flex: 1 1 0;
+    padding-inline: 1px;
+    font-size: 12.5px;
+    letter-spacing: -0.02em;
+  }
+  .bk.at-war .leaf.r .run {
+    gap: 4px 9px;
+    font-size: 14px;
+  }
+}
+
+/* The turn passes forty times an evening: its seal is the great one and says who is next. */
+.at-war .rfoot .seals,
+.at-war .lfoot .seals {
+  align-items: center;
+  max-width: none;
+  gap: 4px clamp(4px, 0.7vw, 22px);
+}
+.turn-on.seal.big {
+  flex: none;
+  margin-right: auto;
+  font-size: clamp(17px, 1.46vw, 34px);
+}
+.turn-on.seal.big img {
+  width: clamp(58px, 5.2vw, 116px);
+  height: clamp(58px, 5.2vw, 116px);
+}
+.at-war .seals .seal:not(.turn-on) {
+  flex: 0 1 auto;
+  min-width: 0;
+  font-size: clamp(12.5px, 0.98vw, 23px);
+}
+[data-face='machine'] .at-war .seals .seal:not(.turn-on) {
+  letter-spacing: -0.05em;
+}
+.turn-on span,
+.turn-on small {
+  display: block;
+  white-space: nowrap;
+}
+.turn-on small {
+  margin-top: 2px;
+  color: var(--ink-2);
+  font: italic 400 0.8em/1.15 var(--txt);
+}
+@media (min-width: 701px) and (max-width: 1100px) {
+  .bk.at-war .rfoot .seals {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+  }
+  .bk.at-war .rfoot .seals .turn-on.seal {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin: 0;
+    font-size: 19px;
+    letter-spacing: 0;
+  }
+  .bk.at-war .rfoot .seals .turn-on.seal img {
+    width: 48px;
+    height: 48px;
+  }
+  .bk.at-war .rfoot .seals .seal:not(.turn-on) img {
+    width: 36px;
+    height: 36px;
+  }
+  .bk .tents {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .bk .tents img,
+  .bk .tents .veil {
+    height: 40px;
+  }
+}
+@media (max-width: 700px) {
+  .at-war .rfoot .seals,
+  .at-war .lfoot .seals {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+  }
+  .turn-on.seal.big {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin: 0;
+    font-size: 21px;
+  }
+  .turn-on.seal.big img {
+    width: 54px;
+    height: 54px;
+  }
+  .at-war .seals .seal:not(.turn-on) img {
+    width: 40px;
+    height: 40px;
+  }
+  .bk .tents {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  /* No room for the figure: the page is the words and the seals. */
+  .bk .acting {
+    display: none;
+  }
+  .at-war .leaf.r {
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+  }
+  .at-war .leaf.r .run {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 2px 12px;
+  }
+}
+/* What a figure's own save came to, beside its name. */
+.area-pick small {
+  display: block;
+  color: var(--ink-2);
+  font: italic 400 0.8em/1.2 var(--txt);
+}
+
+/* The former master's note keeps off the words of the fight. */
+.at-war .body > .marg {
+  margin-bottom: 12px;
+}

@@ -1,57 +1,63 @@
-import { expect, test, type Locator } from '@playwright/test';
+import { expect, test } from '@playwright/test';
 
-import { waitForLinkedPhone } from './linked-phone.ts';
+import { heroWithPhone, openHero, sheetPage } from './hero-phone.ts';
+import { heroCode, openBook, phoneAt } from './the-book.ts';
 
 /**
- * Players' rolls on the TV (ADR 0077): the DM's book puts its room into a hero's QR code; a phone
- * (another browser, no shared storage) opens the code, rolls, and the throw lands on the TV with the
- * hero's name. With «На ТВ» off the roll stays on the phone.
+ * Players' rolls on the table (ADR 0077): the master's book puts its room into a hero's code; a
+ * phone (another browser, no shared storage) opens the code, rolls, and the throw lands on the TV
+ * with the hero's name. With «На стол» off the roll stays on the phone.
  */
-test('a player’s roll from the phone lands on the TV with the hero’s name', async ({
+test('a player’s roll from the phone lands on the table with the hero’s name', async ({
   page,
   context,
   browser,
 }) => {
+  test.slow();
   const tv = await context.newPage();
   await tv.setViewportSize({ width: 1280, height: 720 });
   await tv.goto('/#tv-lighthouse');
-  await expect(tv.locator('.tv .tv-stage > *')).toBeVisible();
+  await expect(tv.locator('.tv-words h1')).toHaveText('Маяк Между Ветрами');
 
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  expect(link).toMatch(/~[A-Za-z0-9_-]{22}$/);
-  const name = (await page.locator('.hero-page h3').first().textContent()) ?? '';
-
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
-  await expect(phone.locator('.hero-name-plate h1')).toHaveText(name);
-  const toTv = phone.getByRole('button', { name: 'На ТВ' });
+  const errors = await openBook(page);
+  await openHero(page, 'finn');
+  expect(await heroCode(page)).toMatch(/~[A-Za-z0-9_-]{22}$/);
+  const phone = await heroWithPhone(page, browser);
+  await expect(phone.locator('.p-name h1')).toHaveText('Финн Меднолист');
+  await sheetPage(phone, 'diary');
+  const toTv = phone.getByRole('button', { name: 'На стол' });
   await expect(toTv).toHaveAttribute('aria-pressed', 'true');
 
-  await waitForLinkedPhone(phone);
+  await sheetPage(phone, 'skills');
   const total = phone.locator('.throw.is-done [data-roll-result]');
-  const onTv = tv.locator('.throw');
+  const onTv = tv.locator('.tv-words .slip.num');
   await phone.getByRole('button', { name: /^Атлетика/ }).click();
-  // Observe the TV while the phone animates: the TV puts its result away by itself.
-  const readTotal = async (result: Locator) => {
-    await expect(result).toHaveText(/^-?\d+$/, { timeout: 25_000 });
-    return result.innerText();
-  };
-  const [phoneValue, tvValue] = await Promise.all([
-    readTotal(total),
-    readTotal(onTv.locator('[data-roll-result]')),
-    expect(onTv.locator('.throw-caption')).toContainText(name),
-    expect(onTv.locator('.throw-caption h2')).toHaveText('Атлетика'),
-  ]);
-  expect(tvValue).toBe(phoneValue);
-  await expect(phone.locator('.tv-heard')).toBeHidden();
+  // The TV puts its result away by itself: watched while the phone's dice still fall, and read in one
+  // look, or a busy machine finds it gone between two.
+  const said = { total: '', words: '' };
+  await expect
+    .poll(
+      async () => {
+        const [slip] = await onTv.evaluateAll((slips) =>
+          slips.map((x) => ({
+            total: x.querySelector('h2')?.textContent ?? '',
+            words: x.querySelector('p')?.textContent ?? '',
+          })),
+        );
+        if (slip) Object.assign(said, slip);
+        return said.total;
+      },
+      { timeout: 25_000, intervals: [100] },
+    )
+    .toMatch(/^-?\d+$/);
+  expect(said.words).toBe('Финн Меднолист: Атлетика');
+  await expect(phone.locator('.last-roll b')).toHaveText(said.total, { timeout: 15_000 });
+  await expect(phone.locator('.tv-heard')).toBeEmpty();
 
-  // A secret roll: «На ТВ» off, the TV stays quiet.
-  await expect(tv.locator('.throw')).toHaveCount(0, { timeout: 15_000 });
-  // The card's throw goes by itself (playtest 2026-12-09, finding 1).
+  // A secret roll: «На стол» off, the table stays quiet.
+  await expect(onTv).toHaveCount(0, { timeout: 15_000 });
   await expect(phone.locator('.throw')).toHaveCount(0, { timeout: 8_000 });
+  await sheetPage(phone, 'diary');
   await toTv.click();
   await expect(toTv).toHaveAttribute('aria-pressed', 'false');
   const posted: string[] = [];
@@ -59,27 +65,31 @@ test('a player’s roll from the phone lands on the TV with the hero’s name', 
     if (req.method() === 'POST' && new URL(req.url()).pathname.endsWith('/rolls'))
       posted.push(req.url());
   });
+  await sheetPage(phone, 'skills');
   await phone.getByRole('button', { name: /^Скрытность/ }).click();
-  await expect(phone.locator('.throw.is-done [data-roll-result]')).toHaveText(/^-?\d+$/, {
-    timeout: 20_000,
-  });
+  await expect(total).toHaveText(/^-?\d+$/, { timeout: 20_000 });
   await expect(phone.locator('.tv-heard')).toHaveText('Броски только на этом телефоне');
+  // The sheet comes back, and nothing of the throw was ever sent.
+  await expect(phone.locator('.last-roll')).toContainText('Скрытность', { timeout: 15_000 });
   expect(posted).toEqual([]);
-  await expect(tv.locator('.throw')).toHaveCount(0);
-  await phoneContext.close();
+  await expect(onTv).toHaveCount(0);
+  await phone.context().close();
+  expect(errors).toEqual([]);
 });
 
 test('with the book closed the phone says to say the number aloud', async ({ browser, page }) => {
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
+  await openBook(page);
+  await openHero(page, 'finn');
+  const code = await heroCode(page);
   await page.close();
-  const phoneContext = await browser.newContext();
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
+  const phone = await phoneAt(browser, code);
+  await expect(phone.locator('.p-seat')).toHaveText('мастер ещё не за столом', {
+    timeout: 10_000,
+  });
+  await sheetPage(phone, 'skills');
   await phone.getByRole('button', { name: /^Атлетика/ }).click();
   await expect(phone.locator('.tv-heard')).toHaveText(/закрыта: называйте результаты вслух/, {
     timeout: 10_000,
   });
-  await phoneContext.close();
+  await phone.context().close();
 });

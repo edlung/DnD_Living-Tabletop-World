@@ -1,5 +1,6 @@
 import type { Sheet } from '../data.ts';
 import { abilityMod, proficiency, spellPower } from '../sheet.ts';
+import { FEATS } from '../rises.ts';
 import { signed } from '../words.ts';
 import { barbarian } from './classes/barbarian.ts';
 import { bard } from './classes/bard.ts';
@@ -16,7 +17,7 @@ import { subclassFeatures } from './subclass.ts';
  * tables, at the hero's level: the feature's Russian name, what it does in a line with the hero's
  * own numbers, its uses and the rest that gives them back, and a roll where it has one. Features
  * a sheet already counts (Extra Attack, Expertise), a choice the sheet does not record (Fighting
- * Style, Weapon Mastery, Divine Order) and Ability Score Improvements are left out. The subclass's
+ * Style, Weapon Mastery, Divine Order) is left out; the feats a hero chose follow (ADR 0123). The subclass's
  * features follow the class's from the 3rd level (`subclass.ts`, offline Stage 1410).
  * The library's first heroes were Fighters, Rogues, Clerics and Wizards; each class added since
  * has its own file under `classes/` (offline Stage 1632 on). A class the card does not know shows
@@ -303,40 +304,46 @@ function wizard(at: number): Feature[] {
 
 /** The features of the sheet's classes at their levels, in the class table's order. */
 export function featuresAt(sheet: Sheet): Feature[] {
-  return sheet.classes.flatMap(({ classId, level }) => {
-    const own = (() => {
-      switch (classId) {
-        case 'fighter':
-          return fighter(level);
-        case 'rogue':
-          return rogue(level, sheet);
-        case 'cleric':
-          return cleric(level, sheet);
-        case 'wizard':
-          return wizard(level);
-        case 'barbarian':
-          return barbarian(level, sheet);
-        case 'monk':
-          return monk(level, sheet);
-        case 'paladin':
-          return paladin(level, sheet);
-        case 'ranger':
-          return ranger(level, sheet);
-        case 'bard':
-          return bard(level, sheet);
-        case 'druid':
-          return druid(level, sheet);
-        case 'sorcerer':
-          return sorcerer(level, sheet);
-        case 'warlock':
-          return warlock(level);
-        default:
-          return [];
-      }
-    })();
-    return [...own, ...subclassFeatures(classId, level, sheet)];
-  });
+  return sheet.classes
+    .flatMap(({ classId, level }) => {
+      const own = (() => {
+        switch (classId) {
+          case 'fighter':
+            return fighter(level);
+          case 'rogue':
+            return rogue(level, sheet);
+          case 'cleric':
+            return cleric(level, sheet);
+          case 'wizard':
+            return wizard(level);
+          case 'barbarian':
+            return barbarian(level, sheet);
+          case 'monk':
+            return monk(level, sheet);
+          case 'paladin':
+            return paladin(level, sheet);
+          case 'ranger':
+            return ranger(level, sheet);
+          case 'bard':
+            return bard(level, sheet);
+          case 'druid':
+            return druid(level, sheet);
+          case 'sorcerer':
+            return sorcerer(level, sheet);
+          case 'warlock':
+            return warlock(level);
+          default:
+            return [];
+        }
+      })();
+      return [...own, ...subclassFeatures(classId, level, sheet)];
+    })
+    .concat(featsOf(sheet));
 }
+
+/** The feats the hero chose, after what the class gives. */
+const featsOf = (sheet: Sheet): Feature[] =>
+  [...new Set(sheet.feats ?? [])].map((id) => ({ id: `feat-${id}`, ...FEATS[id], from: 'черта' }));
 
 /** What a rest gives back, in words for the feature's line. */
 export const RECHARGE: Readonly<Record<Recharge, string>> = {

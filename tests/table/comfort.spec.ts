@@ -1,24 +1,15 @@
 import { expect, test, type Page } from '@playwright/test';
 
+import { heroCode, openBook, phoneAt, press, tab } from './the-book.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
+import { hpNow, landed, leaf, levelUp } from './phone-sheet.ts';
 
 /**
- * Offline Stage 1350, the hero's card at the table: hit points by a number with temporary ones,
- * the class features with their uses and rolls, both rests with Hit Point Dice, Heroic
- * Inspiration, and the table's link in words on the phone and on the DM's TV miniature.
+ * The hero's sheet at the table: hit points by a number with temporary ones, the class features with
+ * their uses and rolls, both rests with Hit Point Dice, Heroic Inspiration, and the table's link in
+ * words on the phone and in the master's book.
  */
 test.use({ viewport: { width: 390, height: 844 } });
-
-const hpNow = async (page: Page) => Number(await page.locator('.hp-now').textContent());
-
-/** Throws whatever the press throws and returns the total once the dice have landed. */
-async function landed(page: Page): Promise<number> {
-  const total = page.locator('.throw.is-done [data-roll-result]');
-  await expect(total).toHaveText(/^-?\d+$/, { timeout: 20_000 });
-  const value = Number(await total.textContent());
-  await page.getByRole('button', { name: 'Закрыть результат' }).click();
-  return value;
-}
 
 async function typeHp(page: Page, digits: string, kind: 'Урон' | 'Лечение' | 'Временные') {
   await page.locator('.hp-open').click();
@@ -30,13 +21,18 @@ async function typeHp(page: Page, digits: string, kind: 'Урон' | 'Лечен
   await expect(sheet).toHaveCount(0);
 }
 
-test('a Fighter’s card: hit points by a number, Second Wind and both rests', async ({ page }) => {
+test('a Fighter’s sheet: hit points by a number, Second Wind and both rests', async ({ page }) => {
   await page.goto('/#player-lighthouse-finn');
-  await expect(page.locator('.hero-name-plate h1')).toBeVisible();
+  await expect(page.locator('.p-name h1')).toBeVisible();
   const max = await hpNow(page);
+  const vial = () =>
+    page.locator('.vial').evaluate((el: HTMLElement) => Number(el.style.getPropertyValue('--k')));
+  expect(await vial()).toBe(1);
 
   await typeHp(page, '12', 'Урон');
   expect(await hpNow(page)).toBe(max - 12);
+  // The blood in the vial stands as high as life does.
+  await expect.poll(vial).toBeCloseTo((max - 12) / max, 2);
   await typeHp(page, '5', 'Временные');
   await expect(page.locator('.hp-temp')).toHaveText('+5 врем.');
   // Temporary hit points take the damage first; a smaller number does not replace them.
@@ -70,9 +66,11 @@ test('a Fighter’s card: hit points by a number, Second Wind and both rests', a
   await expect(page.locator('.dice-left')).toContainText('кости хитов: 2 из 3');
 
   // Heroic Inspiration stays through a Long Rest and a reload; the rest gives everything back.
+  await leaf(page, 'diary');
   const inspiration = page.getByRole('button', { name: 'Вдохновение' });
   await inspiration.click();
   await expect(inspiration).toHaveAttribute('aria-pressed', 'true');
+  await leaf(page, 'deeds');
   await page.getByRole('button', { name: 'Долгий отдых', exact: true }).click();
   const long = page.getByRole('dialog', { name: 'Долгий отдых' });
   await expect(long).toContainText('все кости хитов');
@@ -80,10 +78,8 @@ test('a Fighter’s card: hit points by a number, Second Wind and both rests', a
   expect(await hpNow(page)).toBe(max);
   await expect(page.locator('.dice-left')).toContainText('кости хитов: 3 из 3');
   await page.reload();
-  await expect(page.getByRole('button', { name: 'Вдохновение' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
+  await leaf(page, 'diary');
+  await expect(inspiration).toHaveAttribute('aria-pressed', 'true');
 });
 
 test('the hit points’ sheet answers the keyboard and gives the focus back', async ({ page }) => {
@@ -125,36 +121,67 @@ test('a Rogue’s Sneak Attack, a Cleric’s Channel Divinity and a Wizard’s r
 
   await page.goto('/#player-lighthouse-mika');
   await expect(page.locator('[data-feature="arcane-recovery"]')).toContainText('до 2 кругов');
-  await page.getByRole('button', { name: 'Уровень выше' }).click();
-  await page.getByRole('button', { name: 'Уровень выше' }).click();
+  await levelUp(page, 4);
+  await levelUp(page, 5);
+  await leaf(page, 'deeds');
   await expect(page.locator('[data-feature="memorize-spell"]')).toBeVisible();
   await expect(page.locator('[data-feature="arcane-recovery"]')).toContainText('до 3 кругов');
 });
 
 test('the phone and the book say whether they hear each other', async ({ page, browser }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('/#dm-lighthouse');
-  await page.locator('.bookmark[data-part="heroes"]').click();
-  const link = (await page.locator('.hero-page svg.qr').first().getAttribute('data-link')) ?? '';
-  const badge = page.locator('.monitor-phones');
-  await expect(badge).toHaveAttribute('data-state', 'quiet');
+  const errors = await openBook(page);
+  const phones = page.locator('.gather > li', { hasText: 'Телефоны игроков' });
+  await expect(phones.locator('h3 small')).toHaveText('пока никого');
+  const code = await heroCode(page);
+  const seat = page.locator('.leaf.r .hero-seat');
+  await expect(seat).toContainText('не на связи');
 
-  const phoneContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const phone = await phoneContext.newPage();
-  await phone.goto(`/${link.slice(link.indexOf('#'))}`);
+  const phone = await phoneAt(browser, code);
   await waitForLinkedPhone(phone);
+  await expect(phone.locator('.p-seat')).toHaveText('за столом');
   await expect(phone.locator('.tv-heard')).toBeHidden();
-  await expect(badge).toHaveAttribute('data-state', 'ok', { timeout: 10_000 });
-  await expect(badge).toHaveAttribute('aria-label', /слышно героев — 1 из 4/);
+  await expect(seat).toHaveText('Телефон игрока на связи', { timeout: 10_000 });
+  await tab(page, 'gather');
+  await expect(phones.locator('h3 small')).toHaveText('на связи 1 из 4');
+  await expect(phones.locator('.gather-phones li.is-here')).toHaveCount(1);
 
   // The phone loses the network: it says so and keeps saying it. (Offline rather than a route:
   // WebKit lets the built app's service worker carry the post past a route.)
-  await phoneContext.setOffline(true);
+  await phone.context().setOffline(true);
+  await leaf(phone, 'skills');
   await phone.getByRole('button', { name: /^Атлетика/ }).click();
   await landed(phone);
   await expect(phone.locator('.player')).toHaveAttribute('data-link', 'down');
+  await expect(phone.locator('.p-seat')).toHaveText('стол не слышит');
+  await expect(phone.locator('.tv-heard')).toBeVisible();
   await expect(phone.locator('.tv-heard')).toHaveText(
     'Нет связи со столом: называйте результаты вслух',
   );
-  await phoneContext.close();
+  expect(errors).toEqual([]);
+  await phone.context().close();
+});
+
+test('the page in play says how many phones are heard', async ({ page, browser }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openBook(page);
+  const phone = await phoneAt(browser, await heroCode(page));
+  await waitForLinkedPhone(phone);
+  await tab(page, 'gather');
+  await press(page, '[data-act="g-begin"]');
+  const heard = page.getByRole('status', { name: /слышно героев — 1 из 4/ });
+  await expect(heard).toBeVisible();
+  await phone.context().close();
+});
+
+test('the level the master leads is said once', async ({ page, browser }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openBook(page);
+  const phone = await phoneAt(browser, await heroCode(page));
+  await waitForLinkedPhone(phone);
+  await leaf(phone, 'diary');
+  const level = phone.locator('.player-level');
+  await expect(level).toContainText('ведёт мастер', { timeout: 10_000 });
+  expect((await level.innerText()).match(/3/g)).toHaveLength(1);
+  await phone.context().close();
 });

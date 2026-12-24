@@ -73,7 +73,9 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
 
   const partyKey = `tableparty:${campaign.id}`;
   const pickedKey = `companions:${campaign.id}:${hero}`;
-  const others = campaign.heroes.map((x) => x.key).filter((key) => key !== hero);
+  const others = campaign.heroes
+    .map((x) => x.key)
+    .filter((key) => key !== hero && growth.pacts[pairKey(hero, key)]);
   const picked = () => store.get<readonly string[]>(pickedKey, []);
 
   /** Who the hero can give a word to: the table's party, or whom the player named. */
@@ -252,7 +254,15 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
       return;
     }
     drafts.delete(draftKey(what));
+    // What was written, and the press that follows it, in view: the page has changed its length.
+    if (what.kind === 'deed') opener = { ...opener, g: 'choose' };
     close();
+    if (what.kind !== 'deed') return;
+    must(root, '.growth-news').textContent = 'Записано. Теперь этот путь можно выбрать.';
+    pathPlace
+      .querySelector(`[data-g="choose"][data-path="${what.path}"]`)
+      ?.closest('.growth-path')
+      ?.scrollIntoView({ block: 'nearest' });
   };
   // A sheet closed by a slip of the finger keeps what was written so far.
   const onInput = (event: Event) => {

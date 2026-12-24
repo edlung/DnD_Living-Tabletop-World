@@ -11,7 +11,10 @@
   z-index: 40;
   overflow: hidden;
   isolation: isolate;
-  background: radial-gradient(ellipse at center, var(--throw-near), var(--throw-far));
+  /* The name and the way out stand on darkness, not on the sheet's own head. */
+  background:
+    linear-gradient(rgb(4 7 11 / 0.92), rgb(4 7 11 / 0.7) 18%, transparent 30%),
+    radial-gradient(ellipse at center, var(--throw-near), var(--throw-far));
   color: #fff4d8;
   animation: throw-in 0.25s ease-out;
 }

@@ -73,6 +73,8 @@ it('keeps one group and no device, QR or other group data, merging the destinati
   const own = { n: 1, name: 'Тест', made: 10 };
   const a = memory({
     [key('journal:demo.1')]: '[]',
+    [key('growth:demo.1')]: '{"heroes":{}}',
+    [key('given:demo.1')]: '["1:0"]',
     [key('journal:demo.10')]: '["secret"]',
     [key('room:demo.1')]: '"private"',
     [key('joined:demo.1')]: '"secret"',
@@ -96,6 +98,9 @@ it('keeps one group and no device, QR or other group data, merging the destinati
   });
   expect(b.map.get(key('hero:demo.1:finn'))).toBe('{"hp":7}');
   expect(b.map.get(key('journal:demo.1'))).toBe('[]');
+  // The heroes' paths and what the table was given belong to the group as well.
+  expect(b.map.get(key('growth:demo.1'))).toBe('{"heroes":{}}');
+  expect(b.map.get(key('given:demo.1'))).toBe('["1:0"]');
 });
 
 it('previews and reports only entries that will actually be restored for this group', () => {

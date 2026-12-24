@@ -1,0 +1,163 @@
+/* On a narrow screen the book is held one page at a time. */
+@media (max-width: 700px) {
+  .bk {
+    --edge: 8px;
+    --tabs: 8px;
+    --fs: 19px;
+  }
+  .spread {
+    inset: 54px 8px 10px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .leaf {
+    grid-area: 1 / 1;
+    padding: 8px 14px 4px;
+  }
+  .leaf.r,
+  .side-r .leaf.l {
+    display: none;
+  }
+  .side-r .leaf.r {
+    display: grid;
+  }
+  .corner {
+    display: none;
+  }
+  /* Only the end of the ribbon looks out between the two words at the head. */
+  .bk .leaf .ribbon {
+    right: calc(50% - 9px);
+    top: -8px;
+    width: 18px;
+    height: 46px;
+    object-fit: cover;
+    object-position: bottom;
+  }
+  .tabs {
+    inset: 6px 8px auto;
+    grid-auto-flow: column;
+    grid-auto-rows: auto;
+    grid-auto-columns: auto;
+    gap: 3px;
+    width: auto;
+    height: 44px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    mask-image: linear-gradient(90deg, #000 calc(100% - 36px), #0000);
+  }
+  .tabs button {
+    padding: 0 9px;
+    clip-path: none;
+  }
+  .tabs span {
+    writing-mode: horizontal-tb;
+    font-size: 18px;
+  }
+  .tabs button.on {
+    margin: 0;
+  }
+  .run .only1 {
+    display: inline-flex;
+    align-items: center;
+  }
+  .leaf.l .run > span {
+    display: none;
+  }
+  .story {
+    overflow: hidden auto;
+  }
+  .lfoot {
+    flex-wrap: wrap;
+    min-height: 0;
+    padding-block: 4px;
+  }
+  .lfoot .num {
+    display: none;
+  }
+  .party {
+    margin: 0 auto;
+  }
+  .party {
+    --w: 42px;
+    gap: 10px;
+  }
+  .seals {
+    max-width: none;
+  }
+  .seals .seal {
+    font-size: 15px;
+  }
+  .seals .seal img {
+    width: 50px;
+    height: 50px;
+  }
+  .rfoot {
+    flex-wrap: wrap;
+    min-height: 0;
+  }
+  .rfoot .turn.next {
+    display: none;
+  }
+  .lfoot .turn.next,
+  .lfoot .seals {
+    display: flex;
+    align-items: center;
+  }
+  .orn.foot1 {
+    display: none;
+  }
+  .seals {
+    flex: 1 1 100%;
+  }
+  .st {
+    padding-left: 32px;
+  }
+  .st.on::before {
+    left: 19px;
+  }
+  .maybe {
+    padding-left: 44px;
+  }
+  .maybe .tick {
+    left: 8px;
+  }
+  .maybe.on::before {
+    left: 40px;
+  }
+  /* The foot of a scene: a hand on each side of the small table, the heroes under them. */
+  .at-story:not(.at-war) .lfoot {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 6px 8px;
+    justify-items: center;
+  }
+  .at-story:not(.at-war) .lfoot .turn.back {
+    grid-area: 1 / 1;
+  }
+  .at-story:not(.at-war) .lfoot .turn.next {
+    grid-area: 1 / 3;
+  }
+  .at-story:not(.at-war) .lfoot .glance {
+    grid-area: 1 / 2;
+  }
+  .at-story:not(.at-war) .lfoot .party,
+  .at-story:not(.at-war) .lfoot .seals {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: center;
+  }
+  .at-story:not(.at-war) .lfoot .seals {
+    justify-content: space-between;
+  }
+}
+@media (max-width: 350px) {
+  .party {
+    --w: 38px;
+    gap: 5px;
+  }
+  .lfoot .turn {
+    width: 38px;
+  }
+  .lfoot .turn .orn {
+    width: 36px;
+  }
+}

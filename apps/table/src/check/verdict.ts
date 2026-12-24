@@ -24,18 +24,18 @@ export const ROLE_NAMES: Readonly<Record<Role, string>> = {
   player: 'Карточка игрока',
 };
 
-export const VERDICTS: Readonly<Record<Exclude<Mark, 'info'>, string>> = {
-  ok: 'Годится',
-  weak: 'Годится с оговорками',
-  no: 'Не годится',
-};
-
-/** The mark's word, said beside its sign so a mark never rests on its colour alone. */
+/** What each thing's mark says in a word; what is only told of has none. */
 export const MARK_WORDS: Readonly<Record<Mark, string>> = {
   ok: 'да',
   weak: 'с оговоркой',
   no: 'нет',
-  info: 'сведения',
+  info: '',
+};
+
+export const VERDICTS: Readonly<Record<Exclude<Mark, 'info'>, string>> = {
+  ok: 'Годится',
+  weak: 'Годится с оговорками',
+  no: 'Не годится',
 };
 
 export interface Browser {

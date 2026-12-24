@@ -1,0 +1,153 @@
+/* The closed book: a cover with a block of pages behind it. */
+.tome {
+  position: relative;
+  display: block;
+  width: var(--w);
+  aspect-ratio: 2 / 3;
+  transform: rotateY(-13deg);
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+.tome > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px 5px 5px 2px;
+  box-shadow:
+    -10px 8px 22px #000c,
+    0 0 0 1px #0008;
+}
+.tome::before {
+  content: '';
+  position: absolute;
+  right: 1px;
+  top: 2.2%;
+  width: 13%;
+  height: 95.6%;
+  background: repeating-linear-gradient(90deg, #d9c9a3 0 1px, #9d8a62 1px 2px, #c9b88f 2px 3px);
+  transform: translateX(50%) rotateY(90deg) translateX(50%);
+  transform-origin: 50% 50%;
+}
+/* The edge of light that runs over the cloth when the book is turned to the reader. */
+.tome::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 2px 5px 5px 2px;
+  background: linear-gradient(105deg, #fff3 0, #fff0 22%, #0000 60%, #0005 100%);
+  transition: opacity 0.4s;
+}
+.tome b {
+  --k: 1;
+  position: absolute;
+  left: 13%;
+  top: 10.8%;
+  z-index: 1;
+  display: grid;
+  place-content: center;
+  overflow: hidden;
+  width: 74%;
+  height: 17.4%;
+  color: var(--tool);
+  font: 400 max(12px, calc(var(--w) * 0.1 * var(--k) * var(--fit, 1)))/1.08 var(--name);
+  text-align: center;
+  text-wrap: balance;
+  text-shadow:
+    0 1px 1px #000,
+    0 0 10px #0009;
+  /* The panel is pressed deeper where the name stands, so gold is read on cloth of any tone. */
+  background: radial-gradient(52% 78% at 50% 50%, #000000a6, #0000);
+}
+.tome .t-m {
+  --k: 0.88;
+}
+.tome .t-s {
+  --k: 0.78;
+}
+.tome .t-xs {
+  --k: 0.68;
+}
+.tome.is-pale b {
+  color: #1f1008;
+  text-shadow: 0 1px 0 #fff9;
+  background: radial-gradient(52% 78% at 50% 50%, #fff6e0a6, #fff6e000);
+}
+.tome.is-plain > img {
+  filter: brightness(0.8);
+}
+/* A player's own hero on the first board, in the portrait's carved frame. */
+.is-mine .arched {
+  width: clamp(120px, 13.4vw, 250px);
+}
+.is-mine .seal {
+  color: var(--pale);
+  text-shadow: 0 1px 4px #000;
+}
+.is-scan {
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: calc(var(--board) * 0.12);
+}
+.is-scan .seal {
+  color: var(--pale);
+}
+.mine-more {
+  margin-top: 6px;
+  text-shadow: 0 1px 4px #000;
+}
+.mine-more summary {
+  color: var(--flame);
+}
+.mine-more ul {
+  display: grid;
+  gap: 2px;
+}
+.mine-more li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 16px;
+}
+.mine-more small {
+  color: #cdb68c;
+  font-style: italic;
+}
+/* What is not a book of this shelf lies on a board as sheets of paper: one board, however tall. */
+.case-row.is-editions {
+  background-repeat: repeat-x, no-repeat;
+  background-position:
+    50% 100%,
+    0 100%;
+}
+.case-row.is-editions h2 {
+  top: auto;
+  bottom: -2px;
+}
+.case-sheets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20em), 1fr));
+  gap: 18px 28px;
+  align-items: end;
+  min-height: var(--board);
+  padding: 22px clamp(20px, 3vw, 60px) calc(var(--board) * 0.1);
+}
+.case-sheets article {
+  display: grid;
+  gap: 6px;
+  padding: 16px 20px 14px;
+  color: var(--ink);
+  font-size: clamp(17px, 1.2vw, 23px);
+  line-height: 1.32;
+  background: url('/grimoire/art/page.webp') center / cover;
+  box-shadow: 0 6px 16px #000b;
+}
+.case-sheets h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.24em;
+}
+.case-sheets h3 .gl {
+  color: var(--red);
+}

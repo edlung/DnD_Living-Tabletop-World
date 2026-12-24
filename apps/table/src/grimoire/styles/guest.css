@@ -1,0 +1,137 @@
+/* A hero of the table's own, and heroes who come from another story (ADR 0122). */
+.guest h3 {
+  margin: 14px 0 4px;
+}
+.guest .do1 {
+  margin-top: 14px;
+}
+/* One line: the seat more, and whose place could be taken instead. */
+.guest-seat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+}
+.guest-seat .who-list {
+  flex: 1 1 14em;
+}
+.guest-field {
+  width: 100%;
+  display: grid;
+  gap: 2px;
+}
+.guest-field span {
+  color: var(--ink-2);
+  font: italic 400 0.94em/1.1 var(--txt);
+}
+.guest-field :is(input, textarea),
+.own-about textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 4px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  border-radius: 0;
+}
+.guest-field input {
+  font: 400 1.5em/1.1 var(--got);
+}
+.guest-field textarea {
+  font: 400 1em/1.35 var(--txt);
+  resize: none;
+}
+.guest-facts {
+  margin-top: 6px;
+}
+/* The faces lie side by side, a small plate each. */
+.faces-to-wear {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(64px, 1fr));
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+.faces-to-wear button {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border: 2px solid transparent;
+  outline-offset: 2px;
+}
+.faces-to-wear img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+.faces-to-wear .on {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px var(--red);
+}
+/* Five who come and the seal that brings them stand on one page. */
+.past-who li button {
+  grid-template-columns: 2.9em minmax(0, 1fr) auto;
+  min-height: 0;
+  padding: 5px 4px;
+}
+.past-who .face {
+  width: 2.7em;
+  height: 2.7em;
+}
+.past-who span {
+  line-height: 1.2;
+}
+.past-who strong {
+  font-size: 1em;
+}
+.past-tables button {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.brought {
+  margin-top: 10px;
+  padding-left: 0.9em;
+  border-left: 1px solid var(--red);
+}
+/* The shelf waits for the next book. */
+.case-note {
+  padding: 14px 22px 0;
+  font-style: italic;
+}
+.case-going {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 8px 32px;
+  padding: 26px 28px 18px 22px;
+}
+.case-going h2 {
+  font: 400 2em/1.1 var(--got);
+}
+/* On the phone: the player's words about the hero, and what stays from before. The name of the field is
+   out of sight and must not stick out of the page. */
+.own-about,
+.own-notes label {
+  position: relative;
+  display: block;
+}
+
+.own-about textarea {
+  font: 400 1.05em/1.4 var(--txt);
+  resize: none;
+}
+.lasting li {
+  display: grid;
+  justify-items: start;
+  gap: 2px;
+  padding: 8px 0;
+  border-bottom: 1px dotted var(--ink-2);
+}
+.lasting b {
+  font: 400 1.1em/1.15 var(--got);
+}
+.lasting .is-spent p {
+  opacity: 0.62;
+}

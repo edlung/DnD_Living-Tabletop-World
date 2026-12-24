@@ -36,6 +36,20 @@ const fight = (fighters: Fighter[]): TvState => ({
 });
 
 describe('what the book shows to a TV on another device', () => {
+  it('reads who sits down before the first word, and nothing that is not a name', () => {
+    const state = {
+      campaign: 'lighthouse',
+      seq: 3,
+      call: null,
+      view: { kind: 'seats', heroes: ['finn', 'tess', 7, ''], ready: ['finn', { a: 1 }] },
+    };
+    expect(readScreenState(state, 'lighthouse')?.view).toEqual({
+      kind: 'seats',
+      heroes: ['finn', 'tess'],
+      ready: ['finn'],
+    });
+  });
+
   it('sends a fight without its numbers or its log: a figure is whole, hurt or down', () => {
     const sent = forRemote(
       fight([

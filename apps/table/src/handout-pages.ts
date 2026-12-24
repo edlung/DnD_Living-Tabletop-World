@@ -7,7 +7,7 @@
  * long paragraph. `ROW` is how many letters a row of the TV's paper surely holds (`tv-sofa.css`
  * keeps the paper's row at 34.5 em of its type, about 70 letters), `ROWS` how much a page holds, a paragraph's gap
  * counted as `GAP` of a row. A page that still runs past the paper (rows of long words) is set a
- * little smaller by the TV itself (`fitPaper` in `tv/views.ts`).
+ * little smaller by the TV itself (`grimoire/tv/`).
  */
 export const ROW = 64;
 export const ROWS = 13;

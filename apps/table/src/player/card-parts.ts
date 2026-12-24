@@ -4,6 +4,8 @@ import { beastsPanel } from './beasts.ts';
 import type { Sheet } from '../data.ts';
 import { h, icon, raw, type Html } from '../html.ts';
 import { mod, signed } from '../words.ts';
+import { NAME_MAX } from '../hero-names.ts';
+import { castSheet } from './card-cast.ts';
 import { featuresAt, RECHARGE, type Feature } from './features.ts';
 import { hitDice, hitDieRefusal, usesLeft, type Kept } from './hero-state.ts';
 import { coinSheet, conditionsSheet, foundSheet, pauseSheet } from './card-belongings.ts';
@@ -69,7 +71,18 @@ export function inspirationChip(kept: Kept): Html {
 }
 
 export type SheetKind =
-  'hp' | 'short' | 'long' | 'coin' | 'found' | 'conditions' | 'pause' | 'help' | 'leave';
+  | 'hp'
+  | 'short'
+  | 'long'
+  | 'coin'
+  | 'found'
+  | 'conditions'
+  | 'pause'
+  | 'help'
+  | 'leave'
+  | 'cast'
+  | 'name'
+  | 'rise';
 
 const shell = (title: string, body: Html): Html =>
   h`<div class="player-sheet-back" data-p="sheet-close"></div>
@@ -85,7 +98,7 @@ function hpSheet(kept: Kept, max: number, value: string): Html {
     h`<p class="sheet-now">Сейчас <b>${kept.hp}</b> из ${max}${temp > 0 ? h` · временных <b>${temp}</b>` : ''}</p>
     <output class="keypad-value" aria-live="polite" aria-label="Число">${value || '0'}</output>
     <div class="keypad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => h`<button type="button" data-p="key" data-key="${n}">${n}</button>`)}
-      <button type="button" data-p="key" data-key="clear" aria-label="Стереть всё">C</button>
+      <button type="button" data-p="key" data-key="clear" aria-label="Стереть всё">×</button>
       <button type="button" data-p="key" data-key="0">0</button>
       <button type="button" data-p="key" data-key="back" aria-label="Стереть цифру">⌫</button></div>
     <div class="sheet-actions is-three">
@@ -97,7 +110,10 @@ function hpSheet(kept: Kept, max: number, value: string): Html {
   );
 }
 
-function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
+const warned = (note: string | null): Html | '' =>
+  note ? h`<p class="sheet-warn" role="alert">${note}</p>` : '';
+
+function shortSheet(sheet: Sheet, kept: Kept, max: number, note: string | null): Html {
   const dice = hitDice(sheet, kept);
   const why = hitDieRefusal(sheet, kept, max);
   const back = featuresAt(sheet).filter(
@@ -112,7 +128,7 @@ function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
   const recovery = featuresAt(sheet).find((f) => f.id === 'arcane-recovery');
   return shell(
     'Короткий отдых',
-    h`<p class="sheet-now">Хиты <b class="sheet-hp">${kept.hp}</b> из ${max}</p>
+    h`${warned(note)}<p class="sheet-now">Хиты <b class="sheet-hp">${kept.hp}</b> из ${max}</p>
     <p class="sheet-hint">Каждая брошенная кость тратится сразу. Полученные хиты сохранятся при закрытии.</p><div class="rest-dice">
       <span>Кости хитов: <b>${dice.left}</b> из ${dice.total} · к${dice.sides} ${signed(mod(sheet.abilities.con))}</span>
       <button type="button" class="roll-pill" data-p="hit-die" ${why ? 'disabled' : ''}>Бросить кость хитов</button>
@@ -127,11 +143,17 @@ function shortSheet(sheet: Sheet, kept: Kept, max: number): Html {
   );
 }
 
-function longSheet(sheet: Sheet, kept: Kept, max: number, gentle: boolean): Html {
+function longSheet(
+  sheet: Sheet,
+  kept: Kept,
+  max: number,
+  gentle: boolean,
+  note: string | null,
+): Html {
   const spellcaster = sheet.spellSlots.max.some((n) => n > 0);
   return shell(
     'Долгий отдых',
-    h`<p>Восемь часов отдыха. Вернётся всё:</p>
+    h`${warned(note)}<p>Восемь часов отдыха. Вернётся всё:</p>
     <ul class="rest-list">
       <li>хиты до ${max}${(kept.temp ?? 0) > 0 ? ', временные хиты пропадут' : ''}</li>
       <li>все кости хитов</li>
@@ -152,6 +174,8 @@ export interface SheetState {
   readonly value: string;
   readonly arg: string;
   readonly note: string | null;
+  /** A page drawn by its own part of the card. */
+  readonly page?: Html;
 }
 
 export function sheetMarkup(
@@ -167,9 +191,9 @@ export function sheetMarkup(
     case 'hp':
       return hpSheet(kept, max, at.value);
     case 'short':
-      return shortSheet(sheet, kept, max);
+      return shortSheet(sheet, kept, max, at.note);
     case 'long':
-      return longSheet(sheet, kept, max, gentle);
+      return longSheet(sheet, kept, max, gentle, at.note);
     case 'coin': {
       const coin = isCoin(at.arg) ? at.arg : 'gp';
       const name = COINS.find((c) => c.id === coin)?.name ?? 'Монеты';
@@ -182,6 +206,17 @@ export function sheetMarkup(
       );
     case 'conditions':
       return shell('Состояния', conditionsSheet(kept));
+    case 'name':
+      return shell(
+        'Имя героя',
+        h`<label class="sheet-field"><span>Как зовут героя за этим столом</span><input class="found-name hero-called" type="text" maxlength="${NAME_MAX}" value="${at.arg}" autocomplete="off" enterkeyhint="done" /></label>
+        <p class="sheet-hint">Имя увидят мастер и стол. Пустое поле вернёт прежнее.</p>
+        <div class="sheet-actions"><button type="button" class="paper-btn is-quiet" data-p="sheet-close">Отмена</button><button type="button" class="paper-btn is-primary" data-p="name-save">Записать</button></div>`,
+      );
+    case 'cast':
+      return shell('Какой ячейкой?', castSheet(sheet, kept, at.arg));
+    case 'rise':
+      return shell('Чем вырос герой', at.page ?? raw(''));
     case 'pause':
       return shell('Попросить паузу', pauseSheet(at.note ?? ''));
     case 'help':

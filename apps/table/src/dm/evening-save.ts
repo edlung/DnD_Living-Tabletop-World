@@ -1,6 +1,6 @@
 import { store } from '../html.ts';
 import { unsaved } from '../keep.ts';
-import { chooseExport } from '../keep-file.ts';
+import { saveStateToFile } from '../keep-file.ts';
 import {
   canKeepByCode,
   codeWords,
@@ -18,11 +18,8 @@ const SERVER_KEY = 'meta:server-saved';
 
 type Toast = (text: string, action?: { label: string; run: () => void }) => void;
 
-/** When the table was last put on the server from this device, or 0. */
-export const serverSaved = (): number => store.get<number>(SERVER_KEY, 0);
-
-export function afterEvening(toast: Toast, campaign: string): void {
-  const ended = 'Вечер закончен. Дальше книгу можно читать — в журнал это не попадёт.';
+export function afterEvening(toast: Toast): void {
+  const ended = 'Вечер закончен. Дальше книгу можно читать — в летопись это не попадёт.';
   const code = myCode();
   if (!code || !canKeepByCode()) {
     toast(
@@ -31,7 +28,8 @@ export function afterEvening(toast: Toast, campaign: string): void {
         ? {
             label: 'Сохранить в файл',
             run: () => {
-              chooseExport(campaign, toast);
+              saveStateToFile();
+              toast('Игра сохранена в файл.');
             },
           }
         : undefined,
@@ -48,7 +46,8 @@ export function afterEvening(toast: Toast, campaign: string): void {
       toast(error instanceof TableCodeError ? error.message : 'Стол не сохранился на сервере.', {
         label: 'Сохранить в файл',
         run: () => {
-          chooseExport(campaign, toast);
+          saveStateToFile();
+          toast('Игра сохранена в файл.');
         },
       });
     });

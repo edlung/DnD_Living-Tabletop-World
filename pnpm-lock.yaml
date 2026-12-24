@@ -55,6 +55,30 @@ importers:
       '@fontsource/bad-script':
         specifier: 5.3.0
         version: 5.3.0
+      '@fontsource/forum':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/jura':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/kurale':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/marck-script':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/old-standard-tt':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/oranienbaum':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/philosopher':
+        specifier: 5.3.1
+        version: 5.3.1
+      '@fontsource/unifrakturcook':
+        specifier: 5.3.1
+        version: 5.3.1
       '@ltw/dice':
         specifier: workspace:*
         version: link:../../packages/dice
@@ -142,6 +166,30 @@ packages:
 
   '@fontsource/bad-script@5.3.0':
     resolution: {integrity: sha512-7MElotXA5LHyvyElVXnwPpT71wYSKLmpvm7TV0e4ahaRP6D1vXocyfHOgENi9MHgRmGxhmz7Gr1fDuji0MNvkQ==}
+
+  '@fontsource/forum@5.3.1':
+    resolution: {integrity: sha512-X9suujOWCk3m6Dlpbvwf5XJPm1XrAwLBhNLiFGcGjDtnON11fNZl+TTwWp98DsM9uDaBkXkTJfyYRUQkHrB/wQ==}
+
+  '@fontsource/jura@5.3.1':
+    resolution: {integrity: sha512-RMQ9IA5r9DPQG+vYQuMxlCnd5Z9ugtrHnoMkC0rxPl7klQiQw1Ralfrz+dvnkcWH87rtmbI/2MOgX5dN8vMSmA==}
+
+  '@fontsource/kurale@5.3.1':
+    resolution: {integrity: sha512-qbFmsHGP1FdZOAx+sCI+sy9zpwHGQ1PbOGR9U18QoctBUZ4Hyur1PSZdyW6woNmqR1ClHV/ekJN8LdXShPTtqw==}
+
+  '@fontsource/marck-script@5.3.1':
+    resolution: {integrity: sha512-SjfxAE6wYSLUpckaW4TL4Hlun2/otkETz/7ej6gfiNSK2jv4D6q2ZQoIQmfnZt4kZEfYFDEsLKSO+qxqYpDovg==}
+
+  '@fontsource/old-standard-tt@5.3.1':
+    resolution: {integrity: sha512-8Yo61jl479XLeEOxOMBDKff0v3hw8LcrXwt5NQ9pXcCZmpwv5/cd4sz92s5q5izAjOclJNJ+cxsMGkd0wJLTYQ==}
+
+  '@fontsource/oranienbaum@5.3.1':
+    resolution: {integrity: sha512-awWcQAcVOyodAX8Y7pU9Ej89jlNvfYt+tc7rUFZv3ecci1f29YZ4gLG5kHqjXWfx9OF5Et6iCBM2F8LMOHQsbw==}
+
+  '@fontsource/philosopher@5.3.1':
+    resolution: {integrity: sha512-sOWBVAIFyszuwZ0Ss0IChSwXVBGALPolnm3YyeMuU9/0foyAxHRnUTP3VlplVRTK+YfmK05q44y0XiuIOLl63Q==}
+
+  '@fontsource/unifrakturcook@5.3.1':
+    resolution: {integrity: sha512-9F/v7UhJiSjl2yatGLooZkShEOsYiqx6roWc63nMbNyjjog3ntdBnS0PhjYP1ej+damjnxApnl1z4h1QCQ8CeQ==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1192,6 +1240,22 @@ snapshots:
       levn: 0.4.1
 
   '@fontsource/bad-script@5.3.0': {}
+
+  '@fontsource/forum@5.3.1': {}
+
+  '@fontsource/jura@5.3.1': {}
+
+  '@fontsource/kurale@5.3.1': {}
+
+  '@fontsource/marck-script@5.3.1': {}
+
+  '@fontsource/old-standard-tt@5.3.1': {}
+
+  '@fontsource/oranienbaum@5.3.1': {}
+
+  '@fontsource/philosopher@5.3.1': {}
+
+  '@fontsource/unifrakturcook@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

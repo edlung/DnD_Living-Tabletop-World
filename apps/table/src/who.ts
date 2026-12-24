@@ -1,3 +1,5 @@
+import { freeCellNear } from './fight/rules.ts';
+
 /**
  * Who plays (offline Stage 1630, ADR 0101). A book's smallest table is three, and the owner's own
  * table of three is two men and a woman: the three heroes a book offers first are two men and a
@@ -84,4 +86,42 @@ export function seated<T extends { readonly entity: string; readonly side: strin
     const hero = coming.shift();
     return hero === undefined ? [] : [{ ...c, entity: hero }];
   });
+}
+
+/**
+ * The seats of a table larger than the fight was written for (ADR 0122): whoever has none stands
+ * beside the party, on the nearest free square of the board.
+ */
+export function crowded<
+  T extends {
+    readonly entity: string;
+    readonly side: string;
+    readonly position: { readonly x: number; readonly y: number };
+  },
+>(combatants: readonly T[], who: readonly string[], [w, h]: readonly [number, number]): T[] {
+  const all = [...combatants];
+  const party = combatants.filter((c) => c.side === 'party');
+  const [first] = party;
+  if (!first) return all;
+  const missing = who.filter((key) => !party.some((c) => c.entity === key));
+  // Not at the very edge while there is room inside: half a figure would hang over it.
+  const edge = [
+    ...Array.from({ length: w }, (_, x) => [
+      { x, y: 0 },
+      { x, y: h - 1 },
+    ]).flat(),
+    ...Array.from({ length: h }, (_, y) => [
+      { x: 0, y },
+      { x: w - 1, y },
+    ]).flat(),
+  ];
+  missing.forEach((entity, i) => {
+    const beside = party[i % party.length] ?? first;
+    const taken = all.map((c) => c.position);
+    const inside = freeCellNear(beside.position, w, h, [...taken, ...edge]);
+    const full = taken.some((c) => c.x === inside.x && c.y === inside.y);
+    const position = full ? freeCellNear(beside.position, w, h, taken) : inside;
+    all.push({ ...beside, entity, position });
+  });
+  return all;
 }

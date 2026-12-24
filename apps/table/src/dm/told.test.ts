@@ -19,7 +19,10 @@ const book = {
   id: 'test',
   title: 'Маяк Между Ветрами',
   places: { harbor: { name: 'Гавань' }, pier: { name: 'Пристань' } },
-  heroes: [{ name: 'Финн' }, { name: 'Тэс' }],
+  heroes: [
+    { key: 'finn', name: 'Финн' },
+    { key: 'tess', name: 'Тэс' },
+  ],
   chapters: [
     {
       number: 1,
@@ -55,6 +58,19 @@ const evening: JournalLine[] = [
 ];
 
 describe('what the table is told of its evenings', () => {
+  it('remembers the level the heroes rose to, unless the master thought again', () => {
+    const up = (at: number, bright: string): JournalLine => ({
+      at: day + at * M,
+      kind: 'note',
+      text: 'Герои поднялись: 4-й уровень',
+      bright,
+    });
+    const rose = [...evening, up(160, 'up:герои поднялись на 4-й уровень')];
+    expect(toldTonight(book, rose).lines).toContain('Запомнится: герои поднялись на 4-й уровень');
+    const back = [...rose, up(161, '-up:герои поднялись на 4-й уровень')];
+    expect(toldTonight(book, back).lines.join(' ')).not.toContain('поднялись');
+  });
+
   it('tells «в прошлый раз»: where it went, whom it fought, where it stopped', () => {
     expect(toldLast(book, evening)).toEqual({
       kind: 'told',
@@ -66,6 +82,7 @@ describe('what the table is told of its evenings', () => {
         'Бои: Смотрители причала',
         'Остановились: Тихая пристань',
       ],
+      heroes: ['finn', 'tess'],
     });
   });
 
@@ -109,6 +126,7 @@ describe('what the table is told of its evenings', () => {
         'Бросков на столе: 2',
         'Герои: Финн, Тэс',
       ],
+      heroes: ['finn', 'tess'],
     });
     // A book with no fight and no dice says nothing of them.
     expect(toldStory(book, evening.slice(0, 2)).lines).toEqual([

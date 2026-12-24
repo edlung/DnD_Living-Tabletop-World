@@ -1,0 +1,247 @@
+/* The master's dice: a painted tray pushed out from under the book (`master/dice-tray.ts`). */
+.bk-dice {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 24;
+  width: min(1080px, calc(100% - 16px));
+  max-height: 100%;
+  overflow: auto;
+  scrollbar-width: none;
+  padding: clamp(34px, 3vw, 54px) clamp(26px, 5vw, 78px) clamp(20px, 2.2vw, 40px);
+  color: var(--pale);
+  text-shadow: 0 1px 3px #000;
+  background:
+    radial-gradient(90% 120% at 50% 40%, #0000 20%, #000a 100%),
+    linear-gradient(#0003, #0003),
+    var(--a-tray) center / 100% 100%;
+  filter: drop-shadow(0 -10px 26px #000c);
+  transform: translate(-50%, 0);
+  animation: tray-out 0.34s cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+@keyframes tray-out {
+  from {
+    transform: translate(-50%, 60%);
+    opacity: 0;
+  }
+}
+.bk-dice .ink {
+  color: var(--flame);
+}
+.bk-dice .bk-dice-off {
+  position: absolute;
+  right: clamp(26px, 5vw, 78px);
+  top: clamp(12px, 1.2vw, 22px);
+}
+.tray {
+  display: grid;
+  grid-template:
+    'dice dice' auto 'hand go' auto 'log go' auto 'told told' auto / minmax(0, 1fr)
+    auto;
+  gap: 6px clamp(18px, 3vw, 48px);
+  align-items: center;
+}
+.tray-dice {
+  grid-area: dice;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.die-button {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-height: 58px;
+  padding: 4px 0;
+  transition: transform 0.18s;
+}
+.die-lies {
+  --d: clamp(44px, 6.4vw, 98px);
+  position: relative;
+  display: block;
+  width: var(--d);
+  height: var(--d);
+}
+.die-lies.is-pair img {
+  position: absolute;
+  left: -12%;
+  top: 0;
+  width: 78%;
+  height: 78%;
+}
+.die-lies.is-pair img + img {
+  left: 32%;
+  top: 22%;
+}
+.die-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 6px #000c);
+  transition: filter 0.18s;
+}
+.die-button i {
+  font: 400 clamp(17px, 1.5vw, 26px)/1 var(--got);
+  color: var(--gold);
+}
+.die-button:hover {
+  transform: translate(0, -5px) rotate(-4deg);
+}
+.die-button:active {
+  transform: translate(0, 1px) scale(0.95);
+}
+.die-button:hover img,
+.die-button.is-in img {
+  filter: drop-shadow(0 10px 7px #000c) brightness(1.28);
+}
+/* How many of them are in the hand: a drop of the book's wax on the die. */
+.die-count {
+  position: absolute;
+  left: calc(50% + clamp(8px, 1.6vw, 26px));
+  top: 0;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 4px;
+  color: #fff;
+  font: 400 17px/1 var(--got);
+  text-shadow: none;
+  background: radial-gradient(circle at 36% 30%, #fff4, #0000 46%), var(--ground);
+  border-radius: 47% 53% 50% 50% / 52% 47% 53% 48%;
+  box-shadow: 0 2px 5px #000a;
+}
+.tray-hand {
+  grid-area: hand;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 26px;
+}
+.tray-taken {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex: 1 1 100%;
+}
+.tray-taken span {
+  color: var(--pale-2);
+  font-style: italic;
+}
+.tray-formula {
+  font: 400 clamp(24px, 2.3vw, 40px)/1.15 var(--got);
+}
+.tray-mod {
+  display: flex;
+  align-items: center;
+}
+.tray-mod button {
+  width: 44px;
+  height: 44px;
+  font: 400 26px/1 var(--txt);
+  text-align: center;
+}
+.tray-mod button:hover,
+.tray .word:hover {
+  color: #fff;
+}
+.tray-mod-value {
+  min-width: 2.2ch;
+  font: 400 26px/1 var(--got);
+  text-align: center;
+}
+.tray-mode {
+  display: flex;
+  gap: 2px 6px;
+}
+.tray .word {
+  min-height: 44px;
+}
+.tray .word[aria-pressed='true'] {
+  color: #fff;
+  border-color: var(--flame);
+  border-width: 2px 2.5px 1.5px 2px;
+}
+.tray-go {
+  grid-area: go;
+  display: grid;
+  gap: 2px;
+}
+.tray .seal {
+  color: var(--pale);
+}
+.tray .seal span {
+  display: grid;
+}
+.tray .seal small {
+  color: var(--pale-2);
+  font: italic 400 16px/1.2 var(--txt);
+}
+.tray-log-toggle {
+  grid-area: log;
+  justify-self: start;
+}
+/* Something new was thrown by a player since the list was open. */
+.tray-log-toggle[data-news]::after {
+  content: '';
+  width: 9px;
+  height: 9px;
+  background: var(--flame);
+  border-radius: 50%;
+}
+.tray-log {
+  grid-area: told;
+  overflow: auto;
+  max-height: min(190px, 24vh);
+  color: var(--pale-2);
+}
+.tray-log .orn {
+  color: #a98650;
+}
+.tray-log li {
+  display: grid;
+  grid-template-columns: 4.4em 2.4em minmax(0, 1fr);
+  align-items: baseline;
+}
+.tray-log li > span:first-child {
+  font-style: italic;
+}
+.tray-log b {
+  color: var(--pale);
+  font: 400 1.25em/1.2 var(--got);
+}
+@media (max-width: 760px) {
+  .bk-dice {
+    padding: 44px 18px 18px;
+  }
+  .tray {
+    grid-template: 'dice' auto 'hand' auto 'go' auto 'log' auto 'told' auto / minmax(0, 1fr);
+  }
+  .tray-hand {
+    justify-content: space-between;
+    gap: 0 8px;
+  }
+  .tray-taken {
+    flex: 0 1 auto;
+  }
+  .tray-go {
+    grid-template-columns: 1fr 1fr;
+  }
+  .tray .seal.big {
+    align-items: center;
+    min-width: 0;
+    font-size: 18px;
+  }
+  .tray .seal.big img {
+    width: 48px;
+    height: 48px;
+  }
+  .tray .seal small {
+    font-size: 14px;
+  }
+}
+@media (max-height: 560px) {
+  .die-lies {
+    --d: 48px;
+  }
+}

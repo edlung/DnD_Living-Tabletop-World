@@ -25,10 +25,10 @@ import {
 } from './journal.ts';
 import type { Leaf } from './leaves.ts';
 import { decisionPreview } from './postcards.ts';
-import { closeEvening } from './evening-close.ts';
+import { closeEvening, storyBefore } from './evening-close.ts';
 import { afterEvening } from './evening-save.ts';
 import { bindDiaries, diariesMarkup } from './diaries-ui.ts';
-import { paceMarkup, paceOf } from './pace.ts';
+import { paceOf, type Pace } from './pace.ts';
 import { toldLast, toldTonight, type Told } from './told.ts';
 
 /**
@@ -63,11 +63,11 @@ function lastTimeMarkup(
       ${last.scenes.length ? h`<li><b>Сцены:</b> ${last.scenes.slice(-6).join(' → ')}</li>` : ''}
       ${last.fights.length ? h`<li><b>Бои:</b> ${last.fights.join('; ')}</li>` : ''}
       ${last.notes.length ? h`<li><b>Заметки:</b> ${last.notes.join('; ')}</li>` : ''}
-      <li><b>На столе:</b> показано на ТВ — ${last.shown}, бросков — ${last.rolls}</li>
+      <li><b>На столе:</b> показано — ${last.shown}, бросков — ${last.rolls}</li>
     </ul>
     <div class="last-time-acts">
       ${stop >= 0 ? h`<button type="button" class="paper-btn is-primary" data-act="go" data-to="${stop}">Открыть, где остановились</button>` : ''}
-      ${forTable?.lines.length ? castButton(forTable, 'Напомнить столу на ТВ', 'is-wide') : ''}
+      ${forTable?.lines.length ? castButton(forTable, 'Напомнить столу', 'is-wide') : ''}
     </div>
     ${forTable?.lines.length ? h`<p class="muted told-hint">На телевизор уйдут сцены и бои прошлого вечера. Заметки остаются у вас.</p>` : ''}
   </section>`;
@@ -100,14 +100,14 @@ function openJournal(
   layer.className = 'book-overlay';
   layer.innerHTML =
     h`<div class="book-slip journal-slip" role="dialog" aria-modal="true" aria-labelledby="journal-title">
-    <header class="slip-top"><h3 id="journal-title">Журнал вечеров</h3>
+    <header class="slip-top"><h3 id="journal-title">Летопись вечеров</h3>
       <button type="button" class="slip-x" data-journal="close" aria-label="Закрыть">${icon('close')}</button></header>
     <div class="journal-body">
-      ${on ? h`<p class="journal-now"><span>Вечер идёт: книга пишет журнал и считает время.</span>${tonight?.lines.length ? castButton(tonight, 'Итог вечера на ТВ', 'is-wide') : ''}<button type="button" class="paper-btn" data-journal="end">Закончить вечер</button></p>` : ''}
+      ${on ? h`<p class="journal-now"><span>Вечер идёт: книга пишет летопись и считает время.</span>${tonight?.lines.length ? castButton(tonight, 'Итог вечера на стол', 'is-wide') : ''}<button type="button" class="paper-btn" data-journal="end">Закончить вечер</button></p>` : ''}
       ${last ? lastTimeMarkup(last, leaves, before ? toldLast(campaign, before) : null) : ''}
       ${on ? decisionPreview(campaign, evenings(lines).at(-1) ?? []) : ''}
       ${before ? decisionPreview(campaign, before) : ''}
-      ${all.length === 0 ? h`<p class="muted">Журнал пуст. Начните вечер — книга сама запишет открытые сцены, показанное на телевизоре, броски на столе, бои и заметки. Пока вечер не начат, книгу можно читать заранее: в журнал это не попадёт.</p>` : ''}
+      ${all.length === 0 ? h`<p class="muted">Летопись пуста. Начните вечер — книга сама запишет открытые сцены, показанное на столе, броски на столе, бои и заметки. Пока вечер не начат, книгу можно читать заранее: в летопись это не попадёт.</p>` : ''}
       ${all.map((evening, i) => {
         const s = summarize(evening);
         return h`<details class="journal-evening" ${i === 0 ? 'open' : ''}>
@@ -118,7 +118,7 @@ function openJournal(
       })}
       ${raw(diariesMarkup())}
     </div>
-    <p class="note-hint">Журнал видите только вы. Он хранится в этой книге на устройстве и попадает в файл состояния.</p>
+    <p class="note-hint">Летопись видите только вы. Она хранится в этой книге на устройстве и попадает в файл состояния.</p>
   </div>`.text;
   const offDiaries = bindDiaries(layer, campaign);
   const close = (refocus = true) => {
@@ -142,7 +142,7 @@ function openJournal(
       return;
     }
     if (target.closest('[data-journal="end"]')) {
-      if (closeEvening(campaign, leaves, null)) afterEvening(toast, campaign.id);
+      if (closeEvening(campaign, leaves, null)) afterEvening(toast);
       close(false);
       changed();
       openJournal(dm, campaign, leaves, opener, changed, toast);
@@ -188,12 +188,17 @@ function startOf(campaign: Campaign, chapter: number, now: number): number | nul
   return begun ? begun.at - plannedFrom(campaign, chapter, begun.page) * 60_000 : null;
 }
 
+/** How the evening that goes on stands at a scene against the book's plan; null where it cannot be said. */
+export function paceAt(campaign: Campaign, leaf: Leaf, now = Date.now()): Pace | null {
+  if (leaf.kind !== 'scene' || !eveningOn(journalOf(campaign))) return null;
+  const chapter = campaign.chapters.find((c) => c.number === leaf.chapter);
+  const started = startOf(campaign, leaf.chapter, now);
+  return chapter && started !== null ? paceOf(chapter, leaf.page, started, now) : null;
+}
+
 export interface BookJournal {
-  /**
-   * A spread opened: a story's spread is written while an evening goes on, and its pace line comes
-   * back; with no evening on, «Вечер не начат» with «Начать вечер» (or '').
-   */
-  readonly visit: (leaf: Leaf) => string;
+  /** A spread opened: a story's spread is written while an evening goes on. */
+  readonly visit: (leaf: Leaf) => void;
   /**
    * The book's presses: «С этой минуты» (`pace-reset`: the count begins so that this scene is on
    * time), «Начать вечер» (`evening-start`), «Закончить вечер» (`evening-end`).
@@ -204,13 +209,6 @@ export interface BookJournal {
   readonly stop: () => void;
 }
 
-/** In the pace line's place while the DM reads ahead. */
-const idleMarkup = (): string =>
-  h`<p class="pace is-idle" data-state="idle">
-    <span>Вечер не начат: журнал и часы стоят — книгу можно читать заранее.</span>
-    <button type="button" class="pace-reset" data-act="evening-start">Начать вечер</button>
-  </p>`.text;
-
 export function bindJournal(
   dm: HTMLElement,
   campaign: Campaign,
@@ -218,6 +216,13 @@ export function bindJournal(
   toast: (text: string, action?: { label: string; run: () => void }) => void,
   /** The book draws its page again (an evening ended or taken out under it). */
   redraw: () => void,
+  {
+    lastBegins = true,
+    remind = true,
+  }: {
+    readonly lastBegins?: boolean;
+    /** A book that offers it on a page says nothing. */ readonly remind?: boolean;
+  } = {},
 ): BookJournal {
   const open = (opener: HTMLElement | null) => {
     openJournal(dm, campaign, leaves, opener, redraw, toast);
@@ -226,7 +231,7 @@ export function bindJournal(
   const lines = journalOf(campaign);
   const lastAt = lines[lines.length - 1]?.at;
   const last = lastEvening(lines);
-  if (last && lastAt !== undefined && !eveningOn(lines))
+  if (remind && last && lastAt !== undefined && !eveningOn(lines))
     toast(
       `Прошлый вечер за столом — ${when(last.start)}${last.stopped ? `, остановились: ${last.stopped.text}` : ''}.`,
       {
@@ -248,14 +253,17 @@ export function bindJournal(
   const offState = onState(campaign.id, (state) => {
     if (state.campaign !== campaign.id || rehearsing(campaign.id)) return;
     if (state.view.kind === 'cover' || state.view.kind === 'black') return;
+    // The heroes' cards wait for the players before the first word.
+    if (state.view.kind === 'seats') return;
     // «Итог вечера» and «Конец истории» close an evening: shown after its end, they begin no new
-    // one (playtest 2026-12-09, finding 14).
-    const closing = state.view.kind === 'told' && state.view.mark !== 'last';
+    // one (playtest 2026-12-09, finding 14). «В прошлый раз» does, unless the book begins an
+    // evening by a press of its own and reads it while the players sit down.
+    const told = state.view.kind === 'told' && (state.view.mark !== 'last' || !lastBegins);
     write(
       campaign,
       'tv',
-      `На ТВ: ${viewLabel(campaign, state.view)}`,
-      closing ? { begins: false } : {},
+      `На столе: ${viewLabel(campaign, state.view)}`,
+      told ? { begins: false } : {},
     );
   });
   const offRoll = onRoll(campaign.id, (roll) => {
@@ -279,12 +287,12 @@ export function bindJournal(
         campaign: campaign.id,
         kind: 'evening',
         to: null,
-        body: { id: newId(), over: false },
+        body: { id: newId(), over: false, ...storyBefore(campaign) },
       });
     // The table as it was before the evening stays among the device's copies (offline Stage 1540).
     void takeCopy('evening');
     const start = evenings(journalOf(campaign)).at(-1)?.[0]?.at;
-    toast('Вечер начат: книга пишет журнал и считает время.', {
+    toast('Вечер начат: книга пишет летопись и считает время.', {
       label: 'Это проба',
       run: () => {
         if (start !== undefined) dropEvening(campaign, start);
@@ -302,21 +310,12 @@ export function bindJournal(
     open,
     visit: (leaf) => {
       const chapter = story(leaf);
-      if (chapter === null) return '';
-      scene(leaf, chapter, false);
-      if (!eveningOn(journalOf(campaign))) return leaf.kind === 'ending' ? '' : idleMarkup();
-      if (leaf.kind !== 'scene') return '';
-      const now = Date.now();
-      const started = startOf(campaign, chapter, now);
-      const found = campaign.chapters.find((c) => c.number === chapter);
-      return found && started !== null
-        ? paceMarkup(paceOf(found, leaf.page, started, now), found.duration)
-        : '';
+      if (chapter !== null) scene(leaf, chapter, false);
     },
     press: (act, leaf, index) => {
       if (act === 'evening-end') {
         // The table saved to the server by itself where it has a code (offline Stage 1740).
-        if (closeEvening(campaign, leaves, { leaf, index })) afterEvening(toast, campaign.id);
+        if (closeEvening(campaign, leaves, { leaf, index })) afterEvening(toast);
         return;
       }
       const chapter = story(leaf);

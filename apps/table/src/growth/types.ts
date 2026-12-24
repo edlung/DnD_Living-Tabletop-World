@@ -23,6 +23,8 @@ export interface GrowthPath {
   /** The DM's, by a scene's key: where the deed can be played, where the technique fits. */
   readonly deedAt: Readonly<Record<string, string>>;
   readonly skillAt: Readonly<Record<string, string>>;
+  /** The DM's, for a hero no book knows: what kind of scene it is played in (ADR 0123). */
+  readonly anywhere?: { readonly deed: string; readonly skill: string };
 }
 
 export interface HeroGrowth {
@@ -90,8 +92,6 @@ export const pairOf = (key: string): readonly [string, string] => {
   const [a = '', b = ''] = key.split('+');
   return [a, b];
 };
-
-export const inPair = (key: string, hero: string): boolean => pairOf(key).includes(hero);
 
 /** The other hero of a pair. */
 export const partnerIn = (key: string, hero: string): string => {

@@ -75,7 +75,7 @@ export const CONDITIONS: Readonly<Record<ConditionId, ConditionRule>> = {
   },
   paralyzed: {
     name: 'Парализован',
-    line: 'Недееспособен, скорость 0, проваливает спасброски Силы и Ловкости; попадание вблизи — критическое.',
+    line: 'Недееспособен, скорость 0, проваливает спасброски Силы и Ловкости; атаки по нему с преимуществом, попадание вблизи — критическое.',
     against: 'advantage',
     closeCrit: true,
     failsStrDex: true,
@@ -84,7 +84,7 @@ export const CONDITIONS: Readonly<Record<ConditionId, ConditionRule>> = {
   },
   petrified: {
     name: 'Окаменел',
-    line: 'Недееспособен, сопротивление всему урону, проваливает спасброски Силы и Ловкости.',
+    line: 'Недееспособен, скорость 0, проваливает спасброски Силы и Ловкости; атаки по нему с преимуществом; сопротивление всему урону.',
     against: 'advantage',
     failsStrDex: true,
     speedZero: true,

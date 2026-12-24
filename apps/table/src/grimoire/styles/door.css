@@ -1,0 +1,497 @@
+/* The way in: a bookcase in candlelight, and the book taken from it. */
+.door {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--pale-2);
+  background: #0d0705;
+}
+.case {
+  height: 100%;
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  scrollbar-color: #5b3a22 #0000;
+}
+/* Candles somewhere to the left of the case; the room beyond them is dark. */
+.door::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 70% at 12% 0%, #ffb86a26, #0000 70%),
+    radial-gradient(120% 90% at 50% 40%, #0000 55%, #050303d9 100%);
+}
+/* The cornice: two carved ends, and arches between them as many as the window is wide. */
+.case-top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  justify-content: space-between;
+  gap: 0 28px;
+  min-height: var(--tall);
+  padding: calc(var(--tall) * 0.48) calc(var(--tall) * 0.76) calc(var(--tall) * 0.14);
+  text-shadow: 0 1px 4px #000;
+  filter: drop-shadow(0 14px 16px #000b);
+}
+.case-top::before,
+.case-top::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    url('/grimoire/art/case-top-l.webp') left / auto 100% no-repeat,
+    url('/grimoire/art/case-top-r.webp') right / auto 100% no-repeat;
+}
+.case-top::before {
+  inset: 0 calc(var(--tall) * 0.85);
+  background: url('/grimoire/art/case-top-m.webp') left / auto 100% round;
+}
+.case-top h1 {
+  color: var(--gold);
+  font:
+    400 clamp(30px, 2.8vw, 54px)/1 'LTW Gotik',
+    'UnifrakturCook',
+    serif;
+  text-shadow: 0 2px 6px #000;
+}
+.case-top .ink {
+  min-height: 40px;
+  color: var(--flame);
+}
+.case-find {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0 34px;
+}
+.book-find-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--pale-2);
+}
+.case-find input {
+  width: 11em;
+  min-height: 40px;
+  padding: 0 2px;
+  color: var(--pale);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--gold);
+}
+.case-find input::placeholder {
+  color: var(--pale-2);
+  opacity: 0.85;
+}
+/* «Нас четверо, младшему 12 лет»: a sentence with two words to choose. */
+.case-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.case-choice span {
+  color: #cdb68c;
+  font-style: italic;
+}
+.case-choice select {
+  min-height: 40px;
+  padding: 0 26px 0 2px;
+  color: var(--pale);
+  font: inherit;
+  background:
+    linear-gradient(45deg, #0000 50%, var(--gold) 50%) calc(100% - 9px) 55% / 6px 6px no-repeat,
+    linear-gradient(-45deg, #0000 50%, var(--gold) 50%) calc(100% - 3px) 55% / 6px 6px no-repeat;
+  border: 0;
+  border-bottom: 1px solid var(--gold);
+  border-radius: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+.case-choice option {
+  color: #f4e6c4;
+  background: #1c100a;
+}
+.light {
+  color: #cdb68c;
+  font-style: italic;
+}
+.case {
+  --w: clamp(142px, 11.6vw, 232px);
+  --board: calc(var(--w) * 1.5 + clamp(64px, 6vw, 110px));
+  /* How wide the carved posts are at both sides. */
+  --post: clamp(26px, 5.2vw, 120px);
+  --tall: min(calc(var(--post) * 2.36), 20vh);
+}
+/* The case between its posts; a candle on the left, the moon on the right. Under the wood lies its own
+   brown: the candle's light has something to fall on before the picture has come. */
+.case-body {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-height: calc(100% - var(--tall));
+  padding: 0 var(--post);
+  background:
+    url('/grimoire/art/case-post.webp') left top / var(--post) auto repeat-y,
+    url('/grimoire/art/case-post.webp') right top / var(--post) auto repeat-y,
+    linear-gradient(90deg, #7d4517, #553213 22%, #271c14 54%, #1c2330 100%),
+    #3d2820 url('/grimoire/art/case-wall.webp') center top / 1200px auto;
+  background-blend-mode: normal, normal, color-dodge, normal;
+}
+/* Every line of books stands on a board of its own: the picture is one shelf high. */
+.case-row,
+.lying {
+  position: relative;
+  background:
+    url('/grimoire/art/case-shelf.webp') 50% 0 / auto var(--board),
+    radial-gradient(36% 74% at 17% 44%, #ff9d4238, #ff8a2a14 58%, #0000 100%) 0 0 / 100%
+      var(--board);
+}
+/* The post casts a shadow on what stands beside it. */
+.case-body::before {
+  content: '';
+  position: absolute;
+  inset: 0 var(--post);
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #000b, #0000) left / 26px 100% no-repeat,
+    linear-gradient(-90deg, #000d, #0000) right / 40px 100% no-repeat;
+}
+.case-row h2 {
+  position: absolute;
+  left: 22px;
+  top: calc(var(--board) - clamp(20px, 1.62vw, 30px));
+  z-index: 2;
+  padding: 1px 14px 2px;
+  color: #2a1a0c;
+  font: 400 clamp(14px, 1vw, 19px)/1.2 var(--txt);
+  background: linear-gradient(#e6c17a, #a9783a);
+  border-radius: 2px;
+  box-shadow:
+    0 1px 0 #fff3 inset,
+    0 2px 5px #000a;
+}
+.boards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--w), 1fr));
+  grid-auto-rows: var(--board);
+  padding: 0 clamp(8px, 1.8vw, 40px);
+}
+.boards li {
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  /* The book stands on the board, a little behind its front edge. */
+  padding-bottom: calc(var(--board) * 0.078);
+}
+.stand {
+  position: relative;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  perspective: 900px;
+}
+.stand small {
+  position: absolute;
+  right: -2px;
+  top: -4px;
+  z-index: 2;
+  min-width: 30px;
+  padding: 3px 5px 2px;
+  color: #f4e6c4;
+  font: 400 clamp(12px, 0.84vw, 16px)/1.1 var(--txt);
+  text-align: center;
+  background: #1c100ae0;
+  border-radius: 3px;
+}
+/* For how many and for how long: under the pointer, and on every book once the master chooses. */
+.stand em {
+  position: absolute;
+  right: 6%;
+  bottom: 5%;
+  left: 6%;
+  z-index: 2;
+  padding: 5px 4px 6px;
+  color: #f4e6c4;
+  font: 400 clamp(12.5px, 0.9vw, 17px)/1.2 var(--txt);
+  text-align: center;
+  background: #1c100ae8;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
+.stand:hover em,
+.stand:focus-visible em,
+.is-asked .stand em {
+  opacity: 1;
+}
+/* Out of reach without a network. */
+.stand.is-away .tome {
+  filter: grayscale(0.7) brightness(0.5);
+}
+.stand:hover .tome,
+.stand:focus-visible .tome {
+  transform: translate3d(0, -4%, 60px) rotateY(0);
+}
+.stand:hover,
+.stand:focus-visible {
+  z-index: 3;
+  outline: none;
+}
+.stand:focus-visible .tome > img {
+  box-shadow: 0 0 0 3px var(--flame);
+}
+.has-ribbon > img {
+  border-bottom-right-radius: 5px;
+}
+/* The book the table stopped at lies apart, with its title. */
+.lying {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 5%;
+  align-items: center;
+  min-height: var(--board);
+  padding: 0 5%;
+}
+/* However tall its words are, it stands on the board under them. */
+.lying {
+  background-repeat: repeat-x, no-repeat;
+  background-position:
+    50% 100%,
+    0 100%;
+}
+.lying-book {
+  align-self: end;
+  padding-bottom: calc(var(--board) * 0.078);
+  perspective: 900px;
+}
+.lying-book .tome {
+  transform: rotateY(-22deg);
+}
+.lying-book:hover .tome {
+  transform: rotateY(-6deg);
+}
+.lying h2 {
+  margin: 2px 0 8px;
+  color: var(--gold);
+  font-size: clamp(28px, 3.2vw, 60px);
+  line-height: 1.05;
+  text-wrap: balance;
+  text-shadow: 0 2px 8px #000;
+}
+.lying .ink,
+.case-going .ink,
+.case-fresh .ink {
+  color: var(--flame);
+  text-shadow: 0 1px 4px #000;
+}
+.lying div > p:not(.light, .words) {
+  max-width: 36em;
+  margin-bottom: 8px;
+  color: var(--pale-2);
+  font-size: clamp(17px, 1.3vw, 25px);
+  line-height: 1.3;
+  text-shadow: 0 1px 4px #000;
+}
+/* Prepared and not saved, with no book to stand by. */
+.case-alone {
+  position: relative;
+  padding: 14px 5% 0;
+  color: var(--pale-2);
+  font-size: clamp(17px, 1.3vw, 25px);
+}
+.case-alone .ink {
+  color: var(--flame);
+}
+.case-none,
+.case-fresh {
+  position: relative;
+  z-index: 2;
+  padding: 60px 5%;
+  color: var(--pale-2);
+  font-size: 1.2em;
+}
+.case-fresh {
+  padding: 26px 5% 8px;
+  font-size: 1em;
+}
+.case-none .word {
+  color: var(--flame);
+}
+/* The foot of the case is a drawer. */
+.case-foot {
+  margin-top: auto;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  justify-items: center;
+  padding: clamp(10px, 1.2vw, 24px) 1.4% clamp(20px, 2.4vw, 48px);
+  background: linear-gradient(#000a, #0007);
+}
+.case-drawer {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100%, 1240px);
+  color: var(--pale-2);
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.25, 1),
+    filter 0.35s;
+  filter: drop-shadow(0 10px 12px #000c);
+}
+.case-drawer > * {
+  grid-area: 1 / 1;
+}
+.case-drawer img {
+  width: 100%;
+  height: auto;
+}
+.case-drawer > span {
+  display: grid;
+  gap: 4px;
+  width: 27%;
+  margin-top: 4.6%;
+  text-shadow: 0 1px 4px #000;
+}
+.case-drawer b {
+  color: var(--gold);
+  font:
+    400 clamp(17px, 2.5vw, 38px)/1.05 'LTW Gotik',
+    'UnifrakturCook',
+    serif;
+}
+.case-drawer small {
+  font: italic 400 clamp(12px, 1.12vw, 18px)/1.2 var(--txt);
+}
+.case-drawer:hover,
+.case-drawer:focus-visible {
+  transform: scale(1.018) translate(0, 3px);
+  filter: drop-shadow(0 18px 18px #000d) brightness(1.14);
+}
+@media (min-width: 1900px) {
+  .case-top,
+  .lying .words {
+    font-size: 25px;
+  }
+}
+@media (max-width: 1190px) {
+  /* A tablet held wide: the key stays in the row of the words. */
+  .case-top,
+  .case-find {
+    column-gap: 14px;
+  }
+  .case-find input {
+    width: 7.6em;
+  }
+}
+@media (max-width: 1020px) {
+  /* The words do not fit on the cornice: they stand on the wall under it. */
+  .case {
+    --post: 30px;
+    --tall: 116px;
+  }
+  .case-top {
+    display: grid;
+    grid-template: var(--tall) auto / 1fr auto;
+    gap: 0;
+    padding: 0;
+    background: #120a06;
+    filter: none;
+  }
+  .case-top::before,
+  .case-top::after {
+    bottom: auto;
+    height: var(--tall);
+    z-index: 0;
+  }
+  .case-top > * {
+    position: relative;
+    z-index: 1;
+  }
+  .case-top h1 {
+    padding: 63px 0 0 92px;
+  }
+  .case-key {
+    align-self: start;
+    margin: 63px 92px 0 0;
+  }
+  .case-key {
+    grid-area: 1 / 2;
+  }
+  .case-find {
+    grid-area: 2 / 1 / 3 / 3;
+    gap: 0 20px;
+    padding: 4px 16px 10px;
+  }
+}
+@media (max-width: 700px) {
+  .case {
+    --post: 18px;
+  }
+  .lying {
+    padding: 0 12px;
+    gap: 0 16px;
+  }
+  .lying {
+    background-size:
+      auto 100%,
+      100% 100%;
+  }
+  .lying .ink span {
+    white-space: nowrap;
+  }
+  .lying > div {
+    align-self: start;
+    padding: 14px 0 44px;
+  }
+  .lying h2 {
+    font-size: 24px;
+  }
+  .case-drawer small {
+    display: none;
+  }
+  .lying div > p:not(.light, .words) {
+    font-size: 16px;
+    line-height: 1.22;
+  }
+  .case-find input {
+    width: 100%;
+  }
+  .book-find-field {
+    flex: 1 1 100%;
+  }
+  .book-find-field input {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+@media (max-width: 360px) {
+  .case-top h1 {
+    padding-left: 86px;
+    font-size: 25px;
+  }
+  .case-top .case-key {
+    margin-right: 86px;
+    font-size: 0.86em;
+  }
+  .case-key .gl {
+    display: none;
+  }
+  .lying-book {
+    --w: 106px;
+  }
+  .lying h2 {
+    font-size: 20px;
+  }
+}

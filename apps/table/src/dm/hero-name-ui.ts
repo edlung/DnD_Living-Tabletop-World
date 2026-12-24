@@ -23,7 +23,7 @@ export function nameAction(campaign: Campaign, act: string, target: HTMLElement)
     <header class="slip-top"><div><span class="eyebrow">В книге: ${own}</span><h3 id="name-title">Имя героя</h3></div>
       <button type="button" class="slip-x" data-name="cancel" aria-label="Закрыть">${icon('close')}</button></header>
     <label class="note-field"><span class="sr-only">Имя героя</span><input type="text" maxlength="${NAME_MAX}" value="${hero.name}" autocomplete="off" enterkeyhint="done" /></label>
-    <p class="note-hint">Имя увидят стол на телевизоре и игрок на своей карточке: телефон получит его сам, если на связи, или по QR-коду героя.</p>
+    <p class="note-hint">Имя увидят стол на телевизоре и игрок на своём листе: телефон получит его сам, если на связи, или по QR-коду героя.</p>
     <div class="slip-actions">
       ${givenName(campaign.id, hero.key) ? h`<button type="button" class="paper-btn is-quiet" data-name="own">Вернуть имя из книги</button>` : ''}
       <button type="button" class="paper-btn is-quiet" data-name="cancel">Отмена</button>

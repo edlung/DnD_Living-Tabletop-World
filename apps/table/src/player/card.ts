@@ -1,48 +1,41 @@
-import { dieFace, skillArt } from '../art.ts';
 import { dress, type Campaign, type Hero } from '../data.ts';
 import { setSound, soundOn } from '../sound.ts';
-import { h, icon, must, paragraphs, raw, store, type Html } from '../html.ts';
+import { h, icon, must, raw, store, type Html } from '../html.ts';
 import { parse, roll, type RollSpec, type Sides } from '../roll.ts';
-import {
-  abilityMod,
-  initiative,
-  level,
-  passivePerception,
-  proficiency,
-  saveBonus,
-  skillBonus,
-  weaponRoll,
-} from '../sheet.ts';
-import { ABILITIES, ABILITY, CLASSES, SKILLS, WEAPONS, signed } from '../words.ts';
+import { level, weaponRoll } from '../sheet.ts';
+import { WEAPONS, signed } from '../words.ts';
 import { closeThrow, openThrow } from './throw.ts';
-import { atLevel, cardLevel, MAX_LEVEL } from '../levels.ts';
+import { cardLevel } from '../levels.ts';
+import { grownTo } from '../risen.ts';
 import { pendingDamage, hurtReceipts } from './card-hurt.ts';
 import { noDice, requestStatus } from './card-hand.ts';
 import { bindCardLink } from './card-link.ts';
 import { listenCards } from '../remote/relay.ts';
 import { GROWTH_WORD } from '../remote/growth.ts';
 import { deathSave } from '../fight/rules.ts';
-import { downMarkup, NO_SAVES, settled } from './death.ts';
+import { NO_SAVES, settled } from './death.ts';
 import { joinedRoom, sendsToTv, setSendsToTv } from '../remote/room.ts';
-import { featuresPanel, hpNote, inspirationChip, restPanel } from './card-parts.ts';
 import { bindComfort } from './card-comfort.ts';
-import { conditionRow, itemsPanel, pursePanel } from './card-belongings.ts';
-import { speedOf } from './ailments.ts';
 import { cardRoll } from './card-roll.ts';
 import { keepAwake } from '../awake.ts';
 import { takeDamage, type Kept } from './hero-state.ts';
 import { bindKeep } from './card-keep.ts';
 import { thisDevice } from './device.ts';
-import { spellsPanel } from './card-spells.ts';
-import { helpChip } from './card-help.ts';
-import { levelLed, tableHeard, withClassWord } from './card-table.ts';
-import { bindJumps, jumpsNav } from './card-jumps.ts';
+import { callHero, levelLed, tableHeard, withClassWord } from './card-table.ts';
+import { bindJumps } from './card-jumps.ts';
+import { bring } from './card-steady.ts';
 import { bindTell } from './card-tell.ts';
 import { givenName } from '../hero-names.ts';
-import { critNote, keptD20, classLine, survivor } from './subclass.ts';
+import { critNote, keptD20, survivor } from './subclass.ts';
 import { caption, lastRoll, THROW_HOLD_MS } from './card-last.ts';
 import { askPause } from './card-pause.ts';
-import { bindGrowth, growthPlace } from './card-growth.ts';
+import { bindGrowth } from './card-growth.ts';
+import { paintCast, turnSlot } from './card-cast.ts';
+import { damageNow, heardAttack, paintCrit } from './card-crit.ts';
+import { bindFocus } from './card-focus.ts';
+import { masteryOf } from './mastery.ts';
+import { OWN_WORD, ownHeard } from './card-own.ts';
+import { bindRise, RISE_WORD, risesHeard } from './card-rise.ts';
 
 /**
  * The player's screen (docs/OFFLINE_TABLE_PLAN.md §5): the hero's card in the campaign's style on
@@ -53,130 +46,46 @@ import { bindGrowth, growthPlace } from './card-growth.ts';
  * their uses, both rests with Hit Point Dice, Heroic Inspiration and the table's link in words.
  */
 
-const SIDES: readonly Sides[] = [4, 6, 8, 10, 12, 20, 100];
+export const SIDES: readonly Sides[] = [4, 6, 8, 10, 12, 20, 100];
 
 /** «Пауза» (offline Stage 1360): a call to the book without a name, only when the phone joined a room. */
-function pauseButton(campaign: Campaign): Html {
+export function pauseButton(campaign: Campaign): Html {
   if (!joinedRoom(campaign.id)) return raw('');
   return h`<button type="button" class="tool is-named ask-pause" data-p="sheet" data-sheet="pause" aria-label="Попросить паузу" title="Попросить паузу">${icon('pause')}<span>Пауза</span></button>`;
 }
 
 /** «На ТВ» on the card (ADR 0077): only when the phone joined a table's room. */
-function tvToggle(campaign: Campaign): Html {
+export function tvToggle(campaign: Campaign): Html {
   if (!joinedRoom(campaign.id)) return raw('');
   const on = sendsToTv(campaign.id);
-  return h`<button type="button" class="tool to-tv" data-p="totv" aria-pressed="${String(on)}" title="${on ? 'Броски видны на телевизоре' : 'Броски только на этом телефоне'}">${icon('tv')}<span>На ТВ</span><i class="link-dot" aria-hidden="true"></i></button>`;
+  return h`<button type="button" class="tool to-tv" data-p="totv" aria-pressed="${String(on)}" title="${on ? 'Броски видны на телевизоре' : 'Броски только на этом телефоне'}">${icon('tv')}<span>На стол</span><i class="link-dot" aria-hidden="true"></i></button>`;
 }
 
-function cardMarkup(campaign: Campaign, hero: Hero, kept: Kept, lowest: number): Html {
+/** How a card is drawn: the hero, what the phone keeps, the lowest level it may go down to. */
+export type CardFace = (campaign: Campaign, hero: Hero, kept: Kept, lowest: number) => Html;
+
+/** The attacks of a hero's weapons, a press each for the blow and its damage. */
+export function attacksPanel(hero: Hero): Html {
   const s = hero.sheet;
-  // The DM's book leads the level once this phone has heard it (offline Stage 1490).
-  const led = Boolean(joinedRoom(campaign.id)) && levelLed(campaign.id);
-  const classes = classLine(s);
-  const skills = Object.entries(SKILLS).sort((a, b) => a[1].name.localeCompare(b[1].name, 'ru'));
-  return h`<div class="player-scroll">
-    <div class="player-head"><header class="player-top">
-      <button type="button" class="dm-home" data-p="sheet" data-sheet="leave" data-arg="#player-${campaign.id}" aria-label="Другой герой" title="Другой герой">${icon('left')}</button>
-      <span class="player-campaign">${campaign.title}</span>
-      <span class="player-tools">${tvToggle(campaign)}${pauseButton(campaign)}<button type="button" class="tool is-named" data-p="sound" aria-label="Звук кубиков" aria-pressed="${String(soundOn())}">${icon(soundOn() ? 'sound' : 'mute')}<span>Звук</span></button></span>
-    </header>${jumpsNav()}
-    <p class="turn-line" role="status" aria-live="polite" hidden></p>
-    <p class="last-roll" hidden></p></div>
-    <p class="tv-heard" role="status" aria-live="polite"></p>
-    <div class="keep-note" role="status" hidden></div>
-    <div class="sheet"><div class="sheet-side">
-    <section class="hero-plate">
-      ${hero.img ? h`<img class="hero-art" src="${hero.img.src}" alt="" />` : ''}
-      <div class="hero-name-plate"><span class="eyebrow">${classes}</span><h1>${hero.name}</h1></div>
-    </section>
-    <div class="player-level" role="group" aria-label="Уровень героя">
-      <span>Уровень</span>
-      ${
-        led
-          ? h`<b>${level(s)}</b><small class="level-led">ведёт мастер</small>`
-          : h`<button type="button" data-p="level" data-delta="-1" aria-label="Уровень ниже" ${level(s) <= lowest ? 'disabled' : ''}>${icon('minus')}</button>
-      <b>${level(s)}</b>
-      <button type="button" data-p="level" data-delta="1" aria-label="Уровень выше" ${level(s) >= MAX_LEVEL ? 'disabled' : ''}>${icon('plus')}</button>`
-      }
-      ${inspirationChip(kept)}${helpChip()}
-    </div>
-    <section class="vitals">
-      <div class="vital shield"><b>${s.armorClass}</b><span>КД</span></div>
-      <div class="vital hp" aria-label="Хиты">
-        <button type="button" data-p="hp" data-delta="-1" aria-label="Минус хит">${icon('minus')}</button>
-        <button type="button" class="hp-open" data-p="sheet" data-sheet="hp" aria-label="Хиты: ввести урон, лечение или временные"><b class="hp-now">${kept.hp}</b><span class="hp-note">${hpNote(kept, s.hitPoints.max)}</span><span>Хиты</span></button>
-        <button type="button" data-p="hp" data-delta="1" aria-label="Плюс хит">${icon('plus')}</button>
-      </div>
-      <div class="vital"><b class="speed-now">${speedOf(kept, s.speedFt)}</b><span>футов</span></div>
-      <button type="button" class="vital is-roll" data-p="roll" data-formula="1к20${signed(initiative(s)).replace('−', '-')}" data-label="Инициатива" data-d20="1" data-check="1"><b>${signed(initiative(s))}</b><span>Инициатива</span></button>
-    </section>
-    ${conditionRow(kept)}
-    <div class="death-slot">${kept.hp === 0 ? downMarkup(kept.saves ?? NO_SAVES, campaign.noDeathSaves === true) : ''}</div>
-    </div><div class="sheet-main">
-    <section class="panel attacks" data-part="attacks"><h2>Атаки</h2><p class="attacks-down" role="note">Хиты на нуле: герой без сознания и не атакует.</p>${(s.attacksPerAction ?? 1) > 1 ? h`<p class="muted attacks-note">Атак за одно действие «Атака»: ${s.attacksPerAction ?? 1}</p>` : ''}<div class="weapons">${hero.weapons.map(
-      (w) => {
-        const r = weaponRoll(s, w.id);
-        const weapon = WEAPONS[w.id];
-        if (!r || !weapon) return raw('');
-        return h`<article class="weapon">${w.art ? h`<img src="${w.art.src}" alt="" />` : ''}<div><h3>${weapon.name}</h3><p>${weapon.ranged ? 'дальнобойное' : 'рукопашное'} · ${weapon.type}</p></div>
+  return h`<section class="panel attacks" data-part="attacks"><h2>Атаки</h2><p class="attacks-down" role="note">Хиты на нуле: герой без сознания и не атакует.</p>${(s.attacksPerAction ?? 1) > 1 ? h`<p class="muted attacks-note">Атак за одно действие «Атака»: ${s.attacksPerAction ?? 1}</p>` : ''}<div class="weapons">${hero.weapons.map(
+    (w) => {
+      const r = weaponRoll(s, w.id);
+      const weapon = WEAPONS[w.id];
+      if (!r || !weapon) return raw('');
+      const skill = masteryOf(s, w.id);
+      return h`<article class="weapon">${w.art ? h`<img src="${w.art.src}" alt="" />` : ''}<div><h3>${weapon.name}</h3><p>${weapon.ranged ? 'дальнобойное' : 'рукопашное'} · ${weapon.type}</p>${skill ? h`<p class="mastery"><b>${skill.name}:</b> ${skill.text}</p>` : ''}</div>
         <button type="button" class="roll-pill" data-combat data-p="roll" data-formula="1к20${signed(r.attack).replace('−', '-')}" data-label="${weapon.name}: атака" data-d20="1">Атака ${signed(r.attack)}</button>
         <button type="button" class="roll-pill is-damage" data-combat data-p="roll" data-formula="${r.damage.replace('−', '-')}" data-label="${weapon.name}: урон">Урон ${r.damage}</button></article>`;
-      },
-    )}</div></section>
-    ${featuresPanel(s, kept)}
-    ${spellsPanel(hero, kept)}
-    <section class="panel checks" aria-label="Характеристики и спасброски"><h2>Характеристики</h2><div class="abilities">${ABILITIES.map(
-      (a) => {
-        const m = abilityMod(s, a);
-        const save = saveBonus(s, a);
-        const art = skillArt(campaign.ui, a);
-        return h`<div class="ability">
-        <button type="button" class="ability-check" data-p="roll" data-formula="1к20${signed(m).replace('−', '-')}" data-label="Проверка: ${ABILITY[a].name}" data-d20="1" data-check="1">
-          ${art ? h`<img class="ability-icon" src="${art}" alt="" />` : ''}<span class="ability-name">${ABILITY[a].name}</span><b>${signed(m)}</b><small>${s.abilities[a]}</small></button>
-        <button type="button" aria-label="Спасбросок: ${ABILITY[a].name} ${signed(save)}" class="ability-save ${s.savingThrows.includes(a) ? 'is-proficient' : ''}" data-p="roll" data-formula="1к20${signed(save).replace('−', '-')}" data-label="Спасбросок: ${ABILITY[a].name}" data-d20="1" data-save="${a}">спас ${signed(save)}</button>
-      </div>`;
-      },
-    )}</div>
-    <p class="player-note save-result" role="status" hidden></p>
-    <p class="player-note">Бонус мастерства ${signed(proficiency(s))} · Пассивная внимательность ${passivePerception(s)}</p></section>
-    <section class="panel skills-panel"><h2>Навыки</h2><ul class="skills">${skills.map(
-      ([id, skill]) => {
-        const bonus = skillBonus(s, id);
-        const mark = s.skills.expertise.includes(id)
-          ? 'is-expert'
-          : s.skills.proficient.includes(id)
-            ? 'is-proficient'
-            : '';
-        const art = skillArt(campaign.ui, id);
-        const status = mark === 'is-expert' ? 'экспертиза' : mark ? 'владение' : '';
-        return h`<li><button type="button" class="${mark}" data-p="roll" data-formula="1к20${signed(bonus).replace('−', '-')}" data-label="${skill.name}" data-d20="1" data-check="1" aria-label="${skill.name} ${signed(bonus)}${status ? `, ${status}` : ''}">
-        ${art ? h`<img src="${art}" alt="" />` : h`<i></i>`}<span class="skill-name">${skill.name}<small>${ABILITY[skill.ability].short}${status ? h`<span class="skill-status"> · ${status}</span>` : ''}</small></span><b>${signed(bonus)}</b></button></li>`;
-      },
-    )}</ul></section>
-    ${restPanel(s, kept)}
-    ${pursePanel(kept)}
-    ${itemsPanel(hero.items, kept)}
-    <div class="from-dm-slot"></div>
-    ${growthPlace(campaign, hero.key)}
-    <section class="panel story"><h2>Кто ты</h2>${paragraphs(hero.description)}</section>
-    <p class="keep-line" role="status"></p>
-  </div></div>
-  </div>
-  <nav class="player-dice" aria-label="Кубики">
-    <div class="player-mode" role="group" aria-label="Преимущество или помеха">
-      <button type="button" data-p="mode" data-mode="advantage" aria-pressed="false">Преим.</button>
-      <button type="button" data-p="mode" data-mode="disadvantage" aria-pressed="false">Помеха</button>
-    </div>
-    <div class="player-free">${SIDES.map((d) => h`<button type="button" class="die-button" data-p="roll" data-formula="1к${d}" data-label="к${d}" ${d === 20 ? raw('data-d20="1"') : ''}>${dieFace(campaign.ui, d)}</button>`)}</div>
-  </nav>
-  <div class="sheet-slot"></div>`;
+    },
+  )}</div></section>`;
 }
 
 export function mountPlayer(
   host: HTMLElement,
   campaign: Campaign,
   written: Hero,
-  from = 0,
+  from: number,
+  face: CardFace,
 ): () => void {
   // The hero's level: the code's or the table's, or what the player set on this phone, never below
   // the campaign's own (offline Stage 1310).
@@ -189,16 +98,15 @@ export function mountPlayer(
     !!joinedRoom(campaign.id) && levelLed(campaign.id),
   );
   // The name the table gave the hero, from its QR code or the DM's book (offline Stage 1490).
+  const key = `hero:${campaign.id}:${written.key}`;
+  const had = store.get<Kept | null>(key, null);
   const hero: Hero = {
-    ...written,
+    ...grownTo(written, at, had?.rises),
     name: givenName(campaign.id, written.key) ?? written.name,
-    sheet: atLevel(written.sheet, at),
   };
   const max = hero.sheet.hitPoints.max;
   const gentle = campaign.noDeathSaves === true;
-  const key = `hero:${campaign.id}:${hero.key}`;
   const untouched: Kept = { hp: max, slots: [], max };
-  const had = store.get<Kept | null>(key, null);
   const found = had ?? untouched;
   let kept: Kept =
     found.max === undefined || found.max === max
@@ -207,7 +115,7 @@ export function mountPlayer(
   store.set(key, kept);
   store.set(`lastlevel:${campaign.id}:${hero.key}`, at);
   let mode: 'advantage' | 'disadvantage' | null = null;
-  host.innerHTML = h`<div class="player">${cardMarkup(campaign, hero, kept, lowest)}</div>`.text;
+  host.innerHTML = h`<div class="player">${face(campaign, hero, kept, lowest)}</div>`.text;
   const root = must<HTMLElement>(host, '.player');
   dress(root, campaign);
   // The hero's copy in the table's book (offline Stage 1440, ADR 0088).
@@ -221,6 +129,10 @@ export function mountPlayer(
     untouched,
     had,
     kept: () => kept,
+    adopt: (next) => {
+      kept = next;
+      store.set(key, next);
+    },
   });
   const save = (next: Kept) => {
     kept = settled(next, gentle);
@@ -257,6 +169,8 @@ export function mountPlayer(
     const who = kind ? `${hero.name} · ${kind}` : hero.name;
     const result = roll(spec);
     const note = critNote(hero.sheet, spec.label, result);
+    heardAttack(hero.sheet, spec.label, result);
+    paintCrit(root);
     // The throw goes by itself, as the TV's does; the result stays in the head (playtest finding 1).
     const publicRoll = { campaign: campaign.id, who, title, result };
     void openThrow(
@@ -283,11 +197,46 @@ export function mountPlayer(
     save,
     throwRoll: (label, formula, combat) => throwRoll(parse(formula, label), combat),
     items: hero.items,
+    rise: bindRise({ hero, stateKey: key, kept: () => kept, save }),
     askPause: () => askPause(campaign.id),
     gentle,
     paths: Boolean(campaign.growth?.heroes[hero.key]),
     hpClosed: (lost) => {
       tell.finishHurt(lost);
+    },
+    rename: (name) => {
+      callHero(
+        {
+          campaign: campaign.id,
+          hero: hero.key,
+          bookName: written.name,
+          stateKey: key,
+          kept: () => kept,
+          save,
+        },
+        name,
+      );
+    },
+    hurt: (amount) => {
+      focus.hurt(amount);
+    },
+  });
+  const focus = bindFocus({
+    root,
+    sheet: hero.sheet,
+    kept: () => kept,
+    change: (next) => {
+      save(next);
+      comfort.refresh();
+    },
+    throwSave: (formula) => {
+      const spec = cardRoll(
+        { formula, label: 'Спасбросок: Телосложение', d20: '1', save: 'con' },
+        hero.sheet,
+        kept,
+        null,
+      );
+      return typeof spec === 'string' ? spec : throwRoll(spec);
     },
   });
   const letSleep = keepAwake();
@@ -308,6 +257,7 @@ export function mountPlayer(
     hurt: (amount) => {
       save(takeDamage(kept, max, amount));
       paintHp();
+      focus.hurt(amount);
     },
   });
   const stopJumps = bindJumps(root);
@@ -319,6 +269,8 @@ export function mountPlayer(
         (heard) => {
           const before = JSON.stringify(kept.fromDm ?? null);
           const next = { conditions: heard.conditions, concentrating: heard.concentrating };
+          // «Nothing ails you» to a sheet that heard nothing yet is no news.
+          if (!kept.fromDm && !heard.conditions.length && !heard.concentrating) return;
           if (JSON.stringify(next) === before) return;
           save({ ...kept, fromDm: next });
           comfort.refresh();
@@ -332,6 +284,8 @@ export function mountPlayer(
               root,
               campaign: campaign.id,
               hero: hero.key,
+              kept: () => kept,
+              save,
               bookName: written.name,
               lowest: printed,
               level: at,
@@ -343,6 +297,9 @@ export function mountPlayer(
         },
         withClassWord(campaign.id, hero, key, (word) => {
           if (word.kind === GROWTH_WORD) growth.heard(word.body);
+          else if (word.kind === RISE_WORD)
+            risesHeard({ hero, stateKey: key, kept: () => kept, save }, word.body);
+          else if (word.kind === OWN_WORD) ownHeard(campaign.id, hero, word.body, key);
           else tell.heard(word);
         }),
       )
@@ -366,7 +323,12 @@ export function mountPlayer(
       return;
     }
     if (what === 'roll') {
-      const result = cardRoll(target.dataset, hero.sheet, kept, mode);
+      const { label = '', formula = '' } = target.dataset;
+      const thrown = {
+        ...Object.fromEntries(Object.entries(target.dataset)),
+        formula: damageNow(label, formula),
+      };
+      const result = cardRoll(thrown, hero.sheet, kept, mode);
       const notice = must<HTMLElement>(root, '.save-result');
       if (typeof result === 'string') {
         const id = target.dataset['askId'];
@@ -376,7 +338,7 @@ export function mountPlayer(
         }
         notice.hidden = false;
         notice.textContent = result;
-        notice.scrollIntoView({ block: 'nearest' });
+        bring(notice, 'nearest');
         return;
       }
       notice.hidden = true;
@@ -414,15 +376,15 @@ export function mountPlayer(
     } else if (what === 'slot') {
       const level = Number(target.dataset['level'] ?? 0);
       const i = Number(target.dataset['i'] ?? 0);
-      const slots = [...kept.slots];
-      slots[level] = (slots[level] ?? 0) > i ? i : i + 1;
-      save({ ...kept, slots });
+      const dark = (kept.slots[level] ?? 0) > i;
+      save(turnSlot(kept, level + 1, dark, hero.sheet.spellSlots.max[level] ?? 0));
       for (const slot of root.querySelectorAll<HTMLElement>(
         `.slot[data-level="${String(level)}"]`,
       )) {
-        slot.classList.toggle('is-spent', Number(slot.dataset['i']) < (slots[level] ?? 0));
+        slot.classList.toggle('is-spent', Number(slot.dataset['i']) < (kept.slots[level] ?? 0));
         slot.setAttribute('aria-pressed', String(slot.classList.contains('is-spent')));
       }
+      paintCast(root, hero.sheet, kept);
     } else if (what === 'level') {
       store.set(levelKey, at + Number(target.dataset['delta'] ?? 0));
       keep.touch();
@@ -439,11 +401,20 @@ export function mountPlayer(
       target.innerHTML = `${icon(soundOn() ? 'sound' : 'mute').text}<span>Звук</span>`;
     }
   });
+  // The player's own words: kept as they are written, sent to the book when the pen rests.
+  root.addEventListener('input', (event) => {
+    const field = event.target;
+    if (!(field instanceof HTMLTextAreaElement)) return;
+    const what = 'notes' in field.dataset ? 'notes' : 'about' in field.dataset ? 'about' : null;
+    if (!what) return;
+    save({ ...kept, [what]: field.value.trim() ? field.value : '' });
+  });
   comfort.paintHp();
   link.tellStatus();
   return () => {
     link.stop();
     comfort.close();
+    focus.stop();
     keep.stop();
     growth.stop();
     stopCards();
@@ -452,20 +423,4 @@ export function mountPlayer(
     letSleep();
     closeThrow();
   };
-}
-
-export function mountPicker(host: HTMLElement, campaign: Campaign): () => void {
-  host.innerHTML = h`<div class="picker">
-    <header class="player-top"><a class="dm-home" href="#start" aria-label="К выбору книги">${icon('left')}</a><span class="player-campaign">${campaign.title}</span><span></span></header>
-    <h1>Кто вы в этой истории?</h1>
-    <p class="muted">Обычно мастер показывает QR-код героя из своей книги. Здесь можно выбрать самому.</p>
-    <div class="picker-grid">${campaign.heroes.map(
-      (hero) => h`<a class="picker-hero" href="#player-${campaign.id}-${hero.key}">
-        ${hero.img ? h`<img src="${hero.img.thumb ?? hero.img.src}" alt="" />` : ''}
-        <span class="picker-name">${hero.name}</span>
-        <span class="picker-class">${hero.sheet.classes.map((c) => CLASSES[c.classId] ?? c.classId).join(', ')}</span></a>`,
-    )}</div>
-  </div>`.text;
-  dress(must<HTMLElement>(host, '.picker'), campaign);
-  return () => undefined;
 }

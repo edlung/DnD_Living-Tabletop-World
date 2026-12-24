@@ -6,6 +6,7 @@ import {
   Hub,
   readConditions,
   readKept,
+  readMove,
   readPause,
   readPost,
   readScreen,
@@ -27,6 +28,7 @@ import { MAX_TABLE_BODY, readSealed, TABLE_ID, type TableStore } from './tables.
  *   bytes, only from an allowed origin) and learns how many books heard it;
  * - `POST /relay/v1/rooms/<room>/status`: a card posts its hero's hit points and death saving
  *   throws (ADR 0078), the same way and under the same limits;
+ * - `POST /relay/v1/rooms/<room>/move`: a card leads its hero's figure to a square; the book decides;
  * - `POST /relay/v1/rooms/<room>/pause`: a card asks the table for a pause, without a name (ADR 0080);
  * - `GET /relay/v1/rooms/<room>/cards`: the players' cards listen (SSE) for what the book sends them;
  * - `POST /relay/v1/rooms/<room>/conditions`: the book posts the heroes' conditions from its fight
@@ -61,7 +63,7 @@ export interface RelayOptions {
 const TABLE_PATH = /^\/relay\/v1\/tables\/([^/]+)$/;
 
 const PATH =
-  /^\/relay\/v1\/rooms\/([^/]+)\/(events|rolls|status|pause|cards|conditions|kept|restore|table|tv|screen|tell)$/;
+  /^\/relay\/v1\/rooms\/([^/]+)\/(events|rolls|status|pause|cards|conditions|kept|restore|table|tv|screen|tell|move)$/;
 
 function answer(res: ServerResponse, status: number, body: unknown): void {
   const text = JSON.stringify(body);
@@ -168,17 +170,19 @@ export function createRelay(options: RelayOptions): Server {
         ? readPost(text)
         : kind === 'status'
           ? readStatus(text)
-          : kind === 'pause'
-            ? readPause(text)
-            : copy
-              ? readKept(text, kind === 'restore')
-              : kind === 'table'
-                ? readTable(text)
-                : kind === 'screen'
-                  ? readScreen(text)
-                  : kind === 'tell'
-                    ? readTell(text)
-                    : readConditions(text);
+          : kind === 'move'
+            ? readMove(text)
+            : kind === 'pause'
+              ? readPause(text)
+              : copy
+                ? readKept(text, kind === 'restore')
+                : kind === 'table'
+                  ? readTable(text)
+                  : kind === 'screen'
+                    ? readScreen(text)
+                    : kind === 'tell'
+                      ? readTell(text)
+                      : readConditions(text);
     if (!data) {
       answer(res, 400, { error: 'shape' });
       return;
@@ -263,6 +267,8 @@ export function createRelay(options: RelayOptions): Server {
       void post(req, res, room, 'roll');
     } else if (match[2] === 'status' && req.method === 'POST') {
       void post(req, res, room, 'status');
+    } else if (match[2] === 'move' && req.method === 'POST') {
+      void post(req, res, room, 'move');
     } else if (match[2] === 'pause' && req.method === 'POST') {
       void post(req, res, room, 'pause');
     } else if (match[2] === 'cards' && req.method === 'GET') {

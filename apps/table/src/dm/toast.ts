@@ -1,11 +1,16 @@
 import { h } from '../html.ts';
 
-export type Toast = (text: string, action?: { label: string; run: () => void }) => void;
+/** `ms`: how long it stays; six seconds when nothing is said. */
+export type Toast = (
+  text: string,
+  action?: { label: string; run: () => void },
+  ms?: number,
+) => void;
 
 /** The book's short messages at its foot: six seconds each, with one thing to do at most. */
 export const toaster =
   (toasts: HTMLElement): Toast =>
-  (text, action) => {
+  (text, action, ms = 6000) => {
     const item = document.createElement('div');
     item.className = 'toast';
     item.innerHTML =
@@ -17,5 +22,5 @@ export const toaster =
     toasts.append(item);
     window.setTimeout(() => {
       item.remove();
-    }, 6000);
+    }, ms);
   };

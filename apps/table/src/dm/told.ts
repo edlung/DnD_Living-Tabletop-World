@@ -42,13 +42,21 @@ export function row(names: readonly string[], sep: string, room: number): string
 const SCENES = 150;
 const REST = 110;
 const line = (label: string, names: readonly string[], sep: string, room = REST): string =>
-  names.length ? `${label}: ${row(names, sep, room - label.length - 2)}` : '';
+  names.length
+    ? `${label}: ${row(
+        // «чайник себе.; Вечер»: a name that ends a sentence of its own does not end this one.
+        names.map((name) => name.replace(/[.;,]\s*$/, '')),
+        sep,
+        room - label.length - 2,
+      )}`
+    : '';
 
 /** A scene's own name from its journal line (`Вечер первый · Тихий причал`); '' for an opening or a finale. */
 function sceneName(text: string): string {
   const at = text.indexOf(' · ');
   const name = at < 0 ? '' : text.slice(at + 3);
-  return name === 'финал' ? '' : name;
+  // «финал»: how an evening's last page was written down before.
+  return name === 'финал' || name === 'конец вечера' ? '' : name;
 }
 
 function scenesOf(lines: readonly JournalLine[]): string[] {
@@ -64,7 +72,11 @@ function scenesOf(lines: readonly JournalLine[]): string[] {
 function fightsOf(lines: readonly JournalLine[]): string[] {
   const names: string[] = [];
   for (const line of lines) {
-    const name = line.kind === 'fight' ? /^Бой «(.+?)»/.exec(line.text)?.[1] : undefined;
+    const name =
+      line.kind === 'fight'
+        ? (/^Бой «(.+?)»/.exec(line.text)?.[1] ??
+          (/^Бой не по книге/.test(line.text) ? 'драка не по книге' : undefined))
+        : undefined;
     if (name && !names.includes(name)) names.push(name);
   }
   return names;
@@ -94,8 +106,10 @@ function marked(lines: readonly JournalLine[], prefix: string): string[] {
 function momentsOf(lines: readonly JournalLine[]): string[] {
   const all = lines
     .map((line) => line.bright ?? '')
-    .filter((bright) => bright && !/^-?(clue|end):/.test(bright));
-  return [...new Set(all)].slice(-MOMENTS);
+    .filter((bright) => bright && !/^-?(clue|end|up):/.test(bright));
+  // A level the heroes rose to tonight is what everybody remembers (`grimoire/master/press.ts`).
+  const risen = marked(lines, 'up:').slice(-1);
+  return [...[...new Set(all)].slice(risen.length - MOMENTS), ...risen];
 }
 
 /** Where an evening's last scene was: the chapter and the place whose picture stands behind the words. */
@@ -114,25 +128,46 @@ function whereOf(
   return { title: `${eveningName(chapter.number)} · ${chapter.title}`, place: place ?? null };
 }
 
-const told = (mark: Told['mark'], title: string, place: string | null, lines: string[]): Told => ({
+const told = (
+  mark: Told['mark'],
+  title: string,
+  place: string | null,
+  lines: string[],
+  heroes: Campaign['heroes'] = [],
+): Told => ({
   kind: 'told',
   mark,
   title: short(title),
   place,
   lines: lines.filter(Boolean).slice(0, TOLD_LINES).map(short),
+  ...(heroes.length ? { heroes: heroes.map((hero) => hero.key) } : {}),
 });
 
 /** «В прошлый раз»: where the table went, whom it fought, what it found and where it stopped. */
+/** The heroes of that evening, not of this one: a child who was ill then was not there. */
+function whoSat(campaign: Campaign, evening: readonly JournalLine[]): Campaign['heroes'] {
+  const party = evening.find((line) => line.party)?.party;
+  if (!party) return campaign.heroes;
+  const roster = campaign.roster ?? campaign.heroes;
+  return party.flatMap((key) => roster.find((hero) => hero.key === key) ?? []);
+}
+
 export function toldLast(campaign: Campaign, evening: readonly JournalLine[]): Told {
   const scenes = scenesOf(evening);
   const { title, place } = whereOf(campaign, evening);
-  return told('last', title, place, [
-    line('Побывали', scenes.slice(0, -1), ' → ', SCENES),
-    line('Бои', fightsOf(evening), ', '),
-    line('Нашли', marked(evening, 'clue:'), ', '),
-    outcomeLine(campaign, evening),
-    scenes.length ? `Остановились: ${scenes[scenes.length - 1] ?? ''}` : '',
-  ]);
+  return told(
+    'last',
+    title,
+    place,
+    [
+      line('Побывали', scenes.slice(0, -1), ' → ', SCENES),
+      line('Бои', fightsOf(evening), ', '),
+      line('Нашли', marked(evening, 'clue:'), ', '),
+      outcomeLine(campaign, evening),
+      scenes.length ? `Остановились: ${scenes[scenes.length - 1] ?? ''}` : '',
+    ],
+    whoSat(campaign, evening),
+  );
 }
 
 /** «Итог вечера»: the same evening told as it ends. */
@@ -143,18 +178,38 @@ export function toldTonight(campaign: Campaign, evening: readonly JournalLine[])
   );
   const { title, place } = whereOf(campaign, evening);
   const dice = rolls ? `бросков: ${String(rolls)}` : '';
-  return told('tonight', title, place, [
-    minutes >= 10
-      ? `За столом: ${[spoken(minutes), dice].filter(Boolean).join(' · ')}`
-      : rolls
-        ? `Бросков на столе: ${String(rolls)}`
-        : '',
-    line('Сцены', scenesOf(evening), ' → ', SCENES),
-    line('Бои', fightsOf(evening), ', '),
-    line('Улики', marked(evening, 'clue:'), ', '),
-    outcomeLine(campaign, evening),
-    line('Запомнится', momentsOf(evening), '; '),
-  ]);
+  return told(
+    'tonight',
+    title,
+    place,
+    [
+      minutes >= 10
+        ? `За столом: ${[spoken(minutes), dice].filter(Boolean).join(' · ')}`
+        : rolls
+          ? `Бросков на столе: ${String(rolls)}`
+          : '',
+      line('Сцены', scenesOf(evening), ' → ', SCENES),
+      line('Бои', fightsOf(evening), ', '),
+      line('Улики', marked(evening, 'clue:'), ', '),
+      outcomeLine(campaign, evening),
+      line('Запомнится', momentsOf(evening), '; '),
+    ],
+    campaign.heroes,
+  );
+}
+
+/** The evening for the players' phones: what the TV says of it, and when it was. */
+export function forPhones(
+  told: Told,
+  evening: readonly JournalLine[],
+  final = false,
+): Record<string, unknown> {
+  return {
+    at: evening[0]?.at ?? 0,
+    title: told.title,
+    lines: told.lines.slice(0, TOLD_LINES),
+    ...(final ? { final: true } : {}),
+  };
 }
 
 /** «Конец истории»: every evening of the book together, and the heroes who played it. */
@@ -168,14 +223,20 @@ export function toldStory(campaign: Campaign, lines: readonly JournalLine[]): To
   const scenes = scenesOf(lines).length;
   const fights = fightsOf(lines).length;
   const rolls = rollsOf(lines);
-  return told('story', campaign.title, null, [
-    all.length ? `Вечеров за столом: ${String(all.length)}` : '',
-    minutes >= 10 ? `Времени в игре: ${spoken(minutes)}` : '',
-    scenes ? `Сцен: ${String(scenes)}` : '',
-    fights ? `Боёв: ${String(fights)}` : '',
-    rolls ? `Бросков на столе: ${String(rolls)}` : '',
-    campaign.heroes.length ? `Герои: ${campaign.heroes.map((hero) => hero.name).join(', ')}` : '',
-  ]);
+  return told(
+    'story',
+    campaign.title,
+    null,
+    [
+      all.length ? `Вечеров за столом: ${String(all.length)}` : '',
+      minutes >= 10 ? `Времени в игре: ${spoken(minutes)}` : '',
+      scenes ? `Сцен: ${String(scenes)}` : '',
+      fights ? `Боёв: ${String(fights)}` : '',
+      rolls ? `Бросков на столе: ${String(rolls)}` : '',
+      campaign.heroes.length ? `Герои: ${campaign.heroes.map((hero) => hero.name).join(', ')}` : '',
+    ],
+    campaign.heroes,
+  );
 }
 
 /** Read anew on a far screen (`remote/screen.ts`): a known mark, short words, a place by key or none. */

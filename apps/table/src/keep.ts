@@ -41,21 +41,14 @@ export async function keeping(): Promise<Keeping> {
   return 'may-clear';
 }
 
-/** The words for where the state stands, for the shelf. */
-export const KEEPING_WORDS: Readonly<Record<Keeping, string>> = {
-  app: 'Книги и состояние стола хранятся в приложении на этом устройстве.',
-  kept: 'Браузер обещал не стирать книги и состояние стола на этом устройстве.',
-  'home-screen':
-    'Safari стирает данные сайта через 7 дней без входа. Добавьте стол на экран «Домой» (Поделиться → На экран «Домой») и сохраняйте состояние в файл после вечера.',
-  'may-clear':
-    'Браузер может стереть данные, когда на устройстве мало места. Сохраняйте состояние в файл после вечера.',
-};
-
 /** The table changed since its state was last saved to a file (a fight, a page, hit points). */
 export function unsaved(): boolean {
   const changed = store.get<number>('meta:changed', 0);
   return changed > store.get<number>('meta:saved', 0);
 }
+
+/** Whether a file was ever made here. */
+export const savedOnce = (): boolean => store.get<number>('meta:saved', 0) > 0;
 
 export function markSaved(now = Date.now()): void {
   store.set('meta:saved', now);

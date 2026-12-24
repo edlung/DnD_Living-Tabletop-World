@@ -3,7 +3,8 @@
 # runs them as parallel jobs, each on a fresh checkout:
 #   Static checks    Format check, Lint, Typecheck, Context budget
 #   Unit tests       Unit tests
-#   Table client     Clean build, book packs, the table's build, its journeys (Chromium, iPad WebKit)
+#   Table client     Clean build, book packs, the table's build, its journeys (Chromium, iPad WebKit;
+#                    hosted CI splits them into six jobs)
 #   CI passed        fails unless every job above succeeded; nothing to run here
 # Since offline Stage 1270 there is no server, database or deployment to check.
 set -euo pipefail

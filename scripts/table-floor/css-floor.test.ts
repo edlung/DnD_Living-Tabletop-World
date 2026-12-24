@@ -167,15 +167,17 @@ describe('the floor under a stylesheet', () => {
 });
 
 describe('the client’s own stylesheets', () => {
-  const folder = fileURLToPath(new URL('../../apps/table/src/styles/', import.meta.url));
-  const sheets = readdirSync(folder)
-    .filter((name) => name.endsWith('.css'))
-    .map((name) => readFileSync(`${folder}${name}`, 'utf8'));
+  const folders = ['../../apps/table/src/styles/', '../../apps/table/src/grimoire/styles/'];
+  const sheets = folders.flatMap((path) => {
+    const folder = fileURLToPath(new URL(path, import.meta.url));
+    return readdirSync(folder)
+      .filter((name) => name.endsWith('.css'))
+      .map((name) => readFileSync(`${folder}${name}`, 'utf8'));
+  });
   const names = twinNames(sheets, ['accent']);
 
   it('have a twin for the colours they mix most', () => {
-    for (const name of ['accent', 'ink', 'cream', 'paper-c', 'danger', 'accent-ink'])
-      expect(names.has(name), name).toBe(true);
+    for (const name of ['accent', 'red', 'dark', 'ink']) expect(names.has(name), name).toBe(true);
   });
 
   it('leave no modern value outside @supports', () => {

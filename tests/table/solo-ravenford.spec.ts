@@ -1,66 +1,88 @@
-import { fileURLToPath } from 'node:url';
+import { expect, test, type Page } from '@playwright/test';
 
-import { expect, test } from '@playwright/test';
+import { packFile, putOnShelf } from './imported-book.ts';
+import { openBook, press, tool } from './the-book.ts';
 
 /**
- * «Пропавший караван» (ADR 0115): a book for three players or for one. The shelf says so, the
- * title page asks which, and one player about the companion; the fights follow the answer.
+ * «Пропавший караван» (ADR 0115): a book for three players or for one. The shelf offers it to those
+ * who are one or three, the gathering asks who plays, and the fights follow the answer.
  */
-const pack = fileURLToPath(
-  new URL('../../apps/table/packs-out/ravenford.ltwbook', import.meta.url),
-);
+const playing = (page: Page) => page.locator('.who-list button[aria-pressed="true"]');
+const heroes = (page: Page, name: string) =>
+  page.locator(`.who-list button[aria-label^="${name}"]`);
 
-test('a book for three or for one: the shelf, the companion, the fights for each', async ({
-  page,
-}) => {
+test('a book for three or for one: the shelf, who plays, the fights for each', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('/');
-  const tile = page.locator('.shelf-book[data-book="ravenford"]');
-  if (!(await tile.count())) await page.locator('input[data-add]').setInputFiles(pack);
-  await expect(tile.locator('.shelf-length')).toHaveText(
-    '3 вечера · по 2 часа · для одного или трёх игроков',
-  );
-  await expect(tile).toHaveAttribute('data-sizes', '1 3');
+  await putOnShelf(page, packFile('ravenford'));
+  await page.goto('/#start');
+  const stand = page.locator('.stand[href="#start-ravenford"]');
+  const players = page.locator('[data-wish="size"]');
+  await expect(players.locator('option')).toHaveText(['сколько угодно', 'один', 'трое', 'четверо']);
+  await players.selectOption('1');
+  await expect(page.locator('.boards .stand')).toHaveCount(1);
+  await expect(stand).toBeVisible();
+  // For four it stands behind the books written for four: one of them brings a hero of their own.
+  await players.selectOption('4');
+  await expect(page.locator('.boards .stand').last()).toHaveAttribute('href', '#start-ravenford');
+  await expect(page.locator('.case-note')).toContainText('на меньший стол');
+  await players.selectOption('3');
+  await stand.click();
+  await expect(page.locator('.title-leaf')).toContainText('3 вечера по 2 часа');
 
-  await page.goto('/#dm-ravenford');
-  const left = page.locator('.page.left');
-  const players = left.getByRole('group', { name: 'Сколько игроков за столом' });
-  const who = left.getByRole('group', { name: 'Кто играет' });
-  // Three at the table: two men and a woman, and nobody is a companion.
-  await expect(players.getByRole('button', { name: 'Трое' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(3);
-  await expect(who).toContainText('Тобин Нокс');
-  await expect(left.locator('.facts')).not.toContainText('Спутник');
+  // Three at the table: two men and a woman.
+  const errors = await openBook(page, 'ravenford');
+  const count = (n: number) => page.locator(`.seat-count [data-size="${String(n)}"]`);
+  await expect(count(3)).toHaveAttribute('aria-pressed', 'true');
+  await expect(playing(page)).toHaveCount(3);
+  await expect(heroes(page, 'Тобин Нокс')).toHaveAttribute('aria-pressed', 'true');
 
-  // One player: the companion walks beside, and can be left out.
-  await players.getByRole('button', { name: 'Один' }).click();
-  const companion = left.getByRole('group', { name: 'Идёт ли с героем спутник' });
-  await expect(companion.getByRole('button', { name: 'Идёт рядом' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(2);
-  await expect(who.locator('.who-hero').first()).toContainText('Бранн Айронвейл');
-
-  // Alone: the man the book is written for stays, and the fights are counted for one.
-  await companion.getByRole('button', { name: 'Без спутника' }).click();
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(1);
-  await expect(who.locator('[aria-pressed="true"]')).toContainText('Бранн Айронвейл');
+  // One player, with a companion or alone: the man the book is written for stays.
+  await press(page, '.seat-count [data-size="1"]');
+  await expect(playing(page)).toHaveCount(1);
+  await press(page, '.gather [data-act="party"][data-size="2"]');
+  await expect(playing(page)).toHaveCount(2);
+  await expect(count(1)).toHaveAttribute('aria-pressed', 'true');
+  await expect(heroes(page, 'Бранн Айронвейл')).toHaveAttribute('aria-pressed', 'true');
+  await press(page, '.gather p [data-act="party"][data-size="1"]');
+  await expect(playing(page)).toHaveCount(1);
+  await expect(heroes(page, 'Бранн Айронвейл')).toHaveAttribute('aria-pressed', 'true');
 
   // The other hero alone: in first, then the one who leaves out.
-  await who.getByRole('button', { name: /Эловен/ }).click();
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(2);
-  await who.getByRole('button', { name: /Бранн/ }).click();
-  await expect(who.locator('[aria-pressed="true"]')).toHaveCount(1);
-  await expect(who.locator('[aria-pressed="true"]')).toContainText('Эловен Старвиспер');
+  await heroes(page, 'Эловен').click();
+  await expect(playing(page)).toHaveCount(2);
+  await heroes(page, 'Бранн').click();
+  await expect(playing(page)).toHaveCount(1);
+  await expect(heroes(page, 'Эловен Старвиспер')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.gather-phones li')).toHaveCount(1);
 
   // The ambush is counted for one hero, and the board has that hero and two foes.
-  await page.locator('.bookmark[data-part="fights"]').click();
-  await expect(left).toContainText('Засада на дороге');
-  await expect(left).toContainText('Расчёт для 1 героя 3-го уровня');
-  await page.getByRole('button', { name: 'Начать бой' }).first().click();
-  await expect(page.locator('.sheet-layer .face')).toHaveCount(3);
+  await tool(page, 'fight');
+  const card = page.locator('.leaf.r');
+  await expect(card.locator('h2')).toHaveText('Засада на дороге');
+  await expect(card).toContainText('Расчёт для 1 героя 3-го уровня');
+  await press(page, '[data-act="g-war"]');
+  await expect(page.locator('.bk .tents li')).toHaveCount(3);
+  await expect(page.locator('.bk .tents .side-hostile')).toHaveCount(2);
+  expect(errors).toEqual([]);
+});
+
+test('the title page says the book is for one player or for three', async ({ page }) => {
+  await putOnShelf(page, packFile('ravenford'));
+  await page.goto('/#start-ravenford');
+  const title = page.locator('.title-leaf');
+  await expect(title).toContainText('3 вечера по 2 часа');
+  await expect(title).not.toContainText('игроков 1–3');
+  await expect(title).toContainText(/для одного или трёх игроков/);
+});
+
+test('one player is asked about the companion, and the book says who leads them', async ({
+  page,
+}) => {
+  await putOnShelf(page, packFile('ravenford'));
+  await openBook(page, 'ravenford');
+  const who = page.locator('.gather > li').first();
+  await expect(who).not.toContainText(/спутник/i);
+  await press(page, '.seat-count [data-size="1"]');
+  await expect(who).toContainText(/спутник/i);
+  await expect(who).toContainText(/ведёт мастер/i);
 });

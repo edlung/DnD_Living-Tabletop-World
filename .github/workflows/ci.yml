@@ -75,11 +75,18 @@ jobs:
         run: pnpm run test
 
   table:
-    name: Table client (build and journeys)
+    name: Table client (${{ matrix.project }} ${{ matrix.part }}/3)
     # The product since offline Stage 1270 (docs/OFFLINE_TABLE_PLAN.md): book packs made from the
-    # repository, the static build, and its journeys in Chromium and in WebKit on an iPad.
+    # repository, the static build, and its journeys in Chromium and in WebKit on an iPad. In six
+    # parts since the Master's Book (ADR 0120): 293 journeys in each browser, over a table drawn by
+    # WebGL, which a hosted runner has only the processor for.
     runs-on: ubuntu-24.04
     timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [chromium, ipad]
+        part: [1, 2, 3]
 
     env:
       NODE_ENV: test
@@ -127,12 +134,12 @@ jobs:
         run: pnpm exec playwright install --with-deps chromium webkit
 
       - name: Table journeys
-        # About 316 journeys in two browsers take some 18 minutes on a hosted runner, and much more
-        # on a slow one: offline Stage 1639 stopped at the old limit of 15, and on 2026-12-10 two
-        # runs stopped at 25 with none failed, the same journeys 40–60 % slower than on main. On
+        # The limit is for a slow runner. When all the journeys ran in one job (316 of them, some 18
+        # minutes), offline Stage 1639 stopped at the old limit of 15, and on 2026-12-10 two runs
+        # stopped at 25 with none failed, the same journeys 40–60 % slower than on main. On
         # 2026-12-11 the Lighthouse book journeys alone took 2–3 minutes each in WebKit (PR 242).
         timeout-minutes: 45
-        run: pnpm run test:table
+        run: pnpm run test:table --project=${{ matrix.project }} --shard=${{ matrix.part }}/3
 
   passed:
     name: CI passed

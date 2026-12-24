@@ -1,6 +1,11 @@
 import type { Campaign } from '../data.ts';
 import { lighthouseChapter } from './lighthouse-choices.ts';
 import { bookOf } from '../groups.ts';
+import { asCampaign } from '../story/bind.ts';
+import { dropOwnBook, ownBook, ownBooks } from '../story/keep.ts';
+import { shelfOfStory } from '../story/shelf.ts';
+import { toldStory } from '../story/told.ts';
+import { isStoryId } from '../story/types.ts';
 import { forgetBook, keepBook, storedBook, storedBooks } from './device.ts';
 import { PackError, readPack, type ReadPack } from './format.ts';
 import { resolvePaths } from './paths.ts';
@@ -13,8 +18,8 @@ import { shelfOf, type ShelfEntry } from './shelf.ts';
  * device. Pictures of an added book are object URLs of its file's slices, made once per book.
  */
 export interface ShelfBook extends ShelfEntry {
-  /** Shipped with the app, or added from a file on this device (and removable). */
-  readonly source: 'app' | 'device';
+  /** Shipped with the app; added from a file on this device (and removable); written here (ADR 0124). */
+  readonly source: 'app' | 'device' | 'own';
 }
 
 let startersLoading: Promise<readonly ShelfEntry[]> | null = null;
@@ -61,6 +66,7 @@ export async function listBooks(): Promise<ShelfBook[]> {
     if (!pack) continue;
     books.push({ ...resolvePaths(book.shelf, (path) => addressIn(pack, path)), source: 'device' });
   }
+  for (const own of ownBooks()) books.push({ ...shelfOfStory(own), source: 'own' });
   return books;
 }
 
@@ -89,6 +95,11 @@ const withDefaults = (book: Campaign): Campaign => ({
  */
 export function openBook(name: string): Promise<Campaign> {
   const id = bookOf(name);
+  // A story of the master's own is read anew each time: it is written on while it is played.
+  if (isStoryId(id)) {
+    const own = ownBook(id);
+    return own ? Promise.resolve({ ...asCampaign(own), id: name }) : toldStory(name, openBook);
+  }
   if (id !== name) return openBook(id).then((book) => ({ ...book, id: name }));
   let loading = campaigns.get(id);
   if (!loading) {
@@ -147,6 +158,10 @@ export async function addBook(file: Blob): Promise<ShelfEntry> {
 
 /** Takes an added book off this device (a starter book stays in the app). */
 export async function removeBook(id: string): Promise<void> {
+  if (isStoryId(id)) {
+    dropOwnBook(id);
+    return;
+  }
   await forgetBook(id);
   forgetOpened(id);
 }

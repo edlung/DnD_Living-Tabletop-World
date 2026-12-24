@@ -141,6 +141,7 @@ describe('rests (SRD 5.2.1)', () => {
       inspired: true,
       exhaustion: 0,
       conditions: [],
+      concentrating: false,
     });
     expect(longRest({ ...tired, inspired: false }, 30).inspired).toBe(false);
   });

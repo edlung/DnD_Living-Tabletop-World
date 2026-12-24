@@ -141,15 +141,3 @@ export function parse(formula: string, label: string): RollSpec {
   modifier = Math.max(-MAX_MODIFIER, Math.min(MAX_MODIFIER, modifier));
   return { label, dice: dice.length ? dice : [{ sides: 20, count: 1 }], modifier };
 }
-
-/** What the plate says under the total: the dice counted, the modifier, a die not counted. */
-export function breakdown(result: RollResult): string {
-  const kept = result.dice.filter((d) => !d.dropped).map((d) => String(d.value));
-  const dropped = result.dice.filter((d) => d.dropped).map((d) => String(d.value));
-  const modifier =
-    result.modifier === 0
-      ? ''
-      : ` ${result.modifier < 0 ? '−' : '+'} ${String(Math.abs(result.modifier))}`;
-  const aside = dropped.length ? ` · не в счёт ${dropped.join(', ')}` : '';
-  return `${kept.join(' + ')}${modifier}${aside}`;
-}

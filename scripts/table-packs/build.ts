@@ -8,6 +8,7 @@ import { encodePack, type PackSource } from '../../apps/table/src/packs/format.t
 import { pathsIn } from '../../apps/table/src/packs/paths.ts';
 import { shelfOf, type ShelfEntry } from '../../apps/table/src/packs/shelf.ts';
 import { buildBook } from './book.ts';
+import { writePickings } from './pickings.ts';
 import { libraryBooks } from './sources.ts';
 
 /**
@@ -22,7 +23,8 @@ import { libraryBooks } from './sources.ts';
  * ships with it and works offline from its first open. `--library` lays out every book so (offline
  * Stage 1330): the DM's app carries the whole library, and the web version keeps a book for play
  * without a network when the DM asks (`packs/<id>/files.json`); `packs/precache.json` names the
- * starter books its service worker keeps from the first open. A book that names a picture its pack lacks
+ * starter books its service worker keeps from the first open; `packs/pickings.json` is what all of them
+ * lend to a story of the master's own (`pickings.ts`). A book that names a picture its pack lacks
  * fails the build. Paths are the repository's, wherever it is run from.
  */
 const root = fileURLToPath(new URL('../../', import.meta.url));
@@ -83,4 +85,5 @@ if (starters.length) {
     JSON.stringify([...starters].sort((a, b) => order(a) - order(b))),
   );
   await writeFile(join(starterDir, 'precache.json'), JSON.stringify(first));
+  await writePickings(starterDir);
 }

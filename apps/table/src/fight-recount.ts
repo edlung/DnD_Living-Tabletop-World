@@ -7,8 +7,13 @@ import { balanced, type HeroLike, type Stats } from './fight/balance.ts';
  * (offline Stage 1680), the same count runs here for the heroes at the table, at the fight's own
  * level and of its own kind, over the foes as the pack sized them. The count is the pack's own
  * code (`fight/balance.ts`), moved into the client; a fight the pack did not count stays as it is.
+ * `lift`: so many levels higher, for heroes who came from another story (ADR 0122).
  */
-export function recounted(encounters: readonly Encounter[], heroes: readonly Hero[]): Encounter[] {
+export function recounted(
+  encounters: readonly Encounter[],
+  heroes: readonly Hero[],
+  lift = 0,
+): Encounter[] {
   return encounters.map((fight) => {
     const gauge = fight.gauge;
     const keys = Object.keys(fight.foes);
@@ -16,10 +21,16 @@ export function recounted(encounters: readonly Encounter[], heroes: readonly Her
     const stats = Object.fromEntries(
       keys.map((key) => [key, fight.foes[key]?.statBlock as unknown as Stats]),
     );
-    const made = balanced(heroes as unknown as HeroLike[], gauge.level, stats, gauge.kind);
+    const made = balanced(
+      heroes as unknown as HeroLike[],
+      Math.min(20, gauge.level + lift),
+      stats,
+      gauge.kind,
+      gauge.aim,
+    );
     return {
       ...fight,
-      gauge: { ...made.gauge, recounted: true },
+      gauge: { ...made.gauge, recounted: true, ...(gauge.aim ? { aim: gauge.aim } : {}) },
       foes: Object.fromEntries(
         keys.flatMap((key) => {
           const foe = fight.foes[key];
@@ -33,6 +44,6 @@ export function recounted(encounters: readonly Encounter[], heroes: readonly Her
   });
 }
 
-/** Whether the table's heroes differ from the book's: a class the DM chose. */
+/** Whether the table's heroes differ from the book's: a class the DM chose, a hero of the table's own. */
 export const tableDiffers = (heroes: readonly Hero[]): boolean =>
-  heroes.some((hero) => hero.bookClass !== undefined);
+  heroes.some((hero) => hero.bookClass !== undefined || hero.own !== undefined);

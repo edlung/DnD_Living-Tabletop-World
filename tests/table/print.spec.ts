@@ -1,19 +1,25 @@
 import { expect, test } from '@playwright/test';
 
-import { importedBook, importedId } from './imported-book.ts';
+import { importedBook, importedId, putOnShelf } from './imported-book.ts';
+import { openBook, press, tab } from './the-book.ts';
 
 /** The room of an A4 page less 10 mm margins at 96 dpi: 277 mm are 1046.9 px. */
 const ROOM = 1046.9;
 
 /**
- * Offline Stage 1430 (ADR 0087): printing to paper — from the book's title page to the print page:
- * a sheet a hero with the subclass and the QR code, the DM's memo, the handouts by choice; the
- * choice stays; «Печать» calls the browser's print; on paper only the sheets, one hero a page.
+ * Printing to paper (ADR 0087): from the pages of the book to the sheets — one a hero with the
+ * subclass and the QR code, the master's memo, the handouts by choice; the choice stays; «Печать»
+ * calls the browser's print; on paper only the sheets, one hero a page.
  */
 test('the print page lays out the heroes’ sheets, the memo and the handouts', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('/#dm-lighthouse');
-  await page.getByRole('link', { name: 'Напечатать листы героев и памятку' }).click();
+  await openBook(page);
+  // Two pages of the book lead here: the heroes' and the one read before the first evening.
+  await tab(page, 'heroes');
+  await expect(page.locator('.leaf.l a[href="#print-lighthouse"]')).toBeVisible();
+  await tab(page, 'gather');
+  await press(page, '[data-act="g-tab"][data-tab="about"]');
+  await page.locator('.leaf.r a[href="#print-lighthouse"]').click();
   await expect(page).toHaveURL(/#print-lighthouse$/);
   const sheets = page.locator('.hero-sheet');
   await expect(sheets).toHaveCount(4);
@@ -76,9 +82,7 @@ test('with six at the table the words to five companions still fit one A4 page',
   page,
 }) => {
   await page.setViewportSize({ width: 718, height: 1047 });
-  await page.goto('/');
-  await page.locator('input[data-add]').setInputFiles(await importedBook());
-  await expect(page.locator(`.shelf-book[data-book="${importedId}"]`)).toBeVisible();
+  await putOnShelf(page, await importedBook());
   await page.evaluate((key) => {
     localStorage.setItem(key, '6');
   }, `ltw-table:party:${importedId}`);

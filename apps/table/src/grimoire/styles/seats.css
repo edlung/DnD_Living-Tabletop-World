@@ -1,0 +1,134 @@
+/* The heroes' cards on the table before the first word (`tv/cards.ts`). */
+.t-seats {
+  --gap: 2.6cqh;
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  padding: 4.5cqh 5cqw 5cqh;
+  background: radial-gradient(90% 90% at 50% 58%, #0000 40%, #000000b8);
+}
+.t-seats header {
+  text-align: center;
+  color: var(--pale);
+  text-shadow: 0 0.3cqh 1.4cqh #000;
+}
+.t-seats h1 {
+  font: 400 7.4cqh/1.05 var(--got);
+}
+.t-seats header p {
+  margin-top: 0.8cqh;
+  font: 400 3.5cqh/1.2 var(--txt);
+}
+.t-seats ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  gap: var(--gap);
+}
+/* A card is as large as so many of them allow: up to five lie in one row. */
+.t-seats li {
+  --w: min(38cqh, calc((90cqw - 4 * var(--gap)) / max(4, min(5, var(--n)))));
+  width: var(--w);
+  aspect-ratio: 0.72;
+  perspective: 160cqh;
+  transform: rotate(calc((var(--i) - (var(--n) - 1) / 2) * 0.7deg));
+  animation: card-dealt 0.7s calc(var(--i) * 0.11s) cubic-bezier(0.2, 0.9, 0.3, 1) backwards;
+}
+.t-seats[style*='--n:6'] li,
+.t-seats[style*='--n:7'] li,
+.t-seats[style*='--n:8'] li {
+  --w: min(25.4cqh, calc((90cqw - 3 * var(--gap)) / 4));
+}
+@keyframes card-dealt {
+  from {
+    opacity: 0;
+    transform: translate(0, 60cqh) rotate(14deg);
+  }
+}
+.t-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 1s cubic-bezier(0.5, 0, 0.2, 1);
+}
+.is-here > .t-card {
+  transform: rotateY(180deg);
+}
+.t-card-face,
+.t-card-back {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: 1.4cqh;
+  box-shadow:
+    0 0 0 0.5cqh var(--dark),
+    0 0 0 0.75cqh var(--gold),
+    0 2.4cqh 4cqh #000c;
+}
+.t-card-face {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  justify-items: center;
+  padding: 4.5% 5% 5%;
+  color: var(--ink);
+  text-align: center;
+  background:
+    linear-gradient(#fff4d650, #fff4d650),
+    var(--a-page) center / cover #cfc3a4;
+}
+.t-card-face b,
+.t-card-back b {
+  font: 400 calc(var(--w) * 0.105) / 1.05 var(--got);
+}
+.t-card-face small,
+.t-card-back small {
+  font: italic 400 calc(var(--w) * 0.068) / 1.2 var(--txt);
+}
+.t-card-face .qr {
+  align-self: end;
+  width: 100%;
+  max-height: 100%;
+}
+.t-card-back {
+  background: var(--dark);
+  transform: rotateY(180deg);
+}
+.t-card-back > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+.t-card-back p {
+  position: absolute;
+  inset: auto 0 0;
+  display: grid;
+  justify-items: center;
+  padding: 22% 6% 6%;
+  color: var(--pale);
+  text-align: center;
+  background: linear-gradient(#0000, #000000d9 60%);
+}
+.t-card-back small {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  color: var(--flame);
+}
+.t-card-back .gl {
+  width: 1.2em;
+  height: 1.2em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .t-seats li {
+    animation: none;
+  }
+  .t-card {
+    transition: none;
+  }
+}

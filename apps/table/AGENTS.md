@@ -1,25 +1,30 @@
 # The table client (`apps/table`): the product since offline Stage 1270
 
-Play at one table with no server, account or network: the DM's book, the TV (a second window or
-screen of the DM's device) and a player's card. Plan `docs/OFFLINE_TABLE_PLAN.md`; ADR 0076
-(accepted); work orders `work-orders/OFFLINE_<stage>.md`. Grown from the demo
-`docs/design/offline-table/` (removed in Stage 1270; TypeScript modules rendering template strings, no React); the online
-client and the server left in Stage 1270; the dice and sound are `@ltw/dice` and `@ltw/sound`.
+Play at one table with no server, account or network: the master's book, the table on a TV (a second
+window, this screen, or a TV of its own) and a hero's sheet on a phone. Plan `docs/OFFLINE_TABLE_PLAN.md`;
+ADR 0076 (accepted); work orders `work-orders/OFFLINE_<stage>.md`. TypeScript modules rendering template
+strings, no framework; the dice and sound are `@ltw/dice` and `@ltw/sound`.
 
-Start with `src/main.ts` (routes `#dm-<book>`, `#tv-<book>`, `#player-<book>[-<hero>]`, else the
-shelf), then only the part the task needs:
+**What is drawn lives in `src/grimoire/`** (the Master's Book, the only page since 2026-12-23, ADR 0120):
+read `src/grimoire/AGENTS.md` first for anything on a screen. **What the table knows lives beside it**: rules,
+state, the relay, packs, printing. Start with `src/grimoire/main.ts` (routes `#dm-<book>`, `#tv-<book>`,
+`#player-<book>[-<hero>]`, `#hero-<code>`, `#print-<book>`, `#check`, `/display`, else the shelf; the
+address is read by `src/routes.ts`), then only the part the task needs:
 
-| Folder / file    | Role                                                                                                                                                                                                   |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `src/shelf.ts`   | The first screen: books on this table, adding a `.ltwbook` file, the state file                                                                                                                        |
-| `src/packs/`     | `format.ts` the pack file, `paths.ts` picture paths, `library.ts` starters and added books, `device.ts` IndexedDB, `shelf.ts` shelf entries, `state-file.ts` saving and reading back the table's state |
-| `src/dm/`        | The DM's book: spreads (`book.ts`, `leaves.ts`, `story.ts`, `atlas.ts`, `notes.ts`), cards, the fight, the tray, the TV miniature                                                                      |
-| `src/tv/`        | The TV: views and the screen that follows the book                                                                                                                                                     |
-| `src/player/`    | The player's card and the throw (`throw.ts`, `dice3d/` Astra's painted dice)                                                                                                                           |
-| `src/link.ts`    | Book → TV messages inside one browser (window messages and a broadcast channel)                                                                                                                        |
-| `src/remote/`    | Players' rolls on the TV over the relay (ADR 0077, `apps/relay`): the room in the hero's code, the card's post, the book's check                                                                       |
-| `src/art.ts`     | The controls a book painted for itself (`ui/` of its pack)                                                                                                                                             |
-| `src/offline.ts` | Registers the service worker the build writes (`scripts/table-packs/offline-worker.ts`)                                                                                                                |
+| Folder / file    | Role                                                                                                                                                                                                                                                           |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/grimoire/`  | Every screen: `door/` the way in, `master/` the book, `tv/` and `world/` the table, `player/` the phone                                                                                                                                                        |
+| `src/packs/`     | `format.ts` the pack file, `paths.ts` picture paths, `library.ts` starters and added books, `device.ts` IndexedDB, `shelf.ts` shelf entries, `state-file.ts` saving and reading back the table's state, `keep-books.ts` a book kept for play without a network |
+| `src/dm/`        | What the book knows and does: the fight, the journal, checks, gifts, notes, the search, the tray, and the slips these parts draw (`fight-slip.ts`, `hand-ui.ts`, `journal-ui.ts` …)                                                                            |
+| `src/fight/`     | The SRD's rules of a fight as pure, tested functions                                                                                                                                                                                                           |
+| `src/player/`    | The hero's card without its face (`card.ts` `mountPlayer(…, face)`), classes, spells, the throw (`throw.ts`, `dice3d/`)                                                                                                                                        |
+| `src/link.ts`    | Book → TV messages inside one browser (window messages and a broadcast channel) and to the native shells                                                                                                                                                       |
+| `src/remote/`    | The phones and a far TV over the relay (ADR 0077, `apps/relay`)                                                                                                                                                                                                |
+| `src/print/`     | The sheets of paper (ADR 0087), dressed by `src/grimoire/styles/paper.css`                                                                                                                                                                                     |
+| `src/offline.ts` | Registers the service worker the build writes (`scripts/table-packs/offline-worker.ts`)                                                                                                                                                                        |
+
+The stages below tell where each part of that knowledge came from. Where they speak of a page, it is
+`src/grimoire/` that draws it now; the first interface and its styles left in ADR 0120.
 
 Book packs are made by `scripts/table-packs/build.ts` (`pnpm run table:packs`): the starter book
 into `public/packs/` (git-ignored), every book as `packs-out/<id>.ltwbook`. Every word in a book is
@@ -32,9 +37,8 @@ Checks: `tsc -p apps/table` (part of `pnpm run typecheck`), unit tests beside th
 `table:build`). Keep the TV free of the DM's text, difficulties, secrets and hit points.
 
 Offline Stages 1300–1330 added: `party.ts` (party size and the table's level, `atTable`), `levels.ts`
-(SRD level tables), `keep.ts` (keeping the state, the save reminder), `library-find.ts` with
-`packs/families.ts` and `packs/keep-books.ts` (the library's filter and keeping a book offline in a
-browser). `pnpm run table:library` builds the client with every book; `table:build` with the starter
+(SRD level tables), `keep.ts` (keeping the state, the save reminder), `packs/families.ts` (the library's filter) and
+`packs/keep-books.ts` (keeping a book offline in a browser). `pnpm run table:library` builds the client with every book; `table:build` with the starter
 only (the journeys use it).
 
 Offline Stage 1340 (ADR 0078) worked the fight through: `src/fight/` holds the SRD rules as pure,
@@ -44,7 +48,7 @@ log; `fight-store.ts` where a fight is kept and what the TV gets; `fight.ts` the
 `fight-sheet.ts` + `fight-slip.ts` the started fight as one sheet across the book, `fight-ui.ts` the
 step the DM is at, `fight-drag.ts` the board's pointer, `fight-heard.ts` players' attacks and heroes'
 statuses from the relay. The card keeps death saves (`player/death.ts`) and sends the hero's status
-(`remote/status.ts`). Styles `fight-sheet.css`, `fight-slip.css`, `fight-steps.css`, `death.css`.
+(`remote/status.ts`).
 
 Offline Stage 1350 (ADR 0079) made the hero's card comfortable at the table: `player/hero-state.ts`
 (the kept state and its pure SRD arithmetic: damage, healing, temporary hit points, Hit Point Dice,
@@ -52,26 +56,25 @@ both rests, feature uses), `player/features.ts` (the class features of Fighter, 
 Wizard at a level), `player/card-parts.ts` (their markup and the paper sheet over the card),
 `player/card-comfort.ts` (their presses); the card's link state lives in `player/card.ts`. The DM's
 book shows the phones heard on the TV's miniature (`dm/phones.ts`; `remote/relay.ts` reports the
-room's link). Styles `comfort.css`. Journeys `tests/table/comfort.spec.ts`.
+room's link). Journeys `tests/table/comfort.spec.ts`.
 
 Offline Stage 1360 (ADR 0080) added the purse and found things (`player/purse.ts`), conditions on
 the card and what they do to its rolls (`player/ailments.ts`), their markup and presses
 (`player/card-belongings.ts`, `card-belongings-press.ts`), the call for a pause (`sendPause` in
-`remote/relay.ts`, the notice in `dm/phones.ts`) and awake screens (`awake.ts`). Styles
-`belongings.css`. Journeys `tests/table/belongings.spec.ts`.
+`remote/relay.ts`, the notice in `dm/phones.ts`) and awake screens (`awake.ts`). Journeys `tests/table/belongings.spec.ts`.
 
 Offline Stage 1370 (ADR 0081): search in the DM's book (`dm/find.ts` the index and ranking,
-`dm/find-ui.ts` the slip) and notes in the margins (`dm/margin.ts`); styles `find.css`; journeys
+`dm/find-ui.ts` the slip) and notes in the margins (`dm/margin.ts`); journeys
 `tests/table/find.spec.ts`.
 
 Offline Stage 1380 (ADR 0082): the evening's log written by the book (`dm/journal.ts`), its slip,
 «в прошлый раз» and the book's hooks (`dm/journal-ui.ts`), the pace on a scene (`dm/pace.ts`);
-fights and notes write to it (`fight-store.ts`, `fight.ts`, `margin.ts`). Styles `journal.css`;
+fights and notes write to it (`fight-store.ts`, `fight.ts`, `margin.ts`).
 journeys `tests/table/journal.spec.ts`.
 
 Offline Stage 1390 (ADR 0083): the night page, the large type and the table's sound
 (`dm/room.ts`); the synthesized soundscapes of ADR 0059 in `ambience/` (`kinds.ts`, `schedule.ts`,
-`soundscapes.ts`, `player.ts`, tested through `fake-audio.ts`); styles `room.css`; journeys
+`soundscapes.ts`, `player.ts`, tested through `fake-audio.ts`); journeys
 `tests/table/room.spec.ts`.
 
 Offline Stage 1400 (ADR 0084): the DM's conditions on heroes go from the fight to the players'
@@ -87,22 +90,21 @@ Athletics and death saves, Disciple of Life on Healing Word; journey `tests/tabl
 
 Offline Stage 1420 (ADR 0086): the path through the evenings on the contents page —
 `dm/path.ts` (rows from the ribbon, the DM's marks and the log; `played:<id>`, `found:<id>`),
-`dm/path-ui.ts` (the list, «сыгран», «Стол нашёл», the presses); styles `path.css`; journey
+`dm/path-ui.ts` (the list, «сыгран», «Стол нашёл», the presses); journey
 `tests/table/path.spec.ts`.
 
-Offline Stage 1430 (ADR 0087): printing to paper — `#print-<book>` (`main.ts` route) mounts
+Offline Stage 1430 (ADR 0087): printing to paper — `#print-<book>` mounts
 `print/print.ts` (the choice bar, kept as `print:<id>`), `print/hero-sheet.ts` (a hero an A4 page
 with boxes and the QR code), `print/dm-memo.ts` (the DM's memo, the handouts); styles `print.css`
 (`@page` A4, the bar screen-only, the sheets zoomed down on small screens); journey
 `tests/table/print.spec.ts`.
 
 Offline Stage 1440 (ADR 0088): the evening holds when something is missing. A book the device cannot
-reach says why (`main.ts` `bookFailed`, `packs/library.ts` `BookAway`), the shelf marks books that
-were not kept (`library-find.ts`), and a shipped book the DM opens with a network is kept
-(`packs/keep-books.ts` `keepOpened`). The DM keeps the hit points of a hero whose phone says
+reach says why (`routes.ts` `failure`, `packs/library.ts` `BookAway`), the shelf marks books that
+were not kept (`grimoire/door/shelf.ts`), and a shipped book the DM opens with a network is kept
+(`grimoire/keep.ts` `keepOpenedBook`). The DM keeps the hit points of a hero whose phone says
 nothing (`dm/fight-state.ts` `keepHeroHp`, `keptHere`, `phoneSilent`; from fight to fight in
-`dm/fight-store.ts`, `herohp:<book>`). The fight's sheet is drawn again by `dm/fight-view.ts`: on a
-narrow screen it keeps its scroll and brings the slip into view. The table's book keeps a copy of
+`dm/fight-store.ts`, `herohp:<book>`). A drawing of the page keeps every scroll where it was (`grimoire/view.ts` `patch`). The table's book keeps a copy of
 each hero's state from the phone: `remote/kept.ts` (the shape, the check of every field, the
 newer-wins rule), `dm/hero-copies.ts` (`herocopy:<book>:<hero>`, the hero's page line, «Забыть
 копию»), `player/card-keep.ts` (the card's sending and taking back, the foot's line, the note on
@@ -111,7 +113,7 @@ Safari on an iPhone or iPad; `heroat:<book>:<hero>` is when the player last chan
 
 Offline Stage 1450: the age a campaign is written for (`audience`, «12+») is in the pack and the
 shelf entry; the shelf shows it on the cover and narrows by the youngest player's age
-(`packs/families.ts` `ageOf`, `suitsAge`; the chips in `library-find.ts`); the title page says it.
+(`packs/families.ts` `ageOf`, `suitsAge`; the choices in `grimoire/door/shelf.ts`); the title page says it.
 
 Offline Stage 1460 (ADR 0089): the DM's mistakes are taken back. `dm/fight-store.ts` keeps the
 steps of a fight (`remember` before each change of the DM's, `undo`); `dm/fight-mend.ts` holds the
@@ -123,12 +125,10 @@ Journeys `tests/table/mend.spec.ts`.
 Offline Stage 1470 (ADR 0090): spells. `player/spells.ts` is the client's spell book — cantrips
 and circles 1–3 of the Cleric and the Wizard (2024 rules), each with what it rolls or asks —
 `spellsOf` (a hero's book spells and its class's set by level; none for a hero whose book gave
-none), `spellDice`; `player/card-spells.ts` draws «Заклинания» by circle with each circle's slots;
-styles `spells.css`; journey `tests/table/spells.spec.ts`.
+none), `spellDice`; `player/card-spells.ts` draws «Заклинания» by circle with each circle's slots; journey `tests/table/spells.spec.ts`.
 
-Offline Stage 1480: a way in for a first table. `dm/rules-page.ts` is «Как вести игру», the
-reference's second spread (a `reference` leaf with `rules`), opened from the title page and the
-contents; `player/card-help.ts` is «Как играть», a sheet opened from a chip on the card. Both are
+Offline Stage 1480: a way in for a first table. `dm/rules-words.ts` holds the
+table's words on the rules and «Как вести игру» (drawn by `grimoire/master/school.ts`, found by the search); `player/card-help.ts` is «Как играть», a sheet opened from a chip on the card. Both are
 the client's own words. Journey `tests/table/how-to-play.spec.ts`.
 
 Offline Stage 1490 (ADR 0091): the DM names a hero and leads the level. `hero-names.ts` keeps a
@@ -159,10 +159,10 @@ owns the slip; a new line written outside `bindJournal` goes through `write` and
 by its kind (`begins` overrides). Tests `dm/evening.test.ts`.
 
 Offline Stage 1540 (ADR 0094): keeping the table. `keep-file.ts` saves the state to a file from the
-shelf and from the book (the save card on an evening's ending, `dm/story.ts`);
+shelf and from the book (the page an evening closes on, `grimoire/master/closing.ts`);
 `packs/state-copies.ts` keeps the device's own copies (IndexedDB `ltw-table-copies`, the newest
 five: before an evening, before a state file is loaded, before a copy is brought back) and
-`shelf-copies.ts` lists them on the shelf; `dm/place.ts` keeps the open page and the ribbon by the
+`grimoire/door/drawer.ts` lists them; `dm/place.ts` keeps the open page and the ribbon by the
 spread's key (`pagekey:<book>`, `ribbonkey:<book>`) beside the number; `offline.ts` tells the book
 and the shelf when a newer version took the page's place (`onUpdated`). The book's pages
 (`.page-body`) take the keyboard's focus so that a long page scrolls by keys. Journey
@@ -180,7 +180,7 @@ Offline Stage 1560: the card's head and order. `.player-head` (the header, the j
 `player/card-jumps.ts`, the turn's line) stays in view; the long column goes attacks, features,
 spells, `.panel.checks` (the abilities and saving throws), skills, rest, belongings; on a phone the
 portrait is a banner. A new part of the card gets a class on its panel and, if a turn needs it, a
-jump in `card-jumps.ts`. Styles `card-head.css`; journey `tests/table/card-head.spec.ts`.
+jump in `card-jumps.ts`. Journey `tests/table/card-head.spec.ts`.
 
 Offline Stage 1570 (ADR 0096): the DM hands a player a thing and asks a phone for a roll — the
 kinds `gift` and `ask` of the book's word. `remote/hand.ts` holds their shapes and readers;
@@ -200,15 +200,15 @@ Offline Stage 1590 (ADR 0097): handing the heroes out. A card's status says its 
 (`player/device.ts`, `remote/status.ts`); `dm/phones.ts` counts the devices heard for a hero
 (`seatOf`), draws the Heroes page's line (`seatLine`) and tells two phones on one hero the word
 `twice`. `my-heroes.ts` keeps the heroes a device opened (`myheroes`) and draws «Мои герои» on the
-shelf; `main.ts` remembers a hero when its card opens. Journey `tests/table/seats.spec.ts`.
+shelf; `grimoire/main.ts` remembers a hero when its card opens. Journey `tests/table/seats.spec.ts`.
 
 Offline Stage 1600 (ADR 0098): a book's groups of players. A group is a campaign id — the book's
 own for the first, `<book>.<n>` for a later one — and `groups.ts` is the one place that reads it
 (`bookOf`, `groupOf`, `inGroup`); `openBook` opens the pack and hands back `campaign.id` as the
 group's name, so every key, the TV's state, the room and the envelopes differ by themselves. Write
 `campaign.id` wherever the table keeps or sends something and `bookOf(campaign.id)` only where the
-pack itself is meant. `shelf-groups.ts` draws the shelf's «Группы игроков» (a `<dialog>`); a hero's
-code address takes the group as its fourth part (`dm/atlas.ts` `heroLink`, `main.ts`). Journey
+pack itself is meant. `grimoire/door/groups.ts` draws a book's groups on its title page; a hero's
+code address takes the group as its fourth part (`dm/atlas.ts` `heroLink`, `routes.ts`). Journey
 `tests/table/groups.spec.ts`.
 
 Offline Stage 1610 (ADR 0099): the table is told of its evenings. `dm/told.ts` makes a card of
@@ -216,7 +216,7 @@ words from the journal — «В прошлый раз», «Итог вечера
 saw (scenes, fights, time, dice thrown; never the DM's notes, the fallen or a roll's number); it is
 a `TvView` of kind `told` that carries its words, drawn by `tv/views.ts` and read anew on a far
 screen by `remote/screen.ts`. The buttons are ordinary `castButton`s in the journal's slip
-(`dm/journal-ui.ts`) and on an evening's ending (`dm/story.ts`). `print/chronicle.ts` prints the
+(`dm/journal-ui.ts`) and on an evening's last page (`grimoire/master/closing.ts`). `print/chronicle.ts` prints the
 same words as «Хроника». Anything new that goes to the table from the journal goes through
 `told.ts`. Journey `tests/table/told.spec.ts`.
 
@@ -232,7 +232,7 @@ floor only behind a check with another way (`player/inflate.ts`, `remote/relay.t
 
 Offline Stage 1630 (ADR 0101): who plays. `atTable` gives `campaign.heroes` — the party at the
 table — and `campaign.roster` — every hero of the book. The party is the DM's pick (`who:<book>`,
-`party.ts` `chosenParty`, pressed on the title page's «Кто играет», `dm/who-ui.ts`) or the book's
+`party.ts` `chosenParty`, pressed at the gathering, `grimoire/master/gather.ts`) or the book's
 offer for the number (`defaultParty`; for three, two men and a woman by `who.ts`). A hero's gender
 comes from `campaigns/<book>/assets/table-editions/heroes.json` through the pack. Fights follow
 the number of players, never their names. There is no table of two.
@@ -280,12 +280,10 @@ word `hurt`, `player/card-hurt.ts` asks the player to take it; `player/card-paus
 `dm/phones.ts` say a pause was seen only after the DM's «Понятно» (the word `paused`). The fight:
 `dm/fight-owed.ts` holds a turn while rolled or heard damage waits for its target;
 `dm/fight-attacks.ts` gives the book the weapons of a hero no phone speaks for. The scene:
-`dm/back.ts` keeps the story's place and draws the way back; `dm/step-roll.ts` puts a check's
-buttons on a «Бросок» step; `dm/heard-roll.ts` says a player's roll with the asked difficulty.
-The frame: `styles/frame.css` fits the book to a tablet (no page scroll at 1280 × 800 and
-1024 × 768, the tray in one row). A book's rule on death saves: `Campaign.noDeathSaves` from the
+`dm/back.ts` keeps the story's place; `dm/heard-roll.ts` says a player's roll with the asked difficulty.
+A book's rule on death saves: `Campaign.noDeathSaves` from the
 pack (`rules.deathSaves: false` in `book.json`), read by `player/death.ts`, `dm/fight-gentle.ts`,
-`dm/rules-page.ts`, `player/card-help.ts` and `print/hero-sheet.ts` — a new place that shows death
+`dm/rules-words.ts`, `player/card-help.ts` and `print/hero-sheet.ts` — a new place that shows death
 saves asks the campaign first. Journeys `tests/table/playtest-*.spec.ts`.
 
 The playtest's second part (ADR 0112, `reports/PLAYTEST_FIXES_B_2026-12-09.md`). The fight:
@@ -294,16 +292,14 @@ whose damage is given. The evening: `dm/evening-close.ts` ends it with one press
 `evening` to the phones) — show the TV card before `endEvening`, and write a closing line with
 `begins: false`; `dm/told.ts` builds both cards from the journal's `bright` marks (`clue:`,
 `end:`, a moment's text); `dm/outcome.ts` marks consequences, `dm/reward.ts` and `rewardSlip`
-hand a reward to the table; `restButton` lives in `dm/cards.ts` because `script.ts` is imported by
-tests without a DOM. The TV: `handout-pages.ts` cuts a handout into pages by rows and `castView`
-(`dm/call.ts`) turns them; `fitPaper` sets a page that still runs over a little smaller;
-`shortName` names figures; `styles/tv-sofa.css` holds the sofa's sizes. The card: the `leave`
+hand a reward to the table. The TV: `handout-pages.ts` cuts a handout into pages by rows and `castView`
+(`dm/call.ts`) turns them; the TV sets a page that still runs over a little smaller;
+`shortName` names figures. The card: the `leave`
 sheet asks before another hero. A closed throw leaves the page deaf for half a second
 (`player/throw.ts`). The shelf and the book search by stems (`stem.ts`); `length.ts` writes a
 book's length; `dm/limits.ts` and `dm/scene-clues.ts` show a book's lists and clues;
-`dm/more-below.ts` marks a page with more below (`data-more`). `castButton` takes a fourth
-argument, what it shows, for a screen reader. `dm/book.ts` stands at 500 lines: new presses go
-through the modules it already calls. Journeys `tests/table/playtest-b-*.spec.ts`.
+A page with more below it says so (`grimoire/view.ts` `markMore`). `castButton` takes a fourth
+argument, what it shows, for a screen reader. Journeys `tests/table/playtest-b-*.spec.ts`.
 
 A hero's own path (ADR 0114, 2026-12-14): `growth/`. A book's words are `Campaign.growth` (from
 `campaigns/<book>/assets/table-editions/growth.json` through the pack); what a table has played of
