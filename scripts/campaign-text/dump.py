@@ -1,9 +1,10 @@
-"""Print one campaign's prose as numbered, addressable fields for rewriting.
+r"""Print one campaign's prose as numbered, addressable fields for rewriting.
 
 Usage: python3 -B scripts/campaign-text/dump.py <campaign> [--part world|cast|clues|handouts|sessions|
 pocket|brief|all] [--evening N]
 <campaign> is the path under campaigns/, e.g. dark-fantasy-2026/ash-tithe or acorn-express.
-Each line is `<file>#<path> [<words>w] <text>`; the address is what apply.py takes.
+Each line is `<file>#<path> [<words>w] <text>`; the address is what apply.py takes. A line break inside
+a text (a form, a letter, a paragraph) is shown as ⏎; apply.py takes ⏎ or \n back.
 `--part brief` prints what a writer keeps at hand: the world's frame, places, heroes and the cast's
 look and manner. `--evening N` prints one evening only, with the table guide's notes for it.
 """
@@ -29,6 +30,10 @@ PARTS = {
 }
 BRIEF_WORLD = ('title', 'genre', 'audience', 'setting', 'tone', 'worldName', 'boundaries', 'themes')
 BRIEF_PERSON = ('name', 'age', 'role', 'look', 'voice', 'public')
+
+
+def shown(s: str) -> str:
+    return re.sub(r'\s*\n\s*', ' ⏎ ', s)
 
 
 def words(s: str) -> int:
@@ -79,7 +84,7 @@ def evening(src: Path, number: int):
             if ev.get('number') == number:
                 print(f'\n## {p.name} — вечер {number}')
                 for path, text in lines(ev, f'[{i}]'):
-                    print(f'{p.name}#{path} [{words(text)}w] {text}')
+                    print(f'{p.name}#{path} [{words(text)}w] {shown(text)}')
     guide = src / 'table-guide.json'
     if guide.exists():
         for i, note in enumerate(json.loads(guide.read_text('utf-8'))):
@@ -107,7 +112,7 @@ def main():
             continue
         print(f'\n## {p.name}')
         for path, text in lines(json.loads(p.read_text('utf-8'))):
-            print(f'{p.name}#{path} [{words(text)}w] {text}')
+            print(f'{p.name}#{path} [{words(text)}w] {shown(text)}')
 
 
 if __name__ == '__main__':
