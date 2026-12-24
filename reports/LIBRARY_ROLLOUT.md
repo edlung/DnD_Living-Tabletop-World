@@ -9,9 +9,9 @@ a point; nobody has played these books at a table.
 
 | #   | Book                                | Before      | Last reading | Series |
 | --- | ----------------------------------- | ----------- | ------------ | ------ |
-| 1   | fantasy-2026/impossible-fair        | 4/3/7/7/4/3 |              | 1      |
-| 2   | noir-2026/quiet-exchange            | 4/4/7/6/4/3 |              | 1      |
-| 3   | mixed-ages-2026/silent-frequency    | 4/4/7/7/5/3 |              | 1      |
+| 1   | fantasy-2026/impossible-fair        | 4/3/7/7/4/3 | 7/7/8/8/6/6  | 1      |
+| 2   | noir-2026/quiet-exchange            | 4/4/7/6/4/3 | 7/7/8/8/6/6  | 1      |
+| 3   | mixed-ages-2026/silent-frequency    | 4/4/7/7/5/3 | 8/8/8/8/7/7  | 1      |
 | 4   | noir-2026/false-verdict             | 5/4/7/6/4/3 |              |        |
 | 5   | fantasy-2026/basalt-bloom           | 4/4/7/7/5/3 |              |        |
 | 6   | noir-2026/white-ash                 | 5/3/7/6/4/4 |              |        |
@@ -66,3 +66,43 @@ Findings only (all four of plot, twists, branches and play at 6 or higher):
 | collection-2026/clockwork-carnival | 7/6/8/8/7/6 |        |
 | fantasy-2026/mountain-wedding      | 8/6/7/8/7/6 |        |
 | shelf/ravenford                    | 8/8/9/9/7/8 |        |
+
+## Series 1 (2026-12-24)
+
+Three rounds a book: a design, the rewriting, two independent critics with the review's own brief, a
+proof-reader. The owner answered three questions about what the books mean
+(`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`).
+How many findings are closed is the writers' own count; no critic read a book after its third round, only
+the proof-reader did.
+
+| Book                          | Review      | First critic | Second critic | Findings of the two critics                       | Checks that could be skipped for nothing |
+| ----------------------------- | ----------- | ------------ | ------------- | ------------------------------------------------- | ---------------------------------------- |
+| «Ярмарка невозможных ремёсел» | 4/3/7/7/4/3 | 7/8/8/8/6/7  | 7/7/8/8/6/6   | 60: 57 closed, 3 partly; the proof mended 24 more | 23 → 0                                   |
+| «Тихая коммутаторная»         | 4/4/7/6/4/3 | 6/6/8/8/6/6  | 7/7/8/8/6/6   | 58: 55 closed, 3 partly; the proof mended 26 more | 23 → 0                                   |
+| «Нулевая частота»             | 4/4/7/7/5/3 | 6/8/8/8/6/6  | 8/8/8/8/7/7   | 60: 57 closed, 2 partly, 1 left; the proof 39     | 24 → 0                                   |
+
+- **«Ярмарка невозможных ремёсел»** — the two pictures are found by the players in the first scene; the
+  secret is what spoils them (evening 4) and who sat at this stall before (evening 6). One counter, ten
+  portions of ochre. The finale is played by two players as the client's hands and can be lost.
+- **«Тихая коммутаторная»** — every paper leads honestly to another woman; the author of the letters
+  walks beside the heroes and is found by their own comparison on evening 5, her reason right after. A
+  general meeting decides, and she can win it.
+- **«Нулевая частота»** — the word «выполнено» opens the water on the lower quarter. The heroes
+  bring people up themselves; the last evening is three counts of silence.
+
+How it was checked: the text audit of the whole library and its tests, 869 unit tests, format and
+the context budget pass; the packs build. Every step of the three books was opened in the
+Master's Book on a laptop, a tablet and a phone (431, 395 and 389 steps on each, counted against the
+scripts) with no page errors and no text out of its page; some pages were looked at by eye. The relay did
+not run there. The odds the books give are calculations; nobody has played them at a table.
+
+What the looking found: the writers saw every text on one line, and forms and letters lost their line
+breaks. The three books have them back; `dump.py` shows a break as ⏎ and `apply.py` warns when a new text
+loses them. By a rough count about 60 other handouts of the library have always been one block; they are
+laid out with their books.
+
+Left in the books: the minutes of a scene are numbers and stay 45 (the master sheets give honest times);
+the grids of the fights are drawn and stay; `editions/illustrated` keeps the old texts.
+
+Tools made for the roll-out: `scripts/campaign-text/refs.py` (an evening's people, clues and handouts, a
+scene's roll buttons, the master sheet's place, whom a scene names).
