@@ -40,7 +40,7 @@ the copies the table and the kept studio outputs hold.
   source, the DM book and the packages alike: an evening's people (`participants`), what it finds
   and hands out (`clues`, `handouts` — a secret that comes out later moves with them; none may be
   left on no evening), where a clue lies (`places`), the roll buttons of a scene's check (`checks`, which must repeat the
-  difficulties of its line), which entry of `table-guide.json` is the master sheet (`sheet`: it
+  difficulties of its line), how long each scene takes (`minutes`), which entry of `table-guide.json` is the master sheet (`sheet`: it
   moves to evening 1) and whom each scene's text names (`names`: found anew, for the book's
   search). Tests: `refs_test.py`.
 - `dm_word.py [--check]` — the DM is «мастер» in every book, as on the table's pages (owner request

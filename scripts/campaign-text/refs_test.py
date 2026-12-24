@@ -80,6 +80,17 @@ class Refs(unittest.TestCase):
         self.assertTrue(refs.in_package(wanted, {}, package))
         self.assertEqual([e['placement']['location'] for e in package['entities']], ['attic', 'hall'])
 
+    def test_a_scene_takes_as_long_as_it_takes_in_the_source_and_the_book(self):
+        wanted = {'minutes': {'first': [55]}}
+        self.assertEqual(refs.problems(wanted, BOOK, GUIDE), [])
+        self.assertEqual(len(refs.problems({'minutes': {'first': [55, 20], 'second': [1], 'third': [30]}}, BOOK, GUIDE)), 3)
+        book, source = copy.deepcopy(BOOK), [{'key': 'first', 'scenes': [{'title': '…', 'minutes': 35}]}]
+        self.assertTrue(refs.in_book(wanted, book, None))
+        self.assertEqual(book['chapters'][0]['pages'][0]['minutes'], 55)
+        self.assertTrue(refs.in_source(wanted, source))
+        self.assertEqual(source[0]['scenes'][0]['minutes'], 55)
+        self.assertFalse(refs.in_source(wanted, source))
+
     def test_a_scene_names_its_people_in_their_case_forms(self):
         book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},
                            {'key': 'smith', 'name': 'Кузнец Егор'}],
