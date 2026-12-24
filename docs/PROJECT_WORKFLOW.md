@@ -40,9 +40,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,948 files by SHA-256, the hosted Lighthouse's 616 byte
   for byte as before (`lighthouse:check-vps` passes), every step of the three books opened on the site
   (431, 395 and 389) without an error. Relay untouched.
-- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: in work.
+- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: ready, **not merged,
+  not deployed** (his word is needed).
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
-  чудовищем»: designs. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
+  чудовищем»: in work. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
 

@@ -2,7 +2,7 @@
 
 Work order `work-orders/LIBRARY_ROLLOUT_2026-12-24.md`. Scores are plot / twists / descriptions /
 dialogue / branches / play. «Before» is the review of 2026-12-21; «last reading» is the second
-independent critic's, before the last repairs. The readers are models, and two models differ by about
+independent critic's (for `basalt-bloom` the third's), before the last repairs. The readers are models, and two models differ by about
 a point; nobody has played these books at a table.
 
 ## Queue
@@ -12,13 +12,13 @@ a point; nobody has played these books at a table.
 | 1   | fantasy-2026/impossible-fair        | 4/3/7/7/4/3 | 7/7/8/8/6/6  | 1      |
 | 2   | noir-2026/quiet-exchange            | 4/4/7/6/4/3 | 7/7/8/8/6/6  | 1      |
 | 3   | mixed-ages-2026/silent-frequency    | 4/4/7/7/5/3 | 8/8/8/8/7/7  | 1      |
-| 4   | noir-2026/false-verdict             | 5/4/7/6/4/3 |              |        |
-| 5   | fantasy-2026/basalt-bloom           | 4/4/7/7/5/3 |              |        |
-| 6   | noir-2026/white-ash                 | 5/3/7/6/4/4 |              |        |
-| 7   | fantasy-2026/small-banner           | 4/3/8/7/5/4 |              |        |
-| 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 |              |        |
+| 4   | noir-2026/false-verdict             | 5/4/7/6/4/3 | 7/7/8/8/7/7  | 2      |
+| 5   | fantasy-2026/basalt-bloom           | 4/4/7/7/5/3 | 7/8/8/8/6/7  | 2      |
+| 6   | noir-2026/white-ash                 | 5/3/7/6/4/4 | 8/8/8/8/7/7  | 2      |
+| 7   | fantasy-2026/small-banner           | 4/3/8/7/5/4 |              | 3      |
+| 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 |              | 3      |
 | 9   | dark-fantasy-2026/thorn-abbey       | 5/4/8/7/4/4 |              |        |
-| 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 |              |        |
+| 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 |              | 3      |
 | 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              |        |
 | 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              |        |
 | 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              |        |
@@ -106,3 +106,31 @@ the grids of the fights are drawn and stay; `editions/illustrated` keeps the old
 
 Tools made for the roll-out: `scripts/campaign-text/refs.py` (an evening's people, clues and handouts, a
 scene's roll buttons, the master sheet's place, whom a scene names).
+
+## Series 2 (2026-12-24 and 25)
+
+The same road; «Цветение базальта» was read by a third critic, because the second gave its branches 5.
+
+| Book                      | Review      | First critic | Second critic                  | Findings of the critics (the writers' count)      | Checks that could be skipped for nothing |
+| ------------------------- | ----------- | ------------ | ------------------------------ | ------------------------------------------------- | ---------------------------------------- |
+| «Приговор под копирку»    | 5/4/7/6/4/3 | 8/7/8/8/6/7  | 7/7/8/8/7/7                    | 56: 52 closed, 4 partly; the proof mended 30 more | 23 → 1                                   |
+| «Белый пепел на манжетах» | 5/3/7/6/4/4 | 8/8/8/9/7/7  | 8/8/8/8/7/7                    | 60: 55 closed, 5 partly; the proof 29             | 24 → 0                                   |
+| «Цветение базальта»       | 4/4/7/7/5/3 | 7/8/8/8/6/6  | 7/8/9/8/5/6, third 7/8/8/8/6/7 | 82: 75 closed, 6 partly, 1 left; the proof 29     | 24 → 0                                   |
+
+- **«Приговор под копирку»** — one lie that honest people copied from each other; the heroes peel it off copy by copy and
+  find who drew a window that never was. Four grounds of the verdict stand on view from evening 1. The best ending frees the
+  convicted man and brings the guilty one to trial, without a confession; her deal frees him almost surely and leaves the
+  line «кто» empty.
+- **«Белый пепел на манжетах»** — one of the workers' own signed for the shift, and the forty extra people in the report are
+  those who start on Monday. On the last evening forty people walk up by fives to sign, and at each five the table names a neighbour or
+  speaks itself.
+- **«Цветение базальта»** — the table finds the mountain's law with its own hands, and with it why a child's drawing was right for
+  half a century. The finale asks «ещё одна волна или уходим?», and both answers cost.
+
+Checked as series 1: the audit and its tests, the unit tests, format, the context budget, the packs; every step opened in the
+client on a laptop, a tablet and a phone (355, 396 and 361 steps on each) without a page error. The relay did not run there.
+
+Found on the way: `world.json#.endings` is not in the book the table opens. The nine reworked books carry their endings in the last evening's
+steps; the other books are expected to need it, and the writers' brief asks for it now.
+
+Tool: `refs.py` also sets where a clue lies (`places`).
