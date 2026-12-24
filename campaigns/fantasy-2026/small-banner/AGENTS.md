@@ -11,7 +11,11 @@ hero core; additional heroes, specific classes, successful checks and optional c
 plot gates. Keep each source JSON under 500 lines and every prose string under 1800 characters.
 Generated packages, variants and HTML are owned by the parent integration task; do not edit them.
 Plot boundary: residents already chose their destinations and have an ordinary safe exit.
-The campaign concerns transporting a finished fragile craft display, its authors' permission,
-Ten's openly competing packing method, reliable inter-scale signals and earned working alliances.
-Keep endings about executed craftsmanship, visible changes and fulfilled promises; do not restore
-housing allocation, refugee resettlement, person-versus-box dilemmas or a hidden magical machine.
+The secret: Velda, the giant hostess, has all but lost her sight and hides it. It opens in evening 5 through
+the table's own trial and is explained in evening 6. Nothing the players hear or hold in evenings 1-4 may say
+it: search for «не видит», «очки», «на ощупь» beside her before changing a text. No cure, no pity, nobody is
+blamed for not noticing. Ten's packing stays an open and honest rival plan; his yard of equal boxes becomes a
+railing if he is told why she praised a carving that was not there.
+Bookkeeping is five name cards and five ticks of the last road, described once in the master sheet
+(`table-guide.json`); do not add a counter. Keep endings about carried craftsmanship, visible seams and who knew;
+do not restore housing allocation, refugee resettlement, person-versus-box dilemmas or a hidden magical machine.
