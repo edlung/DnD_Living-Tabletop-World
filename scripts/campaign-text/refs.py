@@ -6,6 +6,9 @@
 `refs.json` holds any of:
   "participants": {"<evening key>": ["<person key>", …]} — who the evening's list of people names:
       the source's `participants`, the DM book's `people`, the `participants` of its situations in the packages;
+  "clues", "handouts": {"<evening key>": ["<key>", …]} — what the evening finds and hands out: the
+      source, the DM book, and a clue's evening in the packages (`clueKeys`). A key taken from one
+      evening is given to another in the same file: no clue and no handout may be left out;
   "checks": {"<page key>": [["persuasion", 12], ["athletics", 12]]} — the roll buttons of a scene's
       check (`check.options` of the DM book; the line itself is prose and goes through `spread.py`).
       Every difficulty named here must stand in the check's line, and the line's first in the list;
@@ -28,7 +31,9 @@ ROOT = copies.ROOT
 SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', 'history', 'insight',
           'intimidation', 'investigation', 'medicine', 'nature', 'perception', 'performance',
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
-KEYS = {'participants', 'checks', 'sheet', 'names'}
+LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
+PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
+KEYS = {*LISTS, 'checks', 'sheet', 'names'}
 LETTER = 'А-Яа-яЁё'
 ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
                            'ую ая ий ый').split(), key=len, reverse=True))
@@ -36,15 +41,20 @@ ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём о�
 
 def problems(refs: dict, book: dict, guide: list) -> list[str]:
     out = [f'unknown part {k!r}' for k in sorted(set(refs) - KEYS)]
-    people = {p['key'] for p in book['people']}
     evenings = {c['key']: c for c in book['chapters']}
     pages = {p['key']: p for c in book['chapters'] for p in c['pages']}
-    for key, names in refs.get('participants', {}).items():
-        if key not in evenings:
-            out.append(f'participants.{key}: no such evening')
-        out += [f'participants.{key}: no person {n!r}' for n in names if n not in people]
-        if len(set(names)) != len(names) or not names:
-            out.append(f'participants.{key}: empty or doubled')
+    for part, field in LISTS.items():
+        known = {x['key'] for x in book[field]}
+        for key, names in refs.get(part, {}).items():
+            if key not in evenings:
+                out.append(f'{part}.{key}: no such evening')
+            out += [f'{part}.{key}: nothing is called {n!r}' for n in names if n not in known]
+            if len(set(names)) != len(names) or (part == 'participants' and not names):
+                out.append(f'{part}.{key}: empty or doubled')
+        if part != 'participants' and refs.get(part):
+            before = {n for c in book['chapters'] for n in c[field]}
+            after = {n for c in book['chapters'] for n in refs[part].get(c['key'], c[field])}
+            out += [f'{part}: {n!r} is left on no evening' for n in sorted(before - after)]
     for key, options in refs.get('checks', {}).items():
         if key not in pages or not pages[key].get('check'):
             out.append(f'checks.{key}: no such scene, or it has no check')
@@ -112,18 +122,20 @@ def write(data, text: str) -> str:
 def in_source(refs: dict, data) -> bool:
     changed = False
     for chapter in data if isinstance(data, list) else []:
-        names = refs.get('participants', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
-        if names and chapter.get('participants') not in (None, names):
-            chapter['participants'] = names
-            changed = True
+        for part in LISTS:
+            names = refs.get(part, {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
+            if names is not None and chapter.get(part) not in (None, names):
+                chapter[part] = names
+                changed = True
     return changed
 
 
 def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
     before = json.dumps(book, ensure_ascii=False)
     for chapter in book['chapters']:
-        if chapter['key'] in refs.get('participants', {}):
-            chapter['people'] = refs['participants'][chapter['key']]
+        for part, field in LISTS.items():
+            if chapter['key'] in refs.get(part, {}):
+                chapter[field] = refs[part][chapter['key']]
         for page in chapter['pages']:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
@@ -145,14 +157,18 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
     return json.dumps(book, ensure_ascii=False) != before
 
 
-def in_package(refs: dict, old: dict[str, list], package: dict) -> bool:
+def in_package(refs: dict, old: dict[str, dict], package: dict) -> bool:
+    """`old` holds the book's lists before the change, by evening: a situation follows its evening
+    only where it had the evening's own list."""
     changed = False
     for situation in package.get('situations') or []:
-        for key, names in refs.get('participants', {}).items():
-            mine = situation.get('key') == key or str(situation.get('key')).startswith(key + '-')
-            if mine and situation.get('participants') == old[key] and names != old[key]:
-                situation['participants'] = names
-                changed = True
+        for part, field in PACKAGE.items():
+            for key, names in refs.get(part, {}).items():
+                mine = situation.get('key') == key or str(situation.get('key')).startswith(key + '-')
+                had = old[key][LISTS[part]]
+                if mine and situation.get(field) == had and names != had:
+                    situation[field] = names
+                    changed = True
     return changed
 
 
@@ -171,7 +187,7 @@ def main() -> None:
     if found:
         print('\n'.join(found))
         sys.exit(1)
-    old = {c['key']: c['people'] for c in book['chapters']}
+    old = {c['key']: {f: c[f] for f in LISTS.values()} for c in book['chapters']}
     sheet = guide[refs['sheet']] if 'sheet' in refs else None
 
     changed: dict[str, str] = {}
