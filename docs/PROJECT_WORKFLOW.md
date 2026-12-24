@@ -40,8 +40,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,948 files by SHA-256, the hosted Lighthouse's 616 byte
   for byte as before (`lighthouse:check-vps` passes), every step of the three books opened on the site
   (431, 395 and 389) without an error. Relay untouched.
-- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: ready, **not merged,
-  not deployed** (his word is needed).
+- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: **merged 2026-12-25**
+  on the owner's «Слить и выложить» (pull request 273, main d4590abf0, CI green on the request) and
+  **deployed** the same night as static release `d4590abf0db5`: the live release `f0da4cd1c1c0` with six
+  files replaced (the three `book.json`, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all
+  18,948 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step
+  of the three books opened on the site on a laptop (355, 396 and 361) without an error. Relay untouched.
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
   чудовищем»: in work. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps

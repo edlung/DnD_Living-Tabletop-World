@@ -6,7 +6,8 @@
     "займись доработкой оставшихся кампаний",
     "да",
     "Выложить на сайт",
-    "Займись пока следующими книгами"
+    "Займись пока следующими книгами",
+    "Слить и выложить"
   ],
   "standing": [
     "A book keeps its number of evenings; the DM's guide may offer a shorter run.",
@@ -101,5 +102,5 @@
       "meaning": "Eighteen years ago the future inspector sat down on a bench that said «Встаньте, пожалуйста», and out of fright wrote every danger down; both are still ashamed."
     }
   ],
-  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт». Each later series waits for his word."
+  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт», and for series 2 with «Слить и выложить» (pull request 273). Each later series waits for his word."
 }
