@@ -12,6 +12,8 @@
   "checks": {"<page key>": [["persuasion", 12], ["athletics", 12]]} — the roll buttons of a scene's
       check (`check.options` of the DM book; the line itself is prose and goes through `spread.py`).
       Every difficulty named here must stand in the check's line, and the line's first in the list;
+  "places": {"<clue key>": "<location key>"} — where a clue lies: the source's `location`, the DM
+      book's `place`, the placement of the clue's thing in the packages;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
@@ -33,13 +35,13 @@ SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', '
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
 LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
 PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
-KEYS = {*LISTS, 'checks', 'sheet', 'names'}
+KEYS = {*LISTS, 'checks', 'places', 'sheet', 'names'}
 LETTER = 'А-Яа-яЁё'
 ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
                            'ую ая ий ый').split(), key=len, reverse=True))
 
 
-def problems(refs: dict, book: dict, guide: list) -> list[str]:
+def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()) -> list[str]:
     out = [f'unknown part {k!r}' for k in sorted(set(refs) - KEYS)]
     evenings = {c['key']: c for c in book['chapters']}
     pages = {p['key']: p for c in book['chapters'] for p in c['pages']}
@@ -67,6 +69,12 @@ def problems(refs: dict, book: dict, guide: list) -> list[str]:
                 out.append(f'checks.{key}: the line does not name Сл {dc} (it names {named})')
         if options and named and options[0][1] != named[0]:
             out.append(f'checks.{key}: the line begins with Сл {named[0]}, the buttons with {options[0][1]}')
+    known = {c['key'] for c in book.get('clues', [])}
+    for key, place in refs.get('places', {}).items():
+        if key not in known:
+            out.append(f'places.{key}: no such clue')
+        if place not in places:
+            out.append(f'places.{key}: no place {place!r}')
     if 'sheet' in refs:
         at = refs['sheet']
         if not isinstance(at, int) or at >= len(guide):
@@ -127,6 +135,10 @@ def in_source(refs: dict, data) -> bool:
             if names is not None and chapter.get(part) not in (None, names):
                 chapter[part] = names
                 changed = True
+        place = refs.get('places', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
+        if place and 'discovery' in chapter and chapter.get('location') != place:
+            chapter['location'] = place
+            changed = True
     return changed
 
 
@@ -140,6 +152,8 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
                                             for s, dc in refs['checks'][page['key']]]
+    for clue in book.get('clues', []):
+        clue['place'] = refs.get('places', {}).get(clue['key'], clue.get('place'))
     if refs.get('names'):
         pages = (page for chapter in book['chapters'] for page in chapter['pages'])
         for page, names in zip(pages, names_in(book)):
@@ -169,6 +183,11 @@ def in_package(refs: dict, old: dict[str, dict], package: dict) -> bool:
                 if mine and situation.get(field) == had and names != had:
                     situation[field] = names
                     changed = True
+    for thing in package.get('entities') or []:
+        place = refs.get('places', {}).get(str(thing.get('key')).removeprefix('e-'))
+        if place and str(thing.get('key')).startswith('e-') and (thing.get('placement') or {}).get('location') not in (None, place):
+            thing['placement']['location'] = place
+            changed = True
     return changed
 
 
@@ -183,7 +202,8 @@ def main() -> None:
     book = json.loads(book_path.read_text('utf-8'))
     guide_path = src / 'table-guide.json'
     guide = json.loads(guide_path.read_text('utf-8')) if guide_path.exists() else []
-    found = problems(refs, book, guide)
+    world = json.loads((src / 'world.json').read_text('utf-8'))
+    found = problems(refs, book, guide, {place['key'] for place in world.get('locations', [])})
     if found:
         print('\n'.join(found))
         sys.exit(1)
