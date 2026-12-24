@@ -107,7 +107,10 @@ def main():
             errors.append(f'{addr}: no such field'); continue
         if not isinstance(old, str) or not isinstance(new, str) or not new.strip():
             errors.append(f'{addr}: not a text field or empty'); continue
-        new = new.strip()
+        new = re.sub(r'[ \t]*⏎[ \t]*', '\n', new.strip())
+        if '\n' in old and '\n' not in new:
+            warnings.append(f'{addr}: the old text had {old.count(chr(10)) + 1} lines, the new one is a single block '
+                            '(write a line break as \\n or ⏎)')
         if '  ' not in old and '\n' not in old:
             new = re.sub(r'[ \t]+', ' ', new)  # prose; laid-out handouts keep their spacing
         field = field_of(path)
