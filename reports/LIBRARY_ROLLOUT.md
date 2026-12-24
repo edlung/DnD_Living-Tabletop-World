@@ -19,9 +19,9 @@ a point; nobody has played these books at a table.
 | 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 |              | 3      |
 | 9   | dark-fantasy-2026/thorn-abbey       | 5/4/8/7/4/4 |              |        |
 | 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 |              | 3      |
-| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              |        |
-| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              |        |
-| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              |        |
+| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              | 4      |
+| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              | 4      |
+| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              | 4      |
 | 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              |        |
 | 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              |        |
 | 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              |        |
