@@ -3,7 +3,7 @@
  "title": "Тихая коммутаторная",
  "genre": "Детективный нуар о телефонном шантаже и пределах доверия",
  "audience": "21+",
- "pitch": "В дождливом Равеле телефонный круг соседской помощи превращает частные просьбы в угрозы. Переплётчица приносит записку: за молчание требуют денег и ещё одного чужого секрета. Расследователям предстоит выяснить, кто вправе передавать звонки, кому люди разрешали знать правду и где помощь стала принуждением.",
+ "pitch": "В дождливом Равеле соседи помогают друг другу через телефонный круг: попросил — передадут. Переплётчица приносит в кафе письмо за подписью «Распорядитель»: восемь марок за молчание или чужое имя, срок — суббота, общий сбор круга. До сбора восемь дней. Кто пишет, откуда он знает чужое и встанет ли кто-нибудь, когда спросят при всех?",
  "tone": "Мокрое стекло, остывший чай, деликатность, которая бывает заботой и инструментом власти. Люди способны возместить вред, но доверие не возвращается одним разоблачением.",
  "duration": "8 сессий; 180 минут: вступление и повторение 15, три сцены по 45, перерыв 15, завершение 15; длительность включает все части встречи.",
  "cover": "campaigns/noir-2026/quiet-exchange/illustrations/opening.webp",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "e6c1356bf210bba0f235a0c8753d8d4901e3a352d2eb35767f5678595f80dcee"
+   "digest": "897a64e5c08446501bddbf0693544b68c9c07a702c76bc1ead98d82851ded8f6"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "f8317907292fca2bc1be5fbe09f24e79ad5af60cc38fe6dcfeca0f47eb223c5a"
+   "digest": "7cf8aa39fb5695c2abc07baf9a342fd0f2dcc6cf1c11f1daf5eaf9c50f898d83"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "1e5e9357f792199ce6081d0962116d0f076b6e5c13479b235ff5843ef207524d"
+   "digest": "98be29e6f2a57b7905fca0154828aae2a0c037ad6eced3cfc469fa82cee1b933"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "8ea55bba02098d9356a9b2f0485862ecb5c47c8d10308c51a41686eecdb16014"
+   "digest": "25dd6e384ddec01407257e6fbaaeec1b8a3db0344b8844acb5eeb0f4abb1dccd"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "22edf16040a0cdfec5c7937d0e6c6616ccdec4df384d5c43d942b592beec196b"
+   "digest": "0057e4a225d430b9854ed1060b7ab07d96699720d93e3742e263609cf0e73aa6"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "63cc8d2c370a0450a633f7ef17133bed34ad150cd709bc6c7a95d771393b33b2"
+   "digest": "f7fb1830011e4fa62743b9efc0fc77185e00e0f53d1b470ec54f8dcf068183e6"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "44d647cbc8eef54a7a1f0015b60fc45816170b845f137fe0d62085924b5649e0"
+  "sha256": "4bb9aaa400637ec203a8c157ccfde3e4b4d4e22ccc7c02778a47e3bcd930cc6c"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
