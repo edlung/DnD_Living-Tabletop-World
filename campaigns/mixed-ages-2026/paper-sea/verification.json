@@ -16,19 +16,19 @@
   },
   "sourceHashes": {
     "source/world.json": "497399ddffca5a6101d5f86ae0c10f42612fb8c16735e6090c3b8522f0d2fe8b",
-    "source/cast.json": "f48cda93487a4a2fc6867e344a36c69b4fb763024f9d5e0f2b30f870dd21a156",
+    "source/cast.json": "7a733b68792d63d76d1722f83b18119e1d4452dac4386fa6ed74941dfc4ac8ab",
     "source/clues.json": "795fd8351f7340396bd2e49e89829a2a1c9fba2ed4132cab5c1e1f19a8383520",
     "source/handouts.json": "3c0deb044b2370bc20dd5726baf4b6f09031b275c6cc5e704ea9705e9cdffba6",
     "source/encounters.json": "8f5c67fb1d20cb7a6728e136d205c6b6d0cb417e74405acfc3e0306f8bcdcc2f",
-    "source/sessions-1.json": "7c7faa65031dbfb90f13d0cafa6e268a1344ae9563ead3b5a2482cea1141ae79",
-    "source/sessions-2.json": "1e10ee1cdc86b6e1c12f8355313b18e6605e03b344b3441616460f2d5f3dd662",
-    "source/sessions-3.json": "249b855dd524262caa7333c2c562fdbbd0107a724c775923ed413a167bed59db",
-    "source/sessions-4.json": "6fabea1d2d629b10219843ce2784233784098bc7788408574da1b3896f7df320"
+    "source/sessions-1.json": "8119dde8c125d9aaecee5b6caa9ba5d3425f85efd46d576221ddd7663f3dbe3f",
+    "source/sessions-2.json": "3483a2b11b92beef9bb33c2a634101dbc013c38a7dbde2c7457bb3fec312d1b9",
+    "source/sessions-3.json": "f2e430f58954a61f2a9753bd971b3f533f2afaafa7886cfba420fde9889eb121",
+    "source/sessions-4.json": "18a162d70c9564f07eada3b945e8a3938c3d05e219d5364f5a01ec39795b5c4e"
   },
   "variants": [
     {
       "size": 3,
-      "sha256": "b61ca9e8c89e9511ec430a812a5709cc41025094f7fe08874bf78514af6649cc",
+      "sha256": "ea94b16df520e4d9a3a5dac216da0e65124ecd504896d2adebdfe265ad291c23",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -41,7 +41,7 @@
     },
     {
       "size": 4,
-      "sha256": "5608917cc0b0cf8cb43bfbd6c8e69db6c4e629fd5a8135dc9a9c40b10750138b",
+      "sha256": "21bf15ac996490b06935a4dd7e72bba788e49c712c0cadeb6040470f509b8a3d",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -54,7 +54,7 @@
     },
     {
       "size": 5,
-      "sha256": "968aaa246db0b878f7321f8256be23be0718c2377e746074709cd492fb5d2711",
+      "sha256": "e8111c4bcd85cb84b5dbb78e52b1b36f74a284047eb7b22a59e5138b73242045",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -67,7 +67,7 @@
     },
     {
       "size": 6,
-      "sha256": "6cbf39ff7e28d6cb857d691e1cb645c8d2dc8d35a4ecea0a9dfc871bb7881cf0",
+      "sha256": "bff6c7d1901373e2b81436b16bbb38884fb1ab2ecda4fe8771eaff5485a52ec1",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -80,7 +80,7 @@
     },
     {
       "size": 7,
-      "sha256": "2e55d1ce5cc84b611229e6e8c6dcb4bfd098d9344f08b67161fda9eee3976791",
+      "sha256": "ee4470509556b6647eebe6fe22bd90f9ef931a37278e0a8206c4929464c952f2",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
