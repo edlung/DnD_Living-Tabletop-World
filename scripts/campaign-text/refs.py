@@ -14,6 +14,8 @@
       Every difficulty named here must stand in the check's line, and the line's first in the list;
   "places": {"<clue key>": "<location key>"} — where a clue lies: the source's `location`, the DM
       book's `place`, the placement of the clue's thing in the packages;
+  "minutes": {"<evening key>": [40, 60, 30]} — how long each scene of the evening takes, in order,
+      which the DM reads under the scene's title and adds up for the evening;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
@@ -35,7 +37,7 @@ SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', '
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
 LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
 PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
-KEYS = {*LISTS, 'checks', 'places', 'sheet', 'names'}
+KEYS = {*LISTS, 'checks', 'places', 'minutes', 'sheet', 'names'}
 LETTER = 'А-Яа-яЁё'
 ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
                            'ую ая ий ый').split(), key=len, reverse=True))
@@ -75,6 +77,12 @@ def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()
             out.append(f'places.{key}: no such clue')
         if place not in places:
             out.append(f'places.{key}: no place {place!r}')
+    for key, minutes in refs.get('minutes', {}).items():
+        scenes = len(evenings[key]['pages']) if key in evenings else None
+        if len(minutes) != scenes or not all(isinstance(m, int) and 5 <= m <= 120 for m in minutes):
+            out.append(f'minutes.{key}: {minutes} for {scenes} scenes (each 5 to 120)')
+        if key in evenings and evenings[key].get('duration'):
+            out.append(f'minutes.{key}: this evening tells its time in words (`duration`)')
     if 'sheet' in refs:
         at = refs['sheet']
         if not isinstance(at, int) or at >= len(guide):
@@ -135,6 +143,10 @@ def in_source(refs: dict, data) -> bool:
             if names is not None and chapter.get(part) not in (None, names):
                 chapter[part] = names
                 changed = True
+        minutes = refs.get('minutes', {}).get(chapter.get('key'), []) if isinstance(chapter, dict) else []
+        for scene, wanted in zip(chapter.get('scenes', []) if minutes else [], minutes):
+            changed |= scene.get('minutes') != wanted
+            scene['minutes'] = wanted
         place = refs.get('places', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
         if place and 'discovery' in chapter and chapter.get('location') != place:
             chapter['location'] = place
@@ -148,6 +160,8 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
         for part, field in LISTS.items():
             if chapter['key'] in refs.get(part, {}):
                 chapter[field] = refs[part][chapter['key']]
+        for page, wanted in zip(chapter['pages'], refs.get('minutes', {}).get(chapter['key'], [])):
+            page['minutes'] = wanted
         for page in chapter['pages']:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
