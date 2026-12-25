@@ -1,5 +1,6 @@
 import type { Campaign, Encounter } from '../../data.ts';
 import { castButton, dmText } from '../../dm/cards.ts';
+import { standsLow } from '../../dm/fight-drag.ts';
 import { marksOf, pickedOf, slipOf } from '../../dm/fight-sheet.ts';
 import { downNote } from '../../dm/fight-gentle.ts';
 import { gridOf, isDown, isOut, nextTurn } from '../../dm/fight-state.ts';
@@ -53,7 +54,8 @@ function board(desk: Desk, encounter: Encounter, state: FightState): Html {
     const turned = turnedOver(src, to.get(f.id) ?? 0) ? 'turned' : '';
     const number = /\s(\d+)$/.exec(f.name)?.[1];
     const conditions = (f.conditions ?? []).map((c) => CONDITIONS[c.id].name);
-    return h`<button type="button" class="${cx('token', `side-${f.side}`, i === state.turn && 'is-turn', isDown(f) && 'is-down', conditions.length > 0 && 'is-marked', targets.has(f.id) && 'is-target', marks.picked === f.id && 'is-picked')}" data-k="t-${f.id}" data-token="${f.id}" style="left:${(((f.x + 0.5) / w) * 100).toFixed(2)}%;top:${(((f.y + 0.5) / hgt) * 100).toFixed(2)}%;--cells:${w};--k:${share(f).toFixed(3)}" aria-label="${f.name}${f.hp === null ? '' : `, хиты ${String(f.hp)} из ${String(f.maxHp ?? '')}`}${conditions.length ? `, ${conditions.join(', ')}` : ''}. Стрелки двигают фигуру">${src ? picture(src, turned) : h`<span>${f.name.slice(0, 1)}</span>`}${number ? h`<b>${number}</b>` : ''}${conditions.length ? h`<em>${conditions.join(', ')}</em>` : ''}</button>`;
+    const [x, y] = [(f.x + 0.5) / w, (f.y + 0.5) / hgt];
+    return h`<button type="button" class="${cx('token', `side-${f.side}`, i === state.turn && 'is-turn', isDown(f) && 'is-down', standsLow(y) && 'is-low', conditions.length > 0 && 'is-marked', targets.has(f.id) && 'is-target', marks.picked === f.id && 'is-picked')}" data-k="t-${f.id}" data-token="${f.id}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--x:${x.toFixed(4)};--cells:${w};--k:${share(f).toFixed(3)}" aria-label="${f.name}${f.hp === null ? '' : `, хиты ${String(f.hp)} из ${String(f.maxHp ?? '')}`}${conditions.length ? `, ${conditions.join(', ')}` : ''}. Стрелки двигают фигуру">${src ? picture(src, turned) : h`<span>${f.name.slice(0, 1)}</span>`}${number ? h`<b>${number}</b>` : ''}${conditions.length ? h`<em>${conditions.join(', ')}</em>` : ''}</button>`;
   });
   return h`<div class="board" data-k="board" style="aspect-ratio:${w}/${hgt};--shape:${(w / hgt).toFixed(3)}">${encounter.map ? picture(encounter.map.src, 'ground') : ''}<div class="lines" style="background-size:${(100 / w).toFixed(4)}% ${(100 / hgt).toFixed(4)}%"></div>${cells(encounter.battlefield.difficult, 'rough')}${cells(encounter.battlefield.cover, 'cover')}${cells(marks.move, 'move')}${cells(marks.reach, 'reach')}${tokens}</div>`;
 }
