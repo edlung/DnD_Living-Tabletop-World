@@ -40,9 +40,9 @@ a point; nobody has played these books at a table.
 | 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              | 10     |
 | 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              | 10     |
 | 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              | 10     |
-| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              |        |
-| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              |        |
-| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              |        |
+| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              | 11     |
+| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              | 11     |
+| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              | 11     |
 | 35  | mixed-ages-2026/root-city           | 6/5/7/7/6/5 |              |        |
 | 36  | fantasy-2026/three-magicless-days   | 6/5/8/7/6/5 |              |        |
 | 37  | noir-2026/absent-voters             | 6/5/8/7/6/5 |              |        |
