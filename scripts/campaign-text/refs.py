@@ -20,6 +20,10 @@
       evening's length in words (`duration`): the scenes together must agree with them;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
+  "fights": {"<evening key>": ["<encounter key>", …]} — which fights an evening has: the DM book's
+      `encounters`. The table counts a fight's foes for the level of its evening and makes the book's
+      last fight the hard one, so a fight in `looseEncounters` is played at level 3. A fight stands
+      on one evening; one named here leaves the loose ones;
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
       which the book's search reads): found anew in every scene, as the book's builder did (ADR 0074).
 `--check` writes nothing. The digests in `library.json` and `verification.json` follow.
@@ -39,7 +43,7 @@ SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', '
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
 LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
 PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
-KEYS = {*LISTS, 'checks', 'places', 'minutes', 'sheet', 'names'}
+KEYS = {*LISTS, 'checks', 'places', 'minutes', 'sheet', 'names', 'fights'}
 # How the evenings of a children's book say their length; the longer name first.
 HOURS = {'полутора': 90, 'двух с половиной': 150, 'двух': 120, 'трёх': 180}
 LETTER = 'А-Яа-яЁё'
@@ -63,6 +67,14 @@ def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()
             before = {n for c in book['chapters'] for n in c[field]}
             after = {n for c in book['chapters'] for n in refs[part].get(c['key'], c[field])}
             out += [f'{part}: {n!r} is left on no evening' for n in sorted(before - after)]
+    if refs.get('fights'):
+        out += [f'fights.{key}: no such evening' for key in refs['fights'] if key not in evenings]
+        placed = [n for c in book['chapters'] for n in c.get('encounters') or []]
+        after = [n for c in book['chapters'] for n in refs['fights'].get(c['key'], c.get('encounters') or [])]
+        known = {*placed, *(book.get('looseEncounters') or [])}
+        out += [f'fights: nothing is called {n!r}' for n in sorted(set(after) - known)]
+        out += [f'fights: {n!r} is left on no evening' for n in sorted(set(placed) - set(after))]
+        out += [f'fights: {n!r} is on two evenings' for n in sorted(set(after)) if after.count(n) > 1]
     for key, options in refs.get('checks', {}).items():
         if key not in pages or not pages[key].get('check'):
             out.append(f'checks.{key}: no such scene, or it has no check')
@@ -176,12 +188,17 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
         for part, field in LISTS.items():
             if chapter['key'] in refs.get(part, {}):
                 chapter[field] = refs[part][chapter['key']]
+        if chapter['key'] in refs.get('fights', {}):
+            chapter['encounters'] = refs['fights'][chapter['key']]
         for page, wanted in zip(chapter['pages'], refs.get('minutes', {}).get(chapter['key'], [])):
             page['minutes'] = wanted
         for page in chapter['pages']:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
                                             for s, dc in refs['checks'][page['key']]]
+    if refs.get('fights'):
+        placed = {n for chapter in book['chapters'] for n in chapter.get('encounters') or []}
+        book['looseEncounters'] = [n for n in book.get('looseEncounters') or [] if n not in placed]
     for clue in book.get('clues', []):
         clue['place'] = refs.get('places', {}).get(clue['key'], clue.get('place'))
     if refs.get('names'):

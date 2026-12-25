@@ -21,7 +21,7 @@ class Refs(unittest.TestCase):
         self.assertEqual(refs.problems(wanted, BOOK, GUIDE), [])
 
     def test_it_refuses_what_the_book_does_not_have(self):
-        wanted = {'participants': {'third': ['vera'], 'first': ['nobody']}, 'sheet': 1, 'fights': {},
+        wanted = {'participants': {'third': ['vera'], 'first': ['nobody']}, 'sheet': 1, 'battles': {},
                   'checks': {'first-scene-1': [['athletics', 12], ['insight', 15]], 'first-scene-9': []}}
         self.assertEqual(len(refs.problems(wanted, BOOK, GUIDE)), 7)
 
@@ -36,6 +36,17 @@ class Refs(unittest.TestCase):
         self.assertEqual(book['chapters'][0]['guide'][0]['title'], 'Лист мастера: часы')
         self.assertNotIn('guide', book['chapters'][1])
         self.assertFalse(refs.in_book({}, book, GUIDE[0]))
+
+    def test_a_loose_fight_gets_its_evening_and_none_is_lost(self):
+        book = copy.deepcopy(BOOK)
+        book['chapters'][0]['encounters'], book['looseEncounters'] = ['gate'], ['bridge', 'yard']
+        wanted = {'fights': {'second': ['bridge']}}
+        self.assertEqual(refs.problems(wanted, book, GUIDE), [])
+        self.assertTrue(refs.in_book(wanted, book, None))
+        self.assertEqual([c['encounters'] for c in book['chapters']], [['gate'], ['bridge']])
+        self.assertEqual(book['looseEncounters'], ['yard'])
+        wrong = {'fights': {'first': [], 'second': ['bridge', 'bridge', 'tower'], 'third': []}}
+        self.assertEqual(len(refs.problems(wrong, book, GUIDE)), 4)
 
     def test_a_package_follows_only_its_own_evening(self):
         package = {'situations': [{'key': 'first', 'participants': ['vera']}, {'key': 'first-scene-1', 'participants': ['vera']},

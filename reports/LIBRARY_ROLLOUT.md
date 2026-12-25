@@ -37,12 +37,12 @@ a point; nobody has played these books at a table.
 | 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 | 8/7/8/9/7/7  | 9      |
 | 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 | 8/8/8/9/7/7  | 9      |
 | 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 | 8/8/8/9/7/8  | 9      |
-| 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              | 10     |
-| 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              | 10     |
-| 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              | 10     |
-| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              |        |
-| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              |        |
-| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              |        |
+| 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 | 8/9/8/8/7/7  | 10     |
+| 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 | 8/9/9/9/7/7  | 10     |
+| 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 | 8/7/8/8/7/7  | 10     |
+| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              | 11     |
+| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              | 11     |
+| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              | 11     |
 | 35  | mixed-ages-2026/root-city           | 6/5/7/7/6/5 |              |        |
 | 36  | fantasy-2026/three-magicless-days   | 6/5/8/7/6/5 |              |        |
 | 37  | noir-2026/absent-voters             | 6/5/8/7/6/5 |              |        |
@@ -278,6 +278,33 @@ Checked as before; every step opened in the client on a laptop, a tablet and a p
 players' pages of six books name the classes of their heroes' sheets. Every step opened in the client on a laptop, a tablet and a phone
 (378, 358 and 442) without an error.
 
+## Series 10 (2026-12-25)
+
+| Book                     | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ------------------------ | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
+| «Корона Последнего Угля» | 6/5/7/6/5/5 | 8/9/9/8/6/6  | 8/8/8/8/7/6   | 77: 74 closed, 3 partly; the proof 43        | 32 → 0                                   |
+| «Бархатный Реестр»       | 6/5/8/6/5/5 | 8/7/9/9/7/7  | 8/9/9/9/7/7   | 54 closed; the proof 37                      | 22 → 0                                   |
+| «Завещание Пепла»        | 6/5/8/7/5/5 | 6/6/8/8/6/7  | 8/7/8/8/7/7   | 60 closed; the proof 39                      | 23 → 0                                   |
+
+- **«Корона Последнего Угля»** — the enemy puts out our roofs, for he means to winter under them; the town has won three sieges by burning its
+  own lower quarters, and the fourth fire is ready. A third critic played the siege six ways (8/9/8/8/7/7).
+- **«Бархатный Реестр»** — a director who speaks only with «бы», because on the floor a direct word is a deal and his House has been empty for
+  thirty-one years. A bidding game with dice; at the end the table asks or waits, and the book does not say which is right.
+- **«Завещание Пепла»** — everybody says of the surrendered «их не обменяли»; nobody asks about ours. One verb, to ask, and a clerk who says
+  «Здесь пропущен номер».
+
+Words of a present war and echoes of real crimes are out: the major's «Я своих не бросаю» (in the book since before the roll-out), «штурмовики»,
+a place of exile called «Сухие Печи» (it is a summer pasture now).
+
+**The fights as the app plays them.** The app counts every fight anew for the party (`apps/table/src/fight/balance.ts`); the writers and the
+critics had judged by the numbers printed in the books. An audit of the 29 finished books: no printed odds were wrong; 29 sentences named
+numbers that are not on the foe's card; five rules cost more than meant; in four books («Касса забастовки», «Знамя размером с ладонь», «Тихая
+коммутаторная», «Цветение базальта») a fight hung on no evening or a wrong one, so that the app took an earlier fight for the book's last;
+«Начать бой» stood on the wrong scene for 17 fights. All mended in the books' data; `refs.py` has a part «fights». Left: for some party sizes
+the builder shows another creature under the same key (`scripts/table-packs/book.ts`), proposed to the owner as a task of its own.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (514, 441 and 369) without an error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -328,3 +355,13 @@ variant is taken without a card and written here with the one not taken.
 | cedar-tournament  | What does the cup cost?                                       | The winner who made the last step goes for good to the school that came last                                                       | For one year; nothing, as before                                        |
 | cedar-tournament  | What does Ива hide?                                           | At sixteen she was that last one and left before the tea; the yard at the bridge closed                                            | She asked to play safe, as before; she only knows the custom            |
 | cedar-tournament  | What are Даро and Сэн to each other?                          | A teacher and the pupil he had to give away                                                                                        | Rivals, as before                                                       |
+| ember-crown       | What does the town hide from its own?                         | It burnt its own lower streets in three sieges; the fourth fire is ready                                                           | Nothing, as before; the upper streets made a deal                       |
+| ember-crown       | Why does the marshal need the town now?                       | Roofs before the frost for three thousand men                                                                                      | A bridge and forges, as before                                          |
+| ember-crown       | What are the three endings about?                             | What the hoop ordered: fire, doors or the walls as they are                                                                        | How the fight at the gate ended, as before                              |
+| velvet-ledger     | What does the Velvet House hide?                              | It has been empty for thirty-one years                                                                                             | It is rich and wants to own the Book, as before                         |
+| velvet-ledger     | What did Ян's mother sign?                                    | Her silence, with the palm of her one-year-old son; it saved the town                                                              | A power of attorney, she was deceived, as before                        |
+| velvet-ledger     | What do the endings speak of?                                 | To ask or to wait                                                                                                                  | To turn the debts over and win, as before                               |
+| velvet-ledger     | For whom did the judge not hear the stroke?                   | For Ян, so that the letter of the law is against him at the end                                                                    | For his own debt, as before                                             |
+| ash-testament     | Was there an exchange?                                        | Yes, one way: ours came home that night and are the column behind the heroes                                                       | There was none, as before; it failed by another's fault                 |
+| ash-testament     | What are the three endings about?                             | Whether the question about ours is asked before the row                                                                            | Which papers arrive, as before                                          |
+| ash-testament     | Does Ефим go to the table himself?                            | Yes, he is asked every night and may waver                                                                                         | He leaves before the end, with a reason                                 |
