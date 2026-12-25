@@ -51,8 +51,15 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   their capitals (pull request 275, main 98b80f6ac), chosen by the owner on a card and **deployed** as static release
   `98b80f6aca73`: `89b5da130f0b` with four files (`index.html`, `sw.js`, two `assets/*.js`). Checked: 18,953 files by SHA-256,
   the hosted Lighthouse as before, 12 table journeys and the line itself on the site. Relay untouched.
+- Standing words of the owner, 2026-12-25 (cards): every series of the library is merged and deployed without another
+  question, after its repairs, critics, proof and green checks; where a book's meaning changes, the recommended variant
+  is taken without a card and written into the report with the one not taken. Only the library's books: not other changes
+  of the client, the apps, `editions/lighthouse` or Hollowmere.
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
-  чудовищем»: in work. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
+  чудовищем»: ready, in its pull request.
+- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: with the proof-readers. Series 5 —
+  «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: with the critics.
+- «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
 

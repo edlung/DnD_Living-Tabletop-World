@@ -139,11 +139,11 @@ Tool: `refs.py` also sets where a clue lies (`places`).
 
 The same road; «Подземелье» was read by a third critic, because its rules changed much after the second.
 
-| Book                                           | Review      | First critic | Second critic                  | Findings of the critics (the writers' count)       | Checks that could be skipped for nothing |
-| ---------------------------------------------- | ----------- | ------------ | ------------------------------ | -------------------------------------------------- | ---------------------------------------- |
-| «Знамя размером с ладонь»                      | 4/3/8/7/5/4 | 7/7/8/9/6/7  | 8/8/8/9/7/7                    | 57: 56 closed, 1 partly; the proof mended 29       | 22 → 0                                   |
-| «Кузница чёрного солнца»                       | 4/4/7/6/5/4 | 8/8/8/8/7/7  | 8/8/8/8/7/7                    | 56: all closed; the proof 22                       | 22 → 0                                   |
-| «Подземелье для тех, кто устал быть чудовищем» | 4/4/7/8/5/4 | 7/7/8/9/7/6  | 7/6/8/9/6/7, third 8/7/8/9/7/7 | 79: 76 closed, 2 partly, 1 left; the proof PROOF_N | 24 → 0                                   |
+| Book                                           | Review      | First critic | Second critic                  | Findings of the critics (the writers' count)  | Checks that could be skipped for nothing |
+| ---------------------------------------------- | ----------- | ------------ | ------------------------------ | --------------------------------------------- | ---------------------------------------- |
+| «Знамя размером с ладонь»                      | 4/3/8/7/5/4 | 7/7/8/9/6/7  | 8/8/8/9/7/7                    | 57: 56 closed, 1 partly; the proof mended 29  | 22 → 0                                   |
+| «Кузница чёрного солнца»                       | 4/4/7/6/5/4 | 8/8/8/8/7/7  | 8/8/8/8/7/7                    | 56: all closed; the proof 22                  | 22 → 0                                   |
+| «Подземелье для тех, кто устал быть чудовищем» | 4/4/7/8/5/4 | 7/7/8/9/7/6  | 7/6/8/9/6/7, third 8/7/8/9/7/7 | 79: 76 closed, 2 partly, 1 left; the proof 33 | 24 → 0                                   |
 
 - **«Знамя размером с ладонь»** — the mistress of the house all but cannot see and hides it; the gift made for eyes is made over
   for hands in one night that has too few of them, and on the last road the heroes lead her by voice, by hand or by a thread.
@@ -153,7 +153,7 @@ The same road; «Подземелье» was read by a third critic, because its 
   ambush, shares out twelve shields and keeps the house through a storm with twelve seekers at the door.
 
 Checked as before: the audit of the whole library and its tests, the unit tests, format, the context budget, the packs; every step
-opened in the client on a laptop, a tablet and a phone (387, 382 and STEPS_N) without a page error.
+opened in the client on a laptop, a tablet and a phone (387, 382 and 511) without a page error.
 
 Found on the way:
 
