@@ -30,7 +30,8 @@ export function unlockAudio(): void {
     limiter.threshold.value = -10;
     limiter.knee.value = 6;
     limiter.ratio.value = 8;
-    limiter.connect(context.destination);
+    // An automated browser (tests) builds the same graph but keeps it off the speakers.
+    if (!navigator.webdriver) limiter.connect(context.destination);
     master = context.createGain();
     master.connect(limiter);
     context.addEventListener('statechange', tell);
