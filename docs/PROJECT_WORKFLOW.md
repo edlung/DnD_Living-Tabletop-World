@@ -139,6 +139,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля» holds only what is read aloud. Checked:
   all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened on the site
   on a laptop (407, 379 and 472) without an error. Relay and studio untouched.
+- **What a master reads on a fight's card**: «Поле» and «Сколько вас» of 166 fights, which stood only in the books'
+  sources, are on the card now, cleaned of hit points that were not the app's; four fights start where their words say.
+  **Merged 2026-12-26** on the owner's word «Слить и выложить» (pull request 290, main 5f32ea3ca) and **deployed** the
+  same night as static release `5f32ea3cad0d`: `54136a120dca` with 55 files replaced (53 books, `packs/index.json`,
+  `packs/pickings.json`). Checked: all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, thirteen cards
+  opened on the site. Client, relay and studio untouched.
 - Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: being designed.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps

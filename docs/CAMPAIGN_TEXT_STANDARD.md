@@ -59,8 +59,14 @@ Conditions use the glossary names (`Схвачен`, `Сбит с ног`, `Ис
 - No direction to the DM inside a text the table's book frames as read aloud — the `opening` and
   the evening's and each scene's `readAloud` («Прочтите вслух»): «Попросите…», «Спросите…»,
   «Запишите…», «игроки» belong to the DM's text of the scene (`play`, `dmNote`). The audit refuses
-  them (`read-aloud-direction`). The book shows the evening's `ending` as the DM's text at its
-  close: its narration is read aloud, its round for the table is for the DM (§6.8 limits it).
+  them (`read-aloud-direction`). The table's book draws the evening's `ending` in the same frame, so
+  a new or reworked book keeps it free of them too: the DM's round for the table stands in the
+  evening's last step («Прочтите конец вечера.», then «После чтения, уже не вслух: …»; §6.8 limits it).
+- A fight's card shows `trigger`, `objective`, `peaceful`, `tactics`, `terrain` («Поле») and `scaling`
+  («Сколько вас»). The last two are a DM's note of up to about 350 signs each: what lies where and what
+  it does; what changes with the number of heroes. No hit points, armour, blows or lists of the number
+  of foes: the app counts and shows them (ADR 0104, ADR 0127), a threshold is a share («половина хитов»).
+  `scripts/table-packs/fight-card.test.ts` refuses such numbers.
 
 Length targets (Russian words), so the story is not cut short and still reads aloud in one breath:
 

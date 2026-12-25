@@ -4901,7 +4901,7 @@
           "entity": "kirill-savin",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 2
           }
         },
@@ -4909,7 +4909,7 @@
           "entity": "galina-trush",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 3
           }
         },
@@ -4917,7 +4917,7 @@
           "entity": "matvey-osokin",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 4
           }
         },
@@ -4925,7 +4925,7 @@
           "entity": "linen-dispute-foe-1",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 2
           }
         },
@@ -4933,7 +4933,7 @@
           "entity": "linen-dispute-foe-2",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 3
           }
         }
