@@ -40,7 +40,8 @@ const BUSY_MS = 2500;
 const WAIT_MS = 6000;
 
 interface Draft {
-  who: { -readonly [K in keyof Who]: Who[K] };
+  /** «Она» or «он» is the player's to say: taken for granted, a grey fisherman was painted as a woman. */
+  who: Omit<{ -readonly [K in keyof Who]: Who[K] }, 'gender'> & { gender: Who['gender'] | null };
   page: Page;
   about: string;
   story: string;
@@ -58,7 +59,7 @@ function draftOf(made: Made): Draft {
     who: {
       ...{
         name: '',
-        gender: 'f',
+        gender: null,
         build: 'fighter-defender',
         trade: '',
         look: '',
@@ -117,6 +118,8 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
       // The studio has what was sent.
     }
   };
+  /** Named, and spoken of as «она» or «он»: before that nothing is asked of the studio. */
+  const met = (): boolean => draft.who.name.trim() !== '' && draft.who.gender !== null;
   const own = made.stand === 'making';
   if (!own) draft.page = 'hand';
 
@@ -134,15 +137,15 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
     const now = BUILDS[draft.who.build]?.classId ?? 'fighter';
     const classes = CLASS_ORDER.filter((id) => magic || !CLASS[id].magicOnly);
     const builds = Object.entries(BUILDS).filter(([, build]) => build.classId === now);
-    const ready = draft.who.name.trim() !== '';
     return h`<h2>Кто ваш герой</h2>
       <label class="guest-field" data-k="f-name"><span>Имя</span><input data-own data-who="name" maxlength="${NAME_MAX}" autocomplete="off" spellcheck="false" enterkeyhint="done" value="${draft.who.name}" placeholder="Как зовут?" /></label>
-      <p class="words" role="group" aria-label="О герое говорят">${word({ act: 'm-gender', data: { to: 'f' } }, 'она', draft.who.gender === 'f')}${word({ act: 'm-gender', data: { to: 'm' } }, 'он', draft.who.gender === 'm')}</p>
+      <p class="words" role="group" aria-label="О герое говорят"><b>О герое говорят:</b> ${word({ act: 'm-gender', data: { to: 'f' } }, 'она', draft.who.gender === 'f')}${word({ act: 'm-gender', data: { to: 'm' } }, 'он', draft.who.gender === 'm')}</p>
+      ${draft.who.gender ? '' : h`<p class="soft" data-k="spoken">Выберите: по этому слову пишут портрет и историю.</p>`}
       <h3>Что умеет</h3><p class="words">${classes.map((id) => word({ act: 'm-class', data: { to: id } }, CLASSES[id] ?? id, id === now))}</p>
       <p class="soft">${CLASS_WORDS[now]}${!magic && CLASS[now].caster ? ' Но в этой истории магии нет, и заклинаний не будет.' : ''}</p>
       <p class="words"><b>Какой:</b> ${builds.map(([id]) => word({ act: 'm-build', data: { to: id } }, BUILD_WORDS[id] ?? id, id === draft.who.build))}</p>
-      <div class="do1">${seal({ act: 'm-page', data: { to: 'portrait' } }, 'Дальше: портрет', 'eye', { big: true, off: !ready })}</div>
-      ${ready ? '' : h`<p class="soft">Сначала дайте герою имя.</p>`}`;
+      <div class="do1">${seal({ act: 'm-page', data: { to: 'portrait' } }, 'Дальше: портрет', 'eye', { big: true, off: !met() })}</div>
+      ${met() ? '' : h`<p class="soft">${draft.who.name.trim() ? 'Осталось выбрать: «она» или «он».' : 'Сначала дайте герою имя.'}</p>`}`;
   };
 
   const portraitPage = (): Html => {
@@ -150,8 +153,7 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
     const busy = job?.state === 'busy';
     const left = made.left.portrait ?? 0;
     const shown = made.chosen;
-    const named = draft.who.name.trim() !== '';
-    const ready = named && draft.who.look.trim().length >= 10;
+    const ready = met() && draft.who.look.trim().length >= 10;
     const words = field(
       'look',
       'Как герой выглядит',
@@ -165,7 +167,7 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
     const waiting = note(jobWords('portrait', job), busy);
     if (shown === null)
       return h`<h2>Портрет</h2>${words}${waiting}<div class="do1">${paint('Написать портрет')}</div>
-        <p class="soft">${ready ? `Художник пишет героя в красках этой книги. Попыток осталось: ${String(left)}.` : named ? 'Расскажите о внешности хотя бы одной фразой. Героя узнают по мелочам: шрам, шапка, чужая брошь.' : 'Сначала дайте герою имя: закладка «Кто».'}</p>`;
+        <p class="soft">${ready ? `Художник пишет героя в красках этой книги. Попыток осталось: ${String(left)}.` : met() ? 'Расскажите о внешности хотя бы одной фразой. Героя узнают по мелочам: шрам, шапка, чужая брошь.' : 'Сначала закладка «Кто»: имя, «она» или «он».'}</p>`;
     return h`<h2>Портрет</h2><div class="maker-shrine" data-k="shrine">${arched(look, tryPicture(made.id, shown).src)}</div>
       ${
         made.portraits.length > 1
@@ -198,7 +200,7 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
     const tell = (name: string) =>
       busy || !left
         ? ''
-        : h`<div class="do1">${seal({ act: 'm-tell' }, name, 'letter', { big: true, off: sending || !draft.who.name.trim() })}</div>`;
+        : h`<div class="do1">${seal({ act: 'm-tell' }, name, 'letter', { big: true, off: sending || !met() })}</div>${met() ? '' : h`<p class="soft">Сначала закладка «Кто»: имя, «она» или «он».</p>`}`;
     const idea = h`${field('idea', 'Ваша задумка', 3, 'Откуда герой, чего хочет, чего боится, что натворил')}${tieRow()}`;
     const waiting = note(jobWords('story', job), busy);
     if (!made.story || busy)
@@ -224,6 +226,7 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
       )}<div class="maker-read">${paragraphs(story?.story)}</div>`;
     const missing = [
       ...(draft.who.name.trim() ? [] : ['имя']),
+      ...(draft.who.gender ? [] : ['«она» или «он»']),
       ...(chosen === null ? ['портрет'] : []),
       ...(story ? [] : ['история']),
     ];
@@ -299,13 +302,15 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
   /** The words as they stand: sent before anything is made of them. */
   const sent = async (): Promise<Made> => {
     const { who, about, story } = draft;
+    const { gender } = who;
+    if (!gender) throw new Error('maker: she or he?');
     const mended =
       made.story &&
       about.trim() &&
       story.trim() &&
       (about !== made.story.about || story !== made.story.story);
     return writeDown(made.id, by, {
-      who: { ...who, trade: `${tradeWords(who.build)}${inHands(campaign, who.build)}` },
+      who: { ...who, gender, trade: `${tradeWords(who.build)}${inHands(campaign, who.build)}` },
       ...(mended ? { story: { about, story } } : {}),
     });
   };
@@ -322,7 +327,7 @@ export function mountMaker(host: HTMLElement, campaign: Campaign, first: Made, b
     draw();
     host.querySelector('.sheet')?.scrollTo(0, 0);
     // Whatever was typed is safe at the studio too, whichever page is opened next.
-    if (made.stand === 'making' && draft.who.name.trim() && !sending)
+    if (made.stand === 'making' && met() && !sending)
       void sent().then(
         (next) => {
           learn(next);

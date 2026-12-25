@@ -32,8 +32,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - Owner: «Я хочу добавить функцию создания индивидуального игрока с генерацией портретов и истории персонажа, а также
   чтобы он гармонично вливался в книгу», with four answers (`reviews/OWNER_HERO_STUDIO_2026-12-25.json`). Work order
   `work-orders/HERO_STUDIO_2026-12-25.md`, ADR 0126, report `reports/HERO_STUDIO_2026-12-25.md`.
-- Built on branch `claude/hero-studio`. Not part of the answers: a merge, a deployment, keys on the server. The feature needs its
-  own server (`apps/studio`) and says nothing of itself on a site without one.
+- **Merged 2026-12-25** (pull request 282, main 7f3e350fb, CI green on the request) and **deployed** the same evening on his words
+  «После слияния деплой» and «всем этим займешься ты»: static release `7f3e350fbae6` (the live release `17f021f3c1af` with two files
+  changed and three new, 18,321 files compared, the Lighthouse folder identical) and the studio, `/opt/ltw-studio`, image
+  `ltw-studio:7f3e350fbae6`, behind `/studio/*` of the site. The keys (OpenAI and Anthropic) the owner put on the server himself.
+- One hero was made whole on the site with the real providers: 2.5 minutes, $0.31. It showed that «она» was chosen beforehand on
+  the player's first page, so a grey fisherman was painted as a woman; now the player says «она» or «он» before the next page opens.
 
 ## Request — the rest of the library (stage D), 2026-12-24
 
