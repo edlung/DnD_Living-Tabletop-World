@@ -1869,7 +1869,7 @@
       }
     },
     {
-      "key": "laska-boarding-foe-5",
+      "key": "laska-boarding-foe-8",
       "kind": "creature",
       "name": "Матрос «Ласки» 5",
       "description": "Куртка в смоле, траурная лента, тесак и абордажный крюк. Дозорный, которому давно не платили.",
@@ -1938,7 +1938,7 @@
       }
     },
     {
-      "key": "laska-boarding-foe-6",
+      "key": "laska-boarding-foe-5",
       "kind": "creature",
       "name": "Шкипер «Ласки»",
       "description": "Два ножа, свисток на шнуре, дозорный вымпел заткнут за пояс. Командует коротко и знает, когда сказать «Хватит».",
@@ -6203,7 +6203,7 @@
           }
         },
         {
-          "entity": "laska-boarding-foe-5",
+          "entity": "laska-boarding-foe-8",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -6211,7 +6211,7 @@
           }
         },
         {
-          "entity": "laska-boarding-foe-6",
+          "entity": "laska-boarding-foe-5",
           "side": "hostile",
           "position": {
             "x": 17,

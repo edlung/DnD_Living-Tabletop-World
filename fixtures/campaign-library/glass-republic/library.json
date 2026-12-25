@@ -14,21 +14,21 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "7755f146a2faa3bbcb759e49c8c9dcf4578caf45e7233ecfa308e3873e68191f"
+   "digest": "61ae78c0cc26ca6f6126b61293c4a6b113b3f376a2fe46cb6e26fe6d959cc1f1"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "9422c204ce03f4934e59d8e7f1c85d6f8ffe31734828244167f72b9a5c85c2c3"
+   "digest": "da6455ae43c6bc6a166c0b337729f4950eec6b8925984337a4c431cacb7677bc"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "33cabcf558ff8ae8751cb4a48d898f9d981402f2e918b0292699e31d6bc49133"
+   "digest": "da7dc3d138e02b02adf743c869432e487ba37c2608b9cb7d2740d51355c60b7a"
   }
  ],
  "book": {
@@ -1127,7 +1127,7 @@
      "copper-steps-snatch-foe-4",
      "banner-hall-list-foe-1",
      "banner-hall-list-foe-2",
-     "banner-hall-list-foe-3"
+     "banner-hall-list-foe-7"
     ],
     "8-players": [
      "copper-steps-snatch-foe-1",
@@ -1136,7 +1136,7 @@
      "copper-steps-snatch-foe-4",
      "banner-hall-list-foe-1",
      "banner-hall-list-foe-2",
-     "banner-hall-list-foe-3"
+     "banner-hall-list-foe-7"
     ]
    },
    "file": "token-spy.webp",
@@ -1167,7 +1167,7 @@
      "copper-steps-snatch-foe-4",
      "banner-hall-list-foe-1",
      "banner-hall-list-foe-2",
-     "banner-hall-list-foe-3"
+     "banner-hall-list-foe-7"
     ],
     "8-players": [
      "copper-steps-snatch-foe-1",
@@ -1176,7 +1176,7 @@
      "copper-steps-snatch-foe-4",
      "banner-hall-list-foe-1",
      "banner-hall-list-foe-2",
-     "banner-hall-list-foe-3"
+     "banner-hall-list-foe-7"
     ]
    },
    "file": "token-spy--figure.webp",
@@ -1199,7 +1199,6 @@
      "white-thread-cordon-foe-3",
      "white-thread-cordon-foe-4",
      "white-thread-cordon-foe-5",
-     "white-thread-cordon-foe-6",
      "banner-hall-list-foe-3",
      "banner-hall-list-foe-4"
     ],
@@ -1210,9 +1209,8 @@
      "white-thread-cordon-foe-4",
      "white-thread-cordon-foe-5",
      "white-thread-cordon-foe-6",
-     "white-thread-cordon-foe-7",
-     "banner-hall-list-foe-4",
-     "banner-hall-list-foe-5"
+     "banner-hall-list-foe-3",
+     "banner-hall-list-foe-4"
     ],
     "8-players": [
      "white-thread-cordon-foe-1",
@@ -1222,10 +1220,9 @@
      "white-thread-cordon-foe-5",
      "white-thread-cordon-foe-6",
      "white-thread-cordon-foe-7",
-     "white-thread-cordon-foe-8",
+     "banner-hall-list-foe-3",
      "banner-hall-list-foe-4",
-     "banner-hall-list-foe-5",
-     "banner-hall-list-foe-6"
+     "banner-hall-list-foe-5"
     ]
    },
    "file": "token-guard.webp",
@@ -1248,7 +1245,6 @@
      "white-thread-cordon-foe-3",
      "white-thread-cordon-foe-4",
      "white-thread-cordon-foe-5",
-     "white-thread-cordon-foe-6",
      "banner-hall-list-foe-3",
      "banner-hall-list-foe-4"
     ],
@@ -1259,9 +1255,8 @@
      "white-thread-cordon-foe-4",
      "white-thread-cordon-foe-5",
      "white-thread-cordon-foe-6",
-     "white-thread-cordon-foe-7",
-     "banner-hall-list-foe-4",
-     "banner-hall-list-foe-5"
+     "banner-hall-list-foe-3",
+     "banner-hall-list-foe-4"
     ],
     "8-players": [
      "white-thread-cordon-foe-1",
@@ -1271,10 +1266,9 @@
      "white-thread-cordon-foe-5",
      "white-thread-cordon-foe-6",
      "white-thread-cordon-foe-7",
-     "white-thread-cordon-foe-8",
+     "banner-hall-list-foe-3",
      "banner-hall-list-foe-4",
-     "banner-hall-list-foe-5",
-     "banner-hall-list-foe-6"
+     "banner-hall-list-foe-5"
     ]
    },
    "file": "token-guard--figure.webp",

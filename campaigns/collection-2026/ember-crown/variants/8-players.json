@@ -1845,7 +1845,7 @@
       }
     },
     {
-      "key": "catapult-sortie-foe-4",
+      "key": "catapult-sortie-foe-9",
       "kind": "creature",
       "name": "Гвардеец маршала 4",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -1914,7 +1914,7 @@
       }
     },
     {
-      "key": "catapult-sortie-foe-5",
+      "key": "catapult-sortie-foe-4",
       "kind": "creature",
       "name": "Расчёт Жаровни 1",
       "description": "Обозники в кожаных фартуках, с копьями и вёдрами золы; руки чёрные от горшков.",
@@ -1983,7 +1983,7 @@
       }
     },
     {
-      "key": "catapult-sortie-foe-6",
+      "key": "catapult-sortie-foe-5",
       "kind": "creature",
       "name": "Расчёт Жаровни 2",
       "description": "Обозники в кожаных фартуках, с копьями и вёдрами золы; руки чёрные от горшков.",
@@ -2052,7 +2052,7 @@
       }
     },
     {
-      "key": "catapult-sortie-foe-7",
+      "key": "catapult-sortie-foe-6",
       "kind": "creature",
       "name": "Расчёт Жаровни 3",
       "description": "Обозники в кожаных фартуках, с копьями и вёдрами золы; руки чёрные от горшков.",
@@ -2121,7 +2121,7 @@
       }
     },
     {
-      "key": "catapult-sortie-foe-8",
+      "key": "catapult-sortie-foe-7",
       "kind": "creature",
       "name": "Расчёт Жаровни 4",
       "description": "Обозники в кожаных фартуках, с копьями и вёдрами золы; руки чёрные от горшков.",
@@ -3087,7 +3087,7 @@
       }
     },
     {
-      "key": "coal-tower-breach-foe-6",
+      "key": "coal-tower-breach-foe-9",
       "kind": "creature",
       "name": "Лестничник Риорда 6",
       "description": "Серая куртка с серебряным молотом на груди, лицо в золе, копьё с крюком и клеймом «К-Ж» на втулке, кожаный щит за спиной.",
@@ -3156,7 +3156,7 @@
       }
     },
     {
-      "key": "coal-tower-breach-foe-7",
+      "key": "coal-tower-breach-foe-6",
       "kind": "creature",
       "name": "Гвардеец маршала 1",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -3225,7 +3225,7 @@
       }
     },
     {
-      "key": "coal-tower-breach-foe-8",
+      "key": "coal-tower-breach-foe-7",
       "kind": "creature",
       "name": "Гвардеец маршала 2",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -3501,7 +3501,7 @@
       }
     },
     {
-      "key": "forge-passage-foe-4",
+      "key": "forge-passage-foe-9",
       "kind": "creature",
       "name": "Гвардеец маршала 4",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -3570,7 +3570,7 @@
       }
     },
     {
-      "key": "forge-passage-foe-5",
+      "key": "forge-passage-foe-4",
       "kind": "creature",
       "name": "Факельщик гвардии 1",
       "description": "Серый плащ, смоляной факел в одной руке и копьё в другой; от плаща пахнет дёгтем.",
@@ -3639,7 +3639,7 @@
       }
     },
     {
-      "key": "forge-passage-foe-6",
+      "key": "forge-passage-foe-5",
       "kind": "creature",
       "name": "Факельщик гвардии 2",
       "description": "Серый плащ, смоляной факел в одной руке и копьё в другой; от плаща пахнет дёгтем.",
@@ -3708,7 +3708,7 @@
       }
     },
     {
-      "key": "forge-passage-foe-7",
+      "key": "forge-passage-foe-6",
       "kind": "creature",
       "name": "Факельщик гвардии 3",
       "description": "Серый плащ, смоляной факел в одной руке и копьё в другой; от плаща пахнет дёгтем.",
@@ -3777,7 +3777,7 @@
       }
     },
     {
-      "key": "forge-passage-foe-8",
+      "key": "forge-passage-foe-7",
       "kind": "creature",
       "name": "Факельщик гвардии 4",
       "description": "Серый плащ, смоляной факел в одной руке и копьё в другой; от плаща пахнет дёгтем.",
@@ -4122,7 +4122,7 @@
       }
     },
     {
-      "key": "battle-for-the-gate-foe-5",
+      "key": "battle-for-the-gate-foe-6",
       "kind": "creature",
       "name": "Гвардеец маршала 1",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -4191,7 +4191,7 @@
       }
     },
     {
-      "key": "battle-for-the-gate-foe-6",
+      "key": "battle-for-the-gate-foe-7",
       "kind": "creature",
       "name": "Гвардеец маршала 2",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -4260,7 +4260,7 @@
       }
     },
     {
-      "key": "battle-for-the-gate-foe-7",
+      "key": "battle-for-the-gate-foe-8",
       "kind": "creature",
       "name": "Гвардеец маршала 3",
       "description": "Серый плащ поверх кольчуги, высокий щит с серебряным молотом, копьё. Чаще всего от него слышат одно: «Дорогу».",
@@ -6198,7 +6198,7 @@
         "kind": "DM"
       },
       "knowledgeType": "FACT",
-      "statement": "Шесть героев ядра — три пары. Каждую ночь одни лестницы и Ворчун. Бои: «Крюки на зубцах» — 5 лестничников; «Вылазка к Жаровне» — 3 гвардейца и 3 из расчёта; «Ночь у Водяной башни» — 6 лодочников; «Пролом у Угольной башни» — 5 лестничников и 2 гвардейца; «Гвардия в проходной» — 3 гвардейца и 3 факельщика; «Битва за Северные ворота» — 5 лестничников, 2 гвардейца и Ормунд Сайр, спасбросок Силы от крюка Сл 13.",
+      "statement": "Шесть героев ядра — три пары. Каждую ночь одни лестницы и Ворчун. Бои: «Крюки на зубцах» — 5 лестничников; «Вылазка к Жаровне» — 3 гвардейца и 3 из расчёта; «Ночь у Водяной башни» — 6 лодочников; «Пролом у Угольной башни» — 5 лестничников и гвардеец; «Гвардия в проходной» — 3 гвардейца и 3 факельщика; «Битва за Северные ворота» — 5 лестничников, 2 гвардейца и Ормунд Сайр, спасбросок Силы от крюка Сл 13.",
       "subjects": [],
       "knownSince": null,
       "relations": []
@@ -6209,7 +6209,7 @@
         "kind": "DM"
       },
       "knowledgeType": "FACT",
-      "statement": "Нель или Ирса — седьмой: три пары и одиночка. Одиночка не держит участок, зато через ночь может уйти под золу и высмотреть Ворчуна, не разбивая пар. Бои: «Крюки на зубцах» — 5; «Вылазка к Жаровне» — 8; «Ночь у Водяной башни» — 7; «Пролом у Угольной башни» — 7; «Гвардия в проходной» — 8; «Битва за Северные ворота» — 7 и Сайр, спасбросок Сл 13, Сайр тянет двоих за ход. Кто из них гвардеец, видно на карточке боя.",
+      "statement": "Нель или Ирса — седьмой: три пары и одиночка. Одиночка не держит участок, зато через ночь может уйти под золу и высмотреть Ворчуна, не разбивая пар. Бои: «Крюки на зубцах» — 5; «Вылазка к Жаровне» — 7; «Ночь у Водяной башни» — 7; «Пролом у Угольной башни» — 7; «Гвардия в проходной» — 7; «Битва за Северные ворота» — 7 и Сайр, спасбросок Сл 13, Сайр тянет двоих за ход. Кто из них гвардеец, видно на карточке боя.",
       "subjects": [],
       "knownSince": null,
       "relations": []
@@ -8222,7 +8222,7 @@
           }
         },
         {
-          "entity": "catapult-sortie-foe-4",
+          "entity": "catapult-sortie-foe-9",
           "side": "hostile",
           "position": {
             "x": 9,
@@ -8230,7 +8230,7 @@
           }
         },
         {
-          "entity": "catapult-sortie-foe-5",
+          "entity": "catapult-sortie-foe-4",
           "side": "hostile",
           "position": {
             "x": 5,
@@ -8238,7 +8238,7 @@
           }
         },
         {
-          "entity": "catapult-sortie-foe-6",
+          "entity": "catapult-sortie-foe-5",
           "side": "hostile",
           "position": {
             "x": 10,
@@ -8246,7 +8246,7 @@
           }
         },
         {
-          "entity": "catapult-sortie-foe-7",
+          "entity": "catapult-sortie-foe-6",
           "side": "hostile",
           "position": {
             "x": 4,
@@ -8254,7 +8254,7 @@
           }
         },
         {
-          "entity": "catapult-sortie-foe-8",
+          "entity": "catapult-sortie-foe-7",
           "side": "hostile",
           "position": {
             "x": 11,
@@ -8824,7 +8824,7 @@
           }
         },
         {
-          "entity": "coal-tower-breach-foe-6",
+          "entity": "coal-tower-breach-foe-9",
           "side": "hostile",
           "position": {
             "x": 1,
@@ -8832,7 +8832,7 @@
           }
         },
         {
-          "entity": "coal-tower-breach-foe-7",
+          "entity": "coal-tower-breach-foe-6",
           "side": "hostile",
           "position": {
             "x": 1,
@@ -8840,7 +8840,7 @@
           }
         },
         {
-          "entity": "coal-tower-breach-foe-8",
+          "entity": "coal-tower-breach-foe-7",
           "side": "hostile",
           "position": {
             "x": 1,
@@ -9041,7 +9041,7 @@
           }
         },
         {
-          "entity": "forge-passage-foe-4",
+          "entity": "forge-passage-foe-9",
           "side": "hostile",
           "position": {
             "x": 9,
@@ -9049,7 +9049,7 @@
           }
         },
         {
-          "entity": "forge-passage-foe-5",
+          "entity": "forge-passage-foe-4",
           "side": "hostile",
           "position": {
             "x": 5,
@@ -9057,7 +9057,7 @@
           }
         },
         {
-          "entity": "forge-passage-foe-6",
+          "entity": "forge-passage-foe-5",
           "side": "hostile",
           "position": {
             "x": 10,
@@ -9065,7 +9065,7 @@
           }
         },
         {
-          "entity": "forge-passage-foe-7",
+          "entity": "forge-passage-foe-6",
           "side": "hostile",
           "position": {
             "x": 4,
@@ -9073,7 +9073,7 @@
           }
         },
         {
-          "entity": "forge-passage-foe-8",
+          "entity": "forge-passage-foe-7",
           "side": "hostile",
           "position": {
             "x": 11,
@@ -9252,7 +9252,7 @@
           }
         },
         {
-          "entity": "battle-for-the-gate-foe-5",
+          "entity": "battle-for-the-gate-foe-6",
           "side": "hostile",
           "position": {
             "x": 5,
@@ -9260,7 +9260,7 @@
           }
         },
         {
-          "entity": "battle-for-the-gate-foe-6",
+          "entity": "battle-for-the-gate-foe-7",
           "side": "hostile",
           "position": {
             "x": 10,
@@ -9268,7 +9268,7 @@
           }
         },
         {
-          "entity": "battle-for-the-gate-foe-7",
+          "entity": "battle-for-the-gate-foe-8",
           "side": "hostile",
           "position": {
             "x": 4,

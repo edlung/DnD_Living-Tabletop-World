@@ -1415,7 +1415,7 @@
       }
     },
     {
-      "key": "dock-catchers-foe-2",
+      "key": "dock-catchers-foe-7",
       "kind": "creature",
       "name": "Грузчик артели Корда 2",
       "description": "Широкий мужчина в мокрой брезентовой куртке, рукава в мазуте, на ремне крюк грузчика; держит проход между штабелями, бьёт тяжело, но лежачих не трогает.",
@@ -1484,7 +1484,7 @@
       }
     },
     {
-      "key": "dock-catchers-foe-3",
+      "key": "dock-catchers-foe-2",
       "kind": "creature",
       "name": "Наёмный ловец 1",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет.",
@@ -1553,7 +1553,7 @@
       }
     },
     {
-      "key": "dock-catchers-foe-4",
+      "key": "dock-catchers-foe-3",
       "kind": "creature",
       "name": "Наёмный ловец 2",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет.",
@@ -1622,7 +1622,7 @@
       }
     },
     {
-      "key": "dock-catchers-foe-5",
+      "key": "dock-catchers-foe-4",
       "kind": "creature",
       "name": "Наёмный ловец 3",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет.",
@@ -1691,7 +1691,7 @@
       }
     },
     {
-      "key": "dock-catchers-foe-6",
+      "key": "dock-catchers-foe-5",
       "kind": "creature",
       "name": "Наёмный ловец 4",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; Матвей нанял его на сбережения брата, и в чужие семейные дела он не лезет.",
@@ -1829,7 +1829,7 @@
       }
     },
     {
-      "key": "market-scouts-foe-2",
+      "key": "market-scouts-foe-5",
       "kind": "creature",
       "name": "Следопыт «Точного часа» 2",
       "description": "Серый плащ, жетон-циферблат на лацкане, ловчий лук с тупыми стрелами и короткий тесак в ножнах; говорит тихо и ссылается на сроки.",
@@ -1898,7 +1898,7 @@
       }
     },
     {
-      "key": "market-scouts-foe-3",
+      "key": "market-scouts-foe-2",
       "kind": "creature",
       "name": "Наёмный ловец 1",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; часовщики наняли его на один вечер, и за чужое пальто он держится, пока платят.",
@@ -1967,7 +1967,7 @@
       }
     },
     {
-      "key": "market-scouts-foe-4",
+      "key": "market-scouts-foe-3",
       "kind": "creature",
       "name": "Наёмный ловец 2",
       "description": "Мокрая кепка, нож за голенищем, самострел под полой; часовщики наняли его на один вечер, и за чужое пальто он держится, пока платят.",
@@ -7340,7 +7340,7 @@
           }
         },
         {
-          "entity": "dock-catchers-foe-2",
+          "entity": "dock-catchers-foe-7",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7348,7 +7348,7 @@
           }
         },
         {
-          "entity": "dock-catchers-foe-3",
+          "entity": "dock-catchers-foe-2",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7356,7 +7356,7 @@
           }
         },
         {
-          "entity": "dock-catchers-foe-4",
+          "entity": "dock-catchers-foe-3",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7364,7 +7364,7 @@
           }
         },
         {
-          "entity": "dock-catchers-foe-5",
+          "entity": "dock-catchers-foe-4",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7372,7 +7372,7 @@
           }
         },
         {
-          "entity": "dock-catchers-foe-6",
+          "entity": "dock-catchers-foe-5",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7592,7 +7592,7 @@
           }
         },
         {
-          "entity": "market-scouts-foe-2",
+          "entity": "market-scouts-foe-5",
           "side": "hostile",
           "position": {
             "x": 8,
@@ -7600,7 +7600,7 @@
           }
         },
         {
-          "entity": "market-scouts-foe-3",
+          "entity": "market-scouts-foe-2",
           "side": "hostile",
           "position": {
             "x": 6,
@@ -7608,7 +7608,7 @@
           }
         },
         {
-          "entity": "market-scouts-foe-4",
+          "entity": "market-scouts-foe-3",
           "side": "hostile",
           "position": {
             "x": 9,

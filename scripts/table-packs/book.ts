@@ -331,7 +331,7 @@ export async function buildBook(
       const foes: Record<string, J> = {};
       for (const c of enc.combatants) {
         if (c.side === 'party') continue;
-        const e = entities.get(c.entity);
+        const e = (ed.entities as J[]).find((one) => one.key === c.entity);
         // A picture made for this very creature always beats a shared catalogue token.
         let token: Picture | null = null;
         // The most specific one: a catalogue token may list many creatures among its subjects.
