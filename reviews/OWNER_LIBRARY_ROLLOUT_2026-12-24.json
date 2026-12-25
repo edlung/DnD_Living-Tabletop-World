@@ -122,7 +122,21 @@
       "question": "Как спина на плёнке получит имя?",
       "answer": "Герой на месте Льва",
       "meaning": "The day is shot again minute for minute; a hero in the dead man's jacket stays alone with Вера and decides whether to turn his back; the clamp is a prop, the blow is not acted out, the scene is agreed with the table first."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "series 3 and pull request 274",
+      "question": "Подтверждаете: слить в main и выложить на сайт запрос 274, а позже и третью серию книг, как только закончатся правки и все проверки GitHub станут зелёными?",
+      "answer": "Да, и 274, и серию 3",
+      "meaning": "Merging and deploying of pull request 274 and of series 3, each after green checks and after the third series' repairs, critics and proofs. The fourth series is not included."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "pull request 274",
+      "question": "Исправить имена с маленькой буквы в строке «Спросят: …» в том же запросе 274 до слияния?",
+      "answer": "Поправить имена",
+      "meaning": "Names in the DM's line «Спросят: …» keep their capitals; the fix goes into pull request 274."
     }
   ],
-  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт», and for series 2 with «Слить и выложить» (pull request 273). Each later series waits for his word."
+  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт», for series 2 with «Слить и выложить» (pull request 273), and for series 3 and pull request 274 on a question card. Series 4 and later wait for his word."
 }
