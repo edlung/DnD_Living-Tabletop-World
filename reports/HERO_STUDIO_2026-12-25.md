@@ -35,6 +35,15 @@ counts them into the month.
 The trials asked OpenAI's model through OpenRouter. On the owner's word of the same day the studio asks OpenAI directly: the same model
 and the same prices by the documentation, tried live the same evening with the owner's key: a portrait ($0.058, 41 s) and a figure on a transparent ground ($0.052, 34 s).
 
+## On the site (2026-12-25, evening)
+
+One hero was made on ltw.vardahei.tech from the invitation to the table: portrait 38 s, story 9 s, figure 33 s, paths 86 s; two and a
+half minutes in all, $0.31. The studio takes 54 MB of memory at rest. What the run found: «она» was chosen beforehand on the page «Кто», the
+trial player did not notice, and «седой рыбак» came out a woman in the portrait and in the story. Nobody guesses for the player now:
+the way to the portrait opens with «она» or «он».
+
+`/opt/ltw-studio/data` (heroes, pictures, codes, ledger) has no backup of its own yet, nor have the relay's tables beside it.
+
 ## Decided on the way (the session's, the owner's to overrule)
 
 - Four portraits, four stories, three figures, three writings of the paths for one hero at most.
