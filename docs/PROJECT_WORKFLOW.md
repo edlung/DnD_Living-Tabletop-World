@@ -35,6 +35,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - Built on branch `claude/hero-studio`. Not part of the answers: a merge, a deployment, keys on the server. The feature needs its
   own server (`apps/studio`) and says nothing of itself on a site without one.
 
+## Request — a daily copy of the heroes and the tables, 2026-12-25
+
+- `/opt/ltw-studio/data` and `/opt/ltw-relay/tables`, the game's only data that lives on the VPS, had no copy. A script,
+  a systemd service and a timer in `apps/studio/deploy/backup/`; how it works and how to restore:
+  `apps/studio/AGENTS.md`, "The daily copy". Copies stay on the same machine; another place is the owner's separate word.
+- Installing it on the server waits for the owner's word.
+
 ## Request — the rest of the library (stage D), 2026-12-24
 
 - Owner: «займись доработкой оставшихся кампаний». Work order

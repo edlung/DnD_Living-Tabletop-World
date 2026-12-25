@@ -33,3 +33,31 @@ part of the product with keys, money and models; the table works whole without i
 repository's root (`deploy/Dockerfile`). The edge Caddy sends `/studio/*` to `STUDIO_PUBLISH` before the static site, as it
 does `/relay/*`. The owner's commands: `docker compose exec studio node src/cli.ts new "Стол по пятницам" 6`.
 Deployment and the keys are the owner's.
+
+## The daily copy
+
+`deploy/backup/`: `backup.py` (its head lists the commands), `ltw-backup.service`, `ltw-backup.timer`; tests in
+`src/backup.test.ts`. Every day at 04:20 UTC it copies `/opt/ltw-studio/data` to `/var/backups/ltw-studio` and the relay's
+`/opt/ltw-relay/tables` to `/var/backups/ltw-relay`: one `.tar.gz` a day (mode 600, folder 700), kept for 14 days. The
+services are not stopped. Each archive carries `SHA256SUMS`, and is unpacked and compared before it gets its name.
+
+- The keys are not in a copy: only `data/` is read, and the service cannot open `.env`. After a lost server the owner
+  sets the keys again.
+- A copy less than half the size of the largest one kept, or a folder without files, fails the service and no old copy is
+  deleted: lost data must not push the good copies out. If the smaller size is right, delete the larger copies by hand.
+- **The copies lie on the same disk** as the data: they help against a deletion or a spoiled file, not against a lost server.
+- `forget` removes a hero from the studio; the copies hold it for 14 days more.
+
+Restore the newest copy (`relay` instead of `studio` for the tables; an archive's path after it for another day):
+
+```bash
+ssh vardahei-vps python3 -IB /usr/local/lib/ltw-backup/backup.py restore studio
+```
+
+It checks the archive first, stops that one container, puts the copy in the folder's place, starts the container and
+leaves the former folder beside it as `data.before-<time>` (delete it by hand once all is well).
+
+Did it run: `ssh vardahei-vps journalctl -u ltw-backup -n 5 --no-pager`. By hand: `systemctl start ltw-backup`. Nobody is
+told when it fails. Install or update, on the owner's word: `backup.py` to `/usr/local/lib/ltw-backup/`, both units to
+`/etc/systemd/system/`, `install -d -m 700 /var/backups/ltw-studio /var/backups/ltw-relay`, `systemctl daemon-reload`,
+`systemctl enable --now ltw-backup.timer`.
