@@ -4,6 +4,7 @@ import { deflateRawSync } from 'node:zlib';
 
 import type { BookLike } from '../../apps/table/src/packs/shelf.ts';
 import { heroPayload } from '../../apps/table/src/player/hero-code.ts';
+import { fightCard, fightWords } from './fight-card.ts';
 import { sceneOfFight } from './fight-scene.ts';
 import {
   bearsArms,
@@ -368,7 +369,7 @@ export async function buildBook(
         key: enc.key,
         title: enc.title,
         location: enc.location,
-        trigger: enc.trigger,
+        trigger: fightCard(enc.trigger, (await fightWords(base)).get(enc.key)),
         battlefield: enc.battlefield,
         combatants: enc.combatants,
         map: map ? { ...map, grid: bmap.grid } : null,
