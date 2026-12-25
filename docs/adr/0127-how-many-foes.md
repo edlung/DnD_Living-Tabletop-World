@@ -13,7 +13,9 @@ with more foes than heroes, one with nine for seven heroes and eight for eight.
 
 Besides, the pack's builder kept one list of people for all party sizes. Where a bigger table numbers its foes otherwise (four guards
 and three carters instead of three and three), the fourth guard came to the table as a carter, with the carter's name, strength and
-picture: 16 people in seven books.
+picture: 16 people in seven books. The same list gave every bigger table the strength of the first three foes from the table of four
+and of the rest from its own edition: in 162 fights foes of one kind had different hit points, and the fight's leader was the last of
+them instead of the first.
 
 ## The count
 
@@ -43,7 +45,9 @@ fight grows longer, and each foe strikes one heavy blow instead of two light one
 5. **A fight with rules of its own is judged by them, not by the dice**: the siege's last fight in «Корона Последнего Угля» (the foes
    pull heroes off the steps and hardly strike), the ambush on the planks in «Завещание Пепла» (one of its foes fights nobody).
    `foe-count.test.ts` names the fights allowed to have more foes than heroes.
-6. **A key is one person at every party size**, and his picture hangs on the key. The builder reads each size's own people.
+6. **A key is one person at every party size**, and his picture hangs on the key. The builder reads each size's own people, so foes of
+   one kind are equally strong again and the leader is the same one at every table; the whole strength of a fight moved by 2.8 percent
+   at the most.
 
 Eleven fights of nine books changed, 29 of their party sizes; in them the chance that a hero falls went from 50 to 35 percent on
 average.
