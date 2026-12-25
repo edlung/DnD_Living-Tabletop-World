@@ -18,6 +18,9 @@
    the phone reaches the book again, the card posts its kept state with the level and `at` — when
    the player last changed it, by the card's own clock and never going back. A card with nothing of
    the player's posts no state at time 0: «I have nothing».
+   Four seconds after the book heard a state the card says it once more (2026-12-25): the relay
+   counts the book's line, and a word that comes while the book, drawn anew, closes one line and
+   opens another is counted and lost. The book takes the same word twice as one.
 2. **The book keeps a copy on the DM's device**, per book and hero, in the table's state (so the
    state file carries it), and **the newer state wins**: the book keeps a card's newer state, gives
    its copy back over the cards' side of the room to a card that has nothing or an older one, and

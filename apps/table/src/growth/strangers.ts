@@ -1,6 +1,8 @@
 import type { Campaign } from '../data.ts';
 import type { OwnHero } from '../own-heroes.ts';
+import { bookOf } from '../groups.ts';
 import { figureName } from '../short-names.ts';
+import { wovenFor } from '../studio/sheets.ts';
 import { GIVEN_WORDS } from './given-words.ts';
 import { TALES, type Tale } from './tales.ts';
 import { pairKey, type Growth, type GrowthPath, type HeroGrowth, type Pact } from './types.ts';
@@ -27,7 +29,10 @@ export function freshTale(others: readonly Pick<OwnHero, 'key' | 'tale'>[], last
   return (inTurn.find((tale) => !taken.has(tale.id)) ?? inTurn[0] ?? TALES[0]).id;
 }
 
-function growthOf(own: OwnHero): HeroGrowth {
+/** Paths written for this hero in this very book come before any tale (ADR 0126). */
+function growthOf(own: OwnHero, book: string | undefined): HeroGrowth {
+  const woven = wovenFor(own.face, book);
+  if (woven) return woven;
   const name = figureName(own.name);
   const called = (text: string): string => text.replaceAll('{имя}', name);
   const tale = taleOf(own);
@@ -57,12 +62,13 @@ function wordOf(a: string, b: string, written: readonly string[]): Pact {
 /** The book's paths and words with the strangers' beside them; a book without any stays without. */
 export function withStrangers(
   growth: Growth | null | undefined,
-  campaign: Pick<Campaign, 'heroes'>,
+  campaign: Pick<Campaign, 'heroes'> & Partial<Pick<Campaign, 'id'>>,
   strangers: readonly OwnHero[],
 ): Growth | null | undefined {
   if (!growth || !strangers.length) return growth;
   const written = campaign.heroes.filter((hero) => !hero.own).map((hero) => hero.key);
-  const heroes = Object.fromEntries(strangers.map((own) => [own.key, growthOf(own)]));
+  const book = campaign.id === undefined ? undefined : bookOf(campaign.id);
+  const heroes = Object.fromEntries(strangers.map((own) => [own.key, growthOf(own, book)]));
   const pacts: Record<string, Pact> = {};
   strangers.forEach(({ key }, i) => {
     for (const other of [...written, ...strangers.slice(i + 1).map((own) => own.key)])

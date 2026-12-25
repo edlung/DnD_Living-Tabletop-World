@@ -6,6 +6,7 @@
     { "path": "packages/dice/tsconfig.build.json" },
     { "path": "packages/sound/tsconfig.build.json" },
     { "path": "apps/table/tsconfig.build.json" },
-    { "path": "apps/relay/tsconfig.build.json" }
+    { "path": "apps/relay/tsconfig.build.json" },
+    { "path": "apps/studio/tsconfig.build.json" }
   ]
 }

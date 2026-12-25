@@ -59,6 +59,7 @@ const OVER: Partial<Record<Tab, string>> = {
   path: 'Только для вас',
   guest: 'Кем будет',
   past: 'Кто пойдёт',
+  made: 'К герою',
   journal: 'К концу вечера',
   finds: 'К находке',
   table: 'Что положить',

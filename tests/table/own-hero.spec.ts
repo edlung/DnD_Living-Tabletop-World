@@ -50,7 +50,7 @@ test('a fifth sits down at a book for four, on every screen', async ({
   await phone.locator('.p-tabs [data-page="diary"]').click();
   await expect(phone.locator('[data-about]')).toHaveValue('Сбежала с ярмарки.');
   await phone.locator('[data-about]').fill('Сбежала с ярмарки. Боится тишины.');
-  // A message lost on the way goes again with the next beat of the link, every 30 seconds.
+  // A message lost on the way goes again by itself: see the last journey here.
   await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 40_000 });
 
   // The master writes over the sheet: the phone follows by itself.
@@ -205,4 +205,37 @@ test('a hero no book knows has a path of their own and a word for everyone', asy
   await expect(page.locator('[data-act="g-guest-tale"]')).toHaveCount(0);
   expect(errors).toEqual([]);
   await phones.close();
+});
+
+test('the words of a player that fell between two drawings of the book come all the same', async ({
+  page,
+  browser,
+}) => {
+  await openBook(page);
+  await sitDown(page, 'Рыжая Соня', 'cleric', 'Сбежала с ярмарки.');
+  const phone = await phoneAt(browser, await heroCode(page, 'Рыжая Соня'), calm.contextOptions);
+  await waitForLinkedPhone(phone);
+  await phone.locator('.p-tabs [data-page="diary"]').click();
+  await expect(phone.locator('[data-about]')).toHaveValue('Сбежала с ярмарки.');
+
+  // The relay counted the line the book was just closing: one heard, and nobody did. Taken in the
+  // page itself: on the hosted iPad run a route did not find these words in the request.
+  await phone.evaluate(() => {
+    const real = window.fetch.bind(window);
+    window.fetch = (input, init) => {
+      const body = typeof init?.body === 'string' ? init.body : '';
+      if (
+        document.body.dataset['lost'] ||
+        !body.includes('Боится тишины') ||
+        !body.includes('"at"')
+      )
+        return real(input, init);
+      document.body.dataset['lost'] = 'once';
+      return Promise.resolve(Response.json({ heard: 1 }));
+    };
+  });
+  await phone.locator('[data-about]').fill('Сбежала с ярмарки. Боится тишины.');
+  await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 25_000 });
+  await expect(phone.locator('body')).toHaveAttribute('data-lost', 'once');
+  await phone.context().close();
 });

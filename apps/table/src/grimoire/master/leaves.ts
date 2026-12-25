@@ -63,6 +63,8 @@ import { finds } from './finds.ts';
 import { foundLine } from './lists.ts';
 import { guest, ownWays } from './guest.ts';
 import { LETTERS, letters } from './letters.ts';
+import { madeLines } from './made-lines.ts';
+import { made, madeWay } from './made.ts';
 import { past, pastHere } from './past.ts';
 import { pathLink, paths } from './paths.ts';
 import { school } from './school.ts';
@@ -217,7 +219,7 @@ export function seatFaces(desk: Desk): Html {
       const on = playing.has(hero.key);
       return h`<li data-k="${hero.key}"><button type="button" data-act="party" data-key="${hero.key}" aria-pressed="${String(on)}" aria-label="${hero.name}, ${trade(hero)}" title="${hero.name}, ${trade(hero)}" ${canToggle(campaign, hero.key) ? '' : 'disabled'}>${face(look.face(hero.key))}<b>${figureName(hero.name)}</b><small>${trade(hero)}</small></button></li>`;
     },
-  )}</ul>${companion(campaign)}<p class="soft">Замена: коснитесь того, кто садится, потом того, кто встаёт. Силу врагов книга подгонит сама.</p>${ownWays(desk, pastHere(campaign.id))}`;
+  )}</ul>${companion(campaign)}<p class="soft">Замена: коснитесь того, кто садится, потом того, кто встаёт. Силу врагов книга подгонит сама.</p>${ownWays(desk, pastHere(campaign.id), madeWay(desk))}`;
 }
 
 /** «По книге 4-й уровень после вечера 6»: when the heroes grow next. */
@@ -259,14 +261,14 @@ function heroes(desk: Desk): Spread {
     left: h`<div class="card" data-k="heroes">${pageHead('Герои')}<ul class="facesl">${campaign.heroes.map(
       (hero) =>
         h`<li data-k="${hero.key}"><button type="button" data-act="g-hero" data-key="${hero.key}" class="${hero === open ? 'on' : ''}" aria-pressed="${String(hero === open)}">${face(look.face(hero.key))}<span><b>${hero.name}</b>${classLine(hero.sheet)}. КД\u00a0${armourOf(campaign, hero)}, замечает\u00a0${passivePerception(hero.sheet)}</span><strong>${hitPointsCell(campaign, hero)}</strong></button></li>`,
-    )}</ul>${levelRow(campaign)}${risersLine(campaign)}${ownWays(desk, pastHere(campaign.id))}<p class="words">${ink({ act: 'g-tab', data: { tab: 'gather' } }, 'Кто за столом и чьи телефоны здесь', { mark: 'party' })}<a class="ink" href="#print-${campaign.id}">${sign('quill')}<span>Напечатать листы</span></a></p></div>`,
+    )}</ul>${levelRow(campaign)}${risersLine(campaign)}${ownWays(desk, pastHere(campaign.id), madeWay(desk))}<p class="words">${ink({ act: 'g-tab', data: { tab: 'gather' } }, 'Кто за столом и чьи телефоны здесь', { mark: 'party' })}<a class="ink" href="#print-${campaign.id}">${sign('quill')}<span>Напечатать листы</span></a></p></div>`,
     right: h`<div class="card hero-page" data-k="hero-${open.key}"><div class="shrine">${arched(look, look.portrait(open.key))}<div><h2>${open.name}</h2><p>${classLine(s)}</p>
       <p class="words">${ink({ act: 'cast', data: { view: JSON.stringify({ kind: 'portrait', person: open.key }) } }, 'Представить столу', { mark: 'eye' })}${open.own ? ink({ act: 'g-guest', data: { key: open.key } }, 'Изменить героя', { mark: 'quill', key: 'guest-edit' }) : h`${ink({ act: 'hero-rename', data: { hero: open.key } }, 'Дать имя', { mark: 'quill' })}${ink({ act: 'hero-class', data: { hero: open.key } }, 'Сменить класс', { mark: 'swords' })}`}${pathLink(campaign, open)}</p>
       <p class="stats6">${ABILITIES.map((a) => h`<span><b>${signed(abilityMod(s, a))}</b>${ABILITY[a].short}</span>`)}</p>
       <p>КД\u00a0<b>${armourOf(campaign, open)}</b>, скорость\u00a0<b>${s.speedFt}</b>\u00a0футов, инициатива\u00a0<b>${signed(initiative(s))}</b></p>${seatLine(campaign.id, open.key)}</div></div>
       ${mendRow(campaign, open)}${riseRows(campaign, open)}
       <div class="how"><div class="handover"><button type="button" class="qr-open" data-act="qr-big" data-name="${open.name}" aria-label="Показать код героя ${open.name} крупно">${qr(link, `QR-код героя ${open.name}`)}</button><div><p><b>Отдать игроку.</b> Игрок наводит камеру телефона на код, и герой открывается у него в руках.</p><p class="words">${ink({ act: 'hero-hand', data: { hero: open.key } }, 'Передать вещь или записку', { mark: 'letter', off: !relayAvailable() })}<a class="ink" href="#${relayAvailable() ? withRoom(fragment, tableRoom(campaign.id)) : fragment}" target="_blank" rel="noopener"><span>Открыть лист здесь</span></a></p></div></div>
-      ${whoLine(campaign, open)}${broughtAlong(campaign, open)}${copyLine(campaign, open)}</div></div>`,
+      ${whoLine(campaign, open)}${madeLines(open)}${broughtAlong(campaign, open)}${copyLine(campaign, open)}</div></div>`,
   };
 }
 
@@ -394,6 +396,7 @@ export const SPREADS: Readonly<Record<Exclude<Tab, 'story' | 'gather' | 'help'>,
   heroes,
   path: paths,
   guest,
+  made,
   past,
   journal,
   finds,

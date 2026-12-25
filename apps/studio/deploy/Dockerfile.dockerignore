@@ -1,0 +1,8 @@
+**
+!package.json
+!pnpm-lock.yaml
+!pnpm-workspace.yaml
+!apps/studio/package.json
+!apps/studio/src
+**/*.test.ts
+apps/studio/src/testing.ts

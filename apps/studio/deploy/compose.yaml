@@ -1,0 +1,37 @@
+# The studio on the VPS (ADR 0126; apps/studio/AGENTS.md). The site's edge proxy routes /studio/* here;
+# nothing else is published. The keys are the owner's, in `.env` beside this file (mode 600).
+name: ltw-studio
+services:
+  studio:
+    image: ltw-studio:${STUDIO_TAG:?set STUDIO_TAG to the tag of the built image}
+    restart: unless-stopped
+    init: true
+    environment:
+      STUDIO_ORIGINS: ${STUDIO_ORIGINS:?set STUDIO_ORIGINS, e.g. https://ltw.vardahei.tech}
+      # The packs of the live site: a new release of the shelf is read without a restart.
+      STUDIO_BOOKS: ${STUDIO_BOOKS:?set STUDIO_BOOKS, e.g. https://ltw.vardahei.tech/packs}
+      STUDIO_DATA: /data
+      # The owner's limit is 50; here it can only be made smaller.
+      STUDIO_MONTH_DOLLARS: ${STUDIO_MONTH_DOLLARS:-50}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?the owner sets it}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?the owner sets it}
+      PORT: '8080'
+    ports: ['${STUDIO_PUBLISH:-127.0.0.1:18483}:8080']
+    volumes:
+      # Owned by uid 1000: heroes/, pictures/, codes.json, ledger.jsonl. Backed up like the relay's tables.
+      - ./data:/data
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    # A portrait of 2,000 px is decoded whole.
+    mem_limit: 512m
+    pids_limit: 128
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:8080/studio/healthz']
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging:
+      driver: local
+      options: { max-size: 10m, max-file: '3' }
