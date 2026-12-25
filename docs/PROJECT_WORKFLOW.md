@@ -133,9 +133,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   files replaced or added; it is the whole of that main's site, the line of pull request 286 included. Checked: all
   18,967 files by SHA-256, the hosted Lighthouse's 616 as before, the eleven fights laid out on the site for every
   party size that changed. Relay and studio untouched.
-- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: finished, pull request of
-  `claude/library-rollout-11`. With it the last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля»
-  holds only what is read aloud.
+- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: **merged 2026-12-25** (pull request
+  289, main 54136a120, CI green on the request) and **deployed** the same day as static release `54136a120dca`:
+  `84d2f50bb3d6` with eight files replaced (five books, `packs/index.json`, `packs/pickings.json`, `sw.js`); with it the
+  last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля» holds only what is read aloud. Checked:
+  all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened on the site
+  on a laptop (407, 379 and 472) without an error. Relay and studio untouched.
+- Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: being designed.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).

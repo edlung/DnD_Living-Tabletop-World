@@ -305,7 +305,7 @@ mistake that showed another creature under the same key at some party sizes was 
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (514, 441 and 369) without an error.
 
-## Series 11 (2026-12-26)
+## Series 11 (2026-12-25)
 
 | Book                      | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
 | ------------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
