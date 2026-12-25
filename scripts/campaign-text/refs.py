@@ -164,7 +164,7 @@ def in_source(refs: dict, data) -> bool:
             changed |= scene.get('minutes') != wanted
             scene['minutes'] = wanted
         place = refs.get('places', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
-        if place and 'discovery' in chapter and chapter.get('location') != place:
+        if place and ('discovery' in chapter or 'statement' in chapter) and chapter.get('location') != place:
             chapter['location'] = place
             changed = True
     return changed

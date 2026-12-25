@@ -71,6 +71,9 @@ class Refs(unittest.TestCase):
         source = [{'key': 'card', 'location': 'hall', 'discovery': '…'}]
         self.assertTrue(refs.in_source(wanted, source))
         self.assertEqual(source[0]['location'], 'attic')
+        # A children's book tells a clue without `discovery`; a room of the same key is no clue.
+        self.assertTrue(refs.in_source(wanted, [{'key': 'card', 'location': 'hall', 'statement': '…'}]))
+        self.assertFalse(refs.in_source(wanted, [{'key': 'card', 'location': 'hall', 'use': '…'}]))
         book = copy.deepcopy(BOOK)
         book['clues'][0]['place'] = 'hall'
         self.assertTrue(refs.in_book(wanted, book, None))
