@@ -102,6 +102,12 @@ class Refs(unittest.TestCase):
             [{'person': 'marta', 'words': ['Марты', 'Осееву']}, {'person': 'pavel', 'words': ['Павел']}],
             [{'person': 'marta', 'words': ['Марта', 'Осеева']}, {'person': 'smith', 'words': ['Егора']}]])
 
+    def test_a_name_whole_is_not_another_persons_case_form(self):
+        book = {'people': [{'key': 'bela', 'name': 'Бела Косая'}, {'key': 'pika', 'name': 'Пика Белая Кромка'}],
+                'chapters': [{'pages': [{'text': 'Бела кивает. Кромки не видно, Беле всё равно.'}]}]}
+        self.assertEqual(refs.names_in(book), [[{'person': 'bela', 'words': ['Бела', 'Беле']},
+                                                {'person': 'pika', 'words': ['Кромки']}]])
+
     def test_a_file_keeps_its_shape(self):
         self.assertEqual(refs.write({'a': [1]}, '{"a":[2]}'), '{"a":[1]}')
         self.assertEqual(refs.write({'a': 1}, '{\n  "a": 2\n}\n'), '{\n  "a": 1\n}\n')
