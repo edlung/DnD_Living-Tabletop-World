@@ -19,9 +19,9 @@ a point; nobody has played these books at a table.
 | 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 | 8/8/8/8/7/7  | 3      |
 | 9   | dark-fantasy-2026/thorn-abbey       | 5/4/8/7/4/4 |              |        |
 | 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 | 8/7/8/9/7/7  | 3      |
-| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              | 4      |
-| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              | 4      |
-| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              | 4      |
+| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 | 7/7/8/8/7/7  | 4      |
+| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 | 8/8/8/8/6/7  | 4      |
+| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 | 8/8/8/9/7/7  | 4      |
 | 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              | 5      |
 | 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              | 5      |
 | 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              | 5      |
@@ -163,11 +163,30 @@ Found on the way:
 - A scene's minutes can be set now (`refs.py`, part `minutes`: the source, the book, the studio's page of the evening).
 - Two table journeys failed on loaded runners by themselves; they wait now as long as the client promises (`own-hero`, `levels`).
 
+## Series 4 (2026-12-25)
+
+| Book                    | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ----------------------- | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
+| «Стеклянная Республика» | 5/4/8/6/5/4 | 7/7/8/8/6/6  | 7/7/8/8/7/7   | 68: 66 closed, 2 partly; the proof 36        | 31 → 0                                   |
+| «Суд Фонарей»           | 5/4/7/7/5/4 | 7/7/8/9/7/7  | 8/8/8/8/6/7   | 56: 55 closed, 1 partly; the proof 24        | 24 → 0                                   |
+| «Седьмой негатив»       | 5/4/8/7/5/4 | 7/8/8/8/5/6  | 8/8/8/9/7/7   | 52: 51 closed, 1 partly; the proof 19        | 24 → 2                                   |
+
+- **«Стеклянная Республика»** — the whole plot runs under the heroes' own number, so nobody can report it; and at dawn no master of
+  the banners is named: the cloth is read through the houses' glass and goes home, and the regiment ceases to exist. Three banners of
+  four are a good ending, dearly paid.
+- **«Суд Фонарей»** — both rights are genuine and the standard is neither whole nor all there: two children tore a flame out of it at the
+  handover, and the same clap of wings drowned the words. The truth makes the choice harder. The one counter is a candle.
+- **«Седьмой негатив»** — the film shows the killer's back only, and the table itself has given her an alibi. The day is shot again
+  minute for minute with a hero in the dead man's jacket, or the whole group asks her; the studio must say the name.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (437, 436 and 355) without a page error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
 variant is taken without a card and written here with the one not taken.
 
-| Book            | Question                       | Taken                                                      | Not taken                           |
-| --------------- | ------------------------------ | ---------------------------------------------------------- | ----------------------------------- |
-| black-sun-forge | What do the three cities hide? | That the refugees knocked: elders remember that Даль burnt | That a fourth city ever stood there |
+| Book             | Question                                                      | Taken                                                                                                       | Not taken                                          |
+| ---------------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| black-sun-forge  | What do the three cities hide?                                | That the refugees knocked: elders remember that Даль burnt                                                  | That a fourth city ever stood there                |
+| seventh-negative | What is the finale for, when the guilt is plain by evening 6? | The studio itself says the name before Saturday 18:00; the bureau would open a case on Monday behind a door | Weaker evidence, so that the take proves the guilt |
