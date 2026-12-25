@@ -3,7 +3,7 @@
  "title": "Касса забастовки",
  "genre": "Детективный промышленный нуар",
  "audience": "21+",
- "pitch": "Седьмая неделя забастовки. Из кассы канатчиков исчезли две трети денег, а в пятницу утром ста восьмидесяти людям платить за угол. Пока ещё считают, на столе находят письмо: незнакомые люди готовы дать кассе взаймы. Условие одно — чужой человек получит право сказать «нет». Вас просят найти деньги. О том, чьи они, просят не спрашивать.",
+ "pitch": "Седьмая неделя забастовки. Из кассы канатчиков исчезли две трети денег, а в пятницу утром ста восьмидесяти людям платить за угол. Пока ещё считают, на столе находят письмо: незнакомые люди готовы дать кассе взаймы. Условие одно — у кассы появится человек с правом сказать «нет». Вас просят найти деньги. О том, чьи они, просят не спрашивать.",
  "tone": "Мокрый картон, хлеб в долг и усталое достоинство. Помощь, о которой неловко спросить, откуда она. Ни святых, ни мерзавцев; драться можно, но выигрывают здесь не этим.",
  "duration": "8 сессий; Около трёх часов: десять минут на вступление, три сцены (время стоит под названием каждой), перерыв пятнадцать минут и завершение. Необязательная стычка занимает часть своей сцены.",
  "cover": "campaigns/noir-2026/strike-fund/illustrations/opening.webp",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "e69ee52ecbd1846019b0b5097530ab992af74ccb497750091b38c60ce97934da"
+   "digest": "d57791bc6965553a3bc171bc417d0e68f78a4b59ec237f9dc0c0a0f3850ee8bc"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "477dc495b5aa7586e27d50bae5c4fcf7beef14aa7926f8271fa740426329e507"
+   "digest": "f4964252d04a2fd6bd047c014f4e032f90ba2d0735abc2fedeee2c56ffc2e480"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "feaa5130bacf1446f67c585dbf554aec5925653e93ca218af3deddc0811ccee9"
+   "digest": "f0f88d32227d0553e109ee7bbacda2b29b96b44b31689e6e26d8aecbad6c76a9"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "e71ed0db655be54947ea30ffbf1c65f978ccd576e3574ffbac88f75ce05b018b"
+   "digest": "b910fcadc89c485fea7a9629e49dc4a50bd1d4d6e52a19e38dcf1bf2dc396c76"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "6e24daeae42c3636b7eb72dbb713e7fd3e359a242313a8cd7f861d44e8412ed3"
+   "digest": "06168ba1a8b53321e0d1c6774eae346f520220b949f03a268565a50e4f80a636"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "d9b8d834731afbcbfe775c09ca79c5b8ae690b9aa892d76509003281e2b17a07"
+   "digest": "e20ad55f362b3b34887cefbae0376e7ff19121efba9161494d1951a5aa776912"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "348475bf75a6998772cd1f22a2bcfe7621f33ee8c8aa26116c84c5b6542f6403"
+  "sha256": "7727dc1a5fa468c1a7e98d086cd1bbdb4b33b05926313400323bada08d32f483"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
