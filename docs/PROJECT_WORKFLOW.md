@@ -133,7 +133,9 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   files replaced or added; it is the whole of that main's site, the line of pull request 286 included. Checked: all
   18,967 files by SHA-256, the hosted Lighthouse's 616 as before, the eleven fights laid out on the site for every
   party size that changed. Relay and studio untouched.
-- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: written, with the critics.
+- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: finished, pull request of
+  `claude/library-rollout-11`. With it the last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля»
+  holds only what is read aloud.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
