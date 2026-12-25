@@ -71,6 +71,9 @@ class Refs(unittest.TestCase):
         source = [{'key': 'card', 'location': 'hall', 'discovery': '…'}]
         self.assertTrue(refs.in_source(wanted, source))
         self.assertEqual(source[0]['location'], 'attic')
+        # A children's book tells a clue without `discovery`; a room of the same key is no clue.
+        self.assertTrue(refs.in_source(wanted, [{'key': 'card', 'location': 'hall', 'statement': '…'}]))
+        self.assertFalse(refs.in_source(wanted, [{'key': 'card', 'location': 'hall', 'use': '…'}]))
         book = copy.deepcopy(BOOK)
         book['clues'][0]['place'] = 'hall'
         self.assertTrue(refs.in_book(wanted, book, None))
@@ -92,6 +95,14 @@ class Refs(unittest.TestCase):
         self.assertFalse(refs.in_source(wanted, source))
         self.assertEqual(refs.in_page([21, 62], 'Сцена 1 · 35 минут</div> Сцена 2 · 40 минут, 180 минут'),
                          'Сцена 1 · 21 минута</div> Сцена 2 · 62 минуты, 180 минут')
+
+    def test_an_evening_that_tells_its_time_in_words_keeps_its_word(self):
+        book = copy.deepcopy(BOOK)
+        book['chapters'][0]['duration'] = 'Около двух с половиной часов с двумя паузами'
+        self.assertEqual(refs.problems({'minutes': {'first': [110]}}, book, GUIDE), [])
+        self.assertEqual(len(refs.problems({'minutes': {'first': [60]}}, book, GUIDE)), 1)
+        self.assertTrue(refs.told_right(135, 'Около двух часов игры') and not refs.told_right(150, 'Около двух часов игры'))
+        self.assertEqual(refs.in_page([35], 'Эпизод 1 · около 60 минут</span>'), 'Эпизод 1 · около 35 минут</span>')
 
     def test_a_scene_names_its_people_in_their_case_forms(self):
         book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},

@@ -16,7 +16,8 @@
       book's `place`, the placement of the clue's thing in the packages;
   "minutes": {"<evening key>": [40, 60, 30]} — how long each scene of the evening takes, in order,
       which the DM reads under the scene's title and adds up for the evening; the studio's page of
-      the evening (`session-<n>.html`, «Сцена 1 · 40 минут») follows;
+      the evening (`session-<n>.html`, «Сцена 1 · 40 минут») follows. A children's book tells an
+      evening's length in words (`duration`): the scenes together must agree with them;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
@@ -39,6 +40,8 @@ SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', '
 LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
 PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
 KEYS = {*LISTS, 'checks', 'places', 'minutes', 'sheet', 'names'}
+# How the evenings of a children's book say their length; the longer name first.
+HOURS = {'полутора': 90, 'двух с половиной': 150, 'двух': 120, 'трёх': 180}
 LETTER = 'А-Яа-яЁё'
 ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
                            'ую ая ий ый').split(), key=len, reverse=True))
@@ -82,8 +85,9 @@ def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()
         scenes = len(evenings[key]['pages']) if key in evenings else None
         if len(minutes) != scenes or not all(isinstance(m, int) and 5 <= m <= 120 for m in minutes):
             out.append(f'minutes.{key}: {minutes} for {scenes} scenes (each 5 to 120)')
-        if key in evenings and evenings[key].get('duration'):
-            out.append(f'minutes.{key}: this evening tells its time in words (`duration`)')
+        elif not told_right(sum(minutes), evenings[key].get('duration') or ''):
+            out.append(f'minutes.{key}: {sum(minutes)} minutes, but the evening says «{evenings[key]["duration"]}»'
+                       ' (`duration`: change the words first, with spread.py)')
     if 'sheet' in refs:
         at = refs['sheet']
         if not isinstance(at, int) or at >= len(guide):
@@ -91,6 +95,13 @@ def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()
         elif not guide[at]['title'].startswith('Лист мастера'):
             out.append(f'sheet: the entry is titled «{guide[at]["title"]}»')
     return out
+
+
+def told_right(minutes: int, words: str) -> bool:
+    """An evening of a children's book tells its time in words, pauses included: the scenes together may
+    be a quarter of an hour longer than the words say and three quarters shorter."""
+    said = next((n for name, n in HOURS.items() if name in words.lower()), None)
+    return said is None or said - 45 <= minutes <= said + 15
 
 
 def stem(word: str) -> str:
@@ -153,7 +164,7 @@ def in_source(refs: dict, data) -> bool:
             changed |= scene.get('minutes') != wanted
             scene['minutes'] = wanted
         place = refs.get('places', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
-        if place and 'discovery' in chapter and chapter.get('location') != place:
+        if place and ('discovery' in chapter or 'statement' in chapter) and chapter.get('location') != place:
             chapter['location'] = place
             changed = True
     return changed
@@ -197,7 +208,7 @@ def spoken_minutes(n: int) -> str:
 
 def in_page(minutes: list[int], text: str) -> str:
     """The studio's page of an evening, each scene with its new time."""
-    return re.sub(r'(Сцена (\d+) · )\d+ минут[аы]?', lambda m: m[1] + spoken_minutes(minutes[int(m[2]) - 1])
+    return re.sub(r'((?:Сцена|Эпизод) (\d+) · (?:около )?)\d+ минут[аы]?', lambda m: m[1] + spoken_minutes(minutes[int(m[2]) - 1])
                   if 0 < int(m[2]) <= len(minutes) else m[0], text)
 
 
@@ -261,8 +272,9 @@ def main() -> None:
         if hit:
             changed[rel] = write(data, text)
     for chapter in book['chapters']:
-        rel = f'campaigns/{camp}/session-{chapter["number"]}.html'
-        if chapter['key'] in refs.get('minutes', {}) and rel in listed:
+        rel = next((f for f in (f'campaigns/{camp}/session-{chapter["number"]}.html',
+                                f'campaigns/{camp}/sessions/{int(chapter["number"]):02d}.html') if f in listed), None)
+        if chapter['key'] in refs.get('minutes', {}) and rel:
             text = (ROOT / rel).read_text('utf-8')
             page = in_page(refs['minutes'][chapter['key']], text)
             if page != text:
