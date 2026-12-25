@@ -7,7 +7,8 @@
     "да",
     "Выложить на сайт",
     "Займись пока следующими книгами",
-    "Слить и выложить"
+    "Слить и выложить",
+    "нет, я сделаю сброс лимитов как закончатся. ждать 28 декабря не нужно"
   ],
   "standing": [
     "A book keeps its number of evenings; the DM's guide may offer a shorter run.",
@@ -100,6 +101,27 @@
       "question": "Почему дом стоит в списке подземелий?",
       "answer": "Веста села на Арка",
       "meaning": "Eighteen years ago the future inspector sat down on a bench that said «Встаньте, пожалуйста», and out of fright wrote every danger down; both are still ashamed."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "collection-2026/glass-republic",
+      "question": "Может ли книга закончиться хорошо?",
+      "answer": "Да, но дорогой ценой",
+      "meaning": "Three banners of four read home leave the city without an army and without a new master; the houses take in the soldiers who in spring turned their own neighbours out, and answer for them."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "mixed-ages-2026/lantern-court",
+      "question": "Что на самом деле скрывает знамя?",
+      "answer": "Двое детей и лоскут",
+      "meaning": "At the handover little Пика and Реми, friends from the two houses, tore a tongue of flame out of the emblem and halved it, and the clap of wings drowned the salamanders' words. Nobody lied; nobody asked the children; the truth makes the choice harder."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "noir-2026/seventh-negative",
+      "question": "Как спина на плёнке получит имя?",
+      "answer": "Герой на месте Льва",
+      "meaning": "The day is shot again minute for minute; a hero in the dead man's jacket stays alone with Вера and decides whether to turn his back; the clamp is a prop, the blow is not acted out, the scene is agreed with the table first."
     }
   ],
   "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт», and for series 2 with «Слить и выложить» (pull request 273). Each later series waits for his word."
