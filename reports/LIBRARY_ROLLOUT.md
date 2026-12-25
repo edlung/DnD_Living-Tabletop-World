@@ -34,9 +34,9 @@ a point; nobody has played these books at a table.
 | 23  | fantasy-2026/dragon-retirement      | 5/4/8/8/6/5 | 8/9/9/9/7/7  | 8      |
 | 24  | acorn-express                       | 5/4/8/8/5/6 | 7/8/8/8/6/8  | 8      |
 | 25  | moon-pearl                          | 5/5/8/8/4/6 | 8/8/8/9/7/7  | 8      |
-| 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 |              | 9      |
-| 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 |              | 9      |
-| 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 |              | 9      |
+| 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 | 8/7/8/9/7/7  | 9      |
+| 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 | 8/8/8/9/7/7  | 9      |
+| 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 | 8/8/8/9/7/8  | 9      |
 | 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              | 10     |
 | 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              | 10     |
 | 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              | 10     |
@@ -256,6 +256,28 @@ twice when it moves from one field to another. All 53 books were clean.
 `refs.py` can now set the minutes of the scenes in the books whose evenings tell their length in words, and the place of their clues.
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (394, 596 and 520) without an error.
 
+## Series 9 (2026-12-25)
+
+| Book                          | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ----------------------------- | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
+| «Долина без последнего звона» | 6/5/8/6/6/4 | 8/8/9/8/6/7  | 8/7/8/9/7/7   | 60: 59 closed, 1 partly; the proof 32        | 23 → 0                                   |
+| «Фонари утонувшего города»    | 6/6/8/8/5/4 | 8/7/9/9/6/7  | 8/8/8/9/7/8   | 53: 51 closed, 2 partly; the proof 27        | 24 → 0                                   |
+| «Турнир под Кедровой Луной»   | 6/6/8/7/5/4 | 8/8/8/8/7/6  | 8/8/8/9/7/6   | 70: 69 closed, 1 partly; the proof 38        | 24 → 0                                   |
+
+- **«Долина без последнего звона»** — the voice in the fog has no words of its own: it carries what people said and never got an answer to.
+  There was no storm; seven neighbours split the forbidden face, and the seventh is alive and forgotten.
+- **«Фонари утонувшего города»** — a dead woman can only object to what is false about her, and the table learns to lie well. Whether the
+  town had to be drowned nobody will ever know. A sign to stop, a short way through three evenings, no ready consolation.
+- **«Турнир под Кедровой Луной»** — a game the table really plays: hidden numbers opened in silence, in order. Who makes the winners' last
+  step goes for good to the school that came last. A third critic learnt it from the players' page (8/8/8/9/7/7); its rules were made anew
+  twice, because counting evenly in one's head solved it. Opening hidden numbers in order without a word is known from the card game
+  The Mind; the words, the props and the yards' rules are the book's own.
+
+`look/slogans.py` in the work folder now looks for slogans and set words of today's wars in every book. It found one in «Завещание Пепла»
+(series 10), «штурмовики» in «Корона Последнего Угля» (series 10) and a passer-by's phrase in «Касса забастовки», mended here. The studio's
+players' pages of six books name the classes of their heroes' sheets. Every step opened in the client on a laptop, a tablet and a phone
+(378, 358 and @@CEDAR@@) without an error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -296,3 +318,13 @@ variant is taken without a card and written here with the one not taken.
 | moon-pearl        | Why did Люсьен take the Pearl?                                | To hide his own childhood voice                                                                                                    | Fame and a purchase, as before; to cover another's fault                |
 | moon-pearl        | Who stumbled at the first word?                               | The boy, and Нора on purpose after him                                                                                             | Нора alone, as before                                                   |
 | moon-pearl        | What are the four endings about?                              | Whether the Pearl is whole and he came himself                                                                                     | Who stopped the hammer, as before                                       |
+| bellwether-hollow | Who is the Uninvited Guest?                                   | The echo of the valley: he carries words that were said and did not arrive                                                         | A hungry hunter, as before                                              |
+| bellwether-hollow | What did Лощина agree to keep silent about?                   | There was no storm: seven split the forbidden face at night for copper, six came back                                              | Only the bell-ringer is silent, as before                               |
+| bellwether-hollow | Has Орса herself lost anybody?                                | Her younger brother, alive beyond the ridge, forgotten by all and by her                                                           | Nobody, as before                                                       |
+| lantern-mere      | What did Сена do to the town?                                 | The wall still stands; nobody will ever know whether the town had to be drowned                                                    | The wall fell, she was right; the water came by itself, as before       |
+| lantern-mere      | Who is Рувель?                                                | He drowned that night and hides it from Сена                                                                                       | The keeper of consolation, as before                                    |
+| lantern-mere      | What does Элина hide?                                         | For two years she let nobody in to her sister                                                                                      | She only told it more softly, as before                                 |
+| lantern-mere      | What are the four endings about?                              | Whether Сена was heard, and who objected to the last line                                                                          | She stays, leaves or waits, as before                                   |
+| cedar-tournament  | What does the cup cost?                                       | The winner who made the last step goes for good to the school that came last                                                       | For one year; nothing, as before                                        |
+| cedar-tournament  | What does Ива hide?                                           | At sixteen she was that last one and left before the tea; the yard at the bridge closed                                            | She asked to play safe, as before; she only knows the custom            |
+| cedar-tournament  | What are Даро and Сэн to each other?                          | A teacher and the pupil he had to give away                                                                                        | Rivals, as before                                                       |
