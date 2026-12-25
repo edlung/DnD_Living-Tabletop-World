@@ -22,9 +22,9 @@ a point; nobody has played these books at a table.
 | 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 | 7/7/8/8/7/7  | 4      |
 | 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 | 8/8/8/8/6/7  | 4      |
 | 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 | 8/8/8/9/7/7  | 4      |
-| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              | 5      |
-| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              | 5      |
-| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              | 5      |
+| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 | 8/7/9/9/7/7  | 5      |
+| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 | 8/9/9/9/7/7  | 5      |
+| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 | 8/9/9/9/7/8  | 5      |
 | 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              | 6      |
 | 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              | 6      |
 | 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              | 6      |
@@ -181,12 +181,38 @@ Found on the way:
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (437, 436 and 355) without a page error.
 
+## Series 5 (2026-12-25)
+
+| Book                       | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| -------------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
+| «Шестьсот восьмая комната» | 5/4/7/7/6/4 | 7/7/8/9/6/7  | 8/7/9/9/7/7   | —            | 58: 57 closed, 1 partly; the proof 27        | 23 → 0                                   |
+| «Бог с чистой страницы»    | 5/4/8/7/6/4 | 7/7/8/9/6/6  | 7/8/8/8/6/7   | 8/9/9/9/7/7  | 83: 81 closed, 2 partly; the proof 32        | 21 → 0                                   |
+| «Оркестр невозможного сна» | 6/4/8/7/5/4 | 7/7/8/9/6/7  | 8/9/9/9/7/8   | —            | 51 closed; the proof 20                      | 22 → 3                                   |
+
+- **«Шестьсот восьмая комната»** — the writer lived seven minutes after the blow and rang; the shift heard the bell and, by the
+  manageress's word, did not go. They think she covers them, in truth they cover her. On the last evening the aprons come off for the
+  same seven minutes, line by line, and in the last of them the bell rings from 608 again.
+- **«Бог с чистой страницы»** — somebody pays for the miracle that raised the whale: Нев gives his own days and by day stands like
+  stone. The law has three sentences and one measure for everybody; the endings turn on who will stand for the whale.
+- **«Оркестр невозможного сна»** — the dream has a keeper, and a work without a seam wakes whoever sees it whole. An open ring brings
+  applause that nobody will remember in the morning, a closed one an empty hall that remembers; both are the full success.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (373, 363 and 397). The walker now writes the
+address of every failed answer: on the local stand only `/relay/…` answers 502, because no relay runs beside the preview; earlier
+walks had the same number of such lines and their summary cut them off.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
 variant is taken without a card and written here with the one not taken.
 
-| Book             | Question                                                      | Taken                                                                                                       | Not taken                                          |
-| ---------------- | ------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| black-sun-forge  | What do the three cities hide?                                | That the refugees knocked: elders remember that Даль burnt                                                  | That a fourth city ever stood there                |
-| seventh-negative | What is the finale for, when the guilt is plain by evening 6? | The studio itself says the name before Saturday 18:00; the bureau would open a case on Monday behind a door | Weaker evidence, so that the take proves the guilt |
+| Book             | Question                                                      | Taken                                                                                                         | Not taken                                                               |
+| ---------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| black-sun-forge  | What do the three cities hide?                                | That the refugees knocked: elders remember that Даль burnt                                                    | That a fourth city ever stood there                                     |
+| seventh-negative | What is the finale for, when the guilt is plain by evening 6? | The studio itself says the name before Saturday 18:00; the bureau would open a case on Monday behind a door   | Weaker evidence, so that the take proves the guilt                      |
+| dream-orchestra  | Whose dream is it?                                            | Мира holds it: she has kept the door for fourteen years; relieved, she may wake at home                       | Nobody's: she only blames herself for the twenty who vanished           |
+| dream-orchestra  | Can an empty hall be the premiere's full success?             | Two equal successes: an open ring, applause forgotten by morning; a closed one, all wake at once and remember | Success is a full hall                                                  |
+| unwritten-god    | Who pays for the miracle that raised the whale?               | Нев himself: he gave his own days because he thought them empty                                               | Орсат, who cried the wish; nobody, as before                            |
+| unwritten-god    | What are the four endings about?                              | Who will stand for the whale: the town; the town and Нев; Нев alone; nobody                                   | The same, but Нев never disappears; the old endings by the whale's body |
+| room-608         | Was the writer alive when the murderer left him?              | Alive, and rang for seven minutes: the shift heard and by the manageress's word did not go                    | Dead at once, as before: then only «who» is left                        |
+| room-608         | What does the murderer do at the very end?                    | She rings from 608; if somebody comes, she may sign the shift's words, and is tried all the same              | Silent to the end                                                       |
