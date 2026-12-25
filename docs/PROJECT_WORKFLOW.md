@@ -93,11 +93,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
   (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (403, 404 and 394)
   without an error. Relay untouched.
-- Series 8 — «Дракон уходит на покой», «Экспресс „Тысяча Желудей“», «Тайна Лунной Жемчужины»: finished
-  2026-12-25, in review as a pull request from `claude/library-rollout-8`; merged and deployed on green checks
-  by the owner's standing word.
-- Series 9 — «Долина без последнего звона», «Турнир под Кедровой Луной», «Фонари утонувшего города»: being
-  designed and written.
+- Series 8 — «Дракон уходит на покой», «Экспресс „Тысяча Желудей“», «Тайна Лунной Жемчужины»: **merged
+  2026-12-25** (pull request 281, main 17f021f3c, CI green on the request) and **deployed** the same day as static
+  release `17f021f3c1af`: `a9db54249748` with six files replaced (the three `book.json`, `packs/index.json`,
+  `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
+  (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (394, 596 and 520)
+  without an error. Relay untouched.
+- Series 9 — «Долина без последнего звона», «Фонари утонувшего города», «Турнир под Кедровой Луной»: reworked,
+  read by two critics (the last by three) and a proof-reader, every step opened on a laptop, a tablet and a phone.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
