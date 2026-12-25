@@ -1,5 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
 
+import { FACES } from '../../apps/table/src/grimoire/looks/faces.ts';
+import { SKILLS } from '../../apps/table/src/words.ts';
+import { leafTo, toPage } from './evening-steps.ts';
+import { openBook } from './the-book.ts';
+
 /**
  * The whole book (docs/GRIMOIRE_PLAN.md, work order GRIMOIRE_5): the land, what people say, what was
  * found, a hero's path, the sheets of paper — and the evening as two newcomers led it: a search that
@@ -187,4 +192,43 @@ test('in a fight the page names whom it tells of, and a hero without a phone cas
   await page.keyboard.press('Enter');
   await expect(page.locator('.keypad')).toHaveCount(0);
   expect(errors).toEqual([]);
+});
+
+test('the name of any skill stands whole at the head of a check, in the letters of every book', async ({
+  page,
+}) => {
+  const faces = Object.entries(FACES);
+  const names = Object.values(SKILLS).map((skill) => skill.name);
+  // A phone's one page, then the two narrowest spreads; the book is opened anew for each.
+  for (const width of [320, 375, 390, 701, 768]) {
+    await page.setViewportSize({ width, height: 844 });
+    const errors = await openBook(page);
+    await toPage(page, 1, 2);
+    await leafTo(page, '.st.k-roll');
+    await press(page, '.st.k-roll .open');
+    const heading = page.locator('.spread > .leaf.r .tool h2');
+    await expect(heading).toBeVisible();
+    const cut = await heading.evaluate(
+      async (head, { faces, names }) => {
+        const root = document.documentElement;
+        const body = head.closest('.body');
+        const out: string[] = [];
+        for (const [face, font] of faces) {
+          root.dataset['face'] = face;
+          root.style.setProperty('--got', font);
+          await document.fonts.load(`20px ${font}`, 'Проницательность');
+          for (const name of names) {
+            head.textContent = name;
+            const sideways = (body?.scrollWidth ?? 0) - (body?.clientWidth ?? 0);
+            if (head.scrollWidth > head.clientWidth || sideways > 0) out.push(`${face}: ${name}`);
+          }
+        }
+        return out;
+      },
+      { faces, names },
+    );
+    expect(cut, `${String(width)} px wide`).toEqual([]);
+    expect(errors).toEqual([]);
+    await page.goto('about:blank');
+  }
 });
