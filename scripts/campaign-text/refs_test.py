@@ -90,6 +90,8 @@ class Refs(unittest.TestCase):
         self.assertTrue(refs.in_source(wanted, source))
         self.assertEqual(source[0]['scenes'][0]['minutes'], 55)
         self.assertFalse(refs.in_source(wanted, source))
+        self.assertEqual(refs.in_page([21, 62], 'Сцена 1 · 35 минут</div> Сцена 2 · 40 минут, 180 минут'),
+                         'Сцена 1 · 21 минута</div> Сцена 2 · 62 минуты, 180 минут')
 
     def test_a_scene_names_its_people_in_their_case_forms(self):
         book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},
