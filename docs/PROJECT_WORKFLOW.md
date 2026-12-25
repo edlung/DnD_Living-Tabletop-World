@@ -56,9 +56,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   is taken without a card and written into the report with the one not taken. Only the library's books: not other changes
   of the client, the apps, `editions/lighthouse` or Hollowmere.
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
-  чудовищем»: ready, in its pull request.
-- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: with the proof-readers. Series 5 —
-  «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: with the critics.
+  чудовищем»: **merged 2026-12-25** (pull request 276, main 53c3898cb, CI green on the request) and **deployed**
+  the same day as static release `53c3898cb55c`: `98b80f6aca73` with six files replaced (the three `book.json`,
+  `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's
+  616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop
+  (387, 382 and 511) without an error. Relay untouched.
+- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: ready, in its pull request.
+- Series 5 — «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: after their second
+  critics. Series 6 — «После последнего раунда», «Двор мотыльковых масок», «Касса забастовки»: designs.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
