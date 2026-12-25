@@ -136,7 +136,21 @@
       "question": "Исправить имена с маленькой буквы в строке «Спросят: …» в том же запросе 274 до слияния?",
       "answer": "Поправить имена",
       "meaning": "Names in the DM's line «Спросят: …» keep their capitals; the fix goes into pull request 274."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "every series",
+      "question": "Каждую следующую серию книг сливать в main и выкладывать на сайт без отдельного вопроса, когда закончены правки и все проверки GitHub зелёные?",
+      "answer": "Да, все серии",
+      "meaning": "A standing yes for the library's books only: not for other changes of the client, the apps, editions/lighthouse or Hollowmere. The site's former release stays for a rollback."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "every series",
+      "question": "Когда в книге меняется смысл (кто виноват, судьба героя, развязка), брать мой рекомендованный вариант без карточки?",
+      "answer": "Да, без карточек",
+      "meaning": "Each such choice is written into reports/LIBRARY_ROLLOUT.md and named to him in the series' summary, with the variant not taken."
     }
   ],
-  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт», for series 2 with «Слить и выложить» (pull request 273), and for series 3 and pull request 274 on a question card. Series 4 and later wait for his word."
+  "limits": "Merging and deploying were given series by series (1: pull request 272, 2: 273, 3 and pull request 274 on a card), and on 2026-12-25 for every later series of the library, after repairs, critics, proof and green checks."
 }
