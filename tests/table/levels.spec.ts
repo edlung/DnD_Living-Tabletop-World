@@ -58,6 +58,7 @@ test('an old code of the fifth level follows the master’s correction, and afte
   const up = row.getByRole('button', { name: 'Уровень выше' });
   const down = row.getByRole('button', { name: 'Уровень ниже' });
   await up.click();
+  await expect(row.locator('strong')).toHaveText('4');
   await up.click();
   await expect(row.locator('strong')).toHaveText('5');
   const code = await heroCode(page);
