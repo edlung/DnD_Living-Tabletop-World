@@ -5,7 +5,7 @@
  "audience": "12+",
  "pitch": "Тролль, гарпия, горгулья и ещё четверо обитателей подземелий устали быть чудовищами и поселились вместе в старой каменоломне. Дом у них есть, а сна нет: трижды они ложились под одной крышей, и трижды к трём часам ночи на ногах оказывались все семеро. Через неделю гильдия напечатает осенний список подземелий, и по нему сюда придут с факелами. Вас зовут помочь с комнатами. И заодно узнать, что ходит по дому ночью.",
  "tone": "Бытовое чудо и добродушный юмор: семеро очень вежливых чудовищ, которые никого не хотят побеспокоить. Настоящие неудобства, настоящая неловкость, ни одного злодея и ни одной насмешки над телом.",
- "duration": "8 сессий; 150 минут: 10 минут начала и повтора, сцены 35 + 40 + 40 минут, перерыв 10 минут, завершение 15 минут.",
+ "duration": "8 сессий; 150 минут: 10 минут начала и повтора, три сцены вместе около 115 минут (у каждой своё время), перерыв 10 минут, завершение 15 минут.",
  "cover": "campaigns/fantasy-2026/dungeon-sanctuary/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "892f06896e023cff669888a9f163dc668c3066afac367304fca4698e36bd35e5"
+   "digest": "422a2721ef0cba38d05478a3f8fec2a188fbba564df6ac6876c73d8c964269b8"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "885718400cbe35dd55b7e21883ea1fd6b22daa1130b292c07bb8d3881f1a1c57"
+   "digest": "34f7aa2b5e50fe2bd8c8b168ceb182bc8277ecb9a1e37504844cdc00007dcdfa"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "7284295a8eed4b71bc248b978a962f2255168807e0c59666cc2dfecca2af3e14"
+   "digest": "7e35e6c467a6674ecc64aab4739f72818b871b001306ed7049ff271d1ce85b82"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "6894af5af2d90905d986193427f74e02cef89f3ebf75506a928423b63a7aabb2"
+   "digest": "13a3af6cb68fc74153b316dd21983d9463cf93f297b15da3f9c9ca9f4d7752e0"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "3ccd26805681b4cf78774f7df4074b6891069f5d76cacc6ff58c0be186a57111"
+   "digest": "1e91dc700f34e7cfe7377529ce0d5812662b4322cef9269da99b8e48951e7fb6"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "78dddf2df32e87e82a56bf90ef23b076333a1dff7c152543b12a5e3465be717b"
+   "digest": "a4b60515bcb36dd664ea717b4706975b71a9946c76a39e225d268a22b2c11aca"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "407549f8fa31cf7632ba512afab4bc51606447ada5977110627f63a87cae2882"
+  "sha256": "3443c9793d939f5adcc7e455646f423505facf4ad0ef30be89e4e26f6f0931e2"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
