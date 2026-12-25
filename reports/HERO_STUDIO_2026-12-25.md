@@ -29,11 +29,11 @@ portrait, and got neither.
 | Two paths  | 1.5 to 2.4 minutes                   | $0.22 to $0.28   |
 | **A hero** | about four minutes of waiting in all | **about $0.37**  |
 
-The trials cost $1.68. That is to be written into the server's ledger when it is set up (`cli.ts note 1.68 "trials"`), since the owner
+The trials cost $1.80. That is to be written into the server's ledger when it is set up (`cli.ts note 1.80 "trials"`), since the owner
 counts them into the month.
 
 The trials asked OpenAI's model through OpenRouter. On the owner's word of the same day the studio asks OpenAI directly: the same model
-and the same prices by the documentation, one live picture still to be made once there is a key.
+and the same prices by the documentation, tried live the same evening with the owner's key: a portrait ($0.058, 41 s) and a figure on a transparent ground ($0.052, 34 s).
 
 ## Decided on the way (the session's, the owner's to overrule)
 

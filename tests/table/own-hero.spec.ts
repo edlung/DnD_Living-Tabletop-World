@@ -218,15 +218,24 @@ test('the words of a player that fell between two drawings of the book come all 
   await phone.locator('.p-tabs [data-page="diary"]').click();
   await expect(phone.locator('[data-about]')).toHaveValue('Сбежала с ярмарки.');
 
-  // The relay counted the line the book was just closing: one heard, and nobody did.
-  let lost = 0;
-  await phone.route('**/kept', async (route) => {
-    if (lost || !route.request().postData()?.includes('Боится тишины')) return route.fallback();
-    lost += 1;
-    return route.fulfill({ json: { heard: 1 } });
+  // The relay counted the line the book was just closing: one heard, and nobody did. Taken in the
+  // page itself: on the hosted iPad run a route did not find these words in the request.
+  await phone.evaluate(() => {
+    const real = window.fetch.bind(window);
+    window.fetch = (input, init) => {
+      const body = typeof init?.body === 'string' ? init.body : '';
+      if (
+        document.body.dataset['lost'] ||
+        !body.includes('Боится тишины') ||
+        !body.includes('"at"')
+      )
+        return real(input, init);
+      document.body.dataset['lost'] = 'once';
+      return Promise.resolve(Response.json({ heard: 1 }));
+    };
   });
   await phone.locator('[data-about]').fill('Сбежала с ярмарки. Боится тишины.');
   await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 25_000 });
-  expect(lost).toBe(1);
+  await expect(phone.locator('body')).toHaveAttribute('data-lost', 'once');
   await phone.context().close();
 });
