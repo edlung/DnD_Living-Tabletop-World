@@ -276,7 +276,7 @@ Checked as before; every step opened in the client on a laptop, a tablet and a p
 `look/slogans.py` in the work folder now looks for slogans and set words of today's wars in every book. It found one in «Завещание Пепла»
 (series 10), «штурмовики» in «Корона Последнего Угля» (series 10) and a passer-by's phrase in «Касса забастовки», mended here. The studio's
 players' pages of six books name the classes of their heroes' sheets. Every step opened in the client on a laptop, a tablet and a phone
-(378, 358 and @@CEDAR@@) without an error.
+(378, 358 and 442) without an error.
 
 ## Forks of meaning
 
