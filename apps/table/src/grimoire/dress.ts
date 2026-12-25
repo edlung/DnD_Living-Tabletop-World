@@ -3,6 +3,7 @@ import { wearDice } from '../player/dice3d/faces.ts';
 import { wornBy } from '../story/worn.ts';
 import { enamel, glassIn } from './enamel.ts';
 import { DRESSES } from './looks/dresses.ts';
+import { FACES } from './looks/faces.ts';
 import type { DressData, Face } from './looks/types.ts';
 import type { DiceDress } from './world/dice.ts';
 import type { Vec3 } from './world/vec.ts';
@@ -100,14 +101,6 @@ export function dye(wax: Rgb): number[] {
 export const dressOf = (campaign: { readonly id: string }): DressData | null =>
   DRESSES[wornBy(campaign.id)] ?? null;
 
-const FACES: Readonly<Record<Face, string>> = {
-  gothic: "'LTW Gotik', 'UnifrakturCook', 'Old Standard TT', serif",
-  tale: "'Kurale', 'Old Standard TT', serif",
-  legend: "'Forum', 'Old Standard TT', serif",
-  classic: "'Philosopher', 'Old Standard TT', serif",
-  print: "'Oranienbaum', 'Old Standard TT', serif",
-  machine: "'Jura', 'Old Standard TT', sans-serif",
-};
 export const faceOf = (campaign: { readonly id: string }): string =>
   FACES[dressOf(campaign)?.face ?? 'gothic'];
 

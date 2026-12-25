@@ -41,9 +41,17 @@ const LABEL: Readonly<Record<Item['kind'], string>> = {
 
 const passage = (as: Passage, text: string | undefined) => (text ? [{ as, text }] : []);
 
+/**
+ * What the players will ask, in one line. Some of it is a statement («Нас прислала Нора.»): its full
+ * stop goes as a question's mark does, since the line has a stop of its own; «!» and «…» stay.
+ */
+export function asksLine(asks: readonly string[]): string {
+  const line = asks.map((ask) => ask.replace(/\?$|(^|[^.])\.$/, '$1').toLowerCase()).join('; ');
+  return line && `Спросят: ${line}${/[.!…]$/.test(line) ? '' : '.'}`;
+}
+
 function passagesOf(step: Step): Item['passages'] {
   const when = passage('when', step.when);
-  const asked = step.topics?.map((t) => t.ask.replace(/\?$/, '').toLowerCase()).join('; ');
   switch (step.kind) {
     case 'enter':
       return [
@@ -57,7 +65,7 @@ function passagesOf(step: Step): Item['passages'] {
         ...when,
         ...passage('say', step.line),
         ...passage('text', step.text),
-        ...passage('asks', asked ? `Спросят: ${asked}.` : undefined),
+        ...passage('asks', asksLine((step.topics ?? []).map((t) => t.ask))),
       ];
     case 'end':
       return [...when, ...passage('say', step.bridge), ...passage('text', step.text)];
