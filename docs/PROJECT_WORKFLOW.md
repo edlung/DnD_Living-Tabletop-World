@@ -109,6 +109,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   one phrase, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,956 files by SHA-256, the hosted
   Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a
   laptop (378, 358 and 442) without an error. Relay and studio untouched.
+- **How many foes a party meets** (ADR 0127, the owner's request of 2026-12-25 in
+  `reviews/OWNER_FOES_BY_PARTY_2026-12-25.json`), pull request of `claude/foes-by-party`: every fight of the shelf rolled
+  with dice for each number of foes (`scripts/fight-dice`); eleven fights of nine books have other numbers, and at tables
+  of six to eight the foes are again the people the book names.
 - Series 10 — «Корона Последнего Угля», «Бархатный Реестр», «Завещание Пепла»: written, with the critics and the
   proof-readers. With it come the fights of twelve finished books as the app plays them (`claude/library-fights`).
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
