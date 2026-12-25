@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "1bef9f5f4dcda8853c197955a33c1359c6369d4e1eaea7007a2f869b2e63b1f9"
+   "digest": "a223cd48758940224efc5628a524dee4f5b1b18a45fcd95552e3759c15150f0e"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "fdfe4f61cffefdf448337b6eb6a5a60f8161034d8f9b2598fcb452d554a79f69"
+   "digest": "41fd29c1d8e123fb40e456c546c2bd32a924e43e0161e1254d49953a59323487"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "6e3b4cd4f2da433d61ada3b1ce2d4c2098f457e1198c0e2db182bd34e6c0bdcf"
+   "digest": "8085b83e67a3a52bfdb9258cc9e2577a21fee994a7428589ad82f22229e95c49"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "ed755b1a9559c99d56c1745851dfe179ac3795ed75af58629e7ca6af80bb24c3"
+   "digest": "8b19bcabbdaa51c290a6096d482867e5c01eb9351b9777da72c0cccfb9209a08"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "889fd00f2ff242ca7baacd939729313eecd1c9983b5b5d651ea70213136c7bde"
+   "digest": "8a6d71432b1957e8c1e921de10563bebbe9af451a197c5533b01912cf0f258f0"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "315ca59c85eeb415a25cb870b4a9c74e0a250cd97d9d018e611ca7c6b13b8082"
+  "sha256": "442c12042d83819df7161049f9019357eed6c017154400d2adb5b2598bf755d5"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1086,7 +1086,7 @@
    "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
+   "prompt": "Campaign illustration: Дворцовый сторож",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1128,7 +1128,7 @@
    "sha256": "02c47a8f3ee22536f67d692d4beff68956ddf77e61162ab11bac9b8788083585",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый дворцовый сторож",
+   "prompt": "Campaign illustration: Дворцовый сторож",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1170,7 +1170,7 @@
    "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый хранитель прохода",
+   "prompt": "Campaign illustration: Хранитель прохода",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1212,7 +1212,7 @@
    "sha256": "beb2c37e5b21985377925aa2e6a17648c98cc82c2995ad635946d3b6fe9d7029",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый хранитель прохода",
+   "prompt": "Campaign illustration: Хранитель прохода",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1254,7 +1254,7 @@
    "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
+   "prompt": "Campaign illustration: Сторож каретного двора",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1296,7 +1296,7 @@
    "sha256": "a95051224748310a0785ac6563c1c964f2afbd4bb4da8ea3d12e181fb695c313",
    "originalSha256": "9e94420143fbf7b9c45f46db24ea38032ae2a8a85b68258639bd43c72077a09b",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Взрослый сторож каретного двора",
+   "prompt": "Campaign illustration: Сторож каретного двора",
    "references": [],
    "subjects": {
     "3-players": [
