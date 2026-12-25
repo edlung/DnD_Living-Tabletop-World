@@ -12,7 +12,7 @@ Every screen of the table client since 2026-12-23 (ADR 0120). Owner's words
   and changes only what differs: a list item carries `data-k`, a box somebody else draws into carries
   `data-own`. `kit.ts` holds the small parts, `look.ts` the pictures of a book.
 - **`master/`** the book: `book.ts` presses and state, `desk.ts` what is open, `script.ts` a page's steps,
-  `story.ts` the left page, `card.ts` the right one, `check.ts`, `tools.ts`, `fight-leaf.ts` (over
+  `names.ts` which words are names in a book, `story.ts` the left page, `card.ts` the right one, `check.ts`, `tools.ts`, `fight-leaf.ts` (over
   `../dm/fight-slip.ts`), `leaves.ts` the bookmarks, `flip.ts` the turning page.
 - **`tv/` and `world/`** the table in WebGL 2: `setting.ts` turns a view into pieces, `board.ts` the
   board of a fight and where the eye is over it, `words.ts` what is

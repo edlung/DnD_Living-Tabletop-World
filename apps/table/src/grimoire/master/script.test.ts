@@ -32,6 +32,8 @@ const page = {
 const campaign = {
   id: 'book',
   people: [{ key: 'rada', name: 'Рада Лис' }],
+  heroes: [],
+  places: {},
   clues: [{ key: 'rings', name: 'Три кольца' }],
   handouts: [],
   chapters: [
@@ -72,22 +74,28 @@ describe("the story's spread", () => {
   });
 
   it('puts what they will ask in one line with one stop, statements too', () => {
-    expect(asksLine(['Кто вы?', 'Что здесь было?'])).toBe('Спросят: кто вы; что здесь было.');
-    expect(asksLine(['Вы за них расписались.', 'Отзовите подпись сейчас.'])).toBe(
+    expect(asksLine(campaign, ['Кто вы?', 'Что здесь было?'])).toBe(
+      'Спросят: кто вы; что здесь было.',
+    );
+    expect(asksLine(campaign, ['Вы за них расписались.', 'Отзовите подпись сейчас.'])).toBe(
       'Спросят: вы за них расписались; отзовите подпись сейчас.',
     );
-    expect(asksLine(['Прикажите им!', 'Мы обещаем…', 'Где он?'])).toBe(
+    expect(asksLine(campaign, ['Прикажите им!', 'Мы обещаем…', 'Где он?'])).toBe(
       'Спросят: прикажите им!; мы обещаем…; где он.',
     );
     // The line takes no stop after a mark that closes it, and leaves three dots alone.
-    expect(asksLine(['Где он?', 'Прикажите им!'])).toBe('Спросят: где он; прикажите им!');
-    expect(asksLine(['Мы обещаем…'])).toBe('Спросят: мы обещаем…');
-    expect(asksLine(['Мы обещаем...'])).toBe('Спросят: мы обещаем...');
+    expect(asksLine(campaign, ['Где он?', 'Прикажите им!'])).toBe('Спросят: где он; прикажите им!');
+    expect(asksLine(campaign, ['Мы обещаем…'])).toBe('Спросят: мы обещаем…');
+    expect(asksLine(campaign, ['Мы обещаем...'])).toBe('Спросят: мы обещаем...');
     // Only the last sentence of a question loses its mark.
-    expect(asksLine(['Вот листы. Мы видели их у столба.', 'А жители? Им есть куда идти?'])).toBe(
-      'Спросят: вот листы. мы видели их у столба; а жители? им есть куда идти.',
+    expect(
+      asksLine(campaign, ['Вот листы. Мы видели их у столба.', 'А жители? Им есть куда идти?']),
+    ).toBe('Спросят: вот листы. Мы видели их у столба; а жители? Им есть куда идти.');
+    // Names stand as the book wrote them, inside a question and at its head.
+    expect(asksLine(campaign, ['Вы подозреваете Раду?', 'Рада здесь?'])).toBe(
+      'Спросят: вы подозреваете Раду; Рада здесь.',
     );
-    expect(asksLine([])).toBe('');
+    expect(asksLine(campaign, [])).toBe('');
     const items = itemsOf(campaign, { kind: 'scene', chapter: 1, page: 0 });
     expect(items[1]?.passages.at(-1)).toEqual({ as: 'asks', text: 'Спросят: кто вы.' });
   });
