@@ -1,7 +1,7 @@
 {
  "id": "unwritten-god",
  "title": "Бог с чистой страницы",
- "genre": "Мифическое фэнтези: причинность чудес и полёт каменного кита",
+ "genre": "Мифическое фэнтези: откуда берутся чудеса и как летает каменный кит",
  "audience": "14+",
  "pitch": "При обвале в Белокамье кто-то крикнул незнакомцу из белой глины, чтобы тот оживил высеченного в скале кита и вынес людей. Кит поднялся в воздух. Спасённые машут с его спины, а по площади уже ползёт вмятина в форме огромного плавника. Предстоит понять, куда уходит тяжесть чуда, забраться на летающего великана и решить, о чём можно просить того, кто никому не отказывает.",
  "tone": "Большое чудо на расстоянии вытянутой руки, риск без жестокости, деятельное сочувствие, юмор камнерезов и серьёзные материальные последствия.",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "72afa3e0b1d4248aceb40fc7a4a43b67d1e8bdabdd05a8bd888800042304ba8b"
+   "digest": "f1bf81d1435d6719598c7a80311cdc8559034a2637812ffdd7c2bd8440d88a5d"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3b6e14d78becceb565c4aedbe99d8d21d3afec28255868d63ef3a845193fcc7f"
+   "digest": "3c9299cf44d258cb88002169129ebbe0509b3707ca64217a3222dbc1adc6856a"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "5b1385f9337d8b939d5be3544020b304b013fd661dfb9a363b82d39a7876a9dd"
+   "digest": "1c24ebfca63677390a840ce30886b8f4d89d5f36d9207e9097c4b93ea29b2a8d"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "74e203cc350d1a7e9fe19323b8cee118b3fbfdbe93f2c15031fb12844dbe55dc"
+   "digest": "482fa33e18e7447858e50560aff4138746b7ea8a2cfc63d02596e334bf06c2e7"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "49e85b54cfb99a5b67a6fee48c19f1ab2e1e2bf88d6f794382b9ecdc753bd6ef"
+   "digest": "2a9cd21d0027a1606841940ce6aecdb27d8f51f42c7bdce1b4b169ea9903c10d"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "85b600861cdcb963d601048f652469c6934e033e8570c1efd57d390dce7b2185"
+   "digest": "c978ce85d667c420ab2df20378817b3e9fef97fea52d81925d879711d223a1da"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "68ba06adc4617b48668d5f4415772c8b560e3b2716ddf0128a59611e95e7a91a"
+  "sha256": "d67490684b4f4e42ecc7e153f68f05bc6c744aaf2f271e7c79ee7dc0a5a80408"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
