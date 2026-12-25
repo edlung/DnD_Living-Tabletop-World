@@ -28,9 +28,9 @@ a point; nobody has played these books at a table.
 | 17  | noir-2026/last-round                | 5/4/8/7/6/4 | 8/8/8/9/7/7  | 6      |
 | 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 | 7/8/8/9/7/7  | 6      |
 | 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 | 8/8/8/8/7/7  | 6      |
-| 20  | mixed-ages-2026/museum-midnight     | 5/5/7/7/6/4 |              | 7      |
-| 21  | fantasy-2026/familiar-school        | 5/6/7/8/5/4 |              | 7      |
-| 22  | mixed-ages-2026/paper-sea           | 5/6/8/8/5/4 |              | 7      |
+| 20  | mixed-ages-2026/museum-midnight     | 5/5/7/7/6/4 | 8/9/8/8/7/7  | 7      |
+| 21  | fantasy-2026/familiar-school        | 5/6/7/8/5/4 | 8/8/8/9/7/7  | 7      |
+| 22  | mixed-ages-2026/paper-sea           | 5/6/8/8/5/4 | 8/8/9/9/7/7  | 7      |
 | 23  | fantasy-2026/dragon-retirement      | 5/4/8/8/6/5 |              | 8      |
 | 24  | acorn-express                       | 5/4/8/8/5/6 |              | 8      |
 | 25  | moon-pearl                          | 5/5/8/8/4/6 |              | 8      |
@@ -219,26 +219,53 @@ walks had the same number of such lines and their summary cut them off.
 What stays partly closed is bound to the painted maps (the grid, the foes and their numbers) or to the six places for handouts.
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (361, 386 and 382) without an error.
 
+## Series 7 (2026-12-25)
+
+| Book                            | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ------------------------------- | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
+| «Музей ненаступившего завтра»   | 5/5/7/7/6/4 | 7/8/8/8/7/7  | 8/9/8/8/7/7   | 58: 56 closed, 2 partly; the proof 28        | 24 → 0                                   |
+| «Школа перепутанных фамильяров» | 5/6/7/8/5/4 | 8/8/8/9/6/7  | 8/8/8/9/7/7   | 54: 52 closed, 2 partly; the proof 46        | 24 → 1                                   |
+| «Море бумажных островов»        | 5/6/8/8/5/4 | 7/7/8/9/6/7  | 8/8/9/9/7/7   | 54: 53 closed, 1 partly; the proof 28        | 22 → 0                                   |
+
+- **«Музей ненаступившего завтра»** — a window shows tomorrow without the one who looked into it: the eye does not see itself. The table
+  finds the law on evening 4 and looks for the town at midnight. The director carries out a happy morning in which she is not there.
+- **«Школа перепутанных фамильяров»** — the frame does not cut the bond, it unties it, and whoever is untied runs to the one who is worst
+  off nearby. The mentor who is always first to help has been untied for three years.
+- **«Море бумажных островов»** — whoever the editor gives a full stop is content and asks nothing any more. The heroes hand in their own
+  ends on evening 1; the last thing to do is to make the editor ask «А дальше?».
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (403, 404 and 394) without an error. From this
+series on `same-place.py` compares the book the table opens with its source key by key before a merge: `spread.py` can put a text
+twice when it moves from one field to another. All 53 books were clean.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
 variant is taken without a card and written here with the one not taken.
 
-| Book             | Question                                                      | Taken                                                                                                         | Not taken                                                               |
-| ---------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| black-sun-forge  | What do the three cities hide?                                | That the refugees knocked: elders remember that Даль burnt                                                    | That a fourth city ever stood there                                     |
-| seventh-negative | What is the finale for, when the guilt is plain by evening 6? | The studio itself says the name before Saturday 18:00; the bureau would open a case on Monday behind a door   | Weaker evidence, so that the take proves the guilt                      |
-| dream-orchestra  | Whose dream is it?                                            | Мира holds it: she has kept the door for fourteen years; relieved, she may wake at home                       | Nobody's: she only blames herself for the twenty who vanished           |
-| dream-orchestra  | Can an empty hall be the premiere's full success?             | Two equal successes: an open ring, applause forgotten by morning; a closed one, all wake at once and remember | Success is a full hall                                                  |
-| unwritten-god    | Who pays for the miracle that raised the whale?               | Нев himself: he gave his own days because he thought them empty                                               | Орсат, who cried the wish; nobody, as before                            |
-| unwritten-god    | What are the four endings about?                              | Who will stand for the whale: the town; the town and Нев; Нев alone; nobody                                   | The same, but Нев never disappears; the old endings by the whale's body |
-| room-608         | Was the writer alive when the murderer left him?              | Alive, and rang for seven minutes: the shift heard and by the manageress's word did not go                    | Dead at once, as before: then only «who» is left                        |
-| room-608         | What does the murderer do at the very end?                    | She rings from 608; if somebody comes, she may sign the shift's words, and is tried all the same              | Silent to the end                                                       |
-| last-round       | What does Матвей's leaving hide?                              | The fifth round: he did not stop the boy's fight, and the hall wrote the injury off                           | Weariness, as before; Ирина asked him to vanish for a week              |
-| last-round       | What buys Friday?                                             | Somebody must stand in the corner on Saturday                                                                 | The papers alone                                                        |
-| last-round       | Who decides whether his name stays in the case?               | He is asked                                                                                                   | The heroes decide for him                                               |
-| moth-court       | Who is the lady of the house?                                 | The laundress in another's face: twelve years ago the real lady left hers in a frame for one night            | The real lady without a face; a collector, as before                    |
-| moth-court       | Is Эда guilty of anything?                                    | She carried all twenty-four contracts, for two crowns a signature                                             | Only a victim, as before                                                |
-| moth-court       | Who gets the house when the truth is out?                     | The real lady, a hard mistress as she was                                                                     | The city; the impostor may stay if the two are reconciled               |
-| strike-fund      | Whose money was stolen?                                       | The wages of the strikers' own night shift                                                                    | The whole town's honest money, as before; the factory's own             |
-| strike-fund      | What is decided on the last evening?                          | Whether the strike stands                                                                                     | Only whose the money is, as before                                      |
+| Book             | Question                                                      | Taken                                                                                                                              | Not taken                                                               |
+| ---------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| black-sun-forge  | What do the three cities hide?                                | That the refugees knocked: elders remember that Даль burnt                                                                         | That a fourth city ever stood there                                     |
+| seventh-negative | What is the finale for, when the guilt is plain by evening 6? | The studio itself says the name before Saturday 18:00; the bureau would open a case on Monday behind a door                        | Weaker evidence, so that the take proves the guilt                      |
+| dream-orchestra  | Whose dream is it?                                            | Мира holds it: she has kept the door for fourteen years; relieved, she may wake at home                                            | Nobody's: she only blames herself for the twenty who vanished           |
+| dream-orchestra  | Can an empty hall be the premiere's full success?             | Two equal successes: an open ring, applause forgotten by morning; a closed one, all wake at once and remember                      | Success is a full hall                                                  |
+| unwritten-god    | Who pays for the miracle that raised the whale?               | Нев himself: he gave his own days because he thought them empty                                                                    | Орсат, who cried the wish; nobody, as before                            |
+| unwritten-god    | What are the four endings about?                              | Who will stand for the whale: the town; the town and Нев; Нев alone; nobody                                                        | The same, but Нев never disappears; the old endings by the whale's body |
+| room-608         | Was the writer alive when the murderer left him?              | Alive, and rang for seven minutes: the shift heard and by the manageress's word did not go                                         | Dead at once, as before: then only «who» is left                        |
+| room-608         | What does the murderer do at the very end?                    | She rings from 608; if somebody comes, she may sign the shift's words, and is tried all the same                                   | Silent to the end                                                       |
+| last-round       | What does Матвей's leaving hide?                              | The fifth round: he did not stop the boy's fight, and the hall wrote the injury off                                                | Weariness, as before; Ирина asked him to vanish for a week              |
+| last-round       | What buys Friday?                                             | Somebody must stand in the corner on Saturday                                                                                      | The papers alone                                                        |
+| last-round       | Who decides whether his name stays in the case?               | He is asked                                                                                                                        | The heroes decide for him                                               |
+| moth-court       | Who is the lady of the house?                                 | The laundress in another's face: twelve years ago the real lady left hers in a frame for one night                                 | The real lady without a face; a collector, as before                    |
+| moth-court       | Is Эда guilty of anything?                                    | She carried all twenty-four contracts, for two crowns a signature                                                                  | Only a victim, as before                                                |
+| moth-court       | Who gets the house when the truth is out?                     | The real lady, a hard mistress as she was                                                                                          | The city; the impostor may stay if the two are reconciled               |
+| strike-fund      | Whose money was stolen?                                       | The wages of the strikers' own night shift                                                                                         | The whole town's honest money, as before; the factory's own             |
+| strike-fund      | What is decided on the last evening?                          | Whether the strike stands                                                                                                          | Only whose the money is, as before                                      |
+| museum-midnight  | What do the windows of the museum show?                       | Tomorrow without the one who looks                                                                                                 | Tomorrow by the conditions written in, as before                        |
+| museum-midnight  | What does Вера hide?                                          | She saw the best morning without herself and carries it out by a list; for 12+ she leaves out of pride, for a post with an address | Only an early letter to the council, as before; she has been dismissed  |
+| museum-midnight  | What are the four endings about?                              | Whether the town and Вера stay                                                                                                     | Which lantern was chosen, as before                                     |
+| familiar-school  | Who is Крен?                                                  | The first of the mixed-up, and he does not know it                                                                                 | He fears for others, as before; he knows and hides it                   |
+| familiar-school  | Did the school know that partings fail?                       | Мара knew and was silent, afraid that her own pair is an accident                                                                  | Nobody put the complaints together                                      |
+| paper-sea        | Who stopped writing the book, and why?                        | A girl of thirteen who believed the strict editor she had invented                                                                 | A grown author who was refused, as before; Рута herself                 |
+| paper-sea        | What does a full stop do?                                     | One asks nothing any more                                                                                                          | Nothing, it is a refusal, as before                                     |
+| paper-sea        | Who is the editor Касс?                                       | The first to get a full stop                                                                                                       | A living editor who is right in his way, as before                      |
