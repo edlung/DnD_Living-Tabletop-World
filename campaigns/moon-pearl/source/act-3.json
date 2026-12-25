@@ -415,7 +415,8 @@
           {
             "kind": "clue",
             "when": "Теперь можно показать.",
-            "handout": "handout-voices"
+            "handout": "handout-voices",
+            "text": "Прочтите ещё раз на два голоса. Старшие пусть прочтут и тишину."
           },
           {
             "kind": "talk",
