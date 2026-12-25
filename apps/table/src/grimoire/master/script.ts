@@ -1,5 +1,6 @@
 import type { Campaign, Chapter, Page, Step } from '../../data.ts';
 import type { Leaf } from '../../dm/leaves.ts';
+import { goingOn } from './names.ts';
 
 /**
  * A spread of the story as the grimoire lays it out: every step of the book's own script in its
@@ -45,12 +46,14 @@ const passage = (as: Passage, text: string | undefined) => (text ? [{ as, text }
  * What the players will ask, in one line. Some of it is a statement («Нас прислала Нора.»): its full
  * stop goes as a question's mark does, since the line has a stop of its own; «!» and «…» stay.
  */
-export function asksLine(asks: readonly string[]): string {
-  const line = asks.map((ask) => ask.replace(/\?$|(^|[^.])\.$/, '$1').toLowerCase()).join('; ');
+export function asksLine(campaign: Campaign, asks: readonly string[]): string {
+  const line = asks
+    .map((ask) => goingOn(campaign, ask.replace(/\?$|(^|[^.])\.$/, '$1')))
+    .join('; ');
   return line && `Спросят: ${line}${/[.!…]$/.test(line) ? '' : '.'}`;
 }
 
-function passagesOf(step: Step): Item['passages'] {
+function passagesOf(campaign: Campaign, step: Step): Item['passages'] {
   const when = passage('when', step.when);
   switch (step.kind) {
     case 'enter':
@@ -65,7 +68,13 @@ function passagesOf(step: Step): Item['passages'] {
         ...when,
         ...passage('say', step.line),
         ...passage('text', step.text),
-        ...passage('asks', asksLine((step.topics ?? []).map((t) => t.ask))),
+        ...passage(
+          'asks',
+          asksLine(
+            campaign,
+            (step.topics ?? []).map((t) => t.ask),
+          ),
+        ),
       ];
     case 'end':
       return [...when, ...passage('say', step.bridge), ...passage('text', step.text)];
@@ -93,7 +102,7 @@ function stepItem(campaign: Campaign, page: string, step: Step, n: number): Item
     label,
     person: person?.key ?? null,
     optional: step.optional === true,
-    passages: passagesOf(step),
+    passages: passagesOf(campaign, step),
   };
 }
 const words = (kind: Item['kind'], page: string, n: number | null, text: string): Item => ({
