@@ -167,7 +167,7 @@ Found on the way:
 
 | Book                    | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
 | ----------------------- | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
-| «Стеклянная Республика» | 5/4/8/6/5/4 | 7/7/8/8/6/6  | 7/7/8/8/7/7   | 68: 66 closed, 2 partly; the proof PROOF_G   | 31 → 0                                   |
+| «Стеклянная Республика» | 5/4/8/6/5/4 | 7/7/8/8/6/6  | 7/7/8/8/7/7   | 68: 66 closed, 2 partly; the proof 36        | 31 → 0                                   |
 | «Суд Фонарей»           | 5/4/7/7/5/4 | 7/7/8/9/7/7  | 8/8/8/8/6/7   | 56: 55 closed, 1 partly; the proof 24        | 24 → 0                                   |
 | «Седьмой негатив»       | 5/4/8/7/5/4 | 7/8/8/8/5/6  | 8/8/8/9/7/7   | 52: 51 closed, 1 partly; the proof 19        | 24 → 2                                   |
 
@@ -179,7 +179,7 @@ Found on the way:
 - **«Седьмой негатив»** — the film shows the killer's back only, and the table itself has given her an alibi. The day is shot again
   minute for minute with a hero in the dead man's jacket, or the whole group asks her; the studio must say the name.
 
-Checked as before; every step opened in the client on a laptop, a tablet and a phone (STEPS_G, 436 and 355) without a page error.
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (437, 436 and 355) without a page error.
 
 ## Forks of meaning
 
