@@ -25,12 +25,12 @@ a point; nobody has played these books at a table.
 | 14  | noir-2026/room-608                  | 5/4/7/7/6/4 | 8/7/9/9/7/7  | 5      |
 | 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 | 8/9/9/9/7/7  | 5      |
 | 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 | 8/9/9/9/7/8  | 5      |
-| 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              | 6      |
-| 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              | 6      |
-| 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              | 6      |
-| 20  | mixed-ages-2026/museum-midnight     | 5/5/7/7/6/4 |              |        |
-| 21  | fantasy-2026/familiar-school        | 5/6/7/8/5/4 |              |        |
-| 22  | mixed-ages-2026/paper-sea           | 5/6/8/8/5/4 |              |        |
+| 17  | noir-2026/last-round                | 5/4/8/7/6/4 | 8/8/8/9/7/7  | 6      |
+| 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 | 7/8/8/9/7/7  | 6      |
+| 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 | 8/8/8/8/7/7  | 6      |
+| 20  | mixed-ages-2026/museum-midnight     | 5/5/7/7/6/4 |              | 7      |
+| 21  | fantasy-2026/familiar-school        | 5/6/7/8/5/4 |              | 7      |
+| 22  | mixed-ages-2026/paper-sea           | 5/6/8/8/5/4 |              | 7      |
 | 23  | fantasy-2026/dragon-retirement      | 5/4/8/8/6/5 |              |        |
 | 24  | acorn-express                       | 5/4/8/8/5/6 |              |        |
 | 25  | moon-pearl                          | 5/5/8/8/4/6 |              |        |
@@ -201,6 +201,24 @@ Checked as before; every step opened in the client on a laptop, a tablet and a p
 address of every failed answer: on the local stand only `/relay/…` answers 502, because no relay runs beside the preview; earlier
 walks had the same number of such lines and their summary cut them off.
 
+## Series 6 (2026-12-25)
+
+| Book                      | Review      | First critic | Second critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ------------------------- | ----------- | ------------ | ------------- | -------------------------------------------- | ---------------------------------------- |
+| «После последнего раунда» | 5/4/8/7/6/4 | 7/7/8/8/6/7  | 8/8/8/9/7/7   | 60: 58 closed, 2 partly; the proof 39        | 23 → 0                                   |
+| «Двор мотыльковых масок»  | 5/4/8/8/6/4 | 8/8/8/9/6/7  | 7/8/8/9/7/7   | 54: 52 closed, 2 partly; the proof 24        | 23 → 0                                   |
+| «Касса забастовки»        | 5/5/7/7/5/4 | 7/8/9/8/6/7  | 8/8/8/8/7/7   | 51: 47 closed, 4 partly; the proof 31        | 24 → 0                                   |
+
+- **«После последнего раунда»** — the missing man is alive and comes himself on evening 4; the secret is why he left that very morning.
+  The last bout is fought with sentences, each of them true, and a towel can be thrown: the man goes home whole and proves nothing.
+- **«Двор мотыльковых масок»** — a contract holds while the parties can be told by their faces: the law that robs the poor strikes the
+  false lady at noon. Every face brought back at night makes hers flicker sooner.
+- **«Касса забастовки»** — the thief took the half nobody can claim aloud, the wages of the strikers' own night shift. A fund that
+  counts at an open door may not be dispersed, so the table is carried into the factory gate and a bundle is five minutes.
+
+What stays partly closed is bound to the painted maps (the grid, the foes and their numbers) or to the six places for handouts.
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (361, 386 and 382) without an error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -216,3 +234,11 @@ variant is taken without a card and written here with the one not taken.
 | unwritten-god    | What are the four endings about?                              | Who will stand for the whale: the town; the town and Нев; Нев alone; nobody                                   | The same, but Нев never disappears; the old endings by the whale's body |
 | room-608         | Was the writer alive when the murderer left him?              | Alive, and rang for seven minutes: the shift heard and by the manageress's word did not go                    | Dead at once, as before: then only «who» is left                        |
 | room-608         | What does the murderer do at the very end?                    | She rings from 608; if somebody comes, she may sign the shift's words, and is tried all the same              | Silent to the end                                                       |
+| last-round       | What does Матвей's leaving hide?                              | The fifth round: he did not stop the boy's fight, and the hall wrote the injury off                           | Weariness, as before; Ирина asked him to vanish for a week              |
+| last-round       | What buys Friday?                                             | Somebody must stand in the corner on Saturday                                                                 | The papers alone                                                        |
+| last-round       | Who decides whether his name stays in the case?               | He is asked                                                                                                   | The heroes decide for him                                               |
+| moth-court       | Who is the lady of the house?                                 | The laundress in another's face: twelve years ago the real lady left hers in a frame for one night            | The real lady without a face; a collector, as before                    |
+| moth-court       | Is Эда guilty of anything?                                    | She carried all twenty-four contracts, for two crowns a signature                                             | Only a victim, as before                                                |
+| moth-court       | Who gets the house when the truth is out?                     | The real lady, a hard mistress as she was                                                                     | The city; the impostor may stay if the two are reconciled               |
+| strike-fund      | Whose money was stolen?                                       | The wages of the strikers' own night shift                                                                    | The whole town's honest money, as before; the factory's own             |
+| strike-fund      | What is decided on the last evening?                          | Whether the strike stands                                                                                     | Only whose the money is, as before                                      |
