@@ -21,21 +21,21 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "0ad2534d06718cfa56e2ca5594ba79bbba2f5735f2ac0c92bbc414106bc2e3d0"
+   "digest": "dd569191cfc9494f911e632bbee2428ce908c898f67968f8c1d34440ec5c5533"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "f53112edb537de93b19afdfd9d506af3ec7cc8cfe254785e3a2ea530da188c21"
+   "digest": "d4144ccb70bfbc78dddf59918040ae6199bd0ed2d0456d5b8b76120288751d1d"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a5c17cc8a41c38b0f309de4b12e165ab0a1f6a8a68d54e86693c8f6e10d3470f"
+   "digest": "dfbf6fb4ac81ea00e18a49c077e548003951583d4e343779e4d44a63788ae668"
   }
  ],
  "book": {
@@ -1214,15 +1214,15 @@
      "reef-lanterns-foe-2",
      "reef-lanterns-foe-3",
      "reef-lanterns-foe-4",
-     "chain-rock-battle-foe-5"
+     "chain-rock-battle-foe-4"
     ],
     "8-players": [
      "reef-lanterns-foe-1",
      "reef-lanterns-foe-2",
      "reef-lanterns-foe-3",
      "reef-lanterns-foe-4",
-     "chain-rock-battle-foe-5",
-     "chain-rock-battle-foe-6"
+     "chain-rock-battle-foe-4",
+     "chain-rock-battle-foe-5"
     ]
    },
    "file": "token-sahuagin-warrior.webp",
@@ -1256,15 +1256,15 @@
      "reef-lanterns-foe-2",
      "reef-lanterns-foe-3",
      "reef-lanterns-foe-4",
-     "chain-rock-battle-foe-5"
+     "chain-rock-battle-foe-4"
     ],
     "8-players": [
      "reef-lanterns-foe-1",
      "reef-lanterns-foe-2",
      "reef-lanterns-foe-3",
      "reef-lanterns-foe-4",
-     "chain-rock-battle-foe-5",
-     "chain-rock-battle-foe-6"
+     "chain-rock-battle-foe-4",
+     "chain-rock-battle-foe-5"
     ]
    },
    "file": "token-sahuagin-warrior--figure.webp",
@@ -1297,7 +1297,7 @@
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
+     "laska-boarding-foe-8",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "chain-rock-battle-foe-1",
@@ -1309,29 +1309,29 @@
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
+     "laska-boarding-foe-8",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "pennants-alongside-foe-3",
      "chain-rock-battle-foe-1",
      "chain-rock-battle-foe-2",
-     "chain-rock-battle-foe-3",
-     "chain-rock-battle-foe-4"
+     "chain-rock-battle-foe-7",
+     "chain-rock-battle-foe-3"
     ],
     "8-players": [
      "laska-boarding-foe-1",
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
-     "laska-boarding-foe-6",
+     "laska-boarding-foe-8",
+     "laska-boarding-foe-9",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "pennants-alongside-foe-3",
      "chain-rock-battle-foe-1",
      "chain-rock-battle-foe-2",
-     "chain-rock-battle-foe-3",
-     "chain-rock-battle-foe-4"
+     "chain-rock-battle-foe-7",
+     "chain-rock-battle-foe-3"
     ]
    },
    "file": "token-bandit.webp",
@@ -1364,7 +1364,7 @@
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
+     "laska-boarding-foe-8",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "chain-rock-battle-foe-1",
@@ -1376,29 +1376,29 @@
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
+     "laska-boarding-foe-8",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "pennants-alongside-foe-3",
      "chain-rock-battle-foe-1",
      "chain-rock-battle-foe-2",
-     "chain-rock-battle-foe-3",
-     "chain-rock-battle-foe-4"
+     "chain-rock-battle-foe-7",
+     "chain-rock-battle-foe-3"
     ],
     "8-players": [
      "laska-boarding-foe-1",
      "laska-boarding-foe-2",
      "laska-boarding-foe-3",
      "laska-boarding-foe-4",
-     "laska-boarding-foe-5",
-     "laska-boarding-foe-6",
+     "laska-boarding-foe-8",
+     "laska-boarding-foe-9",
      "pennants-alongside-foe-1",
      "pennants-alongside-foe-2",
      "pennants-alongside-foe-3",
      "chain-rock-battle-foe-1",
      "chain-rock-battle-foe-2",
-     "chain-rock-battle-foe-3",
-     "chain-rock-battle-foe-4"
+     "chain-rock-battle-foe-7",
+     "chain-rock-battle-foe-3"
     ]
    },
    "file": "token-bandit--figure.webp",
@@ -1419,13 +1419,13 @@
      "laska-boarding-foe-5"
     ],
     "6-players": [
-     "laska-boarding-foe-6"
+     "laska-boarding-foe-5"
     ],
     "7-players": [
-     "laska-boarding-foe-6"
+     "laska-boarding-foe-5"
     ],
     "8-players": [
-     "laska-boarding-foe-7"
+     "laska-boarding-foe-5"
     ]
    },
    "file": "token-pirate.webp",
@@ -1446,13 +1446,13 @@
      "laska-boarding-foe-5"
     ],
     "6-players": [
-     "laska-boarding-foe-6"
+     "laska-boarding-foe-5"
     ],
     "7-players": [
-     "laska-boarding-foe-6"
+     "laska-boarding-foe-5"
     ],
     "8-players": [
-     "laska-boarding-foe-7"
+     "laska-boarding-foe-5"
     ]
    },
    "file": "token-pirate--figure.webp",

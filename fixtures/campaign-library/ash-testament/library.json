@@ -14,33 +14,33 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "b183606261f3c7b11b1dac26ff944420d677dfa0ea8446702d32f2a74c36cb5c"
+   "digest": "40030ee74573ebf1ae74c4ad933b24b0f00693b89e14259fd8026e1a22d00ecb"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "80b7b81125b1e3ce34d00e61d3163eb3d5997bf6d941c03dd6c430cf1e716787"
+   "digest": "62d1dafa0cf57876fc67f7bbaadac184c6bdcb9667d157a8e8cea935e48a85b8"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "162f910c88b354db05ad4ce164a2779fa1906cf62d10ba23d7ea7e212a2e4f7c"
+   "digest": "e817c40856dc2af9c7f2fa35dc2cb35271002fa41ecb3a7689eab4ce3a4e7cd1"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "7507c1905a6c0ea2342b1df25dc47f167bf4a174ba8e2d518718dd18c39c0624"
+   "digest": "a9bf28457c63604bd9be7de7255579cb95cfc5137ec132819053c3f0dddb0413"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "b06546348f4269a155abeb63c5523dd52870e8fb1ee6f7063f748a3955654c1e"
+  "sha256": "c49b03a89b2a9eb7185e2108eb71a50bc2f911cc7e686ee8514ec9aba885a92a"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1197,10 +1197,10 @@
      "ferry-cable-foe-1",
      "ferry-cable-foe-2",
      "ferry-cable-foe-3",
-     "ferry-cable-foe-4",
+     "ferry-cable-foe-9",
      "long-planks-ambush-foe-1",
      "long-planks-ambush-foe-2",
-     "long-planks-ambush-foe-3"
+     "long-planks-ambush-foe-8"
     ],
     "8-players": [
      "ash-patrol-foe-1",
@@ -1212,10 +1212,10 @@
      "ferry-cable-foe-1",
      "ferry-cable-foe-2",
      "ferry-cable-foe-3",
-     "ferry-cable-foe-4",
+     "ferry-cable-foe-9",
      "long-planks-ambush-foe-1",
      "long-planks-ambush-foe-2",
-     "long-planks-ambush-foe-3"
+     "long-planks-ambush-foe-8"
     ]
    },
    "file": "token-warrior-infantry.webp",
@@ -1264,10 +1264,10 @@
      "ferry-cable-foe-1",
      "ferry-cable-foe-2",
      "ferry-cable-foe-3",
-     "ferry-cable-foe-4",
+     "ferry-cable-foe-9",
      "long-planks-ambush-foe-1",
      "long-planks-ambush-foe-2",
-     "long-planks-ambush-foe-3"
+     "long-planks-ambush-foe-8"
     ],
     "8-players": [
      "ash-patrol-foe-1",
@@ -1279,10 +1279,10 @@
      "ferry-cable-foe-1",
      "ferry-cable-foe-2",
      "ferry-cable-foe-3",
-     "ferry-cable-foe-4",
+     "ferry-cable-foe-9",
      "long-planks-ambush-foe-1",
      "long-planks-ambush-foe-2",
-     "long-planks-ambush-foe-3"
+     "long-planks-ambush-foe-8"
     ]
    },
    "file": "token-warrior-infantry--figure.webp",
@@ -1302,7 +1302,6 @@
     "5-players": [
      "ferry-cable-foe-4",
      "ferry-cable-foe-5",
-     "ferry-cable-foe-6",
      "burnt-grove-foe-1",
      "burnt-grove-foe-2",
      "burnt-grove-foe-3",
@@ -1321,31 +1320,30 @@
      "long-planks-ambush-foe-5"
     ],
     "7-players": [
+     "ferry-cable-foe-4",
      "ferry-cable-foe-5",
      "ferry-cable-foe-6",
-     "ferry-cable-foe-7",
-     "ferry-cable-foe-8",
      "burnt-grove-foe-1",
      "burnt-grove-foe-2",
      "burnt-grove-foe-3",
      "burnt-grove-foe-4",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5"
+    ],
+    "8-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-3",
      "long-planks-ambush-foe-4",
      "long-planks-ambush-foe-5",
      "long-planks-ambush-foe-6"
-    ],
-    "8-players": [
-     "ferry-cable-foe-5",
-     "ferry-cable-foe-6",
-     "ferry-cable-foe-7",
-     "ferry-cable-foe-8",
-     "burnt-grove-foe-1",
-     "burnt-grove-foe-2",
-     "burnt-grove-foe-3",
-     "burnt-grove-foe-4",
-     "long-planks-ambush-foe-4",
-     "long-planks-ambush-foe-5",
-     "long-planks-ambush-foe-6",
-     "long-planks-ambush-foe-7"
     ]
    },
    "file": "token-bandit.webp",
@@ -1365,7 +1363,6 @@
     "5-players": [
      "ferry-cable-foe-4",
      "ferry-cable-foe-5",
-     "ferry-cable-foe-6",
      "burnt-grove-foe-1",
      "burnt-grove-foe-2",
      "burnt-grove-foe-3",
@@ -1384,31 +1381,30 @@
      "long-planks-ambush-foe-5"
     ],
     "7-players": [
+     "ferry-cable-foe-4",
      "ferry-cable-foe-5",
      "ferry-cable-foe-6",
-     "ferry-cable-foe-7",
-     "ferry-cable-foe-8",
      "burnt-grove-foe-1",
      "burnt-grove-foe-2",
      "burnt-grove-foe-3",
      "burnt-grove-foe-4",
+     "long-planks-ambush-foe-3",
+     "long-planks-ambush-foe-4",
+     "long-planks-ambush-foe-5"
+    ],
+    "8-players": [
+     "ferry-cable-foe-4",
+     "ferry-cable-foe-5",
+     "ferry-cable-foe-6",
+     "ferry-cable-foe-7",
+     "burnt-grove-foe-1",
+     "burnt-grove-foe-2",
+     "burnt-grove-foe-3",
+     "burnt-grove-foe-4",
+     "long-planks-ambush-foe-3",
      "long-planks-ambush-foe-4",
      "long-planks-ambush-foe-5",
      "long-planks-ambush-foe-6"
-    ],
-    "8-players": [
-     "ferry-cable-foe-5",
-     "ferry-cable-foe-6",
-     "ferry-cable-foe-7",
-     "ferry-cable-foe-8",
-     "burnt-grove-foe-1",
-     "burnt-grove-foe-2",
-     "burnt-grove-foe-3",
-     "burnt-grove-foe-4",
-     "long-planks-ambush-foe-4",
-     "long-planks-ambush-foe-5",
-     "long-planks-ambush-foe-6",
-     "long-planks-ambush-foe-7"
     ]
    },
    "file": "token-bandit--figure.webp",

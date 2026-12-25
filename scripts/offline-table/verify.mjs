@@ -55,6 +55,7 @@ import { checkLan } from './verify-lan.mjs';
 import { checkStart } from './verify-start.mjs';
 import { checkResume } from './verify-resume.mjs';
 import { checkBackup } from './verify-backup.mjs';
+import { silent } from './silence.mjs';
 
 // Observe the default short-lived public receipt concurrently with the roll.
 // The sheet can render after the TV has already returned to its previous frame.
@@ -73,7 +74,7 @@ const separate = process.argv.indexOf('--player-file');
 const playerEntry =
   separate < 0 ? new URL('player.html', entry) : pathToFileURL(process.argv[separate + 1]);
 await access(fileURLToPath(playerEntry));
-const browser = await (process.argv.includes('--webkit') ? webkit : chromium).launch();
+const browser = silent(await (process.argv.includes('--webkit') ? webkit : chromium).launch());
 try {
   const context = await browser.newContext({
     offline: true,
