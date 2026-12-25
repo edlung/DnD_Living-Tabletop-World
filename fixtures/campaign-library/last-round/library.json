@@ -3,7 +3,7 @@
  "title": "После последнего раунда",
  "genre": "Детективный нуар о пропавшем человеке и о том, чего стоит сказать «хватит»",
  "audience": "18+",
- "pitch": "В промокшем спортивном квартале Мержи исчез катмен Матвей Клин. Его сестра просит найти живого человека, а владельцы залов уже ищут виновного в чужой смерти. След ведёт через столовые, ремонтные мастерские и комнаты, где взрослые люди пытаются придумать жизнь после ринга.",
+ "pitch": "В промокшем спортивном квартале Мержи исчез катмен Матвей Клин. Сестра просит найти его живым, распорядительница залов ищет его по своей причине, а двор уже назвал его виновным в чужой смерти. След ведёт через столовые, ремонтные мастерские и комнаты, где взрослые люди пытаются придумать жизнь после ринга.",
  "tone": "Тихая настойчивость, неловкая забота, мокрые пальто. Здесь чаще говорят «могу», чем «не могу».",
  "duration": "8 сессий; Около трёх часов: вступление и повтор 15 минут, три сцены по 30–70 минут, перерыв 10, завершение 10. Время каждой сцены стоит под её названием.",
  "cover": "campaigns/noir-2026/last-round/illustrations/opening.webp",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ade5ffdb42807b61b4f4f1e27567f5b0850ec93e999812499546f574077ef78a"
+   "digest": "b023dd2f328dc88897916dc8a4ab659ee6dcc4d1443ace97f5c5534859999b03"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "4c6b397f532dc1dd86206fab1dc2018fb685c05e62e1a052bd1b74cb2e5bf467"
+   "digest": "7a3e28c85560ce04813243f2c8c390e5c17cf1cbd5c20c1f43ead6fb3626585d"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "27a7bee7684bec63883ea0d88901388bc9972db8a0ae899b38f40a722352f18d"
+   "digest": "254025c6c2279b809da089137d3c6cca1b4b5565d649aeafb2651a4c0bf7c660"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "6301594652eee5d2a7af0482a6ce8c89e6ccc2102885fbc18dc9d5b00703a31f"
+   "digest": "e505879ca5d073cd1845fcbcee756c1bea60ecbc8120280e886f48c8b55350b0"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "a7236ac1d15b0bba62d1ffd4c7a3e4e159a6f99eaa3f88f86b98f78b463ad1ed"
+   "digest": "05822d13974bf7f722fce2cf8d97d38c02067325fefe7ebea8c59809e1c2f078"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "2df22c724e6661731b59e0ce11caa3ffc5c377fd761bf3c31ec43f71dec8e2a6"
+   "digest": "4a195af1586f42ab7d47a06a4c11582bcb5ea6049c34d397977894f8968fcd20"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "4c6c90dacd430ea5cf1e07aa1a65f0d43a73d2b71c8a1175b631b90f681aa250"
+  "sha256": "7432b031d324b205614c5ae1d75c7acd309e460017407ce848354c0eb5463a93"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
