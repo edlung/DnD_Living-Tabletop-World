@@ -5,7 +5,7 @@
  "audience": "21+",
  "pitch": "Седьмая неделя забастовки. Из кассы канатчиков исчезли две трети денег, а в пятницу утром ста восьмидесяти людям платить за угол. Пока ещё считают, на столе находят письмо: незнакомые люди готовы дать кассе взаймы. Условие одно — чужой человек получит право сказать «нет». Вас просят найти деньги. О том, чьи они, просят не спрашивать.",
  "tone": "Мокрый картон, хлеб в долг и усталое достоинство. Помощь, о которой неловко спросить, откуда она. Ни святых, ни мерзавцев; драться можно, но выигрывают здесь не этим.",
- "duration": "8 сессий; 180 минут: 10 минут вступления и пересказа, три сцены по 45 минут, перерыв 15 минут и завершение 20 минут. Необязательная стычка занимает часть своей сцены.",
+ "duration": "8 сессий; Около трёх часов: десять минут на вступление, три сцены (время стоит под названием каждой), перерыв пятнадцать минут и завершение. Необязательная стычка занимает часть своей сцены.",
  "cover": "campaigns/noir-2026/strike-fund/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "4b79255a295d4d7a7fc3abf04d58bc7ab392a32eb8380eb1e401f991b2a3ac25"
+   "digest": "5817640c7145d8ffbf9d859cd16c0661138d3064852a5c18b6d3b665638403a1"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "cd63a4b02539016be2aa850ce090880df0cdcfa4c768708bfc6af52eecf4e30d"
+   "digest": "9b38e3676ecb0319fc5ee45065a25a2fdc71848c27042bde291be39680de99e2"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "5da4a8450a6173568f093e5c28ce063ec6db36e5c859760ea94efb073392ac16"
+   "digest": "0d1fb5da8cdb9dc984d7c019c4d68118d7e95b65ec393133bd6b71fcb9a20280"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "96cb07e1563cd7aefb58767deec97812835972bf2be9430bf116d45142baabe7"
+   "digest": "91f564ffd16883e0e4c68f881f1ef81f01bf39931998a019177ce04d6a674cc1"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "e9fb7500c9d1f7ae05e62eed54867c139685f25b256a0b52ca423f5a8d462f60"
+   "digest": "f02e5b0bffac681ba37e839c4588850aa839251a929275431270bb43b3aa77a9"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "7ce01a6f2cecd2ba4911ad37f0752c6c673b776d545824f24d78195cee516a74"
+   "digest": "197e7b69c4ba6e4245fb88a4ecc65c97e7d8d87e13cc27f3527a41ea4b66f0e6"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "8e4ff8a5c64b755bccbc6adc6add1ae6588358214cfbc18aeafa84f69baf4095"
+  "sha256": "a988c50e4855fa6d746b4a687c68f6a0766c8930f3cbffa32f9d906ab34b19db"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
