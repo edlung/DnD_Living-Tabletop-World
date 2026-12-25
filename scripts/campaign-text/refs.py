@@ -14,6 +14,9 @@
       Every difficulty named here must stand in the check's line, and the line's first in the list;
   "places": {"<clue key>": "<location key>"} — where a clue lies: the source's `location`, the DM
       book's `place`, the placement of the clue's thing in the packages;
+  "minutes": {"<evening key>": [40, 60, 30]} — how long each scene of the evening takes, in order,
+      which the DM reads under the scene's title and adds up for the evening; the studio's page of
+      the evening (`session-<n>.html`, «Сцена 1 · 40 минут») follows;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
@@ -35,7 +38,7 @@ SKILLS = {'acrobatics', 'animal-handling', 'arcana', 'athletics', 'deception', '
           'persuasion', 'religion', 'sleight-of-hand', 'stealth', 'survival'}
 LISTS = {'participants': 'people', 'clues': 'clues', 'handouts': 'handouts'}  # the source's name: the book's
 PACKAGE = {'participants': 'participants', 'clues': 'clueKeys'}
-KEYS = {*LISTS, 'checks', 'places', 'sheet', 'names'}
+KEYS = {*LISTS, 'checks', 'places', 'minutes', 'sheet', 'names'}
 LETTER = 'А-Яа-яЁё'
 ENDINGS = '|'.join(sorted(('а я у ю е ы и о ой ей ом ем ём ою ею ь й ью ия ию ии ием ией ого ому ым им '
                            'ую ая ий ый').split(), key=len, reverse=True))
@@ -75,6 +78,12 @@ def problems(refs: dict, book: dict, guide: list, places: set[str] = frozenset()
             out.append(f'places.{key}: no such clue')
         if place not in places:
             out.append(f'places.{key}: no place {place!r}')
+    for key, minutes in refs.get('minutes', {}).items():
+        scenes = len(evenings[key]['pages']) if key in evenings else None
+        if len(minutes) != scenes or not all(isinstance(m, int) and 5 <= m <= 120 for m in minutes):
+            out.append(f'minutes.{key}: {minutes} for {scenes} scenes (each 5 to 120)')
+        if key in evenings and evenings[key].get('duration'):
+            out.append(f'minutes.{key}: this evening tells its time in words (`duration`)')
     if 'sheet' in refs:
         at = refs['sheet']
         if not isinstance(at, int) or at >= len(guide):
@@ -97,13 +106,16 @@ def forms(of: str) -> re.Pattern:
 
 def names_in(book: dict) -> list[list[dict]]:
     """The people each scene names, by every capitalised word of a name in its case forms. A stem two
-    people share, and a word the scenes also write in lower case (a trade), names nobody."""
+    people share, and a word the scenes also write in lower case (a trade), names nobody; a word that
+    is one person's name whole is not another's in a case form («Бела», «Пика Белая Кромка»)."""
     texts = [page['text'] for chapter in book['chapters'] for page in chapter['pages']]
     corpus = '\n'.join(texts)
     owners: dict[str, list[str]] = {}
+    whole: dict[str, set[str]] = {}
     for person in book['people']:
         for word in re.split(r'[\s-]+', person['name']):
             of = stem(word)
+            whole.setdefault(word, set()).add(person['key'])
             if not re.fullmatch('[А-ЯЁ][а-яё]+', word) or len(of) < 2:
                 continue
             if not forms(of[0].lower() + of[1:]).search(corpus) and person['key'] not in owners.setdefault(of, []):
@@ -114,7 +126,8 @@ def names_in(book: dict) -> list[list[dict]]:
         found: dict[str, set] = {}
         for key, pattern in patterns:
             for match in pattern.finditer(text):
-                found.setdefault(key, set()).add(match.group())
+                if key in whole.get(match.group(), {key}):
+                    found.setdefault(key, set()).add(match.group())
         out.append([{'person': p['key'], 'words': sorted(found[p['key']])[:16]}
                     for p in book['people'] if p['key'] in found])
     return out
@@ -135,6 +148,10 @@ def in_source(refs: dict, data) -> bool:
             if names is not None and chapter.get(part) not in (None, names):
                 chapter[part] = names
                 changed = True
+        minutes = refs.get('minutes', {}).get(chapter.get('key'), []) if isinstance(chapter, dict) else []
+        for scene, wanted in zip(chapter.get('scenes', []) if minutes else [], minutes):
+            changed |= scene.get('minutes') != wanted
+            scene['minutes'] = wanted
         place = refs.get('places', {}).get(chapter.get('key')) if isinstance(chapter, dict) else None
         if place and 'discovery' in chapter and chapter.get('location') != place:
             chapter['location'] = place
@@ -148,6 +165,8 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
         for part, field in LISTS.items():
             if chapter['key'] in refs.get(part, {}):
                 chapter[field] = refs[part][chapter['key']]
+        for page, wanted in zip(chapter['pages'], refs.get('minutes', {}).get(chapter['key'], [])):
+            page['minutes'] = wanted
         for page in chapter['pages']:
             if page['key'] in refs.get('checks', {}):
                 page['check']['options'] = [{'check': {'kind': 'skill', 'skill': s}, 'dc': dc}
@@ -169,6 +188,17 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
             else:
                 chapter.pop('guide', None)
     return json.dumps(book, ensure_ascii=False) != before
+
+
+def spoken_minutes(n: int) -> str:
+    last = n % 10 if n % 100 not in range(11, 15) else 0
+    return f'{n} ' + ('минута' if last == 1 else 'минуты' if last in (2, 3, 4) else 'минут')
+
+
+def in_page(minutes: list[int], text: str) -> str:
+    """The studio's page of an evening, each scene with its new time."""
+    return re.sub(r'(Сцена (\d+) · )\d+ минут[аы]?', lambda m: m[1] + spoken_minutes(minutes[int(m[2]) - 1])
+                  if 0 < int(m[2]) <= len(minutes) else m[0], text)
 
 
 def in_package(refs: dict, old: dict[str, dict], package: dict) -> bool:
@@ -230,10 +260,17 @@ def main() -> None:
             hit = isinstance(data, dict) and in_package(refs, old, data)
         if hit:
             changed[rel] = write(data, text)
+    for chapter in book['chapters']:
+        rel = f'campaigns/{camp}/session-{chapter["number"]}.html'
+        if chapter['key'] in refs.get('minutes', {}) and rel in listed:
+            text = (ROOT / rel).read_text('utf-8')
+            page = in_page(refs['minutes'][chapter['key']], text)
+            if page != text:
+                changed[rel] = page
     if dry:
         print(f'ok  {len(changed)} files would change')
         return
-    pretty = [rel for rel, text in changed.items() if '\n' in text.strip()]
+    pretty = [rel for rel, text in changed.items() if rel.endswith('.json') and '\n' in text.strip()]
     prettier = ROOT / 'node_modules/.bin/prettier'
     if pretty and prettier.exists():
         for rel in pretty:

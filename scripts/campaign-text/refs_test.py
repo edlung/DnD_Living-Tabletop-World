@@ -80,6 +80,19 @@ class Refs(unittest.TestCase):
         self.assertTrue(refs.in_package(wanted, {}, package))
         self.assertEqual([e['placement']['location'] for e in package['entities']], ['attic', 'hall'])
 
+    def test_a_scene_takes_as_long_as_it_takes_in_the_source_and_the_book(self):
+        wanted = {'minutes': {'first': [55]}}
+        self.assertEqual(refs.problems(wanted, BOOK, GUIDE), [])
+        self.assertEqual(len(refs.problems({'minutes': {'first': [55, 20], 'second': [1], 'third': [30]}}, BOOK, GUIDE)), 3)
+        book, source = copy.deepcopy(BOOK), [{'key': 'first', 'scenes': [{'title': '…', 'minutes': 35}]}]
+        self.assertTrue(refs.in_book(wanted, book, None))
+        self.assertEqual(book['chapters'][0]['pages'][0]['minutes'], 55)
+        self.assertTrue(refs.in_source(wanted, source))
+        self.assertEqual(source[0]['scenes'][0]['minutes'], 55)
+        self.assertFalse(refs.in_source(wanted, source))
+        self.assertEqual(refs.in_page([21, 62], 'Сцена 1 · 35 минут</div> Сцена 2 · 40 минут, 180 минут'),
+                         'Сцена 1 · 21 минута</div> Сцена 2 · 62 минуты, 180 минут')
+
     def test_a_scene_names_its_people_in_their_case_forms(self):
         book = {'people': [{'key': 'marta', 'name': 'Марта Осеева'}, {'key': 'pavel', 'name': 'Павел Ремиз'},
                            {'key': 'smith', 'name': 'Кузнец Егор'}],
@@ -88,6 +101,12 @@ class Refs(unittest.TestCase):
         self.assertEqual(refs.names_in(book), [
             [{'person': 'marta', 'words': ['Марты', 'Осееву']}, {'person': 'pavel', 'words': ['Павел']}],
             [{'person': 'marta', 'words': ['Марта', 'Осеева']}, {'person': 'smith', 'words': ['Егора']}]])
+
+    def test_a_name_whole_is_not_another_persons_case_form(self):
+        book = {'people': [{'key': 'bela', 'name': 'Бела Косая'}, {'key': 'pika', 'name': 'Пика Белая Кромка'}],
+                'chapters': [{'pages': [{'text': 'Бела кивает. Кромки не видно, Беле всё равно.'}]}]}
+        self.assertEqual(refs.names_in(book), [[{'person': 'bela', 'words': ['Бела', 'Беле']},
+                                                {'person': 'pika', 'words': ['Кромки']}]])
 
     def test_a_file_keeps_its_shape(self):
         self.assertEqual(refs.write({'a': [1]}, '{"a":[2]}'), '{"a":[1]}')

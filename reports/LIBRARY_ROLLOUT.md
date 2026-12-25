@@ -2,7 +2,7 @@
 
 Work order `work-orders/LIBRARY_ROLLOUT_2026-12-24.md`. Scores are plot / twists / descriptions /
 dialogue / branches / play. «Before» is the review of 2026-12-21; «last reading» is the second
-independent critic's (for `basalt-bloom` the third's), before the last repairs. The readers are models, and two models differ by about
+independent critic's (for `basalt-bloom` and `dungeon-sanctuary` the third's), before the last repairs. The readers are models, and two models differ by about
 a point; nobody has played these books at a table.
 
 ## Queue
@@ -15,16 +15,16 @@ a point; nobody has played these books at a table.
 | 4   | noir-2026/false-verdict             | 5/4/7/6/4/3 | 7/7/8/8/7/7  | 2      |
 | 5   | fantasy-2026/basalt-bloom           | 4/4/7/7/5/3 | 7/8/8/8/6/7  | 2      |
 | 6   | noir-2026/white-ash                 | 5/3/7/6/4/4 | 8/8/8/8/7/7  | 2      |
-| 7   | fantasy-2026/small-banner           | 4/3/8/7/5/4 |              | 3      |
-| 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 |              | 3      |
+| 7   | fantasy-2026/small-banner           | 4/3/8/7/5/4 | 8/8/8/9/7/7  | 3      |
+| 8   | dark-fantasy-2026/black-sun-forge   | 4/4/7/6/5/4 | 8/8/8/8/7/7  | 3      |
 | 9   | dark-fantasy-2026/thorn-abbey       | 5/4/8/7/4/4 |              |        |
-| 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 |              | 3      |
-| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              |        |
-| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              |        |
-| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              |        |
-| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              |        |
-| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              |        |
-| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              |        |
+| 10  | fantasy-2026/dungeon-sanctuary      | 4/4/7/8/5/4 | 8/7/8/9/7/7  | 3      |
+| 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              | 4      |
+| 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              | 4      |
+| 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              | 4      |
+| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              | 5      |
+| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              | 5      |
+| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              | 5      |
 | 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              |        |
 | 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              |        |
 | 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              |        |
@@ -134,3 +134,40 @@ Found on the way: `world.json#.endings` is not in the book the table opens. The 
 steps; the other books are expected to need it, and the writers' brief asks for it now.
 
 Tool: `refs.py` also sets where a clue lies (`places`).
+
+## Series 3 (2026-12-25)
+
+The same road; «Подземелье» was read by a third critic, because its rules changed much after the second.
+
+| Book                                           | Review      | First critic | Second critic                  | Findings of the critics (the writers' count)  | Checks that could be skipped for nothing |
+| ---------------------------------------------- | ----------- | ------------ | ------------------------------ | --------------------------------------------- | ---------------------------------------- |
+| «Знамя размером с ладонь»                      | 4/3/8/7/5/4 | 7/7/8/9/6/7  | 8/8/8/9/7/7                    | 57: 56 closed, 1 partly; the proof mended 29  | 22 → 0                                   |
+| «Кузница чёрного солнца»                       | 4/4/7/6/5/4 | 8/8/8/8/7/7  | 8/8/8/8/7/7                    | 56: all closed; the proof 22                  | 22 → 0                                   |
+| «Подземелье для тех, кто устал быть чудовищем» | 4/4/7/8/5/4 | 7/7/8/9/7/6  | 7/6/8/9/6/7, third 8/7/8/9/7/7 | 79: 76 closed, 2 partly, 1 left; the proof 33 | 24 → 0                                   |
+
+- **«Знамя размером с ладонь»** — the mistress of the house all but cannot see and hides it; the gift made for eyes is made over
+  for hands in one night that has too few of them, and on the last road the heroes lead her by voice, by hand or by a thread.
+- **«Кузница чёрного солнца»** — a blow at the sun frees people and brings the weapon nearer. What the three cities hide is not that
+  a fourth stood there but that its people knocked and the bells were rung so as not to hear.
+- **«Подземелье…»** — there is no monster: each neighbour gives way in secret and so wakes the next. The table finds the round in an
+  ambush, shares out twelve shields and keeps the house through a storm with twelve seekers at the door.
+
+Checked as before: the audit of the whole library and its tests, the unit tests, format, the context budget, the packs; every step
+opened in the client on a laptop, a tablet and a phone (387, 382 and 511) without a page error.
+
+Found on the way:
+
+- What the players read before the game gave secrets away: `world.json#.boundaries` stands on the title page, `tableGuidance` on
+  the players' page. «Знамя» had its secret there. The nine books reworked before were searched: «Приговор под копирку» named the
+  culprit on its players' page (never on the site), «Бюро дождя» hinted at its own; both are mended here.
+- A scene's minutes can be set now (`refs.py`, part `minutes`: the source, the book, the studio's page of the evening).
+- Two table journeys failed on loaded runners by themselves; they wait now as long as the client promises (`own-hero`, `levels`).
+
+## Forks of meaning
+
+Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
+variant is taken without a card and written here with the one not taken.
+
+| Book            | Question                       | Taken                                                      | Not taken                           |
+| --------------- | ------------------------------ | ---------------------------------------------------------- | ----------------------------------- |
+| black-sun-forge | What do the three cities hide? | That the refugees knocked: elders remember that Даль burnt | That a fourth city ever stood there |

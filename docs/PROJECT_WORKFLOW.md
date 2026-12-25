@@ -40,10 +40,26 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,948 files by SHA-256, the hosted Lighthouse's 616 byte
   for byte as before (`lighthouse:check-vps` passes), every step of the three books opened on the site
   (431, 395 and 389) without an error. Relay untouched.
-- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: ready, **not merged,
-  not deployed** (his word is needed).
+- Series 2 — «Приговор под копирку», «Белый пепел на манжетах», «Цветение базальта»: **merged 2026-12-25**
+  on the owner's «Слить и выложить» (pull request 273, main d4590abf0, CI green on the request) and
+  **deployed** the same night as static release `d4590abf0db5`: the live release `f0da4cd1c1c0` with six
+  files replaced (the three `book.json`, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all
+  18,948 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step
+  of the three books opened on the site on a laptop (355, 396 and 361) without an error. Relay untouched.
+- Two small faults of the client found on the way, 2026-12-25: «Спросят: …» in the Master's Book prints one stop and
+  a check's long heading fits a phone (pull request 274, release `89b5da130f0b`, another session); names in that line keep
+  their capitals (pull request 275, main 98b80f6ac), chosen by the owner on a card and **deployed** as static release
+  `98b80f6aca73`: `89b5da130f0b` with four files (`index.html`, `sw.js`, two `assets/*.js`). Checked: 18,953 files by SHA-256,
+  the hosted Lighthouse as before, 12 table journeys and the line itself on the site. Relay untouched.
+- Standing words of the owner, 2026-12-25 (cards): every series of the library is merged and deployed without another
+  question, after its repairs, critics, proof and green checks; where a book's meaning changes, the recommended variant
+  is taken without a card and written into the report with the one not taken. Only the library's books: not other changes
+  of the client, the apps, `editions/lighthouse` or Hollowmere.
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
-  чудовищем»: in work. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
+  чудовищем»: ready, in its pull request.
+- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: with the proof-readers. Series 5 —
+  «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: with the critics.
+- «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
 

@@ -6,7 +6,9 @@
     "займись доработкой оставшихся кампаний",
     "да",
     "Выложить на сайт",
-    "Займись пока следующими книгами"
+    "Займись пока следующими книгами",
+    "Слить и выложить",
+    "нет, я сделаю сброс лимитов как закончатся. ждать 28 декабря не нужно"
   ],
   "standing": [
     "A book keeps its number of evenings; the DM's guide may offer a shorter run.",
@@ -99,7 +101,56 @@
       "question": "Почему дом стоит в списке подземелий?",
       "answer": "Веста села на Арка",
       "meaning": "Eighteen years ago the future inspector sat down on a bench that said «Встаньте, пожалуйста», and out of fright wrote every danger down; both are still ashamed."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "collection-2026/glass-republic",
+      "question": "Может ли книга закончиться хорошо?",
+      "answer": "Да, но дорогой ценой",
+      "meaning": "Three banners of four read home leave the city without an army and without a new master; the houses take in the soldiers who in spring turned their own neighbours out, and answer for them."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "mixed-ages-2026/lantern-court",
+      "question": "Что на самом деле скрывает знамя?",
+      "answer": "Двое детей и лоскут",
+      "meaning": "At the handover little Пика and Реми, friends from the two houses, tore a tongue of flame out of the emblem and halved it, and the clap of wings drowned the salamanders' words. Nobody lied; nobody asked the children; the truth makes the choice harder."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "noir-2026/seventh-negative",
+      "question": "Как спина на плёнке получит имя?",
+      "answer": "Герой на месте Льва",
+      "meaning": "The day is shot again minute for minute; a hero in the dead man's jacket stays alone with Вера and decides whether to turn his back; the clamp is a prop, the blow is not acted out, the scene is agreed with the table first."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "series 3 and pull request 274",
+      "question": "Подтверждаете: слить в main и выложить на сайт запрос 274, а позже и третью серию книг, как только закончатся правки и все проверки GitHub станут зелёными?",
+      "answer": "Да, и 274, и серию 3",
+      "meaning": "Merging and deploying of pull request 274 and of series 3, each after green checks and after the third series' repairs, critics and proofs. The fourth series is not included."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "pull request 274",
+      "question": "Исправить имена с маленькой буквы в строке «Спросят: …» в том же запросе 274 до слияния?",
+      "answer": "Поправить имена",
+      "meaning": "Names in the DM's line «Спросят: …» keep their capitals; the fix goes into pull request 274."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "every series",
+      "question": "Каждую следующую серию книг сливать в main и выкладывать на сайт без отдельного вопроса, когда закончены правки и все проверки GitHub зелёные?",
+      "answer": "Да, все серии",
+      "meaning": "A standing yes for the library's books only: not for other changes of the client, the apps, editions/lighthouse or Hollowmere. The site's former release stays for a rollback."
+    },
+    {
+      "date": "2026-12-25",
+      "book": "every series",
+      "question": "Когда в книге меняется смысл (кто виноват, судьба героя, развязка), брать мой рекомендованный вариант без карточки?",
+      "answer": "Да, без карточек",
+      "meaning": "Each such choice is written into reports/LIBRARY_ROLLOUT.md and named to him in the series' summary, with the variant not taken."
     }
   ],
-  "limits": "At first merging and deployment were not given; he gave both for series 1 with «да» (pull request 272) and «Выложить на сайт». Each later series waits for his word."
+  "limits": "Merging and deploying were given series by series (1: pull request 272, 2: 273, 3 and pull request 274 on a card), and on 2026-12-25 for every later series of the library, after repairs, critics, proof and green checks."
 }
