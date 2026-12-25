@@ -40,7 +40,9 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - `/opt/ltw-studio/data` and `/opt/ltw-relay/tables`, the game's only data that lives on the VPS, had no copy. A script,
   a systemd service and a timer in `apps/studio/deploy/backup/`; how it works and how to restore:
   `apps/studio/AGENTS.md`, "The daily copy". Copies stay on the same machine; another place is the owner's separate word.
-- Installing it on the server waits for the owner's word.
+- **Installed 2026-12-25** on the owner's «Да, установить»: the timer is active, the first archives (2 files of the
+  studio, 10 tables, 9.4 KB together) were unpacked aside and every file's SHA-256 equals the live one. `restore` was
+  rehearsed on the server over a temporary folder with a stand-in for docker, not against the working containers.
 
 ## Request — the rest of the library (stage D), 2026-12-24
 
