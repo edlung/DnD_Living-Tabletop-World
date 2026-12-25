@@ -34,9 +34,9 @@ a point; nobody has played these books at a table.
 | 23  | fantasy-2026/dragon-retirement      | 5/4/8/8/6/5 |              | 8      |
 | 24  | acorn-express                       | 5/4/8/8/5/6 |              | 8      |
 | 25  | moon-pearl                          | 5/5/8/8/4/6 |              | 8      |
-| 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 |              |        |
-| 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 |              |        |
-| 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 |              |        |
+| 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 |              | 9      |
+| 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 |              | 9      |
+| 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 |              | 9      |
 | 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              |        |
 | 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              |        |
 | 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              |        |
