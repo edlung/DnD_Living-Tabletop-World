@@ -4448,7 +4448,7 @@
           "entity": "var-snow",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 2
           }
         },
@@ -4456,7 +4456,7 @@
           "entity": "demar-cart",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 3
           }
         },
@@ -4464,7 +4464,7 @@
           "entity": "lev-measure",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 4
           }
         },
@@ -4472,7 +4472,7 @@
           "entity": "mira-bowl",
           "side": "party",
           "position": {
-            "x": 1,
+            "x": 12,
             "y": 5
           }
         },
@@ -4480,7 +4480,7 @@
           "entity": "seya-thread",
           "side": "party",
           "position": {
-            "x": 2,
+            "x": 11,
             "y": 2
           }
         },
@@ -4488,7 +4488,7 @@
           "entity": "taren-rope",
           "side": "party",
           "position": {
-            "x": 2,
+            "x": 11,
             "y": 3
           }
         },
@@ -4496,7 +4496,7 @@
           "entity": "hava-shade",
           "side": "party",
           "position": {
-            "x": 2,
+            "x": 11,
             "y": 4
           }
         },
@@ -4504,7 +4504,7 @@
           "entity": "lamp-wickers-foe-1",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 2
           }
         },
@@ -4512,7 +4512,7 @@
           "entity": "lamp-wickers-foe-2",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 3
           }
         },
@@ -4520,7 +4520,7 @@
           "entity": "lamp-wickers-foe-3",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 4
           }
         },
@@ -4528,7 +4528,7 @@
           "entity": "lamp-wickers-foe-4",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 2,
             "y": 5
           }
         },
@@ -4536,7 +4536,7 @@
           "entity": "lamp-wickers-foe-5",
           "side": "hostile",
           "position": {
-            "x": 12,
+            "x": 1,
             "y": 2
           }
         }
@@ -4586,79 +4586,79 @@
           "entity": "var-snow",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 2
+            "x": 5,
+            "y": 1
           }
         },
         {
           "entity": "demar-cart",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 3
+            "x": 6,
+            "y": 1
           }
         },
         {
           "entity": "lev-measure",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 4
+            "x": 7,
+            "y": 1
           }
         },
         {
           "entity": "mira-bowl",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 5
+            "x": 4,
+            "y": 1
           }
         },
         {
           "entity": "seya-thread",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 2
+            "x": 8,
+            "y": 1
           }
         },
         {
           "entity": "taren-rope",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 3
+            "x": 3,
+            "y": 1
           }
         },
         {
           "entity": "hava-shade",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 4
+            "x": 9,
+            "y": 1
           }
         },
         {
           "entity": "white-ushers-foe-1",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 2
+            "x": 6,
+            "y": 5
           }
         },
         {
           "entity": "white-ushers-foe-2",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 3
+            "x": 7,
+            "y": 5
           }
         },
         {
           "entity": "white-ushers-foe-3",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 3,
             "y": 4
           }
         },
@@ -4666,16 +4666,16 @@
           "entity": "white-ushers-foe-4",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 5
+            "x": 10,
+            "y": 4
           }
         },
         {
           "entity": "white-ushers-foe-5",
           "side": "hostile",
           "position": {
-            "x": 12,
-            "y": 2
+            "x": 2,
+            "y": 3
           }
         }
       ]
