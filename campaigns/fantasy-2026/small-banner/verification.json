@@ -10,7 +10,7 @@
     "clues": 14,
     "handouts": 8,
     "optionalEncounters": 3,
-    "duration": "150 минут: вступление и напоминание 15, три сцены по 35, перерыв 10 после второй сцены, закрытие и личный итог 20",
+    "duration": "150 минут: вступление и напоминание 15, три сцены вместе 105, перерыв 10 после второй сцены, закрытие и личный итог 20",
     "sceneMinutesBySession": [
       105,
       105,
@@ -27,7 +27,7 @@
   "variants": [
     {
       "size": 3,
-      "sha256": "aeb671f56452586f94d9b1a925b6910509535da336b0de3ca3e67db42b4ad3bb",
+      "sha256": "a9f24fe88425708566a2bb21ed8abd05698e84dfca0256ad9283914d49ac28bd",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -40,7 +40,7 @@
     },
     {
       "size": 4,
-      "sha256": "ee1129c1dba7256fe97585ea630310846ed7b814b8ff28197e57f5b6433a9b8a",
+      "sha256": "f959007bb3b68012b0a91317a92123ff4018aabe1d14ff6cc6accb830a20aa13",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -53,7 +53,7 @@
     },
     {
       "size": 5,
-      "sha256": "6fd9f81b2b8d847dc2d7b830c8f616494a93cd6d610610ad6bc365ae6e569a28",
+      "sha256": "4a384604ee3a228396d2afb755713a637f9283f5d3143c4e9c9aa1962e6a61e9",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -66,7 +66,7 @@
     },
     {
       "size": 6,
-      "sha256": "de1b94606e3941b95c9a6740c216a339ca9bff5ef8acec56062dfc59140ee0f6",
+      "sha256": "a4ca7151dedfbdb0d08d391a175f03d088b6c9951da1bc6e797ca05d6e205e77",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -79,7 +79,7 @@
     },
     {
       "size": 7,
-      "sha256": "163fb4f8cdd36e1261fb1b70456661564da426d5bde960342a3702dd19efdaa6",
+      "sha256": "06d69b6e00662e37bbc6729a72995474855434326dee01cc3096f36e7ae64f36",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -92,7 +92,7 @@
     },
     {
       "size": 8,
-      "sha256": "aa37ec85af47cded786fdfc644b9f9e193da149a414b4ed4854187fcd1a63a1e",
+      "sha256": "9a7439f59515297502a67f70889eed217a4e11f3bec79da2a21b3c82de84cdff",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],

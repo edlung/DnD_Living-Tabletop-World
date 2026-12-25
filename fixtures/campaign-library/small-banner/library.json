@@ -5,7 +5,7 @@
  "audience": "12+",
  "pitch": "Вы согласились побыть ладонными гостями в доме великанши Вельды. Теперь пуговица служит щитом, столовая ложка — мостом, а обычный переезд становится приключением среди падающих складок и огромных коробок. Пять маленьких мастеров полгода делали хозяйке подарок к новоселью, ажурный «Дом на раскрытой ладони», и довезти его просят вас. Сборщик Тен предлагает разобрать его по одинаковым ящикам, и чем дальше, тем труднее ему возразить. Восемь дней дом разбирают прямо вокруг вас. Заработайте помощь артели, буфетной стражи и мотыльковых всадников и доставьте подарок туда, где его ждут.",
  "tone": "Тёплое удивление, азарт и юмор масштаба; загадка без злодея; ошибки дают видимые швы и новые решения без унижения",
- "duration": "8 сессий; 150 минут: вступление и напоминание 15, три сцены по 35, перерыв 10 после второй сцены, закрытие и личный итог 20",
+ "duration": "8 сессий; 150 минут: вступление и напоминание 15, три сцены вместе 105, перерыв 10 после второй сцены, закрытие и личный итог 20",
  "cover": "campaigns/fantasy-2026/small-banner/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "897bf44a178fdb3c939ef444f3795ffad3502b2a2d2ca9d8f7e1a39ff2add6ff"
+   "digest": "a9842a835e47e191f902efcc6315484c2383dfad3643862a59cc546414d5c758"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3766aa1448fae4255eb34a98d21c54ac7883f0f4ceb9590e841275cef9aa4410"
+   "digest": "eaefaa59db41736dbb83adb0978898cbc98794ded55471b0e9ba49a42ad7ba1d"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "f78f2e8d5ffae57c2ebdb6e4b6e218eeb425c1a4acfcbfc999aab64bb2984621"
+   "digest": "6bf55666733d17b60a0beed37243565601372cea2ac5bb13521b5380ed97d3f1"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "d888cec0fa6e45fd36147f253c897805080af9c9add45c2fcd3a024c6e063f1a"
+   "digest": "d91b8e7fccd604768b91fbddd7795cbbce92e0bb9b969f4705cf4a27c3a42d46"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "e8d032f5d98d04bb0a522a6e5efc80885e7c86bf04f6c98214e49563e3d30659"
+   "digest": "176d67c4f79a18d690a46bf591442776526262d43ec0113d80eb602f4b97dbb7"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "55aa7fc9d107a8345db188a5f7f9d43a1fb6d248a142f794ec7597ea059fe9dc"
+   "digest": "185f473dd01e08243aa2149b358077ade4cd67008187f855ae86aa208d881921"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "6a8e4a78182f1d38458e119a2d1d2ec48a96deef744436d9138a512876d4e55e"
+  "sha256": "2902af3ae2bfed89cb5b31c9fd443da1511f6d715a98d0047d096271e40000ef"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
