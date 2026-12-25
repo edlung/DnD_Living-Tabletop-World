@@ -15,7 +15,7 @@
     "encounters": 3
   },
   "sourceHashes": {
-    "source/world.json": "369a369b6225cd8c42bb0831db9b3c28f1097b6b1ab52928a6400093a859d7c8",
+    "source/world.json": "95676a4c606c7a721c3435959eacca0a46d0a3b2d2ae9612f0654e01f383f12f",
     "source/cast.json": "ed713b9c57010d8f1ff7244e3a171d440b102904e12a2fafafae6cfab54f9fcf",
     "source/clues.json": "a133237d7b60edab93c0598865f7f499e83e58109b6e9d0c23647726b5bbf70a",
     "source/handouts.json": "2bbeec8107bdee9c029e213cfaf80054ae0c0a777f1021a7d6c155afd00d3462",
@@ -28,7 +28,7 @@
   "variants": [
     {
       "size": 3,
-      "sha256": "af9f00a313e5413f8d370c212f50d6f78b0d2d8d0a0688c650d40e7ddb8039f8",
+      "sha256": "8c7f7720b5746eb5d7833529c4947fe67850e4629f4eafb5fa58101706d8fe7b",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -41,7 +41,7 @@
     },
     {
       "size": 4,
-      "sha256": "b66f5eefd09275f8f3d154518a345798e5e0526186e84256270c4107a889d064",
+      "sha256": "3b9e2db65cd24f56a33ec3b6f92a930fc54d9e2d65ac763d7735bdb954262167",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -54,7 +54,7 @@
     },
     {
       "size": 5,
-      "sha256": "b3f8672f280cfbb97052cfd956e8389593727155cfd2c306eaadd86fadccce31",
+      "sha256": "2c25baafc674671c0c51f9ca51d78aa8e6b4fc9cf3f0adff05e0e4781281a061",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -67,7 +67,7 @@
     },
     {
       "size": 6,
-      "sha256": "035fc5f416cd6d59d2c61fe614483473e5493023f40eeac1e4b5abce15ff229a",
+      "sha256": "4647e855ac166a93319bb16ab15cf021b55e0f61c7acc66f318bf95ab634843a",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -80,7 +80,7 @@
     },
     {
       "size": 7,
-      "sha256": "30371925f239ef87426cf344a42eb975420bebcb8de65ba6267960f4d0ba5f35",
+      "sha256": "d93435cd15cfd5ae53784d83dad53a5d882032704c9118c25fa141c7ede4718f",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
