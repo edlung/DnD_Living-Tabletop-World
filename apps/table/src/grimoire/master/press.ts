@@ -21,6 +21,7 @@ import { chapterAt, openAnew, type Desk, type Tab, type Tool } from './desk.ts';
 import { pressGuest } from './guest.ts';
 import { forgetHints, learn } from './hints.ts';
 import { setLetters } from './letters.ts';
+import { pressMade } from './made.ts';
 import { pressPast } from './past.ts';
 import { pressWorld } from './world.ts';
 
@@ -83,7 +84,8 @@ export function pressLeaf(
   const land =
     pressWorld(desk, act, data) ??
     pressGuest(desk, act, data, say) ??
-    pressPast(desk, act, data, say);
+    pressPast(desk, act, data, say) ??
+    pressMade(desk, act, data);
   if (land !== null) return land;
   switch (act) {
     case 'g-side':

@@ -28,6 +28,8 @@ import { chosenLevel, seatAll } from '../../party.ts';
 import { classLine } from '../../player/subclass.ts';
 import { SPELLS, spellsOf } from '../../player/spells.ts';
 import { ABOUT_MAX } from '../../remote/kept.ts';
+import { bookOf } from '../../groups.ts';
+import { wovenFor } from '../../studio/sheets.ts';
 import { CLASSES, plural, WEAPONS } from '../../words.ts';
 import { arched, face, ink, pageHead, picture, pressing, seal, word } from '../kit.ts';
 import { cx } from '../view.ts';
@@ -193,14 +195,19 @@ function story({ campaign }: Desk, guest: Guest): Html {
   }</p><p class="soft">${tale.about} ${begun ? 'Путь уже начат, и историю не сменить.' : 'Лучше спросить самого игрока: отсюда вырастет личный путь.'}</p>`;
 }
 
+/** A hero whose paths were written for this very book has no other story here (ADR 0126). */
+const woven = ({ campaign }: Desk, guest: Guest): Html | null =>
+  guest.face && wovenFor(guest.face, bookOf(campaign.id))
+    ? h`<p class="soft">Личный путь этого героя написан для этой книги.</p>`
+    : null;
+
 /** Where the hero sits: a seat more, while there is one, or somebody's place. */
-function seat(desk: Desk, guest: Guest): Html {
+export function seatRow(desk: Desk, act: string, instead: string | null): Html {
   const { campaign, look } = desk;
   const sit = campaign.heroes;
   const room = sit.length < MOST_AT_TABLE;
-  const instead = guest.instead ?? (room ? '' : null);
-  return h`<h3>Место</h3><div class="gather guest-seat"><p class="words">${room ? word({ act: 'g-guest-seat', data: { key: '' } }, 'ещё одно', instead === '') : ''}<b>${room ? 'или вместо:' : 'Вместо кого:'}</b></p>
-    <ul class="who-list" style="--n:${sit.length}">${sit.map((hero) => h`<li data-k="${hero.key}"><button type="button" ${pressing({ act: 'g-guest-seat', data: { key: hero.key } })} aria-pressed="${String(instead === hero.key)}" aria-label="Вместо: ${hero.name}">${face(look.face(hero.key))}<b>${figureName(hero.name)}</b></button></li>`)}</ul></div>`;
+  return h`<h3>Место</h3><div class="gather guest-seat"><p class="words">${room ? word({ act, data: { key: '' } }, 'ещё одно', instead === '') : ''}<b>${room ? 'или вместо:' : 'Вместо кого:'}</b></p>
+    <ul class="who-list" style="--n:${sit.length}">${sit.map((hero) => h`<li data-k="${hero.key}"><button type="button" ${pressing({ act, data: { key: hero.key } })} aria-pressed="${String(instead === hero.key)}" aria-label="Вместо: ${hero.name}">${face(look.face(hero.key))}<b>${figureName(hero.name)}</b></button></li>`)}</ul></div>`;
 }
 
 export function guest(desk: Desk): Spread {
@@ -214,7 +221,7 @@ export function guest(desk: Desk): Spread {
         <p class="words">${ink({ act: 'g-guest-name' }, 'Подсказать', { mark: 'die' })}</p>
         <label class="guest-field"><span>Кто это</span><textarea data-own data-guest="about" data-k="guest-about" rows="3" maxlength="${ABOUT_MAX}" placeholder="Откуда герой, чего хочет, чего боится">${g.about}</textarea></label></div></div>
       ${faces(desk, g)}<p class="words only1">${ink({ act: 'g-side', data: { side: 'r' } }, 'Дальше: кем будет', { key: 'guest-on' })}</p></div>`,
-    right: h`<div class="card guest" data-k="guest-r">${trades(campaign, g)}${campaign.growth ? story(desk, g) : ''}${g.key ? '' : seat(desk, g)}
+    right: h`<div class="card guest" data-k="guest-r">${trades(campaign, g)}${campaign.growth ? (woven(desk, g) ?? story(desk, g)) : ''}${g.key ? '' : seatRow(desk, 'g-guest-seat', g.instead ?? (campaign.heroes.length < MOST_AT_TABLE ? '' : null))}
       <div class="do1">${seal({ act: 'g-guest-keep' }, g.key ? 'Записать' : 'Посадить за стол', g.key ? 'letter' : 'candle', { big: true, key: 'guest' })}</div>
       ${
         g.key
@@ -413,10 +420,10 @@ export function guestTyped({ campaign }: Desk, field: EventTarget | null): void 
 }
 
 /** The table's own heroes who do not play tonight, to be found again; and the two ways to one more. */
-export function ownWays(desk: Desk, past: boolean): Html {
+export function ownWays(desk: Desk, past: boolean, more: Html): Html {
   const rest = everyone(desk).filter(
     (hero) => isOwn(hero.key) && !desk.campaign.heroes.some((x) => x.key === hero.key),
   );
   const gone = goneOwn(desk.campaign.id);
-  return h`${rest.length ? h`<p class="words"><b>Пропускают вечер:</b> ${rest.map((hero) => ink({ act: 'g-guest', data: { key: hero.key } }, hero.name, { key: `rest-${hero.key}` }))}</p>` : ''}<p class="words">${ink({ act: 'g-guest' }, 'Новый герой', { mark: 'quill', key: 'guest-new' })}${gone ? ink({ act: 'g-guest-back' }, `Вернуть: ${gone.name}`, { mark: 'turn', key: 'guest-back' }) : ''}${past ? ink({ act: 'g-tab', data: { tab: 'past' } }, 'Герои из прошлой истории', { mark: 'party', key: 'past' }) : raw('')}</p>`;
+  return h`${rest.length ? h`<p class="words"><b>Пропускают вечер:</b> ${rest.map((hero) => ink({ act: 'g-guest', data: { key: hero.key } }, hero.name, { key: `rest-${hero.key}` }))}</p>` : ''}<p class="words">${ink({ act: 'g-guest' }, 'Новый герой', { mark: 'quill', key: 'guest-new' })}${more}${gone ? ink({ act: 'g-guest-back' }, `Вернуть: ${gone.name}`, { mark: 'turn', key: 'guest-back' }) : ''}${past ? ink({ act: 'g-tab', data: { tab: 'past' } }, 'Герои из прошлой истории', { mark: 'party', key: 'past' }) : raw('')}</p>`;
 }

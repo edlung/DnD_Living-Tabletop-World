@@ -106,6 +106,10 @@ presses named in `tests/table/the-book.ts`.
   `../dm/veterans.ts`. They stand in `campaign.heroes` and `roster` like any other: ask `hero.own` only where the book's own
   description is meant (a path and a pact they have too, `../growth/strangers.ts`), and never look a hero up in the pack by key. A face may come from another
   book: `../faces.ts` answers once `meetFaces` was awaited. A name on a small label goes through `../short-names.ts`.
+- **A hero painted for one player** (ADR 0126): `player/maker.ts` the player's pages (`#make-<id>.<pen>`), `master/made.ts` the
+  master's, both over `../studio/` (`link.ts` what is asked of `apps/studio`, `sheets.ts` what a device keeps of a seated hero). Such a hero
+  is a hero of the table's own whose face is `studio/<id>`; only the master's device keeps `StudioSheet.mine`: print or send none of it.
+  A page says nothing of the studio until `studioThere()` answered.
 - **A hero grows by choice** (ADR 0123): what was chosen is `Kept.rises`, the rules are `../rises.ts`, the page is
   `../rise-page.ts` for the phone (`../player/card-rise.ts`) and the book (`../dm/hero-rise.ts`). Raise a sheet with `grownTo`
   (`../risen.ts`), never with `atLevel` alone: that one knows the class, not the hero.

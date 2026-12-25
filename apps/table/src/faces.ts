@@ -3,11 +3,14 @@ import { bookOf } from './groups.ts';
 import { ageOf, familyOf } from './packs/families.ts';
 import { listBooks, openBook, type ShelfBook } from './packs/library.ts';
 import { wornBy } from './story/worn.ts';
+import { meetStudio } from './studio/link.ts';
+import { facePicture, figurePicture, studioId } from './studio/sheets.ts';
 
 /**
  * The face of a hero of the table's own is one painted for the library already (ADR 0122): a hero of any
- * book on the shelf, with a figure for the table. A face is named by its book and its hero; its
- * pictures are looked up once a page (`meetFaces`), then answered at once (`drawnFace`).
+ * book on the shelf, with a figure for the table; or one painted for this very player, whose book is
+ * called `studio` (ADR 0126). A face is named by its book and its hero; its pictures are looked up
+ * once a page (`meetFaces`), then answered at once (`drawnFace`).
  */
 export interface FaceRef {
   readonly book: string;
@@ -43,6 +46,17 @@ export const figureBeside = (img: Picture): Picture | null =>
   /^packs\/.*\/[^/]+\.webp$/.test(img.src) ? { src: img.src.replace(/([^/]+)$/, 'mini-$1') } : null;
 
 async function draw(ref: FaceRef, books: readonly ShelfBook[]): Promise<void> {
+  // Painted for one player (ADR 0126): the pictures lie at the studio, or were kept with the evening.
+  const painted = studioId(ref);
+  if (painted) {
+    const sheet = await meetStudio(painted);
+    if (sheet)
+      drawn.set(faceName(ref), {
+        img: facePicture(painted),
+        mini: sheet.figure ? figurePicture(painted) : null,
+      });
+    return;
+  }
   const book = books.find((x) => x.id === ref.book);
   if (!book) return;
   const img = book.heroes.find((x) => x.key === ref.hero)?.img ?? null;
@@ -63,7 +77,10 @@ async function draw(ref: FaceRef, books: readonly ShelfBook[]): Promise<void> {
 export async function meetFaces(refs: readonly FaceRef[]): Promise<void> {
   const books = await listBooks();
   shelf = books;
-  const unknown = refs.filter((ref) => !drawn.has(faceName(ref)));
+  // A figure that was still being painted is asked for again.
+  const unknown = refs.filter(
+    (ref) => !drawn.has(faceName(ref)) || (studioId(ref) && !drawn.get(faceName(ref))?.mini),
+  );
   if (!unknown.length) return;
   await Promise.all(unknown.map((ref) => draw(ref, books)));
 }

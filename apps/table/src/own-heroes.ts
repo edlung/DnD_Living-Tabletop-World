@@ -8,6 +8,7 @@ import { cleanName } from './hero-names.ts';
 import { store } from './html.ts';
 import { attacksAt } from './levels.ts';
 import { level } from './sheet.ts';
+import { studioId, studioSheet } from './studio/sheets.ts';
 
 /**
  * The heroes a table has of its own (ADR 0122): somebody the book does not know, or a hero who came
@@ -111,6 +112,20 @@ export function keepOwnHero(
   return key;
 }
 
+/**
+ * The list as it stands, to be put back when a hero could not sit down after all: nobody was told of them, so
+ * they leave no trace, and whoever was let go last can still be brought back.
+ */
+export function ownListBefore(campaign: string): () => void {
+  const before = store.get<unknown>(storeKey(campaign), null);
+  return () => {
+    for (const { key } of ownHeroes(campaign))
+      if (!JSON.stringify(before ?? '').includes(`"${key}"`)) store.drop(copyKey(campaign, key));
+    if (before === null) store.drop(storeKey(campaign));
+    else store.set(storeKey(campaign), before);
+  };
+}
+
 /** Takes a hero off this table, with what the book kept of them. */
 export function dropOwnHero(campaign: string, key: string): void {
   const { next, list } = kept(campaign);
@@ -204,13 +219,15 @@ export function ownAsHero(
     world.plain,
     world.magic,
   ) as unknown as Sheet;
+  const id = studioId(own.face);
+  const painted = id ? studioSheet(id) : null;
   const here = own.face.book === bookOf(campaign.id);
   const drawn = here
     ? [...campaign.heroes, ...(campaign.people ?? [])].find((x) => x.key === own.face.hero)
     : drawnFace(own.face);
   return {
     ...{ key: own.key, name: own.name, sheet },
-    description: copyOf(campaign.id, own.key)?.state.about ?? '',
+    description: copyOf(campaign.id, own.key)?.state.about ?? painted?.about ?? '',
     img: drawn?.img ?? null,
     mini: drawn?.mini ?? null,
     weapons: weapons.map((id) => ({ id, art: artOf(campaign, (hero) => hero.weapons, id) })),

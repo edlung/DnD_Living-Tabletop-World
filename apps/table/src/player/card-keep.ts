@@ -52,6 +52,13 @@ export function sayNext(stateKey: string, text: string): void {
 
 const NOTE_SEEN = 'meta:keep-note';
 
+/**
+ * Said once more this long after it was heard. The relay counts the book's line, and a book being
+ * drawn anew closes one line and opens another: a word that comes between the two is counted and
+ * lost. The book takes the same word twice as one (`judge`).
+ */
+const AGAIN_MS = 4_000;
+
 export function bindKeep(o: Hooks): Keep {
   const atKey = `heroat:${o.campaign}:${o.hero}`;
   let at = store.get<number>(atKey, 0);
@@ -64,6 +71,10 @@ export function bindKeep(o: Hooks): Keep {
   let last = signature();
   /** What the book last heard: the time and the state together. */
   let told: string | null = null;
+  /** What it was told a second time as well. */
+  let sure: string | null = null;
+  let sentAt = 0;
+  let stopped = false;
   let timer = 0;
   const line = o.root.querySelector<HTMLElement>('.keep-line');
   const note = o.root.querySelector<HTMLElement>('.keep-note');
@@ -92,6 +103,7 @@ export function bindKeep(o: Hooks): Keep {
     const room = joinedRoom(o.campaign);
     if (!room || document.visibilityState === 'hidden') return;
     const sent = `${String(at)}:${last}`;
+    sentAt = Date.now();
     void sendKept(room, {
       v: 1,
       campaign: o.campaign,
@@ -100,7 +112,15 @@ export function bindKeep(o: Hooks): Keep {
       at,
       state: at === 0 ? null : copyFor(o.kept()),
     }).then((count) => {
-      if (count !== null && count > 0) told = sent;
+      if (stopped) return;
+      if (count !== null && count > 0) {
+        if (told === sent) sure = sent;
+        else {
+          told = sent;
+          // Unless the hero has changed since: then the newer word is on its way already.
+          if (sent === `${String(at)}:${last}`) soon(AGAIN_MS);
+        }
+      }
       paint();
     });
   };
@@ -143,7 +163,9 @@ export function bindKeep(o: Hooks): Keep {
       store.set(atKey, at);
     },
     linked: () => {
-      if (told !== `${String(at)}:${last}`) soon(300);
+      const now = `${String(at)}:${last}`;
+      // The second word waits for its own time; a phone that was asleep then says it here.
+      if (told !== now || (sure !== now && Date.now() - sentAt > AGAIN_MS + 1_000)) soon(300);
     },
     restore: (heard) => {
       if (!heard.state || heard.at <= at) return;
@@ -168,6 +190,7 @@ export function bindKeep(o: Hooks): Keep {
       drawAnew();
     },
     stop: () => {
+      stopped = true;
       window.clearTimeout(timer);
     },
   };

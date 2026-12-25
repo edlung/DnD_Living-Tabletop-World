@@ -1,0 +1,168 @@
+/* A hero painted and written for one player (ADR 0126): the player's pages on the phone, the master's in the
+   book. The parts are the sheet's own; what stands here is what only these pages have. */
+.maker-head {
+  flex: none;
+  padding: 14px 18px 10px;
+}
+.maker-head p {
+  overflow: hidden;
+  color: var(--bone-2);
+  font-style: italic;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.maker-head h1 {
+  color: var(--gold);
+  font-size: clamp(28px, 8vw, 36px);
+}
+.maker-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.maker-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.maker .word,
+.maker .ink,
+.maker-ties button {
+  min-height: 44px;
+}
+.maker h3 {
+  margin-top: 4px;
+  font-size: 21px;
+}
+.maker-shrine {
+  justify-self: center;
+  width: min(74vw, 300px);
+}
+.maker-shrine.is-small {
+  width: min(44vw, 190px);
+}
+.maker-shrine .arched {
+  width: 100%;
+}
+.maker .words {
+  align-items: center;
+}
+.maker-note {
+  padding: 8px 0 8px 14px;
+  border-left: 3px solid var(--red);
+}
+.maker-note.is-bad {
+  color: var(--red);
+}
+/* Something is being made: the line breathes, the words stand still. */
+.maker-note.is-busy {
+  animation: maker-wait 2.4s ease-in-out infinite;
+}
+@keyframes maker-wait {
+  50% {
+    border-color: rgba(var(--red-rgb), 0.25);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .maker-note.is-busy {
+    animation: none;
+  }
+}
+.maker-word {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  background: rgba(var(--red-rgb), 0.08);
+  border-left: 3px solid var(--red);
+}
+.maker-word b {
+  font: 400 1.2em/1.15 var(--got);
+}
+.maker-told {
+  display: grid;
+  gap: 12px;
+}
+.maker-read {
+  display: grid;
+  gap: 10px;
+}
+.maker-ties {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+.maker-ties button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 12px 2px 4px;
+  border: 2px solid transparent;
+  border-radius: 26px;
+}
+.maker-ties button > span:only-child {
+  padding-left: 8px;
+}
+.maker-ties .face {
+  width: 38px;
+  height: 38px;
+}
+.maker-ties .on {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+/* The master's pages. */
+.made-code {
+  display: grid;
+  gap: 10px;
+  max-width: 24em;
+}
+.made-code input {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.made-two {
+  display: grid;
+  gap: 0.5em;
+  margin-top: 0.6em;
+}
+.made-path {
+  display: grid;
+  gap: 2px;
+  padding-left: 0.8em;
+  border-left: 1px solid var(--red);
+}
+.made-path b {
+  font: 400 1.15em/1.2 var(--got);
+}
+.made-story {
+  display: grid;
+  gap: 0.6em;
+}
+.made-none {
+  display: grid;
+  place-items: center;
+  color: var(--ink-2);
+}
+.made-none .gl {
+  width: 38%;
+  height: 38%;
+}
+/* On a phone the words of the invitation go under its code. */
+@media (max-width: 480px) {
+  .made .handover {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .made .handover .qr-open {
+    max-width: 260px;
+  }
+}
+/* The figure as it will stand on the table, on the page's own ground. */
+.made-mini {
+  margin: 0.4em 0;
+}
+.made-mini img {
+  height: clamp(110px, 17vh, 170px);
+  filter: drop-shadow(0 6px 5px #2a180a66);
+}

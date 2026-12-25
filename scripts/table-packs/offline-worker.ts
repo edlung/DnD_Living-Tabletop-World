@@ -77,6 +77,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   // The relay's stream (ADR 0077) is live: never from a cache, never through this worker.
   if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/relay/')) return;
+  // The studio (ADR 0126) answers for itself; only the pictures of heroes who sit at the table may be kept.
+  if (url.pathname.startsWith('/studio/') && !url.pathname.startsWith('/studio/v1/pictures/')) return;
   // Extras are separate documents. A failed download must never return the shelf's HTML.
   const local = url.pathname.slice(new URL(self.registration.scope).pathname.length);
   if (['lighthouse/', 'downloads/', 'illustrated/'].some((path) => local.startsWith(path))) return;

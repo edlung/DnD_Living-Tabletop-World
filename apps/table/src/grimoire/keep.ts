@@ -112,7 +112,8 @@ export async function keepFaces(campaign: Campaign): Promise<void> {
   const wanted = campaign.heroes
     .filter((hero) => hero.own && hero.own.face.book !== bookOf(campaign.id))
     .flatMap((hero) => [hero.img?.src, hero.img?.thumb, hero.mini?.src])
-    .filter((src): src is string => src?.startsWith('packs/') === true);
+    // From another book, or painted for this very player (ADR 0126).
+    .filter((src): src is string => /^(?:packs|studio)\//.test(src ?? ''));
   if (!wanted.length) return;
   try {
     const cache = await caches.open('ltw-own-faces');

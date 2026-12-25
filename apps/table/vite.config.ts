@@ -17,6 +17,7 @@ import { offlineWorker } from '../../scripts/table-packs/offline-worker.ts';
 const here = fileURLToPath(new URL('.', import.meta.url));
 const repository = fileURLToPath(new URL('../../', import.meta.url));
 const relay = process.env['LTW_RELAY_URL'] ?? 'http://127.0.0.1:4621';
+const studio = process.env['LTW_STUDIO_URL'] ?? 'http://127.0.0.1:4622';
 
 export default defineConfig({
   root: here,
@@ -33,10 +34,10 @@ export default defineConfig({
       plugins: [cssFloor({ twins: twinsOfFolder(`${here}src/grimoire/styles`, ['accent']) })],
     },
   },
-  // The relay (ADR 0077) beside the page, as the site's proxy routes it: `pnpm --filter @ltw/relay
-  // start` on 4621 for local play and the journeys.
-  server: { fs: { allow: [repository] }, proxy: { '/relay': relay } },
-  preview: { proxy: { '/relay': relay } },
+  // The relay (ADR 0077) and the studio (ADR 0126) beside the page, as the site's proxy routes them: on
+  // 4621 and 4622 for local play and the journeys.
+  server: { fs: { allow: [repository] }, proxy: { '/relay': relay, '/studio': studio } },
+  preview: { proxy: { '/relay': relay, '/studio': studio } },
   build: {
     // The oldest browsers a card and the TV open in: iOS 15.4 and the Chromium 94 of 2023's TVs.
     target: ['chrome94', 'safari15.4'],

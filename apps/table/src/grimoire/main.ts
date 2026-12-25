@@ -16,6 +16,7 @@ import './styles/war.css';
 import './styles/war-page.css';
 import './styles/whole.css';
 import './styles/guest.css';
+import './styles/maker.css';
 import './styles/rise.css';
 import './styles/pen.css';
 import '../styles/throw.css';
@@ -71,6 +72,9 @@ import { joinRoom } from '../remote/room.ts';
 import { HeroCodeError } from '../player/hero-code.ts';
 import { heroOfCode } from '../routes.ts';
 import { hearSlice } from '../story/told.ts';
+import { madeSoFar, readInvite, StudioError } from '../studio/link.ts';
+import { troubleWords } from '../studio/words.ts';
+import { mountMaker } from './player/maker.ts';
 
 /**
  * The Master's Book: the client of the table (`docs/GRIMOIRE_PLAN.md`; the only one since step 8,
@@ -120,6 +124,37 @@ async function codePage(text: string, room: string | null): Promise<Page> {
     return () => {
       app.innerHTML =
         h`<div class="away" role="alert"><b>${reason}</b><p><a href="#start">К полке</a></p></div>`.text;
+      return () => undefined;
+    };
+  }
+}
+
+/** A hero the player makes on the own phone (ADR 0126); once the hero sits at the table, their sheet. */
+async function makerPage(invitation: string): Promise<Page> {
+  const invited = readInvite(invitation);
+  try {
+    if (!invited) throw new StudioError(404, 'address');
+    const by = { pen: invited.pen };
+    const made = await madeSoFar(invited.id, by);
+    if (made.stand === 'seated' && made.seat)
+      return () => {
+        location.replace(`#${made.seat}`);
+        return () => undefined;
+      };
+    const campaign = await openBook(made.book);
+    await Promise.all([
+      letters(faceOf(campaign)),
+      pictures([...cloths(campaign), ...signs(), lookOf(campaign).piece('arch')]),
+    ]);
+    return () => {
+      document.title = `Мой герой · ${campaign.title}`;
+      return dressed(campaign, () => mountMaker(app, campaign, made, by));
+    };
+  } catch (error) {
+    const why = troubleWords(error instanceof StudioError ? error.status : 0);
+    return () => {
+      app.innerHTML =
+        h`<div class="away" role="alert"><b>Приглашение не открылось</b><p>${why}</p><p>Попросите у мастера новый код.</p><p><a href="#start">К полке</a></p></div>`.text;
       return () => undefined;
     };
   }
@@ -251,6 +286,9 @@ async function show(): Promise<void> {
     } else if (fragment.startsWith('#hero-')) {
       screen = 'player';
       page = await codePage(fragment.slice('#hero-'.length), room);
+    } else if (fragment.startsWith('#make-')) {
+      screen = 'player';
+      page = await makerPage(fragment);
     } else {
       const to = await route(fragment);
       screen = to.screen;

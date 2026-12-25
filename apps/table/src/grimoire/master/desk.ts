@@ -15,7 +15,18 @@ import type { Part } from './script.ts';
 export type Tab =
   | ('gather' | 'about' | 'help' | 'truth')
   | ('story' | 'contents' | 'world' | 'people')
-  | ('heroes' | 'guest' | 'past' | 'path' | 'journal' | 'finds' | 'table' | 'rules' | 'school');
+  | (
+      | 'heroes'
+      | 'guest'
+      | 'past'
+      | 'path'
+      | 'made'
+      | 'journal'
+      | 'finds'
+      | 'table'
+      | 'rules'
+      | 'school'
+    );
 /** The bookmark a page without one of its own lies behind. */
 export const BEHIND: Partial<Record<Tab, Tab>> = {
   about: 'gather',
@@ -24,6 +35,7 @@ export const BEHIND: Partial<Record<Tab, Tab>> = {
   path: 'heroes',
   guest: 'heroes',
   past: 'heroes',
+  made: 'heroes',
   finds: 'journal',
   school: 'rules',
 };
@@ -174,7 +186,7 @@ export function openAt({ campaign, ui }: Desk, leaf: Leaf, { kind, key }: Found 
 const TAB = (campaign: string): string => `grimoire:tab:${campaign}`;
 const KNOWN: readonly Tab[] = [
   ...(['gather', 'about', 'help', 'truth', 'story', 'contents', 'world', 'people'] as const),
-  ...(['heroes', 'guest', 'past', 'path', 'journal'] as const),
+  ...(['heroes', 'guest', 'past', 'path', 'made', 'journal'] as const),
   ...(['finds', 'table', 'rules', 'school'] as const),
 ];
 export function keepTab(campaign: string, tab: Tab, hero: string | null = null): void {
