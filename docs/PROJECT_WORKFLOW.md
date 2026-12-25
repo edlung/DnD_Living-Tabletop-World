@@ -145,6 +145,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   same night as static release `5f32ea3cad0d`: `54136a120dca` with 55 files replaced (53 books, `packs/index.json`,
   `packs/pickings.json`). Checked: all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, thirteen cards
   opened on the site. Client, relay and studio untouched.
+- **The figure on a fight's left page** takes only the room its words leave and covers neither a word nor a press.
+  **Merged 2026-12-26** on the owner's word «Слить и выложить» (pull request 291, main 3631acf87) and **deployed** as
+  static release `3631acf87e70`: `5f32ea3cad0d` with five files of the client changed. Checked: all 18,970 files by
+  SHA-256; on the site every turn of two fights at 1440, 1024 and 390 px, and `tests/table/fight-figure.spec.ts` in
+  both engines. Books, relay, studio and the hosted Lighthouse untouched.
 - Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: being designed.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
