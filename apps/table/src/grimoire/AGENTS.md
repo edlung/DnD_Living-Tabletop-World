@@ -32,7 +32,8 @@ Every screen of the table client since 2026-12-23 (ADR 0120). Owner's words
   its canvases along (`world/still.ts`). `tests/table/no-blink.spec.ts` looks at every frame; for a new kind of change film it with
   `~/.claude/skills/ui-layout-audit/flicker.mjs`.
 - **`player/`** the phone: `field.ts` the board in the hero's turn (ADR 0116); `sheet.ts` is another face over `../player/card.ts` (`mountPlayer(…, face)`).
-- **Every campaign has its own dress.** `looks/dresses.ts` names its letters, wax, lamps and air;
+- **Every campaign has its own dress.** `looks/dresses.ts` names its letters, wax, lamps and air (the letters
+  themselves are `looks/faces.ts`; how wide their longest heading is, `--longest` in `styles/faces.css`);
   `dress.ts` puts them on the page as the styles' named colours and materials (`--red`, `--wax`,
   `--a-page`…), so a style names a colour, never writes one. Cloth, paper, ribbon, tray and dice come
   from the pack; the altarpiece, the portrait's frame, the table top, the cover, six things for the

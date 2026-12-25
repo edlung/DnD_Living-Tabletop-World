@@ -1,7 +1,16 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Campaign } from '../../data.ts';
-import { itemsOf, layOut, lengthOf, nextItem, partOf, sentences, type Item } from './script.ts';
+import {
+  asksLine,
+  itemsOf,
+  layOut,
+  lengthOf,
+  nextItem,
+  partOf,
+  sentences,
+  type Item,
+} from './script.ts';
 
 const page = {
   key: 'yard-1',
@@ -60,6 +69,27 @@ describe("the story's spread", () => {
     expect(nextItem(items, [])).toBe(0);
     expect(nextItem(items, [0, 1])).toBe(2);
     expect(nextItem(items, [0, 1, 2, 3])).toBe(3);
+  });
+
+  it('puts what they will ask in one line with one stop, statements too', () => {
+    expect(asksLine(['Кто вы?', 'Что здесь было?'])).toBe('Спросят: кто вы; что здесь было.');
+    expect(asksLine(['Вы за них расписались.', 'Отзовите подпись сейчас.'])).toBe(
+      'Спросят: вы за них расписались; отзовите подпись сейчас.',
+    );
+    expect(asksLine(['Прикажите им!', 'Мы обещаем…', 'Где он?'])).toBe(
+      'Спросят: прикажите им!; мы обещаем…; где он.',
+    );
+    // The line takes no stop after a mark that closes it, and leaves three dots alone.
+    expect(asksLine(['Где он?', 'Прикажите им!'])).toBe('Спросят: где он; прикажите им!');
+    expect(asksLine(['Мы обещаем…'])).toBe('Спросят: мы обещаем…');
+    expect(asksLine(['Мы обещаем...'])).toBe('Спросят: мы обещаем...');
+    // Only the last sentence of a question loses its mark.
+    expect(asksLine(['Вот листы. Мы видели их у столба.', 'А жители? Им есть куда идти?'])).toBe(
+      'Спросят: вот листы. мы видели их у столба; а жители? им есть куда идти.',
+    );
+    expect(asksLine([])).toBe('');
+    const items = itemsOf(campaign, { kind: 'scene', chapter: 1, page: 0 });
+    expect(items[1]?.passages.at(-1)).toEqual({ as: 'asks', text: 'Спросят: кто вы.' });
   });
 
   it('cuts only between sentences', () => {
