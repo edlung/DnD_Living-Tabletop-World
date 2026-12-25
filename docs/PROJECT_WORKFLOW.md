@@ -32,8 +32,21 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - Owner: «Я хочу добавить функцию создания индивидуального игрока с генерацией портретов и истории персонажа, а также
   чтобы он гармонично вливался в книгу», with four answers (`reviews/OWNER_HERO_STUDIO_2026-12-25.json`). Work order
   `work-orders/HERO_STUDIO_2026-12-25.md`, ADR 0126, report `reports/HERO_STUDIO_2026-12-25.md`.
-- Built on branch `claude/hero-studio`. Not part of the answers: a merge, a deployment, keys on the server. The feature needs its
-  own server (`apps/studio`) and says nothing of itself on a site without one.
+- **Merged 2026-12-25** (pull request 282, main 7f3e350fb, CI green on the request) and **deployed** the same evening on his words
+  «После слияния деплой» and «всем этим займешься ты»: static release `7f3e350fbae6` (the live release `17f021f3c1af` with two files
+  changed and three new, 18,321 files compared, the Lighthouse folder identical) and the studio, `/opt/ltw-studio`, image
+  `ltw-studio:7f3e350fbae6`, behind `/studio/*` of the site. The keys (OpenAI and Anthropic) the owner put on the server himself.
+- One hero was made whole on the site with the real providers: 2.5 minutes, $0.31. It showed that «она» was chosen beforehand on
+  the player's first page, so a grey fisherman was painted as a woman; now the player says «она» or «он» before the next page opens.
+
+## Request — a daily copy of the heroes and the tables, 2026-12-25
+
+- `/opt/ltw-studio/data` and `/opt/ltw-relay/tables`, the game's only data that lives on the VPS, had no copy. A script,
+  a systemd service and a timer in `apps/studio/deploy/backup/`; how it works and how to restore:
+  `apps/studio/AGENTS.md`, "The daily copy". Copies stay on the same machine; another place is the owner's separate word.
+- **Installed 2026-12-25** on the owner's «Да, установить»: the timer is active, the first archives (2 files of the
+  studio, 10 tables, 9.4 KB together) were unpacked aside and every file's SHA-256 equals the live one. `restore` was
+  rehearsed on the server over a temporary folder with a stand-in for docker, not against the working containers.
 
 ## Request — the rest of the library (stage D), 2026-12-24
 
@@ -105,6 +118,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   one phrase, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,956 files by SHA-256, the hosted
   Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a
   laptop (378, 358 and 442) without an error. Relay and studio untouched.
+- **How many foes a party meets** (ADR 0127, the owner's request of 2026-12-25 in
+  `reviews/OWNER_FOES_BY_PARTY_2026-12-25.json`), pull request of `claude/foes-by-party`: every fight of the shelf rolled
+  with dice for each number of foes (`scripts/fight-dice`); eleven fights of nine books have other numbers, and at tables
+  of six to eight the foes are again the people the book names.
 - Series 10 — «Корона Последнего Угля», «Бархатный Реестр», «Завещание Пепла»: written, with the critics and the
   proof-readers. With it come the fights of twelve finished books as the app plays them (`claude/library-fights`).
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
@@ -195,13 +212,45 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   routes and detours; every difficulty, clue, handout and fight number agrees), and the one slip
   it found on the book's side — Ильер in the Bazaar's scene instead of the glassmaker — is
   corrected. `growth.json` is read with each book's rework in stages C and D, not as a pass of its
-  own. Not merged, not deployed.
+  own. Merged 2026-12-22 on the owner's «Слить все три» (pull requests 260, 261 and 262, main
+  5a6585fc5, CI green).
 - The two iPad journeys: `groups.spec.ts:170` waited for a card that was already on the screen and
   left before the hero was kept (pull request 260, the journey only); `holds.spec.ts:106` did not
   fail in 260 runs under load and a slow network, and nothing was changed for it.
-- Open: the pilot of stage C («Поддельная весна», «Бюро украденного дождя», «Десятина пепельных
-  рыцарей») is in work; stage D waits for the owner's check of it; `editions/illustrated` keeps
-  the old texts until it is regenerated as a whole.
+- Pull request 255 («Приговор под копирку») is merged (main ce3804c32).
+- **Deployed 2026-12-22** on the owner's «Слить и выложить»: pull requests 264 and 265 merged (main
+  7f518dd26) and the site moved to static release `7f518dd26046` — the release `703af5a10f24` with
+  52 files replaced or added: six books («Приговор под копирку», «Турнир под Кедровой Луной»,
+  «Почта Красной Дюны», «Сад украденной зимы», «Маяк», «Сломанное колесо»), the table's client with
+  the place for a master sheet, the shelf's index and the 40 illustrated session pages without «Если
+  Если». Checked: 18,024 files by SHA-256, the live Lighthouse folder byte for byte as before, the
+  six books opened in clean browsers with their new texts and no errors, 28 table
+  journeys and 4 edition journeys against the site.
+- **Stage C — the pilot of three books, merged and deployed 2026-12-22:** «Десятина пепельных
+  рыцарей» (pull request 266), «Поддельная весна» (267), «Бюро украденного дождя» (268). Each was
+  reworked in three rounds, read after the first two by an independent critic with the review's own
+  brief, and read whole once more by a proof-reader who repaired and did not judge. Last readings,
+  before the third round (plot / twists / descriptions / dialogue / branches / play): 7/7/8/7/7/6,
+  8/7/8/8/7/7 and 7/6/8/8/6/6, no critical finding; the review had given 4/2/7/6/4/3, 4/3/7/7/4/3
+  and 4/5/7/6/4/4. The readings were made by another model than the review: on the unchanged text of
+  «Поддельная весна» it gave 5/4/7/6/4/4, so about a point of the weak aspects' rise is the model.
+  Nobody has played the books at a table.
+- Made for the pilot and used by the roll-out: the table shows a book's «Лист мастера» under
+  «Начало» and on every evening's opening (pull request 265); the audit asks that a script calls
+  for the roll before the steps that hang on it (264). Both merged and deployed.
+- What the pilot taught: a scene's script may be replaced whole (`steps.py`) and has to be once its
+  check decides something; the faults that came back in every book were texts read aloud written
+  for one lucky branch, promises no later evening paid, an ending or a state left out, and a secret
+  a player's obvious question opens. By the agents'
+  own counts a book took about two million tokens with its readings, the first writers' part not
+  counted.
+- **The pilot's books deployed 2026-12-22** on the owner's «слить и выложить» after the reading pages
+  were sent to him (main 77f70e899): static release `77f70e89926b`, the release before it with five
+  files replaced (the three `book.json`, `packs/index.json`, `sw.js`). Checked: 18,024 files by
+  SHA-256; all 24 evenings and 72 scenes of the three books opened on the site in an iPad browser
+  with no errors; `pnpm run lighthouse:check-vps` passes.
+- Open: stage D, the roll-out to the other books, waits for the owner's word;
+  `editions/illustrated` keeps the old texts until it is regenerated as a whole.
 
 ## Request — a short campaign for one player, 2026-12-20
 

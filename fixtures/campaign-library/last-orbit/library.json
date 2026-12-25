@@ -14,33 +14,33 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "7923fcf774ee26241812c49985a4b68b1537775c75f5cda4e4aeb7f67d3b4ca2"
+   "digest": "1ee4557c27062f40d434e8ed29aa783308c171d1bb669dd07d2a03f8014cf303"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "10f76c60beb9f7c157ffec3e418d787bea4233ba063bbda433a8e16d1b3930df"
+   "digest": "f8f8a082e9f627933bf0b7ae2c9a9e1a988d1add0d04bee68fea26393884b086"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "1bd7da9249fa5f6d6ae6fdc1e753c7c29319ef0111f4662bbf2002fbd2061b18"
+   "digest": "11f9e857ed128ee63c5f68777787fd8433fa6585bddecd5862fa19d29b190881"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "3ff0193adb8a9bf55b006a9b804b82bad0ee9527c68816171fe4acad7428d06d"
+   "digest": "aa12a448bff27c0d5aef05972e0b8a3cf839a102f6e46b1cefe713bcca852ce5"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "c78d8a6feb6df54e1f1e4766dcd3bee9a8f2fb7c52ffb424bee2cc1f6947a83f"
+  "sha256": "da976a42ddb705c720ee766b24c622fa746b3194be8f100451600865104b737e"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1423,8 +1423,6 @@
      "line-one-foe-2",
      "line-one-foe-3",
      "line-one-foe-4",
-     "line-one-foe-5",
-     "line-one-foe-6",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3"
@@ -1435,9 +1433,6 @@
      "line-one-foe-3",
      "line-one-foe-4",
      "line-one-foe-5",
-     "line-one-foe-6",
-     "line-one-foe-7",
-     "line-one-foe-8",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3"
@@ -1449,9 +1444,6 @@
      "line-one-foe-4",
      "line-one-foe-5",
      "line-one-foe-6",
-     "line-one-foe-7",
-     "line-one-foe-8",
-     "line-one-foe-9",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3",
@@ -1465,7 +1457,6 @@
      "line-one-foe-5",
      "line-one-foe-6",
      "line-one-foe-7",
-     "line-one-foe-8",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3",
@@ -1494,8 +1485,6 @@
      "line-one-foe-2",
      "line-one-foe-3",
      "line-one-foe-4",
-     "line-one-foe-5",
-     "line-one-foe-6",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3"
@@ -1506,9 +1495,6 @@
      "line-one-foe-3",
      "line-one-foe-4",
      "line-one-foe-5",
-     "line-one-foe-6",
-     "line-one-foe-7",
-     "line-one-foe-8",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3"
@@ -1520,9 +1506,6 @@
      "line-one-foe-4",
      "line-one-foe-5",
      "line-one-foe-6",
-     "line-one-foe-7",
-     "line-one-foe-8",
-     "line-one-foe-9",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3",
@@ -1536,7 +1519,6 @@
      "line-one-foe-5",
      "line-one-foe-6",
      "line-one-foe-7",
-     "line-one-foe-8",
      "hull-walk-foe-1",
      "hull-walk-foe-2",
      "hull-walk-foe-3",

@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily copy of the LTW heroes and tables
+
+[Timer]
+# After the neighbours' own (02:00 to 03:55); a missed run starts when the server is up again.
+OnCalendar=*-*-* 04:20:00 UTC
+Persistent=true
+Unit=ltw-backup.service
+
+[Install]
+WantedBy=timers.target

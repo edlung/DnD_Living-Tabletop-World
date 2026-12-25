@@ -41,8 +41,11 @@ async function phoneFor(browser: Browser, address: string): Promise<Page> {
 }
 
 /** Everything a player does until the hero lies in the master's hands. */
-async function makeHero(phone: Page, name: string): Promise<void> {
+async function makeHero(phone: Page, name: string, spoken: 'f' | 'm' = 'f'): Promise<void> {
   await phone.locator('[data-who="name"]').fill(name);
+  // Nobody guesses for the player: the way on opens with «она» or «он».
+  await expect(phone.locator('.seal[data-act="m-page"]')).toBeDisabled();
+  await phone.locator(`[data-act="m-gender"][data-to="${spoken}"]`).click();
   await phone.locator('[data-act="m-class"][data-to="wizard"]').click();
   await phone.locator('.seal[data-act="m-page"]').click();
   await phone.locator('[data-who="look"]').fill('Рыжая коса, большие очки, синее пальто.');
@@ -84,6 +87,7 @@ test('a player makes a hero, the master takes them in, and they sit at the table
   // The phone goes on to the sheet by itself, with the story and the hero's own path.
   await expect(phone.locator('.p-name h1')).toHaveText('Нюта Карта', { timeout: 20_000 });
   await waitForLinkedPhone(phone);
+  await expect(phone.locator('.p-seat')).toHaveText('за столом', { timeout: 15_000 });
   await phone.locator('.p-tabs [data-page="diary"]').click();
   await phone.locator('.made-story summary').click();
   await expect(phone.locator('.made-story')).toContainText('стрелка');
@@ -100,11 +104,13 @@ test('a player makes a hero, the master takes them in, and they sit at the table
 test('the master hands a hero back with a word, and lets an invitation go', async ({
   page,
   browser,
-}) => {
+}, info) => {
+  // The other browser's run may stand in the same list at the same moment.
+  const name = `Пётр ${info.project.name}`;
   await openBook(page);
   await openStudio(page);
   const phone = await phoneFor(browser, await invited(page));
-  await makeHero(phone, 'Пётр Весло');
+  await makeHero(phone, name, 'm');
   await expect(page.locator('[data-act="g-made-take"]')).toBeVisible({ timeout: 15_000 });
   await page.locator('[data-made="word"]').fill('У нас уже есть волшебник, выбери другое.');
   await press(page, '[data-act="g-made-back"]');
@@ -121,7 +127,7 @@ test('the master hands a hero back with a word, and lets an invitation go', asyn
   await press(page, '[data-act="g-made-drop"]');
   await expect(page.locator('[data-act="g-made-drop"]')).toContainText('Точно убрать?');
   await press(page, '[data-act="g-made-drop"]');
-  await expect(page.locator('.leaf.l')).not.toContainText('Пётр Весло');
+  await expect(page.locator('.leaf.l')).not.toContainText(name);
   await expect(phone.locator('.maker-note.is-bad')).toContainText('приглашения больше нет', {
     timeout: 15_000,
   });
@@ -136,6 +142,7 @@ test('what the painter will not paint is said in plain words, and a reload loses
   await openStudio(page);
   const phone = await phoneFor(browser, await invited(page));
   await phone.locator('[data-who="name"]').fill('Кто-то');
+  await phone.locator('[data-act="m-gender"][data-to="m"]').click();
   await phone.locator('.p-tabs [data-to="portrait"]').click();
   await expect(phone.locator('[data-act="m-paint"]')).toBeDisabled();
   await phone.locator('[data-who="look"]').fill('такое, что нельзя рисовать');

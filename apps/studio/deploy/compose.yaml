@@ -18,7 +18,7 @@ services:
       PORT: '8080'
     ports: ['${STUDIO_PUBLISH:-127.0.0.1:18483}:8080']
     volumes:
-      # Owned by uid 1000: heroes/, pictures/, codes.json, ledger.jsonl. Backed up like the relay's tables.
+      # Owned by uid 1000: heroes/, pictures/, codes.json, ledger.jsonl. Copied every day (backup/).
       - ./data:/data
     read_only: true
     tmpfs: [/tmp]

@@ -28,14 +28,14 @@
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "145c19aefff596dcfb7f6941022e336bf2259702db771833815b0ac7486961f9"
+   "digest": "c595a4a5eb5df99277a16616980e781f5bc4cd2a9f8fe91959acdf554b3033d4"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "952790334ed1ab7880eaca36842ee411a3473a997e1e64b470c9c7ef094474ca"
+   "digest": "d1489f3e640d8352ff8e82e0dcf280ab212291b6e814b2c6c675cee3ce4ff668"
   }
  ],
  "book": {
@@ -1158,8 +1158,8 @@
      "six-strokes-foe-2"
     ],
     "7-players": [
+     "first-supper-foe-3",
      "first-supper-foe-4",
-     "first-supper-foe-5",
      "garden-glass-foe-1",
      "garden-glass-foe-2",
      "garden-glass-foe-3",
@@ -1169,8 +1169,8 @@
      "six-strokes-foe-3"
     ],
     "8-players": [
+     "first-supper-foe-3",
      "first-supper-foe-4",
-     "first-supper-foe-5",
      "garden-glass-foe-1",
      "garden-glass-foe-2",
      "garden-glass-foe-3",
@@ -1212,8 +1212,8 @@
      "six-strokes-foe-2"
     ],
     "7-players": [
+     "first-supper-foe-3",
      "first-supper-foe-4",
-     "first-supper-foe-5",
      "garden-glass-foe-1",
      "garden-glass-foe-2",
      "garden-glass-foe-3",
@@ -1223,8 +1223,8 @@
      "six-strokes-foe-3"
     ],
     "8-players": [
+     "first-supper-foe-3",
      "first-supper-foe-4",
-     "first-supper-foe-5",
      "garden-glass-foe-1",
      "garden-glass-foe-2",
      "garden-glass-foe-3",
@@ -1265,7 +1265,7 @@
     "7-players": [
      "first-supper-foe-1",
      "first-supper-foe-2",
-     "first-supper-foe-3",
+     "first-supper-foe-6",
      "niche-guards-foe-1",
      "niche-guards-foe-2",
      "niche-guards-foe-3",
@@ -1274,7 +1274,7 @@
     "8-players": [
      "first-supper-foe-1",
      "first-supper-foe-2",
-     "first-supper-foe-3",
+     "first-supper-foe-6",
      "niche-guards-foe-1",
      "niche-guards-foe-2",
      "niche-guards-foe-3",
@@ -1312,7 +1312,7 @@
     "7-players": [
      "first-supper-foe-1",
      "first-supper-foe-2",
-     "first-supper-foe-3",
+     "first-supper-foe-6",
      "niche-guards-foe-1",
      "niche-guards-foe-2",
      "niche-guards-foe-3",
@@ -1321,7 +1321,7 @@
     "8-players": [
      "first-supper-foe-1",
      "first-supper-foe-2",
-     "first-supper-foe-3",
+     "first-supper-foe-6",
      "niche-guards-foe-1",
      "niche-guards-foe-2",
      "niche-guards-foe-3",
