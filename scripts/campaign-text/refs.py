@@ -106,13 +106,16 @@ def forms(of: str) -> re.Pattern:
 
 def names_in(book: dict) -> list[list[dict]]:
     """The people each scene names, by every capitalised word of a name in its case forms. A stem two
-    people share, and a word the scenes also write in lower case (a trade), names nobody."""
+    people share, and a word the scenes also write in lower case (a trade), names nobody; a word that
+    is one person's name whole is not another's in a case form («Бела», «Пика Белая Кромка»)."""
     texts = [page['text'] for chapter in book['chapters'] for page in chapter['pages']]
     corpus = '\n'.join(texts)
     owners: dict[str, list[str]] = {}
+    whole: dict[str, set[str]] = {}
     for person in book['people']:
         for word in re.split(r'[\s-]+', person['name']):
             of = stem(word)
+            whole.setdefault(word, set()).add(person['key'])
             if not re.fullmatch('[А-ЯЁ][а-яё]+', word) or len(of) < 2:
                 continue
             if not forms(of[0].lower() + of[1:]).search(corpus) and person['key'] not in owners.setdefault(of, []):
@@ -123,7 +126,8 @@ def names_in(book: dict) -> list[list[dict]]:
         found: dict[str, set] = {}
         for key, pattern in patterns:
             for match in pattern.finditer(text):
-                found.setdefault(key, set()).add(match.group())
+                if key in whole.get(match.group(), {key}):
+                    found.setdefault(key, set()).add(match.group())
         out.append([{'person': p['key'], 'words': sorted(found[p['key']])[:16]}
                     for p in book['people'] if p['key'] in found])
     return out
