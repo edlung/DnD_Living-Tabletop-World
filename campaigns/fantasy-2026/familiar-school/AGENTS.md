@@ -1,33 +1,26 @@
-# Familiar School — authored sources
+# Школа перепутанных фамильяров
 
-Scope: `work-orders/FANTASY_TEN_2026-11-08.md` and
-`scripts/fantasy-campaigns/CONTENT_CONTRACT.md`. Read this README and only the
-needed source fields. This author owns this slug directory only.
+Область автора — только этот каталог. Стандарт текстов: `../../../docs/CAMPAIGN_TEXT_STANDARD.md`,
+инструменты: `../../../scripts/campaign-text/AGENTS.md`.
 
-Preserve the current plot: deliberate blockade by Kren and his willing helpers,
-field sorties from a safe school, concrete interventions protecting other pairs.
-No link-eating creature, alternative food, bait, portal home, tournament, compulsory
-exam or repair of ancient infrastructure. Both portable frames are physically
-vulnerable. Early success remains success; no replacement captives or hidden frames.
-
-Sources are original authored preparation, not executed history or runtime AI output.
-Future outcomes are conditional. The World Engine and DM retain their authority.
-Familiar assistance is narrative, never automatic pet mechanics or unsupported attacks.
-The first three prepared heroes are sufficient; all six party sizes remain supported.
-
-The whole directory is DM-private. Keep player-facing fields free of secrets.
-NPC `secret` and `knows` must contain only personal observations, received statements
-and clearly marked beliefs; never reveal unknown truth by saying an NPC does not know it.
-Keep author explanations in `world.truth`, `boundary`, `reveal` and session DM material.
-Release handouts only after their actual unlock condition is met.
-
-All JSON stays below 500 lines and each textual statement below 1800 characters.
-Sessions remain split into four files with two evenings each. Preserve three developed
-scenes per evening, real no-roll alternatives and honest timing including breaks.
-Run the exact `verifySource` command from README after source edits, then check reference
-integrity, entity-key collisions including generated foe IDs, scene volume and timing.
-
-The parent integrator owns generated packages, six variants, HTML, shared catalog and
-collection comparison. Do not edit shared files or other campaigns, invoke services,
-spawn additional agents, install dependencies, generate images or perform live activation.
-Requested provenance is `gpt-6-astra` / `max`; no provider attestation or human playtest claim.
+- Начинайте с README и листа мастера (`source/table-guide.json`), затем читайте только нужные поля `source/*.json`.
+- Три правила нитки стоят одинаковым смыслом на листе мастера, в `world.json` `truth` и в README. Меняете одно —
+  меняйте все. Каждый новый случай сверяйте: кому рядом (на расстоянии крика) было хуже всех?
+- Правила находит стол, а не мастер. До пятого вечера на вопрос «почему он бежит к чужим?» в шагах стоит честная
+  реплика, которая ничего не объясняет: «Надо было. Не знаю зачем», «Отвычка», «Ноги помнят».
+- Ни один текст, который игроки видят до игры (завязка, границы, советы столу, карточки героев), и ни одна подсказка
+  путей на вечерах 1–5 не говорит, что рама отвязывает, и не намекает на Крена. Рядом с каждым знаком о нём стоит
+  простое объяснение.
+- Путаница — единственный счётчик, от 1 до 6. Где она меняется, шаг говорит, на сколько и почему; заметка вечера
+  говорит, сколько может стоять. Таблица — в README, те же числа на листе мастера.
+- Спутник принадлежит игроку, говорит за него сосед. Ни один поворот не отнимает его, если стол не видел раньше, как
+  этого избежать.
+- Смешное до пятого вечера, тихое после. Никого не учат чувствам: «мне нужно» — это и «воды», и «посвети».
+- О том, что зовёт Мила, говорят вещи: скамейка, чердак, колодец, час. Признаваться её никто не просит.
+- Часы: закат в половине девятого; час стоит в начале первого шага каждой сцены и её описания.
+- Концовки стоят целиком в шагах последней сцены, `world.json` `endings` повторяет их условия.
+- Между Ушами открытое небо и старые ступени: важно не пролететь, а пройти шагом.
+- Первые три героя достаточны; класс и заклинание не являются ключами. Обнаружение магии показывает свечение вокруг
+  каждого, кто прошёл через раму, и вокруг Крена; объяснения не даёт.
+- Копии (пакеты, книга, HTML) меняются только инструментами `scripts/campaign-text/`. Не активируйте кампанию в базе
+  и не публикуйте каталог целиком. Не приписывайте проверке инструментами человеческое прохождение.
