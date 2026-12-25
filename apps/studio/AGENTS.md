@@ -31,5 +31,8 @@ part of the product with keys, money and models; the table works whole without i
 
 `/opt/ltw-studio`: `compose.yaml`, `.env` (mode 600, the owner's keys), `data/` (uid 1000). The image is built from the
 repository's root (`deploy/Dockerfile`). The edge Caddy sends `/studio/*` to `STUDIO_PUBLISH` before the static site, as it
-does `/relay/*`. The owner's commands: `docker compose exec studio node src/cli.ts new "Стол по пятницам" 6`.
+does `/relay/*`. The settings without secrets are in `settings.env`, apart from the keys, so that the owner can write `.env` anew:
+`docker compose --env-file settings.env --env-file .env up -d`. A new version: load the image, change `STUDIO_TAG`, the same command.
+The server prunes images no container uses every night. The owner's commands:
+`docker exec ltw-studio-studio-1 node src/cli.ts new "Стол по пятницам" 6`.
 Deployment and the keys are the owner's.
