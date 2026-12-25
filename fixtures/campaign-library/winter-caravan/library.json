@@ -14,26 +14,26 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "393c471b6624080e2b37723889ee0e0c16f7399d8118706087841a66bb08b00b"
+   "digest": "46a07810e0dced85d8957a0c5e5f15685f69af5d4f3e0700fdb2262d159b083d"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "234834f84376cfe4715c5ae8310391b74180eedbc5c1093ddef529cae800485b"
+   "digest": "ccd135642424e908251f2fd12acf23dcddeac426d182c0f6a79b4bca739c45f8"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a8dd3bdc1cecf9eeb98af203317867c3ee18053cb97f4da6d08ed4f2e740c9a3"
+   "digest": "4904afa05ca07ffe3ff0c487d6f10661c954bbc7176c10577e227424269f25dd"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "8300e8f5396dd2009cde378df8a4646405228a39501eb74db593c0a48686dec7"
+  "sha256": "d96ad8c1b7b429cbf76d0956db8e1466e4bc9215a3f285193825a671355e645a"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -977,7 +977,6 @@
      "pack-on-the-ford-foe-3",
      "pack-on-the-ford-foe-4",
      "pack-on-the-ford-foe-5",
-     "pack-on-the-ford-foe-6",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",
@@ -997,7 +996,6 @@
      "pack-on-the-ford-foe-4",
      "pack-on-the-ford-foe-5",
      "pack-on-the-ford-foe-6",
-     "pack-on-the-ford-foe-7",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",
@@ -1020,7 +1018,6 @@
      "pack-on-the-ford-foe-5",
      "pack-on-the-ford-foe-6",
      "pack-on-the-ford-foe-7",
-     "pack-on-the-ford-foe-8",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",
@@ -1057,7 +1054,6 @@
      "pack-on-the-ford-foe-3",
      "pack-on-the-ford-foe-4",
      "pack-on-the-ford-foe-5",
-     "pack-on-the-ford-foe-6",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",
@@ -1077,7 +1073,6 @@
      "pack-on-the-ford-foe-4",
      "pack-on-the-ford-foe-5",
      "pack-on-the-ford-foe-6",
-     "pack-on-the-ford-foe-7",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",
@@ -1100,7 +1095,6 @@
      "pack-on-the-ford-foe-5",
      "pack-on-the-ford-foe-6",
      "pack-on-the-ford-foe-7",
-     "pack-on-the-ford-foe-8",
      "strange-burrow-foe-3",
      "strange-burrow-foe-4",
      "strange-burrow-foe-5",

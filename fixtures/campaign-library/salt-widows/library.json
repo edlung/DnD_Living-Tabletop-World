@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "f07dbe937b9fe5e0bfbbaa684e04854edbcc0febb5e7f70ceef5d3c7b244c9b4"
+   "digest": "e900c0a94c79b17f4f23192e14ae5e76f8b54c2fb873eb3ce5de8c07a5950a9d"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "0fb93d74f6f835b1403119188f79075eb39bac1e2226dda0f33f019895fa25c8"
+   "digest": "dee51bd3e343de5ffbcac7d64a50d98e52da281719e9baba0904fffaeb3cb863"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "ea80026f8b4c879cc56e8fcaa1bc6e1dbb2fc1f80aac5cd4279d9335ca14e9eb"
+   "digest": "5defa8da562548675d3b374ae73a3b7ba4313c72d65c0f362d5b2f796c50ca4a"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "2cf69cf41c3d9ddeaa0f8ed7fd05dd376a0abd5ab1143f13aa39324bb9b26f20"
+   "digest": "ef7f7978690a975af2f77c3e4e21d7db5af80f31f87fe0022f8495dab1540340"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "d29a1ff0525da9b26f6c5967f3467fc9dd7d534389f90ac214dd1e338a9e66c7"
+   "digest": "f2059ea4db411b4461013b086a7ce07a511c636cf070a59aab410837bba84a0c"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "d99f0977a08f647bfc9ca41944d5bfa5ebb3af0068420222ab1ff74183b1b1c8"
+  "sha256": "c09a3d05fda5767f1845fc899b0e38a73a21162606fab124ef19b6456125fea2"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1446,56 +1446,45 @@
      "net-deck-foe-2",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4"
+     "night-boarders-foe-3"
     ],
     "4-players": [
      "net-deck-foe-1",
      "net-deck-foe-2",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5"
+     "night-boarders-foe-3"
     ],
     "5-players": [
      "net-deck-foe-1",
      "net-deck-foe-2",
-     "net-deck-foe-3",
+     "net-deck-foe-7",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4"
+    ],
+    "6-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-7",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5"
+    ],
+    "7-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-7",
+     "net-deck-foe-8",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
      "night-boarders-foe-3",
      "night-boarders-foe-4",
      "night-boarders-foe-5",
      "night-boarders-foe-6"
-    ],
-    "6-players": [
-     "net-deck-foe-1",
-     "net-deck-foe-2",
-     "net-deck-foe-3",
-     "night-boarders-foe-1",
-     "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5",
-     "night-boarders-foe-6",
-     "night-boarders-foe-7",
-     "night-boarders-foe-8"
-    ],
-    "7-players": [
-     "net-deck-foe-1",
-     "net-deck-foe-2",
-     "net-deck-foe-3",
-     "net-deck-foe-4",
-     "night-boarders-foe-1",
-     "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5",
-     "night-boarders-foe-6",
-     "night-boarders-foe-7",
-     "night-boarders-foe-8",
-     "night-boarders-foe-9"
     ]
    },
    "file": "token-raider.webp",
@@ -1520,56 +1509,45 @@
      "net-deck-foe-2",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4"
+     "night-boarders-foe-3"
     ],
     "4-players": [
      "net-deck-foe-1",
      "net-deck-foe-2",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5"
+     "night-boarders-foe-3"
     ],
     "5-players": [
      "net-deck-foe-1",
      "net-deck-foe-2",
-     "net-deck-foe-3",
+     "net-deck-foe-7",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4"
+    ],
+    "6-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-7",
+     "night-boarders-foe-1",
+     "night-boarders-foe-2",
+     "night-boarders-foe-3",
+     "night-boarders-foe-4",
+     "night-boarders-foe-5"
+    ],
+    "7-players": [
+     "net-deck-foe-1",
+     "net-deck-foe-2",
+     "net-deck-foe-7",
+     "net-deck-foe-8",
      "night-boarders-foe-1",
      "night-boarders-foe-2",
      "night-boarders-foe-3",
      "night-boarders-foe-4",
      "night-boarders-foe-5",
      "night-boarders-foe-6"
-    ],
-    "6-players": [
-     "net-deck-foe-1",
-     "net-deck-foe-2",
-     "net-deck-foe-3",
-     "night-boarders-foe-1",
-     "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5",
-     "night-boarders-foe-6",
-     "night-boarders-foe-7",
-     "night-boarders-foe-8"
-    ],
-    "7-players": [
-     "net-deck-foe-1",
-     "net-deck-foe-2",
-     "net-deck-foe-3",
-     "net-deck-foe-4",
-     "night-boarders-foe-1",
-     "night-boarders-foe-2",
-     "night-boarders-foe-3",
-     "night-boarders-foe-4",
-     "night-boarders-foe-5",
-     "night-boarders-foe-6",
-     "night-boarders-foe-7",
-     "night-boarders-foe-8",
-     "night-boarders-foe-9"
     ]
    },
    "file": "token-raider--figure.webp",
@@ -1596,15 +1574,15 @@
      "net-deck-foe-3"
     ],
     "5-players": [
-     "net-deck-foe-4"
+     "net-deck-foe-3"
     ],
     "6-players": [
-     "net-deck-foe-4",
-     "net-deck-foe-5"
+     "net-deck-foe-3",
+     "net-deck-foe-4"
     ],
     "7-players": [
-     "net-deck-foe-5",
-     "net-deck-foe-6"
+     "net-deck-foe-3",
+     "net-deck-foe-4"
     ]
    },
    "file": "token-harpooner.webp",
@@ -1631,15 +1609,15 @@
      "net-deck-foe-3"
     ],
     "5-players": [
-     "net-deck-foe-4"
+     "net-deck-foe-3"
     ],
     "6-players": [
-     "net-deck-foe-4",
-     "net-deck-foe-5"
+     "net-deck-foe-3",
+     "net-deck-foe-4"
     ],
     "7-players": [
-     "net-deck-foe-5",
-     "net-deck-foe-6"
+     "net-deck-foe-3",
+     "net-deck-foe-4"
     ]
    },
    "file": "token-harpooner--figure.webp",

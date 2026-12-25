@@ -1378,7 +1378,7 @@
       }
     },
     {
-      "key": "first-supper-foe-3",
+      "key": "first-supper-foe-6",
       "kind": "creature",
       "name": "Голос из стены 3",
       "description": "Бледная фигура в дорожном плаще старого покроя, лицо как пар над чашкой. Поёт на одной ноте чужое имя и тянет руки к огню.",
@@ -1433,7 +1433,7 @@
       }
     },
     {
-      "key": "first-supper-foe-4",
+      "key": "first-supper-foe-3",
       "kind": "creature",
       "name": "Слуга с подносом 1",
       "description": "Ливрея без пуговиц, белые перчатки, вместо лица гладкая зашитая ткань. Пустой поднос держит перед собой, через руку перекинута белая салфетка.",
@@ -1501,7 +1501,7 @@
       }
     },
     {
-      "key": "first-supper-foe-5",
+      "key": "first-supper-foe-4",
       "kind": "creature",
       "name": "Слуга с подносом 2",
       "description": "Ливрея без пуговиц, белые перчатки, вместо лица гладкая зашитая ткань. Пустой поднос держит перед собой, через руку перекинута белая салфетка.",
@@ -5897,7 +5897,7 @@
           }
         },
         {
-          "entity": "first-supper-foe-3",
+          "entity": "first-supper-foe-6",
           "side": "hostile",
           "position": {
             "x": 6,
@@ -5905,7 +5905,7 @@
           }
         },
         {
-          "entity": "first-supper-foe-4",
+          "entity": "first-supper-foe-3",
           "side": "hostile",
           "position": {
             "x": 9,
@@ -5913,7 +5913,7 @@
           }
         },
         {
-          "entity": "first-supper-foe-5",
+          "entity": "first-supper-foe-4",
           "side": "hostile",
           "position": {
             "x": 5,

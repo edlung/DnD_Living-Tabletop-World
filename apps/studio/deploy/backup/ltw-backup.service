@@ -1,0 +1,24 @@
+[Unit]
+Description=Daily copy of the LTW heroes and tables
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -IB /usr/local/lib/ltw-backup/backup.py make
+UMask=0077
+Nice=15
+IOSchedulingClass=idle
+TimeoutStartSec=30min
+# It reads two folders and writes to two. The studio's keys lie beside the first one: here they cannot be opened.
+InaccessiblePaths=-/opt/ltw-studio/.env
+ProtectSystem=strict
+ReadWritePaths=/var/backups/ltw-studio /var/backups/ltw-relay
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=CAP_DAC_READ_SEARCH
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
