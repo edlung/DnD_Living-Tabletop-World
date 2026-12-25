@@ -73,11 +73,15 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
   (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (373, 363 and 397)
   without an error. Relay untouched.
-- Series 6 — «После последнего раунда», «Двор мотыльковых масок», «Касса забастовки»: finished 2026-12-25, in
-  review as a pull request from `claude/library-rollout-6`; merged and deployed on green checks by the owner's
-  standing word.
-- Series 7 — «Музей ненаступившего завтра», «Школа перепутанных фамильяров», «Море бумажных островов»: written,
-  with the critics.
+- Series 6 — «После последнего раунда», «Двор мотыльковых масок», «Касса забастовки»: **merged 2026-12-25** (pull
+  request 279, main 08c840c69, CI green on the request) and **deployed** the same day as static release
+  `08c840c69551`: `948e270b5197` with six files replaced (the three `book.json`, `packs/index.json`,
+  `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
+  (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (361, 386 and 382)
+  without an error. Relay untouched.
+- Series 7 — «Музей ненаступившего завтра», «Школа перепутанных фамильяров», «Море бумажных островов»: with the
+  second critics. Series 8 — «Дракон уходит на покой», «Экспресс „Тысяча Желудей“», «Тайна Лунной Жемчужины»:
+  being designed.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
