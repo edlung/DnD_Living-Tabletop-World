@@ -34,7 +34,7 @@ import {
 import { pressDeed } from './deeds.ts';
 import { layOnTable, takeBack } from './casting.ts';
 import { closedToday, toClosing } from './closing.ts';
-import { burstWaits, standAside, slipAbout } from './fight-leaf.ts';
+import { burstWaits, slipAbout } from './fight-leaf.ts';
 import { flip } from './flip.ts';
 import { bindScreens } from './screens.ts';
 import { beginEvening, layTonight, seatsView, watchSeats } from './gather.ts';
@@ -101,7 +101,6 @@ export function mountGrimoire(
       '[data-note], [data-guest="about"], [data-grow]',
     );
     if (note) growNote(note);
-    standAside(book);
     pen.drawn();
     markMore(book);
     drawer.hidden = ui.tool !== 'dice';
