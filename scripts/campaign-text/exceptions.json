@@ -10,8 +10,7 @@
   "collection-2026/ash-testament": {
     "handouts.json[6].text": "a form, chart, tag or picture-card caption whose layout is the content",
     "handouts.json[8].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
-    "sessions-4.json[1].scenes[0].play": "a battle or procedure setup scene; its lines are the rules the DM reads out",
-    "world.json.opening": "a short prologue on purpose: it ends at dawn, and the evening's own frame gives the noon and the burnt mast"
+    "sessions-4.json[1].scenes[0].play": "a battle or procedure setup scene; its lines are the rules the DM reads out"
   },
   "collection-2026/ember-crown": {
     "handouts.json[0].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
