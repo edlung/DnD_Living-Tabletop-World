@@ -5712,56 +5712,56 @@
           "entity": "yara-knots",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 2
+            "x": 5,
+            "y": 10
           }
         },
         {
           "entity": "nik-sidepath",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 3
+            "x": 6,
+            "y": 10
           }
         },
         {
           "entity": "eda-openhand",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 4
+            "x": 7,
+            "y": 10
           }
         },
         {
           "entity": "polin-margins",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 5
+            "x": 4,
+            "y": 10
           }
         },
         {
           "entity": "tam-secondstep",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 2
+            "x": 8,
+            "y": 10
           }
         },
         {
           "entity": "mira-ownvoice",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 3
+            "x": 3,
+            "y": 10
           }
         },
         {
           "entity": "sava-evening",
           "side": "party",
           "position": {
-            "x": 2,
-            "y": 4
+            "x": 9,
+            "y": 10
           }
         },
         {
@@ -5769,30 +5769,30 @@
           "side": "party",
           "position": {
             "x": 2,
-            "y": 5
+            "y": 10
           }
         },
         {
           "entity": "scree-grabbers-foe-1",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 2
+            "x": 9,
+            "y": 3
           }
         },
         {
           "entity": "scree-grabbers-foe-2",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 3
+            "x": 8,
+            "y": 4
           }
         },
         {
           "entity": "scree-grabbers-foe-3",
           "side": "hostile",
           "position": {
-            "x": 11,
+            "x": 9,
             "y": 4
           }
         },
@@ -5800,15 +5800,15 @@
           "entity": "scree-grabbers-foe-4",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 5
+            "x": 8,
+            "y": 2
           }
         },
         {
           "entity": "scree-grabbers-foe-5",
           "side": "hostile",
           "position": {
-            "x": 12,
+            "x": 9,
             "y": 2
           }
         },
@@ -5816,7 +5816,7 @@
           "entity": "scree-grabbers-foe-6",
           "side": "hostile",
           "position": {
-            "x": 12,
+            "x": 10,
             "y": 3
           }
         }

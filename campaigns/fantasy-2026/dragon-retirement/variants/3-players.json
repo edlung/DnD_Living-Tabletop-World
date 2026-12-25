@@ -4348,40 +4348,40 @@
           "entity": "yara-knots",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 2
+            "x": 5,
+            "y": 10
           }
         },
         {
           "entity": "nik-sidepath",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 3
+            "x": 6,
+            "y": 10
           }
         },
         {
           "entity": "eda-openhand",
           "side": "party",
           "position": {
-            "x": 1,
-            "y": 4
+            "x": 7,
+            "y": 10
           }
         },
         {
           "entity": "scree-grabbers-foe-1",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 2
+            "x": 9,
+            "y": 3
           }
         },
         {
           "entity": "scree-grabbers-foe-2",
           "side": "hostile",
           "position": {
-            "x": 11,
-            "y": 3
+            "x": 8,
+            "y": 4
           }
         }
       ]
