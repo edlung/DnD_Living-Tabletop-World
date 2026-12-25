@@ -47,7 +47,7 @@ export function readConfig(
     port: Number(env['PORT'] ?? 8080),
     data: need('STUDIO_DATA'),
     textKey: need('ANTHROPIC_API_KEY'),
-    imageKey: need('OPENROUTER_API_KEY'),
+    imageKey: need('OPENAI_API_KEY'),
     monthMicros: Math.floor(dollars * MICROS),
   };
   return problems.length ? { problems } : config;

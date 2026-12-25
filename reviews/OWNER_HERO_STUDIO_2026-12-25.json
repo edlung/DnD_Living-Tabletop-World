@@ -26,5 +26,17 @@
       "notTaken": ["$25 в месяц", "$10 в месяц"]
     }
   ],
-  "notPartOfTheAnswers": ["a merge", "a deployment", "putting provider keys on the server"]
+  "notPartOfTheAnswers": ["a merge"],
+  "later": [
+    {
+      "date": "2026-12-25",
+      "words": "Я не openrouter буду использовать, а ключи openai и Anthropic",
+      "meaning": "The studio asks OpenAI directly for pictures; no OpenRouter key goes to the server."
+    },
+    {
+      "date": "2026-12-25",
+      "words": "После слияния деплой",
+      "meaning": "The site and the studio are deployed once pull request 282 is merged."
+    }
+  ]
 }

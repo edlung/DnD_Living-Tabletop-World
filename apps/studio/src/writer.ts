@@ -35,6 +35,8 @@ export type WriteAnswer =
       readonly micros: number | null;
       /** What the last answer still broke: rules, never the player's words. */
       readonly problems?: readonly string[];
+      /** For the log, when the trouble was the provider's: the kind of it, never its words. */
+      readonly why?: string;
     };
 export interface Writer {
   write(ask: WriteAsk): Promise<WriteAnswer>;
@@ -112,18 +114,18 @@ export function claudeWriter(
             error instanceof Anthropic.APIError &&
             typeof error.status === 'number' &&
             (error.status < 500 || turnedAway(error));
-          return { kind: 'failed', micros: free ? micros : null, problems: [nameOf(error)] };
+          return { kind: 'failed', micros: free ? micros : null, why: nameOf(error) };
         }
         micros += priceOf(model, said.usage);
         if (said.stop_reason === 'refusal') return { kind: 'refused', micros };
         if (said.stop_reason !== 'end_turn')
-          return { kind: 'failed', micros, problems: [`stopped: ${String(said.stop_reason)}`] };
+          return { kind: 'failed', micros, why: `stopped: ${String(said.stop_reason)}` };
         const text = said.content.flatMap((x) => (x.type === 'text' ? [x.text] : [])).join('');
         let value: unknown;
         try {
           value = JSON.parse(text);
         } catch {
-          return { kind: 'failed', micros, problems: ['not JSON'] };
+          return { kind: 'failed', micros, why: 'not JSON' };
         }
         problems = ask.check(value);
         if (!problems.length) return { kind: 'written', value, micros };

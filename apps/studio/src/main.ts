@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { Books } from './book.ts';
 import { Codes } from './codes.ts';
 import { readConfig } from './config.ts';
-import { openRouterPainter } from './images.ts';
+import { openAiPainter } from './images.ts';
 import { Ledger } from './ledger.ts';
 import { Maker } from './maker.ts';
 import { createStudio } from './server.ts';
@@ -30,7 +30,7 @@ setInterval(() => void store.sweep().catch(() => undefined), 6 * 3_600_000).unre
 
 const maker = new Maker({
   ...{ store, codes, ledger, books, log },
-  paint: openRouterPainter(config.imageKey, config.imageModel),
+  paint: openAiPainter(config.imageKey, config.imageModel),
   imageModel: config.imageModel,
   writer: claudeWriter(config.textKey, config.textModel),
 });

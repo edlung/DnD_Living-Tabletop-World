@@ -2,7 +2,12 @@ import Anthropic from '@anthropic-ai/sdk';
 import { describe, expect, it } from 'vitest';
 
 import { readConfig } from './config.ts';
-import { DEFAULT_IMAGE_MODEL, IMAGES_URL, microsOf, openRouterPainter } from './images.ts';
+import {
+  DEFAULT_IMAGE_MODEL,
+  IMAGES_URL,
+  openAiPainter,
+  priceOf as priceOfImage,
+} from './images.ts';
 import { claudeWriter, priceOf, type WriteAsk } from './writer.ts';
 
 const usage = {
@@ -117,7 +122,7 @@ describe('the painter', () => {
       sent.push({ url, body: JSON.parse(init.body as string) as Record<string, unknown> });
       return Promise.resolve(new Response(JSON.stringify(body), { status }));
     }) as unknown as typeof fetch;
-    return { sent, paint: openRouterPainter('k', DEFAULT_IMAGE_MODEL, send) };
+    return { sent, paint: openAiPainter('k', DEFAULT_IMAGE_MODEL, send) };
   };
   const wanted = {
     prompt: 'p',
@@ -126,46 +131,57 @@ describe('the painter', () => {
     transparent: true,
   } as const;
 
-  it('asks for one picture with its references, and reads the price', async () => {
-    const { sent, paint } = painter(200, {
-      data: [{ b64_json: 'AQID' }],
-      usage: { cost: 0.0471234 },
-    });
+  /** A picture's tokens as OpenAI names them: the words, the references, what was painted. */
+  const usage = {
+    ...{ input_tokens: 1700, output_tokens: 1200, total_tokens: 2900 },
+    input_tokens_details: { text_tokens: 500, image_tokens: 1200 },
+  };
+
+  it('asks for one picture with its references, kept nowhere, and works out the price', async () => {
+    const { sent, paint } = painter(200, { data: [{ b64_json: 'AQID' }], usage });
     expect(await paint(wanted)).toEqual({
-      kind: 'image',
-      bytes: new Uint8Array([1, 2, 3]),
-      micros: 47_124,
+      ...{ kind: 'image', bytes: new Uint8Array([1, 2, 3]) },
+      micros: 500 * 5 + 1200 * 8 + 1200 * 30,
     });
     expect(sent[0]).toMatchObject({
-      url: IMAGES_URL,
-      body: { model: DEFAULT_IMAGE_MODEL, n: 1, aspect_ratio: '2:3', background: 'transparent' },
+      url: `${IMAGES_URL}/edits`,
+      body: {
+        ...{ model: DEFAULT_IMAGE_MODEL, n: 1, size: '1024x1536', background: 'transparent' },
+        ...{ store: false, images: [{ image_url: 'data:image/webp;base64,AQI=' }] },
+      },
     });
-    expect(JSON.stringify(sent[0]?.body['input_references'])).toContain(
-      'data:image/webp;base64,AQI=',
-    );
+  });
+
+  it('asks for a picture without references at the other door', async () => {
+    const { sent, paint } = painter(200, { data: [{ b64_json: 'AQID' }], usage });
+    await paint({ ...wanted, references: [] });
+    expect(sent[0]?.url).toBe(`${IMAGES_URL}/generations`);
+    expect(sent[0]?.body).not.toHaveProperty('images');
   });
 
   it('tells a refusal from a failure, and an unknown price from none', async () => {
-    const refused = painter(400, { error: { message: 'Rejected by the safety system' } });
-    expect(await refused.paint(wanted)).toEqual({ kind: 'refused', micros: 0 });
-    expect(await painter(502, {}).paint(wanted)).toEqual({ kind: 'failed', micros: 0 });
-    expect(await painter(200, { data: [{ url: 'https://x' }] }).paint(wanted)).toEqual({
-      kind: 'failed',
-      micros: null,
+    const refused = painter(400, { error: { code: 'moderation_blocked', message: 'no' } });
+    expect(await refused.paint(wanted)).toEqual({
+      ...{ kind: 'refused', micros: 0, why: '400 moderation_blocked' },
     });
-    expect([microsOf(-1), microsOf('1'), microsOf(Number.NaN), microsOf(0.05)]).toEqual([
-      null,
-      null,
-      null,
-      50_000,
-    ]);
+    expect(await painter(401, { error: { code: 'invalid_api_key' } }).paint(wanted)).toEqual({
+      ...{ kind: 'failed', micros: 0, why: '401 invalid_api_key' },
+    });
+    expect(await painter(502, {}).paint(wanted)).toEqual({
+      ...{ kind: 'failed', micros: null, why: '502' },
+    });
+    expect(await painter(200, { data: [{ url: 'https://x' }] }).paint(wanted)).toEqual({
+      ...{ kind: 'failed', micros: null, why: 'no picture' },
+    });
+    expect(priceOfImage(DEFAULT_IMAGE_MODEL, { output_tokens: 5 })).toBeNull();
+    expect(priceOfImage('some-model', usage)).toBeNull();
   });
 });
 
 describe('what the studio is told', () => {
   const env = {
     ...{ STUDIO_ORIGINS: 'https://a.test, https://b.test', STUDIO_DATA: '/data' },
-    ...{ STUDIO_BOOKS: 'https://a.test/packs', ANTHROPIC_API_KEY: 'a', OPENROUTER_API_KEY: 'b' },
+    ...{ STUDIO_BOOKS: 'https://a.test/packs', ANTHROPIC_API_KEY: 'a', OPENAI_API_KEY: 'b' },
   };
   it('has the owner’s limit, which an environment may only lower', () => {
     expect(readConfig(env)).toMatchObject({

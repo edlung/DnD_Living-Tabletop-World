@@ -14,7 +14,7 @@ services:
       # The owner's limit is 50; here it can only be made smaller.
       STUDIO_MONTH_DOLLARS: ${STUDIO_MONTH_DOLLARS:-50}
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?the owner sets it}
-      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:?the owner sets it}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?the owner sets it}
       PORT: '8080'
     ports: ['${STUDIO_PUBLISH:-127.0.0.1:18483}:8080']
     volumes:

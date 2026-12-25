@@ -10,7 +10,7 @@ part of the product with keys, money and models; the table works whole without i
 | `src/maker.ts`                | One job at a time for a hero: counted against the code, money held, the provider asked, the price written down       |
 | `src/book.ts`                 | The two readings of a pack: `openPart` (what the table may know) and `wholeBook` (the master's)                      |
 | `src/prompts.ts`, `rules.ts`  | What is asked, and what an answer must keep (`docs/CAMPAIGN_TEXT_STANDARD.md` §10) before anybody sees it            |
-| `src/writer.ts`, `images.ts`  | Claude through the SDK; the OpenAI image model through OpenRouter. The only two files that talk to a provider        |
+| `src/writer.ts`, `images.ts`  | Claude through the SDK; the OpenAI image model, asked directly. The only two files that talk to a provider           |
 | `src/ledger.ts`, `codes.ts`   | The month's money; the owner's codes                                                                                 |
 | `src/store.ts`, `pictures.ts` | Heroes and pictures on the disk; what a provider sent made into WebP of the library's sizes                          |
 | `src/cli.ts`                  | The owner's side: `new`, `list`, `allow`, `stop`, `spent`, `note`, `forget`                                          |

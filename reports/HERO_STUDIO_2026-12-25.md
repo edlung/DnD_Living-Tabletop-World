@@ -32,9 +32,11 @@ portrait, and got neither.
 The trials cost $1.68. That is to be written into the server's ledger when it is set up (`cli.ts note 1.68 "trials"`), since the owner
 counts them into the month.
 
+The trials asked OpenAI's model through OpenRouter. On the owner's word of the same day the studio asks OpenAI directly: the same model
+and the same prices by the documentation, one live picture still to be made once there is a key.
+
 ## Decided on the way (the session's, the owner's to overrule)
 
-- Images through OpenRouter, since the project has its key and no key of OpenAI's own; the model is OpenAI's all the same.
 - Four portraits, four stories, three figures, three writings of the paths for one hero at most.
 - The hero is counted against the code when the first thing is made, not when the invitation is.
 - A hero nobody finished is dropped after 30 days.

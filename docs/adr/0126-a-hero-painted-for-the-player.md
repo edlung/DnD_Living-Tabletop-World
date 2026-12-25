@@ -31,8 +31,8 @@ accounts (ADRs 0076, 0077).
    unchanged; `faces.ts` looks its pictures up at the studio. The pictures of a seated hero never change and are kept for
    play without a network like every borrowed face.
 6. **The book's own art is the style.** Two heroes of the book go along as references for the portrait, one of its miniatures for the
-   figure, with the painted portrait as the likeness. No style is written by hand for 55 books. Images are made by an
-   OpenAI model (through OpenRouter, whose key the project has), text by Claude Sonnet 5.5: the owner's standing choices.
+   figure, with the painted portrait as the likeness. No style is written by hand for 55 books. Images are made by
+   an OpenAI model, asked directly with the owner's own key (his word of 2026-12-25), text by Claude Sonnet 5.5.
 7. **By a code of the owner's.** `codes new` on the server makes a code for so many heroes. The master enters it once; the device
    gets a token. A hero counts when the first picture or text is made for it, not when it is invited.
 8. **Money first.** Every call is reserved in a ledger at its worst case before it is sent and settled to the reported cost; an

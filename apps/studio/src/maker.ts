@@ -245,7 +245,7 @@ export class Maker {
     ask: ImageAsk,
   ): Promise<Result | { readonly bytes: Uint8Array }> {
     const { ledger, paint, imageModel, log } = this.#deps;
-    const micros = IMAGE_MODELS[imageModel];
+    const micros = IMAGE_MODELS[imageModel]?.most;
     if (micros === undefined) throw new Error('maker: unknown image model');
     const id = await this.#hold(hero, purse, kind, micros);
     if (typeof id !== 'string') return id;
@@ -258,6 +258,7 @@ export class Maker {
       outcome: answer.kind,
       micros: answer.micros,
       ms: Date.now() - began,
+      ...('why' in answer ? { why: answer.why } : {}),
     });
     if (answer.kind === 'image') return { bytes: answer.bytes };
     return { state: answer.kind, free: answer.micros === 0 };
@@ -314,6 +315,7 @@ export class Maker {
       ...{ job: kind, hero: hero.id, outcome: answer.kind, micros: answer.micros },
       ms: Date.now() - began,
       ...('problems' in answer ? { problems: answer.problems.length } : {}),
+      ...('why' in answer ? { why: answer.why } : {}),
     });
     if (answer.kind === 'written') return { value: answer.value };
     return { state: answer.kind, free: answer.micros === 0 };
