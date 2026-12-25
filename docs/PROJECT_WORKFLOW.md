@@ -46,6 +46,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   files replaced (the three `book.json`, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all
   18,948 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step
   of the three books opened on the site on a laptop (355, 396 and 361) without an error. Relay untouched.
+- Two small faults of the client found on the way, 2026-12-25: «Спросят: …» in the Master's Book prints one stop and
+  a check's long heading fits a phone (pull request 274, release `89b5da130f0b`, another session); names in that line keep
+  their capitals (pull request 275, main 98b80f6ac), chosen by the owner on a card and **deployed** as static release
+  `98b80f6aca73`: `89b5da130f0b` with four files (`index.html`, `sw.js`, two `assets/*.js`). Checked: 18,953 files by SHA-256,
+  the hosted Lighthouse as before, 12 table journeys and the line itself on the site. Relay untouched.
 - Series 3 — «Знамя размером с ладонь», «Кузница чёрного солнца», «Подземелье для тех, кто устал быть
   чудовищем»: in work. «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps

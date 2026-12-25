@@ -50,7 +50,8 @@ test('a fifth sits down at a book for four, on every screen', async ({
   await phone.locator('.p-tabs [data-page="diary"]').click();
   await expect(phone.locator('[data-about]')).toHaveValue('Сбежала с ярмарки.');
   await phone.locator('[data-about]').fill('Сбежала с ярмарки. Боится тишины.');
-  await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 15_000 });
+  // A message lost on the way goes again with the next beat of the link, every 30 seconds.
+  await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 40_000 });
 
   // The master writes over the sheet: the phone follows by itself.
   await press(page, '.hero-page [data-act="g-guest"]');
