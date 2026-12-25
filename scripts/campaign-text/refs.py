@@ -15,7 +15,8 @@
   "places": {"<clue key>": "<location key>"} — where a clue lies: the source's `location`, the DM
       book's `place`, the placement of the clue's thing in the packages;
   "minutes": {"<evening key>": [40, 60, 30]} — how long each scene of the evening takes, in order,
-      which the DM reads under the scene's title and adds up for the evening;
+      which the DM reads under the scene's title and adds up for the evening; the studio's page of
+      the evening (`session-<n>.html`, «Сцена 1 · 40 минут») follows;
   "sheet": 0 — which entry of `table-guide.json` is the master sheet: it moves to evening 1 (its
       title must already begin with «Лист мастера», standard §11);
   "names": true — which people of the cast each scene's text names (`pages[].people` of the DM book,
@@ -185,6 +186,17 @@ def in_book(refs: dict, book: dict, sheet: dict | None) -> bool:
     return json.dumps(book, ensure_ascii=False) != before
 
 
+def spoken_minutes(n: int) -> str:
+    last = n % 10 if n % 100 not in range(11, 15) else 0
+    return f'{n} ' + ('минута' if last == 1 else 'минуты' if last in (2, 3, 4) else 'минут')
+
+
+def in_page(minutes: list[int], text: str) -> str:
+    """The studio's page of an evening, each scene with its new time."""
+    return re.sub(r'(Сцена (\d+) · )\d+ минут[аы]?', lambda m: m[1] + spoken_minutes(minutes[int(m[2]) - 1])
+                  if 0 < int(m[2]) <= len(minutes) else m[0], text)
+
+
 def in_package(refs: dict, old: dict[str, dict], package: dict) -> bool:
     """`old` holds the book's lists before the change, by evening: a situation follows its evening
     only where it had the evening's own list."""
@@ -244,10 +256,17 @@ def main() -> None:
             hit = isinstance(data, dict) and in_package(refs, old, data)
         if hit:
             changed[rel] = write(data, text)
+    for chapter in book['chapters']:
+        rel = f'campaigns/{camp}/session-{chapter["number"]}.html'
+        if chapter['key'] in refs.get('minutes', {}) and rel in listed:
+            text = (ROOT / rel).read_text('utf-8')
+            page = in_page(refs['minutes'][chapter['key']], text)
+            if page != text:
+                changed[rel] = page
     if dry:
         print(f'ok  {len(changed)} files would change')
         return
-    pretty = [rel for rel, text in changed.items() if '\n' in text.strip()]
+    pretty = [rel for rel, text in changed.items() if rel.endswith('.json') and '\n' in text.strip()]
     prettier = ROOT / 'node_modules/.bin/prettier'
     if pretty and prettier.exists():
         for rel in pretty:

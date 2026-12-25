@@ -22,9 +22,9 @@ a point; nobody has played these books at a table.
 | 11  | collection-2026/glass-republic      | 5/4/8/6/5/4 |              | 4      |
 | 12  | mixed-ages-2026/lantern-court       | 5/4/7/7/5/4 |              | 4      |
 | 13  | noir-2026/seventh-negative          | 5/4/8/7/5/4 |              | 4      |
-| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              |        |
-| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              |        |
-| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              |        |
+| 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              | 5      |
+| 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              | 5      |
+| 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              | 5      |
 | 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              |        |
 | 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              |        |
 | 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              |        |
