@@ -37,9 +37,9 @@ a point; nobody has played these books at a table.
 | 26  | dark-fantasy-2026/bellwether-hollow | 6/5/8/6/6/4 |              | 9      |
 | 27  | mixed-ages-2026/cedar-tournament    | 6/6/8/7/5/4 |              | 9      |
 | 28  | dark-fantasy-2026/lantern-mere      | 6/6/8/8/5/4 |              | 9      |
-| 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              |        |
-| 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              |        |
-| 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              |        |
+| 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 |              | 10     |
+| 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 |              | 10     |
+| 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 |              | 10     |
 | 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              |        |
 | 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              |        |
 | 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              |        |
