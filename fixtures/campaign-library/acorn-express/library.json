@@ -5,7 +5,7 @@
  "audience": "8+",
  "pitch": "Из поезда исчезло Янтарное Сердце — груз, от которого шесть станций ждут тепла этой зимой. До первого инея одиннадцать дней. Трое друзей садятся в красный Экспресс и едут по кольцу через весь Янтарный лес: искать пропажу, чинить чужие колёса, торговаться с вежливым господином из бирюзового вагона и угадывать, кто каждую ночь кладёт жёлудь в синюю чашку.",
  "tone": "Чудесное приключение с настоящим расследованием, смешными бытовыми деталями, погоней, добрыми странностями и тёплой развязкой. Опасность преодолима; жестокость и безысходность не нужны.",
- "duration": "12 вечеров: около двух часов игры каждый, с двумя перерывами; одиннадцатый на полчаса длиннее, последний на полчаса короче. В каждом вечере три эпизода, и один из них можно рассказать за две минуты, если младший игрок устал: какой именно, сказано в заметке к вечеру.",
+ "duration": "12 вечеров по 2–2,5 часа с двумя перерывами; последний короче. В каждом вечере три эпизода, и один из них можно рассказать за две минуты, если младший игрок устал: какой именно, сказано в заметке к вечеру.",
  "cover": "campaigns/acorn-express/assets/runtime/cover.webp",
  "defaultVariant": "original-party",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "441677d06e1d0ffbd71fd429d8cbd177f2d96f396420e0a64202c09d7df9f469"
+   "digest": "1023fc1843b1ef334f18874776c695e26e6b31e751e9cdbdcbbe2bdd690148bd"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "5a88870196d71046c393dab6b8acccd2e1aa63473fc680f02c9195d1f455544a"
+   "digest": "3f77d493650caa1a41327f60964fc39ffe298ee84c8cdbed2f44f9a6e23525b3"
   },
   {
    "id": "without-boris",
    "players": 3,
    "label": "3 игрока, без героя «Борис Камнелист»",
    "file": "packages/without-boris.json",
-   "digest": "e7cd16802e3b5ba329877b169a822f1cc22f5ebae23a3b0972a2d0aecef13548"
+   "digest": "be81d3bf0b3556af4b089a4a744d96457c8d4b878b975c0b214675b5267541d5"
   },
   {
    "id": "without-nika",
    "players": 3,
    "label": "3 игрока, без героя «Ника Вереск»",
    "file": "packages/without-nika.json",
-   "digest": "44b8ea5fa3a42148390029a3a3bad1fce4f3932fc44dc485b2edc73e1c910fc6"
+   "digest": "9e14d6ad6ba8cff0f46310a651c270f3c0335ccbd6d6c1e810ddb0681fdd97a7"
   },
   {
    "id": "without-yara",
    "players": 3,
    "label": "3 игрока, без героя «Яра Медуница»",
    "file": "packages/without-yara.json",
-   "digest": "97c26aa799fb834c7a70bd8b7fc1a5d8e9319825a9eb9b9aa543d136813351b2"
+   "digest": "f18a200d31feae81700c7b5c193e84878b8f550c2e6855c1485c34cda94fe9c7"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "7220f38a68e78cb2d5dfad052b947211fd9d3f8baaaab7f2fba595640e14b057"
+  "sha256": "e04e2e98c130d6545b3d26c01f3e1725312f0ba5838545c3cfb69a0acc34ac4a"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
