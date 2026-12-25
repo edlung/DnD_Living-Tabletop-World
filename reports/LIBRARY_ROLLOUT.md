@@ -40,9 +40,9 @@ a point; nobody has played these books at a table.
 | 29  | collection-2026/ember-crown         | 6/5/7/6/5/5 | 8/9/8/8/7/7  | 10     |
 | 30  | collection-2026/velvet-ledger       | 6/5/8/6/5/5 | 8/9/9/9/7/7  | 10     |
 | 31  | collection-2026/ash-testament       | 6/5/8/7/5/5 | 8/7/8/8/7/7  | 10     |
-| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 |              | 11     |
-| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 |              | 11     |
-| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 |              | 11     |
+| 32  | mixed-ages-2026/copper-canyon       | 6/5/8/8/5/5 | 7/8/8/8/7/7  | 11     |
+| 33  | dark-fantasy-2026/winter-orchard    | 6/6/8/7/6/4 | 8/9/9/9/8/7  | 11     |
+| 34  | collection-2026/hollow-choir        | 6/6/8/6/5/5 | 9/8/8/9/8/7  | 11     |
 | 35  | mixed-ages-2026/root-city           | 6/5/7/7/6/5 |              |        |
 | 36  | fantasy-2026/three-magicless-days   | 6/5/8/7/6/5 |              |        |
 | 37  | noir-2026/absent-voters             | 6/5/8/7/6/5 |              |        |
@@ -300,10 +300,38 @@ a place of exile called «Сухие Печи» (it is a summer pasture now).
 critics had judged by the numbers printed in the books. An audit of the 29 finished books: no printed odds were wrong; 29 sentences named
 numbers that are not on the foe's card; five rules cost more than meant; in four books («Касса забастовки», «Знамя размером с ладонь», «Тихая
 коммутаторная», «Цветение базальта») a fight hung on no evening or a wrong one, so that the app took an earlier fight for the book's last;
-«Начать бой» stood on the wrong scene for 17 fights. All mended in the books' data; `refs.py` has a part «fights». Left: for some party sizes
-the builder shows another creature under the same key (`scripts/table-packs/book.ts`), proposed to the owner as a task of its own.
+«Начать бой» stood on the wrong scene for 17 fights. All mended in the books' data; `refs.py` has a part «fights». The builder's
+mistake that showed another creature under the same key at some party sizes was mended the same night (ADR 0127, pull request 288).
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (514, 441 and 369) without an error.
+
+## Series 11 (2026-12-26)
+
+| Book                      | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ------------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
+| «Пансион Медного Каньона» | 6/5/8/8/5/5 | 7/8/8/8/6/7  | 7/8/8/8/6/7   | 7/8/8/8/7/7  | 84: 79 closed, 5 partly; the proof 52        | 23 → 0                                   |
+| «Сад украденной зимы»     | 6/6/8/7/6/4 | 6/7/8/8/6/6  | 8/9/9/9/7/7   | 8/9/9/9/8/7  | 81 closed; the proof 34                      | 23 → 0                                   |
+| «Хор Пустых Комнат»       | 6/6/8/6/5/5 | 8/7/8/9/6/6  | 9/8/8/9/8/7   | —            | 57 closed; the proof 27                      | 19 → 0                                   |
+
+- **«Пансион Медного Каньона»** — twelve years ago friends wrote lines about one another and read them out from behind masks; two of the lines
+  were meant. Everybody, the heroes too, has believed since that he spoiled the evening. A card game of its own and a last evening by the clock.
+- **«Сад украденной зимы»** — a seed that waits for spring lives in people who ate a winter pear; whoever stands still in a false spring takes
+  root. The town has stolen the orchard's winter with sixty years of lamps. Every answer of the sick has its worth: silver, sleep, a lantern, a knot.
+- **«Хор Пустых Комнат»** — the house does not eat people, it leads them out of a fire that burnt a hundred and nineteen years ago, and the host
+  kept silent about it. Who goes last decides the end.
+
+Care for the people at the table: the question before the choir's fifth evening is the same list as before the first game, word for word, for a
+question about fire would give the turn away; its two last evenings have a soft way. The orchard's hut of grafts lost a name that sounded like
+today's quarrels about vaccines, and no sick person's choice is called foolish.
+
+**The end of an evening** is drawn by the client as one frame to be read aloud, while the older books put a second paragraph of orders to the DM
+there. The orders stand now in the evening's last step: in the choir (six evenings), in «Бархатный Реестр» (eight) and in «Корона Последнего Угля»
+(two). The books still in the queue have it often; their series will mend it.
+
+Two small inventions of the proof-reader in the orchard stay: the twenty tokens on which Веска cut the lines out come back in the main talk of
+evening 6, and a hero who sits by the sleeper speaks for the helpers in the last fight.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (407, 379 and 472) without an error.
 
 ## Forks of meaning
 
@@ -365,3 +393,14 @@ variant is taken without a card and written here with the one not taken.
 | ash-testament     | Was there an exchange?                                        | Yes, one way: ours came home that night and are the column behind the heroes                                                       | There was none, as before; it failed by another's fault                 |
 | ash-testament     | What are the three endings about?                             | Whether the question about ours is asked before the row                                                                            | Which papers arrive, as before                                          |
 | ash-testament     | Does Ефим go to the table himself?                            | Yes, he is asked every night and may waver                                                                                         | He leaves before the end, with a reason                                 |
+| winter-orchard    | How does the illness end if one is late?                      | A tree, for good; who walks or is carried is safe                                                                                  | It can be undone, as before; a sleep of years                           |
+| winter-orchard    | Who is Орел?                                                  | The last of a gang that became trees; the illness came from the branch of his wife's tree                                          | A witness who keeps silent, as before                                   |
+| winter-orchard    | Is there a cure without a loss for good?                      | Yes, a winter slept through with somebody to sit by                                                                                | Only the three ways, as before                                          |
+| winter-orchard    | What are the four endings about?                              | Whether anybody stayed a tree, whether people were told all, what became of the garden                                             | Which medicine was chosen, as before                                    |
+| copper-canyon     | What was the second, lunar deck?                              | Friends wrote lines about one another, two of them in earnest                                                                      | Second invented parts, as before                                        |
+| copper-canyon     | Why has the company not met for twelve years?                 | Everybody is sure that he himself spoiled the evening                                                                              | Life parted them, as before; one is guilty                              |
+| copper-canyon     | What does Вера expect of these eight days?                    | To learn who once noticed her                                                                                                      | A rest with friends, as before                                          |
+| copper-canyon     | What are the endings about?                                   | Whether the line was said by the one who wrote it                                                                                  | Who stayed with whom, as before                                         |
+| hollow-choir      | What does the house do with people?                           | It leads them out of the fire of its first night                                                                                   | It eats them, as before; it judges them                                 |
+| hollow-choir      | What did Гаспар do that night?                                | He hid the fire, wrote himself last and went first                                                                                 | He was the house's first victim, as before                              |
+| hollow-choir      | What are the three endings about?                             | Who went last                                                                                                                      | How many came out, as before                                            |

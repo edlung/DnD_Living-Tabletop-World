@@ -118,12 +118,24 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   one phrase, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,956 files by SHA-256, the hosted
   Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a
   laptop (378, 358 and 442) without an error. Relay and studio untouched.
+- Series 10 — «Корона Последнего Угля», «Бархатный Реестр», «Завещание Пепла», and the fights of twenty finished books
+  as the app plays them: **merged 2026-12-25** (pull request 285, main 9a64c2420, CI green on the request) and
+  **deployed** the same day as static release `9a64c24201c9`: `4985445cc104` with 37 files replaced or added (29 books,
+  four pictures of weapons from the kit, `packs/index.json`, `packs/pickings.json`, `sw.js`). The release holds the books of that
+  main and the client of `4985445cc104`: the one line of pull request 286 that keeps automated browsers silent is not in
+  it. Checked: all 18,962 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened
+  on the site on a laptop (514, 441 and 369) without an error. Relay and studio untouched.
 - **How many foes a party meets** (ADR 0127, the owner's request of 2026-12-25 in
-  `reviews/OWNER_FOES_BY_PARTY_2026-12-25.json`), pull request of `claude/foes-by-party`: every fight of the shelf rolled
-  with dice for each number of foes (`scripts/fight-dice`); eleven fights of nine books have other numbers, and at tables
-  of six to eight the foes are again the people the book names.
-- Series 10 — «Корона Последнего Угля», «Бархатный Реестр», «Завещание Пепла»: written, with the critics and the
-  proof-readers. With it come the fights of twelve finished books as the app plays them (`claude/library-fights`).
+  `reviews/OWNER_FOES_BY_PARTY_2026-12-25.json`): every fight of the shelf rolled with dice for each number of foes
+  (`scripts/fight-dice`); eleven fights of nine books have other numbers, and at tables of six to eight the foes are
+  again the people the book names, equally strong within a kind. **Merged 2026-12-25** on his word «Слить и выложить» (pull
+  request 288, main 84d2f50bb) and **deployed** the same night as static release `84d2f50bb3d6`: `9a64c24201c9` with 70
+  files replaced or added; it is the whole of that main's site, the line of pull request 286 included. Checked: all
+  18,967 files by SHA-256, the hosted Lighthouse's 616 as before, the eleven fights laid out on the site for every
+  party size that changed. Relay and studio untouched.
+- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: finished, pull request of
+  `claude/library-rollout-11`. With it the last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля»
+  holds only what is read aloud.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
