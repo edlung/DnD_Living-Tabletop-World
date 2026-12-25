@@ -1,7 +1,7 @@
 {
  "id": "seventh-negative",
  "title": "Седьмой негатив",
- "genre": "Детективный нуар о киностудии, чужих подписях и людях, которых видели только со спины",
+ "genre": "Детективный нуар о киностудии, чужих подписях и одном съёмочном дне, который все помнят по-разному",
  "audience": "18+",
  "pitch": "На студии «Кромка» погиб каскадёр Лев Ратин. Камера видела падение, десятки людей слышали команду «Мотор», однако каждый цех помнит другой порядок дня. Через восемь дней картину сдадут, журнал закроют, стены сожгут, плёнку смоют на серебро, и другого вторника уже не будет. Артель просит вас восстановить этот день, пока его не разобрали.",
  "tone": "Дождь на жестяных крышах, усталые люди, вежливые разговоры. Страшное происходит в тишине и описывается коротко; смешное тоже случается, потому что это кино.",
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "f060e5c1b34fbaea5fb00e6123335dc75386bec1cd6a580c608f8cd472fd3745"
+   "digest": "0fb9cc71cf36e20a08f9597bd66e3ea0915cec1aa8ea2243d276564e6a823d71"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "e3d8637ceeafa4fcb70de68321f4879017ef7333d7e386af0ed96717e2ae0d02"
+   "digest": "4dde35c5ebbc8d8bdf09e511d1399e4cc3029716c98561423fc314c26b4126ce"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "e538db4f8af903cb1781b8246f9ad20a06c58f46a73c2a676f30ea330031373a"
+   "digest": "2140354170da4211dedb929282705a9b07b871c1f7019b7484f95c64329362dd"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "0a158d7cd1ac85a896eace274efb95cc2917a05cd925c135f92cac97800380a5"
+   "digest": "6b7b7a98f9463ff9dd5effe12eee3f3df4d96d886fbb115d0d21d559bbc25cb8"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "88768039dc868343956795f1cbe9b857eb5ff4b2b64921ff64fdb46cb0ec8ace"
+   "digest": "05d984491f033bca4b629d9baa9f10b1684c692f793b5d1ab45906040d4d1fa6"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "5073f98cf05904f286aa68c0e3c9348a3c672b5cde110c9ec28ecd1d22a91e32"
+   "digest": "7d6724fa80ce9268be0961e905c67c12ab6f93be93cc02451810577506650729"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "86e37cf68f49a31b413998cabbd6f27bd2cc1589896b5fad224e9feb8554f361"
+  "sha256": "d87ee60c430ab2bae44f34474e81c0f20df9c5fe68be7119cad4a6d9852a32ae"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
