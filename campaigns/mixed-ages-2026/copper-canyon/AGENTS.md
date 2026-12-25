@@ -1,21 +1,26 @@
 # «Пансион Медного Каньона»
 
 Scope: `work-orders/MIXED_TEN_CAMPAIGNS_2026-11-08.md`; schema and checks:
-`scripts/mixed-campaigns/CONTENT_CONTRACT.md`. Edit authored `source/*.json` only;
-generated native packages and local books belong to the collection assembler.
+`scripts/mixed-campaigns/CONTENT_CONTRACT.md`. This directory is DM-private.
 
-This directory is DM-private. Player material must exclude `truth`, NPC secrets,
-clue statements before inspection, handout unlock conditions and future session preparation.
-Only opening facts become initial state. Conditional outcomes are never accomplished history.
+Держите в уме, правя любой текст:
 
-The audience is 16+; every named human and every romantic participant is at least 21.
-The three core heroes can complete every route. No class, romance, attraction or successful
-check is compulsory. Persuasion and magic never establish another person's romantic feelings.
+- До четвёртого вечера ни один текст для игроков, слух, подсказка пути или рамка не говорит, что «Луна» была про живых
+  людей; кто что писал — не раньше пятого; корона, фуражка Бориса и то, чего ищет Вера, — не раньше шестого и седьмого;
+  девять часов — не раньше пятого. Невинные объяснения (стеснение тихой работы, костюмный ящик, очередь ходов) честны и стоят, пока их не опровергнут.
+- Поворот пятого вечера слышат, а не получают. Ключевые слова: «звенит, как ложечка о стакан», «по звуку» — Алина;
+  «сшивают на нитку», «не клеят» — Марк. Они стоят в карточках, в третьем и первом вечерах и во второй сцене пятого.
+- То утро: 8:00 Марк (навстречу вниз Борис в короне), 8:20–12:00 Алина у второго окна, 11:45 крикнул Денис, 12:00 Алина,
+  15:00 Денис и Полина, 17:00 Рамиль, 18:00 София, 19:00 судьи. Кабинок две на одном канате.
+- Ленты: шесть роздано, Рамиль не сдал, пять ждали, вышло семь (без спроса писали Борис и Вера); три прочли, четыре в короне.
+- Лида знает всех авторов и не называет: «Не моя строчка».
+- Виноватых нет, и никто никого не винит. Доля героев в старом смехе — их собственное воспоминание; ответ на неё — строчка Веры.
+- Чувства не решает бросок. Условия Марка, Алины, Софии, Полины и Бориса одинаковы на карточке, в сценах и на листе мастера.
+- Счётчика нет: строка на доске, лист имён и отметки на листе мастера, среди них МАРК ЗНАЕТ и АЛИНА ЗНАЕТ: реплики 6.2, 6.3, 7.3 и 8.2 меняются вместе с ними, а также 3.3 и 5.2. Часов того утра до шестого вечера никто не называет. Последний вечер по часам: 18:30 лист, 19:05 публика дома, 20:00 пять монет (одна героев), двери 13–17, 20:50 крыльцо, 21:02 ступенька; рассвет не раньше восьмого удара. Часы словами пишет один Борис. В девятичасовой двадцать мест и двадцать имён. «Стоп» фигурам — ставка проиграна, «стоп» мастеру — слово стола.
+- «Вырезать до игры» — второй лист мастера первого вечера (`source/table-guide.json` и `book.json`), не раздатка: в нём все
+  тайны книги, а лист мастера на ТВ не вывести. Строчки короны на `ring-card` те же, слово в слово. Монеты и двери последнего вечера — на `departure-card`, просящие — на листе мастера.
+- За двоих гостей мастер один не говорит. К каждому шёпоту, маске и карточке в том же шаге есть равный путь для стеснительного.
+- Все именованные люди взрослые; сексуальных сцен, совета, древнего устройства и любви за бросок в книге нет.
 
-Preserve the causal engine: two ordinary role-playing decks share nicknames; the guests
-mistake fictional wishes for current biographies and sometimes keep a convenient mistake.
-The ending uses the luggage carousel and individual departures, not a council, repaired
-ancient device, erased history, discovered coauthors or resource-sharing timetable.
-
-Read sources by relevant fields. Sessions are split into pairs; keep JSON below 500 lines.
-No live playtest, provider attestation, deployment or generated illustration is implied.
+Тексты менять через `scripts/campaign-text/spread.py`, сценарии — `steps.py`, ссылки — `refs.py`; пакеты и HTML руками не
+править. С живыми игроками книга ещё не игралась.
