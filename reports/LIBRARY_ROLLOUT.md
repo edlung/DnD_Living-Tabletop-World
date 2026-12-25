@@ -25,9 +25,9 @@ a point; nobody has played these books at a table.
 | 14  | noir-2026/room-608                  | 5/4/7/7/6/4 |              | 5      |
 | 15  | fantasy-2026/unwritten-god          | 5/4/8/7/6/4 |              | 5      |
 | 16  | mixed-ages-2026/dream-orchestra     | 6/4/8/7/5/4 |              | 5      |
-| 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              |        |
-| 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              |        |
-| 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              |        |
+| 17  | noir-2026/last-round                | 5/4/8/7/6/4 |              | 6      |
+| 18  | dark-fantasy-2026/moth-court        | 5/4/8/8/6/4 |              | 6      |
+| 19  | noir-2026/strike-fund               | 5/5/7/7/5/4 |              | 6      |
 | 20  | mixed-ages-2026/museum-midnight     | 5/5/7/7/6/4 |              |        |
 | 21  | fantasy-2026/familiar-school        | 5/6/7/8/5/4 |              |        |
 | 22  | mixed-ages-2026/paper-sea           | 5/6/8/8/5/4 |              |        |

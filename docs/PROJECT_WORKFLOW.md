@@ -61,9 +61,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's
   616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop
   (387, 382 and 511) without an error. Relay untouched.
-- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: ready, in its pull request.
-- Series 5 — «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: after their second
-  critics. Series 6 — «После последнего раунда», «Двор мотыльковых масок», «Касса забастовки»: designs.
+- Series 4 — «Стеклянная Республика», «Суд Фонарей», «Седьмой негатив»: **merged 2026-12-25** (pull request
+  277, main ec66d3eca, CI green on the request) and **deployed** the same day as static release `ec66d3ecad78`:
+  `53c3898cb55c` with six files replaced (the three `book.json`, `packs/index.json`, `packs/pickings.json`,
+  `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
+  (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (437, 436 and 355)
+  without an error. Relay untouched.
+- Series 5 — «Шестьсот восьмая комната», «Бог с чистой страницы», «Оркестр невозможного сна»: with the
+  proof-readers. Series 6 — «После последнего раунда», «Двор мотыльковых масок», «Касса забастовки»: being written.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
