@@ -14,42 +14,42 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "a050740d62e17edc28a746428f6545476848abb8712222ec636f3e94ae28c757"
+   "digest": "430083534bb8179b403ebb921a2b3ffcf6992a5045415ff5ac6fe06df359637d"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "bec9e97e7bfd006b1421c2ec50afdb5d0ad5f153d37e517017c1eb22c024b179"
+   "digest": "5e9581194e39cdbe30154ae8c720c4dff7e6e3d1df8244ba934c655eb070ba67"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "afaae23bd3918710ce0f67e9c6cd1936779f1776282409052e390478cfd3af96"
+   "digest": "b15f0b2e0f021cd4e8253fad3fdebedb3d5b9381b48e02c1a594f8774d3a3079"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "b7b878fffda1fa90bee265f3aa3997d8e4e388a0d62396282f872bbb08136987"
+   "digest": "fd774f46d87e153e6b4ef4bc865575bb594911008554cb8cb3f1cbaaddfdfa05"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "4c97e042c0baaff5a2cc4a82a3dd0c30a923c6cff587eb21fe087943e4717a79"
+   "digest": "56958e6fcfb9802784aa1fda4dca9e580290169d3a733f6a7d9c6c2d95973451"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "df7bcc17bbe67e8f5945087e821e83cccfeb4fe3630d854e27a39d597de47074"
+   "digest": "a6f75ce9f2c0a8adb9c7045e3e49735690930b2f76b7284e37dcb55f1d76d883"
   }
  ],
  "book": {
@@ -1390,29 +1390,25 @@
    "subjects": {
     "3-players": [
      "throat-dust-foe-1",
-     "throat-dust-foe-2",
-     "throat-dust-foe-3"
+     "throat-dust-foe-2"
     ],
     "4-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
-     "throat-dust-foe-3",
-     "throat-dust-foe-4"
+     "throat-dust-foe-3"
     ],
     "5-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
      "throat-dust-foe-3",
-     "throat-dust-foe-4",
-     "throat-dust-foe-5"
+     "throat-dust-foe-4"
     ],
     "6-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
      "throat-dust-foe-3",
      "throat-dust-foe-4",
-     "throat-dust-foe-5",
-     "throat-dust-foe-6"
+     "throat-dust-foe-5"
     ],
     "7-players": [
      "throat-dust-foe-1",
@@ -1420,8 +1416,7 @@
      "throat-dust-foe-3",
      "throat-dust-foe-4",
      "throat-dust-foe-5",
-     "throat-dust-foe-6",
-     "throat-dust-foe-7"
+     "throat-dust-foe-6"
     ],
     "8-players": [
      "throat-dust-foe-1",
@@ -1430,8 +1425,7 @@
      "throat-dust-foe-4",
      "throat-dust-foe-5",
      "throat-dust-foe-6",
-     "throat-dust-foe-7",
-     "throat-dust-foe-8"
+     "throat-dust-foe-7"
     ]
    },
    "file": "token-dust.webp",
@@ -1453,29 +1447,25 @@
    "subjects": {
     "3-players": [
      "throat-dust-foe-1",
-     "throat-dust-foe-2",
-     "throat-dust-foe-3"
+     "throat-dust-foe-2"
     ],
     "4-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
-     "throat-dust-foe-3",
-     "throat-dust-foe-4"
+     "throat-dust-foe-3"
     ],
     "5-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
      "throat-dust-foe-3",
-     "throat-dust-foe-4",
-     "throat-dust-foe-5"
+     "throat-dust-foe-4"
     ],
     "6-players": [
      "throat-dust-foe-1",
      "throat-dust-foe-2",
      "throat-dust-foe-3",
      "throat-dust-foe-4",
-     "throat-dust-foe-5",
-     "throat-dust-foe-6"
+     "throat-dust-foe-5"
     ],
     "7-players": [
      "throat-dust-foe-1",
@@ -1483,8 +1473,7 @@
      "throat-dust-foe-3",
      "throat-dust-foe-4",
      "throat-dust-foe-5",
-     "throat-dust-foe-6",
-     "throat-dust-foe-7"
+     "throat-dust-foe-6"
     ],
     "8-players": [
      "throat-dust-foe-1",
@@ -1493,8 +1482,7 @@
      "throat-dust-foe-4",
      "throat-dust-foe-5",
      "throat-dust-foe-6",
-     "throat-dust-foe-7",
-     "throat-dust-foe-8"
+     "throat-dust-foe-7"
     ]
    },
    "file": "token-dust--figure.webp",

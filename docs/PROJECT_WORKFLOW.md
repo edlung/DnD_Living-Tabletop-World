@@ -39,6 +39,15 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - One hero was made whole on the site with the real providers: 2.5 minutes, $0.31. It showed that «она» was chosen beforehand on
   the player's first page, so a grey fisherman was painted as a woman; now the player says «она» or «он» before the next page opens.
 
+## Request — a daily copy of the heroes and the tables, 2026-12-25
+
+- `/opt/ltw-studio/data` and `/opt/ltw-relay/tables`, the game's only data that lives on the VPS, had no copy. A script,
+  a systemd service and a timer in `apps/studio/deploy/backup/`; how it works and how to restore:
+  `apps/studio/AGENTS.md`, "The daily copy". Copies stay on the same machine; another place is the owner's separate word.
+- **Installed 2026-12-25** on the owner's «Да, установить»: the timer is active, the first archives (2 files of the
+  studio, 10 tables, 9.4 KB together) were unpacked aside and every file's SHA-256 equals the live one. `restore` was
+  rehearsed on the server over a temporary folder with a stand-in for docker, not against the working containers.
+
 ## Request — the rest of the library (stage D), 2026-12-24
 
 - Owner: «займись доработкой оставшихся кампаний». Work order
@@ -116,6 +125,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   main and the client of `4985445cc104`: the one line of pull request 286 that keeps automated browsers silent is not in
   it. Checked: all 18,962 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened
   on the site on a laptop (514, 441 and 369) without an error. Relay and studio untouched.
+- **How many foes a party meets** (ADR 0127, the owner's request of 2026-12-25 in
+  `reviews/OWNER_FOES_BY_PARTY_2026-12-25.json`): every fight of the shelf rolled with dice for each number of foes
+  (`scripts/fight-dice`); eleven fights of nine books have other numbers, and at tables of six to eight the foes are
+  again the people the book names, equally strong within a kind. **Merged 2026-12-25** on his word «Слить и выложить» (pull
+  request 288, main 84d2f50bb) and **deployed** the same night as static release `84d2f50bb3d6`: `9a64c24201c9` with 70
+  files replaced or added; it is the whole of that main's site, the line of pull request 286 included. Checked: all
+  18,967 files by SHA-256, the hosted Lighthouse's 616 as before, the eleven fights laid out on the site for every
+  party size that changed. Relay and studio untouched.
 - Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: written, with the critics.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps

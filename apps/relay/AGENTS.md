@@ -37,3 +37,5 @@ total itself: the relay is not trusted.
 (`RELAY_ORIGINS=https://ltw.vardahei.tech`, `RELAY_PUBLISH=172.16.2.1:18482`); `docker compose up -d`.
 The edge Caddy (`/etc/atlas-edge/Caddyfile`, the LTW block) sends `/relay/*` there with
 `flush_interval -1` before the static site. A new version: copy `src/`, `docker compose restart`.
+`tables/` is copied every day together with the studio's data, and restored the same way: "The daily copy" in
+`apps/studio/AGENTS.md`.

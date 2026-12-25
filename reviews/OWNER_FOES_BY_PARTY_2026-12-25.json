@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-25",
+  "source": "The owner's own message in the session of the library's roll-out, after series 10 was deployed and the session had named the wrong foes at tables of seven and eight.",
+  "words": [
+    "насчет врагов нужно чтобы ты расчитал необходимое колличество под колличество игроков."
+  ],
+  "meaning": "The number of foes of every fight is calculated for the number of players, not taken from habit; the foes that stand at a table are the ones its size asks for.",
+  "carriedOutBy": "docs/adr/0127-how-many-foes.md"
+}

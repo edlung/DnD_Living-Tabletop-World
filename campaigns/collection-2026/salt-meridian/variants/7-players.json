@@ -2019,7 +2019,7 @@
       }
     },
     {
-      "key": "laska-boarding-foe-5",
+      "key": "laska-boarding-foe-8",
       "kind": "creature",
       "name": "Матрос «Ласки» 5",
       "description": "Куртка в смоле, траурная лента, тесак и абордажный крюк. Дозорный, которому давно не платили.",
@@ -2088,7 +2088,7 @@
       }
     },
     {
-      "key": "laska-boarding-foe-6",
+      "key": "laska-boarding-foe-5",
       "kind": "creature",
       "name": "Шкипер «Ласки»",
       "description": "Два ножа, свисток на шнуре, дозорный вымпел заткнут за пояс. Командует коротко и знает, когда сказать «Хватит».",
@@ -2557,7 +2557,7 @@
       }
     },
     {
-      "key": "chain-rock-battle-foe-3",
+      "key": "chain-rock-battle-foe-7",
       "kind": "creature",
       "name": "Сторож цепи 3",
       "description": "Фонарь на шесте, багор, траурная лента на рукаве; мокрый плащ белеет от ила.",
@@ -2626,7 +2626,7 @@
       }
     },
     {
-      "key": "chain-rock-battle-foe-4",
+      "key": "chain-rock-battle-foe-3",
       "kind": "creature",
       "name": "Абордажник флагмана",
       "description": "Матрос Кречета в просоленной куртке с вымпелом «Ста Вымпелов» на рукаве; багор и тесак, на абордаже первым прыгает на камень.",
@@ -2695,7 +2695,7 @@
       }
     },
     {
-      "key": "chain-rock-battle-foe-5",
+      "key": "chain-rock-battle-foe-4",
       "kind": "creature",
       "name": "Рифовый воин",
       "description": "Серо-зелёная чешуя, гребень, обломок коралла в руке. Поднимается из протоки молча; только при вражде.",
@@ -6558,7 +6558,7 @@
           }
         },
         {
-          "entity": "laska-boarding-foe-5",
+          "entity": "laska-boarding-foe-8",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -6566,7 +6566,7 @@
           }
         },
         {
-          "entity": "laska-boarding-foe-6",
+          "entity": "laska-boarding-foe-5",
           "side": "hostile",
           "position": {
             "x": 17,
@@ -7018,7 +7018,7 @@
           }
         },
         {
-          "entity": "chain-rock-battle-foe-3",
+          "entity": "chain-rock-battle-foe-7",
           "side": "hostile",
           "position": {
             "x": 7,
@@ -7026,7 +7026,7 @@
           }
         },
         {
-          "entity": "chain-rock-battle-foe-4",
+          "entity": "chain-rock-battle-foe-3",
           "side": "hostile",
           "position": {
             "x": 10,
@@ -7034,7 +7034,7 @@
           }
         },
         {
-          "entity": "chain-rock-battle-foe-5",
+          "entity": "chain-rock-battle-foe-4",
           "side": "hostile",
           "position": {
             "x": 6,

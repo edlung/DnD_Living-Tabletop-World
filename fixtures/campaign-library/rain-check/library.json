@@ -35,21 +35,21 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "feebbc194287c47027ded5eb64e92a056490443bd73e9d3e39c038033eb69ab6"
+   "digest": "b7a3b152a74e9c33d563b0d09225d8c80a7162342d5a015016deb938438dd1e7"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "239db4da1fb3db6d23c9ac7ff42612a5d8ce22a43eb7f3010137005f056db606"
+   "digest": "31fba5db6da0ec77c0dbc22b4677d896c13e034c2f24e38feb37aac229900332"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "971ed28e5b19b5f1fd4414b1a4eee6879b445891f2cfeb335e0ab769726f88dd"
+   "digest": "46f6c6f28c19fb220fa1b49dbc7d573a11cc93b049bb0c7e546d90727ae5feab"
   }
  ],
  "book": {
@@ -1569,11 +1569,11 @@
      "depot-shot-foe-4"
     ],
     "6-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1581,12 +1581,12 @@
      "depot-shot-foe-5"
     ],
     "7-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
      "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1594,12 +1594,12 @@
      "depot-shot-foe-5"
     ],
     "8-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
      "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1650,11 +1650,11 @@
      "depot-shot-foe-4"
     ],
     "6-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
-     "dock-catchers-foe-5",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1662,12 +1662,12 @@
      "depot-shot-foe-5"
     ],
     "7-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
      "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1675,12 +1675,12 @@
      "depot-shot-foe-5"
     ],
     "8-players": [
+     "dock-catchers-foe-2",
      "dock-catchers-foe-3",
      "dock-catchers-foe-4",
      "dock-catchers-foe-5",
-     "dock-catchers-foe-6",
+     "market-scouts-foe-2",
      "market-scouts-foe-3",
-     "market-scouts-foe-4",
      "depot-shot-foe-1",
      "depot-shot-foe-2",
      "depot-shot-foe-3",
@@ -1716,15 +1716,15 @@
     ],
     "6-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ],
     "7-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ],
     "8-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ]
    },
    "file": "token-watchman.webp",
@@ -1754,15 +1754,15 @@
     ],
     "6-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ],
     "7-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ],
     "8-players": [
      "market-scouts-foe-1",
-     "market-scouts-foe-2"
+     "market-scouts-foe-5"
     ]
    },
    "file": "token-watchman--figure.webp",
@@ -1792,15 +1792,15 @@
     ],
     "6-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ],
     "7-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ],
     "8-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ]
    },
    "file": "token-loader.webp",
@@ -1830,15 +1830,15 @@
     ],
     "6-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ],
     "7-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ],
     "8-players": [
      "dock-catchers-foe-1",
-     "dock-catchers-foe-2"
+     "dock-catchers-foe-7"
     ]
    },
    "file": "token-loader--figure.webp",
