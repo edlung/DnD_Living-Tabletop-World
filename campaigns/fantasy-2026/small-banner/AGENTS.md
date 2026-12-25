@@ -14,8 +14,11 @@ Plot boundary: residents already chose their destinations and have an ordinary s
 The secret: Velda, the giant hostess, has all but lost her sight and hides it. It opens in evening 5 through
 the table's own trial and is explained in evening 6. Nothing the players hear or hold in evenings 1-4 may say
 it: search for «не видит», «очки», «на ощупь» beside her before changing a text. No cure, no pity, nobody is
-blamed for not noticing. Ten's packing stays an open and honest rival plan; his yard of equal boxes becomes a
-railing if he is told why she praised a carving that was not there.
+blamed for not noticing. She never lies: every dodge of hers is true. Calling out always stops her once she hears, so
+every danger is either news at that moment or something she has been told and answers for herself. Ten's packing stays an open and honest rival plan; his yard of equal boxes becomes an
+even edge for her shoe if he is told why she praised a carving that was not there.
 Bookkeeping is five name cards and five ticks of the last road, described once in the master sheet
-(`table-guide.json`); do not add a counter. Keep endings about carried craftsmanship, visible seams and who knew;
+(`table-guide.json`); do not add a counter. A helper gives advantage; a way that is
+paid for needs no roll. Every state of the gift has its own step and falls into exactly one ending, written whole in the
+last scene's script. Keep endings about carried craftsmanship, visible seams and who knew;
 do not restore housing allocation, refugee resettlement, person-versus-box dilemmas or a hidden magical machine.
