@@ -99,8 +99,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/pickings.json`, `sw.js`). Checked: all 18,953 files by SHA-256, the hosted Lighthouse's 616 as before
   (`lighthouse:check-vps` passes), every step of the three books opened on the site on a laptop (394, 596 and 520)
   without an error. Relay untouched.
-- Series 9 — «Долина без последнего звона», «Фонари утонувшего города», «Турнир под Кедровой Луной»: reworked,
-  read by two critics (the last by three) and a proof-reader, every step opened on a laptop, a tablet and a phone.
+- Series 9 — «Долина без последнего звона», «Фонари утонувшего города», «Турнир под Кедровой Луной»: **merged
+  2026-12-25** (pull request 283, main cc4c5c978, CI green on the request) and **deployed** the same day as static
+  release `cc4c5c9781ee`: `7f3e350fbae6` with seven files replaced (four `book.json`, «Касса забастовки» among them for
+  one phrase, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,956 files by SHA-256, the hosted
+  Lighthouse's 616 as before (`lighthouse:check-vps` passes), every step of the three books opened on the site on a
+  laptop (378, 358 and 442) without an error. Relay and studio untouched.
+- Series 10 — «Корона Последнего Угля», «Бархатный Реестр», «Завещание Пепла»: written, with the critics and the
+  proof-readers. With it come the fights of twelve finished books as the app plays them (`claude/library-fights`).
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
