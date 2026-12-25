@@ -30,15 +30,36 @@
 .area-pick.is-full span {
   color: var(--red);
 }
-/* Whoever the page tells of stands on it, as in an old bestiary. */
+/* Whoever the page tells of stands on it, as in an old bestiary. The words have the height they need
+   and the figure what they leave at the foot, so nothing that comes to the page later, a picture, a
+   fold, another line, can bring it over a word or a press. */
+@media (min-width: 701px) {
+  .leaf.figured {
+    --foot: clamp(84px, 9.3vh, 150px);
+    grid-template-rows: 30px minmax(0, auto) minmax(var(--foot), 1fr);
+  }
+  .figured > .lfoot {
+    min-height: 0;
+  }
+  /* The page is as tall as its words: a note above them does not push them out of it. */
+  .figured > .body > .card {
+    min-height: 0;
+  }
+}
+@media (min-width: 701px) and (max-height: 700px) {
+  .leaf.figured {
+    --foot: 66px;
+  }
+}
 .bk .acting {
+  --most: clamp(130px, 34vh, 480px);
   position: absolute;
   right: 4%;
   bottom: 6px;
   z-index: 0;
   width: auto;
   max-width: 40%;
-  height: clamp(130px, 34vh, 480px);
+  height: min(var(--most), calc(100% - 8px));
   object-fit: contain;
   object-position: 100% 100%;
   filter: drop-shadow(-6px 10px 8px #2a180a80);
@@ -61,7 +82,7 @@
     bottom: 0;
   }
   .bk .acting {
-    height: 21vh;
+    --most: 21vh;
   }
   .at-war .rfoot .seals {
     justify-content: space-between;
@@ -85,13 +106,6 @@
 .at-war .annals {
   flex: none;
   min-height: 0;
-}
-/* Where the words need its place the figure steps aside (`standAside`). */
-.bk .acting[data-live-stand='small'] {
-  height: clamp(96px, 19vh, 280px);
-}
-.bk .acting[data-live-stand='aside'] {
-  visibility: hidden;
 }
 .at-war .annals li {
   display: grid;
