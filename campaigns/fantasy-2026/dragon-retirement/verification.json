@@ -10,7 +10,7 @@
     "clues": 14,
     "handouts": 8,
     "optionalEncounters": 3,
-    "duration": "150 минут: 15 минут начала и повторения, три сцены по 35 минут, перерыв 10 минут и завершение 20 минут. Для 7–8 игроков обсуждения идут одновременно малыми группами, затем возвращаются к общему столу.",
+    "duration": "Около двух часов сорока минут: 15 минут начала и повторения, три сцены вместе на 110–120 минут, перерыв 10 минут и завершение 20 минут. Для 7–8 игроков обсуждения идут одновременно малыми группами, затем возвращаются к общему столу.",
     "sceneMinutesBySession": [
       105,
       105,
@@ -27,7 +27,7 @@
   "variants": [
     {
       "size": 3,
-      "sha256": "a99caa1d3912f72c73d2ead6a08792735c3e9b911772396543417a3ea728eac5",
+      "sha256": "7b005560053ec197adc7747dcd3a16dd7c76d77f9c98b50bf2694b3ed773c9d2",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -40,7 +40,7 @@
     },
     {
       "size": 4,
-      "sha256": "8db9322362349caccda9a717f8efc01ce5c20b59afe215def468dc8761494b69",
+      "sha256": "7e3dabd2e71568f15f6101be6fdf9024cc18ed0d86e55c26c2bb39f86ecc992e",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -53,7 +53,7 @@
     },
     {
       "size": 5,
-      "sha256": "864ea759f1901ff5abef18c9d26e354f7849df534ce3341e6a0e43a5d7f7317d",
+      "sha256": "0586e088b8381ab19520acda6f3569c15f0af1179119b7f5dd01573a2c78d34d",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -66,7 +66,7 @@
     },
     {
       "size": 6,
-      "sha256": "7bbfe13594f137174cbbf01933857c64fd57c85b953eb07c9001a5b3eef22979",
+      "sha256": "49ae2089c1ad2e0e068da0e44b92a23ca649ffd811f017ee165b66f9719c2b8f",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -79,7 +79,7 @@
     },
     {
       "size": 7,
-      "sha256": "4035055bd4c886923698157fbdd319611abee6eb08779fa9e9e066cf6ae232b5",
+      "sha256": "9861d87bab34ec3c8f7205a98569f649a61ee7b6021310b82563b797fedb9633",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],
@@ -92,7 +92,7 @@
     },
     {
       "size": 8,
-      "sha256": "d6b00444c9af0c9720f58a154b98a8df1b6e12bbf3e44bf13c8e83abe2b8c0d9",
+      "sha256": "f61f9fcafc862b0d856c1c3f030646e035d1bb4e65f80c0ffae355ff78b7d3cd",
       "compilerVersion": 1,
       "readiness": "READY",
       "findings": [],

@@ -5,7 +5,7 @@
  "audience": "12+",
  "pitch": "Медный дракон Рухомир объявил, что больше не будет единственным ответом на любую неприятность. Он хочет ходить пешком, читать приключенческие романы и иногда проигрывать в шашки. Через шесть дней на Рваном Венце с ним простятся все, кого он когда-нибудь поймал, и ваши герои среди них. Дойти туда надо вместе с другом ростом с мельницу, который до сих пор мерил дорогу взмахами крыла. По пути найдутся застрявшие, обиженные и слишком счастливые люди. Сохранится ли дружба, когда спаситель перестанет быть услугой?",
  "tone": "Тёплый юмор, яркие полевые приключения и честные последствия. Опасность реальна; унижение, жестокость и наказание за просьбу о помощи не являются развлечением.",
- "duration": "8 сессий; 150 минут: 15 минут начала и повторения, три сцены по 35 минут, перерыв 10 минут и завершение 20 минут. Для 7–8 игроков обсуждения идут одновременно малыми группами, затем возвращаются к общему столу.",
+ "duration": "8 сессий; Около двух часов сорока минут: 15 минут начала и повторения, три сцены вместе на 110–120 минут, перерыв 10 минут и завершение 20 минут. Для 7–8 игроков обсуждения идут одновременно малыми группами, затем возвращаются к общему столу.",
  "cover": "campaigns/fantasy-2026/dragon-retirement/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "b04a80bcfaea871ea95e67cfeebe069abab472845ae88fb8aafd84ec69d5128c"
+   "digest": "bb9127481b6799fd3a9a9943330ab17745829e246762caf07287ee06df27b4e1"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "5665df3d5059d9f86d1c3d07cd794bad2c275c409da6225d163bca28cc360292"
+   "digest": "d2871877cf3daee858ba9939b930464d0e28b25f877b249794816b6fc673ca36"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "dd276f5eafeda7046e86f4acee9040dd7177de7f6486361434f1e0fbeb7ef93e"
+   "digest": "5499ab57f0497319c94921d0598108ffab237efaf9481c26002e4fae538359c1"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "3ad636b99e950b18f78dca02c91251be8a2d8f86304dd8afb2ba7bd38f96890b"
+   "digest": "e7bff18cd4e4235a34d5b6c09955dc73659856698ff97f00656a9b7ce234cf8e"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "5f4ce683ffb8a3eda5e2201bddb5802816f368fb440e7b2a01543f7f8355e208"
+   "digest": "26f786969f7d0a4a036ce9fbc1d7c8e59b2efd2884aaa575f86a2a149b676f7e"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "a3fc30fb954e98bcda7fcd854c400ffa2eac8b600c9972789145a51708634128"
+   "digest": "5afc50e24797ab39b5b8d690b0d4ef13cf48bc980ba690495fc4f642b3679ec4"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "956eeac5ffa635385399fa586a7b71badc7936cb7de8f260ee8e573d75724e4b"
+  "sha256": "c026fff7dd7b1dbdc46f2087f68725245d27c74be587dc997a879e40a7474566"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
