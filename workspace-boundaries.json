@@ -66,6 +66,12 @@
       "mayDependOn": [],
       "forbiddenGroups": ["ai-providers", "persistence-drivers"],
       "browser": false
+    },
+    "@ltw/studio": {
+      "path": "apps/studio",
+      "mayDependOn": [],
+      "forbiddenGroups": ["persistence-drivers"],
+      "browser": false
     }
   }
 }

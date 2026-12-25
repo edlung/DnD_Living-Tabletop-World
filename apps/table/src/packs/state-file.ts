@@ -74,6 +74,18 @@ function metadata(text: string | null) {
     return [];
   }
 }
+/** Heroes painted for the players of these tables (ADR 0126): their sheets go along with whoever sits there. */
+const PAINTED = `${STATE_PREFIX}studiohero:`;
+const paintedIn = (entries: Readonly<Record<string, string | undefined>>, group: string) =>
+  new Set(
+    ['ownheroes', 'ownsaid'].flatMap((part) =>
+      [
+        ...(entries[`${STATE_PREFIX}${part}:${group}`] ?? '').matchAll(
+          /studio\W[^}]*?([0-9a-f]{32})/g,
+        ),
+      ].map((found) => PAINTED + (found[1] ?? '')),
+    ),
+  );
 function belongs(key: string, group: string): boolean {
   const [part, id] = key.slice(STATE_PREFIX.length).split(':');
   return id === group && !!part && parts.has(part);
@@ -89,6 +101,10 @@ export function saveGroupState(storage: Storage, group: string, now = new Date()
     if (!k?.startsWith(STATE_PREFIX)) continue;
     // The story itself goes along with the group that plays it (ADR 0124).
     if (belongs(k, group) || k === STORY + (parsed[1] ?? '')) entries[k] = storage.getItem(k) ?? '';
+  }
+  for (const key of paintedIn(entries, group)) {
+    const sheet = storage.getItem(key);
+    if (sheet !== null) entries[key] = sheet;
   }
   const own = metadata(storage.getItem(groups)).find((g) => g.n === n) ?? { n, name: '', made: 0 };
   entries[groups] = JSON.stringify({ list: [own], active: n });
@@ -121,13 +137,15 @@ function accepted(text: string): {
   const { group } = file;
   const parsed = typeof group === 'string' ? groupPattern.exec(group) : null;
   if (group !== undefined && !parsed) throw new StateFileError('Неизвестная группа.');
+  const painted = parsed && group ? paintedIn(file.entries, group) : new Set<string>();
   const entries = Object.entries(file.entries).filter(([key, value]) => {
     if (!key.startsWith(STATE_PREFIX) || typeof value !== 'string') return false;
     if (parsed && group) {
       if (key === STATE_PREFIX + 'groups:' + (parsed[1] ?? '')) {
         return metadata(value).some((g) => g.n === Number(parsed[2] ?? 0));
       }
-      if (!belongs(key, group) && key !== STORY + (parsed[1] ?? '')) return false;
+      const along = key === STORY + (parsed[1] ?? '') || painted.has(key);
+      if (!belongs(key, group) && !along) return false;
     }
     try {
       JSON.parse(value);

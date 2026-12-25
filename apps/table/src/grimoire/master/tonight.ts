@@ -5,6 +5,7 @@ import { plural } from '../../words.ts';
 import { ink } from '../kit.ts';
 import { aboutTime } from './card.ts';
 import type { Desk } from './desk.ts';
+import { arrivals } from './made-lines.ts';
 
 /**
  * «Что понадобится сегодня»: the evening looked through before anybody sits down — how long it is,
@@ -40,6 +41,10 @@ export function tonight(desk: Desk, chapter: Chapter | undefined): Html {
       ? h`Книга ведёт этот вечер на ${chapter.level}-м уровне, а герои на ${now}-м. ${ink({ act: 'level', data: { to: chapter.level } }, 'Поднять', { key: 'rise' })}`
       : null,
     chapter.rest ? h`Отдых: ${chapter.rest}` : null,
+    // Whoever the book did not know has a reason of their own to be in its first scene (ADR 0126).
+    ...(chapter === campaign.chapters[0]
+      ? arrivals(campaign).map(({ name, words }) => h`<b>${name}.</b> ${words}`)
+      : []),
   ];
   return h`<details class="tonight" data-k="tonight"><summary>Что понадобится сегодня</summary><ul>${lines.filter((x) => x !== null).map((x) => h`<li>${x}</li>`)}</ul></details>`;
 }

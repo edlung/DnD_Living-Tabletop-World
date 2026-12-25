@@ -31,6 +31,7 @@ import {
   skillBonus,
 } from '../../sheet.ts';
 import { soundOn } from '../../sound.ts';
+import { studioId, studioSheet } from '../../studio/sheets.ts';
 import { ABILITIES, ABILITY, SKILLS, signed } from '../../words.ts';
 import { art, lookOf } from '../look.ts';
 import { arched, picture, sign } from '../kit.ts';
@@ -80,6 +81,15 @@ function skills(hero: Hero): Html {
     <p class="words"><button type="button" class="ink" data-p="roll" data-formula="1к100" data-label="к100"><span>Бросить к100</span></button></p>`;
 }
 
+/** The story written for this player's hero (ADR 0126). */
+const toldStory = (hero: Hero): Html => {
+  const id = hero.own ? studioId(hero.own.face) : null;
+  const story = id ? studioSheet(id)?.story : '';
+  return story
+    ? h`<details class="made-story"><summary>Ваша история</summary>${paragraphs(story)}</details>`
+    : raw('');
+};
+
 export function phoneSheet(campaign: Campaign, hero: Hero, kept: Kept, lowest: number): Html {
   const s = hero.sheet;
   const look = lookOf(campaign);
@@ -105,7 +115,7 @@ export function phoneSheet(campaign: Campaign, hero: Hero, kept: Kept, lowest: n
       <section class="p-page p-field" data-of="field" hidden></section>
       <section class="p-page" data-of="skills" hidden>${skills(hero)}</section>
       <section class="p-page" data-of="bag" hidden>${pursePanel(kept)}<div class="from-dm-slot"></div>${itemsPanel(hero.items, kept)}${goodsList()}</section>
-      <section class="p-page" data-of="diary" hidden>${jumpsNav('diary')}<section class="panel story-of"><h2>Кто вы</h2>${hero.own ? aboutField(kept) : paragraphs(hero.description)}<p class="words"><button type="button" class="ink" data-p="sheet" data-sheet="name" data-arg="${hero.name}"><span>Дать герою своё имя</span></button></p></section>
+      <section class="p-page" data-of="diary" hidden>${jumpsNav('diary')}<section class="panel story-of"><h2>Кто вы</h2>${hero.own ? aboutField(kept) : paragraphs(hero.description)}${toldStory(hero)}<p class="words"><button type="button" class="ink" data-p="sheet" data-sheet="name" data-arg="${hero.name}"><span>Дать герою своё имя</span></button></p></section>
         ${lastingPanel(kept)}        <section class="panel own-notes"><h2>Мои записи</h2><label><span class="sr">Мои записи</span><textarea data-notes maxlength="${NOTES_MAX}" rows="4" placeholder="Догадки, долги, имена">${kept.notes ?? ''}</textarea></label><p class="soft">Видите только вы. Книга мастера хранит записи вместе с героем, но не показывает.</p></section>
         ${annalsPanel(campaign.id)}${growthPlace(campaign, hero.key)}
         <section class="panel player-level" role="group" aria-label="Уровень героя"><h2>Уровень ${level(s)}</h2>${led ? LED : h`<p class="p-level">${step(-1, level(s) <= lowest, 'Уровень ниже')}<b>${level(s)}</b>${step(1, level(s) >= MAX_LEVEL, 'Уровень выше')}</p>`}${riseList(hero, kept)}</section>

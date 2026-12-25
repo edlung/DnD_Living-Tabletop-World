@@ -42,6 +42,7 @@ import { learnBy } from './hints.ts';
 import { bindKeys } from './keys.ts';
 import { layBefore } from './laid.ts';
 import { seenOf } from './glance.ts';
+import { watchMade } from './made.ts';
 import { bindMirror } from './mirror.ts';
 import { bindNotes, growNote } from './notes.ts';
 import { markPlayed, nextPage, pageWith, stepSaying, wayOn } from './onward.ts';
@@ -148,7 +149,7 @@ export function mountGrimoire(
     else open(ui.index - 1, -1, false);
   };
   const pen = bindPen(root, desk, { draw, open, say: toast });
-  cleanups.push(pen.stop);
+  cleanups.push(pen.stop, watchMade(desk, { draw, say: toast }));
   /** The ribbon lies where the table is: where something was shown, played or thrown. */
   const ribbonHere = () => {
     if (ui.tab === 'story') keepPlace(campaign, leaves, 'ribbon', ui.index);

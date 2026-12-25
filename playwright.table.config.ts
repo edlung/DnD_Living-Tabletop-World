@@ -53,5 +53,12 @@ export default defineConfig({
           reuseExistingServer: !process.env['CI'],
           timeout: 30_000,
         },
+        {
+          // A hero painted and written for one player (ADR 0126): the studio with stand-ins for its providers.
+          command: 'node tests/table/studio-server.ts',
+          url: 'http://127.0.0.1:4622/studio/healthz',
+          reuseExistingServer: !process.env['CI'],
+          timeout: 30_000,
+        },
       ],
 });

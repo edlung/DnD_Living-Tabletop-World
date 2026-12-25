@@ -27,6 +27,14 @@ their order and LF endings. Review that file in `scripts/offline-table/` togethe
 `release` and SHA-256 of the extracted file in `vps-files.ts`. Never derive the expected hashes
 from HTTP responses or the mutable current directory. Shelf-only releases keep this reference.
 
+## Request — a hero painted and written for one player, 2026-12-25
+
+- Owner: «Я хочу добавить функцию создания индивидуального игрока с генерацией портретов и истории персонажа, а также
+  чтобы он гармонично вливался в книгу», with four answers (`reviews/OWNER_HERO_STUDIO_2026-12-25.json`). Work order
+  `work-orders/HERO_STUDIO_2026-12-25.md`, ADR 0126, report `reports/HERO_STUDIO_2026-12-25.md`.
+- Built on branch `claude/hero-studio`. Not part of the answers: a merge, a deployment, keys on the server. The feature needs its
+  own server (`apps/studio`) and says nothing of itself on a site without one.
+
 ## Request — the rest of the library (stage D), 2026-12-24
 
 - Owner: «займись доработкой оставшихся кампаний». Work order

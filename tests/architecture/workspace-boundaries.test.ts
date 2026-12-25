@@ -112,6 +112,15 @@ describe('workspace boundaries', () => {
         expect(rule.browser, name).toBe(false);
         continue;
       }
+      // The only one that may ask a model for anything (ADR 0126): a server of its own, which no
+      // other package depends on.
+      if (name === '@ltw/studio') {
+        expect(rule.mayDependOn, name).toEqual([]);
+        expect(rule.forbiddenGroups, name).toEqual(['persistence-drivers']);
+        expect(rule.browser, name).toBe(false);
+        continue;
+      }
+      expect(rule.mayDependOn, name).not.toContain('@ltw/studio');
       expect(rule.mayDependOn.filter((dep) => dep.startsWith('@ltw/') && dep !== name)).toEqual(
         rule.mayDependOn,
       );
