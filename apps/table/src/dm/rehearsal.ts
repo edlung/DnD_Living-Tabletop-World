@@ -7,7 +7,7 @@ import { store } from '../html.ts';
  * table, so a book closed in the middle of a rehearsal opens as it was before it.
  */
 const PLACES = ['ribbon', 'ribbonkey', 'story', 'storykey', 'page', 'pagekey', 'steps-played'];
-const PARTS = [...PLACES, 'played', 'found'];
+const PARTS = [...PLACES, 'played', 'found', 'sheet-ticks'];
 const keyOf = (id: string): string => `rehearsal:${id}`;
 
 const active = new Set<string>();
