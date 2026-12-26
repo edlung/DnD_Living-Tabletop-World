@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "46da209acd50119a91eff6ef586bc1c18ceafaa96d740f88bdcb651984b84b9c"
+   "digest": "573494b74374046f36969a1bafd04ddfe1b505cea433b08b79f81b05eb23ad2b"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "3f0a76e4ee3d2129dbff471e3e95a15701c3682d24c1f4facbfb8c5197f1540e"
+   "digest": "098b5916cffe118310274df83bbb4e3298b8d976c685000d2e22b3c27f5e0116"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "16c6f6792014a0a018ae913ee036342fd75084d13375c591bb54063b4eb5ed60"
+   "digest": "e9c85cc781e24bace55216911e133fff7e1165f35433f4b3bfb3f9bb85907b6f"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "b4c1a55568da8f8591b576afbaff20114e8eec8e7519dc1b3fcc5393ecc6d42c"
+   "digest": "e11907b59003fc94bf2d2de3bf95a4c2d00928c297fe359b669633f44cbe176f"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "17a5d1be4df4906f573677d30014dd9d88bbd17a287960c3496c92a07d061289"
+   "digest": "fdd1cf89d07498c96c74cc5149799d564b6d6c1e122eda0300cb143515a37add"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "efd76c088c8b0444ada3957898acdbbb9909b02b587273c0641349d59492b390"
+  "sha256": "ee89dc8036caa7fa7f29e570fc266760bdb96b9aa40ff2d9663037f16b11914f"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1056,7 +1056,7 @@
    "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "prompt": "Campaign illustration: Шагающая ширма",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1098,7 +1098,7 @@
    "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "prompt": "Campaign illustration: Шагающая ширма",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1140,7 +1140,7 @@
    "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "prompt": "Campaign illustration: Цепкая петля",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1182,7 +1182,7 @@
    "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "prompt": "Campaign illustration: Цепкая петля",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1224,7 +1224,7 @@
    "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
+   "prompt": "Campaign illustration: Заводная кукла",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1266,7 +1266,7 @@
    "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
+   "prompt": "Campaign illustration: Заводная кукла",
    "references": [],
    "subjects": {
     "3-players": [
