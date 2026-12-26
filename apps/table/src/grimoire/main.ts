@@ -15,6 +15,7 @@ import './styles/board.css';
 import './styles/war.css';
 import './styles/war-page.css';
 import './styles/whole.css';
+import './styles/sheets.css';
 import './styles/guest.css';
 import './styles/maker.css';
 import './styles/rise.css';

@@ -1,4 +1,5 @@
 import type { Campaign } from '../data.ts';
+import { standsLow } from '../fight/stations.ts';
 import { gridOf, moveFighter } from './fight-state.ts';
 import { encounterOf, local, remember, save } from './fight-store.ts';
 import { segment, farMove } from './fight-moved.ts';
@@ -31,10 +32,19 @@ export function bindBoardDrag(
     const move = (e: PointerEvent) => {
       if (!moved && Math.hypot(e.clientX - from.x, e.clientY - from.y) < 6) return;
       moved = true;
-      token.classList.add('is-dragging');
+      if (!token.classList.contains('is-dragging')) {
+        token.classList.add('is-dragging');
+        // Under the hand it wears its conditions itself, and the board's slips leave it out.
+        const own = CSS.escape(token.dataset['token'] ?? '');
+        for (const word of board.querySelectorAll(`[data-of="${own}"]`))
+          word.classList.add('is-led');
+      }
       const p = place(e);
       token.style.left = `${(p.x * 100).toFixed(2)}%`;
       token.style.top = `${(p.y * 100).toFixed(2)}%`;
+      // They go along inside the board (`.token em`).
+      token.style.setProperty('--x', p.x.toFixed(4));
+      token.classList.toggle('is-low', standsLow(p.y));
     };
     const up = (e: PointerEvent) => {
       token.removeEventListener('pointermove', move);

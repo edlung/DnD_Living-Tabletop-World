@@ -93,14 +93,10 @@
     min-width: 0;
     font-size: 13px;
   }
-  .at-war .leaf.r .run {
-    gap: 4px 12px;
-    font-size: 15px;
-  }
 }
 @media (max-width: 700px) {
   .board {
-    width: min(100%, calc(46vh * var(--shape)));
+    --tall: 46vh;
   }
 }
 .at-war .annals {
@@ -115,10 +111,25 @@
 }
 .at-war .run {
   justify-content: flex-start;
-  gap: 4px 22px;
+  gap: 4px clamp(12px, 5vw - 45px, 22px);
 }
 .at-war .leaf.l .run {
   justify-content: space-between;
+}
+/* What stands at the head of the board goes on in a second line where the page is narrow, and the
+   board begins under it. */
+.at-war .leaf.r {
+  grid-template-rows: minmax(30px, auto) minmax(0, 1fr);
+}
+.at-war .leaf.r .run {
+  flex-wrap: wrap;
+}
+/* A tablet on its side has the width for one line, and no height to spare for two. */
+@media (min-width: 1001px) and (max-width: 1100px) {
+  .at-war .leaf.r .run {
+    gap: 4px 9px;
+    font-size: 14px;
+  }
 }
 .run .ink,
 .run .cast.ink {
@@ -138,10 +149,6 @@
     padding-inline: 1px;
     font-size: 12.5px;
     letter-spacing: -0.02em;
-  }
-  .bk.at-war .leaf.r .run {
-    gap: 4px 9px;
-    font-size: 14px;
   }
 }
 
@@ -236,12 +243,7 @@
   .bk .acting {
     display: none;
   }
-  .at-war .leaf.r {
-    grid-template-rows: auto minmax(0, 1fr) auto auto;
-  }
   .at-war .leaf.r .run {
-    flex-wrap: wrap;
-    height: auto;
     gap: 2px 12px;
   }
 }

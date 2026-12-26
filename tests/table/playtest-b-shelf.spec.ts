@@ -63,7 +63,7 @@ test('the one-evening book: the way in on the first screen, its length, the word
   await putOnShelf(page, packFile('broken-wheel'));
   await page.goto('/#start-broken-wheel');
   const title = page.locator('.title-leaf');
-  await expect(title).toContainText('1 вечер 2–3 часа, игроков 3–5, а со своими героями до 8.');
+  await expect(title).toContainText('1 вечер 3,5–4 часа, игроков 3–5, а со своими героями до 8.');
   // The way into the evening stands above the fold, on the title page and in the book.
   await expect(page.locator('[data-act="dm"]')).toBeInViewport({ ratio: 1 });
   await page.locator('[data-act="dm"]').click();
@@ -86,7 +86,7 @@ test('the one-evening book: the way in on the first screen, its length, the word
   await expect(after('Чего не будет')).not.toContainText('Пауза');
   await expect(after('Как остановить сцену')).toContainText('Пауза, пропуск и смена описания');
   await expect(page.locator('.bk')).not.toContainText(/ведущ/i);
-  await expect(left).toContainText('1 вечер 2–3 часа');
+  await expect(left).toContainText('1 вечер 3,5–4 часа');
 
   // The contents open the page they name.
   await tab(page, 'contents');
