@@ -53,8 +53,8 @@ a point; nobody has played these books at a table.
 | 42  | mixed-ages-2026/red-dune-post       | 6/6/7/7/6/5 | 9/9/9/9/7/7  | 14     |
 | 43  | shelf/broken-wheel                  | 6/5/8/8/5/7 | 8/9/8/9/7/7  | 14     |
 | 44  | dark-fantasy-2026/salt-widows       | 7/6/8/7/5/6 | 8/7/9/9/7/6  | 14     |
-| 45  | collection-2026/last-orbit          | 7/7/8/8/6/5 |              |        |
-| 46  | collection-2026/winter-caravan      | 7/7/7/6/5/6 |              |        |
+| 45  | collection-2026/last-orbit          | 7/7/8/8/6/5 | 8/8/8/9/7/6  | 16     |
+| 46  | collection-2026/winter-caravan      | 7/7/7/6/5/6 | 8/9/8/8/7/7  | 16     |
 | 47  | collection-2026/sky-archipelago     | 7/5/8/8/7/6 | 8/8/8/8/7/7  | 15     |
 
 Findings only (all four of plot, twists, branches and play at 6 or higher):
@@ -65,7 +65,7 @@ Findings only (all four of plot, twists, branches and play at 6 or higher):
 | dark-fantasy-2026/marrow-crown     | 7/7/6/8/6/6 | 8/8/8/8/7/7  | 15     |
 | collection-2026/clockwork-carnival | 7/6/8/8/7/6 | 7/7/8/9/8/8  | 15     |
 | fantasy-2026/mountain-wedding      | 8/6/7/8/7/6 |              |        |
-| shelf/ravenford                    | 8/8/9/9/7/8 |              |        |
+| shelf/ravenford                    | 8/8/9/9/7/8 | 8/7/8/8/6/7  | 16     |
 
 ## Series 1 (2026-12-24)
 
@@ -472,6 +472,36 @@ three general pieces of advice off the pages of 42 books; it was noticed before 
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (346, 465 and 457) without an error.
 
+## Series 16 (2026-12-26)
+
+| Book                 | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| -------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
+| «Последняя Орбита»   | 7/7/8/8/6/5 | 7/8/8/8/6/6  | 7/8/8/8/7/7   | 8/8/8/9/7/6  | 84 closed; the proof 43: 42 closed, 1 left   | 12 → 0                                   |
+| «Караван Белой Ночи» | 7/7/7/6/5/6 | 8/8/8/8/7/7  | 9/8/9/8/8/7   | 8/9/8/8/7/7  | 78 closed; the proof 38                      | 20 → 0                                   |
+| «Пропавший караван»  | 8/8/9/9/7/8 | 8/7/8/8/7/6  | 8/7/8/8/6/7   | —            | 50 closed; the proof 33                      | 13 → 0                                   |
+
+«Орбита» and «Караван Белой Ночи» were designed anew, «Пропавший караван» was repaired by the findings of the review. The last critic's scores are from before the last round of repairs and the proof.
+**The scores of «Пропавший караван» are lower than the review's, not higher.** The review of 2026-12-21 had read it as the best book of the library; both strangers of the roll-out found that its last night was not written to the end
+(a shutter with three rules, a fight without an end for the most frequent case, one warm last page for four different decisions). These were mended after the second reading; nobody has scored the book since.
+
+- **«Последняя Орбита»** — the commandant of a transit prison writes tomorrow in the past tense, and the station runs to catch up with what is written. He has filed a report on a mutiny of the heroes' crew, with its dead,
+  because by his papers the pier where they saved thirty-one people does not exist. The table learns to write ahead itself; on the last night both pages are read aloud, and the last roll-call asks whether they answer by name.
+- **«Караван Белой Ночи»** — seven nights are paid for with a pencil. The news that the first caravan arrived was made up; the fire that keeps a beast from a cornice also lets the snow grow there until it falls on people.
+  On the last night the fire has to be put out.
+- **«Пропавший караван»** — three evenings for one player, for one with a companion or for three. The kiln can be put out at the lever; what the table does with the page is seen by the last words of the book.
+
+Care for the people at the table. «Орбита» stands near the theme of a camp and says so before the first game. **Its prisoners had numbers of a letter and three figures, the form used in Auschwitz;** they are number and ring now («114/1») in every text,
+and all 67 pictures were looked at: their badges are blank. Nobody at the table chooses who is led away. «Караван Белой Ночи» was read as somebody who has lost a person under snow; its soft variant now holds for every death of the past, and it says that no rule of its snow is advice for real mountains.
+In «Пропавший караван» children fall asleep in smoke and all of them wake; the table hears before the first game that nobody will die, parents hear more.
+
+**What the last critics found** was the price: said after the choice, or lower for the worse deed. To come late on the last night was cheaper than to come in time («Караван Белой Ночи»); silence was promised to hide people whom it did not hide («Орбита»).
+
+**Taken away rather than explained:** a climb down to the kiln by day, a card for a blind woman who can walk, three fed for nothing, a siren that nobody had written, the table's choice of a victim.
+
+The odds are models tuned by the same writers who wrote the rules: no table has played the books.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (354, 389 and 214) without an error, the master's sheets looked at on all three. That look found a table of «Орбита» wider than its page and a strip that was not drawn as a table; both are mended, and the same was looked for in every book.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -614,3 +644,20 @@ variant is taken without a card and written here with the one not taken.
 | marrow-crown         | What do the dead in the crown want?                                     | One asks not to be put out before a word home, another for silence; both ways to win have their price                              | To break the cup is simply better                                               |
 | marrow-crown         | May one turn back half-way?                                             | Yes: an honest ending with full pay                                                                                                | No, rails to the bottom, as before                                              |
 | marrow-crown         | What makes the last fight frightening?                                  | More cracks are needed; no new rule                                                                                                | The nest heals while a hero lies                                                |
+| last-orbit           | What does the commandant hide behind the word «мятеж»?                  | By the papers the Twentieth pier does not exist: he wrote it off ahead                                                             | Fear of an inspection, as before; a secret ferry                                |
+| last-orbit           | Who taught him to write ahead?                                          | Адель, when she saved ninety-six people with a line written before the deed                                                        | Nobody, his own oddity, as before                                               |
+| last-orbit           | Is the crew of the tug without fault?                                   | Fifty minutes of doubt, from which nobody died                                                                                     | Without fault, as before                                                        |
+| last-orbit           | What are the three endings about?                                       | To answer by name or to stay dead on paper; the inspector's signature decides for those who stay                                   | Who of the heroes is aboard, as before                                          |
+| last-orbit           | Who is dead on paper after the escape?                                  | Everybody who left the row                                                                                                         | Only two or three                                                               |
+| last-orbit           | Who is led to the ferry if the plan fails?                              | The man nearest the doors steps out himself                                                                                        | The table names one, as before                                                  |
+| last-orbit           | Do the players know the price of the last roll-call?                    | Yes, before it                                                                                                                     | They learn it afterwards                                                        |
+| winter-caravan       | What does Бреша hide, and what became of the first caravan?             | She made up the news; four died, three live                                                                                        | Honest, as before; she knew they were dead                                      |
+| winter-caravan       | What does the fire on the rock do?                                      | It keeps the beast off the cornice, and so the snow grows; it must be put out                                                      | It saves, as before                                                             |
+| winter-caravan       | Who is Малкен, and what is Ошвен silent about?                          | The messenger of the first caravan, held back for nine days                                                                        | He is afraid of wolves, as before                                               |
+| winter-caravan       | What are the three endings about?                                       | Who is alive, on which side and with how much grain; to turn back in time is honest                                                | The number lost in the run, as before                                           |
+| winter-caravan       | May the cornice of the Shelf be brought down first?                     | Yes, on an empty road                                                                                                              | The avalanche comes whatever they do                                            |
+| winter-caravan       | Does the blind woman ride?                                              | She walks by the hand of one hero, who does little else                                                                            | She rides instead of a chest                                                    |
+| winter-caravan       | Whom does Явра feed?                                                    | Two for nothing, a third costs a chest or two sacks                                                                                | Three for nothing, so that nobody has to choose                                 |
+| ravenford            | May an attentive table lose nothing at all?                             | No: a barrel that burns puts somebody to sleep till morning; all live, and the table is told before the game                       | Yes, with sand in the barrel, as before                                         |
+| ravenford            | Can one win at the lever?                                               | Yes, held for two turns in a row the shutter jams                                                                                  | Only by striking down the stoker, as before                                     |
+| ravenford            | How does a lost fight end?                                              | The page is burnt, half the shore believes the old boatman                                                                         | With the same warm page as a won one                                            |
