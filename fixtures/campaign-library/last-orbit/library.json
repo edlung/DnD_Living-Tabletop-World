@@ -14,28 +14,28 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "ee4d92b0b744ab28f111dcc52292d048bbfd5411ad781a606879c1ff4d1422b1"
+   "digest": "9a690f10ae8c347bce321e8c5997a33500f49ed585905bfd6822fc73b701c5a3"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "107a9300cabbb6f3fd2fb9c1dc647f2b1f3711174857dcd0ce996521b9a15005"
+   "digest": "ebf61edbd71f7a060ff37b7b3c86f8944b47b245510549d79f9182f2734886b2"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "eba7456995e82b425b7bbfc1c1dbe0b93fee239712fc09aafaa6c9124f359f3a"
+   "digest": "c9f631233d9858e8790c7e8b29046bf3e729f7c38968c90db79dde8b9fd5678e"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "6807e8442490e4ea2debfad377441829b47878bf9128a7c059d603173d30e55b"
+   "digest": "9193ef1fa681970e873843deb08dd7349e7d133e7dd66c118e7185e21e803c99"
   }
  ],
  "book": {
@@ -1903,7 +1903,7 @@
    "sha256": "331ef9e22d61d559791d978d3fca74cddd779047de4df0c42211e1f829ab5bbe",
    "originalSha256": "ec56a26e973b44228282990797759ec817e77486f74647eab40c53d218090c4e",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Адель Мерц",
+   "prompt": "Campaign illustration: Адель Финч",
    "references": [],
    "subjects": {
     "5-players": [
