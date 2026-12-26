@@ -134,6 +134,7 @@
 }
 .frame-event p {
   font: clamp(12px, 1.75cqw, 36px)/1.38 var(--reader);
+  white-space: pre-line;
 }
 .frame-idle {
   display: grid;

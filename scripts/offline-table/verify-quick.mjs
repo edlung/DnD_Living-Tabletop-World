@@ -75,8 +75,8 @@ export async function checkQuick(browser, entry) {
     await expect(item('[data-reader-search]')).toBeFocused();
     await expect(item('details.person').first()).toHaveJSProperty('open', true);
     await expect.poll(top).toBeCloseTo(initial, 0);
-    await search('теплые яблоки');
-    await expect(preview.locator('mark').first()).toContainText('тёплые');
+    await search('веселую песенку');
+    await expect(preview.locator('mark').first()).toContainText('весёлую');
     await esc();
     await search('синим парусом');
     await expect(preview).toContainText(note);
@@ -88,11 +88,11 @@ export async function checkQuick(browser, entry) {
     await expect(item('h1')).toHaveText('Три одинаковых звона');
     await tap('[data-action=desk]');
     await tap('[data-mode=find]');
-    await item('[data-query]').fill('тёплые яблоки');
+    await item('[data-query]').fill('весёлую песенку');
     await tap('[data-found="0"]');
     await expect(item('h1')).toHaveText('Три одинаковых звона');
     await tap('[data-visit-match]');
-    await expect(item('.read-aloud')).toContainText('тёплые яблоки');
+    await expect(item('.read-aloud')).toContainText('весёлую песенку');
 
     await tab('materials');
     const card = item('details').filter({ hasText: 'Приглашение на Первую Звезду' }).first();
@@ -115,7 +115,7 @@ export async function checkQuick(browser, entry) {
     await expect(item('[data-tab=quick]')).toHaveAttribute('aria-pressed', 'true');
     await expect(item('[data-quick-choices]')).toContainText('Проследить за фонарём');
     await expect(item('[data-quick-check]')).toContainText('Сл 10');
-    await expect(item('[data-quick-help]')).toContainText('дворник');
+    await expect(item('[data-quick-help]')).toContainText('Дворник');
     await tap('.guide-tools [data-dice]');
     await item('[name=reported]').check();
     await item('[name=total]').fill('7');

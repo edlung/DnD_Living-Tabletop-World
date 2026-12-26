@@ -605,7 +605,9 @@ Checked on the last text: all journeys of `tests/table` (332 in Chromium, 332 on
 every step opened in the client on a laptop, a tablet and a phone (423 each) without a page error or an overflow; the six master's sheets looked at whole on a laptop and a phone.
 On the local stand only `/relay/…` answers 403 or 502. One journey moved with the text (`book-knows.spec.ts`: the early discovery stands on evening 7 now).
 
-The portable edition keeps its own former text: of the shelf's 817 long texts it held 305 word for word before this work, 93 of 974 now. Whether to bring the rework over is the owner's question.
+**The portable edition** kept its former text at first: of the shelf's 974 long texts 93 stood there word for word. On the owner's «Сделай как лучше» (2026-12-26) it takes the book from the shelf:
+`node scripts/table-packs/lighthouse-edition.ts` carries it, a unit test fails when the edition is behind, and a book that would cost saved games their places is refused. The edition shows the scenes' scripts («По шагам»)
+and the six master's sheets now, the night's throw offers Сл 12, 15 and 18, and what was written by hand for it (invitations, echoes of earlier choices, the council's doors) tells the same story.
 
 ## Forks of meaning
 

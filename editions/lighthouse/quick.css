@@ -198,6 +198,11 @@
     font-size: 17px;
     line-height: 1.28;
   }
+  .quick-scene[data-long] {
+    gap: 8px;
+    font-size: 15.5px;
+    line-height: 1.24;
+  }
   .quick-scene h3 {
     margin-bottom: 3px;
     font-size: 21px;
@@ -254,8 +259,13 @@
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.27fr) minmax(0, 1.08fr);
     grid-template-areas: 'actions check help' 'prompt prompt prompt';
     align-items: start;
-    font: 16px/1.2 var(--reader);
-    gap: 7px 12px;
+    font: 15px/1.18 var(--reader);
+    gap: 6px 12px;
+  }
+  .quick-scene[data-long] {
+    font-size: 13.5px;
+    line-height: 1.13;
+    gap: 4px 12px;
   }
   .quick-scene h3 {
     font-size: 19px;

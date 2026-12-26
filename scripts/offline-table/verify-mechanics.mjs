@@ -43,15 +43,23 @@ export async function checkMechanics(dm, player, tv) {
   await dm.getByRole('button', { name: 'Проверка', exact: true }).click();
   await expect(dm.getByRole('button', { name: 'Бросить', exact: true })).toBeDisabled();
   await dm.getByRole('combobox', { name: 'Проверка', exact: true }).selectOption('str');
-  await dm.getByRole('combobox', { name: 'Сложность', exact: true }).selectOption('10');
+  await dm.getByRole('combobox', { name: 'Сложность', exact: true }).selectOption('15');
   await dm.getByLabel('Всем на ТВ').check();
   await dm.locator('[name=duration]').selectOption('15000');
   await dm.getByRole('button', { name: 'Бросить', exact: true }).click();
-  await expect(dm.locator('[data-verdict]')).toContainText('Сл 10');
+  await expect(dm.locator('[data-verdict]')).toContainText('Сл 15');
   await expect(tv.locator('[data-roll-result]')).toHaveAttribute('data-total', /\d+/);
-  await expect(tv.locator('#throw')).not.toContainText('Сл 10');
+  await expect(tv.locator('#throw')).not.toContainText('Сл 15');
   await tv.locator('[data-next-throw]').click();
   await dm.locator('.end-throw').click();
+
+  // The scene's script and the master's sheets, in the words of the shelf's book.
+  await scene(dm, 'Записать не ответ, а способ слушать', 'guide');
+  await expect(dm.locator('#page-body .script > li').nth(1)).toContainText('Первый счёт');
+  await dm.getByText('Листы мастера', { exact: true }).click();
+  await dm.getByText('Минута: шесть счётов последней ночи', { exact: true }).click();
+  await expect(dm.locator('.sheet-table').first().locator('tbody tr')).toHaveCount(6);
+  await expect(dm.locator('.sheet-table').first()).toContainText('Библиотека');
 
   await player.locator('#choose-hero').click();
   await player.locator('[data-hero="tess"]').click();
@@ -73,7 +81,7 @@ export async function checkMechanics(dm, player, tv) {
 
   await scene(dm, 'Пристань и маленький выбор', 'guide');
   await expect(
-    dm.getByText('Объяснить временную ошибку и показать часы', { exact: true }),
+    dm.getByText('Подписать билет «сегодня» своим именем', { exact: true }),
   ).toBeVisible();
   const peaceful = 'Показали часы смотрителям и отплыли вовремя.';
   await dm.getByLabel('Решение и последствия').fill(peaceful);
@@ -83,9 +91,7 @@ export async function checkMechanics(dm, player, tv) {
   await expect(tv.locator('.frame-place')).toBeVisible();
   await scene(dm, 'Пристань и маленький выбор', 'guide');
   await dm.getByText('Если встреча проиграна', { exact: true }).click();
-  await expect(dm.locator('#page-body')).toContainText(
-    'Рейс, на который мы хотели попасть, отходит.',
-  );
+  await expect(dm.locator('#page-body')).toContainText('На совет они уже не придут.');
   await dm.getByText('Возможная схватка', { exact: true }).click();
   await dm.getByRole('button', { name: /Урон.*Смотритель причала/i }).click();
   await expect(dm.getByLabel('d4', { exact: true })).toBeChecked();

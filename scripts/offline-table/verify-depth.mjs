@@ -86,7 +86,7 @@ async function journey(dm) {
   await chapter(dm, 5);
   await b('[data-link-choice] summary');
   await field('[data-outcome]').selectOption('0');
-  await expect(field('[data-link-choice] p')).toContainText('отражатель');
+  await expect(field('[data-link-choice] p')).toContainText('Зеркало остаётся');
   await b('[data-mode=voyage]');
   await b('[data-arrived]');
   await expect(field('[data-stop]')).toHaveCount(1);
@@ -116,7 +116,7 @@ async function journey(dm) {
   await b('[data-action=atlas]');
   await b('[data-action=close]');
   await chapter(dm, 9);
-  await expect(field('[data-echo="market-0"]')).toContainText('Отражатель Вея');
+  await expect(field('[data-echo="market-0"]')).toContainText('Зеркало Вея');
   await expect(field('.world-bonds')).toContainText('Сдержали слово');
   await expect(field('.crew-member').filter({ hasText: 'Тэс' })).toContainText('17 / 24');
   await b('[data-echo="market-0"] details summary');
@@ -150,9 +150,9 @@ async function journey(dm) {
   await chapter(dm, 5);
   await b('[data-link-choice] summary');
   await field('[data-outcome]').selectOption('1');
-  await expect(field('[data-link-choice] p')).toContainText('возврат');
+  await expect(field('[data-link-choice] p')).toContainText('забирает');
   await chapter(dm, 9);
-  await expect(field('[data-echo="market-1"]')).toContainText('новый срок');
+  await expect(field('[data-echo="market-1"]')).toContainText('дежурить у лампы Базара');
   await expect(field('[data-echo="market-0"]')).toHaveCount(0);
   await b('[data-mode=find]');
   await field('[data-query]').fill('ШПУль');

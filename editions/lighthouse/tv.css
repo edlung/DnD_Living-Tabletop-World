@@ -64,6 +64,15 @@
 #frame .frame-event.long-copy {
   grid-template-columns: 26% minmax(0, 1fr);
 }
+#frame .frame-event.full-copy {
+  grid-template-columns: 10% minmax(0, 1fr);
+}
+#frame .frame-event.full-copy .frame-caption {
+  padding: 4cqh 4cqw;
+}
+#frame .frame-event.full-copy p {
+  line-height: 1.2;
+}
 #frame .frame-event .frame-caption {
   color: #1d302c;
   padding: 6cqh 5cqw 6cqh 4cqw;
@@ -102,6 +111,10 @@
   #frame .frame-event.long-copy {
     grid-template-columns: 1fr;
     grid-template-rows: 22% minmax(0, 1fr);
+  }
+  #frame .frame-event.full-copy {
+    grid-template-columns: 1fr;
+    grid-template-rows: 10% minmax(0, 1fr);
   }
   #frame .frame-event .frame-caption {
     padding: 3cqh 6cqw 5cqh;

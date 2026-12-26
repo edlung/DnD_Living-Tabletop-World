@@ -30,7 +30,9 @@
 
   function quick(frame) {
     const { chapter, page, moment } = frame;
-    return `<div class="quick-scene">
+    // The longest rules take a smaller type on a phone, so that nothing falls below the fold.
+    const words = [page.check.line, page.failForward, ...page.choices].join(' ').length;
+    return `<div class="quick-scene"${words > 500 ? ' data-long' : ''}>
       <section class="quick-prompt">
         <img src="art/${esc(page.illustration)}.webp" alt="">
         <div><h3>Ход мастера</h3><p>${esc(moment.prompt)}</p></div>

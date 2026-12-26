@@ -13,7 +13,7 @@ of evening 12 its three postcards, and about fifty journeys of `tests/table/` pl
 the order of its steps, and a changed step or title is looked for there.
 The story's one secret (who stands in the Saved Minute, and that the First Star is her lantern) opens on evening 9:
 no text the players hear or hold before it may say so. The rules of the last night stand on the sheet «Минута» alone.
-`editions/lighthouse` is a separate portable edition with its own, older copy of the text. `assets/manifest.json`
+`editions/lighthouse` is a separate portable edition; it takes this text with `node scripts/table-packs/lighthouse-edition.ts` (see `editions/AGENTS.md`). `assets/manifest.json`
 records actual generated files, usage, reveal timing and hashes; `assets/AGENTS.md` controls art.
 Player materials must not contain hidden motives, solution keys or future outcomes. Campaign
 chapters are prepared possibilities; no player choice, discovery or victory is pre-recorded.

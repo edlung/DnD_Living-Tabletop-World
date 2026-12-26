@@ -15,8 +15,13 @@ then with the work of 2026-12-17 to 2026-12-20. They open from disk, including t
 art or session notes belong in the player download or on the TV. The ZIPs and user guide are in
 `docs/design/offline-table/`. Update the file lists with any source changes, then run
 `python3 scripts/table-packs/editions.py --pack` and `pnpm run test:editions`. Check the archive
-digests in the user guide. The book's generated data and illustrations came from the source
-edition at `510463b6`. The current shelf uses newer campaign packs and a different schema.
+digests in the user guide.
+
+The words of the book are the shelf's (`fixtures/campaign-library/lighthouse/`) since 2026-12-26:
+`node scripts/table-packs/lighthouse-edition.ts` carries them into `data/dm-book.js`,
+`data/materials.generated.js` and `data/cast.generated.js`, and a unit test fails when they are behind.
+Never edit those texts by hand. Written by hand for this edition, and changed together with the book:
+`scene-cues.js`, `echoes.js`, `council-stories.js`, `spotlight.js`, `hero-scenes.js`. The illustrations are from `510463b6`.
 
 ## Illustrated DM references
 

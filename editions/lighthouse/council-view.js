@@ -73,12 +73,12 @@
   }
   function trial(d) {
     if (d.plan === 'harbor')
-      return '<p>Кольца остаются в покое. Можно сыграть стоянку без проверки сигнала.</p>';
+      return '<p>Минуту не трогают, кольца остаются в покое. Свежая новость для этого не нужна.</p>';
     const t = d.trial;
     const s = signals[t?.signal];
     const r = C.response(d);
-    return `<section class="signal-test"><h3>Проба одного сигнала</h3>
-   <p>Спросите, кто держит кольца, кто размыкает старое сравнение, кто наблюдает. Оставьте возможность остановиться. Подойдёт и новый опыт прямо у пульта.</p>
+    return `<section class="signal-test"><h3>Одна свежая новость</h3>
+   <p>Волна, росток, колокольчик или стрелка: у каждого кольца свой знак. Спросите, кто что видел на островах в пути. Подойдёт и то, что заметили прямо у пульта.</p>
    <div class="accord-options">${buttons(signals, 'signal', t?.signal)}</div>
    ${
      s
@@ -137,7 +137,7 @@
       const conflict = d && C.status(d) === 'conflict';
       area.innerHTML = `<section class="council" data-council>
     <span class="fine">Совет островов · IX — XII</span>
-    <h3>${d ? esc(C.label(d)) : 'Что изменит первый рейс?'}</h3>
+    <h3>${d ? esc(C.label(d)) : 'В какую дверь выйдет шторм?'}</h3>
     ${handouts.length ? `<div class="ledger-tools">${handouts.map(([id, title]) => `<button class="paper-action" data-offer-tv="${id}">К показу · ${title}</button>`).join('')}</div>` : ''}
     ${witnesses()}
     ${conflict ? dispute : ''}
@@ -147,13 +147,13 @@
           spoken(d) +
           `<button data-revise-plan class="paper-action">Вернуть план на обсуждение</button>`
         : `
-    <p>${d ? esc(projects[d.plan].gift) + ' ' + esc(projects[d.plan].cost) : 'Сначала выслушайте предложения, потом выбирайте опыт. Вернуться к этому разговору можно и после осмотра Маяка.'}</p>
+    <p>${d ? esc(projects[d.plan].gift) + ' ' + esc(projects[d.plan].cost) : 'Сначала прочитайте три двери и спросите, кто за каждую заплатит. Вернуться к этому разговору можно и после осмотра Маяка.'}</p>
     ${proposals(d)}
     ${
       d
         ? `${d.plan === 'custom' ? `<label>Название вашего проекта<input data-custom maxlength="80" value="${esc(d.custom)}"></label>` : ''}
     ${voices(d)}
-    ${n >= 11 ? trial(d) + duties(d) : '<p>В главе XI выберите сигнал и отметьте поступки команды. На совете достаточно сохранить предложение.</p>'}
+    ${n >= 11 ? trial(d) + duties(d) : '<p>В главе XI выберите новость и отметьте поступки команды. На совете достаточно сохранить предложение.</p>'}
     <footer class="ledger-tools">
     <button class="subtle" data-save-plan>Сохранить план</button>
     <button class="paper-action" data-drop-plan>Сбросить правки</button>

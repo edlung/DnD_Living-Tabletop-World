@@ -105,7 +105,7 @@
       event: 'За игровым столом',
       illustration: 'Событие',
     }[f.kind];
-    return `<div class="public-frame frame-${f.kind}${f.kind === 'event' && f.text.length > 200 ? ' long-copy' : ''}"><img class="frame-art" src="${asset(f)}" alt="${esc(f.title)}"><div class="frame-caption" ${f.kind === 'event' ? 'tabindex="0" aria-label="Текст события"' : ''}><span class="fine pale">${type}</span><h1>${esc(f.title)}</h1>${f.kind === 'event' ? `<p>${esc(f.text)}</p>` : ''}</div></div>`;
+    return `<div class="public-frame frame-${f.kind}${f.kind === 'event' && f.text.length > 200 ? ' long-copy' : ''}${f.kind === 'event' && f.text.length > 560 ? ' full-copy' : ''}"><img class="frame-art" src="${asset(f)}" alt="${esc(f.title)}"><div class="frame-caption" ${f.kind === 'event' ? 'tabindex="0" aria-label="Текст события"' : ''}><span class="fine pale">${type}</span><h1>${esc(f.title)}</h1>${f.kind === 'event' ? `<p>${esc(f.text)}</p>` : ''}</div></div>`;
   }
   window.PublicFrames = { valid, markup, asset, square, cell, landing, stance };
 })();

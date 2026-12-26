@@ -352,7 +352,7 @@ export async function checkDice(browser, entry, sheet) {
   try {
     const dm = await ctx.newPage();
     await dm.goto(entry.href);
-    assert.deepEqual(await dm.evaluate(values), { combinations: 210, bad: [] });
+    assert.deepEqual(await dm.evaluate(values), { combinations: 576, bad: [] });
     await scenes(dm);
     await manual(dm);
     await linked(dm);

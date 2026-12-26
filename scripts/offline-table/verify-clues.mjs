@@ -266,7 +266,7 @@ async function network({ dm, p, q, tv, device, table }, entry) {
   await source(dm, 'c1');
   await b('.i-private summary');
   await b('[data-i-copy]');
-  await expect(dm.locator('[name=text]')).toHaveValue(/остывание пирога/);
+  await expect(dm.locator('[name=text]')).toHaveValue(/возвращаются к одному/);
   await b('[data-i-cancel]');
   await sheet(p);
   await see(p, 'Пока записей нет');

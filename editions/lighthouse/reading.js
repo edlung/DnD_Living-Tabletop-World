@@ -6,6 +6,12 @@
     return typeof value === 'string' ? value : '';
   }
   const para = (s) => `<p>${esc(s)}</p>`;
+  const lines = (text) =>
+    text
+      .split('\n')
+      .filter((s) => s.trim())
+      .map(para)
+      .join('');
   const list = (items) => `<ul>${items.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
   const block = (title, body) =>
     `<section class="read-block"><h3>${esc(title)}</h3>${body}</section>`;
@@ -31,10 +37,52 @@
     if (group.trim()) groups.push(group.trim());
     return groups.map(para).join('');
   }
+  // One step of the scene's script, in the words of the shelf's book.
+  function step(s) {
+    const clue = book.clues.find((q) => q.key === s.clue);
+    const card = book.handouts.find((h) => h.key === s.handout);
+    const name =
+      s.name ??
+      (clue ? 'Улика · ' + clue.name : '') +
+        (clue && card ? ' · ' : '') +
+        (card ? 'Раздатка · ' + card.title : '');
+    const title = name || { roll: 'Проверка', end: 'Дальше' }[s.kind];
+    return `<li data-step="${s.kind}">${title ? `<b>${esc(title)}</b>` : ''}
+      ${s.when ? `<p class="step-when">${esc(s.when)}</p>` : ''}
+      ${s.look ? para(s.look) : ''}
+      ${s.line ? `<p class="step-line">${esc(s.line)}</p>` : ''}
+      ${s.voice ? `<p class="step-when">${esc(s.voice)}</p>` : ''}
+      ${s.text ? lines(s.text) : ''}
+      ${s.topics?.length ? `<dl>${s.topics.map((t) => `<dt>${esc(t.ask)}</dt><dd>${esc(t.say)}</dd>`).join('')}</dl>` : ''}
+      ${s.keep ? para('Держит при себе. ' + s.keep) : ''}
+      ${s.bridge ? para(s.bridge) : ''}
+      ${card ? cast('event', card.key.replace('handout-', ''), 'Подготовить показ') : ''}</li>`;
+  }
+  const script = (steps) => `<ol class="script">${steps.map(step).join('')}</ol>`;
+  // The master's sheets open from any scene. Rows with « | » are a table with a heading.
+  function sheet(text) {
+    const out = [];
+    for (const line of text.split('\n').filter((s) => s.trim())) {
+      const row = line.split(' | ');
+      if (row.length < 3) out.push(para(line.replaceAll('[ ]', '☐')));
+      else if (Array.isArray(out.at(-1))) out.at(-1).push(row);
+      else out.push([row]);
+    }
+    // On a phone each row stands by itself, so every cell keeps the name of its column.
+    const table = ([head, ...rows]) =>
+      `<table class="sheet-table"><thead><tr>${head.map((s) => `<th>${esc(s)}</th>`).join('')}</tr></thead><tbody>${rows
+        .map(
+          (row) =>
+            `<tr>${row.map((s, i) => `<td data-column="${esc(head[i])}">${esc(s)}</td>`).join('')}</tr>`,
+        )
+        .join('')}</tbody></table>`;
+    return out.map((part) => (Array.isArray(part) ? table(part) : part)).join('');
+  }
+  const sheets = book.chapters.flatMap((c) => c.guide);
   function story(c, page, cue, scene) {
     return `<div class="voice-heading">${icon('quill')}<span class="fine">Прочитайте вслух</span></div>
-      <div class="read-aloud">${paragraphs(scene === 0 ? c.readAloud : cue.line)}</div>
-      ${scene === 0 ? block('Вступление к сцене', para(cue.line)) : ''}
+      <div class="read-aloud">${paragraphs(scene === 0 ? c.readAloud : page.readAloud)}</div>
+      ${scene === 0 ? block('Вступление к сцене', paragraphs(page.readAloud)) : ''}
       <div class="private-rule">${icon('lock')}Конец чтения · Только мастеру</div>
       <div class="margin-note"><span class="fine">Ход мастера</span>${para(cue.prompt)}</div>`;
   }
@@ -67,7 +115,10 @@
   function guide(c, page, cue) {
     return (
       `<div class="voice-heading">${icon('lock')}<span class="fine">Только мастеру</span></div>` +
+      (c.pages[0] === page ? fold('До первой сцены', script(c.steps)) : '') +
       block('Как вести сцену', paragraphs(page.text)) +
+      block('По шагам', script(page.steps)) +
+      fold('Листы мастера', sheets.map((s) => fold(s.title, sheet(s.text))).join('')) +
       block('Что могут сделать герои', list(page.choices)) +
       block(
         'Проверка',
@@ -82,6 +133,8 @@
         ? fold(
             'Возможная схватка',
             para(window.Lighthouse.fights[cue.fight].trigger) +
+              para(window.Lighthouse.fights[cue.fight].terrain) +
+              para(window.Lighthouse.fights[cue.fight].scaling) +
               window.Lighthouse.fights[cue.fight].actors
                 .filter((a) => a.damage)
                 .map((a) =>
@@ -131,7 +184,7 @@
                 fold(
                   h.title,
                   cast('event', h.key.replace('handout-', ''), 'Подготовить показ') +
-                    para(h.text) +
+                    lines(h.text) +
                     para(h.task),
                 ),
               )
@@ -173,8 +226,7 @@
         'Пути через главу',
         list(c.spotlight) +
           c.consequences.map((p) => block(p.if, para(p.then))).join('') +
-          (c.detour ? block(c.detour.choice, para(c.detour.result)) : '') +
-          c.guide.map((p) => block(p.title, para(p.text))).join(''),
+          (c.detour ? block(c.detour.choice, para(c.detour.result)) : ''),
       ) +
       fold(
         'Финал главы',
@@ -270,7 +322,7 @@
           .at(-2)
           .consequences.map((p) => fold(p.if, para(p.then)))
           .join('') +
-        fold('Пример дежурства', para(paths.decision)) +
+        fold('Последний выбор', para(paths.decision)) +
         ['refusal', 'discovery', 'defeat']
           .map((key) => {
             const p = paths[key];

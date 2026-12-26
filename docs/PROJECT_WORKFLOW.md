@@ -20,7 +20,7 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
    result. If publication or verification fails, report the actual running version and the blocker.
 
 The hosted check verifies every public file before opening the DM, TV and player views. Its
-reference for Lighthouse release `7f38d6ea909c` is the public subset of that release's original
+reference for Lighthouse release `79c509e8ee38` is the public subset of that release's original
 `SHA256SUMS`. For a new Lighthouse release, verify the tested artifact's checksum list against its
 release ID. Extract only public rows with `grep '  site/' SHA256SUMS > hosted.sha256`, preserving
 their order and LF endings. Review that file in `scripts/offline-table/` together with the new
@@ -200,8 +200,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   request) and **deployed** as static release `ffed6de697b0` on the owner's «Да, сливай»: `9f6f0659ad45` with seven files
   (`packs/lighthouse/book.json`, `packs/index.json`, `packs/pickings.json`, `index.html`, `sw.js`, two assets: the client carries
   this book's outcomes). Checked: all 18,981 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps`
-  passes), every step (423) opened on the site on three sizes. Relay and studio untouched. Whether the portable edition takes the
-  new text is not answered yet; `editions/lighthouse` and the hosted `/lighthouse/` pages keep the former one.
+  passes), every step (423) opened on the site on three sizes. Relay and studio untouched. On his «Сделай как лучше» the
+  portable edition takes the book from the shelf (`scripts/table-packs/lighthouse-edition.ts`, `editions/AGENTS.md`), with the
+  scenes' scripts and the master's sheets. The hosted pages get it as Lighthouse release `79c509e8ee38`: the files of
+  `7f38d6ea909c` with 25 of 616 replaced, rooms, accounts and saves untouched.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 

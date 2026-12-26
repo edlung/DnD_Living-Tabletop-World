@@ -210,9 +210,9 @@ async function route(context, entry) {
   await dm.locator('[data-scene-link="27"]').click();
   await action(dm, 'story');
   await dm.locator('[data-tab="materials"]').click();
-  await expect(dm.locator('#page-body')).toContainText('Копия капитанского письма');
+  await expect(dm.locator('#page-body')).toContainText('Письмо Руны без ответа');
   await expect(
-    dm.locator('.paper-fold summary').filter({ hasText: 'Копия капитанского письма' }),
+    dm.locator('.paper-fold summary').filter({ hasText: 'Письмо Руны без ответа' }),
   ).toHaveCount(1);
 }
 // Compare every printed or manual option, for each supported hero, to
@@ -271,13 +271,13 @@ async function compact(context, entry) {
   await dm.setViewportSize({ width: 320, height: 480 });
   await visible('[data-action="journal"]');
   await action(dm, 'next');
-  assert.deepEqual(await dm.evaluate(checkForms), { count: 210, errors: [] });
+  assert.deepEqual(await dm.evaluate(checkForms), { count: 576, errors: [] });
   for (const [width, height] of [
     [568, 320],
     [844, 390],
   ]) {
     await dm.setViewportSize({ width, height });
-    assert.deepEqual(await dm.evaluate(checkForms), { count: 210, errors: [] });
+    assert.deepEqual(await dm.evaluate(checkForms), { count: 576, errors: [] });
     await openTV(dm);
     await visible('[data-project]');
     await visible('[data-dismiss]');
