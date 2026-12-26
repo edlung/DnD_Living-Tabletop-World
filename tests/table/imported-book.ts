@@ -13,17 +13,22 @@ export const packFile = (id: string): string =>
 
 /**
  * A genuine pack with its own id even when the shipped shelf already contains its source; `more`
- * lays fields over its book (a setting a journey needs) under the id given.
+ * lays fields over its book (a setting a journey needs) under the id given, or makes them of what
+ * the book holds.
  */
-export async function importedBook(id = importedId, more: Record<string, unknown> = {}) {
+export async function importedBook(
+  id = importedId,
+  more: Record<string, unknown> | ((book: Record<string, unknown>) => Record<string, unknown>) = {},
+) {
   const pack = await readPack(new Blob([await readFile(packFile('marrow-crown'))]));
   const files = await Promise.all(
     pack.header.files.map(async ({ path, type }) => {
       const blob = pack.file(path);
       if (!blob) throw new Error(`Missing ${path}`);
       if (path === 'book.json') {
-        const book = JSON.parse(await blob.text()) as { id: string };
-        return { path, type, bytes: Buffer.from(JSON.stringify({ ...book, ...more, id })) };
+        const book = JSON.parse(await blob.text()) as Record<string, unknown>;
+        const over = typeof more === 'function' ? more(book) : more;
+        return { path, type, bytes: Buffer.from(JSON.stringify({ ...book, ...over, id })) };
       }
       return { path, type, bytes: new Uint8Array(await blob.arrayBuffer()) };
     }),
