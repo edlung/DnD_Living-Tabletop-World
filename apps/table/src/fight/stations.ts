@@ -44,3 +44,6 @@ export function stationed(
     return { entity: foe.key, side: 'hostile' as const, position };
   });
 }
+
+/** Near the foot of the board what is written of a figure goes over its head: there is no room below. */
+export const standsLow = (y: number): boolean => y > 2 / 3;

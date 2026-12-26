@@ -90,10 +90,22 @@ presses named in `tests/table/the-book.ts`.
   (`styles/book-narrow.css`) gives the small table its words first and puts the heroes who do not fit under it; whether it does so
   hangs on the width and the number of heroes, never on what lies on the table, or the page would be laid out anew at a press. By candle
   light (`styles/dress.css`) a page has its own inks and its own, lower light: a colour or a light the day is given needs its night.
+- **Words round the board are never cut.** The links over it (`.at-war .leaf.r .run`) go on in a second line and the board begins
+  under them. What ails the figures lies over the board on slips (`master/board-ails.ts`, `.ails`), along it by a share of its width
+  (`--x`), so it ends at the edges with nothing measured. Figures that stand together share one slip, which names them by the number
+  they wear or by name; a slip takes a place where nobody stands, weighed on three sizes of board (`BOARDS`, in letters: what
+  changes in the slip's look changes there too). Under the hand a figure wears its own (`.token em`, over the head at the foot:
+  `standsLow`), and the slips leave it out (`data-of`). A figure has no layer of its own, so the numbers lie over all the figures.
+  `tests/table/fight-words.spec.ts`.
 - **The frame means one thing**: what stands in it is said aloud (`.aloud`, `.say`). The step the table is
   at has its number ringed. Do not mark anything else with a frame.
 - **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
   eleven such things in all 55 books by comparing the presses of the two clients and the keys of a pack.
+- **The book's sheets lie over a page, they are no page** (2026-12-26). The paper strip among the bookmarks (`master/sheets.ts`, `ui.sheet`)
+  lays a sheet of `../dm/master-sheet.ts` over the right page, on a phone over the whole one. What is under it stays laid out
+  (`visibility`, never `display`) and keeps its line, tool and step, so putting the sheet away needs no way back. A press beside it
+  that asks for something it covers puts it away first; the fight on the left page, a throw and a search go on beside it (`BESIDE`):
+  a new press belongs to one or the other. It holds the book's secrets: nothing of it goes into a `TvView` or to a phone.
 - **Where a book cannot know, the master writes** (step 6): `own-words.ts` holds an evening's outcome in
   the master's words and the lighthouse's three postcards. `screens.ts` is every way the table is seen: a second window, a TV of its own, this
   very screen (`here.ts`).

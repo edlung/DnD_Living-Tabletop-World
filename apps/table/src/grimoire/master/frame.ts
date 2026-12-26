@@ -38,6 +38,7 @@ import { playedOut } from '../../dm/evening-close.ts';
 import { closingCard } from './closing.ts';
 import { diceTray } from './dice-tray.ts';
 import { endingCard, SPREADS, TABS } from './leaves.ts';
+import { looseSheet, sheetClasses, sheetMark } from './sheets.ts';
 import { sceneHead, storyLeaf } from './story.ts';
 import { backToStep, sealsRow, toolCard } from './tools.ts';
 
@@ -147,9 +148,10 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
   const group = groupWords(campaign);
   const closed = story && leaf.kind === 'ending' && playedOut(campaign, leaf.chapter);
   const figure = fight ? fightFigure(desk, fight) : raw('');
-  return h`<div class="${cx('bk', `at-${ui.tab}`, fight && 'at-war', ui.side === 'r' && 'side-r')}" data-k="bk" style="--letters:${letters()}">
+  return h`<div class="${cx('bk', `at-${ui.tab}`, fight && 'at-war', ui.side === 'r' && 'side-r', sheetClasses(desk))}" data-k="bk" style="--letters:${letters()}">
     ${['tl', 'tr', 'bl', 'br'].map((c) => h`<img decoding="sync" class="corner ${c}" data-k="${c}" src="${desk.look.piece('corner')}" alt="" />`)}
     <nav class="tabs" data-k="tabs" aria-label="Закладки">${TABS.map(([tab, name]) => h`<button type="button" data-k="${tab}" class="${behind === tab ? 'on' : ''}" data-act="g-tab" data-tab="${tab}" ${behind === tab ? raw('aria-current="page"') : ''}><span>${tab === 'story' && ui.fight ? 'Бой' : name}</span></button>`)}</nav>
+    ${sheetMark(desk)}
     <div class="${cx('spread', fight && 'fsheet')}" data-k="spread" ${fight ? h`data-encounter="${fight}"` : ''}>
       <section class="${cx('leaf l', figure.text && 'figured')}" data-k="l" aria-label="Левая страница">
         <p class="run"><a href="#start">Закрыть книгу</a><span>${
@@ -181,6 +183,7 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
         }</p>
         <div class="body scroll" tabindex="0" role="region" aria-label="Правая страница" data-k="rb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}-${ui.pen?.pick?.what ?? ui.pen?.line ?? ''}` : (ui.tool ?? (closed ? 'closed' : 'card')))}">${spread.right}${story && !(ui.tool && ui.tool !== 'dice') ? ownNote(desk) : ''}</div>
         ${fight || (own && !pen) ? '' : hintLine(desk)}<footer class="rfoot">${fight ? fightSeals(desk, fight) : own ? penSeals(desk, own) : sealsRow(desk)}${story || pen ? next : ''}</footer>
+        ${looseSheet(desk)}
       </section>
     </div></div>`;
   function rightOf(d: Desk): Html {

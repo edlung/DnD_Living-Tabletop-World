@@ -50,6 +50,7 @@ import { pressLeaf, pressShared, pressTable } from './press.ts';
 import { pages, shell } from './frame.ts';
 import { bindPaths } from './paths.ts';
 import { measure, openItem } from './story.ts';
+import { bindSheets } from './sheets.ts';
 import { bindPen } from '../pen/press.ts';
 import { ahead, picturesOf } from '../ready.ts';
 import { TABS } from './leaves.ts';
@@ -102,6 +103,7 @@ export function mountGrimoire(
     );
     if (note) growNote(note);
     pen.drawn();
+    sheets.drawn();
     markMore(book);
     drawer.hidden = ui.tool !== 'dice';
     keepTab(campaign.id, ui.tab, ui.hero);
@@ -148,7 +150,8 @@ export function mountGrimoire(
     else open(ui.index - 1, -1, false);
   };
   const pen = bindPen(root, desk, { draw, open, say: toast });
-  cleanups.push(pen.stop, watchMade(desk, { draw, say: toast }));
+  const sheets = bindSheets(book, desk, draw, before !== null);
+  cleanups.push(sheets.stop, pen.stop, watchMade(desk, { draw, say: toast }));
   /** The ribbon lies where the table is: where something was shown, played or thrown. */
   const ribbonHere = () => {
     if (ui.tab === 'story') keepPlace(campaign, leaves, 'ribbon', ui.index);
@@ -175,11 +178,11 @@ export function mountGrimoire(
   const growth = bindPaths(root, desk, toast, draw, (n) => {
     goTo(n);
   });
-  /** A roll that answered the open check stands on its page: no notice says it again. */
+  /** A roll that answered the open check stands on its page: no notice says it again, but over a sheet. */
   let answered = false;
   const said = (text: string) => {
     // A save that a burst waits for stands beside its hero already.
-    if (!answered && !(burstWaits() && /спасбросок/.test(text))) toast(text);
+    if ((!answered || ui.sheet !== null) && !(burstWaits() && /спасбросок/.test(text))) toast(text);
     answered = false;
   };
   const redrawFight = () => {
@@ -371,7 +374,7 @@ export function mountGrimoire(
     const act = target.dataset['act'] ?? '';
     if (target.matches('.seal, .toTable')) sealSound();
     learnBy(desk, act);
-    if (pen.press(act, target)) return;
+    if (sheets.press(act, target) || pen.press(act, target)) return;
     if (act.startsWith('g-') || act === 'go') {
       if (press(act, target)) draw();
       return;
@@ -444,6 +447,7 @@ export function mountGrimoire(
   const goTo = (n: number, found?: Found) => {
     const leaf = leaves[n];
     if (!leaf) return;
+    sheets.away();
     if (isStory(leaf)) {
       open(n, 0, n >= ui.index);
       const item = found?.match ? stepSaying(desk, found.words ?? '', found.match) : null;
@@ -474,6 +478,7 @@ export function mountGrimoire(
         book.querySelector<HTMLElement>('.toTable')?.click();
       },
       back: () => {
+        if (sheets.away()) return;
         if (ui.tool) ui.tool = null;
         else if (ui.tab !== 'story') {
           toTab('story');
@@ -485,6 +490,7 @@ export function mountGrimoire(
         openFind(root, campaign, leaves, goTo, book);
       },
       help: () => {
+        sheets.away();
         toTab('help');
       },
     }),
