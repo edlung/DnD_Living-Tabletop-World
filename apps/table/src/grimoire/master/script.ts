@@ -185,6 +185,11 @@ export interface Part {
   readonly a: number;
   readonly b: number;
 }
+/** A sentence of a step. */
+export type Words = Pick<Part, 'i' | 'a'>;
+/** The page that holds a sentence, or -1. */
+export const pageHolding = (pages: readonly (readonly Part[])[], { i, a }: Words): number =>
+  pages.findIndex((page) => page.some((part) => part.i === i && part.a <= a && a < part.b));
 export const lengthOf = (item: Item): number =>
   item.passages.reduce((sum, p) => sum + sentences(p.text).length, 0);
 
