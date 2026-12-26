@@ -165,12 +165,17 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   static release `8df2cbe94d50`: `26d5fa9faed7` with five files of the client changed. Checked before the merge on one
   tree with all three: 1129 unit tests, types, lint, format, 40 journeys of the fight and the sheets in both engines;
   after it all 18,973 files by SHA-256. Books, relay, studio and the hosted Lighthouse untouched.
-- Series 14 — «Почта Красной Дюны», «Вдовы соляного моря», «Сломанное колесо»: reworked, read by three critics each and a
-  proof-reader (`reports/LIBRARY_ROLLOUT.md`, «Series 14»). «Сломанное колесо» has no `source` folder: its source is
-  `fixtures/campaign-library/broken-wheel/book.json` with the table editions. It goes to the site together with the client's
-  pull requests 297 (words round a page and on the cards of a fight), 298 (the check's card says what its step left to it),
-  299 (whole faces) and 300 (a turned tablet keeps the open step), as the owner chose on 2026-12-26 («Со следующей серией»).
+- Series 14 — «Почта Красной Дюны», «Вдовы соляного моря», «Сломанное колесо» (`reports/LIBRARY_ROLLOUT.md`, «Series 14»;
+  «Сломанное колесо» has no `source` folder: its source is `fixtures/campaign-library/broken-wheel/book.json` with the table
+  editions) — pull request 301, together with the client's pull requests 297 (words round a page and on the cards of a
+  fight), 298 (the check's card says what its step left to it), 299 (whole faces) and 300 (a turned tablet keeps the open
+  step), as the owner chose («Со следующей серией», «да»): **merged 2026-12-26** (main 6f21630cb) and **deployed** as static
+  release `6f21630cb499`: `8df2cbe94d50` with ten files changed (five of the client, three books, `packs/index.json`,
+  `packs/pickings.json`). Checked: all 18,976 files by SHA-256, every step of the three books opened on the site on three
+  sizes (301, 353, 112), 54 journeys of the client against the site in both engines, the hosted Lighthouse's 616 files as before. Relay, studio and the hosted Lighthouse untouched.
 - Series 15 — «Последняя Орбита», «Караван Белой Ночи», «Атлас Небесных Островов»: being written.
+- Series 16 — «Корона из чужих костей», «Дождь по страховому случаю», «Карнавал Заводных Масок»: repaired by the findings
+  of the review only, one critic and a proof-reader each: being written.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
