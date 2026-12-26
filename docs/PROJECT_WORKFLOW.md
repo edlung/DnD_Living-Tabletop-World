@@ -202,8 +202,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   this book's outcomes). Checked: all 18,981 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps`
   passes), every step (423) opened on the site on three sizes. Relay and studio untouched. On his «Сделай как лучше» the
   portable edition takes the book from the shelf (`scripts/table-packs/lighthouse-edition.ts`, `editions/AGENTS.md`), with the
-  scenes' scripts and the master's sheets. The hosted pages get it as Lighthouse release `79c509e8ee38`: the files of
-  `7f38d6ea909c` with 25 of 616 replaced, rooms, accounts and saves untouched.
+  scenes' scripts and the master's sheets. **Merged 2026-12-26** (pull request 309, main
+  43bec34f9, CI green on the request) and **deployed** as static release `43bec34f9beb` on the owner's «Да, выкладывай»:
+  `ffed6de697b0` with 27 files, 25 of the 616 under `lighthouse/` and the two archives under `downloads/`. The hosted pages are
+  Lighthouse release `79c509e8ee38` now: its `SHA256SUMS` is that of `7f38d6ea909c` with those 25 rows replaced, and the next
+  hosted release starts from these files, or the former story comes back. Checked: all 18,981 files by SHA-256,
+  `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
+  outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
