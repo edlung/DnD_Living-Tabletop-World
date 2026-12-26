@@ -124,13 +124,19 @@
 .bad {
   color: var(--red);
 }
-/* Who tries: the heroes of a check in a row. */
+/*
+ * Who tries: the heroes of a check, `--cols` in a row at most. The places are even, but one gives way to
+ * a long name, and names that do not fit in one row go on in the next: in no letters do they touch.
+ */
 .who4 {
-  display: grid;
-  /* Even columns, but one gives way to a long name: names never touch. */
-  grid-template-columns: repeat(var(--n, 4), 1fr);
+  --cols: var(--n, 4);
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   width: 100%;
+}
+.who4 li {
+  flex: 1 1 calc(100% / (var(--cols) + 1) + 1px);
 }
 .who4 button {
   display: grid;
@@ -160,15 +166,21 @@
 .who4 button:hover .face {
   box-shadow: 0 0 0 4px var(--red);
 }
-/* A narrow page: five stand in one row while their names fit, six and more in two. */
+/* A narrow page: five stand in one row while their names fit, six in two even ones. */
+@media (max-width: 1100px) {
+  .who4[data-n='6'] {
+    font-size: 0.9em;
+  }
+}
 @media (max-width: 900px) {
   .who4:is([data-n='5'], [data-n='6']) {
-    grid-template-columns: repeat(3, 1fr);
+    --cols: 3;
+    font-size: 1em;
   }
 }
 @media (min-width: 381px) and (max-width: 700px) {
   .who4[data-n='5'] {
-    grid-template-columns: repeat(5, 1fr);
+    --cols: 5;
     font-size: 0.86em;
   }
 }
