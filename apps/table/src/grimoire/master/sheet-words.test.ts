@@ -32,6 +32,16 @@ describe('the words of a sheet', () => {
     expect(words('идёт | не идёт | сам\nготов | нет')).not.toContain('<table');
   });
 
+  it('marks a cell that holds only a dash, for a narrow page to leave out', () => {
+    const grid = words(
+      'Соперник | Наим | Когда молчит\nГедда | Наим | —\nСельва | — | ждёт — и молчит',
+    );
+    expect(grid).toContain('<td class="nothing" data-of="Когда молчит">—</td>');
+    expect(grid).toContain('<td class="nothing" data-of="Наим">—</td>');
+    expect(grid).toContain('<td data-of="Когда молчит">ждёт — и молчит</td>');
+    expect(grid.split('class="nothing"')).toHaveLength(3);
+  });
+
   it('gives a box its first word, its name and its tick', () => {
     const text = '[ ] взяты [ ] вернули — двор';
     const [first, second] = words(text, ['вернули — двор']).split('</button>');

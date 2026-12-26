@@ -25,7 +25,12 @@ const SHEETS: Readonly<Record<number, readonly { title: string; text: string }[]
       text: ['[ ] взяты [ ] вернули — двор Кузьмы', 'ТИХО', ...lines(40, 'Вспышка')].join('\n'),
     },
   ],
-  3: [{ title: 'Камень: один лист на последнюю ночь', text: 'Цепь. Держит два раунда.' }],
+  3: [
+    {
+      title: 'Камень: один лист на последнюю ночь',
+      text: 'Цепь. Держит два раунда.\nСторож | Словом | Делом\nГедда | имя Феи | —\nСельва | — | верёвка',
+    },
+  ],
 };
 
 /** A book with sheets of its own on the shelf, in a browser that keeps silent. */
@@ -152,6 +157,21 @@ test('a ticked box stays ticked at this table', async ({ page }) => {
   await expect(box).toBeChecked();
   await box.click();
   await expect(box).not.toBeChecked();
+});
+
+test('a cell with only a dash holds its place in a table and is left out of a list', async ({
+  page,
+}) => {
+  await withSheets(page);
+  await openBook(page, importedId);
+  await begin(page);
+  await press(page, mark);
+  await names(page).filter({ hasText: 'Камень' }).click();
+  const cells = sheet(page).locator('td[data-of]');
+  await expect(cells).toHaveText(['имя Феи', '—', '—', 'верёвка']);
+  await expect(cells.filter({ visible: true })).toHaveCount(4);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await expect(cells.filter({ visible: true })).toHaveText(['имя Феи', 'верёвка']);
 });
 
 test('a word from another device draws the book anew and leaves the sheet where it lay', async ({

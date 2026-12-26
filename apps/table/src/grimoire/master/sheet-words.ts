@@ -38,12 +38,15 @@ function rowsFrom(lines: readonly string[], at: number): readonly (readonly stri
   return to - at < 3 ? [] : lines.slice(at, to).map(cells);
 }
 
+/** A cell with nothing to say: in the table its dash holds the place, in a list it is left out. */
+const NOTHING = /^[—–-]$/;
+
 /** Its first line names the columns; where a page is narrow each cell says the name itself. */
 function tableOf([head = [], ...rows]: readonly (readonly string[])[]): Html {
   const [corner = '', ...names] = head;
   return h`<table class="sheet-grid"><thead><tr><td>${corner}</td>${names.map((x) => h`<th scope="col">${x}</th>`)}</tr></thead><tbody>${rows.map(
     ([name = '', ...row]) =>
-      h`<tr><th scope="row">${name}</th>${row.map((x, i) => h`<td data-of="${names[i] ?? ''}">${x}</td>`)}</tr>`,
+      h`<tr><th scope="row">${name}</th>${row.map((x, i) => h`<td ${NOTHING.test(x) ? raw('class="nothing" ') : ''}data-of="${names[i] ?? ''}">${x}</td>`)}</tr>`,
   )}</tbody></table>`;
 }
 
