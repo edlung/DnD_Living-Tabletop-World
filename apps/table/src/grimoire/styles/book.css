@@ -181,15 +181,22 @@
   gap: clamp(4px, 0.7vw, 18px);
   margin-left: auto;
 }
+/* A row longer than its page gives of every face, never of the page's edge. */
+.party li {
+  /* A width, not a flex basis: Safari measures the row by its items' own widths. */
+  width: var(--w);
+  min-width: 0;
+}
 .party button {
   position: relative;
   display: grid;
   justify-items: center;
-  width: var(--w);
+  width: 100%;
 }
 .party .face {
-  width: var(--w);
-  height: var(--w);
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   box-shadow:
     0 0 0 2px var(--ink),
     0 2px 6px #0006;
@@ -202,7 +209,8 @@
 .party .lit {
   position: absolute;
   right: -3px;
-  top: calc(var(--w) * 0.6);
+  /* At the face's own foot, whatever its size: the number under it stays whole. */
+  bottom: clamp(17px, 1.25vw, 30px);
   display: grid;
   place-items: center;
   width: max(17px, calc(var(--w) * 0.4));
@@ -230,6 +238,55 @@
   box-shadow:
     0 0 0 3px var(--red),
     0 2px 6px #0006;
+}
+/* The foot of a scene: the small table keeps room for its picture and words, whatever they are, and the
+   heroes who do not fit beside it stand in a row of their own under it. */
+@media (min-width: 701px) {
+  .at-story:not(.at-war) .lfoot {
+    --glass: clamp(64px, 5.6vw, 132px);
+    flex-wrap: wrap;
+    align-content: center;
+    row-gap: 2px;
+  }
+  .at-story:not(.at-war) .lfoot .glance {
+    flex: 1 1 calc(var(--glass) + 10px + 4.4 * var(--fs-small));
+    max-width: none;
+  }
+  .at-story:not(.at-war) .lfoot .party {
+    min-width: 0;
+    margin-inline: auto;
+  }
+}
+/* A phone on its side has no height for a second row: the faces are smaller, and beside more than four of
+   them the picture of the table stands without its words. */
+@media (min-width: 701px) and (max-height: 500px) {
+  .at-story:not(.at-war) .lfoot {
+    gap: 2px 4px;
+  }
+  .at-story:not(.at-war) .lfoot .turn {
+    width: 44px;
+  }
+  .at-story:not(.at-war) .lfoot .turn .orn {
+    width: 42px;
+  }
+  .at-story:not(.at-war) .is-many .glance {
+    flex-basis: var(--glass);
+  }
+  .at-story:not(.at-war) .is-many .glance-words {
+    display: none;
+  }
+  .at-story:not(.at-war) .lfoot .party {
+    --w: clamp(26px, calc((50vw - 200px) / var(--n) - 3px), 38px);
+    gap: 3px;
+  }
+}
+@media (min-width: 701px) and (max-width: 840px) and (max-height: 500px) {
+  .at-story:not(.at-war) .lfoot .glance {
+    flex-basis: var(--glass);
+  }
+  .at-story:not(.at-war) .lfoot .glance-words {
+    display: none;
+  }
 }
 .seals {
   display: flex;

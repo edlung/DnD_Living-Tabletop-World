@@ -7,6 +7,7 @@ import {
   layOut,
   lengthOf,
   nextItem,
+  pageHolding,
   partOf,
   sentences,
   type Item,
@@ -133,5 +134,21 @@ describe("the story's spread", () => {
       expect(pages.every((list) => list.length > 0)).toBe(true);
     }
     expect(items.map(lengthOf)).toEqual([2, 3, 4, 0]);
+  });
+
+  it('finds the page that holds a sentence, however the pages were laid out', () => {
+    const narrow = [[{ i: 0, a: 0, b: 2 }], [{ i: 0, a: 2, b: 5 }], [{ i: 1, a: 0, b: 1 }]];
+    const wide = [
+      [
+        { i: 0, a: 0, b: 5 },
+        { i: 1, a: 0, b: 1 },
+      ],
+    ];
+    expect(pageHolding(narrow, { i: 0, a: 0 })).toBe(0);
+    expect(pageHolding(narrow, { i: 0, a: 2 })).toBe(1);
+    expect(pageHolding(narrow, { i: 0, a: 4 })).toBe(1);
+    expect(pageHolding(wide, { i: 0, a: 2 })).toBe(0);
+    expect(pageHolding(narrow, { i: 1, a: 0 })).toBe(2);
+    expect(pageHolding(narrow, { i: 2, a: 0 })).toBe(-1);
   });
 });
