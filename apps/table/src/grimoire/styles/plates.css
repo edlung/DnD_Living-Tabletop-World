@@ -98,7 +98,7 @@
   object-fit: cover;
 }
 .plates .is-face img {
-  object-position: 50% 12%;
+  object-position: 50% 0;
 }
 .plates i {
   background: radial-gradient(circle at 50% 60%, #2a1b12, #000 70%);

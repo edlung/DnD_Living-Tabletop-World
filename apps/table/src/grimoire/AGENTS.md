@@ -131,6 +131,9 @@ presses named in `tests/table/the-book.ts`.
 - **Figures look at each other** (`facing.ts`): nearly every miniature is painted turned to the right, so `looks/facing.json` names
   the pictures that are not (`l` to the left, `f` no side). A new book's figures are looked through once and named there; ask the
   image model for figures turned to the right.
+- **A face is shown whole.** Faces and figures are painted close to the upper edge, so a frame that cuts a picture's height takes
+  `object-position: 50% 0`. A frame for a portrait is at most twice as wide as high: any wider, and the library's faces lose
+  their eyes or chins whatever the position (`.plate.of-person` in `styles/page.css`, `tests/table/whole-faces.spec.ts`).
 - **A story of the master's own** (ADR 0124): `pen/` over `../story/`. The story is `OwnBook` (`../story/types.ts`), and every screen
   gets the `Campaign` that `../story/bind.ts` makes of it: teach a page nothing about it but `campaign.mine`. A change goes through
   `rewrite` (`pen/state.ts`), which keeps it, moves the table's marks (`../story/follow.ts`) and makes the open campaign anew in place;
