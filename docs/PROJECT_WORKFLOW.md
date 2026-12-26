@@ -155,7 +155,7 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/index.json`, `packs/pickings.json`, `sw.js`). With it sixteen steps of eight books name what changes a throw.
   Checked: all 18,970 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened on the
   site on three sizes. Client, relay and studio untouched.
-- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: being designed.
+- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: designed, being written.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
