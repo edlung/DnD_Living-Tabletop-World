@@ -35,7 +35,9 @@ anywhere else (`dm-word`).
 
 A check line names the ability and skill, the difficulty, what success gives, what failure costs,
 and a no-roll path; the book reads it as fields (`scripts/campaign-library/book/check-line.ts`).
-Conditions use the glossary names (`Схвачен`, `Сбит с ног`, `Испуган`…).
+Conditions use the glossary names (`Схвачен`, `Сбит с ног`, `Испуган`…). Once a scene has a throw among its steps, the table's
+page does not show this line (2026-12-26): every condition of the throw, what success gives and what failure costs stand in
+the roll's step itself, and no step says «на карточке проверки».
 
 ## 2. What the DM reads
 

@@ -150,7 +150,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   static release `3631acf87e70`: `5f32ea3cad0d` with five files of the client changed. Checked: all 18,970 files by
   SHA-256; on the site every turn of two fights at 1440, 1024 and 390 px, and `tests/table/fight-figure.spec.ts` in
   both engines. Books, relay, studio and the hosted Lighthouse untouched.
-- Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: being designed.
+- Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: written, read by three critics each
+  and by a proof-reader; every step opened on three sizes. With it sixteen steps of nine books name what changes a throw.
+  To be merged and deployed on the owner's standing word (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`).
+- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: next in the queue.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
