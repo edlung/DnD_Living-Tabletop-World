@@ -49,18 +49,18 @@
 - `players.html` — завязка и восемь карточек без тайн мастера.
 - `handouts/` — отдельные раздатки, `maps/` — SVG-сетки из геометрии встреч.
 - `package.json`, `variants/` — пакеты импорта, `verification.json` — результаты и SHA-256.
-- `../../scripts/campaign-collection/` — сборка, рендер и проверки.
 
 Из корня проекта:
 
-```sh
-node --conditions=@ltw/source scripts/campaign-collection/build.ts
-node --conditions=@ltw/source scripts/campaign-collection/render.ts
-pnpm exec vitest run --project unit scripts/campaign-collection
-```
+Скриптов, которыми серия была собрана (`scripts/campaign-collection/`), в репозитории больше нет. Текст правят в `source/`
+и разносят по всем копиям инструментами `scripts/campaign-text/`; правила текста —
+[стандарт](../../docs/CAMPAIGN_TEXT_STANDARD.md).
 
-Обе команды принимают один или несколько slug для точечного пересоздания. Общий каталог
-пересобирается при рендере всех десяти кампаний. Встроенные исходники не требуют внешней сети.
+```sh
+python3 scripts/campaign-text/audit.py collection-2026/<slug>
+pnpm run campaigns:text
+node scripts/table-packs/build.ts --library --books <slug>
+```
 
 Каждая кампания поручена отдельному агенту с запрошенными `gpt-6-astra` и `max`.
 Это авторская работа в текущей сессии, не фиктивная запись об AI-запуске в приложении.

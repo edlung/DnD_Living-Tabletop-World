@@ -56,17 +56,19 @@
 ## Состав и воспроизведение
 
 Авторский материал находится в `source/`; `case.json` — закрытая логика дела.
-HTML-книги, карты, пакеты и варианты создаются из этих источников. Тактические карты
+HTML-книги, карты, пакеты и варианты созданы из этих источников. Тактические карты
 являются схемами, не оригинальными растровыми иллюстрациями.
 
+Скриптов, которыми серия была собрана (`scripts/noir-campaigns/`), в репозитории больше нет. Текст правят в `source/`
+и разносят по всем копиям инструментами `scripts/campaign-text/`; правила текста —
+[стандарт](../../docs/CAMPAIGN_TEXT_STANDARD.md).
+
 ```sh
-node --conditions=@ltw/source scripts/noir-campaigns/build.ts
-node --conditions=@ltw/source scripts/noir-campaigns/render.ts
-node --conditions=@ltw/source scripts/noir-campaigns/inventory.ts
-pnpm exec vitest run --project unit scripts/noir-campaigns
+python3 scripts/campaign-text/audit.py noir-2026/<slug>
+pnpm run campaigns:text
+node scripts/table-packs/build.ts --library --books <slug>
 ```
 
-Сборка и рендер принимают slug для точечного запуска. Полный рендер обновляет каталог.
 `verification.json` хранит оценки изолированного компилятора и хеши всех вариантов.
 
 Каждую кампанию пишет отдельный агент с запрошенной конфигурацией `gpt-6-astra`,

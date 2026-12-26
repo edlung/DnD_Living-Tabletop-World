@@ -176,6 +176,30 @@ class Records(unittest.TestCase):
                          [('.people[0].name', 'Агнесса'), ('.people[0].look', 'В плаще.')])
 
 
+class SheetTables(unittest.TestCase):
+    def told(self, text: str) -> list[str]:
+        return [problem.split(':')[0].split(',')[0] for problem in layers.table_problems(text)]
+
+    def test_a_table_the_client_draws(self):
+        self.assertEqual(self.told('ЧАСЫ\nВечер | Часовщики | Артель\n1 | 1 | 1\n2 | 2 | 4\nСтрока.'), [])
+        self.assertEqual(self.told('Из ста ночей, героев | 3 | 4\nОбычная | 70 | 75\nБеспечная | 40 | 40'), [])
+        self.assertEqual(self.told('ПЕРВАЯ | эхо | тень\nЭХО | пожар | уголёк\nТЕНЬ | дым | зола'), [])
+
+    def test_rows_that_stay_plain_lines(self):
+        self.assertEqual(len(self.told('Кто | Что делает\nВанда | ведёт\nРоман | называет')), 1)
+        self.assertEqual(len(self.told('А | Б | В\n1 | 2 | 3')), 1)
+
+    def test_a_table_without_its_heading(self):
+        self.assertEqual(self.told('вечер 4 | считать | ни разу\nвечер 5 | сидеть | семечко\nвечер 6 | просить | суп'),
+                         ['у таблицы нет строки заголовков'])
+        self.assertEqual(self.told('СОРВАНА: крикнули «стой» | +1 | фишка\nУКРАДЕНА: отдали | 0 | —\nТОЧНО: знали | −1 | —'),
+                         ['у таблицы нет строки заголовков'])
+
+    def test_two_tables_in_a_row(self):
+        text = 'РАССТОЯНИЕ | 5 | 9\nЛента | 0 | +4\nРОСТ | 4 | 8\nЩель | 0 | +2'
+        self.assertEqual(self.told(text), ['две таблицы подряд сольются в одну'])
+
+
 class ShelfBook(unittest.TestCase):
     def test_a_page_is_a_scene(self):
         book = {'chapters': [{'readAloud': 'Дорога идёт в гору.', 'pages': [{'readAloud': 'Коротко.'}, {}]}]}

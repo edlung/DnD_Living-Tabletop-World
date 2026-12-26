@@ -19,7 +19,7 @@ the copies the table and the kept studio outputs hold.
   source text missing from the DM book or the packages — change texts with `spread.py`),
   `hero-class-word` (a hero's card against the table sheet's class), `outcome-before-roll` (a script step that waits for the check before the roll step), `check-dc-script` (a check
   card's difficulty the scene's steps do not name), `clue-unused` and `handout-unused`,
-  `title-relative-day` («вчерашний» in the name of a thing played on several evenings),
+  `sheet-table` (rows of a master's sheet the client draws wrong or not at all), `title-relative-day` («вчерашний» in the name of a thing played on several evenings),
   `handout-before-unlock`, and the count of checks with a way «без броска» against
   `free-checks.json` (`free-check-added`: the count of a book may only fall;
   `free-check-baseline`: it fell — write the new number into the file). `COPIED` lists the fields

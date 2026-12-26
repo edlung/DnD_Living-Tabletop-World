@@ -185,9 +185,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `776f4b6193e4` with six files replaced. Checked: all 18,976 files by SHA-256, the hosted Lighthouse's 616 as before,
   every step (354, 389 and 214) opened on the site on three sizes. Client, relay and studio untouched.
 - Series 17, the last — «Дождь по страховому случаю», «Свадьба двух гор», «Аббатство спящих шипов»
-  (`reports/LIBRARY_ROLLOUT.md`, «Series 17»): ready, being merged. It changes one file of the client,
-  `apps/table/src/grimoire/looks/thorn-abbey.ts`, which hangs the paintings of «Аббатство» on the numbers of its steps.
-  A heading row in a sheet of «Атлас Небесных Островов» goes with it.
+  (`reports/LIBRARY_ROLLOUT.md`, «Series 17» and «The whole roll-out»): **merged 2026-12-26** (pull request 305, main
+  9f6f0659a) and **deployed** as static release `9f6f0659ad45`, together with pull request 304 of the client (the book's
+  cover in WebKit, empty cells of the sheets on phones), on the owner's «да»: `626d2f5ede1d` with eleven files (four
+  books, among them «Атлас Небесных Островов» with a heading row in one sheet; `packs/index.json`, `packs/pickings.json`,
+  `index.html`, `sw.js`, three assets). Checked: all 18,979 files by SHA-256, the hosted Lighthouse's 616 as before,
+  every step (426, 373 and 365) opened on the site on three sizes. Relay and studio untouched. One file of the client
+  belongs to the series: `apps/table/src/grimoire/looks/thorn-abbey.ts` hangs the paintings of «Аббатство» on the numbers
+  of its steps.
 - With it every book of the library is reworked but two, which the owner left out: «Маяк» (6/5/8/8/5/6 in the review) and
   Hollowmere.
 

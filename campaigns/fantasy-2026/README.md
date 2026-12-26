@@ -41,14 +41,18 @@
 
 ## Воспроизведение
 
+Скриптов, которыми серия была собрана (`scripts/fantasy-campaigns/`), в репозитории больше нет. Текст правят в `source/`
+и разносят по всем копиям инструментами `scripts/campaign-text/`; правила текста —
+[стандарт](../../docs/CAMPAIGN_TEXT_STANDARD.md).
+
 ```sh
-node --conditions=@ltw/source scripts/fantasy-campaigns/build.ts
-node --conditions=@ltw/source scripts/fantasy-campaigns/render.ts
-pnpm exec vitest run --project unit scripts/fantasy-campaigns
+python3 scripts/campaign-text/audit.py fantasy-2026/<slug>
+pnpm run campaigns:text
+node scripts/table-packs/build.ts --library --books <slug>
 ```
 
 `source/` — авторский материал. HTML, `package.json`, `variants/` и `maps/` — результаты
-сборки. Сборка и рендер принимают slug для точечного запуска. Полный рендер обновляет каталог.
+сборки.
 `verification.json` содержит оценки изолированного компилятора и хеши пакетов.
 
 Каждой кампании назначен отдельный агент с конфигурацией `gpt-6-astra`, effort `max`.
