@@ -5,7 +5,7 @@
  "audience": "12+",
  "pitch": "Накануне марсианского почтового состязания на почту приходит посылка, отправленная девятнадцать лет назад: снимок пустого стола, глиняная чашка и четыре запечатанных письма. Адресат — совет, которого никогда не было. До второго захода быстрой луны письма надо вручить, каждое в свои руки, иначе посылку вскроют на празднике при всех, с оркестром. Впереди кольцо дорог, пыль, соперники в жёлтых шарфах, робот, который всё понимает буквально, и вопрос, который почему-то никто никому не задал.",
  "tone": "Почтовая комедия без злодея, с настоящей гонкой и настоящей пылью. Смешные правила, которые оказываются важными, упрямые добрые люди и одно слово, сказанное слишком быстро.",
- "duration": "8 сессий; Два с половиной часа: 10 минут встречи и пересказа, три сцены, обычно 40, 45 и 35 минут, перерыв после второй и 10 минут на завершение. Последний вечер у семерых длиннее, около трёх часов.",
+ "duration": "8 сессий; Два с половиной часа: 10 минут встречи и пересказа, три сцены, обычно 40, 45 и 35 минут, перерыв после второй и 10 минут на завершение. Седьмой и восьмой вечера у шестерых и семерых длиннее, до трёх часов.",
  "cover": "campaigns/mixed-ages-2026/red-dune-post/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ec1c7cf5565265eb35c12dfac456e185f5db624d851dd8e664c498db59dd356b"
+   "digest": "be1c49aeef2340b17fc43290f4eb86f9e623e03c1348de2fc2342edfac0f4a1b"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "fc441dcf7a799bcf3b44974d9ee1aeb22de37633bbc9559b25b8e8651f83aed4"
+   "digest": "4442860bebb96a66459906bbfb1a714bb3f937f84947a26dda7652d4dd8700ce"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "8c82d9bda381f5be415cda6a58311c5a8ccec9dc1a15d6fee2263f2791fe8ad8"
+   "digest": "a06a27d68618f9e7acddfbc1f7613b07ffe86e5aae5abeb434395a1925c86487"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "3c29d1cdbede7d2781715dab0573ddf850859087618ecb4f2f3e86a6fb6e3ff5"
+   "digest": "6b0e6878340591d8ac845dda6a4ac0e6364ac6e8248da6474ef00fee146e3fc3"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "17c1f985275d380607a518df7efd2b690542668e418ee21cf17d4c42f5c1a12c"
+   "digest": "2602f4d7f81cf80b4ff80f0af4a908016091b3b3ee99c4107996dbdb20439ca5"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "c7de910fa4d6384821cbba176a38f11ef98df21749dd4aee09b3f7cf7b06d03f"
+  "sha256": "3173457fc70f2ce1d94b07448b5b3c2f396795b13f813d02de1f1d9091137eef"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
