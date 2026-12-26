@@ -52,16 +52,19 @@ N героев в порядке карточек. Герои 4–7 добавл
 
 ## Проверки и воспроизведение
 
+Скриптов, которыми серия была собрана (`scripts/dark-fantasy/`), в репозитории больше нет. Текст правят в `source/`
+и разносят по всем копиям инструментами `scripts/campaign-text/`; правила текста —
+[стандарт](../../docs/CAMPAIGN_TEXT_STANDARD.md).
+
 ```sh
-node --conditions=@ltw/source scripts/dark-fantasy/build.ts
-node --conditions=@ltw/source scripts/dark-fantasy/render.ts
-pnpm exec vitest run --project unit scripts/dark-fantasy
-node scripts/dark-fantasy/originality.ts
+python3 scripts/campaign-text/audit.py dark-fantasy-2026/<slug>
+pnpm run campaigns:text
+node scripts/table-packs/build.ts --library --books <slug>
 ```
 
-Первые две команды принимают slug для точечной сборки. `verification.json` каждой
+`verification.json` каждой
 кампании содержит результаты компиляции и SHA-256 пакетов. `source/` — авторские
-исходники; пакеты и HTML пересоздаются сборщиком.
+исходники; пакеты и HTML — их копии.
 
 Каждая история поручена отдельному агенту с конфигурацией **GPT-6 Astra / max** по
 прямому запросу владельца. Это авторский материал текущей работы, а не запись о запуске

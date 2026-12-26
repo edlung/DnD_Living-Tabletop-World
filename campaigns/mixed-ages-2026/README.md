@@ -62,20 +62,15 @@ READY; 80 проверок прошли. HTML-книги проверены на
 
 Из корня проекта:
 
-```sh
-node --conditions=@ltw/source scripts/mixed-campaigns/build.ts
-node --conditions=@ltw/source scripts/mixed-campaigns/render.ts
-node --conditions=@ltw/source scripts/mixed-campaigns/verify-artifacts.ts
-pnpm exec vitest run --project unit scripts/mixed-campaigns
-pnpm exec tsc -p scripts/mixed-campaigns/tsconfig.json
-node --conditions=@ltw/source scripts/mixed-campaigns/audit.ts
-```
+Скриптов, которыми серия была собрана (`scripts/mixed-campaigns/`), в репозитории больше нет. Текст правят в `source/`
+и разносят по всем копиям инструментами `scripts/campaign-text/`; правила текста —
+[стандарт](../../docs/CAMPAIGN_TEXT_STANDARD.md).
 
-`build.ts` и `render.ts` принимают один или несколько slug для точечной сборки. Только полный
-рендер обновляет общий каталог. Рендер также удаляет устаревшие **сгенерированные** раздатки
-и карты при изменении их ключей. Правьте исходники, не производные HTML/SVG/пакеты.
-`audit.ts` использует установленный `ui-layout-audit`; альтернативный путь к `audit.mjs`
-можно передать первым аргументом.
+```sh
+python3 scripts/campaign-text/audit.py mixed-ages-2026/<slug>
+pnpm run campaigns:text
+node scripts/table-packs/build.ts --library --books <slug>
+```
 
 Каждая кампания создана отдельным агентом с конфигурацией `gpt-6-astra`, effort `max`.
 Это авторские материалы, не фиктивные задания AI-провайдера приложения. Растровые иллюстрации

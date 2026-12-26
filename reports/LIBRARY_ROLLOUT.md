@@ -531,7 +531,7 @@ The odds are models tuned by the same writers who wrote the rules: no table has 
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (426, 373 and 365) without an error, the master's sheets looked at on all three. That look found three faults of the sheets that no check knew:
 rows of two columns, which the client does not draw as a table; tables without a heading row, whose first line stood as the heading; and two small tables that ran together, so that on a phone the giant's height was labelled as a distance.
-All are mended in the three books, and one heading row in «Атлас Небесных Островов», which was on the site already. The paintings of the first two evenings of «Аббатство» hang on the numbers of its steps (`apps/table/src/grimoire/looks/thorn-abbey.ts`); they were fitted to the new steps and each was looked at beside its words.
+The audit holds all three since then (`sheet-table`). All are mended in the three books, and one heading row in «Атлас Небесных Островов», which was on the site already. The paintings of the first two evenings of «Аббатство» hang on the numbers of its steps (`apps/table/src/grimoire/looks/thorn-abbey.ts`); they were fitted to the new steps and each was looked at beside its words.
 
 ## The whole roll-out
 
@@ -558,7 +558,6 @@ Left as it was, by the owner's word: «Маяк» (`lighthouse`, 6/5/8/8/5/6) an
 Debts that the roll-out leaves:
 
 - `editions/illustrated` prints the old texts of the books.
-- `campaigns/noir-2026` and `campaigns/dark-fantasy-2026`: their `AGENTS.md` and `README.md` name scripts that are no longer there.
 - The players' pages show the numbers of the former four builds of a hero.
 - `fixtures/campaign-library/lighthouse/book.json` has a stale checksum.
 - The soft variant of «Карнавал Заводных Масок» has no version without the grandmother's guard.

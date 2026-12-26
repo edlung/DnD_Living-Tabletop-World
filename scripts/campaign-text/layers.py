@@ -18,6 +18,9 @@ findings with its own.
 - `handout-before-unlock`: a handout is given on an evening earlier than its `unlock` names.
 - For a book of the shelf that has no sources the audit reads its DM book: the language rules and,
   through `book_scene_findings`, the scene read-aloud rule.
+- `sheet-table`: rows cut by ` | ` on a master's sheet that the table will not draw, or will draw
+  wrong (`apps/table/src/grimoire/master/sheet-words.ts`): fewer than three equal rows, two cells a
+  row, no heading row, or two tables with no line between them.
 - `free-check-added`, `free-check-baseline`: the number of a book's scene checks that offer a way
   «без броска» against `free-checks.json`. The number may only fall; when it does, the file follows.
 """
@@ -207,6 +210,29 @@ def prop_findings(src: Path, data: dict[Path, object], seen: dict[str, set[int]]
                            f'выдаётся уже на вечере {first}, а условие выдачи называет вечер {named}')
 
 
+def table_problems(text: str) -> Iterator[str]:
+    """What the table would do wrong with the rows of one sheet (`rowsFrom`, `tableOf` of the client):
+    it takes three or more equal rows of three cells or more, and the first of them for the heading."""
+    lines = [line.strip() for line in text.split('\n') if line.strip()]
+    at = 0
+    while at < len(lines):
+        rows = [[cell.strip() for cell in lines[at].split(' | ')]]
+        while at + len(rows) < len(lines) and lines[at + len(rows)].count(' | ') == len(rows[0]) - 1:
+            rows.append([cell.strip() for cell in lines[at + len(rows)].split(' | ')])
+        if len(rows[0]) == 1:
+            at += 1
+            continue
+        shown = lines[at][:60]
+        head, first = rows[0], [re.sub(r'\d+', '0', row[0].lower()) for row in rows]
+        if len(rows) < 3 or len(head) < 3:
+            yield f'строки с « | » не станут таблицей (нужны три строки по три клетки): «{shown}»'
+        elif (re.search(r'\d', head[0]) and first[0] == first[1]) or ': ' in head[0] or max(map(len, head)) > 34:
+            yield f'у таблицы нет строки заголовков, за неё станет «{shown}»'
+        elif head[0].isupper() and any(row[0].isupper() for row in rows[1:]) and not all(row[0].isupper() for row in rows):
+            yield f'две таблицы подряд сольются в одну: «{shown}»'
+        at += len(rows)
+
+
 def findings(camp: str, src: Path, data: dict[Path, object], strings: Strings) -> Iterator[Finding]:
     """Every layer finding of one book; `data` is its parsed source files by path."""
     told = evenings(data)
@@ -216,12 +242,19 @@ def findings(camp: str, src: Path, data: dict[Path, object], strings: Strings) -
     yield from class_findings(src, data, strings)
     yield from scene_findings(told)
     yield from prop_findings(src, data, in_play(told))
+    guide = src / 'table-guide.json'
+    for i, sheet in enumerate(data.get(guide) or []):
+        for problem in table_problems(sheet.get('text') or ''):
+            yield 'sheet-table', guide, f'[{i}].text', problem
 
 
 def book_scene_findings(book: Path, obj) -> Iterator[Finding]:
     """The scene read-aloud rule for a book of the shelf that has no sources: in a DM book a chapter
-    is an evening and a page is a scene."""
+    is an evening and a page is a scene. Its sheets are read with it."""
     for i, chapter in enumerate(obj.get('chapters') or []):
+        for j, sheet in enumerate(chapter.get('guide') or []):
+            for problem in table_problems(sheet.get('text') or ''):
+                yield 'sheet-table', book, f'.chapters[{i}].guide[{j}].text', problem
         for j, page in enumerate(chapter.get('pages') or []):
             for rule, detail in depth.scene_problems(page.get('readAloud'), chapter.get('readAloud', '')):
                 yield rule, book, f'.chapters[{i}].pages[{j}].readAloud', detail

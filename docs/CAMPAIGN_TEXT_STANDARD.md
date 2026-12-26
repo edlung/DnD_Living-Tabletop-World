@@ -279,7 +279,8 @@ then those of other evenings. What stands before the first `:`, `;` or `,` of a 
 вспышек…» is «Пир»), so names of one book differ and are short. The table sets the lines itself: a section's name with its full
 stop or a run of capitals at the head of a line is bold, a line of capitals or of a few words without a stop is a heading, `[ ]`
 (or `☐`) is a box the master ticks, three or more lines cut into the same number of cells by a bar
-with a space on each side are a table.
+with a space on each side are a table. A table has three cells a line at least, and its first line names the columns; two tables
+never follow each other without a line between them. Two columns are written as lines: «Ванда. Ведёт Савелия» (`sheet-table`).
 
 Not checked by a rule, read by a person: whether a handout's text tells what the table learns only
 later, and a «вчера» inside a letter or a form — most of these are the story's own documents.
