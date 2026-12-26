@@ -42,12 +42,14 @@
 .cell.cover {
   box-shadow: inset 0 0 0 2px #e9dcbd88;
 }
+/* No layer of its own (`transform`, `z-index`): the numbers lie over everybody's figures, for on a
+   small board figures side by side overlap. */
 .token {
+  --own: max(26px, calc(98% / var(--cells)));
   position: absolute;
-  z-index: 2;
-  width: max(26px, calc(100% / var(--cells) * 0.98));
+  width: var(--own);
   aspect-ratio: 1;
-  transform: translate(-50%, -50%);
+  margin: calc(var(--own) / -2) 0 0 calc(var(--own) / -2);
   cursor: grab;
   touch-action: none;
   transition:
@@ -74,10 +76,9 @@
     0 0 0 2px #b0221b,
     0 3px 6px #000c;
 }
-.token.is-turn {
-  z-index: 3;
-}
 .token.is-turn img {
+  position: relative;
+  z-index: 1;
   box-shadow:
     0 0 0 4px var(--gold),
     0 3px 6px #000c;
@@ -95,17 +96,15 @@
   opacity: 0.5;
   filter: grayscale(1);
 }
-.token.is-marked {
-  z-index: 4;
-}
 .token.is-dragging {
-  z-index: 5;
-  transform: translate(-50%, -50%) scale(1.18);
+  z-index: 4;
+  transform: scale(1.18);
   cursor: grabbing;
   transition: none;
 }
 .token b {
   position: absolute;
+  z-index: 2;
   right: -4%;
   bottom: -4%;
   display: grid;
@@ -117,41 +116,126 @@
   background: var(--ground);
   border-radius: 50%;
 }
+/* What ails the figures (`master/board-ails.ts`): slips over everyone who stands on the board. A slip
+   hangs on a point of the board and lies along it by that point's share of the width (`--x`): at the
+   left side it begins there, at the right side it ends there, so it stays inside with nothing
+   measured. Beside its figures it does the same by the height (`--y`). */
+.ails,
 .token em {
   position: absolute;
-  left: 50%;
-  /* Over the figure's own foot: beside others it cannot be taken for theirs. */
-  top: 74%;
-  /* Never wider than the narrowest board; what is longer goes on in a second line. */
+  /* What is longer goes on in a second line. */
   width: max-content;
-  max-width: min(21em, var(--wide));
+  max-width: min(21em, 100%);
   padding: 1px 6px;
   color: var(--ink);
   font-size: max(12px, calc(var(--fs, 20px) * 0.58));
+  font-style: italic;
   line-height: 1.2;
   background: #e9dcbd;
-  /* It lies along the board as its figure stands in it, from edge to edge (`--x` is the figure's
-     share of the width): at the left side it begins there, at the right side it ends there. */
   transform: translate(calc(var(--x) * -100%), 0);
-  transition: transform 0.35s;
 }
-/* At the foot of the board it stands over the head, and a point under it shows whose it is. */
+.ails {
+  /* From the middle of a figure to its edge, and a little on. */
+  --off: calc(max(13px, 49% / var(--cells)) + 3px);
+  z-index: 3;
+  left: calc(var(--x) * 100%);
+  top: calc(var(--y) * 100%);
+  margin-top: var(--off);
+  box-shadow: 0 1px 4px #0009;
+  pointer-events: none;
+  transition:
+    left 0.35s,
+    top 0.35s,
+    transform 0.35s;
+}
+.ails.above {
+  margin-top: calc(var(--off) * -1);
+  transform: translate(calc(var(--x) * -100%), -100%);
+}
+.ails.right {
+  max-width: min(21em, calc((1 - var(--x)) * 100% - var(--off)));
+  margin: 0 0 0 var(--off);
+  transform: translate(0, calc(var(--y) * -100%));
+}
+.ails.left {
+  max-width: min(21em, calc(var(--x) * 100% - var(--off)));
+  margin: 0 0 0 calc(var(--off) * -1);
+  transform: translate(-100%, calc(var(--y) * -100%));
+}
+.ails.is-down {
+  opacity: 0.7;
+}
+.ails p {
+  margin: 0;
+}
+/* Whose it is: the number the figure wears, or a name. */
+.ails b {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.35em;
+  height: 1.35em;
+  color: #fff0cf;
+  font: 400 0.95em / 1 var(--got);
+  background: var(--ground);
+  border-radius: 50%;
+}
+.ails strong {
+  font-style: normal;
+}
+.ails.is-led,
+.ails .is-led {
+  display: none;
+}
+/* Under the hand a figure wears its conditions itself, at its foot. */
+.token em {
+  display: none;
+  left: 50%;
+  top: calc(100% + 3px);
+  /* Never wider than the narrowest board. */
+  max-width: min(21em, var(--wide));
+}
+.token.is-dragging em {
+  display: block;
+}
 .token.is-low em {
   top: auto;
   bottom: calc(100% + 3px);
 }
-.token.is-low em::after {
+/* A point shows whose it is. */
+.ails.points::after,
+.token em::after {
   content: '';
   position: absolute;
   left: clamp(6px, calc(var(--x) * 100%), calc(100% - 6px));
-  top: 100%;
+  bottom: 100%;
   border: solid #0000;
+  border-width: 0 6px 6px;
+  border-bottom-color: #e9dcbd;
+  transform: translate(-50%, 1px);
+}
+.ails.points.above::after,
+.token.is-low em::after {
+  top: 100%;
+  bottom: auto;
   border-width: 6px 6px 0;
   border-top-color: #e9dcbd;
   transform: translate(-50%, -1px);
 }
-.token.is-dragging em {
-  transition: none;
+.ails.points.right::after,
+.ails.points.left::after {
+  left: auto;
+  right: 100%;
+  top: clamp(6px, calc(var(--y) * 100%), calc(100% - 6px));
+  bottom: auto;
+  border-width: 6px 6px 6px 0;
+  border-color: #0000 #e9dcbd;
+  transform: translate(1px, -50%);
+}
+.ails.points.left::after {
+  left: 100%;
+  right: auto;
+  border-width: 6px 0 6px 6px;
+  transform: translate(-1px, -50%);
 }
 /* The order of turns stands in the book as on the table's edge. */
 .bk .tents {

@@ -87,9 +87,12 @@ presses named in `tests/table/the-book.ts`.
   takes the height its words leave, by the page's grid; nothing measures the words and moves it, for a picture that comes late, a
   fold or a scroll would find it over a press. `tests/table/fight-figure.spec.ts` looks at every turn.
 - **Words round the board are never cut.** The links over it (`.at-war .leaf.r .run`) go on in a second line and the board begins
-  under them. A figure's conditions (`.token em`) lie along the board by the figure's share of its width (`--x`), so they end at its
-  edges with nothing measured; at the foot of the board they stand over the head (`standsLow`). Whoever moves a figure by hand sets
-  both. `tests/table/fight-words.spec.ts`.
+  under them. What ails the figures lies over the board on slips (`master/board-ails.ts`, `.ails`), along it by a share of its width
+  (`--x`), so it ends at the edges with nothing measured. Figures that stand together share one slip, which names them by the number
+  they wear or by name; a slip takes a place where nobody stands, weighed on three sizes of board (`BOARDS`, in letters: what
+  changes in the slip's look changes there too). Under the hand a figure wears its own (`.token em`, over the head at the foot:
+  `standsLow`), and the slips leave it out (`data-of`). A figure has no layer of its own, so the numbers lie over all the figures.
+  `tests/table/fight-words.spec.ts`.
 - **The frame means one thing**: what stands in it is said aloud (`.aloud`, `.say`). The step the table is
   at has its number ringed. Do not mark anything else with a frame.
 - **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
