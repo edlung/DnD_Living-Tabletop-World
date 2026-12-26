@@ -1,7 +1,7 @@
 import { figureName } from '../../short-names.ts';
 import type { Hero } from '../../data.ts';
-import { dmText } from '../../dm/cards.ts';
-import { optionName, waysOf } from '../../dm/evening-extras.ts';
+import { waysNamed, type Tone } from '../../dm/check-line.ts';
+import { optionName } from '../../dm/evening-extras.ts';
 import { heardWay } from '../../dm/heard-roll.ts';
 import { seatOf } from '../../dm/phones.ts';
 import { h, raw, type Html } from '../../html.ts';
@@ -13,7 +13,8 @@ import { tableRoom } from '../../remote/room.ts';
 import { roll, type RollSpec } from '../../roll.ts';
 import { abilityMod, saveBonus, skillBonus } from '../../sheet.ts';
 import { ABILITIES, ABILITY, SKILLS, signed } from '../../words.ts';
-import { face, hush, ink, pageHead, seal, word } from '../kit.ts';
+import { face, ink, pageHead, seal, word } from '../kit.ts';
+import { bookSays, failure } from './check-words.ts';
 import { cluesHere } from './finds.ts';
 import { leafAt, type Asked, type CheckDraft, type Desk, type Way } from './desk.ts';
 import { itemsOf, pageOf, type Item } from './script.ts';
@@ -66,13 +67,8 @@ export function bonusOf(hero: Hero, way: Way['check']): number {
 export function stepWays(desk: Desk, item: Item): readonly Way[] {
   // A story of the master's own says it in the step itself (ADR 0124).
   if (item.kind === 'roll' && item.step?.ways?.length) return item.step.ways;
-  const page = pageOf(desk.campaign, leafAt(desk));
-  const ways = waysOf(page?.check);
-  if (item.kind !== 'roll' || !ways.length) return [];
-  const named = ways.filter((way) =>
-    (item.step?.text ?? '').includes(optionName(way.check) ?? '\n'),
-  );
-  return named.length ? named : ways;
+  if (item.kind !== 'roll') return [];
+  return waysNamed(pageOf(desk.campaign, leafAt(desk))?.check, item.step);
 }
 
 function draftFor(desk: Desk, from: string, ways: readonly Way[]): CheckDraft {
@@ -95,7 +91,7 @@ const inRow = (count: number): number => (count <= 6 ? Math.max(4, count) : Math
 const ALL = '*';
 
 const facesRow = (desk: Desk, chosen: readonly string[], way: Way['check']): Html =>
-  h`<ul class="who4" style="--n:${inRow(desk.campaign.heroes.length)}">${desk.campaign.heroes.map(
+  h`<ul class="who4" data-n="${desk.campaign.heroes.length}" style="--n:${inRow(desk.campaign.heroes.length)}">${desk.campaign.heroes.map(
     (hero) => {
       const on = chosen.includes(hero.key);
       return h`<li data-k="${hero.key}"><button type="button" data-act="g-who" data-key="${hero.key}" class="${on ? 'on' : ''}" aria-pressed="${String(on)}">${face(desk.look.face(hero.key))}<b>${figureName(hero.name)}</b><small>${signed(bonusOf(hero, way))}</small></button></li>`;
@@ -144,7 +140,8 @@ export function checkCard(
           word(
             { act: 'g-way', data: { key: wayKey(way.check), dc: way.dc ?? 12 } },
             `${optionName(way.check) ?? ''}${way.dc ? `, Сл ${String(way.dc)}` : ''}`,
-            wayKey(way.check) === key,
+            // One skill may stand here at two difficulties: only the chosen one is ringed.
+            wayKey(way.check) === key && (way.dc ?? 12) === draft.dc,
           ),
         )}</p>`
       : raw('');
@@ -157,14 +154,8 @@ export function checkCard(
   )}<div class="how">${facesRow(desk, draft.heroes, draft.way)}<p class="words">${word({ act: 'g-who', data: { key: ALL } }, 'весь отряд', draft.heroes.length === desk.campaign.heroes.length)}</p>${words}
     ${free ? h`<p class="words">${[...dcs].sort((a, b) => a[0] - b[0]).map(([n, w]) => word({ act: 'g-dc', data: { n } }, h`<b>${n}</b> ${w}`, n === draft.dc))}</p>` : ''}
     <div class="do1">${seal({ act: 'g-ask' }, names.length ? `${names.length > 1 ? 'Бросают' : 'Бросает'} ${list(names)}` : 'Выберите героя', 'die', { off: !names.length, big: true })}</div>
-    ${o.text ? h`${dmText(o.text)}${failure(desk)}` : ''}</div></div>`;
+    ${bookSays(desk, o.text, o.step)}</div></div>`;
 }
-
-/** What the scene says of a check that failed. */
-const failure = (desk: Desk): Html => {
-  const text = pageOf(desk.campaign, leafAt(desk))?.failForward;
-  return text ? hush(h`<p><b>Если не вышло.</b> ${text}</p>`) : raw('');
-};
 
 export const list = (names: readonly string[]): string =>
   names.length < 2
@@ -217,6 +208,9 @@ function askedCard(desk: Desk, asked: Asked, text: string, step: Item['step']): 
   const lost = (hero: Hero) => answers.get(hero.key) === 'failed';
   const all = heroes.every((hero) => asked.got[hero.key] ?? lost(hero));
   const good = heroes.filter((hero) => (asked.got[hero.key]?.total ?? -99) >= asked.dc);
+  const came: Tone[] = [];
+  if (all && good.length) came.push('won');
+  if (all && good.length < heroes.length) came.push('lost');
   return h`<div class="card" data-k="asked-${asked.id}">${pageHead(shortWay(asked.way), `Сложность ${String(asked.dc)}`)}
     <ul class="rolls">${heroes.map((hero) => {
       const got = asked.got[hero.key];
@@ -240,7 +234,7 @@ function askedCard(desk: Desk, asked: Asked, text: string, step: Item['step']): 
       all
         ? h`<p class="fate ${good.length ? 'good' : 'bad'}">${good.length === heroes.length ? 'Успех' : good.length ? `Успех: ${list(good.map((x) => figureName(x.name)))}` : 'Неудача'}</p>`
         : h`<p class="soft">На столе все смотрят на фигурку героя. Сложность видите только вы.</p>`
-    }${(all && cameOf(good.length > 0, step)) || h`${text ? dmText(text) : ''}${text ? failure(desk) : ''}`}${all && !asked.from ? own(desk, good.length > 0) : ''}
+    }${(all && cameOf(good.length > 0, step)) || bookSays(desk, text, step, came)}${all && !asked.from ? own(desk, good.length > 0) : ''}
     ${ink({ act: 'g-ask-done' }, !all ? 'Не надо броска' : asked.from ? 'Рассказано, дальше' : 'Рассказано, к шагу сцены', { mark: all ? 'quill' : 'turn', extra: all ? 'main' : '' })}</div></div>`;
 }
 

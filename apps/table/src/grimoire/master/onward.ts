@@ -1,3 +1,4 @@
+import { checkWords } from '../../dm/check-line.ts';
 import { eveningOn, journalOf } from '../../dm/journal.ts';
 import { playedOf, togglePlayedStep } from '../../dm/played.ts';
 import { h, raw, type Html } from '../../html.ts';
@@ -70,7 +71,12 @@ export function nextPage(desk: Desk): number {
 export function stepSaying(desk: Desk, words: string, match: string): number | null {
   const items = itemsOf(desk.campaign, leafAt(desk));
   const plain = (text: string) => text.toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ');
-  const said = items.map((item) => plain(item.passages.map((p) => p.text).join(' ')));
+  const page = pageOf(desk.campaign, leafAt(desk));
+  // The words of a scene's check lie on the card of the step that sends to it.
+  const said = items.map(({ passages, step }) => {
+    const { open, more } = checkWords(page, step);
+    return plain([...passages, ...open, ...more].map((p) => p.text).join(' '));
+  });
   const at = (text: string) => (text ? said.findIndex((x) => x.includes(plain(text))) : -1);
   const whole = at(words);
   const found = whole >= 0 ? whole : at(match);

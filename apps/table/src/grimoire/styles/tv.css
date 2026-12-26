@@ -44,7 +44,7 @@
   width: 92%;
   aspect-ratio: 1;
   object-fit: cover;
-  object-position: 50% 8%;
+  object-position: 50% 0;
   background: var(--dark);
   border-radius: 50%;
   box-shadow: 0 0 0 0.45cqh var(--pale);
@@ -301,7 +301,7 @@
   width: 100%;
   aspect-ratio: 1.15;
   object-fit: cover;
-  object-position: 50% 8%;
+  object-position: 50% 0;
 }
 .tv .tents img,
 .tv .tents .veil {

@@ -12,6 +12,7 @@ import { art } from '../look.ts';
 import { hush, ink, ornament, picture } from '../kit.ts';
 import { cx } from '../view.ts';
 import { checkCard, stepWays } from './check.ts';
+import { cardWords } from './check-words.ts';
 import { cluesHere } from './finds.ts';
 import { leafAt, placeAt, type Desk } from './desk.ts';
 import { postcards } from './own-words.ts';
@@ -136,6 +137,7 @@ function expect(campaign: Campaign, leaf: Leaf): Html {
   }
   const page = pageOf(campaign, leaf);
   if (!page) return raw('');
+  // A scene with a «Проверка» step says its check on that step's card (`check-words.ts`).
   return h`${page.choices?.length ? h`<p><b>Что могут сделать герои.</b></p><ul class="dots">${page.choices.map((x) => h`<li>${x}</li>`)}</ul>` : ''}
     ${page.steps?.some((step) => step.kind === 'roll') ? '' : line('Проверка.', page.check?.line)}
     ${line('Если не вышло.', page.failForward)}
@@ -171,7 +173,8 @@ function body(desk: Desk, item: Item): Html {
       return leaf.kind === 'ending' ? turnMark(campaign, leaf.chapter, item.at ?? 0) : raw('');
     default:
       // The step's words stand on the left: here is what the scene holds round them.
-      return h`${item.optional ? h`<p class="soft">Это случится, только если стол сам к этому придёт.</p>` : ''}${leaf.kind === 'scene' || (leaf.kind === 'chapter' && !chapterOf(campaign, leaf.chapter)?.readAloud) ? h`${expect(campaign, leaf)}${cluesHere(campaign, leaf)}` : ''}`;
+      // A «Проверка» step with no skill to call the table by comes here with its card's words.
+      return h`${item.optional ? h`<p class="soft">Это случится, только если стол сам к этому придёт.</p>` : ''}${cardWords(desk, step)}${leaf.kind === 'scene' || (leaf.kind === 'chapter' && !chapterOf(campaign, leaf.chapter)?.readAloud) ? h`${expect(campaign, leaf)}${cluesHere(campaign, leaf)}` : ''}`;
   }
 }
 
