@@ -5,7 +5,8 @@ the three sheets of `source/table-guide.json` (the master sheet, the marks, the 
 step of evening 8.
 The historical directory name does not mean that personal magic stops working.
 One law runs through the whole book: one crash costs one box of «Сон», ordinary noise costs nothing,
-and every trouble of the noon says what crashed. Before
+and every trouble of the noon says what crashed. The noon's things are the same, in the same order, in
+the steps of evening 8 and on the sheet «Полдень», and none of them is a person. Before
 changing a scene, a fight or a spell hint, check that nothing crashes without a box and no box is
 taken without a crash, and that the people at the table never pay for their own noise.
 Keep: the freely agreed holiday, a charm's right to say no (Порог does not go back in any ending),
