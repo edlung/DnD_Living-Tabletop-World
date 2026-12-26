@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 import { calm, startFight, tvWindow, typed, slip } from './fight-hand.ts';
 import { importedBook, importedId, putOnShelf } from './imported-book.ts';
-import { begin, fight, openBook, press, seen, still, tab, tool } from './the-book.ts';
+import { begin, openBook, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
  * The book's sheets at hand on every page of an evening: a paper strip among the bookmarks lays them
@@ -237,7 +237,9 @@ test.describe('held in one hand', () => {
     await expect(page.locator('.leaf.l')).toBeHidden();
 
     // In a fight too, whose page has another foot.
-    await fight(page);
+    await tool(page, 'fight');
+    await press(page, '[data-act="g-war"]');
+    await expect(seen(page, '.leaf.l .tool h2')).toContainText('Ходит');
     await press(page, mark);
     const box = await page.locator('.loose').boundingBox();
     expect(box?.height ?? 0).toBeGreaterThan(700);
