@@ -100,12 +100,12 @@ test('a fight stands on its scene with what follows a defeat; a check shows ever
   await expect(defeat).toContainText('Смотрители выталкивают нас на безопасную площадь');
   await expect(defeat).toContainText('Следующий шаг стола.');
 
-  // The early discovery stands on the ending of the evening its clues are found by (the fourth);
+  // The early discovery stands on the ending of the evening its clues are found by (the seventh);
   // the last evening's ending carries the book's decision.
   await toPage(page, 1, 'ending');
   await expect(page.locator('.close-evening')).toBeVisible();
   await expect(page.locator('[data-fork="discovery"]')).toHaveCount(0);
-  await toPage(page, 4, 'ending');
+  await toPage(page, 7, 'ending');
   await expect(page.locator('[data-fork="discovery"]')).toContainText('Если стол сам сложит улики');
   await toPage(page, 12, 'ending');
   await expect(page.locator('[data-fork="decision"]')).toContainText(

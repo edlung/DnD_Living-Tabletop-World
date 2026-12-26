@@ -47,7 +47,7 @@ a point; nobody has played these books at a table.
 | 36  | fantasy-2026/three-magicless-days   | 6/5/8/7/6/5 | 9/9/9/9/8/8  | 12     |
 | 37  | noir-2026/absent-voters             | 6/5/8/7/6/5 | 8/8/9/9/7/7  | 12     |
 | 38  | collection-2026/salt-meridian       | 6/5/8/6/5/6 | 9/9/8/9/7/7  | 13     |
-| 39  | lighthouse                          | 6/5/8/8/5/6 |              |        |
+| 39  | lighthouse                          | 6/5/8/8/5/6 | 8/9/8/9/7/8  | own    |
 | 40  | fantasy-2026/storm-kitchen          | 6/5/8/7/7/5 | 9/9/8/9/8/7  | 13     |
 | 41  | dark-fantasy-2026/last-ferryman     | 7/6/8/8/5/5 | 9/9/8/9/7/7  | 13     |
 | 42  | mixed-ages-2026/red-dune-post       | 6/6/7/7/6/5 | 9/9/9/9/7/7  | 14     |
@@ -553,14 +553,59 @@ The odds printed on the sheets of the last evenings come from the writers' own m
 
 Three more books were reworked before, in the pilot of 2026-12-22: «Десятина пепельных колоколов» (`ash-tithe`), `counterfeit-spring` and `rain-bureau`.
 
-Left as it was, by the owner's word: «Маяк» (`lighthouse`, 6/5/8/8/5/6) and Hollowmere.
+«Маяк» (`lighthouse`) was left out of the series and reworked after them in a session of its own, see below. Left as it was, by the owner's word: Hollowmere.
 
 Debts that the roll-out leaves:
 
 - `editions/illustrated` prints the old texts of the books.
 - The players' pages show the numbers of the former four builds of a hero.
-- `fixtures/campaign-library/lighthouse/book.json` has a stale checksum.
 - The soft variant of «Карнавал Заводных Масок» has no version without the grandmother's guard.
+
+## «Маяк Между Ветрами» (2026-12-26)
+
+The last book of the shelf, reworked in its own session (branch `claude/practical-dewdney-3fb9c3`). It had been left out of the series because the owner had asked
+not to touch it while another session worked on its portable edition; the start of this session was his yes to the book's text only. **Merging and deployment wait for his word.**
+`editions/lighthouse` and the hosted `/lighthouse/` pages are unchanged.
+
+| Reading                                    | Plot | Twists | Descriptions | Dialogue | Branches | Play |
+| ------------------------------------------ | ---- | ------ | ------------ | -------- | -------- | ---- |
+| Review of 2026-12-21                       | 6    | 5      | 8            | 8        | 5        | 6    |
+| The old text read again, by a fresh critic | 5    | 5      | 7            | 7        | 5        | 5    |
+| First critic                               | 7    | 7      | 8            | 8        | 6        | 7    |
+| Second critic                              | 8    | 8      | 8            | 8        | 5        | 7    |
+| Third critic, before the last repairs      | 8    | 9      | 8            | 9        | 7        | 8    |
+
+The three critics left 88 findings (2 critical, 45 major, 41 minor); all are repaired but for the few named below. The proof-reader found 39 more, all mended.
+Checks that could be skipped for nothing: 6 → 0. Words of the sources: 30,900 → 42,500.
+
+**What the book is now.** Until evening 9 the simple answer looks right: switch the old map off. Then the table lays together what did not fit — a book still wet from a storm of seven years
+ago, a star that sways, a weight of thirty poods on a compass arrow, nine ships and eight ticks, three far strokes of a bell — and finds that the Saved Minute holds the mail boat «Подорожник» with
+a living man in it. The First Star the town celebrates is her stern lantern. Severin has prolonged the minute every morning because he found no way out for her, and told nobody. The last night
+is one minute of six throws, made easier by the lamps the heroes lit on the islands; the storm that comes out with the boat needs a door, and somebody pays for it.
+
+What the review had named, and what became of it:
+
+- where Руна is: in the Harbor at the signal lamp until evening 9; Шпуль translates her flashes; her answer about the signature is a step «если», not a sentence of the ending;
+- Ильер in the glazier's shop: gone already on 2026-12-22, checked;
+- sprout, seed and stone: one thing, «Росток в горшочке», given by Пом, planted once — for oneself (an arbour on the last evening) or at the bridge (it holds the rope);
+- the clue `captain-addendum`: «Письмо Руны без ответа», in the scene and in the list of evening 10;
+- the stake that never reached the ending: a letter every hero once waited for (asked for on evening 2) lies in the boat's mail and can be saved or thrown overboard;
+- the stale checksum of `book.json` in `library.json`: right again.
+
+**What the last critic found** was the book of a lucky week: every success of the last minute was told through a lamp's keeper who may not be there, the common text of evening 12 stood on a pier the storm had carried away,
+and in the Garden, on the Bazaar and at the whale's stone one side was simply better. Each success is now the hero's own, with the keeper added «если дежурит»; evening 12 holds behind all four doors and with all three fates of the boat;
+the frightened cloud stays in the Garden, ten coins became «одна вещь, которую жалко», and the door «Фонари» has somebody to be asked, too.
+
+**Not taken from the critics:** cards and portraits for Ляля and Лука (new art, a wish of its own; both are described where they enter), a third way that differs on every island (three islands share «one good, the other good, or a throw for both»),
+an extra evening in the Harbor in the middle of the book (twelve evenings stay twelve), a handout of the six counts for the TV.
+
+The odds of the last night on the sheet «Минута» come from a model written by the same writer (`minute.py`, 20,000 nights a line): from 98 nights of a hundred with the mail to 74 with a broken boat. Nobody has played the book at a table.
+
+Checked on the last text: all journeys of `tests/table` (332 in Chromium, 332 on the iPad), 1365 unit tests, types, linter, format, context budget, the audit and the checks of texts;
+every step opened in the client on a laptop, a tablet and a phone (423 each) without a page error or an overflow; the six master's sheets looked at whole on a laptop and a phone.
+On the local stand only `/relay/…` answers 403 or 502. One journey moved with the text (`book-knows.spec.ts`: the early discovery stands on evening 7 now).
+
+The portable edition keeps its own former text: of the shelf's 817 long texts it held 305 word for word before this work, 93 of 974 now. Whether to bring the rework over is the owner's question.
 
 ## Forks of meaning
 
@@ -738,3 +783,11 @@ variant is taken without a card and written here with the one not taken.
 | thorn-abbey          | When does a word fall away?                                             | When he to whom it was given has seen it done                                                                                        | By itself; then the wall falls without the table                                |
 | thorn-abbey          | What is a term?                                                         | What comes by itself, «пока дождь не кончится» too                                                                                   | Only hours and days                                                             |
 | thorn-abbey          | Can the night guest be caught before evening 5?                         | Yes, with a throw, and he asks for silence                                                                                           | Everybody falls asleep                                                          |
+| lighthouse           | What does the Saved Minute hold?                                        | A living man, the postman Лука in his boat                                                                                           | Северин's fear of another mistake, as before                                    |
+| lighthouse           | What does Руна hide?                                                    | She heard the ninth ship's bell, told herself it was an echo and wrote «Все вышли»                                                   | Only her signature under the protocol, as before                                |
+| lighthouse           | Does helping the islands harm the Harbor?                               | Yes, the minute takes from the Harbor what an island gets back, and the council is angry                                             | The loops grow by themselves; nothing grows, as before                          |
+| lighthouse           | Who tells Ляля?                                                         | The table decides, and each answer costs something else                                                                              | Руна confesses by herself, as before                                            |
+| lighthouse           | Is Северин trusted with the brake?                                      | The table decides; he argues, and his hand may tremble                                                                               | He yields at once and helps, as before                                          |
+| lighthouse           | What is the last choice about?                                          | Into which door the storm goes and who pays: the Harbor its place, the islands their short roads, or the Harbor sixty days           | Which arrangement of lights is built, nobody paying, as before                  |
+| lighthouse           | Can the last night be lost?                                             | The mail, the boat, the mast of «Чайник»; people never                                                                               | Nothing can be lost, as before                                                  |
+| lighthouse           | May the minute be left as it is?                                        | Yes, a named ending («Стоянка») with the heroes' own signatures                                                                      | Only as an unfinished plan, as before                                           |
