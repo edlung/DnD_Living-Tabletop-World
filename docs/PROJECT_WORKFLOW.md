@@ -187,6 +187,7 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 - Series 17, the last — «Дождь по страховому случаю», «Свадьба двух гор», «Аббатство спящих шипов»
   (`reports/LIBRARY_ROLLOUT.md`, «Series 17»): ready, being merged. It changes one file of the client,
   `apps/table/src/grimoire/looks/thorn-abbey.ts`, which hangs the paintings of «Аббатство» on the numbers of its steps.
+  A heading row in a sheet of «Атлас Небесных Островов» goes with it.
 - With it every book of the library is reworked but two, which the owner left out: «Маяк» (6/5/8/8/5/6 in the review) and
   Hollowmere.
 

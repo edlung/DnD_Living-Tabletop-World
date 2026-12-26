@@ -529,8 +529,9 @@ In «Дождь» the pages read before the game do not say who lies in the coff
 
 The odds are models tuned by the same writers who wrote the rules: no table has played the books.
 
-Checked as before; every step opened in the client on a laptop, a tablet and a phone (426, 373 and 365) without an error, the master's sheets looked at on all three. That look found that the client draws no table of two columns: such rows stood as plain lines with a bar in two of the three books.
-They are lines of words now, and the books already on the site have none. The paintings of the first two evenings of «Аббатство» hang on the numbers of its steps (`apps/table/src/grimoire/looks/thorn-abbey.ts`); they were fitted to the new steps and each was looked at beside its words.
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (426, 373 and 365) without an error, the master's sheets looked at on all three. That look found three faults of the sheets that no check knew:
+rows of two columns, which the client does not draw as a table; tables without a heading row, whose first line stood as the heading; and two small tables that ran together, so that on a phone the giant's height was labelled as a distance.
+All are mended in the three books, and one heading row in «Атлас Небесных Островов», which was on the site already. The paintings of the first two evenings of «Аббатство» hang on the numbers of its steps (`apps/table/src/grimoire/looks/thorn-abbey.ts`); they were fitted to the new steps and each was looked at beside its words.
 
 ## The whole roll-out
 
@@ -549,6 +550,8 @@ Books with plot, twists, branches or play under 6: 46 before, 0 at the last read
 
 What these numbers are not: the readers are models, the first reading (the review) and the last were made by different ones, and nobody has played the books at a table.
 The odds printed on the sheets of the last evenings come from the writers' own models.
+
+Three more books were reworked before, in the pilot of 2026-12-22: «Десятина пепельных колоколов» (`ash-tithe`), `counterfeit-spring` and `rain-bureau`.
 
 Left as it was, by the owner's word: «Маяк» (`lighthouse`, 6/5/8/8/5/6) and Hollowmere.
 
