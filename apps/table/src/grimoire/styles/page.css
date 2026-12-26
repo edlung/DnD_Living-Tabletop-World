@@ -19,6 +19,7 @@
   line-height: 1.25;
 }
 .plate {
+  --tall: clamp(150px, 37vh, 560px);
   position: relative;
   flex: none;
   padding: 7px 7px 0;
@@ -30,14 +31,27 @@
 }
 .plate > img {
   width: 100%;
-  height: clamp(150px, 37vh, 560px);
+  height: var(--tall);
   object-fit: cover;
 }
-.plate.low > img {
-  height: clamp(130px, 23vh, 360px);
+.plate.low {
+  --tall: clamp(130px, 23vh, 360px);
+}
+/*
+ * A face is painted close to the upper edge, so nothing is cut there; and a low plate as wide as the page
+ * would show a band without a forehead or a chin. It is as wide as shows the whole face, a little wider for a
+ * long name (at twice its height every face in the library still has its eyes), and stands in the middle.
+ */
+.plate.of-person {
+  width: max-content;
+  min-width: min(100%, var(--tall) * 1.7 + 14px);
+  max-width: min(100%, var(--tall) * 2 + 14px);
+  margin-inline: auto;
 }
 .plate.of-person > img {
-  object-position: 50% 16%;
+  width: 0;
+  min-width: 100%;
+  object-position: 50% 0;
 }
 .plate figcaption {
   /* The seal and its word stand at the right: a long name goes on under itself. */
