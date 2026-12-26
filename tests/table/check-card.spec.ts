@@ -93,16 +93,65 @@ test('on a phone the master reads the failure without a scroll', async ({ page }
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
 
+/**
+ * Scenes of the journeys' own, written as the older books are, laid over a shipped book's first
+ * evening: a library book may be rewritten, and its steps with it, without breaking a journey.
+ */
+type Scene = { title: string; steps: object[]; check: object; failForward: string };
+const way = (skill: string, dc: number) => ({ check: { kind: 'skill', skill }, dc });
+const roll = (text: string) => ({ kind: 'roll', text });
+const SCENES: readonly Scene[] = [
+  {
+    title: 'Раненый гонец',
+    steps: [
+      roll('Мудрость (Медицина) Сл 10 — кровь остановлена. Провал — на карточке проверки.'),
+      roll('Узнать печать — Интеллект (История) Сл 12. Провал — на карточке проверки.'),
+    ],
+    check: {
+      line: 'Мудрость (Медицина) Сл 10 — кровь остановлена; провал — гонец слабеет до утра. Интеллект (История) Сл 12 — печать наместника.',
+      roll: 'asked',
+      options: [way('medicine', 10), way('history', 12)],
+    },
+    failForward: 'Печать наутро узнаёт писарь.',
+  },
+  {
+    title: 'Старые кольца',
+    steps: [roll('Опасный монтаж здесь один, Сл 12. Провал — на карточке проверки.')],
+    check: {
+      line: 'Один монтаж, Сл 12. При провале срабатывает запасной тормоз, и отряд ищет другой подход.',
+      roll: 'unread',
+      options: [],
+    },
+    failForward: 'Есть и ручной ход: он медленнее.',
+  },
+  {
+    title: 'Своя полка',
+    steps: [roll('Бросков нет: каждый оставляет в каюте свой след.')],
+    check: { line: 'Без броска: след каждого виден всем.', roll: 'none', options: [] },
+    failForward: 'Кто не выбрал, выберет завтра.',
+  },
+];
+type Evenings = { pages: Partial<Scene>[] }[];
+function withScenes(raw: Record<string, unknown>, scenes = SCENES): { chapters: Evenings } {
+  const { chapters } = structuredClone(raw) as { chapters: Evenings };
+  scenes.forEach((scene, i) => {
+    const page = chapters[0]?.pages[i];
+    if (!page) throw new Error('the first evening has too few scenes');
+    Object.assign(page, scene);
+  });
+  return { chapters };
+}
+
 test('one line for several checks: each step shows its own part', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await putOnShelf(page, packFile('broken-wheel'));
-  await openBook(page, 'broken-wheel');
-  await toPage(page, 1, 2);
+  await putOnShelf(page, await importedBook('test-one-line', withScenes));
+  await openBook(page, 'test-one-line');
+  await toPage(page, 1, 1);
   await openStep(page, 'кровь остановлена');
   const words = card(page).locator('.check-words');
-  await expect(words.locator('> .lost')).toHaveText(/она слабеет/);
+  await expect(words.locator('> .lost')).toHaveText(/гонец слабеет/);
 
-  // The seal is another check: the wounded rider's failure is not its own, and what the scene does
+  // The seal is another check: the wounded man's failure is not its own, and what the scene does
   // next is said in its place.
   await openStep(page, 'Узнать печать');
   await expect(words).toBeVisible();
@@ -112,52 +161,45 @@ test('one line for several checks: each step shows its own part', async ({ page 
   const more = words.locator('details');
   await expect(more).not.toHaveAttribute('open', '');
   await more.locator('summary').click();
-  await expect(more).toContainText('она слабеет');
+  await expect(more).toContainText('гонец слабеет');
 });
 
 test('a step no skill is named for, and the search, lead to the card’s words', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await openBook(page);
-  await toPage(page, 11, 1);
-  await openStep(page, 'Рискованный монтаж');
+  await putOnShelf(page, await importedBook('test-no-skill', withScenes));
+  await openBook(page, 'test-no-skill');
+  await toPage(page, 1, 2);
+  await openStep(page, 'Опасный монтаж');
   await expect(card(page).locator('[data-act="g-ask"]')).toHaveCount(0);
-  await expect(card(page).locator('.check-words .lost')).toHaveText(/страховочный тормоз/);
+  await expect(card(page).locator('.check-words .lost')).toHaveText(/запасной тормоз/);
 
   // A step that sends nowhere is not said over again.
-  await toPage(page, 2, 1);
+  await toPage(page, 1, 3);
   await openStep(page, 'Бросков нет');
   await expect(card(page)).toBeVisible();
   await expect(card(page).locator('.check-words')).toHaveCount(0);
 
   await page.keyboard.press('/');
-  await page.getByRole('searchbox').fill('страховочный тормоз');
+  await page.getByRole('searchbox').fill('запасной тормоз');
   await page.locator('.find-hit').first().click();
   await still(page);
-  await expect(page.locator('.st.on')).toContainText('Рискованный монтаж');
-  await expect(card(page).locator('.check-words .lost')).toHaveText(/страховочный тормоз/);
+  await expect(page.locator('.st.on')).toContainText('Опасный монтаж');
+  await expect(card(page).locator('.check-words .lost')).toHaveText(/запасной тормоз/);
 });
 
 /** The longest names of the library, on whoever plays; the first check says two difficulties. */
 const NAMES = ['Василиса', 'Григорий', 'Роксана', 'Пелагея', 'Иероним', 'Казимир', 'Аркадий'];
 type Named = { key: string; name: string };
-type Book = {
-  heroes: Named[];
-  roster?: Named[];
-  chapters: { pages: { steps: { kind: string; text: string }[]; check: object }[] }[];
-};
+const HARD = 'Сила (Атлетика) Сл 10; Сл 15, если опоздали.';
 function longNames(raw: Record<string, unknown>): Record<string, unknown> {
-  const { heroes, roster = [], chapters } = structuredClone(raw) as Book;
+  const { heroes, roster = [] } = structuredClone(raw) as { heroes: Named[]; roster?: Named[] };
   const keys = [...new Set([...roster, ...heroes].map((hero) => hero.key))];
   for (const hero of [...heroes, ...roster])
     hero.name = NAMES[keys.indexOf(hero.key) % NAMES.length] ?? hero.name;
-  const scene = chapters[0]?.pages[0];
-  const step = scene?.steps.find((x) => x.kind === 'roll');
-  if (!scene || !step) throw new Error('the book has no check in its first scene');
-  step.text = 'Сила (Атлетика) Сл 10; Сл 15, если опоздали.';
-  const check = { kind: 'skill', skill: 'athletics' };
-  const options = [10, 15].map((dc) => ({ check, dc }));
-  scene.check = { line: step.text, roll: 'asked', options };
-  return { heroes, roster, chapters };
+  const options = [way('athletics', 10), way('athletics', 15)];
+  const check = { line: HARD, roll: 'asked', options };
+  const scene = { title: 'Мокрый канат', steps: [roll(HARD)], check, failForward: '' };
+  return { heroes, roster, ...withScenes(raw, [scene]) };
 }
 
 for (const size of [5, 6])
