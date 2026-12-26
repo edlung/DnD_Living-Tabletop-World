@@ -92,7 +92,7 @@
 
 Переписано 16 ноября 2026 (Claude Opus 5.5, high, в сессии) по карте различий
 `campaigns/distinctness/` (задание `salt-meridian-brief.md`, скелет
-`salt-meridian-skeleton.md`). Растровых иллюстраций пока нет: арт будет позже, отдельно.
+`salt-meridian-skeleton.md`). Рисунки сделаны позже, отдельно.
 Живая игра с людьми не проводилась.
 
 [Карточки и оформление стола для мастера](../../interface/salt-meridian.html).
