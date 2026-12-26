@@ -106,7 +106,8 @@ presses named in `tests/table/the-book.ts`.
   lays a sheet of `../dm/master-sheet.ts` over the right page, on a phone over the whole one. What is under it stays laid out
   (`visibility`, never `display`) and keeps its line, tool and step, so putting the sheet away needs no way back. A press beside it
   that asks for something it covers puts it away first; the fight on the left page, a throw and a search go on beside it (`BESIDE`):
-  a new press belongs to one or the other. It holds the book's secrets: nothing of it goes into a `TvView` or to a phone.
+  a new press belongs to one or the other. It holds the book's secrets: nothing of it goes into a `TvView` or to a phone. On a narrow page
+  a table is a list, and a cell with only a dash (`.nothing`) is left out of it.
 - **Where a book cannot know, the master writes** (step 6): `own-words.ts` holds an evening's outcome in
   the master's words and the lighthouse's three postcards. `screens.ts` is every way the table is seen: a second window, a TV of its own, this
   very screen (`here.ts`).
@@ -114,6 +115,9 @@ presses named in `tests/table/the-book.ts`.
   room they have, so page 3 holds other words after a turn, larger letters or a late font. `layAnew` shows the page with the open step's
   sentence and leaves that step open, one the book opened by itself too: a check may be half written on it. Whatever lays pages out anew
   goes through it, never `measure` and `ui.sub` alone. `tests/table/turned-device.spec.ts`.
+- **A picture goes to the card decoded, not merely loaded** (`world/textures.ts` `decoded`, 2026-12-26). While Safari's engine decodes a
+  picture for the page it refuses it to WebGL and draws nothing of it on a canvas: the altarpiece over the small table stayed black.
+  Await `image.decode()` before every upload or `drawImage`, for a picture used before too. `world/textures.test.ts`.
 - **The ribbon is where the table is; an open page is what the master reads.** `beginAt` (`gather.ts`), the contents and
   the head of a page go by the ribbon: something shown, played or thrown, or «Дальше», moves it, leafing does not.
 - **A part of the phone's sheet is brought into view with `bring`** (`../player/card-steady.ts`): `player/phone.ts` opens the
