@@ -1,13 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { keptTable, leafTo, toPage } from './evening-steps.ts';
+import { leafTo, toPage } from './evening-steps.ts';
 import { calm } from './fight-hand.ts';
-import { openBook, press, seen, tab } from './the-book.ts';
+import { openBook, press, seen } from './the-book.ts';
 
 /**
  * The master turns the device in the middle of a scene. The pages are laid out anew for the other shape,
  * and the book stays at the words it lay open at: with the step that was open, the check that is being
- * written or waits for a throw, and a foot where the heroes leave the small table to be read and pressed.
+ * written or waits for a throw. What stands at the foot of the page is `words-in-view.spec.ts`.
  */
 test.use(calm);
 
@@ -107,74 +107,4 @@ test('a page nobody pressed a step on stays at the words it lay open at', async 
     expect(await text()).toBe(words);
     await press(page, '.leaf.l .turn.next');
   }
-});
-
-const own = (n: number) => ({
-  key: `own-${String(n)}`,
-  name: `Гость ${String(n)}`,
-  build: 'bard-minstrel',
-  face: { book: 'lighthouse', hero: 'tess' },
-});
-
-test('five to eight heroes leave the small table to be read and pressed', async ({ page }) => {
-  await keptTable(page, {
-    'ownheroes:lighthouse': { next: 5, list: [1, 2, 3, 4].map(own) },
-    'who:lighthouse': ['finn', 'tess', 'asya', 'mika', 'own-1', 'own-2', 'own-3', 'own-4'],
-    'party:lighthouse': 8,
-  });
-  await openBook(page);
-  await toPage(page, 1, 2);
-  for (const count of [8, 7, 6, 5]) {
-    if (count < 8) {
-      await tab(page, 'gather');
-      await page.locator('.seat-count .word', { hasText: String(count) }).click();
-      await tab(page, 'story');
-    }
-    for (const [width, height] of [
-      [701, 1024],
-      [768, 1024],
-      [844, 390],
-      [900, 1200],
-      [1024, 768],
-      [1440, 900],
-      [390, 844],
-    ] as const) {
-      await turnTo(page, { width, height });
-      const foot = await page.evaluate(() => {
-        const all = (css: string) => [
-          ...document.querySelectorAll<HTMLElement>(`.leaf.l .lfoot ${css}`),
-        ];
-        const faces = all('.party button').map((x) => x.getBoundingClientRect());
-        const leaf = document.querySelector('.leaf.l')?.getBoundingClientRect() ?? new DOMRect();
-        // What a finger meets in the middle of the picture and at both ends of each line under it.
-        const covered = all('.glance-glass, .glance small, .glance b').flatMap((part) => {
-          const range = document.createRange();
-          range.selectNodeContents(part);
-          const [box, words] = [part.getBoundingClientRect(), range.getBoundingClientRect()];
-          const right = Math.min(
-            box.right,
-            part.matches('.glance-glass') ? box.right : words.right,
-          );
-          return [box.left + 3, (box.left + right) / 2, right - 3].filter(
-            (x) =>
-              box.width &&
-              !document.elementFromPoint(x, box.top + box.height / 2)?.closest('.glance'),
-          );
-        });
-        return {
-          faces: faces.length,
-          smallest: Math.min(...faces.map((x) => x.width)),
-          out: faces.filter((x) => x.left < leaf.left || x.right > leaf.right).length,
-          covered: covered.length,
-        };
-      });
-      const at = `${String(count)} heroes at ${String(width)} × ${String(height)}`;
-      expect(foot, at).toMatchObject({ faces: count, out: 0, covered: 0 });
-      // A finger's least measure (WCAG 2.2, 2.5.8).
-      expect(foot.smallest, at).toBeGreaterThanOrEqual(24);
-    }
-  }
-  await turnTo(page, UPRIGHT);
-  await press(page, '.lfoot .glance');
-  await expect(page.locator('.bk')).not.toHaveClass(/at-story/);
 });

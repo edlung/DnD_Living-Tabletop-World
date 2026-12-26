@@ -166,7 +166,7 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
             ? h`<div class="story" data-k="lb-${ui.index}-${ui.sub}">${sceneHead(desk)}${spread.left}</div>`
             : h`<div class="body scroll" data-k="lb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}` : '')}" tabindex="0" role="region" aria-label="Левая страница">${fight ? hintLine(desk) : ''}${spread.left}</div>`
         }
-        <footer class="${cx('lfoot', campaign.heroes.length > 4 && 'is-many')}" style="--n:${campaign.heroes.length}">${pen ? h`${hand(-1, isFirst)}${ornament('tail', 'foot1')}${next}` : story ? h`${hand(-1, isFirst)}${small}${party(desk)}${next}` : figure.text ? figure : h`${small}${ornament('tail', 'foot1')}`}${fight ? fightSeals(desk, fight, 'only1') : ui.tab === 'gather' ? h`<div class="only1 begin">${beginSeal(desk)}</div>` : own ? penSeals(desk, own, 'only1') : sealsRow(desk, 'only1')}</footer>
+        <footer class="lfoot">${pen ? h`${hand(-1, isFirst)}${ornament('tail', 'foot1')}${next}` : story ? h`${hand(-1, isFirst)}${small}${party(desk)}${next}` : figure.text ? figure : h`${small}${ornament('tail', 'foot1')}`}${fight ? fightSeals(desk, fight, 'only1') : ui.tab === 'gather' ? h`<div class="only1 begin">${beginSeal(desk)}</div>` : own ? penSeals(desk, own, 'only1') : sealsRow(desk, 'only1')}</footer>
         ${story && here ? h`<img decoding="sync" class="ribbon" src="${desk.look.ribbon()}" style="--band:${desk.look.ribbonWidth()}px" alt="" title="Лента: стол сейчас здесь" />` : ''}
       </section>
       <section class="leaf r" data-k="r" aria-label="Правая страница">
