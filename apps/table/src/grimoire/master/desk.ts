@@ -72,6 +72,8 @@ export interface Ui {
   tool: Tool | null;
   /** Which page a phone shows. */
   side: 'l' | 'r';
+  /** The book's sheet that lies over the page: its number (`dm/master-sheet.ts`). */
+  sheet: number | null;
   draft: CheckDraft | null;
   asked: Asked | null;
   person: string | null;
@@ -266,6 +268,7 @@ export function deskOf(campaign: Campaign): Desk {
       item: null,
       tool: null,
       side: 'l',
+      sheet: null,
       draft: null,
       asked: null,
       person: null,

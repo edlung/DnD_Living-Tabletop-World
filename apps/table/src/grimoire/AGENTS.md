@@ -97,6 +97,11 @@ presses named in `tests/table/the-book.ts`.
   at has its number ringed. Do not mark anything else with a frame.
 - **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
   eleven such things in all 55 books by comparing the presses of the two clients and the keys of a pack.
+- **The book's sheets lie over a page, they are no page** (2026-12-26). The paper strip among the bookmarks (`master/sheets.ts`, `ui.sheet`)
+  lays a sheet of `../dm/master-sheet.ts` over the right page, on a phone over the whole one. What is under it stays laid out
+  (`visibility`, never `display`) and keeps its line, tool and step, so putting the sheet away needs no way back. A press beside it
+  that asks for something it covers puts it away first; the fight on the left page, a throw and a search go on beside it (`BESIDE`):
+  a new press belongs to one or the other. It holds the book's secrets: nothing of it goes into a `TvView` or to a phone.
 - **Where a book cannot know, the master writes** (step 6): `own-words.ts` holds an evening's outcome in
   the master's words and the lighthouse's three postcards. `screens.ts` is every way the table is seen: a second window, a TV of its own, this
   very screen (`here.ts`).
