@@ -73,7 +73,7 @@ test('a fight over both pages and on the TV: blows against armour class, a condi
   await slip(page).locator('[data-rounds="2"]').click();
   await slip(page).locator('[data-condition="prone"]').click();
   await expect(slip(page).locator('.cond-chip')).toContainText('Сбит с ног');
-  await expect(page.locator('.board .token.is-marked em')).toHaveText('Сбит с ног');
+  await expect(page.locator('.board .ails')).toContainText('Сбит с ног');
   await expect(words.locator('.slip')).toContainText('сбит с ног (2 р.)');
   expect(errors).toEqual([]);
 });

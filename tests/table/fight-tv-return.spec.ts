@@ -58,7 +58,7 @@ test('the master shows the world map, plays on, reloads and returns the same fig
   await slip(book).locator('[data-act="fight-conditions"]').click();
   await slip(book).locator('[data-rounds="none"]').click();
   await slip(book).locator('[data-condition="prone"]').click();
-  await expect(book.locator('.board .token.is-marked em')).toHaveText('Сбит с ног');
+  await expect(book.locator('.board .ails')).toContainText('Сбит с ног');
 
   await showMap(book);
   await expect(screen).toHaveAttribute('data-view', 'map');

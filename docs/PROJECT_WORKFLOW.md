@@ -159,6 +159,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   295, main 26d5fa9fa) and **deployed** as static release `26d5fa9faed7`: `b3fdf08e9391` with six files replaced (three
   books, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,970 files by SHA-256, the hosted Lighthouse's
   616 as before, every step of the three books opened on the site on three sizes. Client, relay and studio untouched.
+- The fight's pages and the master's sheets — pull requests 292 (the words round the board of a fight are never cut), 293
+  (figures side by side share one slip that says whose conditions they are) and 296 (the book's sheets open over any page
+  of an evening): **merged 2026-12-26** on the owner's «Слить и выложить» (main 8df2cbe94) and **deployed** together as
+  static release `8df2cbe94d50`: `26d5fa9faed7` with five files of the client changed. Checked before the merge on one
+  tree with all three: 1129 unit tests, types, lint, format, 40 journeys of the fight and the sheets in both engines;
+  after it all 18,973 files by SHA-256. Books, relay, studio and the hosted Lighthouse untouched.
 - Series 14 — «Почта Красной Дюны», «Вдовы соляного моря», «Сломанное колесо»: being designed.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
