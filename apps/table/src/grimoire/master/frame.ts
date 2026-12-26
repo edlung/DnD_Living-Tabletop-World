@@ -151,7 +151,7 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
     ${['tl', 'tr', 'bl', 'br'].map((c) => h`<img decoding="sync" class="corner ${c}" data-k="${c}" src="${desk.look.piece('corner')}" alt="" />`)}
     <nav class="tabs" data-k="tabs" aria-label="Закладки">${TABS.map(([tab, name]) => h`<button type="button" data-k="${tab}" class="${behind === tab ? 'on' : ''}" data-act="g-tab" data-tab="${tab}" ${behind === tab ? raw('aria-current="page"') : ''}><span>${tab === 'story' && ui.fight ? 'Бой' : name}</span></button>`)}</nav>
     <div class="${cx('spread', fight && 'fsheet')}" data-k="spread" ${fight ? h`data-encounter="${fight}"` : ''}>
-      <section class="leaf l" data-k="l" aria-label="Левая страница">
+      <section class="${cx('leaf l', figure.text && 'figured')}" data-k="l" aria-label="Левая страница">
         <p class="run"><a href="#start">Закрыть книгу</a><span>${
           ui.tab === 'story'
             ? [evening(chapterAt(desk)), place ? campaign.places[place]?.name : '']
