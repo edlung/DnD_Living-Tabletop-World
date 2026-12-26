@@ -195,6 +195,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   of its steps.
 - With it every book of the library is reworked but two, which the owner left out: «Маяк» (6/5/8/8/5/6 in the review) and
   Hollowmere.
+- «Маяк Между Ветрами» was reworked after the series in its own session, 2026-12-26 (`reports/LIBRARY_ROLLOUT.md`, «Маяк Между
+  Ветрами»: 6/5/8/8/5/6 → 8/9/8/9/7/8 at the last reading). An open pull request: its merge and deployment wait for the owner's
+  word, and so does the question whether the portable edition takes the new text. `editions/lighthouse` and the hosted
+  `/lighthouse/` pages are unchanged.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 

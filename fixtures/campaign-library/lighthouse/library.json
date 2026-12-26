@@ -3,7 +3,7 @@
  "title": "Маяк Между Ветрами",
  "genre": "Семейное путешествие между островами",
  "audience": "8+",
- "pitch": "В Фонарной Гавани перестаёт гаснуть вечерняя звезда. Затем замолкают колокола, яблоки перестают созревать, а знакомые дороги ведут на вчерашние острова. Трое друзей получают дом-корабль «Чайник» и берутся вернуть миру завтрашний день.",
+ "pitch": "В Фонарной Гавани застрял праздничный вечер: последний пирог выносят снова и снова, бумажный фонарик кружит у одной трубы. Трое друзей получают дом-корабль «Чайник» и облетают шесть островов, чтобы те снова зажгли лампы для старого Маяка.",
  "tone": "Чудеса, любопытство, тёплый юмор, честные трудные решения. Опасность приключенческая; никаких жестоких подробностей, пыток, гибели детей или неизбежной жертвы спутника.",
  "duration": "12 вечеров по 2,5–3,5 часа с паузой каждые 40–50 минут. Каждый вечер делится на три законченных отрезка; можно сыграть за 24 короткие встречи.",
  "cover": "campaigns/lighthouse/assets/runtime/cover.webp",
@@ -14,40 +14,40 @@
    "players": 4,
    "label": "4 игрока",
    "file": "packages/four-players.json",
-   "digest": "e3c388cc6ed1bf01d9bbbb7f6e0ddd0fa019c09c8b9b6922a2dd11e0fad1b236"
+   "digest": "51640690fce43b4cdc36bd72afb09c3e35a947a6ad917bc460c653a8200b3d5c"
   },
   {
    "id": "original-party",
    "players": 3,
    "label": "3 игрока · основной состав",
    "file": "packages/original-party.json",
-   "digest": "20f1aa9e79b3b548d4460ccdd445693d72ad7a10acf9b350ee2cf55a56258137"
+   "digest": "20457c7324a368186621bcabce1f9da83490a557779b0dd956ecd62d85a9fe9e"
   },
   {
    "id": "without-finn",
    "players": 3,
    "label": "3 игрока, без героя «Финн Меднолист»",
    "file": "packages/without-finn.json",
-   "digest": "bc1886a982cdd3e9cfdea6452927e43c7e3cb34fa90e0e32329b3ec62971653a"
+   "digest": "9dfb6c2dd6ea6854e458ab54dfdadf1edb7c18c3937153463f9ce5e86d5cf573"
   },
   {
    "id": "without-tess",
    "players": 3,
    "label": "3 игрока, без героя «Тэс Быстрый Стежок»",
    "file": "packages/without-tess.json",
-   "digest": "e678eb71bf871a230027f373c96d68343cab1271ca70a22aec8139adc058ad0b"
+   "digest": "27294cd1a7620e9f5e35e5bc884156dbc99d4adff5c4031334c41fd56c1a492e"
   },
   {
    "id": "without-asya",
    "players": 3,
    "label": "3 игрока, без героя «Ася Вереск»",
    "file": "packages/without-asya.json",
-   "digest": "ea932342c37218a3430cc42e82b6fd6b548d9aaa7d863123dd1258f05b33ed6b"
+   "digest": "0dd69d1bb0942cc83ede146d8af10cc79025c71bc6e0e7ae5b9cd27b6be2ff97"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "0540aa3c5ff29e7aa4238d7c6ad278c086972315f59b8ba3c0f58429bf8b538f"
+  "sha256": "e066a77e7ee6a02505e8e21330791290711265077a415ae66bd64008f76b130c"
  },
  "generator": "codex-cli imagegen",
  "pictures": [

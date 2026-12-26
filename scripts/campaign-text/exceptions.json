@@ -66,5 +66,9 @@
   },
   "noir-2026/absent-voters": {
     "sheet-table:table-guide.json[0].text": "the bar parts two answers inside a line, as the sheet's own first line says; it is no table"
+  },
+  "lighthouse": {
+    "handouts.json[12].text": "a page of the pier's log: nine ships and their ticks are the find itself",
+    "handouts.json[15].text": "a form, chart, tag or picture-card caption whose layout is the content"
   }
 }
