@@ -565,7 +565,7 @@ Debts that the roll-out leaves:
 
 The last book of the shelf, reworked in its own session (branch `claude/practical-dewdney-3fb9c3`). It had been left out of the series because the owner had asked
 not to touch it while another session worked on its portable edition; the start of this session was his yes to the book's text only. Merged and deployed on 2026-12-26 on his «Да, сливай» (pull request 307, release `ffed6de697b0`).
-`editions/lighthouse` and the hosted `/lighthouse/` pages are unchanged.
+`editions/lighthouse` and the hosted `/lighthouse/` pages were unchanged by it; they took the new text the same evening (pull request 309, see the end of this section).
 
 | Reading                                    | Plot | Twists | Descriptions | Dialogue | Branches | Play |
 | ------------------------------------------ | ---- | ------ | ------------ | -------- | -------- | ---- |
