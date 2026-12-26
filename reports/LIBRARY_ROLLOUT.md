@@ -50,9 +50,9 @@ a point; nobody has played these books at a table.
 | 39  | lighthouse                          | 6/5/8/8/5/6 |              |        |
 | 40  | fantasy-2026/storm-kitchen          | 6/5/8/7/7/5 | 9/9/8/9/8/7  | 13     |
 | 41  | dark-fantasy-2026/last-ferryman     | 7/6/8/8/5/5 | 9/9/8/9/7/7  | 13     |
-| 42  | mixed-ages-2026/red-dune-post       | 6/6/7/7/6/5 |              |        |
-| 43  | shelf/broken-wheel                  | 6/5/8/8/5/7 |              |        |
-| 44  | dark-fantasy-2026/salt-widows       | 7/6/8/7/5/6 |              |        |
+| 42  | mixed-ages-2026/red-dune-post       | 6/6/7/7/6/5 | 9/9/9/9/7/7  | 14     |
+| 43  | shelf/broken-wheel                  | 6/5/8/8/5/7 | 8/9/8/9/7/7  | 14     |
+| 44  | dark-fantasy-2026/salt-widows       | 7/6/8/7/5/6 | 8/7/9/9/7/6  | 14     |
 | 45  | collection-2026/last-orbit          | 7/7/8/8/6/5 |              |        |
 | 46  | collection-2026/winter-caravan      | 7/7/7/6/5/6 |              |        |
 | 47  | collection-2026/sky-archipelago     | 7/5/8/8/7/6 |              |        |
@@ -400,6 +400,42 @@ Checked as before; every step opened in the client on a laptop, a tablet and a p
 changed, because it is the client's: portraits on the right page lose their foreheads («object-position» of `.plate.of-person`), proposed to
 the owner as a task of its own.
 
+## Series 14 (2026-12-26)
+
+| Book                  | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| --------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
+| «Почта Красной Дюны»  | 6/6/7/7/6/5 | 7/6/9/8/5/6  | 8/8/8/9/6/6   | 9/9/9/9/7/7  | 86: 85 closed, 1 partly; the proof 44        | 24 → 0                                   |
+| «Вдовы соляного моря» | 7/6/8/7/5/6 | 7/7/8/8/6/6  | 7/6/7/8/5/6   | 8/7/9/9/7/6  | 96 closed; the proof 38                      | 12 → 0                                   |
+| «Сломанное колесо»    | 6/5/8/8/5/7 | 8/7/8/9/7/6  | 8/8/8/9/7/6   | 8/9/8/9/7/7  | 84 closed; the proof 38                      | 7 → 0                                    |
+
+The scores of the third critic are from before the last round of repairs and the proof; nobody has scored the books after them.
+
+- **«Почта Красной Дюны»** — a parcel went nineteen years because its sender did not want it to arrive. She had told the post «никто» of thirty-six
+  neighbours who carried water to her greenhouse, so that it would be closed and she could go home. Nobody is a villain. The empty table did not
+  empty: it moved to their stair. In the last night the team takes the red ribbon or rides back and gathers signatures at the doors.
+- **«Вдовы соляного моря»** — the beast is not cruel, he is thirsty, and the table finds his law on evening 3. The village gives the seventh share to
+  strangers and pours them an eighth barrel, which is a bait. The last day has four roads (kill him while he drinks, blood, water, dry) and
+  the endings say who eats next winter.
+- **«Сломанное колесо»** — one evening for people who have never played: a night in an inn where somebody has unbolted the cellar. It was the
+  host, who pays the robbers. The letter that must reach the captain by dawn costs him the inn, unless somebody speaks for him first.
+
+Care for the people at the table. In «Почта Красной Дюны» a home that is «not on the list» may be somebody's life, so the DM meets the soft
+variant on the first evening and not on the sixth; nobody has to write anything private on a postcard. «Вдовы соляного моря» is for adults
+and was read as somebody who has buried a husband or a wife: widows are people with names, a loss can be exchanged before the game, and neither killing nor
+sparing the beast is called right. «Сломанное колесо» was read as a child of ten: in every scene the youngest has something to do.
+
+**What the last critics found again and again** was a sheet that promised to be the only rule and was not, and a clever offer without an answer
+(«почему не закрыть бочки и не унести их?»). Each last evening has one page of rules now, and the DM a list of such offers with one line each.
+
+**Taken away rather than explained:** the cut letter with its three mornings and the robbers' third offer («Сломанное колесо»), a fifth road and a
+door closed by a throw («Вдовы соляного моря»), draughts for a signature, one hero alone over the line and the strict count of letters
+(«Почта Красной Дюны»).
+
+The odds are models tuned by the same writers who wrote the rules: no table has played the books. In the last night of «Почта Красной Дюны» a
+team that counts before each hour what is still short nearly always gets both the yard and the cup. It was left so: the price is the ribbon given up at the line.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (301, 353 and 112) without an error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -505,3 +541,27 @@ variant is taken without a card and written here with the one not taken.
 | last-ferryman        | What are the four endings about?                                        | Whether Ксана is home and whether the road stands                                                                                  | Who went and who stayed, as before                                              |
 | last-ferryman        | What does a nail by her hand cost?                                      | Two slips, three for the first without the hammer                                                                                  | One; a poor week then pays the whole road in 75 nights of 100                   |
 | last-ferryman        | Does leaving or staying earn anything?                                  | Nothing; the road is settled before the question                                                                                   | Whoever leaves early heals Ксана, whoever stays holds a step                    |
+| red-dune-post        | Why was the parcel nineteen years on its way?                           | Эльда sent it to an address that does not exist, so that it should not come                                                        | It waited on a shelf for an address, as before                                  |
+| red-dune-post        | What did Эльда do to the northern stair?                                | She said «Никто. Проезд» to their faces                                                                                            | She did not notice them, as before                                              |
+| red-dune-post        | Did the Tuesday table empty?                                            | No, it moved to the stair and stands there every Tuesday                                                                           | Yes, as before                                                                  |
+| red-dune-post        | What does Борис want?                                                   | He knew his uncle behind the tape and cannot knock alone                                                                           | He does not know, as before                                                     |
+| red-dune-post        | What are the four endings about?                                        | Whether the stair has an address and where Эльда's cup stands, by the weight of all that was earned                                | Five lines of a sheet, one of them decisive                                     |
+| red-dune-post        | Is Mars dangerous outside?                                              | Yes, three breaths; nobody dies                                                                                                    | No, as before                                                                   |
+| red-dune-post        | How many signatures does the yard need?                                 | Each is the address of one door; the number is said aloud, a name is written only by consent                                       | A hidden threshold                                                              |
+| red-dune-post        | Who may cross the line, and may one come back?                          | The team together, once                                                                                                            | One hero alone; think better of it for a finger                                 |
+| red-dune-post        | What does «я с вами дойду» buy?                                         | Three off the difficulty, and Борис waits                                                                                          | His «yes» without a throw                                                       |
+| red-dune-post        | What do forgotten buckets cost?                                         | One hero's first finger                                                                                                            | A finger of the whole team, which closed the best ending                        |
+| salt-widows          | What does Белорез want?                                                 | To drink                                                                                                                           | He learns and takes revenge, as before                                          |
+| salt-widows          | What is the eighth barrel?                                              | A bait; Оксинья and one old widow know                                                                                             | All forty know; a custom, as before                                             |
+| salt-widows          | Why did Томил die?                                                      | Through the water Радан stole                                                                                                      | A knot on the mast, as before                                                   |
+| salt-widows          | What are the endings about?                                             | Who eats next winter                                                                                                               | How the fight ended, as before                                                  |
+| salt-widows          | Can the last fight be refused?                                          | Yes, dry and thirsty                                                                                                               | No                                                                              |
+| salt-widows          | When does the table learn what the beast wants?                         | On evening 3; the secret of evenings 4–6 is who gives the water and why                                                            | On evening 6                                                                    |
+| salt-widows          | What decides whether a widow closes her door?                           | Words and memory                                                                                                                   | A throw                                                                         |
+| salt-widows          | Why can the water not be carried off on the dry road?                   | The crust, worn thin from below, bears a person and never a runner or a barrel                                                     | He hears water splash in a closed barrel, an exception to his law               |
+| salt-widows          | What does going quietly cost?                                           | A barrel for certain                                                                                                               | More water at the well for the quiet, which levels both ways                    |
+| salt-widows          | Until when can one leave the road of blood?                             | Until the first blow                                                                                                               | At any time; the odds would have to be counted anew                             |
+| broken-wheel         | Who unbolted the cellar?                                                | Гуннар the host, who pays the robbers                                                                                              | Савва, as before                                                                |
+| broken-wheel         | What does it cost to bring the letter whole?                            | The inn, unless somebody speaks first                                                                                              | Nothing, as before                                                              |
+| broken-wheel         | Can Вальд come back?                                                    | Yes, as a witness                                                                                                                  | He runs or is taken, as before                                                  |
+| broken-wheel         | Can the postscript be cut off?                                          | No, the seal goes with it                                                                                                          | A cut letter with three mornings of its own, too much for a first DM            |
