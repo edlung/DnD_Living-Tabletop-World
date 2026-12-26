@@ -4,8 +4,8 @@
  "genre": "Научная фантастика",
  "audience": "16+",
  "pitch": "Экипаж спасательного буксира «Стриж» нарушил приказ и снял тридцать одного человека с закрытого Двадцатого причала. Теперь вы на «Нитке», пересадочной тюрьме над облачной Кордеей: восемь дней до заключительного перевода, после которого экипаж разделят навсегда. Каждый день — три переклички, и на каждой номера на робах читают вслух. На первой в вашем строю оказался лишний человек с номером вашей серии. И никто не может сказать, кто его туда поставил.",
- "tone": "Тюремный побег, который считают по номерам: холод стекла, заклёпки, сетка перекличек на стене и голос, читающий ваши номера вслух трижды в день. Напряжённо и по-взрослому, без жестокости; с заслуженной надеждой.",
- "duration": "8 сессий; Около трёх часов: три сцены по 50 минут и перерыв 15 минут; обсуждение границ перед первым вечером",
+ "tone": "Тюрьма, где всё считают по номерам: холод стекла, заклёпки, сетка перекличек на стене и ровный голос, который читает ваши номера трижды в день. Напряжённо и по-взрослому, без жестокости; с заслуженной надеждой.",
+ "duration": "8 сессий; Около двух с половиной часов и перерыв; до первого вечера — разговор о границах",
  "cover": "campaigns/collection-2026/last-orbit/assets/runtime/cover.webp",
  "defaultVariant": "6-players",
  "variants": [
@@ -14,33 +14,33 @@
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "e46c8c19e543eb78d889679eb3e8fd9fc059525c76c1d1aa429db6bebdd42602"
+   "digest": "ee4d92b0b744ab28f111dcc52292d048bbfd5411ad781a606879c1ff4d1422b1"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "3dc669a10e95d437d148b900d19f151ab4745eb9e4c1a5791a2fb558b5ec2e26"
+   "digest": "107a9300cabbb6f3fd2fb9c1dc647f2b1f3711174857dcd0ce996521b9a15005"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "fd76d2b4e6956ec20441d49783c9179d8869475c42b12c006c01a26a5993b868"
+   "digest": "eba7456995e82b425b7bbfc1c1dbe0b93fee239712fc09aafaa6c9124f359f3a"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "6231fbc3f05fe19a22d9e90d0fa974af580bb73c64a8d230316a0ccdab4deeb1"
+   "digest": "6807e8442490e4ea2debfad377441829b47878bf9128a7c059d603173d30e55b"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "da976a42ddb705c720ee766b24c622fa746b3194be8f100451600865104b737e"
+  "sha256": "8f0a8d22ff19c9ccc2713428808d1382938e72bf00365a926658696e918dca4d"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -2234,7 +2234,7 @@
    "sha256": "e88bda2b7605c3fd43f85f2cf2005a24c9207505a973c0ac5237db0692ab2162",
    "originalSha256": "5ce7f65b2e2e5033a2dd12344175187ff902451613e559638177e44af2401a53",
    "generated": "2026-11-14",
-   "prompt": "Generate one image and save it as last-orbit--outer-hull.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Внешняя обшивка кольца» — Снаружи: ряды заклёпок, страховочные кольца через каждые три шага, рёбра жёсткости, несколько сорванных листов. Сверху — три окна Стеклянного обхода, снизу — край кольца и облака Кордеи. В двенадцати шагах восточнее шлюза 3 стоит мачта шлюпов и грузовой шлюп «Иней». Тишина полная; слышно только своё дыхание в скафандре.\n\nThe first reference image is the exact layout of the playable field: a 12 by 6 square grid drawn in the middle of the canvas. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on. The flat grey area outside the grid is the same place continuing beyond the field: fill it with matching terrain of lesser importance, no key features there.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): ПОЛЕ (столбец/ряд): 12 столбцов с запада на восток, 6 рядов с севера на юг; диагональ стоит 1 клетку. Запад: внешний люк шлюза 3 в западном краю рядов 3–4. Восток: мачта «Инея» — столбцы 11–12, её поручень по всем рядам считается кольцом; люк шлюпа — 12/3 и 12/4; люк шлюза 4 — 12/1. От столбца 1 до клетки люка — 11 клеток, и ещё 1 — на борт. Север, над рядом 1: Окно 1 над столбцами 3–4, Окно 2 над 6–7, Окно 3 над 9–10. Рёбра жёсткости — клетки 3/1, 6/1, 9/1, на них не встать; кто южнее ребра в его столбце, тот в укрытии три четверти (+5 к КБ) от окна над ним. Кольца — в столбцах 1, 4, 7, 10 каждого ряда. Сорванные листы — трудные клетки 5/3, 5/4, 8/3, 8/4: шаг на них стоит 2. Юг, под рядом 6: край кольца и облака Кордеи. КЛЕТКИ: клетка с кольцом и клетка мачты держат двоих (два героя или герой и его спутник), любая другая — одного. Сквозь союзников проходить можно; сквозь конвоира и Каю — нет, и снос перед ними останавливается; оглушённый или упавший до 0 конвоир висит под кольцом и клетку освобождает. Толчок (Атлетика против Атлетики или Акробатики) сдвигает на 1 клетку, не пристёгнутого — ещё и сносит; конвоира или Каю у поручня мачты — на 1 клетку по столбцу 12, без сноса. ТАЩИТ\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "prompt": "Generate one image and save it as last-orbit--outer-hull.png in the current directory.\n\nA tabletop battle map, landscape 3:2, seen straight from above (orthographic top-down), of this place: «Внешняя обшивка кольца» — Снаружи: ряды заклёпок, страховочные кольца через каждые три шага, два ребра жёсткости, несколько сорванных листов. Сверху три окна Стеклянного обхода, снизу край кольца и облака Кордеи. В двенадцати шагах от шлюза 3 стоят мачта и грузовой шлюп. Тишина полная; слышно только своё дыхание в скафандре.\n\nThe first reference image is the exact layout of the playable field: a 12 by 6 square grid drawn in the middle of the canvas. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on. The flat grey area outside the grid is the same place continuing beyond the field: fill it with matching terrain of lesser importance, no key features there.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): ПОЛЕ (столбец/ряд): 12 столбцов с запада на восток, 6 рядов с севера на юг; диагональ стоит 1 клетку. Запад: внешний люк шлюза 3 в западном краю рядов 3–4. Восток: мачта «Инея» — столбцы 11–12, её поручень по всем рядам считается кольцом; люк шлюпа — 12/3 и 12/4; люк шлюза 4 — 12/1. От столбца 1 до клетки люка — 11 клеток, и ещё 1 — на борт. Север, над рядом 1: Окно 1 над столбцами 3–4, Окно 2 над 6–7, Окно 3 над 9–10. Рёбра жёсткости — клетки 3/1, 6/1, 9/1, на них не встать; кто южнее ребра в его столбце, тот в укрытии три четверти (+5 к КБ) от окна над ним. Кольца — в столбцах 1, 4, 7, 10 каждого ряда. Сорванные листы — трудные клетки 5/3, 5/4, 8/3, 8/4: шаг на них стоит 2. Юг, под рядом 6: край кольца и облака Кордеи. КЛЕТКИ: клетка с кольцом и клетка мачты держат двоих (два героя или герой и его спутник), любая другая — одного. Сквозь союзников проходить можно; сквозь конвоира и Каю — нет, и снос перед ними останавливается; оглушённый или упавший до 0 конвоир висит под кольцом и клетку освобождает. Толчок (Атлетика против Атлетики или Акробатики) сдвигает на 1 клетку, не пристёгнутого — ещё и сносит; конвоира или Каю у поручня мачты — на 1 клетку по столбцу 12, без сноса. ТАЩИТ\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated science fiction for older teens and adults, painterly gouache and oil with clean confident ink lines, crisp readable silhouettes, cold glass and brushed steel lit by the reflected glow of a huge cloud-banded planet; palette of deep space navy and graphite, frosted glass cyan, warm prison-robe orange, pale planet-light gold and a single signal red; rows of rivets, frost on viewports, quiet weightless tension and hope. Prison robes carry blank stencilled number patches with no legible digits. No gore, no wounds, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
    "references": [
     "ref/last-orbit--outer-hull.layout.png",
     "outer-hull.png"
