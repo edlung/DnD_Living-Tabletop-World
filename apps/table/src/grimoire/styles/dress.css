@@ -54,10 +54,16 @@
   --ink: #e4d3ae;
   --ink-2: #bba985;
   --red: var(--flame);
+  --red-2: var(--flame);
   --red-rgb: 240, 178, 126;
   background:
     linear-gradient(#120c09e0, #120c09e0),
     var(--a-page) center / 100% 100% #1a120d;
+}
+/* A candle lights the page, not the lamp: by the lamp's light the pale words at its head and by the fold drown. */
+.dm[data-night='on'] .leaf::before {
+  --glow: rgba(var(--lamp-rgb), 0.1), rgba(var(--lamp-rgb), 0) 74%;
+  --rise: #fffaea08;
 }
 .dm[data-night='on'] .tabs .on {
   color: var(--flame);

@@ -18,6 +18,8 @@
  */
 .leaf::before {
   --glow: rgba(var(--lamp-rgb), 0.34), rgba(var(--lamp-rgb), 0) 74%;
+  /* Where the paper rises to the light before the fold. */
+  --rise: #fffaea59;
   --dusk: #1c0d0500 54%, #1c0d0524 100%;
   /* The fold keeps to the margin: no word stands in it, however narrow the page. */
   --fold: clamp(18px, 2.6vw, 56px);
@@ -28,14 +30,15 @@
 .leaf.l::before {
   background:
     linear-gradient(90deg, #2a180a33, #0000 2.4%, var(--into)),
-    linear-gradient(90deg, #0000 60%, #fffaea59 86%, #0000 97%),
+    linear-gradient(90deg, #0000 60%, var(--rise) 86%, #0000 97%),
     radial-gradient(110% 74% at 34% 2%, var(--glow)),
     radial-gradient(150% 130% at 46% 14%, var(--dusk));
 }
 .leaf.r::before {
+  --rise: #fffaea3d;
   background:
     linear-gradient(270deg, #2a180a33, #0000 2.4%, var(--into)),
-    linear-gradient(270deg, #0000 62%, #fffaea3d 88%, #0000 97%),
+    linear-gradient(270deg, #0000 62%, var(--rise) 88%, #0000 97%),
     radial-gradient(90% 60% at 0% 0%, var(--glow)), radial-gradient(140% 130% at 8% 8%, var(--dusk));
 }
 .player {
