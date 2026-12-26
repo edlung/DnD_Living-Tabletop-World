@@ -3,9 +3,9 @@
  "title": "Город на спине Сада",
  "genre": "Соларпанк и первый контакт",
  "audience": "12+",
- "pitch": "К солнечным террасам города Листовой Мост подходит самостоятельный движущийся Сад. Его ветви отвечают на тени, но одинаковый изгиб бывает вопросом, приглашением или ещё не оконченным словом. До праздника летнего света, после которого Сад уйдёт дальше по долине, меньше недели, а горожанам не терпится ответить ему всем Мостом разом. Вам предстоит выработать первый проверенный разговор и решить, хотите ли вы стать гостями на чьей-то живой спине.",
- "tone": "Удивление, осторожный юмор, исследовательская смелость и уважение к собеседнику, который вправе остаться непонятным.",
- "duration": "8 сессий; 180 минут: 15 минут начала и воспоминаний, три сцены по 45 минут, перерыв 15 минут после второй сцены, 15 минут завершения.",
+ "pitch": "К городу Листовой Мост, у которого почему-то всего один берег, подошёл лес. Он ходит. Он отвечает. Слов он не слышит. До пятидесятого праздника летнего света осталось шесть дней, а назавтра после праздника лес уйдёт. Вам предстоит разговаривать с ним руками, вещами на столе или карандашом, ошибаться смешно и всерьёз, кататься на чужой спине и выяснить, что он всё это время говорит.",
+ "tone": "Удивление, смех над собственными руками и настоящий риск; тепло без сиропа; уважение к собеседнику, который вправе ответить «нет».",
+ "duration": "8 сессий; Около трёх часов: четверть часа на начало, три сцены, перерыв после второй, четверть часа на конец вечера. В последнем вечере сцены короче, зато после них долго разговаривают.",
  "cover": "campaigns/mixed-ages-2026/root-city/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "4e8e014f56c67be6aae589e2f43b0416f30c5a39371d802a64ace5387e4099a6"
+   "digest": "ed915ad9d7506683a21455a60423e7108a4c826df4e335654c7ba5c651d3df4f"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "219979710ea3bc5c75353e9f7c93b99cde45b553c7d6972bc4bfd4130d650f82"
+   "digest": "19f1a1345b3b6d2dbdf09334d13036fb702f1a4533c5c5ccd74dc3a52c6a63ef"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "a8fcb88db4af70cbc382b2ce72996a8e4ff512e77613e3f0c22134bf5b902352"
+   "digest": "3efc9581df9334d149291e41c4d6ea5e44868ae233c33926639e69ee7765020b"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "57c335dffd4aef00e8da12b356563a59214039a8730cb1977ed7b656c97bf7c5"
+   "digest": "ac00b39453a07381d5449c94a6d0792f1d97fac96d271239e201fd5bd6a59c79"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "bfe1182a40d831f890d7573c4cc05045a00485ce87005e1577e3d42f95e193f3"
+   "digest": "461eab02ce87b1125632894971815d7cc707bba7b37760676097bf2021aad273"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "5c431d6c38df457af2235f1e4466c67584ac86dd9e6b8b2bb865bd4fc5eb178b"
+  "sha256": "0351c3f42d8a2229a5d33db009eb6bc250ed3c3ed3258c58c1cb0c3ebf4a05bc"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1056,7 +1056,7 @@
    "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "prompt": "Campaign illustration: Шагающая ширма",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1098,7 +1098,7 @@
    "sha256": "513aa23bdf2c771a5949f4f87053f1daa5facde02688bcacfd7bbcb40190af87",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Шагающая учебная ширма",
+   "prompt": "Campaign illustration: Шагающая ширма",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1140,7 +1140,7 @@
    "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "prompt": "Campaign illustration: Цепкая петля",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1182,7 +1182,7 @@
    "sha256": "fadb17298b557fde61f43a11a10c42cb9d17c46ab9cb65481164922b3879f272",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Учебная гибкая опора",
+   "prompt": "Campaign illustration: Цепкая петля",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1224,7 +1224,7 @@
    "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
+   "prompt": "Campaign illustration: Заводная кукла",
    "references": [],
    "subjects": {
     "3-players": [
@@ -1266,7 +1266,7 @@
    "sha256": "be939338b3d2dfb29e35ae02822b664173fc5443a987e056c4c1e66c8f9efd3f",
    "originalSha256": "38a91390b7f2964442eec78d075450042546693bbfe1b69fa6324b489c809f92",
    "generated": "2026-11-22",
-   "prompt": "Campaign illustration: Пружинный испытатель",
+   "prompt": "Campaign illustration: Заводная кукла",
    "references": [],
    "subjects": {
     "3-players": [

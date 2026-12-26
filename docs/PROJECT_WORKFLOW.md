@@ -133,12 +133,27 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   files replaced or added; it is the whole of that main's site, the line of pull request 286 included. Checked: all
   18,967 files by SHA-256, the hosted Lighthouse's 616 as before, the eleven fights laid out on the site for every
   party size that changed. Relay and studio untouched.
-- **What a master reads on a fight's card**, pull request of `claude/fight-card`: «Поле» and «Сколько вас» of 166 fights,
-  which stood only in the books' sources, are on the card now, cleaned of hit points that were not the app's; four
-  fights start where their words say.
-- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: finished, pull request of
-  `claude/library-rollout-11`. With it the last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля»
-  holds only what is read aloud.
+- Series 11 — «Пансион Медного Каньона», «Сад украденной зимы», «Хор Пустых Комнат»: **merged 2026-12-25** (pull request
+  289, main 54136a120, CI green on the request) and **deployed** the same day as static release `54136a120dca`:
+  `84d2f50bb3d6` with eight files replaced (five books, `packs/index.json`, `packs/pickings.json`, `sw.js`); with it the
+  last frame of an evening in «Бархатный Реестр» and «Корона Последнего Угля» holds only what is read aloud. Checked:
+  all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened on the site
+  on a laptop (407, 379 and 472) without an error. Relay and studio untouched.
+- **What a master reads on a fight's card**: «Поле» and «Сколько вас» of 166 fights, which stood only in the books'
+  sources, are on the card now, cleaned of hit points that were not the app's; four fights start where their words say.
+  **Merged 2026-12-26** on the owner's word «Слить и выложить» (pull request 290, main 5f32ea3ca) and **deployed** the
+  same night as static release `5f32ea3cad0d`: `54136a120dca` with 55 files replaced (53 books, `packs/index.json`,
+  `packs/pickings.json`). Checked: all 18,967 files by SHA-256, the hosted Lighthouse's 616 as before, thirteen cards
+  opened on the site. Client, relay and studio untouched.
+- **The figure on a fight's left page** takes only the room its words leave and covers neither a word nor a press.
+  **Merged 2026-12-26** on the owner's word «Слить и выложить» (pull request 291, main 3631acf87) and **deployed** as
+  static release `3631acf87e70`: `5f32ea3cad0d` with five files of the client changed. Checked: all 18,970 files by
+  SHA-256; on the site every turn of two fights at 1440, 1024 and 390 px, and `tests/table/fight-figure.spec.ts` in
+  both engines. Books, relay, studio and the hosted Lighthouse untouched.
+- Series 12 — «Город на спине Сада», «Выходные у заклинаний», «Голоса отсутствующих»: written, read by three critics each
+  and by a proof-reader; every step opened on three sizes. With it sixteen steps of nine books name what changes a throw.
+  To be merged and deployed on the owner's standing word (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`).
+- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: next in the queue.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
