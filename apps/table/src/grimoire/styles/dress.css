@@ -77,10 +77,17 @@
 .dm[data-night='on'] .drop {
   opacity: 0.82;
 }
+/* A letter and the cards of the turns stay pale paper: on them lie the inks of the day, the red of its darker places. */
+:root {
+  --day-red: var(--red-2);
+}
 .dm[data-night='on'] .note,
-.dm[data-night='on'] .tents li {
-  color: #1b110d;
+.dm[data-night='on'] .tents button {
+  --ink: #1b110d;
+  --ink-2: #4c3626;
+  --red: var(--day-red);
+  color: var(--ink);
 }
 .dm[data-night='on'] .note {
-  --ink: #1b110d;
+  background: #fbf0d3bf;
 }

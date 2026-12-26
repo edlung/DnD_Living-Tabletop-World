@@ -150,29 +150,48 @@
   }
 }
 /*
- * An open book on a tablet: the small table keeps its words whole. Heroes who do not fit beside it stand
- * under it, smaller only when the row is full; the hand stays at the height of the one across.
+ * An open book: the small table keeps its words whole. Heroes who do not fit beside it stand under it;
+ * the hand stays at the height of the one across, as if they all stood in one row.
  */
-@media (min-width: 701px) and (max-width: 1100px) {
+@media (min-width: 701px) {
   .at-story:not(.at-war) .lfoot {
+    --least: 84px;
     flex-wrap: wrap;
     align-content: center;
     gap: 8px;
     padding-left: 74px;
   }
   .at-story:not(.at-war) .lfoot .turn.back {
+    --row: calc(clamp(38px, 3.4vw, 84px) + 2px + clamp(17px, 1.25vw, 30px));
     position: absolute;
     left: 0;
-    bottom: 14px;
+    bottom: calc((max(var(--least), var(--row)) - 56px) / 2);
   }
+  /* The table, and beside it «Вечер первый» in its letters: with less it goes on a row of its own. */
   .at-story:not(.at-war) .lfoot .glance {
-    flex: 1 1 172px;
+    flex: 1 1 calc(clamp(64px, 5.6vw, 132px) + 10px + 6.6 * clamp(15px, 1.12vw, 27px));
     max-width: none;
   }
   .lfoot .party {
-    gap: 4px;
     min-width: 0;
     margin: 0;
+  }
+}
+@media (min-width: 701px) and (max-height: 700px) {
+  .at-story:not(.at-war) .lfoot {
+    --least: 66px;
+  }
+}
+/* Six and more stand closer. */
+@media (min-width: 1101px) {
+  .party li:first-child:nth-last-child(n + 6) ~ li {
+    margin-left: calc(4px - clamp(4px, 0.7vw, 18px));
+  }
+}
+/* On a tablet they all do, and are smaller when their row is full. */
+@media (min-width: 701px) and (max-width: 1100px) {
+  .lfoot .party {
+    gap: 4px;
   }
   .party li {
     width: var(--w);
@@ -194,11 +213,6 @@
 @media (min-width: 701px) and (max-width: 900px) {
   .at-story:not(.at-war) .lfoot {
     padding-left: 48px;
-  }
-}
-@media (min-width: 701px) and (max-width: 1100px) and (max-height: 700px) {
-  .at-story:not(.at-war) .lfoot .turn.back {
-    bottom: 5px;
   }
 }
 @media (max-width: 350px) {

@@ -7,7 +7,7 @@ import { begin, openBook, press, tab, tool } from './the-book.ts';
 
 /**
  * The words round a page can be read (found 2026-12-26 on an iPad held upright): the faces of the party
- * lie over none at its foot, and by candle light the links at its head stand out from the dark paper.
+ * lie over none at its foot, and by candle light what is written stands out from the paper it is on.
  */
 test.use({ ...calm, serviceWorkers: 'block' });
 
@@ -49,7 +49,7 @@ const guests = ['Рыжая Соня', 'Том Бочка', 'Ингрид Зар
   face: { book: 'lighthouse', hero: 'tess' },
 }));
 
-test('three to eight heroes leave the small table its words on a tablet', async ({ page }) => {
+test('three to eight heroes leave the small table its words', async ({ page }) => {
   await keptTable(page, { 'ownheroes:lighthouse': { next: 5, list: guests } });
   await page.setViewportSize({ width: 1024, height: 768 });
   const errors = await openBook(page);
@@ -66,6 +66,10 @@ test('three to eight heroes leave the small table its words on a tablet', async 
       [901, 1100],
       [1024, 768],
       [1100, 700],
+      [1101, 800],
+      [1280, 720],
+      [1440, 900],
+      [1920, 1080],
     ] as const) {
       await page.setViewportSize({ width, height });
       await expect
@@ -76,34 +80,30 @@ test('three to eight heroes leave the small table its words on a tablet', async 
   expect(errors).toEqual([]);
 });
 
-/** The least contrast of every word at the head of the pages with the pixels it stands on. */
-async function pale(page: Page): Promise<string[]> {
-  const words = await page.locator('.leaf > .run').evaluateAll((heads) =>
-    heads.flatMap((head) =>
-      [...head.children].flatMap((x) => {
-        const line = x.querySelector('span') ?? x;
-        const range = document.createRange();
-        range.selectNodeContents(line);
-        const [a, b] = [range.getBoundingClientRect(), x.getBoundingClientRect()];
-        const leaf = (head.parentElement ?? head).getBoundingClientRect();
-        const left = Math.max(a.left, b.left);
-        const width = Math.min(a.right, b.right, leaf.right) - left;
-        return width > 1
-          ? [
-              {
-                words: x.textContent.trim(),
-                ink: getComputedStyle(line).color,
-                clip: { x: left, y: a.top, width, height: a.height },
-              },
-            ]
-          : [];
-      }),
-    ),
+const HEAD = '.leaf > .run > *';
+const CARDS = '.bk .tents :is(b, small)';
+/** The words that stand out less than 4.5 to 1 from the pixels they lie on. */
+async function pale(page: Page, what = HEAD): Promise<string[]> {
+  const words = await page.locator(what).evaluateAll((all) =>
+    all.flatMap((x) => {
+      const line = x.querySelector('span') ?? x;
+      const range = document.createRange();
+      range.selectNodeContents(line);
+      const [a, b] = [range.getBoundingClientRect(), x.getBoundingClientRect()];
+      const leaf = (x.closest('.leaf') ?? x).getBoundingClientRect();
+      const left = Math.max(a.left, b.left);
+      const width = Math.min(a.right, b.right, leaf.right) - left;
+      // Letters set close are taller than their line, which ends where a picture begins.
+      const y = Math.max(a.top, b.top);
+      const clip = { x: left, y, width, height: Math.min(a.bottom, b.bottom) - y };
+      const ink = getComputedStyle(line).color;
+      return width > 1 ? [{ words: x.textContent.trim(), ink, clip }] : [];
+    }),
   );
   expect(words.length).toBeGreaterThan(1);
   // The paper alone: the same page with the letters and the metal of its corners taken off.
   const bare = await page.addStyleTag({
-    content: `.run, .run * { color: transparent !important; text-decoration-color: transparent !important }
+    content: `.run, .run *, .tents * { color: transparent !important; text-decoration-color: transparent !important }
       .run .gl, .corner { visibility: hidden }`,
   });
   const out: string[] = [];
@@ -125,12 +125,13 @@ async function pale(page: Page): Promise<string[]> {
         const light = (r = 0, g = 0, b = 0) =>
           0.2126 * part(r) + 0.7152 * part(g) + 0.0722 * part(b) + 0.05;
         const letters = light(...(color.match(/[\d.]+/g) ?? []).map(Number));
-        let worst = Infinity;
+        const against: number[] = [];
         for (let i = 0; i < data.length; i += 4) {
           const ground = light(data[i], data[i + 1], data[i + 2]);
-          worst = Math.min(worst, Math.max(letters, ground) / Math.min(letters, ground));
+          against.push(Math.max(letters, ground) / Math.min(letters, ground));
         }
-        return worst;
+        // Old paper has its specks: one of them under a line hides no letter.
+        return against.sort((a, b) => a - b)[Math.floor(against.length / 20)] ?? 0;
       },
       [paper, ink] as const,
     );
@@ -146,7 +147,9 @@ for (const [name, id] of [
   ['a pale book', 'lighthouse'],
   ['a dark book', importedId],
 ] as const)
-  test(`by candle light the words at the head of a page can be read: ${name}`, async ({ page }) => {
+  test(`by candle light the words at a page's head and on the cards can be read: ${name}`, async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     if (id === importedId) await putOnShelf(page, await importedBook());
     const errors = await openBook(page, id);
@@ -170,5 +173,7 @@ for (const [name, id] of [
     await press(page, '[data-act="g-war"]');
     await expect(page.locator('.leaf.r .run [data-act="fight-log"]')).toBeVisible();
     expect(await pale(page), 'a fight').toEqual([]);
+    // The cards of the turns stay pale paper.
+    expect(await pale(page, CARDS), 'the turns').toEqual([]);
     expect(errors).toEqual([]);
   });
