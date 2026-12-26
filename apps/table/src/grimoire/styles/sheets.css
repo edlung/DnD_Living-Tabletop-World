@@ -236,7 +236,7 @@
     border: 0;
   }
   .sheet-grid thead th,
-  .sheet-grid td:empty {
+  .sheet-grid :is(td:empty, .nothing) {
     display: none;
   }
   .sheet-grid :is(td, th) {

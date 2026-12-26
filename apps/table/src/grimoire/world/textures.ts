@@ -30,6 +30,25 @@ function picture(url: string): Promise<HTMLImageElement> {
   return made;
 }
 
+/** The longest a loaded picture is waited for: a window nobody sees may put its decoding off. */
+export const DECODES_MS = 2_000;
+/**
+ * A loaded picture may not be decoded yet. While Safari's engine still decodes it for the page (the
+ * cover lies under the small table as well), it gives the card nothing: the altarpiece stayed black
+ * for good, and its light was read from an empty sheet. So every upload waits for the picture's
+ * points, a second world's too. One that cannot be decoded ahead goes to the card as it is.
+ */
+async function decoded(url: string): Promise<HTMLImageElement> {
+  const image = await picture(url);
+  await new Promise<void>((done) => {
+    window.setTimeout(done, DECODES_MS);
+    image.decode().then(done, () => {
+      done();
+    });
+  });
+  return image;
+}
+
 export class Textures {
   readonly #gl: WebGL2RenderingContext;
   readonly #all = new Map<string, Texture>();
@@ -45,7 +64,7 @@ export class Textures {
     if (had) return had;
     const made: Texture = { ready: false, id: null, size: [1, 1], facts: PLAIN_FACTS };
     this.#all.set(url, made);
-    picture(url).then(
+    decoded(url).then(
       (image) => {
         const g = this.#gl;
         made.id = g.createTexture();
