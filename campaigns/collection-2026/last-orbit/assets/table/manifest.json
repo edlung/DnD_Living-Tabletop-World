@@ -27,7 +27,7 @@
       "originalSha256": "ec56a26e973b44228282990797759ec817e77486f74647eab40c53d218090c4e",
       "columns": 3,
       "rows": 2,
-      "prompt": "Create a clean production sprite sheet of 6 distinct hand-painted tabletop miniature figurines for the world of Последняя Орбита. Match the attached labeled-by-position portrait grid in the SAME reading order. EXACT GRID 3 columns by 2 rows, each cell same size. Each cell holds ONE separate complete figure on a small shallow elliptical scenic base, gently facing right, lit like a fine collectible sculpture. Fidelity to its reference subject, age, facial features, clothing and signature colors. For a nonhuman or sentient vehicle/building, sculpt its actual form. Neutral conversational poses. Leave 15% transparent padding per cell, including above heads and below feet. True transparent alpha background. No shared scene, no floating shadows, no surrounding glow, no text, numerals, labels, logos or panels. Empty remaining cells transparent.\nCell 1. Ансель Брам. Серая форма без единой складки, очки без оправы, папка под мышкой; читает, не поднимая глаз.\nCell 2. Кая Штерн. Стёртые манжеты формы, светлые ресницы, лист переклички на дощечке и карандаш за ухом.\nCell 3. Адель Мерц. Чернила на пальцах, разглаженная роба заключённой с номером Б-031, очки на шнурке.\nCell 4. Сор Дар. Серебряная прядь, лёгкая хромота, поднос с насечками и половина ломтя хлеба, которую он протягивает первой.\nCell 5. Хана Ферст. Синие рукава, короткие ногти и маленький чайник, который она выключает перед серьёзным разговором.\nCell 6. Арон Тей. Потёртая куртка внешнего флота, круглая заколка и два одинаковых термоса.",
+      "prompt": "Create a clean production sprite sheet of 6 distinct hand-painted tabletop miniature figurines for the world of Последняя Орбита. Match the attached labeled-by-position portrait grid in the SAME reading order. EXACT GRID 3 columns by 2 rows, each cell same size. Each cell holds ONE separate complete figure on a small shallow elliptical scenic base, gently facing right, lit like a fine collectible sculpture. Fidelity to its reference subject, age, facial features, clothing and signature colors. For a nonhuman or sentient vehicle/building, sculpt its actual form. Neutral conversational poses. Leave 15% transparent padding per cell, including above heads and below feet. True transparent alpha background. No shared scene, no floating shadows, no surrounding glow, no text, numerals, labels, logos or panels. Empty remaining cells transparent.\nCell 1. Ансель Брам. Серая форма без единой складки, очки без оправы, папка под мышкой; читает, не поднимая глаз.\nCell 2. Кая Штерн. Стёртые манжеты формы, светлые ресницы, лист переклички на дощечке и карандаш за ухом.\nCell 3. Адель Финч. Чернила на пальцах, разглаженная роба заключённой с номером Б-031, очки на шнурке.\nCell 4. Сор Дар. Серебряная прядь, лёгкая хромота, поднос с насечками и половина ломтя хлеба, которую он протягивает первой.\nCell 5. Хана Ферст. Синие рукава, короткие ногти и маленький чайник, который она выключает перед серьёзным разговором.\nCell 6. Арон Тей. Потёртая куртка внешнего флота, круглая заколка и два одинаковых термоса.",
       "references": [
         "campaigns/collection-2026/last-orbit/assets/runtime/oryn-vey.webp",
         "campaigns/collection-2026/last-orbit/assets/runtime/vesta-rin.webp",
@@ -258,7 +258,7 @@
     },
     {
       "key": "mira-ker",
-      "title": "Адель Мерц",
+      "title": "Адель Финч",
       "kind": "npc",
       "subjects": [
         "mira-ker"

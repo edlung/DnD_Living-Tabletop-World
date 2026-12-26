@@ -1,7 +1,7 @@
 # «Атлас Небесных Островов»
 
-Кампания переработана по `campaigns/distinctness/sky-archipelago-brief.md` (13–14 ноября 2026)
-и формату `scripts/campaign-collection/CONTENT_CONTRACT.md` с полем `world.engine`.
+Книга переписана 26 декабря 2026 (доработка библиотеки, `reports/LIBRARY_ROLLOUT.md`); прежняя
+переработка шла по `campaigns/distinctness/sky-archipelago-brief.md` (ноябрь 2026) и формату `scripts/campaign-collection/CONTENT_CONTRACT.md` с полем `world.engine`.
 
 Читайте `README.md`, затем нужные ключи в `source/` по полю. Четыре файла сессий содержат по
 два вечера. Не загружайте целиком производные пакеты, книги и `assets/`.

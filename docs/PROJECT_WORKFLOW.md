@@ -173,9 +173,16 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   release `6f21630cb499`: `8df2cbe94d50` with ten files changed (five of the client, three books, `packs/index.json`,
   `packs/pickings.json`). Checked: all 18,976 files by SHA-256, every step of the three books opened on the site on three
   sizes (301, 353, 112), 54 journeys of the client against the site in both engines, the hosted Lighthouse's 616 files as before. Relay, studio and the hosted Lighthouse untouched.
-- Series 15 — «Последняя Орбита», «Караван Белой Ночи», «Атлас Небесных Островов»: being written.
-- Series 16 — «Корона из чужих костей», «Дождь по страховому случаю», «Карнавал Заводных Масок»: repaired by the findings
-  of the review only, one critic and a proof-reader each: being written.
+- Series 15 — «Атлас Небесных Островов», «Карнавал Заводных Масок», «Корона из чужих костей» (`reports/LIBRARY_ROLLOUT.md`,
+  «Series 15»): **merged 2026-12-26** (pull request 302, main 776f4b619) and **deployed** as static release
+  `776f4b6193e4`: `6f21630cb499` with six files replaced (three books, `packs/index.json`, `packs/pickings.json`,
+  `sw.js`). Checked: all 18,976 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books
+  opened on the site on three sizes. Client, relay and studio untouched. From here on three books go out together as they
+  become ready.
+- Series 16 — «Последняя Орбита», «Караван Белой Ночи», «Пропавший караван» (shelf only: its source is
+  `fixtures/campaign-library/ravenford/book.json` with the table editions): ready, being merged.
+- The last three, as they become ready: «Дождь по страховому случаю», «Свадьба двух гор», «Аббатство спящих шипов»:
+  being written.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).

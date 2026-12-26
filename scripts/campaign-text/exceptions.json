@@ -12,6 +12,9 @@
     "handouts.json[8].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
     "sessions-4.json[1].scenes[0].play": "a battle or procedure setup scene; its lines are the rules the DM reads out"
   },
+  "collection-2026/clockwork-carnival": {
+    "world.json.opening": "short on purpose: the prologue stops at the brass leg, so that the first deed comes within two minutes of reading"
+  },
   "collection-2026/ember-crown": {
     "handouts.json[0].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
     "handouts.json[1].text": "a laid-out handout (map, schedule, form) whose spacing aligns its columns",
