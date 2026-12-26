@@ -1,6 +1,5 @@
 import type { Campaign, Encounter } from '../../data.ts';
 import { castButton, dmText } from '../../dm/cards.ts';
-import { standsLow } from '../../dm/fight-drag.ts';
 import { marksOf, pickedOf, slipOf } from '../../dm/fight-sheet.ts';
 import { downNote } from '../../dm/fight-gentle.ts';
 import { gridOf, isDown, isOut, nextTurn } from '../../dm/fight-state.ts';
@@ -9,6 +8,7 @@ import { fate, summary } from '../../dm/fight-summary.ts';
 import { focus, ui as fightUi } from '../../dm/fight-ui.ts';
 import { CONDITIONS } from '../../fight/conditions.ts';
 import type { Cell } from '../../fight/rules.ts';
+import { standsLow } from '../../fight/stations.ts';
 import { h, raw, type Html } from '../../html.ts';
 import { tvAnswers, type FightState, type Fighter } from '../../link.ts';
 import { art, type Look } from '../look.ts';
@@ -17,6 +17,7 @@ import { figureName } from '../../short-names.ts';
 import { gazes, turnedOver } from '../facing.ts';
 import { fighterArt } from '../tv/board.ts';
 import { cx } from '../view.ts';
+import { ails, numberOf } from './board-ails.ts';
 import { lies } from './casting.ts';
 import type { Desk } from './desk.ts';
 
@@ -33,6 +34,8 @@ const faceOf = (campaign: Campaign, look: Look, f: Fighter): string | null => {
 };
 const share = (f: Fighter): number =>
   f.hp !== null && f.maxHp ? Math.max(0, Math.min(1, f.hp / f.maxHp)) : 1;
+
+const ailing = (f: Fighter): string[] => (f.conditions ?? []).map((c) => CONDITIONS[c.id].name);
 
 function board(desk: Desk, encounter: Encounter, state: FightState): Html {
   const { campaign, look } = desk;
@@ -52,12 +55,16 @@ function board(desk: Desk, encounter: Encounter, state: FightState): Html {
   const tokens = state.fighters.map((f, i) => {
     const src = faceOf(campaign, look, f);
     const turned = turnedOver(src, to.get(f.id) ?? 0) ? 'turned' : '';
-    const number = /\s(\d+)$/.exec(f.name)?.[1];
-    const conditions = (f.conditions ?? []).map((c) => CONDITIONS[c.id].name);
+    const number = numberOf(f.name);
+    const conditions = ailing(f);
     const [x, y] = [(f.x + 0.5) / w, (f.y + 0.5) / hgt];
     return h`<button type="button" class="${cx('token', `side-${f.side}`, i === state.turn && 'is-turn', isDown(f) && 'is-down', standsLow(y) && 'is-low', conditions.length > 0 && 'is-marked', targets.has(f.id) && 'is-target', marks.picked === f.id && 'is-picked')}" data-k="t-${f.id}" data-token="${f.id}" style="left:${(x * 100).toFixed(2)}%;top:${(y * 100).toFixed(2)}%;--x:${x.toFixed(4)};--cells:${w};--k:${share(f).toFixed(3)}" aria-label="${f.name}${f.hp === null ? '' : `, хиты ${String(f.hp)} из ${String(f.maxHp ?? '')}`}${conditions.length ? `, ${conditions.join(', ')}` : ''}. Стрелки двигают фигуру">${src ? picture(src, turned) : h`<span>${f.name.slice(0, 1)}</span>`}${number ? h`<b>${number}</b>` : ''}${conditions.length ? h`<em>${conditions.join(', ')}</em>` : ''}</button>`;
   });
-  return h`<div class="board" data-k="board" style="aspect-ratio:${w}/${hgt};--shape:${(w / hgt).toFixed(3)}">${encounter.map ? picture(encounter.map.src, 'ground') : ''}<div class="lines" style="background-size:${(100 / w).toFixed(4)}% ${(100 / hgt).toFixed(4)}%"></div>${cells(encounter.battlefield.difficult, 'rough')}${cells(encounter.battlefield.cover, 'cover')}${cells(marks.move, 'move')}${cells(marks.reach, 'reach')}${tokens}</div>`;
+  const said = ails(
+    state.fighters.map((f) => ({ ...f, ails: ailing(f), down: isDown(f) })),
+    [w, hgt],
+  );
+  return h`<div class="board" data-k="board" style="aspect-ratio:${w}/${hgt};--shape:${(w / hgt).toFixed(3)}">${encounter.map ? picture(encounter.map.src, 'ground') : ''}<div class="lines" style="background-size:${(100 / w).toFixed(4)}% ${(100 / hgt).toFixed(4)}%"></div>${cells(encounter.battlefield.difficult, 'rough')}${cells(encounter.battlefield.cover, 'cover')}${cells(marks.move, 'move')}${cells(marks.reach, 'reach')}${tokens}${said}</div>`;
 }
 
 /** Everyone stands in view: up to eight in one row, more in two. */
