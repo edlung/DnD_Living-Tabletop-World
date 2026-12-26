@@ -113,6 +113,10 @@ presses named in `tests/table/the-book.ts`.
 - **A table may have no phones and throw its own dice** (step 7). Every throw the book asks for takes a number said
   aloud as well (`check.ts` `toldSum`, the fight's keypad, `../dm/fight-vigil.ts` for the saves nobody else makes).
   A hero's hit points are read from one place, `../dm/hero-health.ts`; ask nothing else for them.
+- **A check's card keeps what its step promised.** Many books write «Провал — на карточке проверки» into a «Проверка» step: the
+  scene's line (`Page.check.line`) is then said on that step's card, by `../dm/check-line.ts` (what of the line is this step's, cut at
+  its sentences and outcomes, never reworded) and `master/check-words.ts` (the failure first; after the throw the half that came).
+  A step that says all itself gets nothing but an advantage no step names. `scripts/table-packs/check-card.test.ts` asks every book.
 - **A rehearsal leaves no trace**: what a page writes with the table while the master tries it out belongs in the list
   of `../dm/rehearsal.ts`, or it stays after the rehearsal.
 - **The table's own fight** (ADR 0121): `master/brawl.ts` over `../dm/own-fight.ts`. Look a fight up with `fightOf`, never in

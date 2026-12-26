@@ -124,6 +124,26 @@
 .bad {
   color: var(--red);
 }
+/* What a step left to its check's card: the outcome's own word is what the eye looks for. */
+.check-words {
+  display: grid;
+  gap: 8px;
+}
+.check-words + * {
+  margin-top: 8px;
+}
+.check-words h3 {
+  color: var(--ink-2);
+}
+.check-words .lost b:first-child {
+  color: var(--red);
+}
+.check-words .won b:first-child {
+  color: var(--moss);
+}
+.check-words details > div {
+  margin-top: 8px;
+}
 .pen {
   display: grid;
   gap: 2px;
