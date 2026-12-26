@@ -103,7 +103,7 @@ async function playCheck(dm) {
   await click('#roll-form [type=submit]');
   const result = dm.locator('[data-recent-check]');
   await expect(result).toContainText('Сл 10 · Неудача');
-  await expect(result).toContainText('дворник');
+  await expect(result).toContainText('Дворник');
   assert.equal(dm.context().pages().length, 1);
   await expect(dm.locator('#throw')).toBeHidden();
   await note.fill('я'.repeat(4000));

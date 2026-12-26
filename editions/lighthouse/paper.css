@@ -347,6 +347,7 @@
 }
 .handout p {
   margin: 12px 0;
+  white-space: pre-line;
 }
 .handout blockquote {
   margin: 16px 0;

@@ -17,7 +17,7 @@
       const d = panel(
         'Пробная партия',
         `<section class="ledger rehearsal">
-       <span class="fine">${master ? 'Ведущий' : 'Игрок'} · ${n} из 6</span>
+       <span class="fine">${master ? 'Мастер' : 'Игрок'} · ${n} из 6</span>
        <progress max="6" value="${n}" aria-label="Ход обучения"></progress>
        <h3>${esc(title)}</h3>${content}
        <p class="lesson-tip">Тренировка проходит отдельно от партии. Изменений в книге и листах не будет.</p>

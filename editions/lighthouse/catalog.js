@@ -9,6 +9,11 @@
     if (!v || typeof v !== 'object') return [];
     return Object.values(v).flatMap(strings);
   }
+  // The words of a step without its internal keys.
+  const said = ({ name, when, look, line, voice, text, topics, keep, bridge }) => [
+    ...[name, when, look, line, voice, text, keep, bridge].filter(Boolean),
+    ...(topics ?? []).flatMap((t) => [t.ask, t.say]),
+  ];
   function index() {
     const rows = [];
     const add = (type, frame, title, source, section = 'materials', labels = []) => {
@@ -33,7 +38,10 @@
           f.n === 0 ? chapter.readAloud : '',
           moment.line,
           moment.prompt,
+          page.readAloud,
           page.text,
+          f.n === 0 ? chapter.steps.map(said) : '',
+          page.steps.map(said),
           page.choices,
           page.check.line,
           page.failForward,
@@ -41,7 +49,7 @@
         'guide',
         [
           [chapter.readAloud, 'Прочитайте вслух'],
-          [moment.line, 'Вступление к сцене'],
+          [page.readAloud, 'Вступление к сцене'],
           [moment.prompt, 'Только мастеру · ход мастера'],
           [page.text, 'Как вести сцену'],
           [page.choices[0], 'Что могут сделать герои'],
@@ -156,7 +164,7 @@
     const story =
       type === 'Сцены' &&
       best &&
-      [frame.chapter.readAloud, frame.moment.line, frame.moment.prompt].includes(best);
+      [frame.chapter.readAloud, frame.page.readAloud, frame.moment.prompt].includes(best);
     const destination =
       row.section === 'materials' && frame.i === back.frame.i ? back.frame : frame;
     const clue =

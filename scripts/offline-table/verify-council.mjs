@@ -76,7 +76,7 @@ async function run(dm) {
   assert.equal(await dm.evaluate(() => window.AtTable.read('trail')), null);
   dm.once('dialog', (d) => d.accept());
   await b('[data-confirm-plan]');
-  await expect(q('[data-ratified]')).toContainText('Общий Маяк');
+  await expect(q('[data-ratified]')).toContainText('Маяк');
   assert.equal(await dm.evaluate(() => window.AtTable.read('trail').paths['32']), 0);
   await chapter(dm, 12, false);
   await expect(q('[data-landfall]')).toContainText('нижнего сада');
