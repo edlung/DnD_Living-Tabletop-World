@@ -359,7 +359,7 @@ answer. The writer then looked for such offers himself, as the cleverest table h
 answers, and «Город на спине Сада» has a card «А если покажут…». Books to come look for them before the first critic does.
 
 **What the page does not show.** Once a scene has a throw among its steps, the client shows its check line nowhere. Conditions of the throw that
-stood only there are in the step now: sixteen steps of nine books. 568 scenes of 29 older books also send the DM to «карточка проверки» for
+stood only there are in the step now: sixteen steps of eight books. 568 scenes of 29 older books also send the DM to «карточка проверки» for
 the failure, which that card does not show: a repair of the client, proposed to the owner as a task of its own.
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (366, 359 and 371) without an error.
