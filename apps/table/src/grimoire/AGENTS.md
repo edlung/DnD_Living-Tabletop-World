@@ -86,6 +86,10 @@ presses named in `tests/table/the-book.ts`.
 - **An ornament has room of its own.** The figure at the foot of the fight's left page (`.leaf.figured` in `styles/war-page.css`)
   takes the height its words leave, by the page's grid; nothing measures the words and moves it, for a picture that comes late, a
   fold or a scroll would find it over a press. `tests/table/fight-figure.spec.ts` looks at every turn.
+- **Words round the board are never cut.** The links over it (`.at-war .leaf.r .run`) go on in a second line and the board begins
+  under them. A figure's conditions (`.token em`) lie along the board by the figure's share of its width (`--x`), so they end at its
+  edges with nothing measured; at the foot of the board they stand over the head (`standsLow`). Whoever moves a figure by hand sets
+  both. `tests/table/fight-words.spec.ts`.
 - **The frame means one thing**: what stands in it is said aloud (`.aloud`, `.say`). The step the table is
   at has its number ringed. Do not mark anything else with a frame.
 - **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
