@@ -154,39 +154,6 @@
     inset 0 0 0 1px #b99c6a;
   transform: rotate(0.4deg);
 }
-.who4 {
-  display: grid;
-  grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr));
-  gap: 8px;
-  width: 100%;
-}
-.who4 button {
-  display: grid;
-  justify-items: center;
-  width: 100%;
-}
-.who4 .face {
-  width: min(100%, clamp(48px, 5.8vw, 96px));
-  height: auto;
-  aspect-ratio: 1;
-  box-shadow: 0 0 0 2px var(--ink);
-}
-.who4 b {
-  margin-top: 6px;
-  font: 400 1em/1.1 var(--got);
-}
-.who4 small {
-  color: var(--ink-2);
-}
-.who4 .on .face {
-  box-shadow: 0 0 0 5px var(--blood);
-}
-.who4 .on b {
-  color: var(--red);
-}
-.who4 button:hover .face {
-  box-shadow: 0 0 0 4px var(--red);
-}
 .rolls {
   display: grid;
   gap: 6px;

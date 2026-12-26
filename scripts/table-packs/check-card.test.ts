@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 import type { Page, Step } from '../../apps/table/src/data.ts';
-import { checkWords, sendsToCard } from '../../apps/table/src/dm/check-line.ts';
+import { checkWords, sendsToCard, waysNamed } from '../../apps/table/src/dm/check-line.ts';
 
 /**
  * Every book of the library: a «Проверка» step that sends the master to the check's card («Провал —
@@ -57,6 +57,22 @@ describe.each(campaigns)('%s', (id) => {
       const cards = rolls.map((step) => wordsOf(page, step)).join(' ');
       expect(ODDS.test(steps) || ODDS.test(cards), at).toBe(true);
     }
+  });
+
+  it('offers each way of a check once, with a difficulty of its own', () => {
+    for (const { page, at } of scenes)
+      for (const step of rollsOf(page)) {
+        const ways = waysNamed(page.check, step).map((way) => JSON.stringify(way));
+        expect(new Set(ways).size, at).toBe(ways.length);
+        // A step that says «Сл» of a skill is never opened with another step's difficulty.
+        const said = waysNamed(page.check, step)[0];
+        const same = (page.check?.options ?? []).filter(
+          (way) => JSON.stringify(way.check) === JSON.stringify(said?.check),
+        );
+        const told = (dc?: number) =>
+          new RegExp(`Сл\\s?${String(dc)}(?!\\d)`).test(step.text ?? '');
+        if (said && same.some((way) => told(way.dc))) expect(told(said.dc), at).toBe(true);
+      }
   });
 
   it('repeats nothing under a step that says all itself', () => {

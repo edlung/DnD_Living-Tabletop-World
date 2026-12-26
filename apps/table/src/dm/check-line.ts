@@ -1,6 +1,6 @@
 import type { Check, Page, Step } from '../data.ts';
 import { fold, stemsOf, wordAt } from '../stem.ts';
-import { optionName } from './evening-extras.ts';
+import { optionName, waysOf } from './evening-extras.ts';
 
 /**
  * A scene's check in the book's own words (`check.line`) and the «Проверка» steps that send the
@@ -97,6 +97,9 @@ const names = (check: Check, text: string): string[] =>
     .map((option) => nameOf(optionName(option.check) ?? '\n'))
     .filter((name) => text.includes(name));
 
+/** The difficulties a text says: «Сл 13». */
+const hard = (text: string): string[] => [...text.matchAll(/Сл\s?(\d+)/g)].map(([, dc = '']) => dc);
+
 /** Whose words each bit is: a bit that names another step's skill opens that step's part of the line. */
 function othersOf(
   check: Check,
@@ -107,14 +110,45 @@ function othersOf(
   const mine = names(check, textOf(step));
   // A step that names no skill («Балкон, Сл 13») is about the whole line.
   if (!mine.length) return bits.map(() => false);
-  const rest = rolls.filter((other) => other !== step).flatMap((x) => names(check, textOf(x)));
+  const rest = rolls.filter((other) => other !== step).map(textOf);
+  const own = hard(textOf(step));
   let away = false;
   return bits.map((bit) => {
     const named = names(check, bit.text);
-    if (named.some((name) => mine.includes(name))) away = false;
-    else if (named.some((name) => rest.includes(name))) away = true;
+    if (!named.length) return away;
+    const dcs = hard(bit.text);
+    // Two steps may try one skill: the difficulty says whose the words are.
+    const theirs = rest.some(
+      (text) =>
+        names(check, text).some((name) => named.includes(name)) &&
+        (!dcs.length || dcs.some((dc) => hard(text).includes(dc))),
+    );
+    const ours =
+      named.some((name) => mine.includes(name)) &&
+      (!dcs.length || !theirs || dcs.some((dc) => own.includes(dc)));
+    if (ours) away = false;
+    else if (theirs) away = true;
     return away;
   });
+}
+
+type Way = NonNullable<Check['options']>[number];
+/**
+ * The ways a step offers: those it names, all of them when it names none. A line may set one skill
+ * two difficulties («Сл 13; Сл 15, если опоздали»): of these only the ones the step itself says.
+ */
+export function waysNamed(check: Check | null | undefined, step: Step | undefined): readonly Way[] {
+  const text = step?.text ?? '';
+  const all = waysOf(check);
+  const named = all.filter((way) => text.includes(optionName(way.check) ?? '\n'));
+  const ways = named.length ? named : all;
+  const numbers: readonly string[] = text.match(NUMBERS) ?? [];
+  const told = (way: Way): boolean => numbers.includes(String(way.dc));
+  return ways.filter(
+    (way) =>
+      told(way) ||
+      !ways.some((other) => told(other) && optionName(other.check) === optionName(way.check)),
+  );
 }
 
 const upper = (text: string): string => text.replace(/^[а-яё]/, (letter) => letter.toUpperCase());

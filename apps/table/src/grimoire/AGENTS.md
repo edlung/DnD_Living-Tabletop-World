@@ -116,6 +116,7 @@ presses named in `tests/table/the-book.ts`.
 - **A check's card keeps what its step promised.** Many books write «Провал — на карточке проверки» into a «Проверка» step: the
   scene's line (`Page.check.line`) is then said on that step's card, by `../dm/check-line.ts` (what of the line is this step's, cut at
   its sentences and outcomes, never reworded) and `master/check-words.ts` (the failure first; after the throw the half that came).
+  Ask `waysNamed` which ways a step offers: one line may set a skill two difficulties, and a step is played by its own.
   A step that says all itself gets nothing but an advantage no step names. `scripts/table-packs/check-card.test.ts` asks every book.
 - **A rehearsal leaves no trace**: what a page writes with the table while the master tries it out belongs in the list
   of `../dm/rehearsal.ts`, or it stays after the rehearsal.

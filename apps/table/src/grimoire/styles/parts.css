@@ -124,6 +124,59 @@
 .bad {
   color: var(--red);
 }
+/* Who tries: the heroes of a check in a row. */
+.who4 {
+  display: grid;
+  /* Even columns, but one gives way to a long name: names never touch. */
+  grid-template-columns: repeat(var(--n, 4), 1fr);
+  gap: 8px;
+  width: 100%;
+}
+.who4 button {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+}
+.who4 .face {
+  width: min(100%, clamp(48px, 5.8vw, 96px));
+  min-width: 48px;
+  height: auto;
+  aspect-ratio: 1;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.who4 b {
+  margin-top: 6px;
+  font: 400 1em/1.1 var(--got);
+}
+.who4 small {
+  color: var(--ink-2);
+}
+.who4 .on .face {
+  box-shadow: 0 0 0 5px var(--blood);
+}
+.who4 .on b {
+  color: var(--red);
+}
+.who4 button:hover .face {
+  box-shadow: 0 0 0 4px var(--red);
+}
+/* A narrow page: five stand in one row while their names fit, six and more in two. */
+@media (max-width: 900px) {
+  .who4:is([data-n='5'], [data-n='6']) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 381px) and (max-width: 700px) {
+  .who4[data-n='5'] {
+    grid-template-columns: repeat(5, 1fr);
+    font-size: 0.86em;
+  }
+}
+@media (max-width: 350px) {
+  .who4 {
+    font-size: 0.9em;
+  }
+}
 /* What a step left to its check's card: the outcome's own word is what the eye looks for. */
 .check-words {
   display: grid;

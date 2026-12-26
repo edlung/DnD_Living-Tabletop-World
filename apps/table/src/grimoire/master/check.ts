@@ -1,7 +1,7 @@
 import { figureName } from '../../short-names.ts';
 import type { Hero } from '../../data.ts';
-import type { Tone } from '../../dm/check-line.ts';
-import { optionName, waysOf } from '../../dm/evening-extras.ts';
+import { waysNamed, type Tone } from '../../dm/check-line.ts';
+import { optionName } from '../../dm/evening-extras.ts';
 import { heardWay } from '../../dm/heard-roll.ts';
 import { seatOf } from '../../dm/phones.ts';
 import { h, raw, type Html } from '../../html.ts';
@@ -67,13 +67,8 @@ export function bonusOf(hero: Hero, way: Way['check']): number {
 export function stepWays(desk: Desk, item: Item): readonly Way[] {
   // A story of the master's own says it in the step itself (ADR 0124).
   if (item.kind === 'roll' && item.step?.ways?.length) return item.step.ways;
-  const page = pageOf(desk.campaign, leafAt(desk));
-  const ways = waysOf(page?.check);
-  if (item.kind !== 'roll' || !ways.length) return [];
-  const named = ways.filter((way) =>
-    (item.step?.text ?? '').includes(optionName(way.check) ?? '\n'),
-  );
-  return named.length ? named : ways;
+  if (item.kind !== 'roll') return [];
+  return waysNamed(pageOf(desk.campaign, leafAt(desk))?.check, item.step);
 }
 
 function draftFor(desk: Desk, from: string, ways: readonly Way[]): CheckDraft {
@@ -96,7 +91,7 @@ const inRow = (count: number): number => (count <= 6 ? Math.max(4, count) : Math
 const ALL = '*';
 
 const facesRow = (desk: Desk, chosen: readonly string[], way: Way['check']): Html =>
-  h`<ul class="who4" style="--n:${inRow(desk.campaign.heroes.length)}">${desk.campaign.heroes.map(
+  h`<ul class="who4" data-n="${desk.campaign.heroes.length}" style="--n:${inRow(desk.campaign.heroes.length)}">${desk.campaign.heroes.map(
     (hero) => {
       const on = chosen.includes(hero.key);
       return h`<li data-k="${hero.key}"><button type="button" data-act="g-who" data-key="${hero.key}" class="${on ? 'on' : ''}" aria-pressed="${String(on)}">${face(desk.look.face(hero.key))}<b>${figureName(hero.name)}</b><small>${signed(bonusOf(hero, way))}</small></button></li>`;
@@ -145,7 +140,8 @@ export function checkCard(
           word(
             { act: 'g-way', data: { key: wayKey(way.check), dc: way.dc ?? 12 } },
             `${optionName(way.check) ?? ''}${way.dc ? `, Сл ${String(way.dc)}` : ''}`,
-            wayKey(way.check) === key,
+            // One skill may stand here at two difficulties: only the chosen one is ringed.
+            wayKey(way.check) === key && (way.dc ?? 12) === draft.dc,
           ),
         )}</p>`
       : raw('');

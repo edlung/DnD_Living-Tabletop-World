@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Check, Page, Step } from '../data.ts';
-import { checkWords, sendsToCard } from './check-line.ts';
+import { checkWords, sendsToCard, waysNamed } from './check-line.ts';
 
 const skill = (name: string, dc = 12) => ({ check: { kind: 'skill', skill: name }, dc });
 const page = (check: Check, ...steps: Step[]): Page => ({
@@ -64,6 +64,21 @@ describe('what a «Проверка» step leaves to its card', () => {
     expect(second.more.map((x) => x.text).join(' ')).toContain('Провал — она слабеет.');
   });
 
+  it('knows whose the words are when two steps try one skill', () => {
+    const wood = roll('Хворост — Мудрость (Выживание) Сл 13. Провал — на карточке проверки.');
+    const track = roll('След — Мудрость (Выживание) Сл 12. Провал — на карточке проверки.');
+    const check = {
+      line: 'Хворост: Мудрость (Выживание) Сл 13 — тепло +3. Провал — тепло +2. След: Мудрость (Выживание) Сл 12 — зверь шёл вскачь; провал — следы занесло.',
+      options: [skill('survival', 13), skill('survival', 12)],
+    };
+    const lost = (step: Step) =>
+      checkWords(page(check, wood, track), step)
+        .open.filter((words) => words.tone === 'lost')
+        .map((words) => words.text);
+    expect(lost(wood)).toEqual(['Провал — тепло +2.']);
+    expect(lost(track)).toEqual(['Провал — следы занесло.']);
+  });
+
   it('folds long rules away, never the failure nor an advantage', () => {
     const rules = 'Кладовая стоит открытой, и сторож глядит в другую сторону. '.repeat(9);
     const text = `${rules}С преимуществом, если принесли огурцы. Провал: сторож свистит.`;
@@ -99,5 +114,32 @@ describe('what a «Проверка» step leaves to its card', () => {
     expect(sendsToCard(roll('Когда с помехой, сказано в проверке сцены.'))).toBe(true);
     expect(sendsToCard(roll('Промах — на карточке боя.'))).toBe(false);
     expect(sendsToCard({ kind: 'do', text: 'Напишите имя на карточке.' })).toBe(false);
+  });
+});
+
+describe('the ways a step offers', () => {
+  const check = {
+    line: '',
+    options: [skill('athletics', 13), skill('acrobatics', 13), skill('athletics', 15)],
+  };
+  const dcs = (text: string) =>
+    waysNamed(check, roll(text)).map((way) => `${way.check.skill ?? ''} ${String(way.dc)}`);
+
+  it('are those it names, each with the difficulty it says', () => {
+    expect(dcs('Сила (Атлетика) Сл 13.')).toEqual(['athletics 13']);
+    expect(dcs('Та же проверка: Сила (Атлетика) Сл 15.')).toEqual(['athletics 15']);
+    expect(dcs('Сила (Атлетика) Сл 13; Сл 15, если опоздали.')).toEqual([
+      'athletics 13',
+      'athletics 15',
+    ]);
+  });
+
+  it('are all of them when the step names none, or no difficulty of theirs', () => {
+    expect(dcs('Кто держит, тот и бросает.')).toHaveLength(3);
+    expect(dcs('Сила (Атлетика), сложность скажет сцена.')).toEqual([
+      'athletics 13',
+      'athletics 15',
+    ]);
+    expect(waysNamed(null, roll('Сила (Атлетика)'))).toEqual([]);
   });
 });
