@@ -14,21 +14,21 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "662315cafc8d351871e526dea30c40dfdff64a151d0ee4aa95d411309dfbb12d"
+   "digest": "b7896805bb2f6781a5da29c203c243386093822c5b56025fcacc3e4c24b87849"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "70cecbaae7b49c78fdbce391b8481583315c647bfdb87e0ed80038a395eedabd"
+   "digest": "68716d93556c7b60552e12525f4d90627bf0e6430e6c0fba5042805c48ca7b02"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "d2be3a0d2353cb189e7cd5b00511bbd5dd32183c8ceee056b4468db8bcba22f4"
+   "digest": "66f0a024207ac5f18aa3ba9c1b8c498a6ecbde947913e50e361f0e021b4603c3"
   }
  ],
  "book": {
