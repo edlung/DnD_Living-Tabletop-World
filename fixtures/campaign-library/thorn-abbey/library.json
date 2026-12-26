@@ -5,7 +5,7 @@
  "audience": "14+",
  "pitch": "Заброшенное аббатство обросло серебряными шипами, и шипы эти растут на словах. Скажешь здесь «я вернусь» и не назовёшь срок — и колючая нитка возьмётся за твою вещь. Через неделю придёт серый ветер. В саду по ночам метут песок, на стене двенадцать лет стоит рыцарь, а в белых розах у тропы кто-то очень вежливый всё время считает. Выспитесь, если сможете, прочтите чужие клятвы и сдержите свою до рассвета.",
  "tone": "Мокрый камень, серебряные колючки, тепло чужой кружки и метла, которая ночью метёт песок. Страшно бывает от вежливости, смешно от упрямства. Здесь никто не злодей, и от этого не легче.",
- "duration": "8 сессий; Около 140 минут: 10 минут начала, три сцены, перерыв 10 минут после второй сцены и завершение 15 минут. Последний вечер длиннее, впятером около двух с половиной часов.",
+ "duration": "8 сессий; Около 140 минут: 10 минут начала, три сцены, перерыв 10 минут после второй сцены и завершение 15 минут. Последний вечер длиннее: втроём 150 минут, впятером 175, всемером 195.",
  "cover": "campaigns/dark-fantasy-2026/thorn-abbey/illustrations/opening.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "d841abf3fcb5fd6512f70a3e853318eb3af2b57d20410e8fca2e66825a2c3f38"
+   "digest": "d5f751788046806b06e9da5fc74979a38f3a8c2cd8b9919fbf6b51d8ddae0ff9"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "7cdfedb914b108e8277b8a10bf2cde07a7629a9fd999cf133de360937bbf6eab"
+   "digest": "d6c4e86bc427c9102ffde8aff0e40a5f3a44631c50244f4bee5ec3bbad30f8cd"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "be430d37a5eb710760622f6677abfd348d1d221698e4fb6d8ad14c68646f036d"
+   "digest": "bf428d8f7338e00d1e084d00d131a925a4c9b9dffffe511a0dabb401bea9e57e"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "d879ea6720c8de1404f939d8547bd85e0e9560f079f318f198e49a40cf4601d0"
+   "digest": "33a1f7c131e53dd2d2587bd254ec168443910c0396a88fab06b8acdf8a3dc35d"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "44640dfa053283083a08d6383bceb85eea43c1afb3564f50d199daabe9d1c1d8"
+   "digest": "eb61ad6aba5e559915052208f438f14a9aefe4e1793891f916519e6bc0719ffd"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "aac9ed04a64f1e7d12088ffd57280ef285e762045f1e48bbc22bf9e635cf81d5"
+  "sha256": "87c92760557782bd7ce52f3c3bd1d1598323043b5671eaad2d9af292b8f30a03"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
