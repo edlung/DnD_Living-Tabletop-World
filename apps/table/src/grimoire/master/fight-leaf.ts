@@ -112,7 +112,10 @@ export function slipAbout(desk: Desk): string | null {
 /** Whether a burst is being told who was caught by it. */
 export const burstWaits = (): boolean => fightUi.mode.kind === 'area';
 
-/** Whoever the left page tells of stands at its foot, as in an old bestiary. */
+/**
+ * Whoever the left page tells of stands at its foot, as in an old bestiary. It is an ornament: it has
+ * the height the words leave there (`.leaf.figured`), so it can lie over none of them.
+ */
 export function fightFigure(desk: Desk, key: string): Html {
   const encounter = encounterOf(desk.campaign, key);
   const found = encounter ? local(desk.campaign, encounter) : null;
@@ -121,30 +124,6 @@ export function fightFigure(desk: Desk, key: string): Html {
   const src = shown ? fighterArt(desk.campaign, desk.look, shown) : null;
   // From the left page it looks across at the board.
   return shown ? picture(src, cx('acting', turnedOver(src, 1) && 'turned')) : raw('');
-}
-
-/** Whether the figure lies over a word of its page; its picture's own margins are clear. */
-function overWords(figure: HTMLElement, page: Element): boolean {
-  const at = figure.getBoundingClientRect();
-  const [left, top] = [at.left + at.width * 0.12, at.top + at.height * 0.04];
-  const words = document.createTreeWalker(page, NodeFilter.SHOW_TEXT);
-  const range = document.createRange();
-  while (words.nextNode()) {
-    if (!words.currentNode.nodeValue?.trim()) continue;
-    range.selectNodeContents(words.currentNode);
-    if ([...range.getClientRects()].some((r) => r.right > left && r.bottom > top)) return true;
-  }
-  return false;
-}
-/** The figure is an ornament: where its page needs the room it stands smaller, then steps aside. */
-export function standAside(book: HTMLElement): void {
-  const figure = book.querySelector<HTMLElement>('.spread > .leaf.l .acting');
-  const page = figure?.closest('.leaf')?.querySelector('.body');
-  if (!figure || !page) return;
-  figure.dataset['liveStand'] = 'tall';
-  if (overWords(figure, page)) figure.dataset['liveStand'] = 'small';
-  if (figure.dataset['liveStand'] === 'small' && overWords(figure, page))
-    figure.dataset['liveStand'] = 'aside';
 }
 
 /** What the master does with the whole fight, at the foot of its board. */
