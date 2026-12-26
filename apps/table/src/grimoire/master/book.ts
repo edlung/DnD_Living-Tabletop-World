@@ -49,7 +49,8 @@ import { markPlayed, nextPage, pageWith, stepSaying, wayOn } from './onward.ts';
 import { pressLeaf, pressShared, pressTable } from './press.ts';
 import { pages, shell } from './frame.ts';
 import { bindPaths } from './paths.ts';
-import { measure, openItem } from './story.ts';
+import { bindReading } from './reading.ts';
+import { openItem } from './story.ts';
 import { bindSheets } from './sheets.ts';
 import { bindPen } from '../pen/press.ts';
 import { ahead, picturesOf } from '../ready.ts';
@@ -84,16 +85,13 @@ export function mountGrimoire(
     campaign.id,
     () => seenOf(desk, current(campaign.id)?.view ?? { kind: 'cover' }).src ?? desk.look.cover(),
   );
+  const layAnew = bindReading(desk);
   let touched = false;
   let shown = slipAbout(desk);
   const draw = () => {
     patch(book, pages(desk, draw));
     const story = book.querySelector<HTMLElement>('.leaf.l .story');
-    if (story && measure(desk, story)) {
-      // Until the first press the book stays at its place while the letters come and shift the pages.
-      ui.sub = touched ? Math.min(ui.sub, spreadOf(desk, ui.index).length - 1) : nextPage(desk);
-      patch(book, pages(desk, draw));
-    }
+    if (story && layAnew(story, touched)) patch(book, pages(desk, draw));
     const about = slipAbout(desk);
     if (about !== shown) book.querySelector('.leaf.l > .body')?.scrollTo(0, 0);
     shown = about;
@@ -268,7 +266,11 @@ export function mountGrimoire(
   };
   const press = (act: string, target: HTMLElement): boolean => {
     const data = target.dataset;
-    if (draftPress(desk, act, data)) return true;
+    if (draftPress(desk, act, data)) {
+      // The check is written on the right page: a device turned to one page at a time shows that one.
+      ui.side = 'r';
+      return true;
+    }
     const leafPress = pressLeaf(desk, act, data, toast);
     if (leafPress !== null) return leafPress;
     // A fight laid out begins the evening: no notice over its first turn, but for a table just closed.

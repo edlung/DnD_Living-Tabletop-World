@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 import { keptTable, leafTo, tableOf, toPage } from './evening-steps.ts';
-import { importedBook, packFile, putOnShelf } from './imported-book.ts';
+import { importedBook, putOnShelf } from './imported-book.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
 import { heroCode, openBook, phoneAt, press, seen, still } from './the-book.ts';
 
@@ -28,70 +28,6 @@ async function told(page: Page, sum: number): Promise<void> {
   await field.press('Enter');
   await expect(page.locator('.leaf.r .fate')).toBeVisible();
 }
-
-test('the failure a step promises is on its card before the throw and after it', async ({
-  page,
-  browser,
-}) => {
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await putOnShelf(page, packFile('ravenford'));
-  const errors = await openBook(page, 'ravenford');
-  const tv = await tableOf(page, 'ravenford');
-  const phone = await phoneAt(browser, await heroCode(page), { reducedMotion: 'reduce' });
-  await waitForLinkedPhone(phone);
-  await toPage(page, 1, 2);
-  await openStep(page, 'строку о караване переписали');
-
-  const failure = /видно только, что бумага потёрта/;
-  const words = card(page).locator('.check-words');
-  await expect(words.locator('h3')).toHaveText('Карточка проверки');
-  await expect(words.locator('div').first()).toHaveClass('lost');
-  await expect(words.locator('.lost')).toHaveText(failure);
-  await expect(words.locator('.lost b').first()).toHaveText('Провал');
-  for (const [width, height] of [
-    [1440, 900],
-    [1024, 768],
-  ] as const) {
-    await page.setViewportSize({ width, height });
-    await still(page);
-    await expect(words.locator('.lost')).toBeInViewport({ ratio: 1 });
-  }
-
-  await card(page).locator('[data-act="g-who"]').first().click();
-  await press(page, '.leaf.r [data-act="g-ask"]');
-  await expect(tv.locator('.tv-words .slip h2')).toHaveText('Анализ');
-  await expect(words.locator('.lost')).toHaveText(failure);
-
-  // It did not come off: the failure stands under the word, once.
-  await told(page, 2);
-  await expect(card(page).locator('.fate')).toHaveText('Неудача');
-  await expect(card(page).locator('.fate + .check-words')).toHaveText(/^Видно только, что бумага/);
-  expect((await card(page).innerText()).match(/бумага потёрта/g)).toHaveLength(1);
-
-  // The number was heard wrong: it came off, and the failure is out of the way.
-  await press(page, '.leaf.r [data-act="g-throw-again"]');
-  await told(page, 25);
-  await expect(card(page).locator('.fate')).toHaveText('Успех');
-  await expect(card(page).locator('.fate + .check-words')).toHaveCount(0);
-  await expect(words.locator('.lost')).toHaveText(failure);
-
-  for (const screen of [tv, phone])
-    await expect(screen.locator('body')).not.toContainText('потёрта');
-  expect(errors).toEqual([]);
-  await phone.context().close();
-});
-
-test('on a phone the master reads the failure without a scroll', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await putOnShelf(page, packFile('ravenford'));
-  await openBook(page, 'ravenford');
-  await toPage(page, 1, 2);
-  await leafTo(page, '.st.k-roll');
-  await seen(page, '.st.k-roll .open').first().click();
-  await still(page);
-  await expect(card(page).locator('.check-words .lost')).toBeInViewport({ ratio: 1 });
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
-});
 
 /**
  * Scenes of the journeys' own, written as the older books are, laid over a shipped book's first
@@ -141,6 +77,88 @@ function withScenes(raw: Record<string, unknown>, scenes = SCENES): { chapters: 
   });
   return { chapters };
 }
+
+/** The first journeys' scene: a check that says its failure in the middle of a line of several. */
+const LEDGER: Scene = {
+  title: 'Книга перевоза',
+  steps: [
+    roll(
+      'Интеллект (Анализ) Сл 12 — строку о пароме переписали другими чернилами. Кто просит поднести книгу к окну, бросает с преимуществом. Провал — на карточке проверки.',
+    ),
+  ],
+  check: {
+    line: 'Интеллект (Анализ) Сл 12 — герой видит, что строку о пароме переписали другими чернилами; провал — видно только, что бумага потёрта, а остальное утром подскажет свет; у окна проверка с преимуществом. Мудрость (Проницательность) Сл 12 — перевозчик что-то недоговаривает об этой книге.',
+    roll: 'asked',
+    options: [way('investigation', 12), way('insight', 12)],
+  },
+  failForward: 'Если герой не просит книгу, перевозчик сам разворачивает её: «Вот. Читайте».',
+};
+const withLedger = (raw: Record<string, unknown>) => withScenes(raw, [LEDGER]);
+
+test('the failure a step promises is on its card before the throw and after it', async ({
+  page,
+  browser,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  const id = 'test-ledger';
+  await putOnShelf(page, await importedBook(id, withLedger));
+  const errors = await openBook(page, id);
+  const tv = await tableOf(page, id);
+  const phone = await phoneAt(browser, await heroCode(page), { reducedMotion: 'reduce' });
+  await waitForLinkedPhone(phone);
+  await toPage(page, 1, 1);
+  await openStep(page, 'строку о пароме переписали');
+
+  const failure = /видно только, что бумага потёрта/;
+  const words = card(page).locator('.check-words');
+  await expect(words.locator('h3')).toHaveText('Карточка проверки');
+  await expect(words.locator('div').first()).toHaveClass('lost');
+  await expect(words.locator('.lost')).toHaveText(failure);
+  await expect(words.locator('.lost b').first()).toHaveText('Провал');
+  for (const [width, height] of [
+    [1440, 900],
+    [1024, 768],
+  ] as const) {
+    await page.setViewportSize({ width, height });
+    await still(page);
+    await expect(words.locator('.lost')).toBeInViewport({ ratio: 1 });
+  }
+
+  await card(page).locator('[data-act="g-who"]').first().click();
+  await press(page, '.leaf.r [data-act="g-ask"]');
+  await expect(tv.locator('.tv-words .slip h2')).toHaveText('Анализ');
+  await expect(words.locator('.lost')).toHaveText(failure);
+
+  // It did not come off: the failure stands under the word, once.
+  await told(page, 2);
+  await expect(card(page).locator('.fate')).toHaveText('Неудача');
+  await expect(card(page).locator('.fate + .check-words')).toHaveText(/^Видно только, что бумага/);
+  expect((await card(page).innerText()).match(/бумага потёрта/g)).toHaveLength(1);
+
+  // The number was heard wrong: it came off, and the failure is out of the way.
+  await press(page, '.leaf.r [data-act="g-throw-again"]');
+  await told(page, 25);
+  await expect(card(page).locator('.fate')).toHaveText('Успех');
+  await expect(card(page).locator('.fate + .check-words')).toHaveCount(0);
+  await expect(words.locator('.lost')).toHaveText(failure);
+
+  for (const screen of [tv, phone])
+    await expect(screen.locator('body')).not.toContainText('потёрта');
+  expect(errors).toEqual([]);
+  await phone.context().close();
+});
+
+test('on a phone the master reads the failure without a scroll', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await putOnShelf(page, await importedBook('test-ledger-phone', withLedger));
+  await openBook(page, 'test-ledger-phone');
+  await toPage(page, 1, 1);
+  await leafTo(page, '.st.k-roll');
+  await seen(page, '.st.k-roll .open').first().click();
+  await still(page);
+  await expect(card(page).locator('.check-words .lost')).toBeInViewport({ ratio: 1 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+});
 
 test('one line for several checks: each step shows its own part', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });

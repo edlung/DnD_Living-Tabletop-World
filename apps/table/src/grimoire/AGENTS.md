@@ -110,6 +110,10 @@ presses named in `tests/table/the-book.ts`.
 - **Where a book cannot know, the master writes** (step 6): `own-words.ts` holds an evening's outcome in
   the master's words and the lighthouse's three postcards. `screens.ts` is every way the table is seen: a second window, a TV of its own, this
   very screen (`here.ts`).
+- **A turned device keeps the words, not the page's number** (`master/reading.ts`, 2026-12-26). A scene's pages are laid out for the
+  room they have, so page 3 holds other words after a turn, larger letters or a late font. `layAnew` shows the page with the open step's
+  sentence and leaves that step open, one the book opened by itself too: a check may be half written on it. Whatever lays pages out anew
+  goes through it, never `measure` and `ui.sub` alone. `tests/table/turned-device.spec.ts`.
 - **The ribbon is where the table is; an open page is what the master reads.** `beginAt` (`gather.ts`), the contents and
   the head of a page go by the ribbon: something shown, played or thrown, or «Дальше», moves it, leafing does not.
 - **A part of the phone's sheet is brought into view with `bring`** (`../player/card-steady.ts`): `player/phone.ts` opens the

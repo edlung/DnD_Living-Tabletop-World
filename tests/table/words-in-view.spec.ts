@@ -70,6 +70,10 @@ test('three to eight heroes leave the small table its words', async ({ page }) =
       [1280, 720],
       [1440, 900],
       [1920, 1080],
+      // A phone, upright and on its side.
+      [320, 640],
+      [390, 844],
+      [844, 390],
     ] as const) {
       await page.setViewportSize({ width, height });
       await expect

@@ -188,11 +188,14 @@
     margin-left: calc(4px - clamp(4px, 0.7vw, 18px));
   }
 }
-/* On a tablet they all do, and are smaller when their row is full. */
+/* On a tablet they all do. */
 @media (min-width: 701px) and (max-width: 1100px) {
   .lfoot .party {
     gap: 4px;
   }
+}
+/* On a tablet and a phone they are smaller when their row is full. */
+@media (max-width: 1100px) {
   .party li {
     width: var(--w);
     min-width: 0;
