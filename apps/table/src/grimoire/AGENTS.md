@@ -86,6 +86,11 @@ presses named in `tests/table/the-book.ts`.
 - **An ornament has room of its own.** The figure at the foot of the fight's left page (`.leaf.figured` in `styles/war-page.css`)
   takes the height its words leave, by the page's grid; nothing measures the words and moves it, for a picture that comes late, a
   fold or a scroll would find it over a press. `tests/table/fight-figure.spec.ts` looks at every turn.
+- **The words round a page stay in view** (2026-12-26, `tests/table/words-in-view.spec.ts`). On an open book the foot of a scene
+  (`styles/book-narrow.css`) gives the small table its words first and puts the heroes who do not fit under it; whether it does so
+  hangs on the width and the number of heroes, never on what lies on the table, or the page would be laid out anew at a press. By candle
+  light (`styles/dress.css`) a page has its own inks and its own, lower light: a colour or a light the day is given needs its night. What
+  stays pale paper then (a letter, the cards of the turns) keeps the day's inks (`--day-red`).
 - **Words round the board are never cut.** The links over it (`.at-war .leaf.r .run`) go on in a second line and the board begins
   under them. What ails the figures lies over the board on slips (`master/board-ails.ts`, `.ails`), along it by a share of its width
   (`--x`), so it ends at the edges with nothing measured. Figures that stand together share one slip, which names them by the number
