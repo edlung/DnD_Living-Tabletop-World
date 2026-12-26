@@ -83,6 +83,9 @@ presses named in `tests/table/the-book.ts`.
   bookmark of its own names the one it lies behind (`BEHIND` in `desk.ts`). What the search found is
   opened by `openAt`: a new kind of page is taught to it, or the search leads nowhere. The sheets of
   paper are `../print/`, dressed by `styles/paper.css`.
+- **An ornament has room of its own.** The figure at the foot of the fight's left page (`.leaf.figured` in `styles/war-page.css`)
+  takes the height its words leave, by the page's grid; nothing measures the words and moves it, for a picture that comes late, a
+  fold or a scroll would find it over a press. `tests/table/fight-figure.spec.ts` looks at every turn.
 - **The frame means one thing**: what stands in it is said aloud (`.aloud`, `.say`). The step the table is
   at has its number ringed. Do not mark anything else with a frame.
 - **Before a page is called finished, ask what the pack holds that it does not show.** Step 5 found
