@@ -5,7 +5,7 @@
  "audience": "18+",
  "pitch": "Море ушло сорок лет назад. По его белому дну ходят ладьи на полозьях, а под коркой соли плавает Белорез — левиафан, чей гребень режет соль, как парус. В Пороге Вдов артели делят будущую добычу ножами прямо по карте дна. Вам достаётся седьмая доля: восемь дней похода, бочки воды, две шлюпки и стойка гарпунов. Соперники ближе зверя — пока вы уверены, что охотники здесь вы.",
  "tone": "Белая тишина, жажда и хруст корки; товарищество на узкой палубе; охота, в которой зверь слушает вас лучше, чем вы его. Гибель видна по последствиям: обломок шлюпки, пустой платок, тишина под полозьями.",
- "duration": "8 сессий; 3 часа: 10 минут начала и сверки листа следа, три сцены по 50 минут (в восьмом вечере 45, 45 и 60), перерыв 20 минут после второй сцены. Отдельного закрытия нет: вечер кончается в третьей сцене.",
+ "duration": "8 сессий; 3 часа: сверка листа, три сцены (сорок–семьдесят минут каждая, точнее под заголовком сцены) и перерыв 20 минут после второй.",
  "cover": "campaigns/dark-fantasy-2026/salt-widows/assets/runtime/cover.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,40 +14,40 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "cba3957aff6aef4c5823770d2b39fa229f73a3958b38aefc84d6001244733cc8"
+   "digest": "59d38df43e60a46f5efebf375365e03ba0c035407afd29bdb550cfb77d7944b5"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "1fb6b332afbf94dd79571e8b048587bc27c8d6d6dfcbcaa369dd09bad8be13e8"
+   "digest": "3b95aa33c1f1a48f3f40dd029b12111d3264282a35db12faf1dc3159c646a2ee"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "d8b83cb7614ad85b5ab5482dce931dc6b2c0d0aab3899023784ce04fcc71f370"
+   "digest": "4eaaa23c2cb6bf6a18c15a8e9c77ed61b28d86dc77d3e6f4a389465ad5232452"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "6b819cc55123c7a0a89a84ffd696d51aa8764b137aeba1cb869df3e3deb9f437"
+   "digest": "09719854d4a94048eac2fa5e88a41b0c73c4c4e705f460f52c66d8c14c888d86"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "f1f0b6e6724e4318bb80f1493413bc300954ca220e86426ad0e7cd8ba3807710"
+   "digest": "0f7105089790953d3ce2ee17fe372d2059fcbf6eec24f906c4d1e3743dbe931c"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "3f7f9f68ee611f51b08f1850e5899d6977c2ef88548eacc5220b9304626f316b"
+  "sha256": "4f0130e637fc9d11d0937020836be8c7b9f8417e6db4b64955fac3dc5e2babb8"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
