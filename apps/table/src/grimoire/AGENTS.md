@@ -86,6 +86,11 @@ presses named in `tests/table/the-book.ts`.
 - **An ornament has room of its own.** The figure at the foot of the fight's left page (`.leaf.figured` in `styles/war-page.css`)
   takes the height its words leave, by the page's grid; nothing measures the words and moves it, for a picture that comes late, a
   fold or a scroll would find it over a press. `tests/table/fight-figure.spec.ts` looks at every turn.
+- **The words round a page stay in view** (2026-12-26, `tests/table/words-in-view.spec.ts`). On an open book the foot of a scene
+  (`styles/book-narrow.css`) gives the small table its words first and puts the heroes who do not fit under it; whether it does so
+  hangs on the width and the number of heroes, never on what lies on the table, or the page would be laid out anew at a press. By candle
+  light (`styles/dress.css`) a page has its own inks and its own, lower light: a colour or a light the day is given needs its night. What
+  stays pale paper then (a letter, the cards of the turns) keeps the day's inks (`--day-red`).
 - **Words round the board are never cut.** The links over it (`.at-war .leaf.r .run`) go on in a second line and the board begins
   under them. What ails the figures lies over the board on slips (`master/board-ails.ts`, `.ails`), along it by a share of its width
   (`--x`), so it ends at the edges with nothing measured. Figures that stand together share one slip, which names them by the number
@@ -113,6 +118,11 @@ presses named in `tests/table/the-book.ts`.
 - **A table may have no phones and throw its own dice** (step 7). Every throw the book asks for takes a number said
   aloud as well (`check.ts` `toldSum`, the fight's keypad, `../dm/fight-vigil.ts` for the saves nobody else makes).
   A hero's hit points are read from one place, `../dm/hero-health.ts`; ask nothing else for them.
+- **A check's card keeps what its step promised.** Many books write «Провал — на карточке проверки» into a «Проверка» step: the
+  scene's line (`Page.check.line`) is then said on that step's card, by `../dm/check-line.ts` (what of the line is this step's, cut at
+  its sentences and outcomes, never reworded) and `master/check-words.ts` (the failure first; after the throw the half that came).
+  Ask `waysNamed` which ways a step offers: one line may set a skill two difficulties, and a step is played by its own.
+  A step that says all itself gets nothing but an advantage no step names. `scripts/table-packs/check-card.test.ts` asks every book.
 - **A rehearsal leaves no trace**: what a page writes with the table while the master tries it out belongs in the list
   of `../dm/rehearsal.ts`, or it stays after the rehearsal.
 - **The table's own fight** (ADR 0121): `master/brawl.ts` over `../dm/own-fight.ts`. Look a fight up with `fightOf`, never in
@@ -131,6 +141,9 @@ presses named in `tests/table/the-book.ts`.
 - **Figures look at each other** (`facing.ts`): nearly every miniature is painted turned to the right, so `looks/facing.json` names
   the pictures that are not (`l` to the left, `f` no side). A new book's figures are looked through once and named there; ask the
   image model for figures turned to the right.
+- **A face is shown whole.** Faces and figures are painted close to the upper edge, so a frame that cuts a picture's height takes
+  `object-position: 50% 0`. A frame for a portrait is at most twice as wide as high: any wider, and the library's faces lose
+  their eyes or chins whatever the position (`.plate.of-person` in `styles/page.css`, `tests/table/whole-faces.spec.ts`).
 - **A story of the master's own** (ADR 0124): `pen/` over `../story/`. The story is `OwnBook` (`../story/types.ts`), and every screen
   gets the `Campaign` that `../story/bind.ts` makes of it: teach a page nothing about it but `campaign.mine`. A change goes through
   `rewrite` (`pen/state.ts`), which keeps it, moves the table's marks (`../story/follow.ts`) and makes the open campaign anew in place;

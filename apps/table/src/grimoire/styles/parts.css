@@ -124,6 +124,91 @@
 .bad {
   color: var(--red);
 }
+/*
+ * Who tries: the heroes of a check, `--cols` in a row at most. The places are even, but one gives way to
+ * a long name, and names that do not fit in one row go on in the next: in no letters do they touch.
+ */
+.who4 {
+  --cols: var(--n, 4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+.who4 li {
+  flex: 1 1 calc(100% / (var(--cols) + 1) + 1px);
+}
+.who4 button {
+  display: grid;
+  justify-items: center;
+  width: 100%;
+}
+.who4 .face {
+  width: min(100%, clamp(48px, 5.8vw, 96px));
+  min-width: 48px;
+  height: auto;
+  aspect-ratio: 1;
+  box-shadow: 0 0 0 2px var(--ink);
+}
+.who4 b {
+  margin-top: 6px;
+  font: 400 1em/1.1 var(--got);
+}
+.who4 small {
+  color: var(--ink-2);
+}
+.who4 .on .face {
+  box-shadow: 0 0 0 5px var(--blood);
+}
+.who4 .on b {
+  color: var(--red);
+}
+.who4 button:hover .face {
+  box-shadow: 0 0 0 4px var(--red);
+}
+/* A narrow page: five stand in one row while their names fit, six in two even ones. */
+@media (max-width: 1100px) {
+  .who4[data-n='6'] {
+    font-size: 0.9em;
+  }
+}
+@media (max-width: 900px) {
+  .who4:is([data-n='5'], [data-n='6']) {
+    --cols: 3;
+    font-size: 1em;
+  }
+}
+@media (min-width: 381px) and (max-width: 700px) {
+  .who4[data-n='5'] {
+    --cols: 5;
+    font-size: 0.86em;
+  }
+}
+@media (max-width: 350px) {
+  .who4 {
+    font-size: 0.9em;
+  }
+}
+/* What a step left to its check's card: the outcome's own word is what the eye looks for. */
+.check-words {
+  display: grid;
+  gap: 8px;
+}
+.check-words + * {
+  margin-top: 8px;
+}
+.check-words h3 {
+  color: var(--ink-2);
+}
+.check-words .lost b:first-child {
+  color: var(--red);
+}
+.check-words .won b:first-child {
+  color: var(--moss);
+}
+.check-words details > div {
+  margin-top: 8px;
+}
 .pen {
   display: grid;
   gap: 2px;
