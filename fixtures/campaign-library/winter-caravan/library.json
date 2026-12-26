@@ -3,9 +3,9 @@
  "title": "Караван Белой Ночи",
  "genre": "Зимнее выживание",
  "audience": "16+",
- "pitch": "Через час после выхода буран ставит обоз «Белая Ночь» в круг на первом подъёме. Четверо саней семенного зерна, шерсти и припасов должны перейти Инейский хребет, а у вас лист: четырнадцать мешков еды, шесть вязанок дров и семь ночёвок до перевала. Каждую ночь вы платите карандашом. За обозом идёт волчья стая — не так, как ходят волки. Последний подъём к перевалу вы пройдёте бегом — и узнаете, сколько людей дошло до Южной Лощины.",
- "tone": "Скрип полозьев, иней на постромках, цепочки следов на насте. Усталые люди считают мешки и вязанки и всё равно отдают последнюю долю тому, кто слабее. Тишина перед карнизом. Страх — от холода, темноты за кругом саней и белого силуэта на гребне, а не от подробностей ран.",
- "duration": "8 сессий; Около трёх часов: три сцены по 50 минут и перерыв 15 минут; в последний вечер сцены 45, 75 и 30 минут; обсуждение границ перед первым вечером",
+ "pitch": "Через час после выхода буран останавливает обоз «Белая Ночь» на первом подъёме. Четверо саней с семенами, шерстью и припасом должны перейти Инейский хребет до новолуния, а у вас лист: четырнадцать мешков еды, шесть вязанок дров, семь ночёвок. Каждую ночь вы платите карандашом. Впереди по той же дороге ушёл первый обоз, и на каждом ночлеге он оставил вам своё число. Рядом бежит волчья стая — не так, как ходят волки.",
+ "tone": "Скрип полозьев, цепочки следов на насте, дым столбом. Усталые люди считают мешки и вязанки, ворчат, спорят на сухари и отдают последнюю долю тому, кто слабее. Страх — от холода, от тишины под снегом и от того, чего кто-то не договорил, а не от подробностей ран.",
+ "duration": "8 сессий; Около двух с половиной часов: три сцены и перерыв 15 минут перед последней; перед первым вечером ещё десять минут на разговор о границах",
  "cover": "campaigns/collection-2026/winter-caravan/assets/runtime/cover.webp",
  "defaultVariant": "6-players",
  "variants": [
@@ -14,26 +14,26 @@
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "21e32052c7b3d3cf45babf78ea408ed404cbcde4fff25c49ae5f56710040cc15"
+   "digest": "c4a8468ec4445ec52bbdaeb545a019d9b99e76e953f81e5b448d889717b94d95"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "de5d8515eab5ab081eed785bf5fd765344fbc32e007153b401baea6e52984aa2"
+   "digest": "d0d09e9cc67304fce5ee2be77da7d899c82cf26cb6a4bc94f47fd3ecb02bcd43"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "c4c28c4813ff3ae0ddbde1b293c020150f2e1b2126916190a8e6c15e4655af5b"
+   "digest": "b1b8e5eecde067bfe25d47f16d1df613f05af06b82b38eb85739a1f738e93f6c"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "b924345ff1e893d7535ae231ac848dcf8eada0cdfe8f01b3deb700a6c958c70e"
+  "sha256": "e17cbffc43a969fba9254534a4b9ac49c07ec621149993aeb8b574391705b058"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
@@ -1790,7 +1790,7 @@
    "sha256": "9e4e6e523b0f1c1ec9799ab51c73866087d7a67afef97c0d9dac801c74728276",
    "originalSha256": "e06aac15a95e9bfd5da64575235b76d1c31e4207d82af23f27774a0cf77eebf4",
    "generated": "2026-11-17",
-   "prompt": "Generate one image and save it as winter-caravan--last-ledge.png in the current directory.\n\nA tabletop battle map, portrait 2:3, seen straight from above (orthographic top-down), of this place: «Последняя Площадка» — Ровная каменная терраса под Мореной, последняя стоянка перед перевалом. Снизу к ней тянется тропа от зимовья; вверх уходит широкая Морена к Белому Желобу. Ветер здесь тише, но костёр виден со всех гребней.\n\nThe first reference image is the exact layout of the playable field: a 12 by 18 square grid drawn in the middle of the canvas filling it. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 12 × 18: столбцы A–L с запада, ряд 1 — северный край. Север — вниз, к зимовью; юг — вверх, к Морене. Ряды 13–18 — ровная каменная терраса Площадки; у западного края, в B13, брошенные сани, обложенные снегом, — укрытие на три четверти. Ряды 1–12 — склон от тропы зимовья; валун в K7 — укрытие на три четверти. Наискось через поле, от C4 до K15, тянется гряда старой морены — труднопроходимые клетки. Отряд стоит на южном краю (ряды 16–18), противники выходят с северного (ряды 1–3).\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
+   "prompt": "Generate one image and save it as winter-caravan--last-ledge.png in the current directory.\n\nA tabletop battle map, portrait 2:3, seen straight from above (orthographic top-down), of this place: «Последняя Площадка» — Ровная каменная терраса под Мореной, последняя стоянка перед перевалом. Снизу к ней тянется тропа от зимовья, узкая, между скал; вверх уходит широкая Морена к Белому Жёлобу. Ветер здесь тише, но костёр виден со всех гребней.\n\nThe first reference image is the exact layout of the playable field: a 12 by 18 square grid drawn in the middle of the canvas filling it. Keep the same composition and positions: every dark or black square is a solid obstacle that blocks movement or gives full cover, every mid-grey square is a low obstacle that gives partial cover, every square with diagonal hatching is difficult ground. Choose obstacles that belong to this place (for example crates, pillars, rocks, machinery, furniture, rigging) and draw them exactly on those squares, at the scale of one square each. Plain light squares are open floor or ground the figures walk on.\n\nWhat this field is, in the campaign's own words (Russian; use it to decide what each kind of square looks like, e.g. hatched squares may be water, rubble, a gap between roofs or a drop, not just rough floor): Поле 12 × 18: столбцы A–L с запада, ряд 1 — северный край. Север — вниз, к зимовью; юг — вверх, к Морене. Ряды 13–18 — ровная каменная терраса Площадки; у западного края, в B13, брошенные сани, обложенные снегом, — укрытие на три четверти. Ряды 1–12 — склон от тропы зимовья; валун в K7 — укрытие на три четверти. Наискось через поле, от C4 до K15, тянется гряда старой морены — труднопроходимые клетки. Отряд стоит на южном краю (ряды 16–18), противники выходят с северного (ряды 1–3).\n\nThe second reference image shows how this place looks; match its materials, colours and mood from above.\n\nNo grid lines, no people, no creatures, no figures, no text, no letters, no numbers, no labels, no compass, no frame. Even soft light from above so the ground reads clearly under game tokens.\n\nMatch one consistent house style: original premium illustrated winter mountain survival for players aged 16 and over, painterly oil and gouache with confident ink lines and crisp readable silhouettes; the Frost Spine, a fictional northern range of cedar and fir valleys climbing to bare rock ribs and wind-scoured snowfields under a short winter day; a caravan of four heavy cargo sledges under pale cream felt tents, drawn by frost-rimed mules in rope harness; textures of crusted snow, hoarfrost on traces, beards and eyelashes, felted wool, tarred hemp rope, birch bark and woodsmoke; palette of snow white and blue-grey shadow, slate and granite grey, deep fir green, felt cream, mule brown and the small warm amber and ember orange of campfires and lanterns; hard cold, wind and silence set against the warmth of small fires and tired people sharing what little they have; every person shown is clearly an adult. Papers, tallies and notches carry only blank or illegible marks. No gore, no wounds, no blood, no anatomy, no injured or suffering animals, no weapons pointed at the viewer, no franchise references, no anime look, no photorealism. No text, no lettering, no numbers, no logos, no watermark, no border.",
    "references": [
     "ref/winter-caravan--last-ledge.layout.png",
     "last-ledge.png"
