@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 import { calm, startFight, tvWindow, typed, slip } from './fight-hand.ts';
 import { importedBook, importedId, putOnShelf } from './imported-book.ts';
-import { begin, openBook, press, seen, still, tab, tool } from './the-book.ts';
+import { begin, fight, openBook, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
  * The book's sheets at hand on every page of an evening: a paper strip among the bookmarks lays them
@@ -153,6 +153,24 @@ test('a ticked box stays ticked at this table', async ({ page }) => {
   await expect(box).not.toBeChecked();
 });
 
+test('a word from another device draws the book anew and leaves the sheet where it lay', async ({
+  page,
+}) => {
+  await withSheets(page);
+  await openBook(page, importedId);
+  await begin(page);
+  await press(page, mark);
+  const read = await scrolled(page, '.loose-text', 500);
+  expect(read).toBe(500);
+  await page.evaluate(() => {
+    document.querySelector<HTMLElement>('.bk-host')?.setAttribute('data-first', 'yes');
+    window.dispatchEvent(new HashChangeEvent('hashchange'));
+  });
+  await expect(page.locator('.bk-host[data-first]')).toHaveCount(0);
+  await expect(sheet(page)).toBeVisible();
+  expect(Math.abs((await lies(page, '.loose-text')) - read)).toBeLessThanOrEqual(2);
+});
+
 test('neither the table nor a phone shows a word of a sheet', async ({ page, context }) => {
   await withSheets(page);
   const tv = await tvWindow(context, importedId);
@@ -216,5 +234,11 @@ test.describe('held in one hand', () => {
     // The right page was open, and it is.
     await expect(seen(page, '.leaf.r .card')).toBeVisible();
     await expect(page.locator('.leaf.l')).toBeHidden();
+
+    // In a fight too, whose page has another foot.
+    await fight(page);
+    await press(page, mark);
+    const box = await page.locator('.loose').boundingBox();
+    expect(box?.height ?? 0).toBeGreaterThan(700);
   });
 });
