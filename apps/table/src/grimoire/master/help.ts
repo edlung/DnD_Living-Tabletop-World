@@ -4,6 +4,7 @@ import { art } from '../look.ts';
 import type { Desk } from './desk.ts';
 import { hintsLeft } from './hints.ts';
 import type { Spread } from './leaves.ts';
+import { hasSheets } from './sheets.ts';
 
 /** «Памятка»: how an evening goes, what every mark of the book does, and the keys. */
 const step = (text: Html): Html => h`<li><div>${text}</div></li>`;
@@ -31,6 +32,7 @@ export function help(desk: Desk): Spread {
       ${desk.campaign.mine ? mark(sign('quill'), 'Перо', 'вверху левой страницы. С ним книга пишется, без него читается и играется.') : ''}
       ${mark(ornament('hand'), 'Рука', 'листает страницы. Сыгранного она не отмечает.')}
       ${mark(h`<span class="mini-ribbon">${picture(desk.look.ribbon())}</span>`, 'Лента', 'лежит там, где сейчас стол. Уйдёте читать вперёд, вернёт «К ленте».')}
+      ${hasSheets(desk) ? mark(h`<span class="sheet-mark mini"><span>Листы</span></span>`, 'Бумажная закладка', 'кладёт поверх страницы листы мастера. Ещё одно касание, и вы там же, где были.') : ''}
       ${mark(h`<span class="mini-glance">${sign('eye')}</span>`, 'Маленький стол', 'внизу слева: то, что сейчас видят все.')}
     </dl>
     <h3>Клавиши</h3><dl class="keys">

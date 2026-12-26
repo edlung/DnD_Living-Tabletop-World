@@ -45,7 +45,8 @@ export function bindKeys(root: HTMLElement, desk: Desk, deeds: KeyDeeds): () => 
       deeds.back();
       return;
     }
-    if (ui.tab !== 'story' || ui.fight || at.closest('summary')) return;
+    // An open sheet scrolls by the keys; the page under it does not turn unseen.
+    if (ui.tab !== 'story' || ui.fight || ui.sheet !== null || at.closest('summary')) return;
     if (event.key === 'ArrowRight' || event.key === 'PageDown') deeds.turn(1);
     else if (event.key === 'ArrowLeft' || event.key === 'PageUp') deeds.turn(-1);
     // A control in focus keeps these two for itself.

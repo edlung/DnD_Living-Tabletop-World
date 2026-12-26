@@ -274,5 +274,12 @@ every evening's opening. Its text is short sections, one a line, each beginning 
 прогон. …» — which evenings a table with less time may skip and what to tell instead). A threshold
 stands there and in the scene that uses it, nowhere else.
 
+The master opens any entry of `table-guide.json` over any page of an evening: the evening's own first, then the master sheet,
+then those of other evenings. What stands before the first `:`, `;` or `,` of a title is the sheet's name in that list («Пир: пять
+вспышек…» is «Пир»), so names of one book differ and are short. The table sets the lines itself: a section's name with its full
+stop or a run of capitals at the head of a line is bold, a line of capitals or of a few words without a stop is a heading, `[ ]`
+(or `☐`) is a box the master ticks, three or more lines cut into the same number of cells by a bar
+with a space on each side are a table.
+
 Not checked by a rule, read by a person: whether a handout's text tells what the table learns only
 later, and a «вчера» inside a letter or a form — most of these are the story's own documents.
