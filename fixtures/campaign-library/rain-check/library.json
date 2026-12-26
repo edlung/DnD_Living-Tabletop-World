@@ -5,7 +5,7 @@
  "audience": "21+",
  "pitch": "Под дождём на Северном кладбище хоронят Савелия Руна, ночного кассира трамвайного парка. Гроб закрыт. В толпе чёрных зонтов вы видите его самого — живого, мокрого, без зонта. Через десять минут вдова нанимает вас найти мужа и звонить ей каждый вечер в 23:00. Его ищут ещё двое: ловцы страхового общества «Точный час» и артель грузчиков, у которой пропал человек. Восемь вечеров, восемь районов Латрена, одна шкала дистанции на столе — и вопрос, кого на самом деле похоронили.",
  "tone": "Погоня в дожде: всегда на минуту позже, всегда под чужим зонтом. Вежливая заказчица, мокрые билеты, неоновые буквы в лужах — и чувство, что за вами идут те же трамваи.",
- "duration": "8 сессий; Около трёх часов: 10 минут начало и шкала дистанции, три сцены по 45 минут, перерыв 15 минут после второй сцены, 20 минут конец вечера и звонок заказчице.",
+ "duration": "8 сессий; Около трёх часов: 10 минут начало и шкала дистанции, три сцены, перерыв 15 минут после второй, 20 минут конец вечера и звонок заказчице.",
  "cover": "campaigns/noir-2026/rain-check/assets/runtime/cover.webp",
  "defaultVariant": "4-players",
  "variants": [
@@ -14,47 +14,47 @@
    "players": 3,
    "label": "3 игрока",
    "file": "packages/3-players.json",
-   "digest": "ede1ff86f9eb0a624e42fa69ae803ff629a9d3693e7f1563019fae0db5bbcc42"
+   "digest": "2417ea8c95d6d2cae9acd29015acbaaf283900f9191a12c794112ac44a746314"
   },
   {
    "id": "4-players",
    "players": 4,
    "label": "4 игрока",
    "file": "packages/4-players.json",
-   "digest": "cbba00bee4229fcfdb61d6f7397bfc60824114d4f25ce7fa44b6d5a52a5d1d0a"
+   "digest": "bb926174c88cf78f0782a59bf894352b008a034a204b8f3bccca8e275da180ce"
   },
   {
    "id": "5-players",
    "players": 5,
    "label": "5 игроков",
    "file": "packages/5-players.json",
-   "digest": "7c48b574d34941f77f09750cd4bcadb6e12f165a5e3c971a481d4ce58c6a9c21"
+   "digest": "791ce5407c9a528429c66a42405395ec2ef9ef1fa8c60b4bfd4c6b9e00af52c7"
   },
   {
    "id": "6-players",
    "players": 6,
    "label": "6 игроков",
    "file": "packages/6-players.json",
-   "digest": "4a3aead35a1cc0247c9021a51ade2156161a81141309bb11b6114500bb09c0fa"
+   "digest": "55814e98900ef7ba09e47495ae43cd373680743078c3e970d139883792aa4982"
   },
   {
    "id": "7-players",
    "players": 7,
    "label": "7 игроков",
    "file": "packages/7-players.json",
-   "digest": "21dc5492637d8b3744ec7a9dd0656533c7bd80640da3eeb9d4d1292d940ec93c"
+   "digest": "f551054867b3a9334c79173cf0eb86356d5ad31da8bc370d4a90b80c50f36586"
   },
   {
    "id": "8-players",
    "players": 8,
    "label": "8 игроков",
    "file": "packages/8-players.json",
-   "digest": "8cf0adf134f67debdccf4bc2052ec1f09a277d6f627c20185d5ab062de4aa8b1"
+   "digest": "49014f72cb010d14f6374c2e45b2c27bfd888a161d1841272c9686888f46e518"
   }
  ],
  "book": {
   "file": "book.json",
-  "sha256": "9929346b2d7b95e1546bca6448e9d3ff2c2bafa46709fe13834839b4cfa1f1ea"
+  "sha256": "62e27cf4e896959216a7f904e4a97beea76f3cb4b2be082efa975e9ac00b81a3"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
