@@ -155,9 +155,22 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `packs/index.json`, `packs/pickings.json`, `sw.js`). With it sixteen steps of eight books name what changes a throw.
   Checked: all 18,970 files by SHA-256, the hosted Lighthouse's 616 as before, every step of the three books opened on the
   site on three sizes. Client, relay and studio untouched.
-- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: written, read by three critics each and by a
-  proof-reader; every step opened on three sizes. Merged and deployed when the checks on GitHub are green, on the owner's
-  standing word for the library's series (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`).
+- Series 13 — «Соляной Меридиан», «Кухня на краю грозы», «Последний перевозчик»: **merged 2026-12-26** (pull request
+  295, main 26d5fa9fa) and **deployed** as static release `26d5fa9faed7`: `b3fdf08e9391` with six files replaced (three
+  books, `packs/index.json`, `packs/pickings.json`, `sw.js`). Checked: all 18,970 files by SHA-256, the hosted Lighthouse's
+  616 as before, every step of the three books opened on the site on three sizes. Client, relay and studio untouched.
+- The fight's pages and the master's sheets — pull requests 292 (the words round the board of a fight are never cut), 293
+  (figures side by side share one slip that says whose conditions they are) and 296 (the book's sheets open over any page
+  of an evening): **merged 2026-12-26** on the owner's «Слить и выложить» (main 8df2cbe94) and **deployed** together as
+  static release `8df2cbe94d50`: `26d5fa9faed7` with five files of the client changed. Checked before the merge on one
+  tree with all three: 1129 unit tests, types, lint, format, 40 journeys of the fight and the sheets in both engines;
+  after it all 18,973 files by SHA-256. Books, relay, studio and the hosted Lighthouse untouched.
+- Series 14 — «Почта Красной Дюны», «Вдовы соляного моря», «Сломанное колесо»: reworked, read by three critics each and a
+  proof-reader (`reports/LIBRARY_ROLLOUT.md`, «Series 14»). «Сломанное колесо» has no `source` folder: its source is
+  `fixtures/campaign-library/broken-wheel/book.json` with the table editions. It goes to the site together with the client's
+  pull requests 297 (words round a page and on the cards of a fight), 298 (the check's card says what its step left to it),
+  299 (whole faces) and 300 (a turned tablet keeps the open step), as the owner chose on 2026-12-26 («Со следующей серией»).
+- Series 15 — «Последняя Орбита», «Караван Белой Ночи», «Атлас Небесных Островов»: being written.
 - «Аббатство спящих шипов» stands earlier in the queue and is taken apart from the
   series: the client ties its paintings to the numbers of its steps
   (`apps/table/src/grimoire/looks/thorn-abbey.ts`).
