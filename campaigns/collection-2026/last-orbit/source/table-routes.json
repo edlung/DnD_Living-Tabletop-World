@@ -26,7 +26,7 @@
     "encounter": "block-search",
     "followup": {
       "location": "communal-mess",
-      "choice": "За Длинным столом ищем Якова и Розу по десяти лицам, нарисованным за ночь."
+      "choice": "Ведём Якова и Розу к Илоне сами: это отлучка."
     },
     "stakes": "wound"
   },

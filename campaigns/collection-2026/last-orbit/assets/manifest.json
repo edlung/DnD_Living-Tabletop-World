@@ -953,7 +953,7 @@
       "generated": "2026-11-14",
       "source": "codex-cli imagegen",
       "originalFile": "last-orbit-2026-11-14/out/spare-tank.png",
-      "revealFromEvening": 6,
+      "revealFromEvening": 3,
       "subjects": [
         "spare-tank"
       ],
@@ -977,7 +977,7 @@
       "generated": "2026-11-14",
       "source": "codex-cli imagegen",
       "originalFile": "last-orbit-2026-11-14/out/knock-code.png",
-      "revealFromEvening": 6,
+      "revealFromEvening": 3,
       "subjects": [
         "knock-code"
       ],
@@ -1001,7 +1001,7 @@
       "generated": "2026-11-14",
       "source": "codex-cli imagegen",
       "originalFile": "last-orbit-2026-11-14/out/duty-card.png",
-      "revealFromEvening": 6,
+      "revealFromEvening": 7,
       "subjects": [
         "duty-card"
       ],
