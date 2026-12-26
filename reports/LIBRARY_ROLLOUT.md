@@ -55,17 +55,17 @@ a point; nobody has played these books at a table.
 | 44  | dark-fantasy-2026/salt-widows       | 7/6/8/7/5/6 | 8/7/9/9/7/6  | 14     |
 | 45  | collection-2026/last-orbit          | 7/7/8/8/6/5 |              |        |
 | 46  | collection-2026/winter-caravan      | 7/7/7/6/5/6 |              |        |
-| 47  | collection-2026/sky-archipelago     | 7/5/8/8/7/6 |              |        |
+| 47  | collection-2026/sky-archipelago     | 7/5/8/8/7/6 | 8/8/8/8/7/7  | 15     |
 
 Findings only (all four of plot, twists, branches and play at 6 or higher):
 
-| Book                               | Before      | Series |
-| ---------------------------------- | ----------- | ------ |
-| noir-2026/rain-check               | 6/6/8/8/6/7 |        |
-| dark-fantasy-2026/marrow-crown     | 7/7/6/8/6/6 |        |
-| collection-2026/clockwork-carnival | 7/6/8/8/7/6 |        |
-| fantasy-2026/mountain-wedding      | 8/6/7/8/7/6 |        |
-| shelf/ravenford                    | 8/8/9/9/7/8 |        |
+| Book                               | Before      | Last reading | Series |
+| ---------------------------------- | ----------- | ------------ | ------ |
+| noir-2026/rain-check               | 6/6/8/8/6/7 |              |        |
+| dark-fantasy-2026/marrow-crown     | 7/7/6/8/6/6 | 8/8/8/8/7/7  | 15     |
+| collection-2026/clockwork-carnival | 7/6/8/8/7/6 | 7/7/8/9/8/8  | 15     |
+| fantasy-2026/mountain-wedding      | 8/6/7/8/7/6 |              |        |
+| shelf/ravenford                    | 8/8/9/9/7/8 |              |        |
 
 ## Series 1 (2026-12-24)
 
@@ -436,6 +436,42 @@ team that counts before each hour what is still short nearly always gets both th
 
 Checked as before; every step opened in the client on a laptop, a tablet and a phone (301, 353 and 112) without an error.
 
+## Series 15 (2026-12-26)
+
+| Book                      | Review      | First critic | Second critic | Third critic | Findings of the critics (the writers' count) | Checks that could be skipped for nothing |
+| ------------------------- | ----------- | ------------ | ------------- | ------------ | -------------------------------------------- | ---------------------------------------- |
+| «Атлас Небесных Островов» | 7/5/8/8/7/6 | 7/7/8/8/6/6  | 8/7/8/8/8/7   | 8/8/8/8/7/7  | 89 closed; the proof 22                      | 13 → 0                                   |
+| «Карнавал Заводных Масок» | 7/6/8/8/7/6 | 7/7/8/8/6/6  | 7/7/8/9/8/8   | —            | 56 closed; the proof 37: 36 closed, 1 left   | 22 → 0                                   |
+| «Корона из чужих костей»  | 7/7/6/8/6/6 | 7/8/8/8/6/7  | 8/8/8/8/7/7   | —            | 58 closed; the proof 24                      | 18 → 0                                   |
+
+From this series on the books go out as they become ready, three at a time, and not in the order of the queue. «Атлас» was designed anew; «Карнавал» and
+«Корона» were repaired by the findings of the review, with two critics each. The last critic's scores are from before the last round of repairs and the proof.
+
+- **«Атлас Небесных Островов»** — a regatta that nobody remembers was once work: eight sails the whole way round hold the islands upright for a year. The judge
+  buys crews to fill the eight and has written down the winner beforehand; the «false» arrows are the true ones, turned at night by the woman everybody calls a coward.
+  On the last morning a place in the race is paid for the rounds, and the Crown stands, lies down at sunset or goes at noon by their number.
+- **«Карнавал Заводных Масок»** — seven evenings of loot fit together into the eighth, on which a copper goose is swapped while the hall counts to a hundred. The host answers exactly
+  what was said at the wagon, because a friend was frightened for his grandmother; what the friend does at the hatch follows from two deeds of the table and from nothing else.
+- **«Корона из чужих костей»** — the crown is the nest of a living thing, and its voices are bait. To break the cup silences the dead for ever, to fell the carcass leaves them in whoever strikes last;
+  each of the two is asked for by somebody with a reason. Turning back is an honest end, and the fight it leads to can now be won.
+
+Care for the people at the table. «Корона» is for adults and was read as somebody who has buried a person: nobody has to speak for a dead man, a gesture is enough, and each heavy place is
+announced by a card laid face down. In «Карнавал» a child may be frightened for the grandmother, so the friend confesses early in the soft variant (she is still watched: the book has no version without the guard).
+In «Атлас» a loss at sea or in the air is asked about before the first game. Words that sounded like today's news («наша земля», «уехал за Рубеж») are gone from everything the players hear.
+
+**What the last critics found** was again the sheet of the last evening: a word with two meanings («шов раскрыт»), an enemy in a place nobody had told him of, a price said in one place and not in another.
+One critic proved by counting that the fight after turning back could not be won by any table («Корона»); it was reckoned anew by the writer and, apart from him, by the coordinator.
+
+**Taken away rather than explained:** averaged odds of the Crown (now an exact table), a loss nobody could see before noon, the DM's announcement of who tells tales, a captain who waited in a leg nobody
+had named to her, a sheet's word for two different moments.
+
+The odds are models tuned by the same writers who wrote the rules: no table has played the books.
+
+On the studio's pages today's master's sheets stand on their evenings in all books, and an old condition no longer stands beside a new consequence (78 in 17 books). The first version of that change had also taken
+three general pieces of advice off the pages of 42 books; it was noticed before anything was pushed, and all 150 are back word for word.
+
+Checked as before; every step opened in the client on a laptop, a tablet and a phone (346, 465 and 457) without an error.
+
 ## Forks of meaning
 
 Until 2026-12-25 the owner chose on question cards (`reviews/OWNER_LIBRARY_ROLLOUT_2026-12-24.json`). Since then the recommended
@@ -565,3 +601,16 @@ variant is taken without a card and written here with the one not taken.
 | broken-wheel         | What does it cost to bring the letter whole?                            | The inn, unless somebody speaks first                                                                                              | Nothing, as before                                                              |
 | broken-wheel         | Can Вальд come back?                                                    | Yes, as a witness                                                                                                                  | He runs or is taken, as before                                                  |
 | broken-wheel         | Can the postscript be cut off?                                          | No, the seal goes with it                                                                                                          | A cut letter with three mornings of its own, too much for a first DM            |
+| sky-archipelago      | Who turns the arrows, and what is behind the word «струсила»?           | Гедда, back to the old full way; her sharp turn saved a crew and laid the School on its side                                       | The judge, as before; a helper who wants to teach a lesson                      |
+| sky-archipelago      | Where did the prize go?                                                 | It was spent on the crews themselves, the heroes too                                                                               | Embezzled, as before                                                            |
+| sky-archipelago      | What is the Great Round?                                                | Work that became a race: eight sails the whole way round hold the islands                                                          | Only a regatta, as before                                                       |
+| sky-archipelago      | What are the three endings about?                                       | Whether the Crown stands, by the number of rounds the table has earned                                                             | Place and rescue, as before                                                     |
+| sky-archipelago      | Why not fly round after the finish or the day before?                   | The sky is wound on one morning of the year, from the bell till noon                                                               | Rounds count at any time till sunset                                            |
+| sky-archipelago      | What loss is seen in the last race?                                     | One man, by name, who held the wedge                                                                                               | A group more at noon, which nobody sees                                         |
+| sky-archipelago      | Why raise your own ribbon when five rounds are there?                   | Each round above five gives the islands something more                                                                             | A die in the mist that may take a round away                                    |
+| sky-archipelago      | Is Гедда's confession at the glove one of the three words?              | Yes                                                                                                                                | No, it is free; then the last morning is much easier                            |
+| clockwork-carnival   | Does the host know of the second goose?                                 | No, Феликс kept that one thing back and does not know why                                                                          | He knows everything, and the plan of evening 7 falls                            |
+| clockwork-carnival   | Who says that Феликс tells tales?                                       | The players put it together; the DM only asks what he shall hear about tomorrow                                                    | The DM on evening 7, as before                                                  |
+| marrow-crown         | What do the dead in the crown want?                                     | One asks not to be put out before a word home, another for silence; both ways to win have their price                              | To break the cup is simply better                                               |
+| marrow-crown         | May one turn back half-way?                                             | Yes: an honest ending with full pay                                                                                                | No, rails to the bottom, as before                                              |
+| marrow-crown         | What makes the last fight frightening?                                  | More cracks are needed; no new rule                                                                                                | The nest heals while a hero lies                                                |
