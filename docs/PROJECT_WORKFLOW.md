@@ -195,10 +195,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   of its steps.
 - With it every book of the library is reworked but two, which the owner left out: «Маяк» (6/5/8/8/5/6 in the review) and
   Hollowmere.
-- «Маяк Между Ветрами» was reworked after the series in its own session, 2026-12-26 (`reports/LIBRARY_ROLLOUT.md`, «Маяк Между
-  Ветрами»: 6/5/8/8/5/6 → 8/9/8/9/7/8 at the last reading). An open pull request: its merge and deployment wait for the owner's
-  word, and so does the question whether the portable edition takes the new text. `editions/lighthouse` and the hosted
-  `/lighthouse/` pages are unchanged.
+- «Маяк Между Ветрами» was reworked after the series in its own session (`reports/LIBRARY_ROLLOUT.md`, «Маяк Между Ветрами»:
+  6/5/8/8/5/6 → 8/9/8/9/7/8 at the last reading): **merged 2026-12-26** (pull request 307, main ffed6de69, CI green on the
+  request) and **deployed** as static release `ffed6de697b0` on the owner's «Да, сливай»: `9f6f0659ad45` with seven files
+  (`packs/lighthouse/book.json`, `packs/index.json`, `packs/pickings.json`, `index.html`, `sw.js`, two assets: the client carries
+  this book's outcomes). Checked: all 18,981 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps`
+  passes), every step (423) opened on the site on three sizes. Relay and studio untouched. Whether the portable edition takes the
+  new text is not answered yet; `editions/lighthouse` and the hosted `/lighthouse/` pages keep the former one.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
