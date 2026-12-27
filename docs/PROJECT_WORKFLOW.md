@@ -232,7 +232,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   changed. Checked: all 18,660 files by SHA-256, 610 portraits decoded on the site and no head cut in 588 frames, ten journeys, the
   hosted Lighthouse (616 files). Relay and studio untouched.
 - The same words allowed what is further on the list: 252 finds of the 36 books, four battle maps, the things of «Пропавший караван». Done
-  the same evening with a way to show them (ADR 0129). **Their merge and their deployment wait for the owner's word.**
+  the same evening with a way to show them (ADR 0129). **Merged and deployed 2026-12-27** on his «да» (pull request 316, main 4fc41d043,
+  CI green): static release `4fc41d0435b4` = `94f5938f4d02` with 609 files changed or new. Checked: all 19,185 files by SHA-256, every one
+  of the 252 finds laid on the table on the site, 22 journeys, the hosted Lighthouse (616 files). Relay and studio untouched.
+- The same «да» allowed the texts of the finds that disagree with their scenes to be mended (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`).
+  **Their merge and their deployment wait for the owner's word.**
 
 ## Request — what the library's roll-out left, 2026-12-27
 

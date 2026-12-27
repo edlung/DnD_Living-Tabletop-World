@@ -1,33 +1,44 @@
-# Where a find's words do not agree with its scene (2026-12-27)
+# Where a find's words did not agree with its scene (2026-12-27)
 
 Four readers chose the finds to be painted and compared what is read aloud (`appearance`), what it means (`statement`), how it is found
-(`discovery`) and the scene. Nothing was mended here: the pictures follow what is read aloud. Each line is `book/key`.
+(`discovery`) and the scene. The owner's «да» of the same day allowed the places to be mended. The pictures were painted from what is read
+aloud, so the other text follows it; story, numbers used in play, difficulties and choices are as they were. 42 fields in 20 books and one step moved, carried
+into every copy by `scripts/campaign-text/spread.py`. Each line is `book/key`.
 
-- ash-tithe/ash-trail: appearance: one tail of sparks to one suit; evening 5: the tail is forked, hunters from two sides.
-- ash-tithe/empty-brazier: the gauntlet's print is on one handle; Верал says he lifted it by both.
-- black-sun-forge/unused-rim: how much of the third casting is closed: two thirds (scene) or a gap of two fingers (letter, cooling-seam).
-- bellwether-hollow/stone-return: a palm print every ten steps; discovery: see where they are frequent and where rare.
-- cedar-tournament/shared-stop: nail and holes on the gate; the ending of evening 1: on a board.
-- counterfeit-spring/semyon-offer: measurements in the margin; the handout: a sentence.
-- basalt-bloom/outer-path: the house at the bottom of the sheet, the line goes «down» from it.
-- absent-voters/personal-objection: three entries under every name; the handout: No. 2 and 7 have fewer.
-- absent-voters/position-letter: two sheets folded together; the scenes: the letter under Фарен's mug, the refusal in Крам's case.
-- copper-canyon/next-morning-board: hours in words; the scene's title: «под девяткой».
-- dungeon-sanctuary/night-slate: seven cushions «по две».
-- dungeon-sanctuary/sound-bowls: cups in three niches; the read-aloud of evening 3: on the table by the note; the flags still lean / rise at three.
-- dungeon-sanctuary/shoulder-chalk: the strange arrow on the posts; the scene: on the slab by the arch.
-- familiar-school/flag-turn: one straight path; the scene: from three sides.
-- dream-orchestra/levon-samples: chalk marks on the stand; the master's note: on its underside.
-- impossible-fair/sevra-testprint: key and leaf together; the scene: each from its own end.
-- lantern-court/wing-plan: the title of the scene: four pebbles; the scene lays out five.
-- unwritten-god/shadow-rim: the paving INSIDE the arc is whole; the scene sends people «где плитка цела» (the safe side may be read the wrong way round).
-- unwritten-god/dust-cart: ruts from the cart to the canopy; the scene: beside the canopy, creeping with the sun.
-- unwritten-god/moving-sun: charcoal rays; the handout: marks of three colours.
-- storm-kitchen/paired-sample: the middle of the ring is empty; the scene opens with Ун sitting in it.
-- winter-orchard/silver-bowl: the honeycomb on the rim is only in the scene.
-- strike-fund/yard-contact-sheet: 14:50 against «без пяти три». strike-fund/six-band-sleeve: button on the inner pocket / on the last compartment.
-- three-magicless-days/curtain-gap: 300 by the morning / by noon of day three.
-- small-banner/spare-sheet: the sheet lies on the garden box; the scene: Оба carries it out.
-- rain-bureau/stage-timer: the cord hangs down; evening 4: it runs up. rain-bureau/cafe-timeline: a photograph of the puzzle; evening 2: the puzzle itself.
-- seventh-negative/ready-circuit: dust on the cover; evening 4: under it; the button on the tower.
-- root-city/side-growth: discovery and statement speak of another plate. root-city/local-figures: twelve dots only in the statement.
+## Mended
+
+- **unwritten-god/shadow-rim** (it could mislead the table): the slab under the shadow stays whole, so «где плитка целая» sent people under
+  the whale. The safe side is now the light, past the edge of the shadow, in Орсат's words, the end of the scene and Лада's part.
+- unwritten-god/moving-sun: the handout named marks of three colours; now those that are drawn on the floor in charcoal.
+- **dungeon-sanctuary/night-slate**: seven cushions «по две»: three pairs and the seventh apart.
+- dungeon-sanctuary/sound-bowls: the cups stand in the three niches in the read-aloud too; the flags lie until somebody sets them up, the
+  draught blows from half past twelve to three. shoulder-chalk: the strange arrow is on the slab by the arch, as in the scene.
+- ash-tithe/ash-trail: at the steps the spark had one tail, as painted, now it is forked. empty-brazier: Верал took it by one handle.
+- black-sun-forge/unused-rim, cooling-seam: the third casting has a gap of a third, taken earlier; at the sun itself it is two fingers now.
+- bellwether-hollow/stone-return: look where there is one palm and where two, not where they are frequent.
+- cedar-tournament/shared-stop: the light falls on the boards of the gate.
+- counterfeit-spring/semyon-offer: the measurements and the figure circled twice are on the card, in the handout and in the last evening.
+- basalt-bloom/outer-path: the line goes on, not down, through the middle of the mountain.
+- absent-voters/position-letter: two sheets, no longer folded together.
+- familiar-school/flag-turn: they ran from three sides and met on the ridge.
+- dream-orchestra/levon-samples: the chalk is on the stand. impossible-fair/sevra-testprint: key and leaf are seen at once.
+- storm-kitchen/paired-sample: the empty ring is found when Ун has got up; the step stands at the end of the scene.
+- winter-orchard/silver-bowl: the honeycomb glimmers on the rim in the read-aloud words too.
+- strike-fund/yard-contact-sheet: ten to three everywhere. six-band-sleeve: the button is on the inner pocket.
+- three-magicless-days/curtain-gap: three hundred by the morning of the third day.
+- small-banner/spare-sheet: Оба holds the sheet spread out.
+- rain-bureau/stage-timer: the cord goes up to the ceiling. cafe-timeline: the photograph of the puzzle and the puzzle itself lie side by side.
+- seventh-negative/ready-circuit: the dust is on the cover.
+- root-city/side-growth: which plate is compared with what. local-figures: the twelve rings are on the third piece of the drawing.
+
+## Looked at again and left
+
+- absent-voters/personal-objection: some of the three lines say «строки ещё нет»; three lines all the same.
+- copper-canyon/next-morning-board: «под девяткой» stands only in the scene's title and the evening's goal, which players do not see.
+- lantern-court/wing-plan: Мора lays out four pebbles and adds the fifth when somebody asks; the picture shows all five.
+- unwritten-god/dust-cart: the ruts of the cart and the stripes by the canopy are two different traces.
+
+## For the owner
+
+- seventh-negative, evening 4: Павел says of the performer «Он сверху нажимает, что готов». If there were a second button on the tower, the dust
+  on the desk's cover alone would not prove that nobody answered. The label and the setup act still prove it. Not touched: it would be a new fact.
