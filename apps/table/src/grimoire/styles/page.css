@@ -106,6 +106,13 @@
     0 0 0 3px var(--gold),
     var(--fall-l);
 }
+/* On the narrowest phone a long word of the name still stands clear of the seal's own. */
+@media (max-width: 350px) {
+  .plate figcaption,
+  .plate .toTable {
+    font-size: 0.86em;
+  }
+}
 .how {
   display: flex;
   flex-direction: column;

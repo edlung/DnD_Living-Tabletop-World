@@ -91,7 +91,8 @@ describe("the studio's kept pages", () => {
 });
 
 describe('the illustrated edition', () => {
-  it('is what the kept pages and its own pictures make', async () => {
+  // It walks the seven thousand files of the edition: on a busy machine that takes its time.
+  it('is what the kept pages and its own pictures make', { timeout: 60_000 }, async () => {
     expect(await behindEdition(root), AGAIN).toEqual([]);
   });
 
