@@ -632,7 +632,8 @@ All but one are taken, three in another way than proposed; not taken: the motive
 (half of them in «Вдовы соляного моря»), and one paragraph of the Lighthouse's guide still told the former plot. Both stood only on the
 kept pages, never in the game.
 
-**Checked:** 1,374 unit tests, types, linter, format, context budget, the audit of texts; every one of the 1,203 pages opened at 390 and 1440
+**Checked:** 1,374 unit tests, types, linter, format, context budget, the audit of texts; every step of «Карнавал» (471) opened in the client on a
+laptop, a tablet and a phone without an error or an overflow; the four journeys of the editions against the built site; every one of the 1,203 pages opened at 390 and 1440
 px without a missing file; today's texts looked for in the edition one by one. Of the plates 112 were compared with today's scenes
 («Приговор под копирку», «Десятина пепельных колоколов», «Маяк»): places and things that fit, but for three of the Lighthouse, whose story
 changed most (evening 10 opens on a house in the snow, not a glass palace; its third scene shows an engine, not the cassette; the guard of

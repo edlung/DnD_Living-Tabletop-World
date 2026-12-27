@@ -51,5 +51,5 @@ test('illustrated books are linked and optional files stay out of the first down
   await books.locator('a[href="lighthouse.html"]').click();
   await expect(books.locator('h1')).toContainText('Маяк Между Ветрами');
   await books.locator('a[href="../lighthouse/guide.html"]').click();
-  await expect(books.locator('body')).toContainText('Личные истории и развилки');
+  await expect(books.locator('body')).toContainText('Если партия изменила план');
 });
