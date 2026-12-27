@@ -480,17 +480,10 @@
         "judge-rue"
       ],
       "file": "npcs-judge-rue.webp",
-      "sha256": "cac4215ba8fd2989403397501a0e98d67faf53af7db91c9e98f01281f2f16165",
-      "originalSha256": "b9ce10b2e6abdaec719434385968515275e57c4b8bb64eb396b3c85ca856ab10",
-      "generated": "2026-11-22",
-      "sheet": "cedar-tournament-npcs-0",
-      "cell": 2,
-      "crop": {
-        "left": 523,
-        "top": 11,
-        "width": 247,
-        "height": 375
-      }
+      "sha256": "6f38dc8061402bda3d70effb769887507cef924fec58ec26e76f9f000f1c358a",
+      "originalSha256": "adc65643a738411ac20e63aedf5ddd8c7edc22a87701aff79a6b3f7ccb2d32d1",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/cedar-tournament--judge-rue.png"
     },
     {
       "key": "sen",
@@ -500,17 +493,10 @@
         "sen"
       ],
       "file": "npcs-sen.webp",
-      "sha256": "2ae12608d27b79179358d0e9d45abb21c3c9a4bb9e57a9608f7a6b1193cc6cfc",
-      "originalSha256": "b9ce10b2e6abdaec719434385968515275e57c4b8bb64eb396b3c85ca856ab10",
-      "generated": "2026-11-22",
-      "sheet": "cedar-tournament-npcs-0",
-      "cell": 3,
-      "crop": {
-        "left": 958,
-        "top": 15,
-        "width": 241,
-        "height": 371
-      }
+      "sha256": "b2964873937eaf30189a4cf8c1311451437abf1adacfb4e1070f3a46ab401e7f",
+      "originalSha256": "60668e5ee5ce8d6e7b3d73d5af4293583ee79949da59396507bf1515ba5c2cde",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/cedar-tournament--sen.png"
     },
     {
       "key": "daro",

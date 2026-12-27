@@ -1,0 +1,181 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "asya-spoon",
+      "title": "Ася Красная Ложка",
+      "file": "asya-spoon.webp",
+      "sha256": "322866a044d740d8e32c4228eff0977b100bbe6f0151ae5e39d42f2343376de4",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/asya-spoon.png",
+      "originalSha256": "d43c2e218c0de8926476f3008daa47cba4212f169645a351d9fd79404a4e413c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ася Красная Ложка (a woman, 24 years old, Хранительница рабочего пространства и тяжёлых подносов). Медные застёжки на фартуке, короткие волосы и широкая деревянная ложка за поясом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tim-seam",
+      "title": "Тим Округлый Шов",
+      "file": "tim-seam.webp",
+      "sha256": "e1be80923a73f6e2127c1aa85d6d8319b8873286a6ed5847b0ffaa5191ea3c51",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/tim-seam.png",
+      "originalSha256": "93815c8e04e4bdf247953ad60ab03b8f48550ea492933e54dd0ea5c837517fc8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тим Округлый Шов (a man, 17 years old, Изобретатель подач и распорядитель общих запасов). Карманы с цветными карточками, мягкие ботинки и нарисованные на рукаве мерные кружки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mira-threshold",
+      "title": "Мира Тёплый Порог",
+      "file": "mira-threshold.webp",
+      "sha256": "331302b648776d8b7bb3781e9adabf64e4d43fa7ed6074c02afa87fd40ece85e",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/mira-threshold.png",
+      "originalSha256": "a845f3336a914b066fe9feee3f0a18238295ae18de27d56d1df492d9d8a884b9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мира Тёплый Порог (a woman, 31 years old, Хозяйка встреч и толковательница просьб). Накидка цвета печёного света, круглый значок открытой двери и блокнот с крупными полями.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nel-steam",
+      "title": "Нэл Лиловый Пар",
+      "file": "nel-steam.webp",
+      "sha256": "02bb047cc2685a9978403a46711197446353832f79a725a890bf8da8150e65cb",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/nel-steam.png",
+      "originalSha256": "934dadb2cbc7c612882a762f0bc39b2f23ec957dcbe21513e4b9610360e8ab79",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нэл Лиловый Пар (a man, 19 years old, Исследователь свойств фантастических продуктов). Фиолетовая косынка, прозрачные пустые чаши и мел на всех пуговицах.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nWhat this picture MUST show: The old portraits were wrong about the sex. This is a young MAN of 19 with a clearly male face, a stronger jaw, light stubble and short curls, the violet kerchief tied as a cook's bandana; the empty clear bowls and the chalk on the buttons stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "yar-tray",
+      "title": "Яр Широкий Поднос",
+      "file": "yar-tray.webp",
+      "sha256": "9d7877be153e6c4f56f548318ae59d3c4648fd03443f1853edefba487494b51b",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/yar-tray.png",
+      "originalSha256": "c4c5e44528686247a89c9e4028b3019214392a7c1586c7da755b79df95e215c8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Яр Широкий Поднос (a man, 46 years old, Мастер мебели и спокойной подачи). Серебряная прядь, штаны с широкими коленями и поднос, расписанный весёлыми стрелками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ruta-ribbon",
+      "title": "Рута Семь Лент",
+      "file": "ruta-ribbon.webp",
+      "sha256": "242b9af7e3aef4d817ccf138bf70a0a176f245f47fb47e6b7d1de12aa7aeda52",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/ruta-ribbon.png",
+      "originalSha256": "ca6c9f9e5d54d7f9e69c98ce9d716789d153ab012a88ac84fc6a588b8347be3e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рута Семь Лент (a woman, 22 years old, Связная между столами и придумщица понятных знаков). Разноцветные ленты на запястьях и жилет с плоскими карманами для карточек.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sev-bench",
+      "title": "Сев Удобная Скамья",
+      "file": "sev-bench.webp",
+      "sha256": "e445f8befa86e2aec23c51fa478d65482f97d23cf54b6277b187aae2f83415d7",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/sev-bench.png",
+      "originalSha256": "9d4bdb0ad2dc7df3141e7566fe94fe566c909a58b5b5e61c4a705d8e4ba126ed",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сев Удобная Скамья (a man, 16 years old, Помощник отдыха и маленьких повседневных удобств). Зелёный шарф, мягкая сумка с подставками и значок маленькой скамьи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "olsa-cup",
+      "title": "Ольса Незаконченная Чашка",
+      "file": "olsa-cup.webp",
+      "sha256": "100e51a8a51ff736c06367bf3da8241a4fecea311de9f0c8796b83d85e2a05b1",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/olsa-cup.png",
+      "originalSha256": "e4bd7eae591c5808bf7d140bfba820f03518f34744e781e5184ca51d42819b7c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ольса Незаконченная Чашка (a woman, 67 years old, Собирательница необычных вкусов и новичок этой кухни). Белые завитки волос, яркая куртка и чашка с намеренно неровной ручкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "illa-light",
+      "title": "Илла Световей",
+      "file": "illa-light.webp",
+      "sha256": "5a56fc2fc1f8353c31f466db7280de16acbdf468aa47967613505e8746f7863f",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/illa-light.png",
+      "originalSha256": "28bcbc97972a9d28644cb5ce3b4cbc863bf08f067491bba7cdecfbc381ef0be1",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Илла Световей (86 years old). Высокий дух в движущихся полосах золотого света; вместо пальцев расходятся мягкие лучи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сад тёплых раковин».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "un-edge",
+      "title": "Ун Тихая Кромка",
+      "file": "un-edge.webp",
+      "sha256": "58a71a98a4920580a910c3b373320b68c01c50efa947533ca3dbc135c54c6e4b",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/un-edge.png",
+      "originalSha256": "8ebf5b3bb543934a86a0bc4cdd9bf4011c4a31948ffec3b1d3b7a42e6b89e40a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ун Тихая Кромка (103 years old). Невысокий многогранный дух; внутри его прозрачного плаща неподвижно отражается небо.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Чаша неподвижности».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "frel-steps",
+      "title": "Фрель Семишаг",
+      "file": "frel-steps.webp",
+      "sha256": "dfa36938520ad8014ebaf8da190d9b4eb1ee14bb2b334dcbabe6bd85f42979eb",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/frel-steps.png",
+      "originalSha256": "cae20b332aa1c32e427e525244e98f58e51ddf1a2de4246fbd123bd0dd70e7b0",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Фрель Семишаг (42 years old). Дух из полупрозрачных лент; его шаги остаются маленькими кругами в воздухе.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ступени мягкого порыва».\n\nWhat this picture MUST show: The old portraits were wrong about the sex. This is a MALE spirit of the wind, about forty, with a clearly male, lively, tired face, a broader neck and jaw; the translucent ribbons of air and the small rings left by his steps stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "oru-depth",
+      "title": "Ору Тихая Глубь",
+      "file": "oru-depth.webp",
+      "sha256": "06aab85ea5ddadaada36771f873b26057ef598b1365de38fa046efab5d5c7259",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/oru-depth.png",
+      "originalSha256": "80b220ebf09ff50cb48b118f29372a986a01ec8db1420c35d3bdd7bd846dfc73",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ору Тихая Глубь (212 years old). Плотный округлый дух со спокойными углублениями на поверхности; рядом с ним слегка пружинят облака.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сад упругих облаков».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ezga-shelves",
+      "title": "Езга Пять Полок",
+      "file": "ezga-shelves.webp",
+      "sha256": "884cc4ec90548cbf84d31afc3b8953b293cdf431c39fe1f4ec35c0cffadb5478",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/ezga-shelves.png",
+      "originalSha256": "a3cecbcef20c171d56954905f0309bc8a8aa8d882b4e886db75e51ca0614b7a9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Езга Пять Полок (51 years old). Человек с короткой серебристой косой и пятью маленькими полочками на переносной стойке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Рынок невозможных вкусов».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ganna-shadow",
+      "title": "Ганна Тенешов",
+      "file": "ganna-shadow.webp",
+      "sha256": "eba62a3bd1931325a396aab50e026b01c17eb4815054fa9b7b9908e6b706ea0e",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/ganna-shadow.png",
+      "originalSha256": "1e6b063b5a69b60cc0983a40646061c75fb2840debda8fec7d6b9b6d92aaa082",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ганна Тенешов (38 years old). Человек с узорными напёрстками, широкими рукавами и лёгким облачным полотном на плече.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ткацкие навесы тени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tinn-sample",
+      "title": "Тинн Неровный Образец",
+      "file": "tinn-sample.webp",
+      "sha256": "43a26fd306cdeb0fb74a6daaeb1aa052a581eb94927e17a758e2331d9090b054",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/tinn-sample.png",
+      "originalSha256": "8a243dfbc0f064460a767cc27b5945578007acbfafdafdbf198c9607bc5b9882",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тинн Неровный Образец (67 years old). Маленький глиняный дух с широким планшетом и завитками вместо бровей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната проб».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ovelna-apron",
+      "title": "Овелна Два Фартука",
+      "file": "ovelna-apron.webp",
+      "sha256": "c3d571be2dbe8ab9bce546b65cc0e4bad7974356489a647b42244b9af0a060c3",
+      "originalFile": "portraits-2026-12-27/out/storm-kitchen/ovelna-apron.png",
+      "originalSha256": "05824450c198e526692fb4b63731425c28e1c73dfac9fcba022886d5b7961985",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Овелна Два Фартука (59 years old). Человек с двумя фартуками разных цветов, удобной тростью и маленькой доской заказов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Кухня «Четвёртая ложка»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

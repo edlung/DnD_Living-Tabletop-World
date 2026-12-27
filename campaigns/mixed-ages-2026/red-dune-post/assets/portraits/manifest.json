@@ -1,0 +1,192 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "asya-krug",
+      "title": "Ася Круг",
+      "file": "asya-krug.webp",
+      "sha256": "39dc8924e07cf5b8399ab3fb958bcac7a55ecf82b741f2e1bb3058933931a22e",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/asya-krug.png",
+      "originalSha256": "d3b46665917a22fe101dea3b440b3ab293d6272d7b9233f80fb79daffab1104a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ася Круг (a woman, 16 years old, Курьер, который умеет держать общий темп). Янтарная куртка с нашивками маршрутов, короткие тёмные волосы и складной щит курьера с отражающей кромкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tim-nero",
+      "title": "Тим Неро",
+      "file": "tim-nero.webp",
+      "sha256": "30b6abe68bd64877b7d327ae1adc21cb465e3634893873ad621a0db62e4a43d8",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/tim-nero.png",
+      "originalSha256": "7ac5cb8fe370082cb7e868069b7d53d55eef0967ab939561e9718b4e8e096133",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тим Неро (a man, 28 years old, Хранитель маршрутов и внимательный читатель). Синяя безрукавка, карандаши за обоими ушами и дорожная сумка, в которой любой клочок бумаги имеет карман.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "rada-vey",
+      "title": "Рада Вей",
+      "file": "rada-vey.webp",
+      "sha256": "597a0b587b69dc3727ee48e01c8ebe9a45667cc64966c3d5e9a9439358280612",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/rada-vey.png",
+      "originalSha256": "ca8ba27b73f5d15c424a4bdf3d8597aafffba5c502b9b327de5597753c77cb7e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рада Вей (a woman, 40 years old, Садовая смотрительница и специалист по взаимопомощи). Зелёный платок, прозрачная коробочка с засушенным листом и мягкие перчатки, расписанные детьми всего купола.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mir-sol",
+      "title": "Мир Соль",
+      "file": "mir-sol.webp",
+      "sha256": "d90033f01159dd4ad567311251115cd9d9abb758272000c2a4417004e272ce77",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/mir-sol.png",
+      "originalSha256": "7eb7ea4b47fde946f935a0b501539832ec4e114a1b880ac76821f1fdb9da6d19",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мир Соль (a man, 14 years old, Наблюдатель света и автор неудобных вопросов). Круглые очки, жилет с цветными стёклышками и блокнот с большими полями для чужих замечаний.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nika-ott",
+      "title": "Ника Отт",
+      "file": "nika-ott.webp",
+      "sha256": "2286d4e70e373aac47ea5ca3f613ec6ddac5305f7497d13172180ad9c0133041",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/nika-ott.png",
+      "originalSha256": "ba3a3f4cc058efe579254365476e7506d84e7e69346241508d12627793b1e3f5",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ника Отт (a woman, 62 years old, Поселенческая связная и перевозчица тяжёлых грузов). Серебряная коса, яркая грузовая рама и фартук, на котором нарисованы семь совершенно разных кружек.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "fedya-lan",
+      "title": "Федя Лан",
+      "file": "fedya-lan.webp",
+      "sha256": "a79aa2d251ac638f826b77a82d22f14886c8711706c4098d9a4bf901eefcdb6e",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/fedya-lan.png",
+      "originalSha256": "4c7fbd92478543850725ff805db913d4e83e947d7fd3a10c3db1bd80313eb8c9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Федя Лан (a man, 19 years old, Реставратор посылок и составитель понятных описей). Лиловый комбинезон, цветные напёрстки и набор бумажных ярлыков в форме маленьких планет.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "levi-ar",
+      "title": "Леви Ар",
+      "file": "levi-ar.webp",
+      "sha256": "e563e636d26a2126999f13e4ff8367a2f6734681a6cf9a637cda0dd4eff50549",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/levi-ar.png",
+      "originalSha256": "768bc322dbc064639a084d2eb79e7d2a74206eadad45e83d65b09075c556cc39",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Леви Ар (a man, 33 years old, Сочинитель почтовых сигналов и связной дальних куполов). Шарф в узкую полоску, карманный звуковой кристалл для записи сигналов и привычка записывать мелодии точками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nWhat this picture MUST show: The open page shows a few wavy rows of plain dots, no letters or staves. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mira-tess",
+      "title": "Мира Тесс",
+      "file": "mira-tess.webp",
+      "sha256": "54af6a85f37ad74b3a805235bbc7cc04e306f266ba23ad1c9bb17440d777d0ab",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/mira-tess.png",
+      "originalSha256": "4242d29012f17f0014671095ebcfecddb83d628d268cda9ad19f64cb970d018a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мира Тесс (35 years old). Рыжая чёлка, чернильное пятно на манжете и печать в форме открытой ладони.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Почтовый дом».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "oren-pak",
+      "title": "Орен Пак",
+      "file": "oren-pak.webp",
+      "sha256": "083efd7cd5e6ebfcc5d7ebe0c508f8a00d471d613efc41fdfdcea240a8bfe651",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/oren-pak.png",
+      "originalSha256": "231bebd277939c4d8c94e3eb808a8c2a62601f38c2491deef802bdeb35570679",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Орен Пак (54 years old). Усы в форме двух стрелок, оранжевые нарукавники и коллекция смешных табличек «сюда».\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Стеклянная Развилка».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "seva-rill",
+      "title": "Сева Рилл",
+      "file": "seva-rill.webp",
+      "sha256": "cdc23d08e7d7df48f6f81255d91b0907d77aee5248c3d1c776820d429d3b2702",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/seva-rill.png",
+      "originalSha256": "a558227a66bd88b3faacfac7fe35e0cbba68f4bb6201479b90d0adf283127134",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сева Рилл (15 years old). Волосы собраны красной лентой, рукава в следах мела, в кармане складная линейка с нарисованными облаками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Тихие Ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "leon-vad",
+      "title": "Леон Вад",
+      "file": "leon-vad.webp",
+      "sha256": "12288914bddd2f6ab81686f057018034e95650e7224b6f21584aea27f439b0ea",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/leon-vad.png",
+      "originalSha256": "dc80c2424c1e962ef2a3ea0ec3b8e4dc5064103f4696e82825e67ec7528cdb0c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Леон Вад (67 years old). Мягкая серая шапка, большие очки и деревянная закладка в форме лестницы.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Архив Отзвука».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "elda-venn",
+      "title": "Эльда Венн",
+      "file": "elda-venn.webp",
+      "sha256": "eb699334b9a0bfa1442d754771bae8327fc9d464fa89dcc3a09ba3c7bff549e9",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/elda-venn.png",
+      "originalSha256": "da83a007b2d28df2babb9d27c510a0164bf46dc4ed745e5739818ab9a7d1347a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эльда Венн (72 years old). Белые волосы, две разные серьги-листочка и пальто с аккуратно зашитым локтем.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Архив Отзвука».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "iskra-nine",
+      "title": "Искра-9",
+      "file": "iskra-nine.webp",
+      "sha256": "1fe5560f8c0dc6ee70dfed96b6241d0445e64c96d81978b782f2a20dc9f4e08a",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/iskra-nine.png",
+      "originalSha256": "a67271b5d62d3b296bc7990c2eecff0ab9b1304022c77a1557c0d82631376566",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Искра-9 (19 years old). Невысокий робот на круглых опорах, прозрачная грудная панель и нарисованное от руки солнце.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Оранжерея Четвёртый Рассвет».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "taya-merk",
+      "title": "Тая Мерк",
+      "file": "taya-merk.webp",
+      "sha256": "11ce3eea176f817ea63f98f2480bc88219012d6c076fa4e3299e60fe554b73d4",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/taya-merk.png",
+      "originalSha256": "89b714f324d9a7ad10859140a7956e88d1aaeca90bd6990c76405f0b0d815fa9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тая Мерк (26 years old). Песочный плащ, серьги из гладких камней и альбом, который всегда открывается плоско.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Поющие соляные террасы».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "boris-hey",
+      "title": "Борис Хэй",
+      "file": "boris-hey.webp",
+      "sha256": "a7b99707b3d15c99b9e008ae3735f0de5514c3af501b3b08f81926f8a5e85561",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/boris-hey.png",
+      "originalSha256": "5a631df57839ace53ed7701eb57d5b6bb5e0a3fa5e0f40ce989e2279a0283545",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Борис Хэй (47 years old). Полосатая рабочая рубашка, широкий пояс с мелками и улыбка, которая исчезает, когда начинают округлять цифры.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ветряная Гавань».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "leya-ten",
+      "title": "Лея Тэн",
+      "file": "leya-ten.webp",
+      "sha256": "5aaab366727b090b66b03df5042b4bd33681154200cb72ea0e020a1e87f33362",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/leya-ten.png",
+      "originalSha256": "7777ea715a3f267ddb14cb86f9eb4c87eb0472d8eba8a3b0a1c70807c9cc2571",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лея Тэн (17 years old). Тёмная куртка с нарисованной лестницей и папка, перевязанная обычной бечёвкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ветряная Гавань».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "en-noa",
+      "title": "Эн Ноа",
+      "file": "en-noa.webp",
+      "sha256": "3f7777a9a998a2ad4cf0cffdc406409efac49edde8e43361d6eb8d6d33da4714",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/en-noa.png",
+      "originalSha256": "4588cad8446584c324929bd688f45851c5d824343dda194b0fff9611a70b7ba1",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эн Ноа (31 years old). Две тёмные косы, жилет с отражающими лунами и термос в форме почтового столба.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Подвесной тракт».\n\nWhat this picture MUST show: The old portraits were wrong about the sex. This is a MAN of 31, clearly male: stronger jaw and brow, light stubble, no earring; the two long dark braids, the waistcoat with reflecting moons and the pillar-box thermos stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

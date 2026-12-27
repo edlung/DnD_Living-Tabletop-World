@@ -146,17 +146,11 @@
       "subjects": [
         "ari"
       ],
-      "sheet": "heroes",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "4bf00d1d09b1a221b985c9e98abbee4018f99db3d4fab034808dda60d478c886"
+      "sha256": "24e2ecad074520052d4a16cd5b0dd799aa17a9373e3293e4dec3832b853a6465",
+      "originalFile": "portraits-2026-12-27/out/lantern-court/ari.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "travel-kit",

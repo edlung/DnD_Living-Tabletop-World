@@ -1,0 +1,225 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "lidia-orlova",
+      "title": "Лидия Орлова",
+      "file": "lidia-orlova.webp",
+      "sha256": "7da510958abaaeaa880f7d6b6e7926221be4c06d6b5142aab569e1e1d4df558c",
+      "originalFile": "portraits-2026-12-27/out/white-ash/lidia-orlova.png",
+      "originalSha256": "36ee5c0f1cfbc4a3ed90c29f491d00a133e60146014fe285eb697a9a08e8b6dd",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лидия Орлова (a woman, 38 years old, Независимая составительница жалоб). Тёмное пальто с заменённой пуговицей, аккуратные поля в любом блокноте.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "timur-savin",
+      "title": "Тимур Савин",
+      "file": "timur-savin.webp",
+      "sha256": "d5168861187dcfc5613ac80556f520ece7bb42f45b749965e2d30e67d4ad6c60",
+      "originalFile": "portraits-2026-12-27/out/white-ash/timur-savin.png",
+      "originalSha256": "bec813f5c11f74388e02340add59a270200c6c0b19fe2b8d55aa03a10bc99654",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тимур Савин (a man, 35 years old, Помощник амбулатории и представитель пациентов). Хорошо выстиранный жилет, мягкая папка вместо врачебного саквояжа.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "marta-kedrova",
+      "title": "Марта Кедрова",
+      "file": "marta-kedrova.webp",
+      "sha256": "025eb60e4f6b499fa62d78cf8123e82bbf08b6738e2ba29e45596be00d3a5ed5",
+      "originalFile": "portraits-2026-12-27/out/white-ash/marta-kedrova.png",
+      "originalSha256": "946dd3c4e772b9646ed3a1edff6a82149defce0ee6a0c55820d07580c85e8ead",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Марта Кедрова (a woman, 44 years old, Бывшая бригадирка и организатор собраний). Широкий шарф, рабочие руки, привычка оставлять проход к двери свободным.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "oleg-berest",
+      "title": "Олег Берест",
+      "file": "oleg-berest.webp",
+      "sha256": "4c5b5564754cb6c14d2f260787cf4fd990284b6ab76ce5b0e19f4641bef03d2e",
+      "originalFile": "portraits-2026-12-27/out/white-ash/oleg-berest.png",
+      "originalSha256": "90fbcef9b091ee1f474385a043b8807ac93ea45c5f09b2167ef0526a677e6a3b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Олег Берест (a man, 51 years old, Счётчик товарных партий). Очки в потёртой оправе и короткий карандаш, который всегда заточен с одной стороны.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "adina-gorina",
+      "title": "Адина Горина",
+      "file": "adina-gorina.webp",
+      "sha256": "5878cf3d04a8be74b9b0cc72a0ee6818a5d3c3ecc6b1946cfdc256c96742abcb",
+      "originalFile": "portraits-2026-12-27/out/white-ash/adina-gorina.png",
+      "originalSha256": "81c1704cbf505e2105fa587c6c46effa29511ad5e04203c6a1f8800e7437b17f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Адина Горина (a woman, 29 years old, Фотографка технических каталогов). Складная камера в холщовом футляре, рукава всегда закатаны на одинаковую высоту.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "roman-sedov",
+      "title": "Роман Седов",
+      "file": "roman-sedov.webp",
+      "sha256": "bf5af3ac1846aff709daa9ef4eee3c9d462278a6720fd5f26592fbcb322cf9d7",
+      "originalFile": "portraits-2026-12-27/out/white-ash/roman-sedov.png",
+      "originalSha256": "d0d8b8304dca1cda4533224ea9fc73084063ed467aeb53f9a4ad5d49eca226e6",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Роман Седов (a man, 47 years old, Курьер городских мастерских). Высокие ботинки, пустая сумка через плечо, привычка повторять имя адресата вслух.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "zoya-krestova",
+      "title": "Зоя Крестова",
+      "file": "zoya-krestova.webp",
+      "sha256": "d0b084d2d430e25fe8d75c5e66578f21a79bb0d650b17054f560cb1b5d3cbd26",
+      "originalFile": "portraits-2026-12-27/out/white-ash/zoya-krestova.png",
+      "originalSha256": "9ba2cc18c90ddb8eae5f851d4d195a920c04a4ddd8c79bbb0bb5dd3a5d6b7825",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Зоя Крестова (a woman, 56 years old, Посредница бытовых и трудовых споров). Серое платье, несколько простых карандашей для тех, кто предпочитает написать ответ.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "yan-luzhin",
+      "title": "Ян Лужин",
+      "file": "yan-luzhin.webp",
+      "sha256": "2c5afe38cd48e26a4723eb48a0d9e030977abd855f5da35a374df95af91dc44c",
+      "originalFile": "portraits-2026-12-27/out/white-ash/yan-luzhin.png",
+      "originalSha256": "ca07022debe7712c3fe652352bad6e8eaa99ab3035ded09303ed1776291745ad",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ян Лужин (a man, 32 years old, Чертёжник промышленных каталогов). Тубус с чистыми листами, чернильное пятно на внутренней стороне ладони.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nelli-vekshina",
+      "title": "Нелли Векшина",
+      "file": "nelli-vekshina.webp",
+      "sha256": "804f23f9951500baa88cd7a580a46d5dd08f88fc1738857af02be32eb63a766a",
+      "originalFile": "portraits-2026-12-27/out/white-ash/nelli-vekshina.png",
+      "originalSha256": "4a0bb7716aa89abe19aacdfbb1c0a0c2b19f5da92ca778dcef444111bf751b86",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нелли Векшина (42 years old). Льняная манжета под тёмным рукавом, ровный голос и заранее записанные вопросы.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната взаимопомощи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "vera-nevskaya",
+      "title": "Вера Невская",
+      "file": "vera-nevskaya.webp",
+      "sha256": "c0943e4988cfdd2da4e85d38455b24f137792f683b57693196531e62c56ee3c0",
+      "originalFile": "portraits-2026-12-27/out/white-ash/vera-nevskaya.png",
+      "originalSha256": "1572886572c9d0ea8dc1d3a6042aeaacd713fd3900acb8a902aa122784897dbc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Вера Невская (39 years old). Короткая стрижка, папка чертежей и значок допуска на простом шнурке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Участок П-17 завода «Белая линия»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "inga-surina",
+      "title": "Инга Сурина",
+      "file": "inga-surina.webp",
+      "sha256": "f1957b6d52db92f466fd6a54854123f3415dc9f4e28b1fa326c09f23fa679205",
+      "originalFile": "portraits-2026-12-27/out/white-ash/inga-surina.png",
+      "originalSha256": "55680029488398bb3ab5fcf41d188725423324f0b2dfd16ff6616e407ce2a01b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Инга Сурина (34 years old). Тонкая цепочка для ключа архива, синие полосы копировальной бумаги на пальцах.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Амбулатория на Кленовой».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "daniil-rosanov",
+      "title": "Даниил Росанов",
+      "file": "daniil-rosanov.webp",
+      "sha256": "5a914ed9f1405a055a0548443777ef15664dcff6a5e5904101aa842f733cb509",
+      "originalFile": "portraits-2026-12-27/out/white-ash/daniil-rosanov.png",
+      "originalSha256": "1b86ba2ab0bb160605914b25c97b91a4374676ba63d76824e84c9d94ade6bdb8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Даниил Росанов (58 years old). Усталое лицо, чистый воротник, очки на открытой карте при каждом разговоре.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Амбулатория на Кленовой».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "varvara-zolina",
+      "title": "Варвара Золина",
+      "file": "varvara-zolina.webp",
+      "sha256": "74b092d1b71b3c1ba0f56471a84cf44be0dcf74e87d81ff4d957cd42ef9b654a",
+      "originalFile": "portraits-2026-12-27/out/white-ash/varvara-zolina.png",
+      "originalSha256": "2fc8b55b964e678951b6ae68ab08bda249103396f1e206c12cb279cb368339e0",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Варвара Золина (53 years old). Тёмный костюм без украшений, расписание приёмов и стакан остывшей воды.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Дирекция «Белой линии»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "pavel-rutkov",
+      "title": "Павел Рутков",
+      "file": "pavel-rutkov.webp",
+      "sha256": "18e41f0dc99899cdcbb79365aefe31e38dc6abe6fe106d85f77f261a10c2fed6",
+      "originalFile": "portraits-2026-12-27/out/white-ash/pavel-rutkov.png",
+      "originalSha256": "a8dc2ec85e93bba620d25df1969b2e068c08753320b1cd6203568fc2884dbc64",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Павел Рутков (45 years old). Заводское пальто, отметки мелом на дощечке смен и привычка проверять часы собеседника.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Участок П-17 завода «Белая линия»».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "grigory-ustov",
+      "title": "Григорий Устов",
+      "file": "grigory-ustov.webp",
+      "sha256": "156eef95dd4c4d3fcce7be845b7c17ee1fbe795b9c32b9eb73d95ade90f44ab7",
+      "originalFile": "portraits-2026-12-27/out/white-ash/grigory-ustov.png",
+      "originalSha256": "53e84005c9914f0982cd4498892e659d851610a2880b4eb7a5dc1470a9a735d4",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Григорий Устов (61 years old). Нарукавники, квадратная лупа и совершенно сухая промокательная бумага.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Контора регистрации отправлений».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sara-lem",
+      "title": "Сара Лем",
+      "file": "sara-lem.webp",
+      "sha256": "82cf463b6f99e1b347b5f43fcea52ec0fe50ad4a28b40eb276ac04436b1963c2",
+      "originalFile": "portraits-2026-12-27/out/white-ash/sara-lem.png",
+      "originalSha256": "605549ca2eb7e13207b81a8e0bb43e25201c48173301d48e0b0a1db7912ae483",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сара Лем (48 years old). Простой халат без знаков завода, журнал приёма с широкими полями.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Независимая пробная палата».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "leonid-karaev",
+      "title": "Леонид Караев",
+      "file": "leonid-karaev.webp",
+      "sha256": "3627dde1a4f9b9d8488245be0c44a4147a6c8411560108a9d77d611163de080b",
+      "originalFile": "portraits-2026-12-27/out/white-ash/leonid-karaev.png",
+      "originalSha256": "63b5a9707b80bdfffee53fc988037f1336b415aeb8897a3974639191a13c7432",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Леонид Караев (41 years old). Куртка переплётчика, маленькая коробка для возвращаемых вещей и красные от недосыпа глаза.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Опечатанная лаборатория».\n\nWhat this picture MUST show: Tired, slightly reddened eyes with light shadows under them, no bruise-like colour; a sad, exhausted, gentle look. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "anton-belov",
+      "title": "Антон Белов",
+      "file": "anton-belov.webp",
+      "sha256": "c9ab357c0a04cf961f3fda0ecec1fa0b52aedb055ea08f78e212195182724e2a",
+      "originalFile": "portraits-2026-12-27/out/white-ash/anton-belov.png",
+      "originalSha256": "c4a610fd7f9de2d5b6478b8a850245bfbb1e8746fcc58f696e652bd93401ecc9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Антон Белов (36 years old). Вязаный жилет под рабочим пиджаком, карманная книжка с продавленной обложкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Дом сменных собраний».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tamara-solt",
+      "title": "Тамара Сольт",
+      "file": "tamara-solt.webp",
+      "sha256": "0b2192bfb1f2996b4469954df5cdd8f121a9d091f15ef9fbb961181e9ac19165",
+      "originalFile": "portraits-2026-12-27/out/white-ash/tamara-solt.png",
+      "originalSha256": "2d0c7cac01cbd2b4049f3882515937a17e4e912e2359d3bfe67f32a687c59010",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тамара Сольт (57 years old). Городской служебный жакет, папка с пустыми бланками и негромкая манера говорить.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Зал городской трудовой комиссии».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "severyan-karaev",
+      "title": "Северьян Караев",
+      "file": "severyan-karaev.webp",
+      "sha256": "c9edd464a2b8312b34203bacd5578e531ffda9fdfd0b95771d9e21f770a8c012",
+      "originalFile": "portraits-2026-12-27/out/white-ash/severyan-karaev.png",
+      "originalSha256": "ee5933a3d4ee06266045164b77faf3153feec0eb846b4c8c1640b4701c9c792e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Северьян Караев (46 years old). На прижизненном служебном портрете — взрослый мужчина в лабораторном халате и круглых очках.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Опечатанная лаборатория».\n\nWhat this picture MUST show: Behind him only a plain studio backdrop, as in an official photograph taken in his lifetime: no laboratory door, no paper strips, seals or tape, no trace of fire. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

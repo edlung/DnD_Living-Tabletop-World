@@ -146,17 +146,11 @@
       "subjects": [
         "berya-song"
       ],
-      "sheet": "heroes",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "c0f96e9207d684d84a2f13731f7075921b827b886e1570315c77f1563e2931f1"
+      "sha256": "0c80237541ce051c14c4875baf43b2f45d629abbe8f93bec1399b4ca30d32373",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/berya-song.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "travel-kit",

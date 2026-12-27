@@ -146,17 +146,11 @@
       "subjects": [
         "rin"
       ],
-      "sheet": "heroes",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "b015f731141f146929d580a9bceece0172c00f5029868d2bfe7ff9e45d26ebca"
+      "sha256": "c6cb6c49e77c34ed2df9222b796cefc9facfaa918669d9bda5cafda6d4cf1f28",
+      "originalFile": "portraits-2026-12-27/out/familiar-school/rin.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "yana",

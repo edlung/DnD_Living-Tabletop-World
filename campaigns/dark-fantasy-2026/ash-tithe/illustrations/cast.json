@@ -209,17 +209,11 @@
       "subjects": [
         "sava-turn"
       ],
-      "sheet": "npcs",
-      "cell": 2,
-      "crop": {
-        "left": 371,
-        "top": 9,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "b51a2a13b6a18d4781672782d45e56774dc42128bcf011a2fc482b9e76d63b7d"
+      "sha256": "6b664cfca5f42a19ddb68175095deedaabb5de64300017cd9fd8b53671480dd1",
+      "originalFile": "portraits-2026-12-27/out/ash-tithe/sava-turn.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "mirtha-ridge",
@@ -342,17 +336,11 @@
       "subjects": [
         "olh-dan"
       ],
-      "sheet": "npcs",
-      "cell": 9,
-      "crop": {
-        "left": 733,
-        "top": 733,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "0124f39135c056163934219895ae5b98b5247fb4ef18edcf89f8dc27b068314e"
+      "sha256": "9a359201a34f5b6a1cd8369a70f13afe579ea15248ad124617159ac210abd22a",
+      "originalFile": "portraits-2026-12-27/out/ash-tithe/olh-dan.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "lut-blacksoil",

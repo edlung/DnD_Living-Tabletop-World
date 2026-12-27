@@ -327,17 +327,10 @@
         "sava-tes"
       ],
       "file": "heroes-sava-tes.webp",
-      "sha256": "8cf404673ceacf3a6c76632f99ff7ce57c910d9af2979f56d08da8c9b5abab5f",
-      "originalSha256": "d360f6fdec401075d0a649a4e552669489ed220de3e81b1b0d5aa4b290708132",
-      "generated": "2026-11-22",
-      "sheet": "thorn-abbey-heroes-0",
-      "cell": 5,
-      "crop": {
-        "left": 109,
-        "top": 455,
-        "width": 228,
-        "height": 421
-      }
+      "sha256": "0eebb8b154358940af4f6edac439e00a7ea55692fddf44820c9790d5b9ba08b9",
+      "originalSha256": "2a469a26f7f476eb4585671dcd541924f5293274008bcbcf7d82f4ffc171c995",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/thorn-abbey--sava-tes.png"
     },
     {
       "key": "nika-ors",

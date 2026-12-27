@@ -1,0 +1,181 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "tao",
+      "title": "Тао Лист",
+      "file": "tao.webp",
+      "sha256": "5b0f7dc96da13db9b1e3085e9be696a75e761be18d8e4f4d67908b463fc52c72",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/tao.png",
+      "originalSha256": "4761ea40e8150c86d653d5f78b3fca60d7b8fc032c4b764edd06efd8144c7f14",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тао Лист (a man, 16 years old, Ученик, который умеет собирать разрозненные предложения в ясный план). Короткий зелёный жилет, лента с собственноручно вышитым неровным листом, серьёзная улыбка перед стартом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mira",
+      "title": "Мира Нить",
+      "file": "mira.webp",
+      "sha256": "dbfd7ab4bd6627a56b95ca049d7d85bca40de9fd1e195b7ddf8a9a2203ef28d0",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/mira.png",
+      "originalSha256": "76059d7c1112ced9b325b884c231bf669b9728b43bd1ad9bae582605c5093906",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мира Нить (a woman, 28 years old, Мастерица праздничных лент, вернувшая себе время на соревнования). Синий шарф, цветные пуговицы на рукавах и маленький альбом неожиданных узоров.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "oren",
+      "title": "Орен Берег",
+      "file": "oren.webp",
+      "sha256": "343a538bb711ecfdff3048dca99cf969cce7ed9a5c2eedc8a9bbb2b4203f27ba",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/oren.png",
+      "originalSha256": "bef2599eb49cd77d7d92c96c3a361c1d45496bfb168a79e234cc9f2a83366a64",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Орен Берег (a man, 44 years old, Ученик двора, привыкший заботиться о людях и учащийся принимать помощь). Светлая куртка с широкими карманами, деревянный значок чаши, мягкие дорожные туфли.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "seya",
+      "title": "Сэя Пятно",
+      "file": "seya.webp",
+      "sha256": "23a40f3df9a78f46c84c6d74f441f773ae3136680376394369cff25686a7c3a8",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/seya.png",
+      "originalSha256": "bc2761c7acbfc9ec7945a87836a8997a5a629d2ab782de428d72aca2e33fdf87",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сэя Пятно (a woman, 17 years old, Художница учебных карточек, видящая несколько решений одного рисунка). Фиолетовые манжеты в чернильных точках, складная дощечка для рисунков, волосы под широким ободком.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ryu",
+      "title": "Рю Тёплый Ветер",
+      "file": "ryu.webp",
+      "sha256": "b846ece3904aaa49452e740d7e7053e121bbff3db12f5e8914d2984f6276fbb4",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/ryu.png",
+      "originalSha256": "d1777ee8c59279abd8a2a92c4d5079ed7a9c7a2ede004a64a13eb981c79be842",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рю Тёплый Ветер (a man, 34 years old, Бывший участник одиночных состязаний, впервые выступающий в команде). Тёмный пояс с давно выцветшим узором, аккуратно подшитые рукава, смешной круглый дорожный мешок.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nala",
+      "title": "Нала Тихий Колокольчик",
+      "file": "nala.webp",
+      "sha256": "11f8c65d9b16056bab76bdccfd74c8292cc4c0091b0c7efce0b19c98f26f9736",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/nala.png",
+      "originalSha256": "7a201ce05bde2880d6dcd116d5eebd5e8f19cbbed82def7638769e39b8c81d6f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нала Тихий Колокольчик (a woman, 15 years old, Внимательная участница, предпочитающая короткие записки длинным речам). Жёлтый воротник, тетрадь с широкими полями, крошечный колокольчик без язычка на шнурке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nWhat this picture MUST show: The tiny bell is empty inside: a dark hollow opening and no clapper. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "eido",
+      "title": "Эйдо Медный Лист",
+      "file": "eido.webp",
+      "sha256": "773a021f7f2ac63abc698768f90912fc84a0ef9fcd4fc3c767556124ffc41899",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/eido.png",
+      "originalSha256": "568a23fae85b130edc2d0be140ced7fecafa4e9d47876119824950ad4456872e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эйдо Медный Лист (a man, 58 years old, Начинающий любитель, привыкший учиться заново и задавать простые вопросы). Песочная жилетка, новые ещё жёсткие шнурки и значок с честной надписью «учусь».\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nWhat this picture MUST show: The round badge bears a small embroidered green sprout instead of being empty. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "iva",
+      "title": "Ива Утренний Шаг",
+      "file": "iva.webp",
+      "sha256": "f0c134761bb6b6a040ea2ee0742fdda8a38270a1e53d69dfd5383f8582d0b2c7",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/iva.png",
+      "originalSha256": "93dc580d17c3a1d2f804113ea5ce438833c03fd0c21ab45ecf5c5734dd50ad6e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ива Утренний Шаг (39 years old). Короткий серый плащ, медная чашка на поясе и привычка освобождать соседнее место на скамье.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мостовой Двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "judge-rue",
+      "title": "Руэ Ровная Черта",
+      "file": "judge-rue.webp",
+      "sha256": "fa7030d94094ef4692e1c4d36439e8c16ba73886042927ff97860fac4e3652f4",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/judge-rue.png",
+      "originalSha256": "94a3c1d3106b370d805e30fb22a33cf6da846094a3c37fd86ce1fe73fce4a0a8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Руэ Ровная Черта (56 years old). Белая накидка с четырьмя одинаковыми узлами, толстый мел и дощечка для крупного счёта.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ворота Четырёх Лент».\n\nWhat this picture MUST show: The old portraits were wrong about the sex. This is a WOMAN of 56 with a calm, exact, clearly female face and grey-streaked hair, no beard, no moustache; the white cape with four identical knots, the thick chalk and the score board stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sen",
+      "title": "Сэн Квадратный Лист",
+      "file": "sen.webp",
+      "sha256": "57356d0d2f1789dbc681a9e9e16019f02955deec6b5699ec11408d45ba8bf7b3",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/sen.png",
+      "originalSha256": "3d8f7d189a459e5c991058e402aa667b52c2c7f295f8f383abecbcff2e3d0e4c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сэн Квадратный Лист (17 years old). Тёмно-зелёная лента, прямоугольная записная книжка и очень аккуратно сложенные запасные полотенца.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор Тихого Камня».\n\nWhat this picture MUST show: The old portraits were wrong about the sex. This is a BOY of 17 with short dark hair and a clearly male face, a dark green ribbon tied round his upper arm, in shirt, vest and trousers; the rectangular notebook and the neatly folded towels stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "daro",
+      "title": "Даро Летящая Скоба",
+      "file": "daro.webp",
+      "sha256": "8e5807b01339b5fa99257a029fa0ce8c28a87052bcb1d9488d25a71f6d917999",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/daro.png",
+      "originalSha256": "4f54d66d2dc66575b6a1d53fa29e7818b989b37ad6101269d9fb57f0db837e40",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Даро Летящая Скоба (32 years old). Оранжевая лента, разномастные мягкие туфли и карточки с короткими названиями упражнений.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Галерея Летящей Ленты».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ami",
+      "title": "Ами Белый Край",
+      "file": "ami.webp",
+      "sha256": "64b8e45e311d60af26c6ccd8b68ff2a74dddae3fc20099e453d71df8b1369c8a",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/ami.png",
+      "originalSha256": "05b0b5fb3ad93a095ce35f85342f2324d4700b13547f577c7c0e1cb3cfdd73f1",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ами Белый Край (24 years old). Светлая широкая рубаха, бирюзовая лента и чашка с нарисованным открытым окном.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор Пустой Чаши».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "fen",
+      "title": "Фэн Короткая Черта",
+      "file": "fen.webp",
+      "sha256": "309f1c684ddf585048067276f66ec0221dff619d092a043b9f52b0b809fb9780",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/fen.png",
+      "originalSha256": "d80559c01cc560abfb6348e9f75d057dda770b9e86ed80dda9d3cd75d14c7959",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Фэн Короткая Черта (14 years old). Зелёные манжеты, короткий карандаш за ухом и веер из нескольких простых карточек.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Ступени Тренировки».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "neo",
+      "title": "Нэо Медный Узел",
+      "file": "neo.webp",
+      "sha256": "caac891256dcbdb0e7dc824076dd10bac12fe2fb6a22a08566e95bd24c1910b2",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/neo.png",
+      "originalSha256": "e744308430f56672961aa44dbf6f3be4b838188336aa6ec9eb8fae4caf8a5dcd",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нэо Медный Узел (41 years old). Песочный плащ с большими застёжками, ровная стопка одинаковых листов договора и сумка дорожных билетов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната Фонарей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "una",
+      "title": "Уна Чайный Круг",
+      "file": "una.webp",
+      "sha256": "1a68c73598e544e7b07d42bb33c6591d3a4ab7eb678900c24a92530c4088a4bb",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/una.png",
+      "originalSha256": "042633be6f45303c1f7407950478b9e2b4c8c35127b95853670931d309675a4b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Уна Чайный Круг (67 years old). Тёмная косынка в белых точках, длинная ложечка и очки на пёстром шнуре.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Чайная Под Корнями».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "pao",
+      "title": "Пао Чистое Поле",
+      "file": "pao.webp",
+      "sha256": "d70aef4261669bce365fc1e9d07c691a4e9dba5ff8f497ce4d9c2e64de93ed1e",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/pao.png",
+      "originalSha256": "25e0a052a1211fbdd81dbecf5cb340f57674844803366c91645cd15203540bdc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Пао Чистое Поле (19 years old). Светло-коричневая жилетка, два мела за ухом и складная дощечка с крупными цифрами.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лунный Круг».\n\nWhat this picture MUST show: The two slates show large chalk tally strokes and dots, as a score is kept; no digits or letters. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "aren-tal",
+      "title": "Арен Таль",
+      "file": "aren-tal.webp",
+      "sha256": "d96b51715b2b13ed403154660ea25ef239bbe6332f54063068213948e5628bdd",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/aren-tal.png",
+      "originalSha256": "698eab7f92680b0df04436328b47c66cd960365e0f8b286ee463b2935ee01a10",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Арен Таль (a man, 38 years old, Бывший палубный рабочий; в последнем плавании ехал пассажиром.). Широкие ладони, короткая борода и просоленная куртка; на поясе обычный рабочий нож.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mara-sel",
+      "title": "Мара Сель",
+      "file": "mara-sel.webp",
+      "sha256": "67f94cd5c0582a4c78aaa0780c9f73691811029c3067683082b90e901809fad5",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/mara-sel.png",
+      "originalSha256": "e80e3e33d5a86f26371b326866184dcbc3a4021125f872f5b736b76b72a41551",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мара Сель (a woman, 31 years old, Картограф троп и каменных карьеров.). Узкий дорожный плащ, остриженные волосы и чернильные следы на пальцах; карта в кармане размокла.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "savra-ein",
+      "title": "Савра Эйн",
+      "file": "savra-ein.webp",
+      "sha256": "a8fc201768707cd2c30f75c960ab738c5d0a904fa2e483992297b5c2f7735e4c",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/savra-ein.png",
+      "originalSha256": "576aedc2c1cc92beb7dff9e32497752f51b8dcd55592157b1245dd1e9707cc2f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Савра Эйн (a woman, 56 years old, Хранительница погребального дома и организатор общих трапез.). Седая коса, потёртые перчатки и дорожная сумка с чистыми тканями; говорит низко и спокойно.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "elden-roi",
+      "title": "Элден Рой",
+      "file": "elden-roi.webp",
+      "sha256": "b5b62291d5a4b329a01077913b92d8e7041bebc20e9fbc7691149fa62fceeedc",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/elden-roi.png",
+      "originalSha256": "3022caff660c1d8faf3f363cee0941bd38be53ae5b247fdc532ba3991bb0089b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Элден Рой (a man, 44 years old, Измеритель каменных сводов, изучавший магию нагрузок.). Круглые очки, шерстяной жилет и складная деревянная мерка без особых свойств.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "rada-vek",
+      "title": "Рада Век",
+      "file": "rada-vek.webp",
+      "sha256": "fa6a0fe8eef0fd6d56e974b058b37e855deeb60edbf2127fb362d69016764959",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/rada-vek.png",
+      "originalSha256": "63c42f33c69b06f4709eb1097f82e5afea4696b37313d2206c8e60af1bef52c5",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рада Век (a woman, 27 years old, Свечница и участница добровольной береговой дружины.). Плотный фартук поверх дорожного платья, обожжённая рабочая рука и ровная осанка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nim-veres",
+      "title": "Ним Верес",
+      "file": "nim-veres.webp",
+      "sha256": "f793a032efa1237cebae8b23568ed3e7b11f3449443f900b28531e34065c2d37",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/nim-veres.png",
+      "originalSha256": "acae8fbd8d67f91851d6ab735a46ee9ddfdec819ed276266a154104f488eb8bc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ним Верес (a man, 64 years old, Гончар, привыкший искать покупателям подходящую вещь.). Вязаная шапка, мягкие сапоги и треснувший ноготь; на ладонях сохранилась глина.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "leya-rush",
+      "title": "Лея Руш",
+      "file": "leya-rush.webp",
+      "sha256": "81e1982f4d4c684fe88d880c822d24034fc320600b32f40aa583ed7a3bced64a",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/leya-rush.png",
+      "originalSha256": "1b7823f83a5403604205b11702b9376bbb57cbc6581e8a865a2129cab5ec3dc4",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лея Руш (a woman, 40 years old, Переводчица при приюте для взрослых странников.). Тёмный платок, широкая перевязь для сумки и маленькая записная дощечка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nWhat this picture MUST show: A small flat wooden writing tablet on a cord, blank; not a book. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "osten",
+      "title": "Остен",
+      "file": "osten.webp",
+      "sha256": "365a78b2a4ba7211a1d764b186aa8cd21daf6f4b3694645a2bd5c50399f2ad4c",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/osten.png",
+      "originalSha256": "6a9efcfd68e344896f06fcd81ff0e5413f1f877d50464165b690bdf5b6574676",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Остен (73 years old). Сухой старик с обычным веслом и верёвкой через плечо; сапоги заплатаны разной кожей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Берег крушения».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ilma",
+      "title": "Ильма",
+      "file": "ilma.webp",
+      "sha256": "f51e9d934f627051703e64bf2da80a5afe6cdf3e545d0b83459e7e4549aef821",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/ilma.png",
+      "originalSha256": "21cbadebacce30a998e25d83d6a1b1f3eae217811429c2f9c4ca3fe696d1bed3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ильма (69 years old). Высокая женщина в тёмной накидке; несёт фонарь и тяжёлые мужские рабочие рукавицы, великоватые ей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Эллинг без огня».\n\nWhat this picture MUST show: Bare thin old hands: one holds up the lantern, the other carries one PAIR of big heavy men's work mittens by the cuffs. No gloves on her hands. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "urs",
+      "title": "Урс",
+      "file": "urs.webp",
+      "sha256": "83a3f263dc100170fc65ac0dfcb67ca9dd5e6e9298f869056dd4402aa1ae740e",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/urs.png",
+      "originalSha256": "314a469ca93144f247cdf8ac7cf01c84541ff87284d3206fbd60d200d2e589fb",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Урс (61 years old). Плотный мужчина с седыми висками, короткой рубахой и вытертой деревянной миской.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь второго конца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nela",
+      "title": "Нела",
+      "file": "nela.webp",
+      "sha256": "fe626fbe62110888f81f16c9b895bbe7f1977e7ef0cd1bc3e7e5ef59a360f32a",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/nela.png",
+      "originalSha256": "6739c46304a1d743ece219c053ea4db0ca6e5c4c2fbf4453bdece0b774dfdc94",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нела (42 years old). Коренастая каменщица с плоской киркой и широким ремнём; под ногтями серый песок.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сползающие могилы».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "borr",
+      "title": "Борр",
+      "file": "borr.webp",
+      "sha256": "03cc048ee5c2286b76a73c94a97e6b6ded0f12d94fbb09e353f0095616533bc3",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/borr.png",
+      "originalSha256": "61aa7ced407d26da92c6a905aa3e6dfd78013f5d4b78d50fca1622a013c25030",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Борр (47 years old). Мужчина с перевязанным коленом и деревянным багром; на куртке белый шов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Эллинг без огня».\n\nWhat this picture MUST show: He sits by a boat, one knee raised into the picture and wrapped in a clean white bandage, a wooden boathook in his hands. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "setra",
+      "title": "Сетра",
+      "file": "setra.webp",
+      "sha256": "6776fe9cd71af45f5fede224ce3685621a9aa6bf84dda5145df27336db7e2e94",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/setra.png",
+      "originalSha256": "ca4192f4d15e3dc9e62cc87451387aa5924481829725d665b3541f8b3c5e4468",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сетра (35 years old). Женщина в коротком плаще с верёвочной петлёй на поясе; на лице пыль светлого камня.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Подрусловой ход».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "geven",
+      "title": "Гевен",
+      "file": "geven.webp",
+      "sha256": "b54b194b0cec1850ee27acfc429c5a9562990bf6401d3ec1117683cad2299ca4",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/geven.png",
+      "originalSha256": "2c06f5cd754ae6db15bcfa31187d8756b62d4ce65703ff6cfdcad4347a7e7ccf",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Гевен (58 years old). Лысый мужчина с полотняной сумкой; раскладывает плоские камни по краю чаши.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Пробный уступ».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "emma-shav",
+      "title": "Эмма Шав",
+      "file": "emma-shav.webp",
+      "sha256": "4b105380f5e73f952b72cbb7cd60c2fd30d24e92dbf3cc8057faf97e5f05961b",
+      "originalFile": "portraits-2026-12-27/out/last-ferryman/emma-shav.png",
+      "originalSha256": "67a8a4d33a224a893cd94929327f0a8756943eb6710482e2873e1145f1e37fa3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эмма Шав (82 years old). Пожилая женщина с ровной спиной и узелком ткани; сидит на уступе и держит фонарь над головой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сползающие могилы».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

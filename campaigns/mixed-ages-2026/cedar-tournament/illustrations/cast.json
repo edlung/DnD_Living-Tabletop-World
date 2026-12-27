@@ -209,17 +209,11 @@
       "subjects": [
         "judge-rue"
       ],
-      "sheet": "npcs",
-      "cell": 2,
-      "crop": {
-        "left": 428,
-        "top": 10,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "ced36e65fbf0d9a8c0512d4176402fb87194d1820810471c5a3e14467475f46d"
+      "sha256": "d7afc9b4d5ae7c2b4502f9551a57fdfdcafd7465dd3503142faed5e9a8ccd6a0",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/judge-rue.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "sen",
@@ -228,17 +222,11 @@
       "subjects": [
         "sen"
       ],
-      "sheet": "npcs",
-      "cell": 3,
-      "crop": {
-        "left": 846,
-        "top": 10,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "548aa74dd12a98e6059745951703bf6c355f57e95ee66e710c19460e763fec0a"
+      "sha256": "3456937f8083d2641a854969ef008fac0a44e12e75b64fbad9732426f8f2fce5",
+      "originalFile": "portraits-2026-12-27/out/cedar-tournament/sen.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "daro",

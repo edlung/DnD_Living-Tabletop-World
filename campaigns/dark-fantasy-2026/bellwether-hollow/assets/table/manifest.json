@@ -440,17 +440,10 @@
         "berya-song"
       ],
       "file": "heroes-berya-song.webp",
-      "sha256": "680c102d1541e4dccde228a5af2023948fbad593dc8ca0deb704a69d0d2dd064",
-      "originalSha256": "0d4160995814e3ccaeda4b12162f27ef963ebb1c2f6458467741ce08a2351935",
-      "generated": "2026-11-22",
-      "sheet": "bellwether-hollow-heroes-0",
-      "cell": 7,
-      "crop": {
-        "left": 972,
-        "top": 451,
-        "width": 251,
-        "height": 420
-      }
+      "sha256": "b6c86a7faf7aa75eab44ec8371677f4b7c02043c023ae730fcd3601614c57ee7",
+      "originalSha256": "8a39cc7c2352cae89656119ac7a30e9b6a320e76463b0da64e664fe5d3ba307a",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/bellwether-hollow--berya-song.png"
     },
     {
       "key": "darya-reed",

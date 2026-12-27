@@ -108,17 +108,11 @@
       "subjects": [
         "sava-tes"
       ],
-      "sheet": "heroes",
-      "cell": 5,
-      "crop": {
-        "left": 428,
-        "top": 428,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "459b16b8627f11b54ea1ac15e7bd3431832b023ec0e02cb75fd93d4325942607"
+      "sha256": "d058d43ca08e6e34b19383155c290714daf073a7d091aaceaf7054f6d750163a",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/sava-tes.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "nika-ors",

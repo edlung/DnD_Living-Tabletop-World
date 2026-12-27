@@ -1,0 +1,203 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "hero-marta",
+      "title": "Марта Широкий Шаг",
+      "file": "hero-marta.webp",
+      "sha256": "1604ec6103dd09b65a005f1573cf26ec8dcbcc19e499a0c019987ab71a618552",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-marta.png",
+      "originalSha256": "fc64db2dde4c3bb9ed85786b4fc7529aeb01d0592aaf1595fb17e5124cde12e3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Марта Широкий Шаг (a woman, 19 years old, Водит гостей по городу и всюду приходит первой). Короткая куртка, красные шнурки, деревянная пуговица размером со сливу.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-sava",
+      "title": "Сава Петелькин",
+      "file": "hero-sava.webp",
+      "sha256": "66b20c64daeae271d33ebf2a247d82af94aa782cb5b3612fc2d63ddb602e3809",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-sava.png",
+      "originalSha256": "6714547eb924521d890db697e759765f9fbb1ce10084cf394854a56d5a004199",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сава Петелькин (a man, 27 years old, Ученик в гардеробе, помнит чужие шляпы лучше лиц). Жилет с множеством видимых карманов, медный номерок на тонком шнурке — подарок Тилло, мягкая шляпа.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-olna",
+      "title": "Ольна Светлая Ладонь",
+      "file": "hero-olna.webp",
+      "sha256": "6253bd3d1ec866e1aa5da815a3245e204be43a33411084fef8a237f51e929eea",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-olna.png",
+      "originalSha256": "f26f491cd66472414c8567b67b15d978982fa0ca2e747d315e26b22f561462a5",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ольна Светлая Ладонь (a woman, 41 years old, Смотрит за нишей с медной ладонью у Калитки приезжих). Простой дорожный плащ, медный знак раскрытой ладони, термос обычного чая.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-vet",
+      "title": "Вет Фонарный",
+      "file": "hero-vet.webp",
+      "sha256": "5173301bf0a461c95c8a083efa30410d5d6a3eff735bea52485d062ab2524944",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-vet.png",
+      "originalSha256": "6cbe848d3766e7d441506aad550614f7f165ff553f6d51f88c848821d0b799ca",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Вет Фонарный (a man, 17 years old, Учится личной магии и всё пробует дважды). Синий шарф с нарисованными звёздами, аккуратный футляр для мела, круглые очки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-rema",
+      "title": "Рема Три Хлопка",
+      "file": "hero-rema.webp",
+      "sha256": "4d4655c285f1a6e65781c13a2f216b1be8350491a75fa4a6ed618802321e5924",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-rema.png",
+      "originalSha256": "e9c40fedd5046a4077cb3297571c3bd88350e1053b8efa68fd17a4e012a83df0",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рема Три Хлопка (a woman, 34 years old, Играла в труппе Колета и ушла со скандалом, тихим). Зелёный пояс, рукава до локтя, маленькая деревянная хлопушка для репетиций.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-din",
+      "title": "Дин Красный Бант",
+      "file": "hero-din.webp",
+      "sha256": "edeb356f2747ac0b5a74d196e18f47dbe0b725bd7e62c31985315af8422e4f8c",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-din.png",
+      "originalSha256": "f45291be592a5c7124a1e239816367af7f55de944ce5d39763f38cb2d4c5c1c1",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Дин Красный Бант (a man, 62 years old, Бывший распорядитель праздников, на пенсии уже третий раз). Белая жилетка, потёртая сумка, красный бант на рукояти обычной трости.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-ilva",
+      "title": "Илва Медная Пуговица",
+      "file": "hero-ilva.webp",
+      "sha256": "0b4de6941fc52686e35b54122fb1b3d1f91646be5b87b08d553b6a296f4707ac",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-ilva.png",
+      "originalSha256": "0df21d0b489e993e9c928451f41f3d848b6d4b4f6fcd6e46090e0209633c4a83",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Илва Медная Пуговица (a woman, 24 years old, Записывает соседские обещания в блокнот на верёвочке). Жёлтая накидка, блокнот на верёвочке, разные по цвету перчатки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "hero-teo",
+      "title": "Тео Косой Полдень",
+      "file": "hero-teo.webp",
+      "sha256": "c3c784c6b01f6a030238d0a31be998ee767477c994d057a3c16d9ce9566549f1",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/hero-teo.png",
+      "originalSha256": "28bbcd6fd2874002554bdfae8a1c746d85d843d1fb3be2054340efcfcdd7bdd3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тео Косой Полдень (a man, 46 years old, Меряет тени складной линейкой, даже на отдыхе). Широкополая шляпа, песочного цвета плащ и обычная складная линейка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nWhat this picture MUST show: The folding wooden ruler has clear evenly spaced tick marks along every section, no numbers. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "rada",
+      "title": "Рада Два Мелка",
+      "file": "rada.webp",
+      "sha256": "ac6bd4892b71e8caf81f380bf6eb7b65764e2fd67c78d1ea1429419b47ffe773",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/rada.png",
+      "originalSha256": "c432a618b372bd35be613a892bbcd13efaa1b6f78e9c5177588faa3769493576",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рада Два Мелка (39 years old). Рукава в белой пыли, косичка с двумя мелками, широкий непарадный фартук.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо дежурных».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tillo",
+      "title": "Тилло Круглый Номерок",
+      "file": "tillo.webp",
+      "sha256": "5b0101c8a7edd588135cd6519ef2c1181d013d7878e65d626ea9f413484816df",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/tillo.png",
+      "originalSha256": "6832d21e5110742e15970d1f786cb6b4147c7be4a592edb6d93434c877030389",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тилло Круглый Номерок (53 years old). Полосатый жилет, связанные попарно карандаши, очки на длинной цепочке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Зал забытых плащей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nerpa",
+      "title": "Нерпа Сухой Рукав",
+      "file": "nerpa.webp",
+      "sha256": "11c9c178f60b6fc2c0a0e96de2a2c56a88003f6940ecc39b4c368cb3bd5dc62b",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/nerpa.png",
+      "originalSha256": "89f67f5e8677fea7af2eac9f4c3f922ad56bab43da9bb21f753582d370a0c8bb",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нерпа Сухой Рукав (31 years old). Короткие сапоги, зелёная косынка, прищепки на поясе вместо украшений.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор длинных простыней».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "veya",
+      "title": "Вея Книжный Угол",
+      "file": "veya.webp",
+      "sha256": "2f2f05ffaa4ca81877bd715fb683d83a5a6ede04d815764ff9b3fd02ca456694",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/veya.png",
+      "originalSha256": "9eb158ef9bf838e54d6d4218650abfe4957e7b4e6be923c49ca4f0f6f8d5e34a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Вея Книжный Угол (68 years old). Серебряные волосы, широкие очки, раскрытая тетрадь на деревянной подставке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Переплётный двор».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "fenk",
+      "title": "Фенк Семь Приветствий",
+      "file": "fenk.webp",
+      "sha256": "51829e6bf75ac0972c66499d8e472c6ae43f1fe7ce6a00b44217195f723d7229",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/fenk.png",
+      "originalSha256": "aeb1bf5dde4a3c4a159a4f3a9035881a97f04dcb21fb1538de8da287d6270d52",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Фенк Семь Приветствий (22 years old). Высокая шапка, ленточка с нарисованной ладонью — знак святилища у калитки, разные носки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Калитка приезжих».\n\nWhat this picture MUST show: Two clearly DIFFERENT knitted socks hang on the shoulders, one blue-striped and one yellow with purple dots, each with a visible heel and toe, no fringe. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "buma",
+      "title": "Бума Поставьте Локти",
+      "file": "buma.webp",
+      "sha256": "fd9bb215f3128773d818509e8f83d72804a60cc98d9bbb97bafc193dd6453ee1",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/buma.png",
+      "originalSha256": "aab051eb8e59684bf37595a05f3f65d103555381b230230961886791cfae61c3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Бума Поставьте Локти (29 years old). Широкий соломенный козырёк, простая кружка и рукава, закатанные на разную высоту.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Медного носа».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "porog",
+      "title": "Порог Первый После Вас",
+      "file": "porog.webp",
+      "sha256": "5b824e27fbafdc1224d60844675028cf373345ddfd60199d38486d6fc89237f7",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/porog.png",
+      "originalSha256": "717aebc681cc6056cf91dd6a4051165f3582c4406e5d0188d31e06d5a1be9b9b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Порог Первый После Вас (84 years old). Невысокая золотистая фигура в панаме, опирающаяся на медную дверную ручку как на трость.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лужайка выходного дня».\n\nWhat this picture MUST show: A small golden old GENTLEMAN with a clearly male face and a short white moustache; the panama and the cane with a copper door handle stay. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "otzhim",
+      "title": "Отжим Брызга",
+      "file": "otzhim.webp",
+      "sha256": "1e5787a59e617aa9f69d3b2ade1682faa7c0fdcdaa0c6b7c7a25a80f586478ec",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/otzhim.png",
+      "originalSha256": "73f44c8ea352061aa157cce8b1c2c2aea8ef43d6aa31363380fe183850f4d77a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Отжим Брызга (57 years old). Светящийся бирюзовый завиток с совершенно сухим полотенцем и смешными солнечными очками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лужайка выходного дня».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sima",
+      "title": "Сима Три Остановки",
+      "file": "sima.webp",
+      "sha256": "9deab94d3d10044255705e8146453753b67f1ec5f4b977a30e3cc3e3f3d84e3c",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/sima.png",
+      "originalSha256": "5c48e5c170b0d6f36a7d4a4393c8d167d1581a9d573beb2a77f3abbbd2cd1a89",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сима Три Остановки (45 years old). Сиреневый дорожный платок, невысокая трость и свёрток с обычной настольной игрой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сад тихих качелей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "kolet",
+      "title": "Колет Капитан Шум",
+      "file": "kolet.webp",
+      "sha256": "6dce56cff39c279fc913117f744f317c0efbc724842b85cbd610dd26ee2b6421",
+      "originalFile": "portraits-2026-12-27/out/three-magicless-days/kolet.png",
+      "originalSha256": "62bb1da462c1a1fd52338daf25af3744f5ca902ff4cf2a63dc1a4a1eb06dcc92",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Колет Капитан Шум (36 years old). Пиджак с тремя пустыми карманами, мягкая треуголка и свисток, которым он пользуется только с разрешения.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор первого поклона».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

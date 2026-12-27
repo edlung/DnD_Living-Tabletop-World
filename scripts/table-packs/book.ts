@@ -172,9 +172,10 @@ export async function buildBook(
     (await add(`place-${key}`, join(base, 'assets/places', `${key}.webp`), 'scene')) ??
     (await add(`place-${key}`, battleOf(key), 'scene')) ??
     (await add(`place-${key}`, tableFile('place', key), 'scene'));
-  /** A person's portrait: their own picture, or their portrait card. */
+  /** A person's portrait: their own picture, their painted portrait, or their small portrait card. */
   const portrait = async (key: string) =>
     (await add(key, runtime.get(key), 'portrait')) ??
+    (await add(key, join(base, 'assets/portraits', `${key}.webp`), 'portrait')) ??
     (await add(key, join(base, 'illustrations/cards', `${key}.webp`), 'portrait'));
 
   const places: Record<string, J> = {};

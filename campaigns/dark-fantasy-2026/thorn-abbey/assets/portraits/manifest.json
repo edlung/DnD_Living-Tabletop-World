@@ -1,0 +1,170 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "arina-klen",
+      "title": "Арина Клен",
+      "file": "arina-klen.webp",
+      "sha256": "69f4c24758cb358dfbd6f7f4cbc5efd950f238ceb45bb4e043bc17cce839fb2b",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/arina-klen.png",
+      "originalSha256": "4a48550411992ed49b43a3f46a2b606c2c499c3ee3f886b135c105d2f04172ea",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Арина Клен (a woman, 17 years old, Проводница каменных троп). Короткий синий плащ, мел на перчатке и щит с нарисованной лестницей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "yar-glen",
+      "title": "Яр Глен",
+      "file": "yar-glen.webp",
+      "sha256": "4611b6ad8b6425455b26c23fffa9944c7df484b4e253418537390202af8688ec",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/yar-glen.png",
+      "originalSha256": "5c31f4dbaea6db86252a453acb713a44ae26f9fbd07e26396b628555f87aac0f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Яр Глен (a man, 35 years old, Картограф дорог, которых больше нет). Кожаный тубус, разноцветные шнурки на рукаве и привычка рисовать пальцем в воздухе.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mira-siv",
+      "title": "Мира Сив",
+      "file": "mira-siv.webp",
+      "sha256": "406efc95743a20d46a458b9feb4ed0a8b4467c31ef344dce750d6f21c8e90258",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/mira-siv.png",
+      "originalSha256": "a144a3de38af0c38a8ff359417a8c07cb50b847a481d2ee9f8ddbba61f66504a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мира Сив (a woman, 26 years old, Хранительница дорожного очага). Медный значок открытой ладони, тёплый шарф и маленькая жестяная чашка на поясе.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "olta-renn",
+      "title": "Ольта Ренн",
+      "file": "olta-renn.webp",
+      "sha256": "8eb3df991e652b1b137a6fb206469a03f39dd8c6887bc423b2392ddd037792cf",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/olta-renn.png",
+      "originalSha256": "1ebdc637208b41fcf5f55e11c57f9419ff0ad4e4f87b31685ce197bc27087cd7",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ольта Ренн (a woman, 19 years old, Исследовательница садовых отражений). Серое дорожное платье, квадратные очки и блокнот с рисунками листьев вместо заклинательных печатей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sava-tes",
+      "title": "Сава Тес",
+      "file": "sava-tes.webp",
+      "sha256": "cbf4b4d51a143d6c9b04f82c472b81802e39944bff273fc568471eeea6c8a33f",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/sava-tes.png",
+      "originalSha256": "a7bcbbe0c90fc45b42504bc6bded7dc2a3690aa825c51d43284b429106ef322f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сава Тес (a man, 46 years old, Бывший носильщик караванов). Стёганая куртка, перевязанный ремешком посох и две разные варежки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nWhat this picture MUST show: The old portraits were wrong about the sex: this is a MAN, clearly male in face, neck and build. 46 years old, short grey stubble; hair, quilted jacket, staff and two different mittens unchanged. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nika-ors",
+      "title": "Ника Орс",
+      "file": "nika-ors.webp",
+      "sha256": "3538f266421d6fd1a64bfccba1d96726000ef01405435ce438d0856f3b2522a8",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/nika-ors.png",
+      "originalSha256": "04bd01deaba77c000d3ae33995a9929318a8d1146bbb9173975a771825e2577b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ника Орс (a woman, 16 years old, Сочинительница дорожных игр). Короткие косы, пояс с деревянными фишками и плащ цвета мокрой хвои.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "teren-yasen",
+      "title": "Терен Ясен",
+      "file": "teren-yasen.webp",
+      "sha256": "8b3610cbb0f40a148d912942ff95a81bc9392857ed39f046e7a61e46da1ddcee",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/teren-yasen.png",
+      "originalSha256": "4b75f77fa0ae0f374391b7a086f2f4df90df070983f8a0695ba2f0db45c51c9e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Терен Ясен (a man, 58 years old, Переплётчик незавершённых книг). Плащ с широкими карманами, седая борода и нитка на запястье, которой он отмечает нужную страницу.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "rada-lis",
+      "title": "Рада Лис",
+      "file": "rada-lis.webp",
+      "sha256": "b5d4cbfe9a69b4a4ddd133cd3500923152fea21f2af3b99be1bd67701cf2ca64",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/rada-lis.png",
+      "originalSha256": "4c892438036c5894fd62029dd0ae0b9ddbc7c224ced8d7ab7e0de14b01343381",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рада Лис (45 years old). Женщина в плаще с аккуратно заштопанными локтями; на ремне висит деревянный половник.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор паломников».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nerin-sor",
+      "title": "Нерин Сор",
+      "file": "nerin-sor.webp",
+      "sha256": "7f5fd5add5670265d38dfd63edfff30a5d4ae318149561130d8f1c10ac1baf30",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/nerin-sor.png",
+      "originalSha256": "20fa5b9db3064b159490de8eb2fcc25793540c2347a7c3ceba9747eec41e5d63",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нерин Сор (38 years old). Худощавый человек с двумя вёдрами и складной чашей за поясом; под глазами синева.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Нижние Ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "siv-orven",
+      "title": "Сив Орвен",
+      "file": "siv-orven.webp",
+      "sha256": "a24e3c375c69685d1528d8ee22e08bf50c1437264c7d3f742b2bc052656f1d5a",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/siv-orven.png",
+      "originalSha256": "610d35385285f125c402b8a6c6e5d6bb45710106e7efec2a0b5412f34e4a532e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сив Орвен (49 years old). Садовник с поседевшими висками и перчатками, на которых вышиты разные листья.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сад непринятых даров».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "illa-dalm",
+      "title": "Илла Дальм",
+      "file": "illa-dalm.webp",
+      "sha256": "ea66813be6c8f0c3911ca6da67310230158e49105cfd8036cd9dd3eb4c2ccebc",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/illa-dalm.png",
+      "originalSha256": "208817b3ae8056f89c4d147a2c30d5742a5d4a2b3d6327d6159f823fee822bbc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Илла Дальм (53 years old). Швея с серебряным напёрстком на цепочке и дорожной сумкой из разноцветных лоскутов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Дом чужой весны».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "torv-esna",
+      "title": "Торв Эсна",
+      "file": "torv-esna.webp",
+      "sha256": "b42c2ef94f51a70a5a0216eeaa4e3e3f27908cb7e3b4b566d307c1daedcf9a00",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/torv-esna.png",
+      "originalSha256": "0856281259506f0fac54b794d93b50faf87f8dcfede2b25841a05f59c17329a4",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Торв Эсна (56 years old). Каменщик с низким голосом, в коротком фартуке и с деревянной мерной рейкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Подвесная водосборня».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "deya-veres",
+      "title": "Дея Верес",
+      "file": "deya-veres.webp",
+      "sha256": "22b4b22d9bac9d42502cf7e33aaa9c6345ebf8eeb05a3b2a77afccc136f7a1fd",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/deya-veres.png",
+      "originalSha256": "06d2117e65b2856376398f851e547ae08842d01a5673b8bcaba4b5a1f0574a15",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Дея Верес (28 years old). Переписчица в тёмно-жёлтом капюшоне, с дощечкой и мелом вместо дорогих чернил.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Скрипторий дождевых страниц».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "elsen-vey",
+      "title": "Эльсена Вей",
+      "file": "elsen-vey.webp",
+      "sha256": "c7147583e3da1b81851339259038701a51e2bfe2852145801c04089aa37d5a3f",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/elsen-vey.png",
+      "originalSha256": "17c9ba2bcd07edb78d5b1f0969a2b6af010cc41417572b681f8f32d5cad9dc77",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эльсена Вей (46 years old). Рыцарь в потемневшем доспехе, с веточками на наплечниках и длинным серым полотнищем вместо герба.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Галерея последней стражи».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "quiet-gardener",
+      "title": "Тихий Садовник",
+      "file": "quiet-gardener.webp",
+      "sha256": "d8e22383c5044a34c5bace3b000702d1c940f582249938d2145bdcbf67fc3c6a",
+      "originalFile": "portraits-2026-12-27/out/thorn-abbey/quiet-gardener.png",
+      "originalSha256": "18f8a07603d817049ed02f5b94fbe48b40ad77c83170a754ad3f355da34fc74f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тихий Садовник (113 years old). Высокая деревянная фигура с гладкой садовой маской; на ладонях лежат сухие семена.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Корневая часовня».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

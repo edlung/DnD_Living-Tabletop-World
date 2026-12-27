@@ -672,17 +672,10 @@
         "en-noa"
       ],
       "file": "npcs-en-noa.webp",
-      "sha256": "c30433b8d51d3769e3ab7fe1cdccb23fc0c90fa861809836aa93e3b90e529d63",
-      "originalSha256": "f6429b76e3f4857565a6f4ac436d92f1d7d3089c0c2f2f4262864afd4dfad8b5",
-      "generated": "2026-11-22",
-      "sheet": "red-dune-post-npcs-1",
-      "cell": 5,
-      "crop": {
-        "left": 605,
-        "top": 526,
-        "width": 312,
-        "height": 485
-      }
+      "sha256": "dcbb15bdb8a268b92e69339668befdfc3c6301d150b08a99973b50f694556768",
+      "originalSha256": "58f7aaefcb3558716f4bd1323fa176f70416b540da4e068f5f49a672fefdf8f5",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/red-dune-post--en-noa.png"
     }
   ]
 }
