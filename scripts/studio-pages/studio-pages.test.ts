@@ -95,6 +95,19 @@ describe('the illustrated edition', () => {
     expect(await behindEdition(root), AGAIN).toEqual([]);
   });
 
+  it('shows every goblin of the two old adventures by its own picture', () => {
+    for (const [book, creatures] of [
+      ['hollowmere', 20],
+      ['ravenford', 7],
+    ] as const) {
+      const page = readFileSync(
+        `${root}editions/illustrated/campaigns/interface/${book}.html`,
+        'utf8',
+      );
+      expect(page.match(/<img [^>]*src="[^"]*-\d\.webp"/g), book).toHaveLength(creatures);
+    }
+  });
+
   it('offers no package of the workshop that left the product', () => {
     const page =
       '<nav><a href="maps.html">Карты</a><a href="package.json" download>Пакет на 4 игроков</a></nav>' +

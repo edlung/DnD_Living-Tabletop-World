@@ -216,7 +216,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   players' pages with the numbers of the former builds, the soft variant of «Карнавал Заводных Масок». What was done and how it was
   checked: `reports/LIBRARY_ROLLOUT.md`, «The debts»; the tool: `scripts/studio-pages/AGENTS.md`.
 - After a change of a text, a hero's build, a fight or a battlefield run `node scripts/studio-pages/cli.ts`; a unit test asks for it.
-- Status: a pull request; not merged, not deployed. On the site the edition is the folder `illustrated/` of the static release.
+- **Merged 2026-12-27** on his «да» (pull request 311, main 2b0a6f3c5, CI green on the request; one of its jobs first hung for 55 minutes
+  in the checkout of GitHub's machine) and **deployed** the same day as static release `200c3f2bb30a`: `43bec34f9beb` with 1,709 files
+  changed or new (1,706 under `illustrated/`, `packs/clockwork-carnival/book.json`, `packs/index.json`, `packs/pickings.json`) and 637 taken
+  away, all under `illustrated/` (540 packages, 95 pictures that moved within the folder, two shared tokens). The release is that main and
+  one commit more, pull request 312: a look at what would leave the site showed that the first build had dropped 54 pictures of
+  Hollowmere and the old Ravenford. Checked: all 18,653 files by SHA-256, the hosted Lighthouse's 616 as before (`lighthouse:check-vps`
+  passes), the four journeys of the editions, every step of «Карнавал» (471) on a laptop and a phone, eleven pages of the edition with
+  their 401 pictures on the site. Client, relay, studio and the hosted Lighthouse untouched.
 
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 

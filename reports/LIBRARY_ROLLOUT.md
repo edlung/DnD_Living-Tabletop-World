@@ -614,7 +614,9 @@ On the owner's «Исправь первых три пункта» (`reviews/OWN
 **The illustrated edition** (`editions/illustrated/`, «Картины всех кампаний» on the site) is made anew by a tool of the repository,
 `scripts/studio-pages/`: the kept pages of the books with the edition's own pictures put in. It had been a frozen copy of 2026-12-13. A unit
 test fails now when it is behind the books. Two things went with the old texts: the JSON packages for the workshop that left the product in
-November, with the advice to import them (540 files), and what the pages said of agents and `verification.json`. Of the pictures nothing is lost.
+November, with the advice to import them (540 files), and what the pages said of agents and `verification.json`. Of the pictures two shared
+tokens went, where every opponent has a figure of the own now. (54 more, the single goblins, rats and skeletons of Hollowmere and the old
+Ravenford, fell out of the first build and were brought back before it reached the site.)
 
 **The numbers.** The debt named the heroes on the players' pages; the same stale numbers stood on the reference pages and, worse, on the maps'
 pages: an opponent of «Приговор под копирку» had 14 hit points there and has 37 in the game. Heroes, the opponents of every fight for every
