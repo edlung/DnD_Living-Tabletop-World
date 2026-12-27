@@ -555,11 +555,9 @@ Three more books were reworked before, in the pilot of 2026-12-22: «Десят�
 
 «Маяк» (`lighthouse`) was left out of the series and reworked after them in a session of its own, see below. Left as it was, by the owner's word: Hollowmere.
 
-Debts that the roll-out leaves:
-
-- `editions/illustrated` prints the old texts of the books.
-- The players' pages show the numbers of the former four builds of a hero.
-- The soft variant of «Карнавал Заводных Масок» has no version without the grandmother's guard.
+The three debts that the roll-out left (the illustrated edition with the old texts, the players' pages with the numbers of the
+former four builds, the soft variant of «Карнавал» without a version that leaves the grandmother alone) were paid on 2026-12-27, see
+«The debts» below.
 
 ## «Маяк Между Ветрами» (2026-12-26)
 
@@ -608,6 +606,35 @@ On the local stand only `/relay/…` answers 403 or 502. One journey moved with 
 **The portable edition** kept its former text at first: of the shelf's 974 long texts 93 stood there word for word. On the owner's «Сделай как лучше» (2026-12-26) it takes the book from the shelf:
 `node scripts/table-packs/lighthouse-edition.ts` carries it, a unit test fails when the edition is behind, and a book that would cost saved games their places is refused. The edition shows the scenes' scripts («По шагам»)
 and the six master's sheets now, the night's throw offers Сл 12, 15 and 18, and what was written by hand for it (invitations, echoes of earlier choices, the council's doors) tells the same story.
+
+## The debts (2026-12-27)
+
+On the owner's «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`).
+
+**The illustrated edition** (`editions/illustrated/`, «Картины всех кампаний» on the site) is made anew by a tool of the repository,
+`scripts/studio-pages/`: the kept pages of the books with the edition's own pictures put in. It had been a frozen copy of 2026-12-13. A unit
+test fails now when it is behind the books. Two things went with the old texts: the JSON packages for the workshop that left the product in
+November, with the advice to import them (540 files), and what the pages said of agents and `verification.json`. Of the pictures nothing is lost.
+
+**The numbers.** The debt named the heroes on the players' pages; the same stale numbers stood on the reference pages and, worse, on the maps'
+pages: an opponent of «Приговор под копирку» had 14 hit points there and has 37 in the game. Heroes, the opponents of every fight for every
+number of players, first squares, terrain and the drawings (23 of them had other terrain or another number of figures) come from the pack
+now and are never typed. The dark fantasy players' pages, which had no numbers, have them.
+
+**«Карнавал», the version «Без караула»** for a table where somebody crossed out «страх за родных»: nobody comes to the grandmother and Блям
+does not speak of her; the hunters sit at Феликс's own folding table, where he complains for others at a penny, and he is afraid for
+himself. The days, the throws, the mark «Лоток свободен» and the wedge in the hatch are the same. The general rule stands on «Лист
+мастера»; eight steps of evenings 5 to 8 have words of their own. An independent reader (a model) read evenings 1 and 3 to 8 as a master with
+such a player and left 23 findings. The first: the condition «Только без караула» could be taken for something that happens in the story.
+All but one are taken, three in another way than proposed; not taken: the motive in the book's truth, which the general rule covers.
+
+**Found on the way.** Some forty lists of choices, of what people know and of the evening's parts lagged behind their sources in eleven books
+(half of them in «Вдовы соляного моря»), and one paragraph of the Lighthouse's guide still told the former plot. Both stood only on the
+kept pages, never in the game.
+
+**Checked:** 1,374 unit tests, types, linter, format, context budget, the audit of texts; every one of the 1,203 pages opened at 390 and 1440
+px without a missing file; today's texts looked for in the edition one by one. Of the plates 64 were compared with today's scenes (two books):
+places and things, no contradiction. The other books' plates were not looked at one by one.
 
 ## Forks of meaning
 
@@ -793,3 +820,4 @@ variant is taken without a card and written here with the one not taken.
 | lighthouse           | What is the last choice about?                                          | Into which door the storm goes and who pays: the Harbor its place, the islands their short roads, or the Harbor sixty days           | Which arrangement of lights is built, nobody paying, as before                  |
 | lighthouse           | Can the last night be lost?                                             | The mail, the boat, the mast of «Чайник»; people never                                                                               | Nothing can be lost, as before                                                  |
 | lighthouse           | May the minute be left as it is?                                        | Yes, a named ending («Стоянка») with the heroes' own signatures                                                                      | Only as an unfinished plan, as before                                           |
+| clockwork-carnival   | Whom do the hunters watch where «страх за родных» is crossed out?       | Феликс himself, at his own complaints table: he is afraid for himself, and every rule stays                                          | The crew's wagon; or nobody, and then no wedge in the hatch                     |

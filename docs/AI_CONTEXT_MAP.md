@@ -21,7 +21,7 @@ Game releases on the VPS. Follow [the current workflow](PROJECT_WORKFLOW.md#game
 | Invariants | `ARCHITECTURE_INVARIANTS.md` (v1.0, the offline table) |
 | A stage's scope and report | `work-orders/OFFLINE_<stage>.md`, `reports/OFFLINE_<stage>_COMPLETION.md` (Stages 1210–1280; documents of this program are named `OFFLINE_` because another program used `STAGE_1200`/`STAGE_1210`) |
 | The portable Lighthouse for three: fights, spells, sight, road, camp, quests, the local network | `editions/LIGHTHOUSE_MODULES.md` (modules and entry points by feature), `docs/design/offline-table/README.md` (the guide), `scripts/offline-table/verify.mjs` (scenarios) |
-| Web editions, separate saves, portable files and illustrated DM materials | `editions/AGENTS.md`, `apps/table/src/grimoire/door/editions.ts`, `scripts/table-packs/editions.py`, `docs/OFFLINE_RELEASE.md` section 3 |
+| Web editions, separate saves, portable files and illustrated DM materials | `editions/AGENTS.md`, `apps/table/src/grimoire/door/editions.ts`, `scripts/table-packs/editions.py`, `scripts/studio-pages/AGENTS.md` (the kept pages of the books, their numbers, and the illustrated edition made of them), `docs/OFFLINE_RELEASE.md` section 3 |
 | The demo the client grew from | `docs/design/offline-table/` at `194ca2ae` (removed in Stage 1270 with the online client it read from) |
 | The book's look per campaign | ADR 0075 §1, `docs/design/ravenford-art-bible.md`; the owner's rule: all art by the OpenAI image model |
 | Builds for devices and stores; the evening at a real table | `docs/OFFLINE_RELEASE.md`, `docs/OFFLINE_EVENING_RU.md`; the program's report `reports/OFFLINE_TABLE_PROGRAM.md` |
