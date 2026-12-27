@@ -235,8 +235,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   the same evening with a way to show them (ADR 0129). **Merged and deployed 2026-12-27** on his «да» (pull request 316, main 4fc41d043,
   CI green): static release `4fc41d0435b4` = `94f5938f4d02` with 609 files changed or new. Checked: all 19,185 files by SHA-256, every one
   of the 252 finds laid on the table on the site, 22 journeys, the hosted Lighthouse (616 files). Relay and studio untouched.
-- The same «да» allowed the texts of the finds that disagree with their scenes to be mended (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`).
-  **Their merge and their deployment wait for the owner's word.**
+- The same «да» allowed the texts of the finds that disagree with their scenes to be mended (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`):
+  42 fields in 20 books. **Merged and deployed 2026-12-28** on his next «да» (pull request 317, main ee74d6de9, CI green): static release
+  `ee74d6de9f4d` = `4fc41d0435b4` with 61 files changed (20 books, 40 pages of the illustrated edition, the list of books). Checked: all
+  19,185 files by SHA-256, the new words and the 252 finds on the site, 8 journeys, the hosted Lighthouse (616 files). Client, relay and
+  studio untouched.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
