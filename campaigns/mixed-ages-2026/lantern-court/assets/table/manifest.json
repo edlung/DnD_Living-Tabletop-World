@@ -200,17 +200,10 @@
         "ari"
       ],
       "file": "heroes-ari.webp",
-      "sha256": "d629c06ae87565974fbaa0ae182e4039a5088937761b08396317499bc28ee977",
-      "originalSha256": "6d2fed83beacab27c6f41b14e55c4480d71456f3087f25f621da7e8b53f505e7",
-      "generated": "2026-11-22",
-      "sheet": "lantern-court-heroes-0",
-      "cell": 7,
-      "crop": {
-        "left": 989,
-        "top": 449,
-        "width": 243,
-        "height": 421
-      }
+      "sha256": "0eaaf9e803331d750e74678d025038fb55e6757b0e5cceab139a1dfe0253e872",
+      "originalSha256": "c025a512adeb5cd0f2f264ea2249ff2442c1592ea83a130330faedc7cdaec3db",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/lantern-court--ari.png"
     },
     {
       "key": "petition-porch",

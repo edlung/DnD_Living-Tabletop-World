@@ -361,17 +361,11 @@
       "subjects": [
         "en-noa"
       ],
-      "sheet": "npcs",
-      "cell": 10,
-      "crop": {
-        "left": 9,
-        "top": 1095,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "735586e1694470c165e4a63c0ba3b795777d4bbc0bd71549d32927156f55231d"
+      "sha256": "155f1a029f17be67ef748f87db879baff46d19a64b89e3b3c34bd3d394f8a6d4",
+      "originalFile": "portraits-2026-12-27/out/red-dune-post/en-noa.png",
+      "generated": "2026-12-27"
     }
   ]
 }

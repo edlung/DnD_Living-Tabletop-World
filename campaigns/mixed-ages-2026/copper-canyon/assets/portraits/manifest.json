@@ -1,0 +1,181 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "iva-leden",
+      "title": "Ива Леден",
+      "file": "iva-leden.webp",
+      "sha256": "42b79eba24373ba03021114e02660bdc4d0859507247d2905c8256fa2bc5c222",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/iva-leden.png",
+      "originalSha256": "fdb6848a75d6fa00878b8b15896d5e81827fbf46cafc011117d2b617b7b7563e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ива Леден (a woman, 36 years old, Учительница сценического фехтования, которую друзья привыкли считать бесстрашной). Короткие седые пряди, медные пуговицы, дорожная сумка с аккуратно свёрнутыми лентами.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "arsen-lutek",
+      "title": "Арсен Лютек",
+      "file": "arsen-lutek.webp",
+      "sha256": "b70c573b60cad34b8c1a415b6665d3cad38232c56a0965898548d89cbb096ef6",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/arsen-lutek.png",
+      "originalSha256": "3ef34d0c9bfc144ae89b6b243a8259cdf3de3db86b9ef5fc7ed1fe054346b5a7",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Арсен Лютек (a man, 35 years old, Мастер дорожных застёжек, знаменитый среди друзей нелепыми прозвищами). Пёстрый жилет, широкая улыбка и связка демонстрационных замков без чужих ключей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tamara-ven",
+      "title": "Тамара Вен",
+      "file": "tamara-ven.webp",
+      "sha256": "9c820cb395df6aa15fba2266052ceec6885c91738e3a8dba2ff13957dcbb82ce",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/tamara-ven.png",
+      "originalSha256": "74789ee0cf996fba954708a8b0904dc3aec165f7a1469100ad140d305348f2a9",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тамара Вен (a woman, 38 years old, Хранительница дорожного святилища, которая в отпуске хочет быть просто гостем). Светлая накидка с нашивкой маленькой двери, большие дорожные ботинки, карманный набор цветных карандашей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nWhat this picture MUST show: A pair of big worn travel boots hangs by the laces over her shoulder. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "nina-otley",
+      "title": "Нина Отлей",
+      "file": "nina-otley.webp",
+      "sha256": "fb9b96dbfc7da981635fa7b29aca7a937cd718c6ef8181578a4414db9fc5be79",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/nina-otley.png",
+      "originalSha256": "b4603add11d7a139f8fabcee0130c0290b3ad23614634f565b13bc95437b0a5d",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Нина Отлей (a woman, 34 years old, Мастерица светящихся вывесок, которая в то лето рисовала для старой игры солнце и луну). Длинный шарф с буквами, чернильное пятно на манжете, походная шляпа без украшений.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nWhat this picture MUST show: The long scarf is woven all over with large single invented signs that look like letters of no existing alphabet and form no words (these are allowed). The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "oleg-iskren",
+      "title": "Олег Искрен",
+      "file": "oleg-iskren.webp",
+      "sha256": "4b6ee49bd56305bfd24ba47bb139fc65cf1dff8644dcf665d3f81e7f4e10cee1",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/oleg-iskren.png",
+      "originalSha256": "57ae107c2e857c9cbc067b8034f03511cfa408592831f1b81d1135c6ee954b96",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Олег Искрен (a man, 40 years old, Участник любительских походов, которому нравится останавливаться ради вида). Мягкая походная куртка, широкая соломенная шляпа и складной стульчик с криво вышитой горой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "zoya-trell",
+      "title": "Зоя Трелль",
+      "file": "zoya-trell.webp",
+      "sha256": "76fb30cee4ab5644fea0ccce5cf582008945a8a49509d1abdcff940cd26a26db",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/zoya-trell.png",
+      "originalSha256": "f4d5b5d3d7203ef50df28abdfa6a0aa425c266ff060b6a9d7763ffc9894b079a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Зоя Трелль (a woman, 33 years old, Кукольница, которая не любит, когда друзьям заранее пишут роли). Бархатная кепка, тканевый гусь на ремешке и очень серьёзный футляр для несерьёзного реквизита.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "lev-norin",
+      "title": "Лев Норин",
+      "file": "lev-norin.webp",
+      "sha256": "b50964cc6e47ab2b619e43f28b0d19f53dfad986ca81390fcce2e333ead55812",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/lev-norin.png",
+      "originalSha256": "afb68aa187906a97567ac5a851d6c721246441e60f83a41e269168fd58ed6b2c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лев Норин (a man, 37 years old, Любитель настольных миниатюр, отдыхающий от привычки всё объяснять). Вязаная жилетка, круглая коробка деревянных фигурок и простой карандаш за ухом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "vera-solm",
+      "title": "Вера Сольм",
+      "file": "vera-solm.webp",
+      "sha256": "a6cdaefcca284fb29d82f8dcffffda179136254fe9739adfd9b6cb66b951579a",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/vera-solm.png",
+      "originalSha256": "4ac278b2cc2b2d145dcb4d29a026ab32b14f3fb070dc5f4d91666425b4d5312b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Вера Сольм (38 years old). Медный значок хозяйки, удобные туфли и карандаш, который всякий раз оказывается за другим ухом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mark-voln",
+      "title": "Марк Волн",
+      "file": "mark-voln.webp",
+      "sha256": "b7805871142a50abce9ab8dc5dc204dcbc88b7de0c348064eced8da06ac806a4",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/mark-voln.png",
+      "originalSha256": "272cb013c48941922ff1db7aefa71b6499a481b5779267c909097425bc2e6a43",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Марк Волн (41 years old). Короткая борода, слишком большой парадный плащ на одном плече и крепкий синий чемодан.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Вестибюль с каруселью».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "alina-klen",
+      "title": "Алина Клен",
+      "file": "alina-klen.webp",
+      "sha256": "fc8334d6d6f423609473973b241e46ddfadf9085f43c6a598676fb298dc3d43f",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/alina-klen.png",
+      "originalSha256": "01caa6e8b9c113aa71f15943a88715cdb8847fb20f665a80f6b33ae167d17df5",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Алина Клен (37 years old). Рыжий платок, короткая рабочая куртка и плоский медный ящик с аккуратными угловыми накладками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Балкон второго окна».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "denis-skat",
+      "title": "Денис Скат",
+      "file": "denis-skat.webp",
+      "sha256": "82fca8b0baa4f5cb56499999e7b80b807285d5489cbd32fd02754c884e6c0083",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/denis-skat.png",
+      "originalSha256": "33fd478a5a7dff4e7c1cf8b97279e7eed2cc489315529f3c0ce5f52cf2d598b7",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Денис Скат (39 years old). Фиолетовый жилет, длинная мягкая лента на запястье и выразительные, всё время занятые руки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Бархатная гостиная».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "polina-vet",
+      "title": "Полина Вет",
+      "file": "polina-vet.webp",
+      "sha256": "0fcde7d08614fd76227c8c72df70b2476b0cbb100488dce326dc33747c4eb67c",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/polina-vet.png",
+      "originalSha256": "7078e0d16851e621efd96843caad6cd8bd65646a01f8e60fb9145b4172209221",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Полина Вет (40 years old). Светлый плоский кофр, большие очки в янтарной оправе и потёртый ремень камеры.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Солнечная галерея».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ramil-gorn",
+      "title": "Рамиль Горн",
+      "file": "ramil-gorn.webp",
+      "sha256": "18074902d745dd8e65102eed11a2bf35474241dcf25ea9bc84452c66c7e88323",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/ramil-gorn.png",
+      "originalSha256": "374e21d0dcb1c6fdb944dbb7c845c039852c92c5575dc65834efcff8461cfb9b",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рамиль Горн (38 years old). Полосатый небольшой чемодан, мягкая куртка и деревянный театральный бинокль без стёкол.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Широкая прогулочная лестница».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sofia-lans",
+      "title": "София Ланс",
+      "file": "sofia-lans.webp",
+      "sha256": "7eba8cdf2e5f997543bf738aa774ad44f2cad273ac8b2daec48269c6e73b431b",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/sofia-lans.png",
+      "originalSha256": "0ead027fbaae4318bd04082d0d4d896979d9752eac2cc628e69c8d492b953e98",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: София Ланс (36 years old). Зелёная круглая шляпная коробка, простой льняной костюм и миниатюрная кабинка на ладони.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Комната дорожных макетов».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "boris-otkos",
+      "title": "Борис Откос",
+      "file": "boris-otkos.webp",
+      "sha256": "2e2b1268ab21547022b22ab9a18d57843ca713ede63430e762b0749401d71d57",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/boris-otkos.png",
+      "originalSha256": "03ca5a1603fce51c18c44ffe0a68f8900d10a4755c4d83e85c868512423e0f9d",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Борис Откос (58 years old). Аккуратная фуражка, короткая тёплая куртка и мягкая щётка для скамеек.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Крыльцо фуникулёра».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "lida-finn",
+      "title": "Лида Финн",
+      "file": "lida-finn.webp",
+      "sha256": "940888b324df0c325e90f966d7d393eca16520fdaaa21add1e2ce4408c30c3f6",
+      "originalFile": "portraits-2026-12-27/out/copper-canyon/lida-finn.png",
+      "originalSha256": "e7c052291d8902e94faaec1e805c8694e520c43f9aa3da886c042337efed4f49",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лида Финн (42 years old). Полосатая безрукавка, два медных жетона на цепочке и коробка крупных цветных прищепок.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Чердак дорожных ролей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

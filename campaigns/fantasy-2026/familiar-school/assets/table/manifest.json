@@ -202,17 +202,10 @@
         "rin"
       ],
       "file": "heroes-rin.webp",
-      "sha256": "d84c61c1d17db6ecff1ddc138de300e3ba46c0ee5924b4f75ad4cfabd327601a",
-      "originalSha256": "dc2c930e36dbe826e02d255db92f0b6eaae48fdeb76a24ab62770c29b0f2fbb7",
-      "generated": "2026-11-22",
-      "sheet": "familiar-school-heroes-0",
-      "cell": 7,
-      "crop": {
-        "left": 1000,
-        "top": 452,
-        "width": 216,
-        "height": 423
-      }
+      "sha256": "64ef468cb1a97ee941f34fa4f3873b9fb6a1e3daaae59cb8681eb2fea1573a72",
+      "originalSha256": "1fb4a927d3d3e678501c649c8e3b8035da02c9a06f17c3c16d8ff70c46b57504",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/familiar-school--rin.png"
     },
     {
       "key": "yana",

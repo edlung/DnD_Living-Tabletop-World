@@ -146,17 +146,11 @@
       "subjects": [
         "yust-vern"
       ],
-      "sheet": "heroes",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "8eb29f42ecfb17e0a7257e090801eca1725ce534eb3d585ec820c771b80bfc15"
+      "sha256": "b9dca89b9dc3545f8cc271ff59b7be6b7c483231d4b0a8525b1d35f50e0eb899",
+      "originalFile": "portraits-2026-12-27/out/moth-court/yust-vern.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "travel-kit",
@@ -190,17 +184,11 @@
       "subjects": [
         "eda-ruk"
       ],
-      "sheet": "npcs",
-      "cell": 1,
-      "crop": {
-        "left": 9,
-        "top": 9,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "15bd463e4e8ebc0e42337e812a1329b1c8dcf7911db6522c3e2ed725dab9b334"
+      "sha256": "1247318cdfdaa26b7ee1c96310140b840036537e39f4ba2a07127c570a2fe49c",
+      "originalFile": "portraits-2026-12-27/out/moth-court/eda-ruk.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "velena-seyr",

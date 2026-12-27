@@ -580,17 +580,10 @@
         "fold"
       ],
       "file": "npcs-fold.webp",
-      "sha256": "098dea2e8c16ae07ad9f32e5bac5d4e953bbe70a3bc39e4217465ff952ce9050",
-      "originalSha256": "fd9f91fd8b54a84185c544358e0830a2320ab1210387f114146b2b8d58dbc60d",
-      "generated": "2026-11-22",
-      "sheet": "root-city-npcs-0",
-      "cell": 6,
-      "crop": {
-        "left": 915,
-        "top": 406,
-        "width": 337,
-        "height": 372
-      }
+      "sha256": "5baf145325d3f1faa37ab092ed641f74c67c36f6caba4fbd6e6df8c79843a1f6",
+      "originalSha256": "91f5dfa2a3e0da91abe81261f19eb7319e6a06f163f731e908822f36e12f6e4a",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/root-city--fold.png"
     },
     {
       "key": "edge",
@@ -600,17 +593,10 @@
         "edge"
       ],
       "file": "npcs-edge.webp",
-      "sha256": "078e1760a988e81b1af9cf2dda0f62ca9549845f75d11ea99fcfa5b9834a959d",
-      "originalSha256": "fd9f91fd8b54a84185c544358e0830a2320ab1210387f114146b2b8d58dbc60d",
-      "generated": "2026-11-22",
-      "sheet": "root-city-npcs-0",
-      "cell": 7,
-      "crop": {
-        "left": 102,
-        "top": 796,
-        "width": 250,
-        "height": 374
-      }
+      "sha256": "207fe958b66ab48d0e5292d1a6b2cd6e23d594b5dc723299a4618a7694d7e833",
+      "originalSha256": "49ffa56b8430c7f311fdecf122e0ba18cf595b122a62908280409e221289b7dc",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/root-city--edge.png"
     },
     {
       "key": "side",
@@ -620,17 +606,10 @@
         "side"
       ],
       "file": "npcs-side.webp",
-      "sha256": "9a18e317319ff6cc8a5c15aa63c4558ed65c8e24a329c7d0be2fcfbda0b3376c",
-      "originalSha256": "fd9f91fd8b54a84185c544358e0830a2320ab1210387f114146b2b8d58dbc60d",
-      "generated": "2026-11-22",
-      "sheet": "root-city-npcs-0",
-      "cell": 8,
-      "crop": {
-        "left": 513,
-        "top": 787,
-        "width": 257,
-        "height": 382
-      }
+      "sha256": "23edf20977368cce36a84b6fda59d3b8b3430b2f765944f3b86f5bd2f210701d",
+      "originalSha256": "e20b4a7d7837739d5c418aff46012dd19ed240b44c2f9f91b6895306f90e0a9a",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/root-city--side.png"
     },
     {
       "key": "runner",
@@ -640,17 +619,10 @@
         "runner"
       ],
       "file": "npcs-runner.webp",
-      "sha256": "8b0e54eee766e752d698b93d1a4a79d5180b8bdb02ee80d191aefc93b3f4eb38",
-      "originalSha256": "fd9f91fd8b54a84185c544358e0830a2320ab1210387f114146b2b8d58dbc60d",
-      "generated": "2026-11-22",
-      "sheet": "root-city-npcs-0",
-      "cell": 9,
-      "crop": {
-        "left": 922,
-        "top": 793,
-        "width": 306,
-        "height": 376
-      }
+      "sha256": "33d2d8ab298913db41192acd1dd5b611ef9618fa27c33ba04940cebc75ad134d",
+      "originalSha256": "a9565991282a8f425ccfe6ee8e27538fbcfbffc0b019197ffa2c3f5565fe275f",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/root-city--runner.png"
     }
   ]
 }

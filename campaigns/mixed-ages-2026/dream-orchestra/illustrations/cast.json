@@ -146,17 +146,11 @@
       "subjects": [
         "eli-step"
       ],
-      "sheet": "heroes",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "b6812752a326ffea28693f46b53d2ae7eee76b4869ba8ed5f537a0ea7b00b2d1"
+      "sha256": "70295505ee33129f001ae55acf4907a102df5be33a07ac631bcbca198d3552b7",
+      "originalFile": "portraits-2026-12-27/out/dream-orchestra/eli-step.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "travel-kit",

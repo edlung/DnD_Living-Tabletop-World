@@ -572,17 +572,10 @@
         "bel-atr"
       ],
       "file": "npcs-bel-atr.webp",
-      "sha256": "cafe4565f2aa2db249f386b0c528db042ebb9a5796503189b8590813a91c4807",
-      "originalSha256": "6829f7cbe05a03ca114d0a1cdd828e1077acb1d396f7da0c18be5d306c53c552",
-      "generated": "2026-11-22",
-      "sheet": "paper-sea-npcs-1",
-      "cell": 1,
-      "crop": {
-        "left": 87,
-        "top": 11,
-        "width": 333,
-        "height": 479
-      }
+      "sha256": "b139354db48cbe08b6d704aae620b0ed49883d6f6dff6199ec920d0f8f6c1f1f",
+      "originalSha256": "f2bd6d9a32255e66375b287a6173dafec98d91a36cd56a45bfc106d62243edab",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/paper-sea--bel-atr.png"
     },
     {
       "key": "nora-shov",

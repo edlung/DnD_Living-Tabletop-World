@@ -1,0 +1,181 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "milena-bridge",
+      "title": "Милена Мостовая",
+      "file": "milena-bridge.webp",
+      "sha256": "6a19f5a1623335f6650c5ad5e05140e5518c7c35fc9600efabca7ceada4d16b6",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/milena-bridge.png",
+      "originalSha256": "0d6263a188b4a4f11a83beb6857eb81245708af4ff9033a38557ce68b108ba48",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Милена Мостовая (a woman, 32 years old, Дорожная мастерица, привыкшая делать опасное место доступным). Плащ с медными застёжками, крепкие рукавицы и складная мерная рейка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ilar-thread",
+      "title": "Илар Нитник",
+      "file": "ilar-thread.webp",
+      "sha256": "aa662792fd34332ff46505438493b3dc5d3caa0bbc21dfd862a99c6f36d7ffe4",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/ilar-thread.png",
+      "originalSha256": "67b4c58fc03615bd7f53045ec031c2b74e0c92109cd182d05eeec936c1a480a8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Илар Нитник (a man, 16 years old, Посыльный, замечающий, кого не позвали к общему столу). Жёлтая нить на воротнике, мягкие сапоги, сумка с отдельными карманами для чужих писем.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "rina-candle",
+      "title": "Рина Свечная",
+      "file": "rina-candle.webp",
+      "sha256": "e4d0ef04bee21a70569c4881c521e8db072e465a617a34f1b62dd60bc3e9c25f",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/rina-candle.png",
+      "originalSha256": "e4b54e37e0c67869ec0a2e8d77ba7154982cb180d6feee96f9dc709501c6604d",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рина Свечная (a woman, 28 years old, Хранительница соседских обещаний и простых обрядов). Серый передник поверх дорожной одежды, фонарь с бумажной заслонкой и открытая тетрадь.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mirta-rain",
+      "title": "Мирта Дождевая",
+      "file": "mirta-rain.webp",
+      "sha256": "c7913199af248d751cd6dbef31ba927fd3d5736c19ab47298b78a4c1015c2f95",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/mirta-rain.png",
+      "originalSha256": "9a8f7885f94c5247565fab23a6a7b4c115f37285441758d04a2ad0aa477c6ca2",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мирта Дождевая (a woman, 61 years old, Бывшая учительница, изучающая колебания меди). Короткий шерстяной плащ, стеклянные бусины на шнуре и исписанные деревянные линейки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nWhat this picture MUST show: Narrow wooden rulers covered with fine measuring ticks and small unreadable pen strokes (these are allowed); no real letters or digits. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "dan-lark",
+      "title": "Дан Жаворонок",
+      "file": "dan-lark.webp",
+      "sha256": "a82385a6be46085e8c4f9c7a3b14ac57fb8b4765da298e689d3cae1208a50d7d",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/dan-lark.png",
+      "originalSha256": "afd50ca127c686005ad06254e159b34c0a5158fba70f8a3807ffa1618806caa1",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Дан Жаворонок (a man, 17 years old, Садовый работник; под его припевки подвязывают весь сад). Зелёная куртка с заплатой на локте, мягкий шейный платок и плетёный щит.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "zoya-reel",
+      "title": "Зоя Катушка",
+      "file": "zoya-reel.webp",
+      "sha256": "82f89a063331f32c2542354a9eb61aa12fd84952bb3812b1fe131330c238c214",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/zoya-reel.png",
+      "originalSha256": "7d274c3b2e24b08f73f1ecd9675f10f75b86654cf69c8f22835ba713dd13f8af",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Зоя Катушка (a woman, 45 years old, Странствующая портниха, знающая цену принадлежности). Длинная жилетка с карманами для лоскутов, серебряный напёрсток и дорожный посох.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "berya-song",
+      "title": "Беря Тихопев",
+      "file": "berya-song.webp",
+      "sha256": "969b2e961733a9015a3f1b6875f0720afefc54fc0bb93f2c85617497b83f582b",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/berya-song.png",
+      "originalSha256": "8fbe5c7432342b239dfd9182ddd7280f468af6b3bc3f31d4c0b57047ba053b01",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Беря Тихопев (a man, 22 years old, Собиратель песен, которому доверяют и звери). Тёмно-синий шарф, дощечка для записей и небольшой бубен с мягким краем.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nWhat this picture MUST show: The old portraits were wrong about the sex: this is a MAN, clearly male in face, neck and build. 22 years old, light stubble, an Adam's apple, dark shoulder-length curls, no braid; a dark blue scarf, a writing board, a tambourine with a soft edge. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "darya-reed",
+      "title": "Дарья Стрежа",
+      "file": "darya-reed.webp",
+      "sha256": "57d07011bbb8288f9b5984e39383ea503056d7d879b124f1a5b991d44b18c871",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/darya-reed.png",
+      "originalSha256": "0a03b0e0797c642506a31f6c372b492ce9f1e0427f2beee557671cd1b1c72041",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Дарья Стрежа (52 years old). Высокая женщина с медной заколкой и поясом звонарных инструментов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Дом шести ударов».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "lavr-watchman",
+      "title": "Лавр Рябой",
+      "file": "lavr-watchman.webp",
+      "sha256": "a5ec37167c0674a4a803a4b0316b28242947575e246f0a1c453c5e35e896a74a",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/lavr-watchman.png",
+      "originalSha256": "7babae1cabd57020aadb3945dacba067fbd181ec67bc1f71c75c2ad25ea6e059",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Лавр Рябой (68 years old). Плащ с белой штопкой, трость с неглубокими зарубками и два фонарных крючка на поясе.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Пастуший навес».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "vesna-potter",
+      "title": "Весна Ольховая",
+      "file": "vesna-potter.webp",
+      "sha256": "29c78128d074e9a83f389340c5e1655344b1b0385dfa736c3ce91d59a2b94807",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/vesna-potter.png",
+      "originalSha256": "dc718965295ad2de842442d5ff005800c9c1d7a2350fd3f6745407e47cc70d9c",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Весна Ольховая (31 years old). Короткая накидка в пятнах глины, тяжёлые сапоги и пояс с деревянными мерками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мельница Стоячей Воды».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "borun-reeve",
+      "title": "Борун Вяз",
+      "file": "borun-reeve.webp",
+      "sha256": "20f00bd55d987aed81567b8d2c2e6e541a37fe02d634592d9a0119d4036eaa30",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/borun-reeve.png",
+      "originalSha256": "a891f3686633fa3550bb351f445948f987cf0ccbe95bb4bd6c7d495d62ab6a8e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Борун Вяз (47 years old). Шерстяной жилет, хозяйственная доска и слишком короткий карандаш за ухом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nWhat this picture MUST show: A flat wooden tally board with rows of simple notches and chalk strokes, held like a writing board; no hole in it, nothing of a kitchen board. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "orsa-shepherd",
+      "title": "Орса Пестрая",
+      "file": "orsa-shepherd.webp",
+      "sha256": "93374e0f79fa936e946e7b5c6a11a92f5abd276289d5104e8cd7595126d388c7",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/orsa-shepherd.png",
+      "originalSha256": "efcede72d93392b4381b91308c7a24f557ff6accf99e3d0bdca62933b2333eae",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Орса Пестрая (24 years old). Плащ с узором из тёмных ромбов, резной знак ветви и плоская фляга на ремне.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Площадь Вересова Колодца».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "teyka-apprentice",
+      "title": "Тейка Луговая",
+      "file": "teyka-apprentice.webp",
+      "sha256": "b10c7c61eb2cfba9f0690bc16ebcffc77fe5deaa72da2df892f0ce18e3054ae9",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/teyka-apprentice.png",
+      "originalSha256": "24348a6c1f6faa577fd2c606461dd435f9315f8bf9ae12aa020b9aa6546c2acc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тейка Луговая (17 years old). Садовые рукавицы, серый капюшон и лента с нарисованными листьями вместо делений.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Сад перевязанных ветвей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sevir-smith",
+      "title": "Севир Закал",
+      "file": "sevir-smith.webp",
+      "sha256": "8fbe39bee6291d2dec75398f737ef94ab9a317c4bd5260a635563243db6cb835",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/sevir-smith.png",
+      "originalSha256": "f84d753ed71a4dbb744f8c01a7f450c19fe282d0357d3857812567b8502771b8",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Севир Закал (41 years old). Кожаный фартук, повязка на волосах и круглая медная пуговица вместо застёжки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Тёплая медная выработка».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ada-ferrier",
+      "title": "Ада Низовая",
+      "file": "ada-ferrier.webp",
+      "sha256": "99a3c65467d0701b98014085caea81e7210fde9152b24ee7836ec363c25e0eca",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/ada-ferrier.png",
+      "originalSha256": "1c037bc353a005c78ff3709c5da6a96bbaf12b806bc2b9b9e206877fcfa3091f",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ада Низовая (59 years old). Светлый плащ с широкими рукавами, узловой счётчик воды и оббитый медью шест.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Брод Зеркальной Гальки».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "echo-keeper",
+      "title": "Незваный Гость",
+      "file": "echo-keeper.webp",
+      "sha256": "a64129b4affc53e657906ff3b1fed5e00b253c705c31dfe92181b04f55e0d553",
+      "originalFile": "portraits-2026-12-27/out/bellwether-hollow/echo-keeper.png",
+      "originalSha256": "88b069bceabd3a6a4a3f401452d8eeabdc84ce587eefafdeb4bb8351ef3ccc0a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Незваный Гость (360 years old). Издалека под пустой звонницей различима вытянутая фигура; край её плаща движется отдельно от ветра.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Звонница Последнего Воздуха».\n\nWhat this picture MUST show: Seen from FAR away: a small, elongated dark figure stands under an empty belfry on a hill at dusk, no face can be seen, one edge of its cloak moves against the wind. The figure takes less than a third of the picture's height. Quiet and strange, not evil. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

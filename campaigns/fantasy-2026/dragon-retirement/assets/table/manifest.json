@@ -129,17 +129,10 @@
         "polin-margins"
       ],
       "file": "heroes-polin-margins.webp",
-      "sha256": "5180e898b027860d78fe3e0f9d21d9f5d59bb34d9181c94f93097397cdc88bc8",
-      "originalSha256": "0b20328679b6883f66d7ede219bab1154ee9e0518b270f62a671c3c92fab9b5c",
-      "generated": "2026-11-22",
-      "sheet": "dragon-retirement-heroes-0",
-      "cell": 4,
-      "crop": {
-        "left": 1451,
-        "top": 12,
-        "width": 218,
-        "height": 415
-      }
+      "sha256": "4cde8f13f92707564a31b17a13339266525da7db05b1c36bc1a7fe411bef085c",
+      "originalSha256": "ba103704c72b44c67f65222751d5d6cc1b66da95eb06f51ce49cd701fc3c4a85",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/dragon-retirement--polin-margins.png"
     },
     {
       "key": "tam-secondstep",
@@ -209,17 +202,10 @@
         "es-clearline"
       ],
       "file": "heroes-es-clearline.webp",
-      "sha256": "8ad1086296d7656d09ecfea4d8b81cca7e4c18bf635081a6c03c22a24916a499",
-      "originalSha256": "0b20328679b6883f66d7ede219bab1154ee9e0518b270f62a671c3c92fab9b5c",
-      "generated": "2026-11-22",
-      "sheet": "dragon-retirement-heroes-0",
-      "cell": 8,
-      "crop": {
-        "left": 1432,
-        "top": 455,
-        "width": 221,
-        "height": 416
-      }
+      "sha256": "d91a3d5f42f2145cf61a3d2363b845a662ff322397794aa3cb38bb997fb2cce4",
+      "originalSha256": "158b59a15a63dac16863b1b9806d1896694fd41525ab9267b7c0ad3c26b87be7",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/dragon-retirement--es-clearline.png"
     },
     {
       "key": "noonday-yard",

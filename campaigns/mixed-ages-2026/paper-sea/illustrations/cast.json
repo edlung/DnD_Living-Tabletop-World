@@ -190,17 +190,11 @@
       "subjects": [
         "ruta-vey"
       ],
-      "sheet": "npcs",
-      "cell": 1,
-      "crop": {
-        "left": 9,
-        "top": 9,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "37d679055e6e8c076918ba103b018d1e5e13ba7f154dd021b2fbab539cbe0953"
+      "sha256": "756f621d2b720eacffa00e73c1f3e376eadadd694df0af509d9d5624a6fe3fb0",
+      "originalFile": "portraits-2026-12-27/out/paper-sea/ruta-vey.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "tavin-rov",
@@ -285,17 +279,11 @@
       "subjects": [
         "bel-atr"
       ],
-      "sheet": "npcs",
-      "cell": 6,
-      "crop": {
-        "left": 733,
-        "top": 371,
-        "width": 344,
-        "height": 344
-      },
       "width": 256,
       "height": 256,
-      "sha256": "dafa6e853d5d79b241eb102d18edb953b6bf2fc7a7ed3325baa6872d0989ca52"
+      "sha256": "b5849d10c858eb6f7a1b73cabf89d83e8e720460046487eabcbf831ca21323ba",
+      "originalFile": "portraits-2026-12-27/out/paper-sea/bel-atr.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "nora-shov",

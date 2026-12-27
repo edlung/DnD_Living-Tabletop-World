@@ -532,17 +532,10 @@
         "sava-turn"
       ],
       "file": "npcs-sava-turn.webp",
-      "sha256": "aa7249289187bca012ee50cdddd5f16fc10bd3d819c7e729f6af2c82165c5727",
-      "originalSha256": "3d71a9cf2a20fdc7a89b0cb05533e2653af8e41e08fab88ef4930392dae5ca0d",
-      "generated": "2026-11-22",
-      "sheet": "ash-tithe-npcs-0",
-      "cell": 2,
-      "crop": {
-        "left": 628,
-        "top": 18,
-        "width": 277,
-        "height": 478
-      }
+      "sha256": "6b1f69620973137833aa102e179defc2e1efab88549309df0ced85416ecd09e6",
+      "originalSha256": "49f7717b77d8fda9f7553344f436f4af7f8f7fcf5145df2b7d93efeaa6306461",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/ash-tithe--sava-turn.png"
     },
     {
       "key": "mirtha-ridge",
@@ -672,17 +665,10 @@
         "olh-dan"
       ],
       "file": "npcs-olh-dan.webp",
-      "sha256": "2be84baaae2385a282cf27b82be014ef37ab3dbd74ded2ac131ee8f090734eb2",
-      "originalSha256": "cc12ca44e05c4fe527096eb49f551c118470811443da66b6adae8a329b15c00e",
-      "generated": "2026-11-22",
-      "sheet": "ash-tithe-npcs-1",
-      "cell": 4,
-      "crop": {
-        "left": 120,
-        "top": 525,
-        "width": 269,
-        "height": 482
-      }
+      "sha256": "a3ad736e300fb1187a8efe4a63f2c97e442b1010dde403d6be440ac8422e29aa",
+      "originalSha256": "bcf088c5f3faef69c9a47e18420fe61d07a0d6062596ff63f8ec7b481f4be794",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/ash-tithe--olh-dan.png"
     },
     {
       "key": "lut-blacksoil",

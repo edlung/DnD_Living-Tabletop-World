@@ -1,0 +1,181 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "portraits": [
+    {
+      "key": "rada-tes",
+      "title": "Рада Тес",
+      "file": "rada-tes.webp",
+      "sha256": "3972b773f8d00947036c523b44114bf0be572134d0215628bdcc2573bb1b4678",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/rada-tes.png",
+      "originalSha256": "64954327c90af7e4b5b53c5f48aa8dea9505f88e9e7a3b43ea22bd7afd1adf51",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рада Тес (a woman, 34 years old, Защитница экспедиции). Коротко стриженные волосы, потёртый плащ и щит с незакрашенной трещиной.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "leven-ker",
+      "title": "Левен Кер",
+      "file": "leven-ker.webp",
+      "sha256": "5f30eb14ec97353d498ad0647cd3511975220c5e82cf0c5bb734fb99d395f342",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/leven-ker.png",
+      "originalSha256": "127d44f64691d64dccba4e8615d31be32c8695d575ef8dc780d03607f4c6220a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Левен Кер (a man, 29 years old, Разведчик чужих переходов). Латунная бусина в ухе, серые перчатки, складная линейка на ремне.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nWhat this picture MUST show: Only ONE folding ruler, on the belt. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "mara-il",
+      "title": "Мара Иль",
+      "file": "mara-il.webp",
+      "sha256": "28018321434a25b4348b0b49d01d1526625657e6167616076032eeb2124f1599",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/mara-il.png",
+      "originalSha256": "3e8b4ea81c3a1c7527172cc3c65713e86fa5e2106e507b48d57407f961adaecc",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Мара Иль (a woman, 41 years old, Служительница дорожных клятв). Белая нить вокруг запястья, тёмная дорожная одежда, маленький дорожный алтарь.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "ennor-sai",
+      "title": "Эннор Сай",
+      "file": "ennor-sai.webp",
+      "sha256": "ddd54db0317fc5de7b4ba319f32efe15dbc427d13006351918eb71b14dbe735b",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/ennor-sai.png",
+      "originalSha256": "04a02c6c8637812071fc2677b7575847c2178351e987006187e083c632ffdc2d",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Эннор Сай (a man, 52 years old, Исследователь чужой ковки). Очки с разными стёклами и дорожная книга, прошитая чёрной бечевой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "tava-orn",
+      "title": "Тава Орн",
+      "file": "tava-orn.webp",
+      "sha256": "5f4b66bb2f24bf1e02cb0afbf967c58c4de712f9c705df726f4958e4679895c4",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/tava-orn.png",
+      "originalSha256": "fe10b8233ed4c64f0f39950dd58dd9f49bb02c853b26fb6ff0aacd9c5d8af9ce",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тава Орн (a woman, 26 years old, Мастер переносных опор). Рукава с цветными заплатами, широкий пояс и два простых походных молотка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "darel-vey",
+      "title": "Дарель Вей",
+      "file": "darel-vey.webp",
+      "sha256": "38ac61c75e03b6b4fbe5bb3fac28d626471917bd1c0e2fed3a6cea4ee48d63fb",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/darel-vey.png",
+      "originalSha256": "d7c6860c64072754243bdeb54c8d81460632c4a76df8caf19d1f0ca2118492ed",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Дарель Вей (a man, 37 years old, Переговорщик пограничных дорог). Застёгнутый высокий ворот, мягкая походная обувь, немятая лента на рюкзаке.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sera-nem",
+      "title": "Сера Нем",
+      "file": "sera-nem.webp",
+      "sha256": "c99b92b34c52ce9e0d7e042d8aeab6a7eea7790a0512464c2afe826258547bcd",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/sera-nem.png",
+      "originalSha256": "261d3a8d5e0d8fc64124c05e1ae4c1ea3d6a9573b946d83f0c8a5cf08f9d3992",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сера Нем (a woman, 45 years old, Хранительница походных огней). Фонарь на коротком шесте, спокойный голос и шрам на деревянной накладке щита.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "veyra-dal",
+      "title": "Вейра Даль",
+      "file": "veyra-dal.webp",
+      "sha256": "64ab5cacb4a840f189a51033f7ff5304aa2a3b708c36e5107c0276d127a4a8ce",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/veyra-dal.png",
+      "originalSha256": "529eff5419f42f8136ad12002ba52b2a7ecd2c6db1c11e777902e9685000120e",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Вейра Даль (46 years old). Высокая женщина в гладком фартуке, с чёрными кольцами на рукояти молота.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Наковальня без полудня».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "sorren-vit",
+      "title": "Соррен Вит",
+      "file": "sorren-vit.webp",
+      "sha256": "59fe68a7433bbee2d235291b3c129ab0f72fe7e6714b09a9922b1c7ac4164053",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/sorren-vit.png",
+      "originalSha256": "dc963a87b6439953f44d5e478ffd466af36e1db918e02a5dff94cf545e1cdca7",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Соррен Вит (38 years old). Медный знак экспедиции, седая прядь и тщательно починенный походный плащ.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Лагерь у последней ступени».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "otta-rem",
+      "title": "Отта Рем",
+      "file": "otta-rem.webp",
+      "sha256": "ab87d44fc436cf9e4c88d5fd8b6f96d1cc516e45bc6044cca0f43ce3f8dea2f1",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/otta-rem.png",
+      "originalSha256": "644a7f678210a3c45383113bd6128a1ae5964f6273c3e7f081671bc1cd6f899a",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Отта Рем (58 years old). Седая женщина с рабочими очками; тень её левой перчатки короче правой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Колодец свидетеля».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "neda-tsar",
+      "title": "Неда Цар",
+      "file": "neda-tsar.webp",
+      "sha256": "c0b1d67a7b2de08b02ae66f72c93e082ebcbbfff41c98d30aaf8902434246e99",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/neda-tsar.png",
+      "originalSha256": "3e26066ff555b6a8984e90d7641d7d06e60eb4554e4af604d4146e5615ed7ca3",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Неда Цар (31 years old). Пыльная куртка, связка глиняных колец и тряпица на ремне.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Галерея возврата».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "avar-len",
+      "title": "Авар Лен",
+      "file": "avar-len.webp",
+      "sha256": "e910471e0da61429449a83a470cff7b4ec37d7a23e3079ce2f9b04f93b28ab13",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/avar-len.png",
+      "originalSha256": "024b40821035a0d684e2c5df0fef2b3b7bce255904b83624b6c4efefaf4e0a72",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Авар Лен (65 years old). Худой человек с измерительной тростью и медленной осторожной походкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор печатей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "teyr-ust",
+      "title": "Тейр Уст",
+      "file": "teyr-ust.webp",
+      "sha256": "13e54f17a196a0578e17e9e6b9c30b093526ef14157c41bfe652d6d09089d188",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/teyr-ust.png",
+      "originalSha256": "84667d85bcdf0b8cb30adf5a4dfa6da5ae3293d18213cdbf708f2b201fc172c4",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Тейр Уст (27 years old). Короткая копейная рукоять, тусклый нагрудник и белая лента на локте.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe last attached image is a first painting of this very character. Keep the same person, face, build, clothes, framing, light and manner, but change what is named below.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Шлаковый пролёт».\n\nWhat this picture MUST show: A SHORT spear shaft about as long as a forearm hangs at his belt; no long spear. The chin is level and the gaze goes to the viewer or calmly aside, not up.\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "siva-kor",
+      "title": "Сива Кор",
+      "file": "siva-kor.webp",
+      "sha256": "bfa7c52a60f15d28750b51b5fad015d6dc4a4437434224941d8afc37a524b389",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/siva-kor.png",
+      "originalSha256": "21ec8e51d78ecaf8b2f55d6ca6120d3741d4ec49dc2c1f96b58e7b7e289d3a10",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Сива Кор (44 years old). Зелёный шарф поверх дорожной брони, две белые отметки на фонаре.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Мёртвый угол».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "runn-dey",
+      "title": "Рунн Дей",
+      "file": "runn-dey.webp",
+      "sha256": "af10f6343aa452cde365105ef6068b0a7454c8b6c72012173b36aa602f38bd82",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/runn-dey.png",
+      "originalSha256": "97cfe6502ff33849d131763eecd06fa981c76f7e8ddfd3e95096e165a51e9837",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Рунн Дей (51 years old). Широкоплечий смотритель с резным посохом и глиняной пылью в волосах.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Зал незамкнутого порога».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    },
+    {
+      "key": "iven-mor",
+      "title": "Ивен Мор",
+      "file": "iven-mor.webp",
+      "sha256": "6bb06630fdf0768ef045c6d1c5fce171eda61700a8dcb3ee1daed47f81bb4498",
+      "originalFile": "portraits-2026-12-27/out/black-sun-forge/iven-mor.png",
+      "originalSha256": "46d9665f5b477de9470000369d51ba48a9fec977e88ae3a36d405de40cb18748",
+      "originalSize": [1024, 1536],
+      "generated": "2026-12-27",
+      "prompt": "A painted portrait of one character for a story told at a table, vertical 2:3.\n\nThe character: Ивен Мор (22 years old). Изношенная дорожная рубаха, обмотанная тканью ладонь, прямая осанка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\nThe second attached image is a small old portrait of this very character: keep the same person or creature, the same face, age, build, skin, hair and clothes, so that anyone recognises them, but paint them anew in full detail. The third attached image is their game figure: it shows the whole dress and build; do not paint a base, a statuette or resin. Where a picture and the description differ, the description is right.\n\nWaist-up, seen from the height of the eyes, one figure alone. The head stands high in the picture: only a narrow strip of air above the hair, hat, ears or horns (about a twentieth of the picture's height), the chin at about a quarter of the height, nothing of the head cut off; the face is lit well, with a living, particular expression that suits the description, and is read from across a room. A creature too small or of another shape for that is shown whole, at its own scale. Behind them, softly out of focus and without people: «Двор печатей».\n\nThey hold and wear only what the description or the old portrait shows; no other object that could look like a clue. Everyone is fully and modestly clothed; a person who is an adult looks clearly adult, at their stated age. No text, no letters, no numbers, no logos: every page, badge or label is blank. No border, no frame, no watermark, no gore."
+    }
+  ]
+}

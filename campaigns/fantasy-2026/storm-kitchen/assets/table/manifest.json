@@ -128,17 +128,10 @@
         "nel-steam"
       ],
       "file": "heroes-nel-steam.webp",
-      "sha256": "bea57b07a99820c5865d7b592fadb034248badfa6e0ca1e10b0a5e96e73d4c64",
-      "originalSha256": "9c8f63dc85c9be963772637d05533212a585798d56be318043405e6710be8862",
-      "generated": "2026-11-22",
-      "sheet": "storm-kitchen-heroes-0",
-      "cell": 4,
-      "crop": {
-        "left": 1434,
-        "top": 9,
-        "width": 226,
-        "height": 427
-      }
+      "sha256": "a3886f4be4c42be5d52efa0ca5997440a7aadbe0391037b611df5b2f6fc47b10",
+      "originalSha256": "8f0de1cdfa44b1a7987b825923b671fca92bf1a4c899753c44cdc3774fef560f",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/storm-kitchen--nel-steam.png"
     },
     {
       "key": "yar-tray",
@@ -523,17 +516,10 @@
         "frel-steps"
       ],
       "file": "npcs-frel-steps.webp",
-      "sha256": "6efa7d4fd179114a218d3c6a13e7c0404485ab7f991d369d179d94ab49a9ca19",
-      "originalSha256": "fdf12b243bf1c0d03e2e3d2ed0d1c53dff97da51ecd55d6fd12f66a30f4b806c",
-      "generated": "2026-11-22",
-      "sheet": "storm-kitchen-npcs-0",
-      "cell": 3,
-      "crop": {
-        "left": 905,
-        "top": 13,
-        "width": 301,
-        "height": 376
-      }
+      "sha256": "70b8d625a1840ed3a05079098e3a49471792d9c533fd4a1489184b050cba7d05",
+      "originalSha256": "29884e56cb76478e9271cf4e46d219b3f19d4ec6ef4fa42c73367f8aa4a33451",
+      "generated": "2026-12-27",
+      "originalFile": "portraits-2026-12-27/figures/out/storm-kitchen--frel-steps.png"
     },
     {
       "key": "oru-depth",

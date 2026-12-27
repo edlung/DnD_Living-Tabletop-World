@@ -266,17 +266,11 @@
       "subjects": [
         "rin-va"
       ],
-      "sheet": "npcs",
-      "cell": 5,
-      "crop": {
-        "left": 428,
-        "top": 428,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "efb76c72d5cc5cdca9eb9eadb103967b946545c8c1520862264c1909bab773f8"
+      "sha256": "29fdbdc05be651729d28033100ce32b49407c5c8bf9b17716ba5e721800ba860",
+      "originalFile": "portraits-2026-12-27/out/root-city/rin-va.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "fold",
@@ -285,17 +279,11 @@
       "subjects": [
         "fold"
       ],
-      "sheet": "npcs",
-      "cell": 6,
-      "crop": {
-        "left": 846,
-        "top": 428,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "e45492df7c89e9f2600c156106372188f8a894a06aeef821d3a06071226cf2f3"
+      "sha256": "81f4b371d7ed483fa0a78f717512eded49f4a59c764e1ab8401925a0ba5bcfa0",
+      "originalFile": "portraits-2026-12-27/out/root-city/fold.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "edge",
@@ -304,17 +292,11 @@
       "subjects": [
         "edge"
       ],
-      "sheet": "npcs",
-      "cell": 7,
-      "crop": {
-        "left": 10,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "7bc0a2460a58e43b713b5a2cfe756c07358a9e72ebea28877848959ed75c37d1"
+      "sha256": "f50d273f413ad74fa2bc5fad612a0309042bd5bb2f5427bfaaab9abc68d8c2c9",
+      "originalFile": "portraits-2026-12-27/out/root-city/edge.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "side",
@@ -323,17 +305,11 @@
       "subjects": [
         "side"
       ],
-      "sheet": "npcs",
-      "cell": 8,
-      "crop": {
-        "left": 428,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "fe7930449c37e30c89b328ef8fa91b7eadb48480ebb4884f306f62565957d3ac"
+      "sha256": "72c46384a8efac2466e214837eed69790c620b85c85c941a7d7b0485c4e0debe",
+      "originalFile": "portraits-2026-12-27/out/root-city/side.png",
+      "generated": "2026-12-27"
     },
     {
       "id": "runner",
@@ -342,17 +318,11 @@
       "subjects": [
         "runner"
       ],
-      "sheet": "npcs",
-      "cell": 9,
-      "crop": {
-        "left": 846,
-        "top": 846,
-        "width": 398,
-        "height": 398
-      },
       "width": 256,
       "height": 256,
-      "sha256": "de42968d79397b287f80a9bff6b05a0e0b51421282f128ec69800b02c8c8b05e"
+      "sha256": "bb395f012db03127bdd27e006199af6a6c3689e10de6d40b0cc72c7e1ef52326",
+      "originalFile": "portraits-2026-12-27/out/root-city/runner.png",
+      "generated": "2026-12-27"
     }
   ]
 }
