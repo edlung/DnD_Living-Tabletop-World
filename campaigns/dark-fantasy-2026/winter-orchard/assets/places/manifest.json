@@ -1,0 +1,104 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "brindle-market",
+      "title": "Крапивный Рынок",
+      "file": "brindle-market.webp",
+      "sha256": "39e9388601f8330b6efef4023a556a42a5d9beb929c120342767aa7fe128e804",
+      "originalFile": "places-2026-12-27/out/winter-orchard/brindle-market.png",
+      "originalSha256": "9bc5503aec7749070b33368a296d8e1b3d422da0bcb45f8acad3872970b119aa",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Крапивный Рынок». Посёлок вокруг крытого рынка под широкой черепичной крышей. Название дала крапива, которой перекладывали фрукты, чтобы не мялись. Хлебный и шерстяной ряды торгуют, фруктовый стоит пустой. По субботам, когда лавки закрыты, под крышей поют.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "winter-garden",
+      "title": "Зимний сад",
+      "file": "winter-garden.webp",
+      "sha256": "f6415535b72f3e52bfd43e90c90ba73e458f37dae5e7ab13c34b3e7bed5d89e9",
+      "originalFile": "places-2026-12-27/out/winter-orchard/winter-garden.png",
+      "originalSha256": "ce1d45811cb493805b84880808b6b869336bb83f13f591e3f3d539893216cd16",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Зимний сад». Три ряда низких старых груш на южном склоне, подвязанных к кольям. Между деревьями на столбиках горят лампы, шестьдесят, и днём и ночью. На ветках висят поздние плоды в ледяной корке. Снег под лампами подтаял лунками, и дорожку вдоль рядов кто-то протоптал так, что она темнее земли.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A small orchard of exactly THREE short rows of low old pear trees on one slope, the ends of all three rows visible, small lamps on posts along the rows; beyond the last tree only a bare snowy hillside. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "graft-shed",
+      "title": "Домик черенков",
+      "file": "graft-shed.webp",
+      "sha256": "8fc406e8b45b5698ba6fb6378c74b9185c8c8cda67b3191873be36cccb86d29d",
+      "originalFile": "places-2026-12-27/out/winter-orchard/graft-shed.png",
+      "originalSha256": "c7ca2371de66a0df607f57507222dab1848659b68a3661a4ecd93ab0abe6efc0",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Домик черенков». Тёплый садовый дом у края сада. На полках горшки с подписанными черенками, на гвоздях обрезки цветных лент, на столе нож, банка садового вара и стопка тетрадей, нижние желтее верхних. Пахнет смолой, сырой землёй и печкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "mirror-cut",
+      "title": "Зеркальный разрез",
+      "file": "mirror-cut.webp",
+      "sha256": "2e09a629c85b592a0ebf190fd3482926047491bfa93e2d1f7e88d4717f87ef67",
+      "originalFile": "places-2026-12-27/out/winter-orchard/mirror-cut.png",
+      "originalSha256": "ada73dcea5620c87209a31844b8b2362e391b74ce5dd3f8c0511e475d339b59e",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Зеркальный разрез». Узкий овраг за холмом, где из склонов выходят плоские тёмные камни, гладкие, как полированное стекло. Они отражают свет даже в пасмурный день, а отражения иногда запаздывают на один жест. Сюда ходят мастера отражений; детям в долине с давних пор велят не корчить рожи у камней — говорят, отражение может обидеться.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A narrow, dry, snowy ravine; tall flat dark stones stand UPRIGHT out of both slopes, polished like black glass, and reflect the snow and the branches opposite. No stream, no water, no painted tile. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "moss-well",
+      "title": "Моховой колодец",
+      "file": "moss-well.webp",
+      "sha256": "5475c2b6a7dd29a20be20b7dbb51b3d06b947731485b854f34601039cd77ecfd",
+      "originalFile": "places-2026-12-27/out/winter-orchard/moss-well.png",
+      "originalSha256": "c6e4091fc09e8ab0b7fe2e246a44810aa70bacb54a71b77ed1c5ce6bd8f6ea45",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Моховой колодец». Широкая сухая цистерна, вырытая когда-то на случай засухи, которая так и не пришла. У края растёт одно тонкое дерево. По стене спускается каменная лестница, мох на кладке светится мягко и зеленовато, на крюках висят дорожные фонари, которые чинит здешний фонарщик. Внизу тихо, тепло и пахнет копотью.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "silk-attic",
+      "title": "Шёлковый чердак",
+      "file": "silk-attic.webp",
+      "sha256": "270341282fc2c0ef0dcf1a409989e3f35d20df18254558bc57e2a6ca77431c6d",
+      "originalFile": "places-2026-12-27/out/winter-orchard/silk-attic.png",
+      "originalSha256": "89a78e1dcc016d978bc7507df1db9479a0d3d6bb03959b4b0d239cb3adcd5448",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Шёлковый чердак». Ткацкая мастерская под крышей пустого зернохранилища. Здесь ткут полотно из снега, который остаётся мягким в тёплой комнате, — местное ремесло, которому не учат за пределами долины. Белые нити на станках колеблются, даже когда окна закрыты, а под балками сидят светлые мотыльки и не боятся людей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "empty-mill",
+      "title": "Пустая мельница",
+      "file": "empty-mill.webp",
+      "sha256": "d810affbbdfe406e4b825b139832092c5f4752cff9b4a00f780c6058de28cefd",
+      "originalFile": "places-2026-12-27/out/winter-orchard/empty-mill.png",
+      "originalSha256": "8c125645ca6d2afa906117c99c2c1a063a5db802a8556e555ac77a51d2de1c0f",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Пустая мельница». Бывшая мельница на ручье, с которой давно сняты лопасти. Здесь амбар Круга Чистого Плода: мешки до потолка, на каждом клеймо и год, и лет этих двадцать. Столы покрыты чистой тканью, во дворе врыт котёл. Под полом шумит ручей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "sheltered-steps",
+      "title": "Тихие ступени",
+      "file": "sheltered-steps.webp",
+      "sha256": "32eeb162c15943f8241f59921c7619b8c627cbe32c6fedc5446b783be9d74c6c",
+      "originalFile": "places-2026-12-27/out/winter-orchard/sheltered-steps.png",
+      "originalSha256": "f232a053668376921792ee3a836898570a83de042a75af5d050169269a95a597",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Тихие ступени». Каменные уступы на склоне под длинным деревянным навесом, где путники и почтальоны пережидают метель. Здесь сухо и гулко: слышно, как снег соскальзывает с крыши и как внизу по дороге скрипят полозья. На столбах навеса вырезаны отметки высоты сугробов за много зим, и местные спорят, какая из них самая старая.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "white-ward",
+      "title": "Белая палата",
+      "file": "white-ward.webp",
+      "sha256": "1109a46f8017790df6fdfd4dbe6b79d589fd0172fb9994afa6a3cee1765c5af0",
+      "originalFile": "places-2026-12-27/out/winter-orchard/white-ward.png",
+      "originalSha256": "f0153e28b8b8eb1a229c5f72265b23a007811a01a17cf8177da28a1e988c4edf",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Белая палата». Гостевой дом на краю посёлка: просторная общая комната с печью посередине, кровати за белыми занавесями, холодная кладовая за кухней. Дверь на улицу двустворчатая, тяжёлая. На каждой внутренней двери висит на шнурке карандаш: гость пишет, чего хочет, и никто этого не стирает.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Тихая Чаша · Winter pear cross sections and frost-veined leaves on blue-green glazed ceramic.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

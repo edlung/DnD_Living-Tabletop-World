@@ -1,0 +1,104 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "lantern-hall",
+      "title": "Зал раскрытых фонарей",
+      "file": "lantern-hall.webp",
+      "sha256": "d39baf196eca9c33a2d9bcb621970f8168f6b82ef802bbe1a00ff4e3cbb3ac2f",
+      "originalFile": "places-2026-12-27/out/lantern-court/lantern-hall.png",
+      "originalSha256": "11665b59db0434c887dce433a6707fe77597c681eaed2ca2b9e5dc68b9879039",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Зал раскрытых фонарей». Круглый зал под куполом, с которого свисают раскрытые фонари, и свет от них падает на всех одинаково. По кругу стоят скамьи, ни один стул не выше остальных. В центре — пустой стол, у стены низкий стул свидетеля с одной ножкой покороче. На люстре иногда кто-нибудь сидит: оттуда лучше видно.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: In the middle of the round hall, in the open floor before the table, stands a plainly LOW three-legged witness stool, one of its legs shorter than the others; all other chairs are of one equal height. The hanging lanterns are open, their panes swung out like petals. No banner, flag or tapestry. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "silent-ring",
+      "title": "Круг тихого поединка",
+      "file": "silent-ring.webp",
+      "sha256": "4fdadb4382ca61bb9aeb3f8b2f59fcf53e87afc667e7943f7a2be82f347dd2fd",
+      "originalFile": "places-2026-12-27/out/lantern-court/silent-ring.png",
+      "originalSha256": "33683b67fb52b098de53beac9ade0bd05b8bfa3e09ec7653510a9dbbf57c30b7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Круг тихого поединка». Песчаная площадка между гладкими столбиками, где по обычаю проводят поединки без крови. Песок разравнивают граблями каждое утро, а места старых поединков отмечают цветной галькой. Победу здесь одобряют, постукивая лапами по земле. На краю лежит плоский камень с именами победителей, и ветер приносит запах тростника.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Фонарный Предел · Two heraldic seal impressions and lantern tracery in dark claret bookbinding.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "stone-roost",
+      "title": "Каменное гнездовье",
+      "file": "stone-roost.webp",
+      "sha256": "cb456f1c0ce1245d9528aa6063076e9468361dfd518b8853e37ba92ede3029f2",
+      "originalFile": "places-2026-12-27/out/lantern-court/stone-roost.png",
+      "originalSha256": "6f1ccd8f5e4192e5c0805cebc0b7e1b49bd5234ec81e71d5f0f4e0e2ca808e05",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Каменное гнездовье». Дом грифонов, вырубленный в сером утёсе: широкие балконы, тёплые от солнца ниши и пологий вход для гостей, которые не умеют летать. У дальней стены зала стоит пустая подставка для знамени, начищенная так, будто оно вернётся завтра. На стенах — каменные таблички с именами победителей, на гвозде — серый ключ.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: An empty banner stand: a heavy polished copper base with an upright socket and two open bracket hooks, plainly a holder with nothing in it. No crossbar, no cross shape, no altar, no chapel look. No pair of facing beasts, no red standard anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "ember-lodge",
+      "title": "Дом остывшей искры",
+      "file": "ember-lodge.webp",
+      "sha256": "9384d99560622d4168b078c4a72635277724839d2507b595795e07ef96a3ef1c",
+      "originalFile": "places-2026-12-27/out/lantern-court/ember-lodge.png",
+      "originalSha256": "458ec687104ff61b94ff03f1a9c4d85073def7a2df1146f03c2a631d027353a0",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом остывшей искры». Дом саламандр с толстыми глиняными стенами, где всегда пахнет золой и печёным перцем. Полки уставлены красной керамикой, сиденья сделаны из негорючего камня, а по стенам висят старые гербовые ткани, и под каждой — красная плашка на шнурке. Очаг горит ровно и тихо; у огня здесь не принято повышать голос.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A closed warm interior with thick rounded matte clay walls and a low ceiling. Old heraldic cloths with flame emblems hang flat along the walls, and under each a small plain red tag on a cord. No sky, no trees, no roof eaves. No pair of facing beasts, no red standard anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "thread-room",
+      "title": "Комната нитей",
+      "file": "thread-room.webp",
+      "sha256": "12e128ef3a4cf470b0bd6e7fe78cb8e2b9c1e218d29721af3deaa41beb5213d1",
+      "originalFile": "places-2026-12-27/out/lantern-court/thread-room.png",
+      "originalSha256": "09a0264ea73a554fbede2a99f204d0cb20353bdaa7046ea4860c027b47b023a2",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Комната нитей». Отдельный павильон у пруда, на полдороге от Дома остывшей искры к суду. Внутри светло, под потолком на нитях сохнут лоскуты, а на столах лежат лупы, пинцеты и гребни для волокон. Каждый лоскут подписан: чей и когда принесли. Хозяйка, паучиха, просит гостей мыть руки. Гостям без рук — лапы.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Фонарный Предел · Two heraldic seal impressions and lantern tracery in dark claret bookbinding.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "reed-balcony",
+      "title": "Тростниковый балкон",
+      "file": "reed-balcony.webp",
+      "sha256": "bdd49aea452b6a430587c81417b473bf58090aa961aeb1b7795bd58fba50b212",
+      "originalFile": "places-2026-12-27/out/lantern-court/reed-balcony.png",
+      "originalSha256": "5569233d31fa91e5373451849c56493c2f9a8cb8d436b1272dc697cf6d9047a7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Тростниковый балкон». Тихая беседка на сваях у пруда, окружённая тростником выше человеческого роста. Здесь говорят вполголоса и не боятся, что подслушают. Речной писец держит тут свои протоколы в непромокаемых папках, а лягушки по вечерам поют так громко, что заглушают любой шёпот. За водой видны окна галереи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Фонарный Предел · Two heraldic seal impressions and lantern tracery in dark claret bookbinding.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "sealed-gallery",
+      "title": "Галерея двух печатей",
+      "file": "sealed-gallery.webp",
+      "sha256": "ae930082c94d1e1b835c264d0b8467c67c8417da499a2a478f1ea0b0fdd0413c",
+      "originalFile": "places-2026-12-27/out/lantern-court/sealed-gallery.png",
+      "originalSha256": "ba2d017f418928b0e73eec0de04dbbc228c6fcefa36fa74d898d5947378a8cbe",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Галерея двух печатей». Комната с высокими окнами на пруд, где Суд хранит спорные вещи. Витрины запираются на два замка, и ключи от них живут в разных домах. У двери стоит большая доска: кто входил, что трогал, когда вышел. Пахнет воском и мелом. На ночь хранительница сама гасит фонарь и дважды дёргает дверь.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A bare stone wall at the back; no banner, flag, tapestry or hanging cloth anywhere in the hall. The disputed things lie in glass cases with small wax seals on their locks. No pair of facing beasts, no red standard anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "wax-yard",
+      "title": "Восковый двор",
+      "file": "wax-yard.webp",
+      "sha256": "cd2d14db02be474771fd925e319a26487b02cfbf617f27064734937b7e87ee01",
+      "originalFile": "places-2026-12-27/out/lantern-court/wax-yard.png",
+      "originalSha256": "5f7e283dc3b9c3b547291cdefbf07ff7374854e3eb1137bbcbd03a290fea3fc7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Восковый двор». Площадка за судом, где стоят на тележках восковые фигуры для упражнений: на них учатся возражать. Рядом стенд с правилами и ведро с песком на всякий случай. К вечеру фигуры немного оплывают, и их поправляют тёплыми ладонями. Иногда они начинают спорить друг с другом, и тогда лучше отойти.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Whole, fully clothed wax figures stand on wheeled carts: each has a head, a simple comic face with painted eyebrows and raised arms caught in an arguing gesture, only slightly softened by the warmth. They look funny and friendly. No headless torsos, no nudity. No pair of facing beasts, no red standard anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "verdict-steps",
+      "title": "Ступени решения",
+      "file": "verdict-steps.webp",
+      "sha256": "7bc35ba8a010d1251f8e18a2183340585617234e8b48a5baa12576ac0e326e72",
+      "originalFile": "places-2026-12-27/out/lantern-court/verdict-steps.png",
+      "originalSha256": "01844ae05b8ef3b54781e7bf14fd118e41f06907f298b39243ea9b9c76cf0d56",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Ступени решения». Крытая площадка на широких ступенях, где Суд возвращает вещи и где прощаются. Под навесом висит один большой фонарь, который зажигают только в такой день. Отсюда видна вся долина, от серых уступов до трубы большой печи. Здесь принято говорить ясно и уходить спокойно, даже если решение горько.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A plain back wall without any banner, flag or tapestry; the one large lantern and the view of the valley with the tall kiln chimney are the main objects. No pair of facing beasts, no red standard anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

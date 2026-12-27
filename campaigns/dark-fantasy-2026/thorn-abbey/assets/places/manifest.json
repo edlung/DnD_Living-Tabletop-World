@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "lower-village",
+      "title": "Нижние Ступени",
+      "file": "lower-village.webp",
+      "sha256": "5c4b9d6494d37dd5e6c940587451494bf38b9d83ba2de7de81377bb25cf91649",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/lower-village.png",
+      "originalSha256": "ad653655b3acca0d3481e3270c28bf03f65de46f9b0e7ce8195873ad224e57ea",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Нижние Ступени». Селение на пяти каменных уступах ниже обители: дома стоят друг над другом, и крыша одного служит двором другому. Перед каждой дверью каменная чаша; прежде в них сбегала вода с мельницы, от верхней к нижней, теперь они сухие. Многие крыши залатаны свежее стен. Воду старикам носят вёдрами, снизу, от ручья, и каждый год ручей мелеет.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "mill-cistern",
+      "title": "Подвесная водосборня",
+      "file": "mill-cistern.webp",
+      "sha256": "db4fc95cbc05c3498ad126417b19639ea471ada0da1051eb766c0c7981c81ed2",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/mill-cistern.png",
+      "originalSha256": "f40b945c1bcc8368e69034a631efa2a3261e55f5c069cdcb5bd0d8af52a74c78",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Подвесная водосборня». Зал старой мельницы, где когда-то мололи зерно на всю обитель. Колесо давно стоит, влажные корни проросли сквозь своды и держат над головой глиняные чаши, а вода здесь течёт вверх, по корням, и копится под потолком. Внизу стоячая тёмная вода с дорожкой из жерновов и сухая боковая галерея с нишами.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "cloister",
+      "title": "Поворачивающийся клуатр",
+      "file": "cloister.webp",
+      "sha256": "4e455186a67ad7012847c525025973b375b124427a1e09b29c2e120c92451b70",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/cloister.png",
+      "originalSha256": "35474c03ac0188653b99c15dbb08786fdf41dbf61731f71efb2bca854617d3d5",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Поворачивающийся клуатр». Квадратная крытая галерея вокруг газона, на котором стоят мраморные стулья, будто монахи вышли на минуту и не вернулись. Арки одинаковые, но у каждой свой скол на камне. С потолка свисают деревянные ложки: гость вешал свою у поворота, чтобы к ужину найти дорогу, а уходя снимал.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A SQUARE cloister: two straight walks meet at a right-angled corner, straight rows of equal arches run along a square lawn. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "scriptorium",
+      "title": "Скрипторий дождевых страниц",
+      "file": "scriptorium.webp",
+      "sha256": "e9b3a35001b6202d10cf29489a9a255df1db7041346913253b72a48491c79e3c",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/scriptorium.png",
+      "originalSha256": "3020d27073b0ab98b9a302ce76dbfda4b4c0e354f877d7a432f1684e70706888",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Скрипторий дождевых страниц». Здесь переписывали книги и сушили страницы, промокшие в дороге. Полки пусты, пахнет мелом и старым клеем. По стене идут написанные охрой и голубым путники с посохами; последнюю часть росписи закрывает разбухшая деревянная створка. Низкие окна выходят на сад, у двери прислонены старые переплётные доски.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "guest-house",
+      "title": "Дом чужой весны",
+      "file": "guest-house.webp",
+      "sha256": "92e27b97e3b81edb64be1805431ec81cd279e9c592d7059a008b887d4440b796",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/guest-house.png",
+      "originalSha256": "4201687b3d7f18d9b022f5985a4de2c92c66e6ad251d770c04a31a781f3e50c9",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом чужой весны». Гостевой дом обители, где путникам давали ночлег. В комнатах тепло, как в мае, и в простых кувшинах цветут яблоневые ветви, хотя за стенами льёт холодный дождь. На столах стоят разные кружки, ни одна не похожа на другую. Вдоль стены тянется полка для обуви: по обычаю гость ставил башмаки носами к двери, чтобы утром не забыть, что ему ещё идти дальше.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "briar-garden",
+      "title": "Сад непринятых даров",
+      "file": "briar-garden.webp",
+      "sha256": "6bc4983a0cd51cc9a94a5b9bcd72621a6611590dc5d6a1868c529d4f4c77a183",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/briar-garden.png",
+      "originalSha256": "86d042eadff51cfbeb96f59cd602bd1420bc97536d89d373c01cc211651f306b",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сад непринятых даров». Старый сад обители, где монахи растили лекарственные травы и зимние цветы. Тропы из белого песка петляют между тёмными арками шиповника; песок всегда выметен, волна к волне, хотя садовников здесь давно нет. На каменном столике у входа лежат фонарь, глиняные миски и рукавицы, будто кто-то только что отложил работу.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "watch-gallery",
+      "title": "Галерея последней стражи",
+      "file": "watch-gallery.webp",
+      "sha256": "4ca7c5d8665157178526bed06a5f4727b605870c798f4c244d16e31fd6ca02ab",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/watch-gallery.png",
+      "originalSha256": "b4bad4ac658dad675bdc625db8aea8544b788c41320be202c624796a98b16844",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Галерея последней стражи». Длинный переход по гребню стены под открытым небом. Ветер свистит в прорезях каменных щитов, поставленных стоймя, как ставни. По одну сторону сад, по другую, далеко внизу, внешняя тропа, скальный навес и крыши Нижних Ступеней. На парапете вырезаны зарубки, по одной на каждую ночь караула, и свободного места почти не осталось.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "root-crypt",
+      "title": "Корневая часовня",
+      "file": "root-crypt.webp",
+      "sha256": "2a38dca27970f2cda1a3b336d715ea558b4622681c8a0a1b23d5e76256be0902",
+      "originalFile": "places-2026-12-27/out/thorn-abbey/root-crypt.png",
+      "originalSha256": "069f9327fb1061505c000c9987f94f0d5e56ff5ae6e71fc724da75a904225bb5",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Корневая часовня». Под бывшей часовней корни сплелись в высокий свод, похожий на рёбра перевёрнутой лодки. Сухо и тихо. Посреди пола стоят три обычные скамьи, такие же, как во дворе паломников; свет падает через пустую нишу окна, где когда-то был цветной витраж. Из окна видно ближнюю клумбу.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Вересковый Порог · Dark stone quatrefoils interlaced with fine green briars in weathered cloister carving.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

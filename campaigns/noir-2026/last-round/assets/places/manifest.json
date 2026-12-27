@@ -1,0 +1,82 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "gym-yard",
+      "title": "Канатный двор",
+      "file": "gym-yard.webp",
+      "sha256": "9730944771b03fb5c7b013b13d9e41523edd27abe62c84c07655c31cdb5682f7",
+      "originalFile": "places-2026-12-27/out/last-round/gym-yard.png",
+      "originalSha256": "c9544177d6e95a833c3ae39263785d4c4bed2f27647cdadcc326ea2312ce5937",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Канатный двор». Общий двор, куда выходят двери нескольких небольших залов. Из окон слышны удары по мешкам и счёт скакалок; на чугунных столбах, где когда-то сушили канаты, теперь натянуты верёвки с полотенцами. На стене у ворот висят объявления о подработке: разгрузка, развозка, ночной сторож. Здесь же решают, кого поставят в вечерний бой, а кого нет.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "rehab-office",
+      "title": "Кабинет восстановления",
+      "file": "rehab-office.webp",
+      "sha256": "d5a00f68ade49831d5c12c782fde5937b8081d3c976c7af3002eb0885da020ba",
+      "originalFile": "places-2026-12-27/out/last-round/rehab-office.png",
+      "originalSha256": "c423e560bf7afa4963b3152586b570a158cc8946b59c98aebe902ce0f88599c3",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Кабинет восстановления». Светлая приёмная с табличкой над дверью и белыми занавесками. В шкафу за стеклом — тренировочные принадлежности: скакалки, бинты, гантели, массажные валики; у окна кушетка, в углу отдельный стол для расчётов с аккуратными стопками бумаг. Запах мыла смешан с запахом старого линолеума, который здесь моют дважды в день.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "steam-laundry",
+      "title": "Прачечная при бане",
+      "file": "steam-laundry.webp",
+      "sha256": "223499c04c1a29cb0acf89e7991d9f7fdfeba27b24a97a900555c8cb8f9de0cc",
+      "originalFile": "places-2026-12-27/out/last-round/steam-laundry.png",
+      "originalSha256": "fd1ec547a8f186873fc6fb65f8f5e4d41691234fffd7813f9bc01a765a8e6458",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Прачечная при бане». Прачечная при бане, где стирают полотенца и халаты всех окрестных залов. Из-за стены идёт пар, пахнет мылом и крахмалом, над стойкой выдачи висят номерки на гвоздях. За стойкой находятся примерочная с ширмой и внутренний дворик; форточка примерочной смотрит на соседнюю ремонтную мастерскую. В холод сюда заходят просто погреться, и никто не гонит.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "repair-bench",
+      "title": "Мастерская Бека",
+      "file": "repair-bench.webp",
+      "sha256": "bd248153e3f0c617507ca447b2111a0439b120037eb0d0ebd0d00ef4da2a0c25",
+      "originalFile": "places-2026-12-27/out/last-round/repair-bench.png",
+      "originalSha256": "1c5044b383ba1aa91c092285af8dc1859e5c4a8fbba7caa45cf06f895196aefb",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мастерская Бека». Тесная мастерская в первом этаже, заставленная ремнями, кофрами и вешалками с чинеными пальто. Пахнет кожей, воском и машинным маслом; на полках ждут очереди перчатки, лапы и тренировочный инвентарь со всего квартала. Рабочий стол под зелёной лампой стоит у окна, выходящего в тесный общий двор.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "tram-depot",
+      "title": "Трамвайное депо «Речной тупик»",
+      "file": "tram-depot.webp",
+      "sha256": "30cdbec7d36748bd7cff0a64354c22759a6aafadad3636a06b8e1bf2e70c335c",
+      "originalFile": "places-2026-12-27/out/last-round/tram-depot.png",
+      "originalSha256": "9748541077c7807cd1eab2bd9623e483c14d348ed73765bbb75d169e0cf35206",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Трамвайное депо «Речной тупик»». Конечная трамвайной линии, где рельсы упираются в реку, — отсюда и название. Рядом с дежурным постом, где стоит проводной телефон, есть освещённая комната ожидания с печкой и длинной скамьёй. Пассажиры, кондукторы и ремонтники спокойно разговаривают здесь между рейсами; на стене висит расписание последних трамваев, исправленное мелом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "quiet-rooms",
+      "title": "Дом самостоятельных комнат",
+      "file": "quiet-rooms.webp",
+      "sha256": "ade4323a9cca00b50909aaf7b9547614697b3effd93a65591912c03fe272f461",
+      "originalFile": "places-2026-12-27/out/last-round/quiet-rooms.png",
+      "originalSha256": "70fa7006e69bbca0f02537e8f47c837f6ceadce6390c46978eb1fd41bbaab76c",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом самостоятельных комнат». Небольшой доходный дом из тёмного кирпича: когда-то здесь жили подмастерья канатных мастерских. Теперь в нём общая кухня с доской для записок и отдельные комнаты с собственными замками. Правило написано прямо у входа: жильцы сами решают, кого принимать, а чужие имена здесь не называют.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Мержа, Канатный квартал · Worn oxblood boxing-glove leather, soft cream saddle stitching and circular bell engravings.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "river-pavilion",
+      "title": "Крытый речной павильон",
+      "file": "river-pavilion.webp",
+      "sha256": "1e226b885bc659cd3b3a67b2f3914cd1682ad87809405376e553453b556f2249",
+      "originalFile": "places-2026-12-27/out/last-round/river-pavilion.png",
+      "originalSha256": "25877ef4d69cffba5db30fed783b1ca0bb09f47aae2d1c4f87165e38dece3feb",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Крытый речной павильон». Крытый павильон у пристани: чугунные столбы, деревянный навес, скамьи вдоль перил и два открытых выхода — к трамвайной остановке и к набережной. Днём здесь ждут лодку через реку, вечером укрываются от дождя и сидят подолгу: под навесом слышно, как вода стучит о сваи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A plain plank roof on cast-iron columns over the river bank; benches; nothing hangs on the columns. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

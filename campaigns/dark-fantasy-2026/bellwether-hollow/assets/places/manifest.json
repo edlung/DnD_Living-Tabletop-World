@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "bell-house",
+      "title": "Дом шести ударов",
+      "file": "bell-house.webp",
+      "sha256": "b493dd973b1a0e989d88400054e489f79479e3a4225ac462e0c0ad5ab6f3f583",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/bell-house.png",
+      "originalSha256": "f2d600da4219cc6888bc4c05b0af8dac40928aebf1ecd2d463b2df9d0e3a0025",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом шести ударов». Низкая звонница с просторным крыльцом, откуда звонари каждый вечер отбивают шесть ударов. Шесть верёвок спускаются в общую комнату, и на каждой свои узлы, различимые ладонью даже в темноте: звонарей здесь учат звонить с закрытыми глазами. Внутри пахнет воском и пеньковой верёвкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Exactly six bells and six ropes with different knots; no bell on the roof. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "flooded-mill",
+      "title": "Мельница Стоячей Воды",
+      "file": "flooded-mill.webp",
+      "sha256": "d5b3a2fd49ab270493c8fe229e95545010bcfbef23f0557f8749ab975f4ccc39",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/flooded-mill.png",
+      "originalSha256": "dc830080e4764f973ab4adab68a6ebb443bb57c8805441ba457b4caf8d938567",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мельница Стоячей Воды». Заброшенная мельница, чьё колесо до половины ушло в чёрный неподвижный пруд и поросло мхом. К сухому верхнему настилу ведут широкие мостки с верёвочными перилами. Наверху теперь гончарная мастерская: на полках сохнут чашки, пахнет сырой глиной, а водяной желоб отделяет рабочее место от нижней площадки.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "orchard-path",
+      "title": "Сад перевязанных ветвей",
+      "file": "orchard-path.webp",
+      "sha256": "ffb38f01d9141d7657e8a1922c0c0c45e052e8b09e8d48f7891f4a678879ae6f",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/orchard-path.png",
+      "originalSha256": "a53cc64c1a18de4a2bcb4676b13df5118baee66a75deb4e5bc28a1beae30cf94",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сад перевязанных ветвей». Старый грушевый сад, чьи тяжёлые ветви не держатся сами: их подвязывают полосами ткани к соседним, и выцветшие ленты хранят вышитые знаки семей. Через сад идёт верхняя дорожка, внизу журчит ручей. Между деревьями достаточно места для небольшого собрания, а под ногами всегда шуршат палые груши.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "shepherd-shelter",
+      "title": "Пастуший навес",
+      "file": "shepherd-shelter.webp",
+      "sha256": "04fa297c936eebedcfcc8ed7ca4d64ad8b8ebc7a81acbfa7320fe5fac93c8eb4",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/shepherd-shelter.png",
+      "originalSha256": "8115feb4aa0cc625f284dcd26ad3c2b897afe385a9752761195eae2ff911d41c",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Пастуший навес». Каменный очаг под низким навесом на краю пастбища, сухие полки и крючья для мокрых плащей. Путники оставляют здесь по полену и собственный знак на дощечке — так пастухи знают, кто прошёл и вернулся. На общей полке хранятся старые игровые дощечки, а у фонарного крючка висит медная миска.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "mirror-ford",
+      "title": "Брод Зеркальной Гальки",
+      "file": "mirror-ford.webp",
+      "sha256": "b6174a695c5cbd805f91cf655a7b3019b25bd3977d9c516ae7dcf6b243d7257a",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/mirror-ford.png",
+      "originalSha256": "165edb8cc8501cedd507ad98133759b9092d41236916a5fc0c4533ebf3399217",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Брод Зеркальной Гальки». Мелкий брод через речку, где плоские светлые камни на дне отражают небо так ясно, что пастухи говорят, будто переходят по облакам. Выше брода натянут поручень на вбитых кольях, рядом у мостков привязана широкая грузовая лодка. Ниже по течению речка дробится на узкие быстрые рукава.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The hand rope is stretched plain and straight between stakes, no loops or nooses on it. Flat pale stones lie on the bottom under shallow clear water that mirrors the sky. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "copper-quarry",
+      "title": "Тёплая медная выработка",
+      "file": "copper-quarry.webp",
+      "sha256": "8f29abe376956e1317c8908d6619ac087f3a5b7704bbf5695929d834fec538d8",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/copper-quarry.png",
+      "originalSha256": "4f4aea6c63b557984ec31950bca7c5d8bcb486858e0970ff383098cb1fc60e05",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Тёплая медная выработка». Неглубокая выработка в склоне холма, откуда Лощина брала медь на свои колокола; даже зимой от её стен тянет слабым теплом. Под кузнечным навесом висят ряды негодных колокольцев — треснувших, кривых, без языков. По краям тропы стоят заметные ограждения из выбеленных жердей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "last-belfry",
+      "title": "Звонница Последнего Воздуха",
+      "file": "last-belfry.webp",
+      "sha256": "f2f497e3b849f157f641975ca56e813bc95e9cb1b6199b5311e82bc3fd3bd966",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/last-belfry.png",
+      "originalSha256": "676d54c9d9fa21c27f5726bce2564a1ff92b91c7fe37ed05ca260806af270741",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Звонница Последнего Воздуха». Открытая башня на гребне, прямо над медной выработкой: четыре каменных столба, островерхая крыша и огромный колокол, позеленевший от времени. Верёвки у него нет. Отсюда видна вся долина. Вокруг плоского камня под колоколом темнеют гнёзда для дорожных фонарей, а ветер гуляет здесь в любую погоду.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "stone-throat",
+      "title": "Каменная Глотка",
+      "file": "stone-throat.webp",
+      "sha256": "377da233252cf6b2db12d500ccbe1b721b0a9ea00260e1dc2dca87c92966b445",
+      "originalFile": "places-2026-12-27/out/bellwether-hollow/stone-throat.png",
+      "originalSha256": "a2494d5d9366bd78bd2c2878ccf0aefed300a6f3db08b0dcfd02cf6890097b18",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Каменная Глотка». Необитаемая теснина за пастбищем, куда даже овец не гоняют. Речка огибает каменный карман, где шаги и голоса отдаются эхом так долго, что скотина шарахается. Вокруг кармана бегут текущие рукава, а по верхнему берегу проходит ограждённая тропа, с которой можно вернуться, не спускаясь к воде.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лощина Тихой Меди · Weathered copper patina with interlocking fine bell silhouettes and echo ripples.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

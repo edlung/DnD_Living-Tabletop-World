@@ -1,0 +1,104 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "crack-yard",
+      "title": "Двор первой щели",
+      "file": "crack-yard.webp",
+      "sha256": "0b01bdd58b5f8d60c99063d187eb894833ef7a52eb2057cfb094efa400cca378",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/crack-yard.png",
+      "originalSha256": "5bca6a4facff6f3c1780e3c480448ef31a5671fce89ed36c64d0cb99564e1832",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор первой щели». Мощёный двор у входа в гору, огороженный каменными столбиками, к которым экспедиции привязывают верёвки. Между столбиками пролегает неглубокая щель; её первой показывают новичкам. На ближнем столбике выбиты имена отрядов и число дней, сколько цвело при каждом: восемь, восемь, восемь. У последнего отряда имени нет, одно число — шесть.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "black-stairs",
+      "title": "Чёрные ступени",
+      "file": "black-stairs.webp",
+      "sha256": "99b7793a4b38ecd33274f5d60de7bc4abae01185785b1954cb32f0ef720e6111",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/black-stairs.png",
+      "originalSha256": "a3f0986bc5004fa0a53dd81ddc537f197ed53694638119f787989f5575bb2352",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Чёрные ступени». Широкие уступы из чёрного камня спускаются вглубь горы, к трём проходам: к воде, к сухой высокой полости и к низкому залу посередине. Через расщелину под нижней ступенью далеко внизу видно кольцо огней — концы лепестков Полого венца. Голоса здесь звучат гулко, и эхо возвращается с трёх сторон сразу.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "glass-stream",
+      "title": "Стеклянная речка",
+      "file": "glass-stream.webp",
+      "sha256": "88f244ab2c519aa71da7007e9c4221ed774e5f4932895e71852009c9982094a4",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/glass-stream.png",
+      "originalSha256": "054993dc3cc571d205a50ca2c2521208b90c1df0932406e02b91b938ddd181ac",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Стеклянная речка». Подземный ручей лежит прозрачной полосой среди чёрных плит, такой чистый, что дно кажется ближе, чем есть. Плоские берега отражают свет фонарей длинными прямоугольниками, вода журчит негромко и ровно. Ученики проводников мерят здесь уровень по сухим камешкам на берегу и пускают по воде щепки с цветными полосками.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "listening-ledge",
+      "title": "Слуховой уступ",
+      "file": "listening-ledge.webp",
+      "sha256": "e276220125db5dfb2cbc5c05fde81332699b563c1521adbabb7dd4ae387277c3",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/listening-ledge.png",
+      "originalSha256": "4837c78157e422db1ff6ad86bf429478c7d48293f1f4058716fca3fa8fea55a7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Слуховой уступ». Сухая высокая полость, где каждый шаг отдаётся по-своему: на верхнем уровне гулко, на нижнем глухо, будто под ногами войлок. Над каменными чашами дрожат полосатые нити старых путевых отметок, и по ним мастера читают сквозняки. Здесь принято говорить, глядя собеседнику в лицо: эхо путает слова.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "imprint-hall",
+      "title": "Зал оттисков",
+      "file": "imprint-hall.webp",
+      "sha256": "77d26104914e4950c4e90f6e6e03aa2b210e725d87b391983cab9d93fc271e66",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/imprint-hall.png",
+      "originalSha256": "302dd336c3ca6641fa854e1826d2625f9afd187f6a123a847406ac8cc4e5aa6b",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Зал оттисков». Низкий зал между водой и уступом, где приходится пригибать голову. Стены покрыты слоистыми дугами, как срез старого дерева, и измерители снимают с них оттиски на глиняные таблички. На полу видны парные углубления и рассыпавшиеся деревянные клинья, оставшиеся от давно забытой работы. Дальний конец завален щебнем.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A very low hall, its ceiling just above the head, so one has to stoop. In the floor pairs of small SQUARE sockets cut for wooden props, crumbled wedges beside them. Nothing shaped like a foot or a shoe. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "dry-neck",
+      "title": "Сухая горловина",
+      "file": "dry-neck.webp",
+      "sha256": "aa51ea9345184ad741c0326d9f3a37bdf0b3ea28b84fe984a5ac42ea35bacd86",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/dry-neck.png",
+      "originalSha256": "2cba11d39af126579679bd11b993e2b78bd689ee17217d185b3fc0ba5e5b9282",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сухая горловина». Узкий проход, где ровный сухой сквозняк шевелит воротники и клонит пламя фонарей в одну сторону. Стены здесь гладкие, будто вылизанные ветром; по утрам они расходятся на три шага, к ночи смыкаются, и носильщики зовут это место воротами. Снаружи к горловине подходит южная ветвь внешнего обхода, широкая и сухая: по ней от Чёрных ступеней можно дойти, не задевая плечами стен.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "steady-islands",
+      "title": "Островки покоя",
+      "file": "steady-islands.webp",
+      "sha256": "4399c00b69062e7af7cb340873144062c2baf153c3d6fec66eb2dd47a2a67da0",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/steady-islands.png",
+      "originalSha256": "7bc954fd48a025026cd35d1b5df8deec07d69800d5eec29b1a197d98e5c5b8fa",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Островки покоя». Массивные базальтовые площадки поднимаются из складчатого пола, словно спины спящих быков. Между ними поблёскивают тонкие кромки, сквозь которые виден дальний янтарный свет. Вереница островков тянется вглубь и вливается в Полый венец. Носильщики устраивают здесь склады: камень сухой, холодный и не гудит под ногой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "hollow-crown",
+      "title": "Полый венец",
+      "file": "hollow-crown.webp",
+      "sha256": "1d2e3246348bcca28accaff475070afeca2a0d9731d7759192a35c9923fa299d",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/hollow-crown.png",
+      "originalSha256": "bcb60cd9fe30f81667fe94e1f608ee4f99214cc1c527a8449eb7d1c514c8db24",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Полый венец». Круглая полость, куда вливается вереница островков. На дне стоят три последних: ближний, у самого входа; южный, широкий, с местом для склада; и средний, отделённый узкой дугой. Слоистые стены уходят вверх, как стенки опрокинутой чаши. Голос здесь не возвращается эхом, а будто растворяется.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Чёрная складка · Black basalt hexagons opening into translucent amber mineral petals.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "return-balcony",
+      "title": "Возвратный балкон",
+      "file": "return-balcony.webp",
+      "sha256": "a37990678b57525f110f897ea3db00031b16a33ce20b5aed7d5ba58a3c4c7d29",
+      "originalFile": "places-2026-12-27/out/basalt-bloom/return-balcony.png",
+      "originalSha256": "2d358e350bf9d252fc0bff16e22455dd755339ada5ac837735a672ffdce31739",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Возвратный балкон». Широкий сухой уступ на боковой стене, с которого Полый венец виден сбоку, как сцена из ложи. С ближнего островка сюда поднимается тропа по ступеням массивного камня. Дальше уходит северная ветвь внешнего обхода, к Чёрным ступеням: длинная, без тесных щелей, и ею давно никто не ходил.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A wide dry ledge halfway up the inner wall of a great round cavity inside the mountain, like a box in a theatre. The whole Hollow Crown lies below in the middle of the picture: three black stone islands, layered walls of basalt petals rising around them, thin amber lines of light. No open landscape, no sky, no sunset. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

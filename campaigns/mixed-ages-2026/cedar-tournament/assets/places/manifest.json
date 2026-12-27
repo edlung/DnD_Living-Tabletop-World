@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "ribbon-gate",
+      "title": "Ворота Четырёх Лент",
+      "file": "ribbon-gate.webp",
+      "sha256": "24c2b6a51f747aa0a3b6fb0c9515b8e1633ddaa4116e4355b529a6f6bd4d644d",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/ribbon-gate.png",
+      "originalSha256": "9f04057bb9e2e46162fd86806460fcb6463376fe4e2faafb324c663c4a03add0",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Ворота Четырёх Лент». Вход на турнир: четыре шеста одной высоты, на каждом вьётся лента своей школы. Рядом стол заявок и большая доска расписания с четырьмя кругами. Кто проходит ворота впервые, кланяется всем шестам, и своему тоже. Шесты каждое утро меряет верёвкой один и тот же старик.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Four poles of equal height, one ribbon winding round each: dark green, orange, turquoise, and plain undyed cream linen. No purple, no red ribbon. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "moon-ring",
+      "title": "Лунный Круг",
+      "file": "moon-ring.webp",
+      "sha256": "e3039208c8a36582a948665da3cbdaa66e224855f1f4c83c7d985acea5424b18",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/moon-ring.png",
+      "originalSha256": "b25fd5dc75254827d3f70468595a08d4ca6a2a1b8ce95571b589f65f0f0d3325",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Лунный Круг». Круг белого песка под открытым небом, расчёсанный граблями в ровные дуги, и скамьи вокруг. Стоит шагнуть и поклониться, и под ногой загорается ступень, светлая, как молоко на свету. Держится она десяток вдохов. Песок меняют раз в год, а поклоны, уверяют старики, остаются.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина Лунного Кедра · Cedar wood end grain with team ribbon loops and four open circles in green lacquer.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "stone-yard",
+      "title": "Двор Тихого Камня",
+      "file": "stone-yard.webp",
+      "sha256": "6b374445de8d7847186d31da0b1c768c8bb3fbd31ff198cdb58257d2e05812a0",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/stone-yard.png",
+      "originalSha256": "2d53ec59e7f4ebe9ab4bf9e4f3b5dc457498633f220499e4b2d2ac8756d5b270",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор Тихого Камня». Светлый двор, выложенный серыми плитами, ровные ряды подушек, посередине большой гладкий камень с реки. На стене три рисунка разных лет, три дорожки к одному кругу. Здесь не переглядываются и редко перебивают. Задняя стена высокая, без перил, и с её гребня видно всю долину.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина Лунного Кедра · Cedar wood end grain with team ribbon loops and four open circles in green lacquer.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "wind-gallery",
+      "title": "Галерея Летящей Ленты",
+      "file": "wind-gallery.webp",
+      "sha256": "6a1871e50b436e9ac9f8fc2c706a75285eb45dce20f45da61b23ee2fd3ddb67a",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/wind-gallery.png",
+      "originalSha256": "00824ab2c5decacf098cd6e1a01e4de4cdc5cbcdc3a706dafe0dbe5876af8f06",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Галерея Летящей Ленты». Открытая галерея на краю склона, длинные тканевые дорожки меняют цвет на ветру, с оранжевого на алый, с алого на золотой. Скамейки не прибиты, туфли стоят у перил в ряд, и ни один подъём, уверяют ученики, ещё не упал дважды одинаково.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина Лунного Кедра · Cedar wood end grain with team ribbon loops and four open circles in green lacquer.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "bowl-court",
+      "title": "Двор Пустой Чаши",
+      "file": "bowl-court.webp",
+      "sha256": "d48d0c337a4b156dc6530dbb6ad19e5da7641aef7bfe3e0302924275ec95dbbe",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/bowl-court.png",
+      "originalSha256": "e895aa08a7142052b8ca97ac7914b27e1808a0a70c6a8df003c2c7d46c752d27",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор Пустой Чаши». Круглый двор с низкой стенкой, вдоль неё расписанные чашки, по одной на каждого, кто здесь учился. Посередине пустой круг, куда не входят без приглашения. Не хлопают, а стучат ложечкой по краю чашки. Написанное слово здесь весит столько же, сколько сказанное.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина Лунного Кедра · Cedar wood end grain with team ribbon loops and four open circles in green lacquer.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "cedar-tea",
+      "title": "Чайная Под Корнями",
+      "file": "cedar-tea.webp",
+      "sha256": "2365cc60163c55fcc43a8a1f6ab81b6f0d43d1fc8e4edf68a45e6f89122f7436",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/cedar-tea.png",
+      "originalSha256": "589a75872279782ccadba92a1542cc3c8a97b11579c2c6a1b523f72958634cc2",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Чайная Под Корнями». Чайная прямо между корнями живого кедра: корни служат ей стенами, крона крышей. На стенах турнирные листы, белые, жёлтые, рыжие от лет, на полке кубки. Дверей две: одна с колокольчиком, другая, низкая, в глубине за мешками, с деревянным засовом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The room lies between the roots of a giant living CEDAR with reddish bark: thick roots form its walls on every side, dark green needle boughs with cones are its roof. No broad leaves, no maple foliage, no plank house. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "practice-steps",
+      "title": "Ступени Тренировки",
+      "file": "practice-steps.webp",
+      "sha256": "ce9108da3c9eb2903d4964a9cd470c6b4243cebea3434e5d75cbe2cac0bbbef0",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/practice-steps.png",
+      "originalSha256": "f63112840d56327b41be96efe167f61892d9b20d7f0ee8bfb611019381e8e84e",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Ступени Тренировки». Низкие широкие ступени, вырубленные в склоне, с ровным боковым проходом для тех, кому удобнее без ступенек. Сюда приходят заниматься все школы сразу. На верхней лежит толстая Книга благодарностей, придавленная камнем от ветра, и родник внизу всегда слышно.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина Лунного Кедра · Cedar wood end grain with team ribbon loops and four open circles in green lacquer.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "lantern-room",
+      "title": "Комната Фонарей",
+      "file": "lantern-room.webp",
+      "sha256": "dc9db1d5b218dcb181216a02e538025964296241f426a61dd01acdeb35c512b9",
+      "originalFile": "places-2026-12-27/out/cedar-tournament/lantern-room.png",
+      "originalSha256": "33ca9331bddebc3ab0725937a38a5f29f6cc5db20fcd7a8563765eb4f00e090e",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Комната Фонарей». Тихая комната под низким потолком: четыре одинаковых стола, стопки цветной бумаги, песочные часы. Под потолком бумажные фонари всех четырёх цветов, и по старому правилу здесь не спорят громче, чем горит фонарь. На стенах финальные листы, новые поверх старых.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Paper lanterns and stacks of paper in exactly four colours: dark green, orange, turquoise and undyed cream. No pink, no purple, no yellow, no red. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

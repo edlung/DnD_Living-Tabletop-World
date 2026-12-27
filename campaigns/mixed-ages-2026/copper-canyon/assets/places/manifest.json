@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "sun-gallery",
+      "title": "Солнечная галерея",
+      "file": "sun-gallery.webp",
+      "sha256": "393ff6efddfd94aacce2f8719fe78373f47202376f9eb238b5037838339dfa8b",
+      "originalFile": "places-2026-12-27/out/copper-canyon/sun-gallery.png",
+      "originalSha256": "833759547c970b06faf0b544f9c11c0740afca37c936a73e6ecf6a536680ff01",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Солнечная галерея». Длинная застеклённая галерея, где даже в пасмурный день светло, как на террасе. Вдоль окон тянется стол для настольных игр, у стены раскрытая гостевая книга и стенд с тремя пустыми бирками: «Капитан», «Комета», «Сова». За стеклом на середине каната спокойно расходятся две кабинки фуникулёра. Здесь пахнет чаем и бумагой, а по вечерам гости спорят о правилах так громко, что слышно на балконе.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the table only board games, wooden counters and tea: no map, no envelope, no seal, no dividers. Outside, two small cabins pass each other calmly on two parallel cables. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "broad-stair",
+      "title": "Широкая прогулочная лестница",
+      "file": "broad-stair.webp",
+      "sha256": "973046f9bc7ad4fd7b62367f2edef8e8d6b3904dc43bfd15f4685d772b853723",
+      "originalFile": "places-2026-12-27/out/copper-canyon/broad-stair.png",
+      "originalSha256": "8dcd2809a086d6174c19832765ed7c53a82d3bb1fb0bf3cfab37a967e8f43428",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Широкая прогулочная лестница». Низкие широкие ступени поднимаются от галереи к смотровой площадке, а рядом вьётся длинный пологий обход для тех, кто не спешит. Площадка близко — её видно снизу. По краям стоят деревянные указатели туристических рекордов, выкрашенные медной краской: кто дольше всех смотрел на облако, кто громче всех чихнул. Ограждение крепкое, а за ним только вид.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Медный Каньон · Copper luggage corners and concentric baggage-carousel rings in teal leather.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "double-balcony",
+      "title": "Балкон второго окна",
+      "file": "double-balcony.webp",
+      "sha256": "a6f80770671312eaed5b5ed9935a8f8ca76f97edfb2d25f2b29ba733322c1df1",
+      "originalFile": "places-2026-12-27/out/copper-canyon/double-balcony.png",
+      "originalSha256": "928cd4c697d5da5f9ac270e8f6920e9d87c0f7a09e3a57583e2840285453adaf",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Балкон второго окна». Просторный застеклённый балкон у второго окна галереи: четыре плетёных кресла, две расписные ширмы и грифельная доска для рисования мелом. Он висит прямо над ручьём, и далеко внизу виден мостик. Из соседней галереи сюда долетает эхо, порой такое ясное, будто говорят за ширмой. Гости пансиона любят назначать здесь встречи — и путать, у которого окна.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Медный Каньон · Copper luggage corners and concentric baggage-carousel rings in teal leather.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "velvet-parlor",
+      "title": "Бархатная гостиная",
+      "file": "velvet-parlor.webp",
+      "sha256": "bf6d143e1fde1043ec6996ca58af37214d42b3f0d0cae24fb7e01247fee30a0e",
+      "originalFile": "places-2026-12-27/out/copper-canyon/velvet-parlor.png",
+      "originalSha256": "cd2ad9f6ff7b80a32aafdc511401ab1b7277de9272a99ee3c67fcd96dee56f41",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Бархатная гостиная». Тёплая комната с бархатными шторами цвета спелой вишни, низкой сценической площадкой и мягкими ширмами. В углу стоит коробка крупного реквизита, из которой торчат перья и картонные мечи. Над диваном висит корона величиной с колесо; её считают талисманом пансиона, хотя никто не помнит, чья голова была такого размера. По вечерам здесь разыгрывают шуточные сцены для желающих.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Медный Каньон · Copper luggage corners and concentric baggage-carousel rings in teal leather.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "costume-attic",
+      "title": "Чердак дорожных ролей",
+      "file": "costume-attic.webp",
+      "sha256": "7624a19cf6a7d859ef18f5851986608f930a5bfa24035d4ccb9fba1ed748654b",
+      "originalFile": "places-2026-12-27/out/copper-canyon/costume-attic.png",
+      "originalSha256": "b166dee061c35233464c890a778c96b59cc4556f10fb059641ab6334751083fb",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Чердак дорожных ролей». Светлый чердак под скатной крышей, куда ведут широкая лестница и подъёмная площадка с медной решёткой. На открытых полках рядами висят чехлы с костюмами, на каждом — бирка с названием роли. Пахнет деревом, лавандой от моли и горячим утюгом. У слухового окна стоит небольшой стол для починки костюмов с катушками, ножницами и коробкой запасных пуговиц.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The wide stairs come up into the attic through a railed opening in its floor, and a lift platform with a copper grille stands level with the floor. Sloping roof overhead; nothing leads higher. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "model-room",
+      "title": "Комната дорожных макетов",
+      "file": "model-room.webp",
+      "sha256": "426797109df8d30517bdd49dbb98070afe27468ac97acc246608a63c9e590dce",
+      "originalFile": "places-2026-12-27/out/copper-canyon/model-room.png",
+      "originalSha256": "62f89e224101ecf57d1e4cb86d1185e9369ad71fed641f5890c1dcaa665c8494",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Комната дорожных макетов». Небольшая комната с одним большим столом, на котором выстроен игрушечный каньон: канат из бечёвки, две крошечные кабинки, балкон, мостик под ним и шесть разноцветных деревянных чемоданчиков у причала. Потянешь одну кабинку вверх — другая сама ползёт вниз. Пахнет столярным клеем и свежей краской.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Медный Каньон · Copper luggage corners and concentric baggage-carousel rings in teal leather.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "goose-court",
+      "title": "Двор плюшевых гусей",
+      "file": "goose-court.webp",
+      "sha256": "81bf6a4220f1e5be0c485057c3ff9ea7aee55c9a0381ac274f0581bcfb4fe68c",
+      "originalFile": "places-2026-12-27/out/copper-canyon/goose-court.png",
+      "originalSha256": "d5d55684b3a77be24193371105949eea42bd2706910481943fb13fbc5cfa9d0a",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор плюшевых гусей». Ровный внутренний двор, вымощенный тёплой рыжей плиткой, где устраивают шуточные эстафеты. Вдоль стены на подставках дремлют мягкие плюшевые гуси в жилетах с нашивками — зачарованный реквизит, который просыпается только по просьбе играющих. Рядом стоит стол с лентами и коробками, а по краю двора идёт свободный обход к скамьям в тени.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Медный Каньон · Copper luggage corners and concentric baggage-carousel rings in teal leather.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "funicular-porch",
+      "title": "Крыльцо фуникулёра",
+      "file": "funicular-porch.webp",
+      "sha256": "0bb3d3213f7d33a8419247698b1114720ba003ad904c68b424f6caca33a7259b",
+      "originalFile": "places-2026-12-27/out/copper-canyon/funicular-porch.png",
+      "originalSha256": "14fbeb77ea277e66974a39cbcfacd2361b3b99cc52d911357a56f92999f90c55",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Крыльцо фуникулёра». Крытое крыльцо с длинными лавками, отполированными сотнями дорожных пальто, и большой доской рейсов, где время пишут мелом, и не цифрами, а словами. Из пансиона сюда ведёт широкий короткий проход без опасного обрыва. Смотритель держит здесь щётку для скамеек и чайник; отсюда видно, как кабинка медленно подходит к причалу и звякает колоколом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: One small teal and copper cabin with a brass bell hangs from a thick cable and glides in to the landing of the porch over the canyon. No rails, no tram carriage. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

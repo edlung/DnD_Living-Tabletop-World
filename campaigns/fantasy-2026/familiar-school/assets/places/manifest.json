@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "wind-attic",
+      "title": "Сквозной чердак",
+      "file": "wind-attic.webp",
+      "sha256": "23fcc78c25c67a4507ffd84ace112b32a9101e3c744e55cd1773cff6a5d2563e",
+      "originalFile": "places-2026-12-27/out/familiar-school/wind-attic.png",
+      "originalSha256": "7239f931f32609e601fd87892f035358bafab20de0350f4cc5773e31c09ae2aa",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сквозной чердак». Просторный чердак без одной стены, и ветер гуляет по нему свободно, раскачивая подвешенные под потолком парусные полотна и корзины. С открытой стороны видны склон, Раздвоенная скала и небо, а прямо внизу — задний двор и колодец. У самого края стоит узкая скамейка. На балках углём нарисованы отметки высоты.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A HIGH attic under the roof: at its open side the floor ends in a sheer drop with a narrow bench at the very edge, and the back yard with a well is seen small and far below, from high above. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "bristled-slope",
+      "title": "Щетинистый склон",
+      "file": "bristled-slope.webp",
+      "sha256": "a0662f929ef82b63e2e22e243df8f0fbf0060f6c6f455708c296dcb3847a0199",
+      "originalFile": "places-2026-12-27/out/familiar-school/bristled-slope.png",
+      "originalSha256": "088a48ae172dc2c3b763176e81fd54bbc6a598c1f693679ae0454fca4f3a352c",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Щетинистый склон». Высокая жёсткая трава шуршит здесь даже в безветрие, будто кто-то невидимый всё время проходит рядом. Круглые серые камни лежат тремя расходящимися полосами, а сбоку вьётся широкая козья тропа, по которой носят тяжёлые вещи. В траве стрекочут кузнечики размером с ладонь.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Exactly THREE lines of round grey stones fan out up the grassy slope from one point; no other stones, no fourth line. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "white-burrow",
+      "title": "Белая нора",
+      "file": "white-burrow.webp",
+      "sha256": "2840ab20ee6e78e320390e5443f09b21b2f10e6d242ded33825c6cf637fe8995",
+      "originalFile": "places-2026-12-27/out/familiar-school/white-burrow.png",
+      "originalSha256": "caf3d5d038bb106aa141b8efb7977d56e6bc14c9b293b837ee423437b3629c4d",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Белая нора». Под толстым светлым корнем, похожим на окаменевшую молнию, открывается прохладная щель размером с дверь. Внутри пахнет сухой землёй и грибами. Боковая галерея уходит вниз и выходит на нижнюю террасу, откуда пробивается дневной свет; у самого входа можно остаться на виду у тех, кто ждёт снаружи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "three-ledges",
+      "title": "Три уступа",
+      "file": "three-ledges.webp",
+      "sha256": "49bfd3a4cf6742f34ce822d25c4ac8b831a5bda88139c553467bedbd299db508",
+      "originalFile": "places-2026-12-27/out/familiar-school/three-ledges.png",
+      "originalSha256": "a60ca614e801e5b428249eda3ea5861304bfc8b91066ffd3db527a04cb10efae",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Три уступа». Три широкие каменные полки поднимаются ступенями над заросшим оврагом, где шумит ручей. Между ними есть короткие крутые лазки для тех, кто спешит, и долгий пологий обход с площадками для отдыха. На среднем уступе торчит каменный зубец, отполированный верёвками многих поколений учеников.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "thread-ravine",
+      "title": "Висячая расселина",
+      "file": "thread-ravine.webp",
+      "sha256": "723234ad14e0c5c29f97e3fb754f6c958cbe47e63ce2df1bfa29dde444310279",
+      "originalFile": "places-2026-12-27/out/familiar-school/thread-ravine.png",
+      "originalSha256": "00c788730ab8ce48ca88ce20faf9475a332b0f34b1e1ed7828db143e29976d20",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Висячая расселина». По краям узкой расселины растут гибкие деревья с серебристой корой, и их ветви перекрещиваются над пустотой. На стволах видны старые зарубки и узлы, а на одной ветке над самой пустотой светлеет давний залом, обмотанный выцветшей лентой. Дно расселины можно обойти по открытой каменной кромке, где ветер пахнет мокрым мхом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "shed-gallery",
+      "title": "Полотняная галерея",
+      "file": "shed-gallery.webp",
+      "sha256": "d99ae631c5a2d89b8021e1ab516a4067e2af4c2d4a559a3c45aa4368d2eb14cb",
+      "originalFile": "places-2026-12-27/out/familiar-school/shed-gallery.png",
+      "originalSha256": "0cfd5f215389de930bbd93484fdfba54618d40a4b20e68363c0306bc595db436",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Полотняная галерея». На узкой просеке между деревьями натянуты учебные тенты и сухие верёвочные сети, образуя длинный полосатый коридор. Внутри полутемно и пахнет пыльной парусиной. Между полотнами оставлены боковые лазки, а на дальней стороне видны низкие колышки, вбитые в мягкую лесную землю.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "hollow-meadow",
+      "title": "Гулкая поляна",
+      "file": "hollow-meadow.webp",
+      "sha256": "47a19bfa98bda8a2a1f096a770b4a1d8264a49e415f69666f1089b446e257c1c",
+      "originalFile": "places-2026-12-27/out/familiar-school/hollow-meadow.png",
+      "originalSha256": "485dc2cd39a7b7820727a41833753d884d08a38720813cdc20cfa7269becba1a",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Гулкая поляна». На открытой поляне даже тихий голос хорошо слышен на другом краю: старые полевые наставники шутят, что эхо здесь отвечает раньше, чем успеешь договорить. Стоит полевой лагерь с низкими палатками и широким местом для общей карты, а у костровища аккуратно сложены колышки, мотки верёвок и две пары вёдер для родника.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "split-rock",
+      "title": "Раздвоенная скала",
+      "file": "split-rock.webp",
+      "sha256": "bdf8237e83fa19fcb2792b6a7a910432cb23eabca65c95c7c75f3a49d1ddcfb8",
+      "originalFile": "places-2026-12-27/out/familiar-school/split-rock.png",
+      "originalSha256": "1fe7b2f4d270b88b0ca6bfec68a44b1517f0447a21c06f01e3f34c4baefc27f6",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Раздвоенная скала». Два скальных зубца, похожие на поднятые заячьи уши, почти сходятся, и между ними остаётся узкий проход со старыми каменными ступенями: за ним уже школа. В школе скалу так и зовут, Заячьими Ушами. Сбоку тянется пологий обход с неудобным поворотом. Наверху есть терраса со скамьями, откуда видно сразу школу, лагерь и тропу между ними.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Косая долина · Twin wing shapes and crossing animal paw tracks impressed in cobalt bookcloth.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

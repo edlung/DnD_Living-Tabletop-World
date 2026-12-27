@@ -165,10 +165,11 @@ export async function buildBook(
     const found = battle.find((m) => m.location === location);
     return found ? join(base, 'assets/battle-maps', found.file) : undefined;
   };
-  /** A place's picture: its own, the opening plate set there, its battle map, its cut-out. */
+  /** A place's picture: its own, the opening plate set there, its painted view, its battle map, its cut-out. */
   const placePicture = async (key: string) =>
     (await add(key, runtime.get(key), 'scene')) ??
     (opening?.location === key ? await add(`opening-${key}`, openingFile, 'scene') : null) ??
+    (await add(`place-${key}`, join(base, 'assets/places', `${key}.webp`), 'scene')) ??
     (await add(`place-${key}`, battleOf(key), 'scene')) ??
     (await add(`place-${key}`, tableFile('place', key), 'scene'));
   /** A person's portrait: their own picture, or their portrait card. */
