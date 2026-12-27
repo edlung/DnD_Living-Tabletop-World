@@ -64,5 +64,6 @@ the copies the table and the kept studio outputs hold.
   editions in `assets/table-editions/`, the studio's last `package.json`, `variants/` and HTML —
   and refreshes the digests in `library.json` and `verification.json` that follow from a changed
   file. A series' digest of its whole source (`sourceSha256`) records the studio's last build and
-  is left alone. The built-in adventures (`fixtures/ravenford-ru/`, `fixtures/hollowmere-ru/`)
+  is left alone. Afterwards run `node scripts/studio-pages/cli.ts`: it carries the pages into the
+  site's illustrated edition (a unit test fails without it). The built-in adventures (`fixtures/ravenford-ru/`, `fixtures/hollowmere-ru/`)
   have no `source/`: their `book.json` is edited in place.

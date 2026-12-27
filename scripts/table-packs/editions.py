@@ -18,7 +18,8 @@ LAN_LIST = 'lan-files.json'
 ARCHIVES = ROOT / 'docs/design/offline-table'
 SITE = ROOT / 'apps/table/dist'
 INDEX = 'campaigns/interface/index.html'
-LINKS = re.compile(r"""(?:\b(?:href|src|poster)\s*=\s*["']|url\(["']?)([^'")]+)""", re.I)
+LINKS = re.compile(
+    r"""(?:\b(?:href|src|poster)\s*=\s*["']|url\(["']?|@import\s+["'])([^'")]+)""", re.I)
 
 
 def regular(root, name):
@@ -41,7 +42,7 @@ def check_library():
         if name in seen:
             continue
         path = regular(LIBRARY, name)
-        if path.suffix not in {'.html', '.css', '.json', '.md', '.svg', '.webp'}:
+        if path.suffix not in {'.html', '.css', '.md', '.svg', '.webp', '.woff2'}:
             raise ValueError(f'Unexpected reference file {name}')
         seen.add(name)
         if path.suffix not in {'.html', '.css'}:
