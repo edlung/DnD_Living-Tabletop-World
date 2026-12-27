@@ -15,6 +15,50 @@
       "id": "old-kiln",
       "kind": "scene",
       "runtimeFile": "table/places-old-kiln.webp"
+    },
+    {
+      "id": "caravan-tags",
+      "kind": "item",
+      "runtimeFile": "things/caravan-tags.webp",
+      "sha256": "a07ff1fcd2acca0c05bacb08403d62aefe0518641ca59fc75db7a28642c59b76",
+      "originalFile": "ravenford-things-2026-12-27/out/caravan-tags.png",
+      "originalSha256": "5b1a53f9dfa2e8512d8873175c1387a32db29ac3bf46c76ccf293bf3053fec1a",
+      "generated": "2026-12-27",
+      "generator": "OpenAI image model through Codex CLI",
+      "prompt": "One thing of a story told at a table, square, shown on a television and on a player's sheet.\n\nExactly SEVEN small wooden name tags of a carter's caravan, each with a hole and a bit of string, laid out in one loose row so that they can be counted, with a clear gap between them: one a little larger (the caravan leader's), six alike. On each a short burnt-in name as illegible strokes. They are worn smooth by a hand that has held them for days.\n\nThe first attached image is this book's own cover. Match its painting technique, brushwork, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe thing alone is the subject: complete, sharp and well lit by warm lantern light, filling about three quarters of the picture, lying on dark worn wood that falls into shadow. Nothing else that looks like a clue. No people, no hands. No readable text, letters or digits: any writing is only illegible strokes. No border, no frame, no watermark."
+    },
+    {
+      "id": "stag-shield",
+      "kind": "item",
+      "runtimeFile": "things/stag-shield.webp",
+      "sha256": "ec0bd5a7c1dec5d611f1932439e90f4392e257ba558a1a3b0cfed92ff8e69956",
+      "originalFile": "ravenford-things-2026-12-27/out/stag-shield.png",
+      "originalSha256": "c220d384d49d29fdfd8b4ba71ce3851150f8c05751bfd603dc7e3b38d7258c6e",
+      "generated": "2026-12-27",
+      "generator": "OpenAI image model through Codex CLI",
+      "prompt": "One thing of a story told at a table, square, shown on a television and on a player's sheet.\n\nA round wooden shield painted red-brown, with a golden stag painted on it by an unpractised but loving hand: one ear of the stag is clearly LONGER than the other. Iron rim and boss, honest scratches of use, seen from the front, leaning a little.\n\nThe first attached image is this book's own cover. Match its painting technique, brushwork, palette and light, so that both look like the work of one painter; do not copy its scene or its people. The second attached image is the figure of the hero who carries this shield: the same shield, but here seen close and whole.\n\nThe thing alone is the subject: complete, sharp and well lit by warm lantern light, filling about three quarters of the picture, lying on dark worn wood that falls into shadow. Nothing else that looks like a clue. No people, no hands. No readable text, letters or digits: any writing is only illegible strokes. No border, no frame, no watermark."
+    },
+    {
+      "id": "willow-rings",
+      "kind": "item",
+      "runtimeFile": "things/willow-rings.webp",
+      "sha256": "e26d2632f3b07122da6e745058c0e30d0b011d3d9c96a6ca94af3c7720376db2",
+      "originalFile": "ravenford-things-2026-12-27/out/willow-rings.png",
+      "originalSha256": "8434c7eb1153d969ae0695ffc51e1dcf4de75e5f5ba01f4e7d3f8940854166bc",
+      "generated": "2026-12-27",
+      "generator": "OpenAI image model through Codex CLI",
+      "prompt": "One thing of a story told at a table, square, shown on a television and on a player's sheet.\n\nA bunch of exactly NINE thin rings woven of willow, threaded on one cord and spread out like a fan so that all nine can be counted. Each is woven differently, in a different place: another plait, another age, from green-brown to grey. The oldest one is white, as if dusted with flour.\n\nThe first attached image is this book's own cover. Match its painting technique, brushwork, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe thing alone is the subject: complete, sharp and well lit by warm lantern light, filling about three quarters of the picture, lying on dark worn wood that falls into shadow. Nothing else that looks like a clue. No people, no hands. No readable text, letters or digits: any writing is only illegible strokes. No border, no frame, no watermark."
+    },
+    {
+      "id": "unfinished-song",
+      "kind": "item",
+      "runtimeFile": "things/unfinished-song.webp",
+      "sha256": "8c15a5cc3ffe91c9b9f649603d04eb3ff5d155f03f5859dc035c728554900ea0",
+      "originalFile": "ravenford-things-2026-12-27/out/unfinished-song.png",
+      "originalSha256": "d13e6b579422cf4a13ca32f5635b6fb96bf92f9003a23b9ca826735a2e4ff01c",
+      "generated": "2026-12-27",
+      "generator": "OpenAI image model through Codex CLI",
+      "prompt": "One thing of a story told at a table, square, shown on a television and on a player's sheet.\n\nAn old hand-sewn notebook in a plain linen cover, lying open at its last pages: on the left page four short verses in an old woman's hand, only as illegible strokes in four separate groups; on the right page one short line at the top and under it the page is empty. The linen of the cover shows at the edges, a thin ribbon lies in the fold.\n\nThe first attached image is this book's own cover. Match its painting technique, brushwork, palette and light, so that both look like the work of one painter; do not copy its scene or its people.\n\nThe thing alone is the subject: complete, sharp and well lit by warm lantern light, filling about three quarters of the picture, lying on dark worn wood that falls into shadow. Nothing else that looks like a clue. No people, no hands. No readable text, letters or digits: any writing is only illegible strokes. No border, no frame, no watermark."
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { thingOf } from '../../data.ts';
 import { h, type Html } from '../../html.ts';
 import { tvAnswers, type TvView } from '../../link.ts';
 import { farOn, farScreens } from '../../dm/tv-remote.ts';
@@ -42,8 +43,8 @@ export function seenOf({ campaign, look }: Desk, view: TvView): Seen {
     }
     case 'item':
       return {
-        src: campaign.items[view.item]?.img?.src ?? null,
-        name: campaign.items[view.item]?.name ?? 'Находка',
+        src: thingOf(campaign, view.item)?.src ?? null,
+        name: thingOf(campaign, view.item)?.name ?? 'Находка',
       };
     case 'map':
       return { src: campaign.worldMap?.src ?? null, name: 'Карта мира' };

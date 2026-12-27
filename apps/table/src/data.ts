@@ -303,6 +303,8 @@ export interface Clue {
   readonly statement?: string;
   readonly discovery?: string;
   readonly fallback?: string;
+  /** What the table sees of it, painted (ADR 0129); about half of a book's finds have one. */
+  readonly img?: Picture | null;
 }
 
 export interface Handout {
@@ -383,6 +385,17 @@ export interface Campaign {
 /** A person of the book or a hero of the party, by key. */
 export function anyone(campaign: Campaign, key: string): Person | Hero | undefined {
   return campaign.people.find((p) => p.key === key) ?? campaign.heroes.find((p) => p.key === key);
+}
+
+/** A thing the table can be shown: one the book lists among its things, or a find of a scene. */
+export function thingOf(
+  campaign: Campaign,
+  key: string,
+): { readonly name: string; readonly src: string | null; readonly find: boolean } | undefined {
+  const item = campaign.items[key];
+  const clue = item ? undefined : campaign.clues.find((x) => x.key === key);
+  const thing = item ?? clue;
+  return thing && { name: thing.name, src: thing.img?.src ?? null, find: clue !== undefined };
 }
 
 export const placeName = (campaign: Campaign, key: string): string =>

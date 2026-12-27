@@ -1,4 +1,4 @@
-import type { Campaign } from '../../data.ts';
+import { thingOf, type Campaign } from '../../data.ts';
 import { CONDITIONS } from '../../fight/conditions.ts';
 import { handoutPages } from '../../handout-pages.ts';
 import { h, paragraphs, raw, type Html } from '../../html.ts';
@@ -109,8 +109,13 @@ export function tableWords(
         )
       );
     }
-    case 'item':
-      return said ?? slip(campaign.items[view.item]?.name ?? '', 'Находка', `item-${view.item}`);
+    case 'item': {
+      const thing = thingOf(campaign, view.item);
+      // A find's name is the master's word for it and may say what it means: the table only looks.
+      return (
+        said ?? (thing?.find ? raw('') : slip(thing?.name ?? '', 'Находка', `item-${view.item}`))
+      );
+    }
     case 'map':
       return said ?? raw('');
     case 'handout': {

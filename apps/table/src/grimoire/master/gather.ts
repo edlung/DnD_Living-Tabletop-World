@@ -23,7 +23,7 @@ import { relayAvailable } from '../../remote/relay.ts';
 import { evening } from '../../words.ts';
 import { face, ink, pageHead, seal, sign } from '../kit.ts';
 import { cx } from '../view.ts';
-import { same } from './card.ts';
+import { same } from './plate.ts';
 import { lies } from './casting.ts';
 import { chapterAt, leafAt, placeAt, type Desk } from './desk.ts';
 import { tableSeen } from './glance.ts';

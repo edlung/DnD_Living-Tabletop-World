@@ -3,7 +3,7 @@ import { usedIn } from '../../story/edit.ts';
 import type { OwnBook } from '../../story/types.ts';
 import { evening } from '../../words.ts';
 import { face, ink, pageHead, picture, pressing, seal } from '../kit.ts';
-import { plate } from '../master/card.ts';
+import { plate } from '../master/plate.ts';
 import { leafAt, type Desk } from '../master/desk.ts';
 import type { Spread } from '../master/leaves.ts';
 import { cx } from '../view.ts';

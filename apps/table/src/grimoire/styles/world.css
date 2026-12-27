@@ -135,6 +135,21 @@
 .told-list .told button {
   color: var(--ink-2);
 }
+/*
+ * A thing is looked at closely, so nothing of it is cut: a painted find fills its plate from side to side,
+ * a square thing stands in the middle of it. A low window makes the whole plate smaller, so its seal stays in view.
+ */
+.plate.of-thing {
+  --tall: clamp(170px, 30vh, 440px);
+  width: min(100%, max(350px, var(--tall) * 1.5 + 14px));
+  margin-inline: auto;
+}
+.plate.of-thing > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+}
 /* What the table found, evening by evening. */
 .finds {
   display: grid;

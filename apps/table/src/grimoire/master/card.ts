@@ -8,39 +8,17 @@ import { eveningChances, sceneChances } from '../../dm/growth-scene.ts';
 import { h, paragraphs, raw, type Html } from '../../html.ts';
 import { current, type TvView } from '../../link.ts';
 import { evening, plural } from '../../words.ts';
-import { art } from '../look.ts';
-import { hush, ink, ornament, picture } from '../kit.ts';
-import { cx } from '../view.ts';
+import { hush, ink, ornament } from '../kit.ts';
 import { checkCard, stepWays } from './check.ts';
 import { cardWords } from './check-words.ts';
 import { cluesHere } from './finds.ts';
 import { leafAt, placeAt, type Desk } from './desk.ts';
 import { postcards } from './own-words.ts';
 import { chapterOf, itemsOf, pageOf, type Item } from './script.ts';
+import { plate, same } from './plate.ts';
 import { openItem } from './story.ts';
 import { levelHint, riddle, turnMark } from './turns.ts';
 import { warCard } from './war-card.ts';
-
-/** The right page: the plate of this moment and how it is played. */
-export const same = (a: TvView | undefined, b: TvView): boolean =>
-  JSON.stringify(a) === JSON.stringify(b);
-
-/** A plate glued into the book. Its seal puts the same picture into the altarpiece on the table. */
-export function plate(
-  desk: Desk,
-  src: string | null,
-  name: string,
-  view: TvView | null,
-  low = false,
-): Html {
-  if (!src) return raw('');
-  const now = view !== null && same(current(desk.campaign.id)?.view, view);
-  return h`<figure class="${cx('plate', low && 'low', now && 'now', view?.kind === 'portrait' && 'of-person')}" data-k="pl-${src.slice(-60)}">${picture(src, '', '')}<figcaption>${name}</figcaption>${
-    view
-      ? h`<button type="button" class="toTable" data-act="cast" data-view="${JSON.stringify(view)}" aria-pressed="${String(now)}" aria-label="${now ? `${name}: лежит на столе. Убрать` : `Показать столу: ${name}`}"><img decoding="sync" src="${art('seal-eye')}" alt="" /><span>${now ? h`<small>На столе</small>Убрать` : 'Показать'}</span></button>`
-      : ''
-  }</figure>`;
-}
 
 const line = (label: string, text: string | undefined): Html =>
   text ? h`<p><b>${label}</b> ${text}</p>` : raw('');
@@ -71,6 +49,8 @@ function plateOf(desk: Desk, item: Item, low: boolean): Html {
       return h`<article class="note" data-k="note-${handout.key}"><h3>${handout.title}</h3>${paragraphs(handout.text)}</article>
         <p class="words">${ink({ act: 'cast', data: { view: JSON.stringify({ kind: 'handout', handout: handout.key }) } }, 'Положить на стол', { mark: 'eye', key: 'lay' })}${ink({ act: 'g-gift', data: { key: handout.key } }, 'Отдать игроку', { mark: 'letter' })}</p>`;
   }
+  const find = campaign.clues.find((x) => x.key === step?.clue);
+  if (find?.img) return plate(desk, find.img.src, find.name, { kind: 'item', item: find.key }, low);
   if (leaf.kind === 'chapter' && item.kind === 'aloud')
     return plate(
       desk,

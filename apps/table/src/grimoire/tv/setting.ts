@@ -1,4 +1,4 @@
-import type { Campaign } from '../../data.ts';
+import { thingOf, type Campaign } from '../../data.ts';
 import { fightOf } from '../../dm/own-fight.ts';
 import type { Fighter, FightState, TvView } from '../../link.ts';
 import { lampOf } from '../dress.ts';
@@ -28,6 +28,8 @@ export interface Memory {
   readonly painting: string | null;
   /** The thing in the right wing. */
   readonly found: string | null;
+  /** The thing looked at now: it fills the middle, and the wing keeps it after. */
+  readonly near: string | null;
 }
 export const NOTHING: Memory = {
   place: null,
@@ -35,6 +37,7 @@ export const NOTHING: Memory = {
   face: null,
   painting: null,
   found: null,
+  near: null,
 };
 
 export interface Moment {
@@ -408,8 +411,10 @@ export function remember(campaign: Campaign, look: Look, was: Memory, view: TvVi
           : [...was.guests.filter((key) => key !== view.person), view.person],
       };
     }
-    case 'item':
-      return { ...was, found: campaign.items[view.item]?.img?.src ?? was.found };
+    case 'item': {
+      const thing = thingOf(campaign, view.item);
+      return thing?.src ? { ...was, found: thing.src, near: thing.src } : { ...was, near: null };
+    }
     default:
       return was;
   }

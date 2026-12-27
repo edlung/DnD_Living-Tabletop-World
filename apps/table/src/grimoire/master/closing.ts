@@ -12,7 +12,7 @@ import { unsaved } from '../../keep.ts';
 import { canKeepByCode, myCode } from '../../remote/table-code.ts';
 import { evening } from '../../words.ts';
 import { ink, pageHead, seal } from '../kit.ts';
-import { same } from './card.ts';
+import { same } from './plate.ts';
 import { lies } from './casting.ts';
 import type { Desk } from './desk.ts';
 

@@ -90,6 +90,7 @@ export function picturesOf(campaign: Campaign, look: Look): string[] {
       ...Object.values(fight.foes).map((foe) => foe.token?.src),
     ]),
     ...Object.values(campaign.items).map((item) => item.img?.src),
+    ...campaign.clues.map((clue) => clue.img?.src),
     coverOf(campaign.id),
     ...wood(),
   ];
