@@ -1,4 +1,5 @@
 import type { Picture } from '../data.ts';
+import { fitOf, type Fit } from './fit.ts';
 
 /**
  * What the shelf shows of a book without opening it: its name, binding and cover, a line about it,
@@ -21,6 +22,8 @@ export interface ShelfEntry {
   readonly audience?: string;
   /** How many players the book is for (offline Stage 1300): a book for one has one among them (ADR 0115). */
   readonly sizes?: readonly number[];
+  /** Whom the book suits (ADR 0128); absent in older packs and in a story of the master's own. */
+  readonly fit?: Fit;
   /** `gender` and `trade` (the class) since ADR 0122: whom to choose a face from. */
   readonly heroes: readonly {
     key: string;
@@ -42,6 +45,7 @@ export interface BookLike {
   readonly genre?: string;
   readonly audience?: string;
   readonly solo?: boolean;
+  readonly fit?: unknown;
   readonly parties?: readonly { readonly size: number }[];
   readonly heroes: readonly {
     key: string;
@@ -60,6 +64,7 @@ const sizesOf = (book: BookLike): number[] => {
 
 export function shelfOf(book: BookLike, version: string): ShelfEntry {
   const text = (value: unknown) => (typeof value === 'string' ? value : '');
+  const fit = fitOf(book.fit);
   return {
     id: book.id,
     title: book.title,
@@ -73,6 +78,7 @@ export function shelfOf(book: BookLike, version: string): ShelfEntry {
     genre: text(book.genre),
     audience: text(book.audience),
     sizes: sizesOf(book),
+    ...(fit ? { fit } : {}),
     heroes: book.heroes.map((hero) => {
       const trade = hero.sheet?.classes?.[0]?.classId;
       return {

@@ -6,6 +6,8 @@ online client in offline Stage 1270:
 - `book-materials/<id>/` — each book's binding, paper, tray, ribbon, part tabs and icons (GPT art).
 - `table-materials/<id>.webp` — each book's ornament.
 - `themes.json` — each campaign's accent colour and lettering.
+- `table-fit.json` — whom each book suits and at how many players it plays best (ADR 0128); written by
+  hand, without spoilers, checked by `scripts/table-packs/fit.test.ts`.
 - `kit/` — the GPT UI kit's catalogue art (items, spells, weapons, kinds, monsters) the heroes'
   weapons and spells draw from.
 - `table-ui/<id>/` — the painted dice and ability and skill icons of a book's table controls.

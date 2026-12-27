@@ -129,10 +129,15 @@
   font: 400 0.92em/1.1 var(--got);
 }
 /* A book with many heroes keeps them in one row: what stands under them stays on the page. */
-@media (min-width: 701px) {
+@media (min-width: 1000px) {
   .who-sits.is-many {
     grid-template-columns: repeat(var(--n), minmax(0, 1fr));
     gap: 6px;
+  }
+  .who-sits.is-many .face {
+    width: min(3.4em, 100%);
+    height: auto;
+    aspect-ratio: 1;
   }
   .who-sits.is-many b {
     font-size: 0.78em;

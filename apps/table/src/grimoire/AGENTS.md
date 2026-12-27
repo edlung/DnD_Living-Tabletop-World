@@ -43,7 +43,7 @@ Every screen of the table client since 2026-12-23 (ADR 0120). Owner's words
   `looks/thorn-abbey.ts`. Every picture is made by the image model
   (`~/Documents/living-tabletop-world-art/grimoire-dress-all-2026-12-23/`: `books.py` says what each book
   is made of).
-- **`door/`** the way in: `shelf.ts` the bookcase, `blank.ts` a blank book (`#start-new`), `title.ts` a book's title page (`#start-<book>`) with
+- **`door/`** the way in: `shelf.ts` the bookcase, `choose.ts` a book chosen for the people who will sit down (ADR 0128), `blank.ts` a blank book (`#start-new`), `title.ts` a book's title page (`#start-<book>`) with
   its groups (`groups.ts`), `drawer.ts` the housekeeping (`#start-drawer`): saving, copies, the code on
   the server, play without a network, the check of the device, the diary. The case is put together of
   painted parts that repeat without a seam (`scripts/grimoire/door.ts`), never of one stretched picture.

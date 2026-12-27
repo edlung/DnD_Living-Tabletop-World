@@ -23,103 +23,6 @@
     radial-gradient(60% 70% at 12% 0%, #ffb86a26, #0000 70%),
     radial-gradient(120% 90% at 50% 40%, #0000 55%, #050303d9 100%);
 }
-/* The cornice: two carved ends, and arches between them as many as the window is wide. */
-.case-top {
-  position: relative;
-  z-index: 3;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  align-content: center;
-  justify-content: space-between;
-  gap: 0 28px;
-  min-height: var(--tall);
-  padding: calc(var(--tall) * 0.48) calc(var(--tall) * 0.76) calc(var(--tall) * 0.14);
-  text-shadow: 0 1px 4px #000;
-  filter: drop-shadow(0 14px 16px #000b);
-}
-.case-top::before,
-.case-top::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background:
-    url('/grimoire/art/case-top-l.webp') left / auto 100% no-repeat,
-    url('/grimoire/art/case-top-r.webp') right / auto 100% no-repeat;
-}
-.case-top::before {
-  inset: 0 calc(var(--tall) * 0.85);
-  background: url('/grimoire/art/case-top-m.webp') left / auto 100% round;
-}
-.case-top h1 {
-  color: var(--gold);
-  font:
-    400 clamp(30px, 2.8vw, 54px)/1 'LTW Gotik',
-    'UnifrakturCook',
-    serif;
-  text-shadow: 0 2px 6px #000;
-}
-.case-top .ink {
-  min-height: 40px;
-  color: var(--flame);
-}
-.case-find {
-  display: flex;
-  flex-wrap: wrap;
-  flex: 1 1 auto;
-  align-items: center;
-  justify-content: center;
-  gap: 0 34px;
-}
-.book-find-field {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  color: var(--pale-2);
-}
-.case-find input {
-  width: 11em;
-  min-height: 40px;
-  padding: 0 2px;
-  color: var(--pale);
-  background: none;
-  border: 0;
-  border-bottom: 1px solid var(--gold);
-}
-.case-find input::placeholder {
-  color: var(--pale-2);
-  opacity: 0.85;
-}
-/* «Нас четверо, младшему 12 лет»: a sentence with two words to choose. */
-.case-choice {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-.case-choice span {
-  color: #cdb68c;
-  font-style: italic;
-}
-.case-choice select {
-  min-height: 40px;
-  padding: 0 26px 0 2px;
-  color: var(--pale);
-  font: inherit;
-  background:
-    linear-gradient(45deg, #0000 50%, var(--gold) 50%) calc(100% - 9px) 55% / 6px 6px no-repeat,
-    linear-gradient(-45deg, #0000 50%, var(--gold) 50%) calc(100% - 3px) 55% / 6px 6px no-repeat;
-  border: 0;
-  border-bottom: 1px solid var(--gold);
-  border-radius: 0;
-  -webkit-appearance: none;
-  appearance: none;
-  cursor: pointer;
-}
-.case-choice option {
-  color: #f4e6c4;
-  background: #1c100a;
-}
 .light {
   color: #cdb68c;
   font-style: italic;
@@ -380,59 +283,13 @@
   filter: drop-shadow(0 18px 18px #000d) brightness(1.14);
 }
 @media (min-width: 1900px) {
-  .case-top,
   .lying .words {
     font-size: 25px;
   }
 }
-@media (max-width: 1190px) {
-  /* A tablet held wide: the key stays in the row of the words. */
-  .case-top,
-  .case-find {
-    column-gap: 14px;
-  }
-  .case-find input {
-    width: 7.6em;
-  }
-}
 @media (max-width: 1020px) {
-  /* The words do not fit on the cornice: they stand on the wall under it. */
   .case {
     --post: 30px;
-    --tall: 116px;
-  }
-  .case-top {
-    display: grid;
-    grid-template: var(--tall) auto / 1fr auto;
-    gap: 0;
-    padding: 0;
-    background: #120a06;
-    filter: none;
-  }
-  .case-top::before,
-  .case-top::after {
-    bottom: auto;
-    height: var(--tall);
-    z-index: 0;
-  }
-  .case-top > * {
-    position: relative;
-    z-index: 1;
-  }
-  .case-top h1 {
-    padding: 63px 0 0 92px;
-  }
-  .case-key {
-    align-self: start;
-    margin: 63px 92px 0 0;
-  }
-  .case-key {
-    grid-area: 1 / 2;
-  }
-  .case-find {
-    grid-area: 2 / 1 / 3 / 3;
-    gap: 0 20px;
-    padding: 4px 16px 10px;
   }
 }
 @media (max-width: 700px) {
@@ -465,29 +322,8 @@
     font-size: 16px;
     line-height: 1.22;
   }
-  .case-find input {
-    width: 100%;
-  }
-  .book-find-field {
-    flex: 1 1 100%;
-  }
-  .book-find-field input {
-    flex: 1 1 0;
-    min-width: 0;
-  }
 }
 @media (max-width: 360px) {
-  .case-top h1 {
-    padding-left: 86px;
-    font-size: 25px;
-  }
-  .case-top .case-key {
-    margin-right: 86px;
-    font-size: 0.86em;
-  }
-  .case-key .gl {
-    display: none;
-  }
   .lying-book {
     --w: 106px;
   }

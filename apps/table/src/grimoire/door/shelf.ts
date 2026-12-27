@@ -1,14 +1,13 @@
 import { activeId, bookOf, groupName, groupOf, groupsOf } from '../../groups.ts';
-import { h, icon, must, raw, type Html } from '../../html.ts';
+import { h, must, raw, type Html } from '../../html.ts';
 import { savedOnce, unsaved } from '../../keep.ts';
 import { saveStateToFile } from '../../keep-file.ts';
 import { forgetHero, myHeroes } from '../../my-heroes.ts';
 import { nativeApp, scanHero } from '../../native.ts';
 import { onUpdated } from '../../offline.ts';
-import { AGES, FAMILIES, familyOf, suitsAge } from '../../packs/families.ts';
-import { lengthWords, shelfWords, suitsTable, tableWords } from '../../packs/shelf-words.ts';
+import { FAMILIES, familyOf } from '../../packs/families.ts';
+import { lengthWords, tableWords } from '../../packs/shelf-words.ts';
 import { listBooks, type ShelfBook } from '../../packs/library.ts';
-import { fold, hasStems } from '../../stem.ts';
 import { faceOf, wear } from '../dress.ts';
 import { halfKept, keepable, keepBook, keptHere } from '../keep.ts';
 import { ink, picture, sign, word } from '../kit.ts';
@@ -18,6 +17,7 @@ import { letters, pictures, wood } from '../ready.ts';
 import { plural } from '../../words.ts';
 import { cx, keepOpen, markMore, patch, watchScroll } from '../view.ts';
 import { blankPage } from './blank.ts';
+import { choosing, finding, fits, nothing, rows, said, told, wish } from './choose.ts';
 import { mountDrawer } from './drawer.ts';
 import { goingFrom, setGoing } from '../master/past.ts';
 import { editions } from './editions.ts';
@@ -28,12 +28,7 @@ import { startedAt, titlePage } from './title.ts';
  * The way in: a bookcase with the grimoire of every campaign on this device (`docs/GRIMOIRE_PLAN.md`,
  * step 6). A book taken from it (`#start-<book>`) opens at its title page: whom to be tonight.
  */
-interface Wish {
-  words: string;
-  /** The youngest player's age, and how many sit down; 0 for any. */
-  age: number;
-  size: number;
-}
+
 /** What the shelf knows beside the books: a table not saved, a newer page, books out of reach. */
 interface Case {
   late: boolean;
@@ -51,61 +46,6 @@ export const tome = (book: ShelfBook, extra = ''): Html => bound(book, book.titl
 const FIRST = 'broken-wheel';
 /** So many books stand on one board without a plate for their kind. */
 const FEW = 14;
-
-const fits = (book: ShelfBook, wish: Wish): boolean =>
-  // For whom a story of one's own is, its master knows.
-  (!wish.age || book.source === 'own' || suitsAge(book.audience, wish.age)) &&
-  (!wish.size || suitsTable(book.sizes, wish.size) !== null) &&
-  (!wish.words || hasStems(fold(shelfWords(book)), fold(wish.words)));
-
-const WE = ['', 'один', 'двое', 'трое', 'четверо', 'пятеро', 'шестеро', 'семеро', 'восьмеро'];
-
-/** A word of the sentence that is chosen from a list. */
-const choice = (
-  name: 'size' | 'age',
-  label: string,
-  any: string,
-  now: number,
-  all: readonly (readonly [number, string])[],
-): Html =>
-  h`<label class="case-choice"><span>${label}</span><select data-wish="${name}">${[
-    [0, any] as const,
-    ...all,
-  ].map(
-    ([value, words]) =>
-      h`<option value="${value}" ${value === now ? 'selected' : ''}>${words}</option>`,
-  )}</select></label>`;
-
-function finding(books: readonly ShelfBook[], wish: Wish): Html {
-  const ages = AGES.filter(
-    (age) =>
-      books.some((b) => suitsAge(b.audience, age)) && books.some((b) => !suitsAge(b.audience, age)),
-  );
-  const sizes = [...new Set(books.flatMap((book) => book.sizes ?? []))].sort((x, y) => x - y);
-  return h`<div class="case-find"><label class="book-find-field">${icon('search')}<span class="sr">Найти книгу</span><input type="search" data-find placeholder="Найти книгу" autocomplete="off" value="${wish.words}" /></label>
-    ${
-      sizes.length > 1
-        ? choice(
-            'size',
-            'Нас',
-            'сколько угодно',
-            wish.size,
-            sizes.map((n) => [n, WE[n] ?? String(n)] as const),
-          )
-        : ''
-    }
-    ${
-      ages.length
-        ? choice(
-            'age',
-            'Младшему',
-            'сколько угодно',
-            wish.age,
-            ages.map((n) => [n, `${String(n)} лет`] as const),
-          )
-        : ''
-    }</div>`;
-}
 
 /** What was prepared before the first evening is worth a file as well as what was played. */
 const late = (o: Case): Html =>
@@ -167,29 +107,29 @@ function going(books: readonly ShelfBook[]): Html {
 const canWrite = (books: readonly ShelfBook[]): boolean =>
   nativeApp() !== 'player' && books.some((book) => book.source === 'app');
 
-function shelves(books: readonly ShelfBook[], wish: Wish, o: Case): Html {
-  const asked = wish.words || wish.age || wish.size;
-  // Books written for so many come first; at a smaller one somebody sits down with a hero of their own.
-  const all = books.filter((book) => fits(book, wish));
-  const small = wish.size ? all.filter((x) => suitsTable(x.sizes, wish.size) === 'own') : [];
+function shelves(books: readonly ShelfBook[], o: Case): Html {
+  const asked = wish.words || choosing();
+  const all = books.filter(fits);
   const own = all.filter((x) => x.source === 'own');
-  const found = [...all.filter((x) => !small.includes(x)), ...small].filter(
-    (x) => !own.includes(x),
-  );
+  const found = all.filter((x) => !own.includes(x));
   return h`<div class="door"><main class="${cx('case scroll', Boolean(asked) && 'is-asked')}" tabindex="0" aria-label="Полка">
-    <header class="case-top"><h1>Книги</h1>${finding(books, wish)}<a class="ink case-key" href="#start-drawer">${sign('key')}<span>Ящик</span></a></header>
+    <header class="case-top"><h1>Книги</h1>${finding(books)}<a class="ink case-key" href="#start-drawer">${sign('key')}<span>Ящик</span></a></header>
     <div class="case-body">
     ${o.fresh ? h`<p class="case-fresh" role="status">Книга обновилась. ${ink({ act: 'fresh' }, 'Открыть заново')} Всё, что было за столом, останется.</p>` : ''}
-    ${going(books)}${small.length ? h`<p class="case-note" role="note">${small.length === found.length ? 'Эти книги написаны на меньший стол' : 'Среди них есть книги на меньший стол'}: кому не хватит героя, тот сядет со своим.</p>` : ''}
+    ${going(books)}
     ${asked || goingFrom() ? '' : h`${scanLine()}${lyingBook(books, o)}`}
-    ${canWrite(books) ? ownRow(own, Boolean(asked)) : ''}${(found.length > FEW
-      ? FAMILIES
-      : [null]
-    ).map((family) => {
-      const row = found.filter((book) => !family || familyOf(book.genre ?? '') === family.id);
-      if (!row.length) return raw('');
-      return h`<section class="case-row" data-k="row-${family?.id ?? 'all'}">${family ? h`<h2>${family.name}</h2>` : ''}<ul class="boards">${row.map((book) => stand(book, o.away.has(book.id)))}</ul></section>`;
-    })}
+    ${canWrite(books) ? ownRow(own, Boolean(asked)) : ''}${
+      choosing()
+        ? rows(found).map(
+            (row) =>
+              h`<section class="case-row is-told" data-k="row-${row.k}">${row.name ? h`<h2>${row.name}</h2>` : ''}${row.note ? h`<p class="case-note" role="note">${row.note}</p>` : ''}<ul class="boards">${row.books.map((book) => told(book, tome(book), o.away.has(book.id)))}</ul></section>`,
+          )
+        : (found.length > FEW ? FAMILIES : [null]).map((family) => {
+            const row = found.filter((book) => !family || familyOf(book.genre ?? '') === family.id);
+            if (!row.length) return raw('');
+            return h`<section class="case-row" data-k="row-${family?.id ?? 'all'}">${family ? h`<h2>${family.name}</h2>` : ''}<ul class="boards">${row.map((book) => stand(book, o.away.has(book.id)))}</ul></section>`;
+          })
+    }
     ${
       found.length || own.length
         ? ''
@@ -225,6 +165,8 @@ export async function openDoor(): Promise<(host: HTMLElement) => () => void> {
       return () => {
         leavePage();
         off();
+        // Back on the shelf the master goes on choosing; an evening led in between ends the search.
+        if (location.hash !== '#start') Object.assign(wish, nothing(), { top: 0 });
       };
     };
   }
@@ -232,7 +174,6 @@ export async function openDoor(): Promise<(host: HTMLElement) => () => void> {
 }
 
 function mountShelf(host: HTMLElement, books: readonly ShelfBook[]): () => void {
-  const wish: Wish = { words: '', age: 0, size: 0 };
   const mine: Mine = { look: null, drop: null };
   const o: { -readonly [K in keyof Case]: Case[K] } = {
     ...{ late: unsaved(), saved: savedOnce(), said: '', fresh: false },
@@ -243,17 +184,12 @@ function mountShelf(host: HTMLElement, books: readonly ShelfBook[]): () => void 
   let alive = true;
   const draw = () => {
     if (!alive) return;
-    patch(root, shelves(books, wish, o));
+    patch(root, shelves(books, o));
     fit(root);
     markMore(root);
   };
   const onInput = (event: Event) => {
-    const field = event.target;
-    if (field instanceof HTMLSelectElement)
-      wish[field.dataset['wish'] === 'age' ? 'age' : 'size'] = Number(field.value);
-    else if (field instanceof HTMLInputElement) wish.words = field.value.trim();
-    else return;
-    draw();
+    if (said(event.target)) draw();
   };
   const onClick = (event: MouseEvent) => {
     const target = (event.target as Element).closest<HTMLElement>('[data-act]');
@@ -273,10 +209,10 @@ function mountShelf(host: HTMLElement, books: readonly ShelfBook[]): () => void 
       if (mine.drop === key) forgetHero(campaign, hero);
       mine.drop = mine.drop === key ? null : key;
     } else if (act === 'all') {
-      Object.assign(wish, { words: '', age: 0, size: 0 } satisfies Wish);
+      Object.assign(wish, nothing());
       const field = root.querySelector<HTMLInputElement>('[data-find]');
       if (field) field.value = '';
-      for (const list of root.querySelectorAll('select')) list.value = '0';
+      for (const list of root.querySelectorAll('select')) list.selectedIndex = 0;
     } else if (act === 'save') {
       saveStateToFile();
       Object.assign(o, { late: unsaved(), saved: true });
@@ -301,6 +237,8 @@ function mountShelf(host: HTMLElement, books: readonly ShelfBook[]): () => void 
   watchScroll(root);
   keepOpen(root);
   draw();
+  const wall = must<HTMLElement>(root, '.case');
+  wall.scrollTop = wish.top;
   lookForHero(mine, books, draw);
   if (!navigator.onLine) onLine();
   // What the last visit did not finish downloading goes on from here, whichever book is opened next.
@@ -318,6 +256,7 @@ function mountShelf(host: HTMLElement, books: readonly ShelfBook[]): () => void 
   });
   return () => {
     alive = false;
+    wish.top = wall.scrollTop;
     offUpdated();
     window.removeEventListener('online', onLine);
     window.removeEventListener('offline', onLine);
