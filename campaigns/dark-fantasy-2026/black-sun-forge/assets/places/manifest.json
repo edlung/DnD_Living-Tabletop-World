@@ -1,0 +1,104 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "clinker-span",
+      "title": "Шлаковый пролёт",
+      "file": "clinker-span.webp",
+      "sha256": "b45b18d23e030dfffe7b3da60723f9a8e7ece8e6d3889b5032ee82cf9486f891",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/clinker-span.png",
+      "originalSha256": "ab4ece3c429238df58810bfb61442a6fa9fffd7513f3e7d0d5dabe07b8d1c931",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Шлаковый пролёт». Мост из матовых шлаковых плит, перекинутый через пустоту между двумя уступами. По обе стороны поднимаются пустые каменные формы огромных ладоней, словно кто-то когда-то держал здесь что-то очень большое. В решётке моста блестят тонкие металлические полосы, а у середины пролёта стоит пост наёмной стражи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "blind-jaw",
+      "title": "Слепая пасть",
+      "file": "blind-jaw.webp",
+      "sha256": "fb5d0b0e4525a8519ae9922590b094cb02e81f78c5a8d735dbb3c94222fded53",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/blind-jaw.png",
+      "originalSha256": "7427a5b763611ce2f3e4bda425263d0d6dfc9ea0b272cd269267ea678298d462",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Слепая пасть». Низкая пещера в боку каменного уступа, вход в которую похож на приоткрытый рот. Над рабочим столом нависает огромное каменное веко, опущенное до самого края. Под ним стоят две низкие чаши, рядом лежат щипцы, бруски глины и шесть пустых песочных горлышек. Пахнет сырой глиной и кислым металлом.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Exactly SIX empty glass necks of hourglasses stand in one row, without any sand. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "witness-cistern",
+      "title": "Колодец свидетеля",
+      "file": "witness-cistern.webp",
+      "sha256": "ef3a2ab0fcaf1d656dcb43b8038ca01009370c79caa95bc45c9df03b9bc1b922",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/witness-cistern.png",
+      "originalSha256": "88dc5b02945e87a01703b09eb375b8f4913e19ae174600f157ee7b1a7f05af5f",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Колодец свидетеля». Высохший колодец, по стенам которого спиралью поднимается галерея лежанок, вырубленных в камне; здесь спят работники кузницы. Свет каждого фонаря заканчивается на стене ровной полосой, словно его обрезали ножницами, и за этой чертой камень остаётся чёрным. Пахнет пылью и мазью от ожогов.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: We stand on the dusty floor INSIDE a dried-up round well: its wall rises all around us, and a gallery of beds cut in the stone winds up it in a spiral. The light of each lantern ends on the wall in an even straight line. No rim, no hole, no second well in the floor. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "return-gallery",
+      "title": "Галерея возврата",
+      "file": "return-gallery.webp",
+      "sha256": "6aff67b991123aff84ba556c45d4e56c80f1f385f3bc776ef446ccaa6d3a087a",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/return-gallery.png",
+      "originalSha256": "22ef1703f7a8b3de0f67b7473ea6a48b0557e4749f6031a924e3582d4d5fff95",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Галерея возврата». Длинная галерея, по которой через ряд каменных дужек тянется серебристая нить толщиной с палец; если прислушаться, она тихо гудит, как задетая струна. По обе стороны идут узкие дорожки с выбитыми в стене нишами для отдыха. Говорят, её строили, чтобы мастера возвращались с наковальни целыми. Дальний конец выходит прямо к мосту.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "seal-yard",
+      "title": "Двор печатей",
+      "file": "seal-yard.webp",
+      "sha256": "b1323f0d54e9480bd3351487097399fe1cfd83de3877d62cca0de79c45a002e5",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/seal-yard.png",
+      "originalSha256": "2dc55eba99595af3d983b9b5ec1339d35b235b693990a3af3e73781febed8fff",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор печатей». Просторный двор под каменным сводом с широкой прорехой, в которую видны чёрная звезда и чужие созвездия. Здесь расставлены переносные формы, глиняные экраны и стойки для длинных инструментов, а пол усыпан чёрной стружкой, хрустящей под ногами. В боковой стене — решётчатая дверь с засовом снаружи.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "dead-angle",
+      "title": "Мёртвый угол",
+      "file": "dead-angle.webp",
+      "sha256": "6b1abdb73b0e41917c28869e89f46740efabf577eac089922a4de841eab45074",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/dead-angle.png",
+      "originalSha256": "fb9118a6dfcde3c44ae745c53dd2c49804ea88eb1d7a0966d74ecb30af0a0c90",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мёртвый угол». Уступ за выпуклой стеной, похожей на щёку огромного каменного лица; ни один внутренний огонь кузницы сюда не достаёт, и стоит шагнуть за край стены, как все отблески гаснут. Здесь тихо, как в погребе, и удобно разложить груз, но проход наружу виден лишь с самого края. Вниз уходит полоса светлой глины.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "black-anvil",
+      "title": "Наковальня без полудня",
+      "file": "black-anvil.webp",
+      "sha256": "b6f2d077264152bb6982cff51c2f22ca6c6600c31b6e8cb389ff81e76e55c263",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/black-anvil.png",
+      "originalSha256": "36dcd8f2ad413af22150b4f28e1f1460c892b5bce9b1ef134c5f7e0249a19546",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Наковальня без полудня». Сердце Аш-Кер — зал под глухим куполом без окон. Посреди него раздвоенная наковальня, и в её развилке, на высоте груди, место для чего-то круглого, не шире походного щита. Пол отполирован до зеркала и отражает чужие созвездия, а высоко наверху на цепях висит молот величиной с телегу. Под полом ревёт горн.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: One single huge anvil whose top forks into two horns; between the horns, at the height of a chest, an empty round cradle no wider than a shield. The great hammer hangs far up in the darkness of the windowless dome. The floor is polished like a mirror. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "unlit-throat",
+      "title": "Безлучный зев",
+      "file": "unlit-throat.webp",
+      "sha256": "99889f17eafe6c20f369614cb648ae036eb9acc3d2e324e8bb146ea0e7690298",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/unlit-throat.png",
+      "originalSha256": "21ffaa224b7d9ecb89c0458fe1e29afb3e6d911fc0430512165e3bd90c010a2f",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Безлучный зев». Длинный тёмный спуск с мокрыми глиняными стенами, куда свет не доходит ни сверху, ни снизу. Узкая тропа петляет между выступами и уходит к нижним ступеням лестницы, тем, что стоят на земле. На крутом повороте она сужается так, что человек с рюкзаком проходит, а широкий ящик — нет. Тянет холодом и сырой глиной.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "threshold-hall",
+      "title": "Зал незамкнутого порога",
+      "file": "threshold-hall.webp",
+      "sha256": "d6da437338c89931748f0f9fc0fa1fd13ac949fd9adc45f2377881c5cadb44c4",
+      "originalFile": "places-2026-12-27/out/black-sun-forge/threshold-hall.png",
+      "originalSha256": "beece2c5f4273fa4fac8fc18ab678edbd8562027a765d5c964bd4588a0ac4abe",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Зал незамкнутого порога». Последний зал на пути из кузницы. Две огромные створки каменных ворот стоят полуоткрытыми и, говорят, ни разу не сходились до конца; между ними лежит полоса серого света и виден край неба. У створок стоят пустые носилки, ручной ворот с отполированной рукоятью и каменная чаша размером с походный стол, накрытая рогожей.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Аш-Кер над пределом Ирд · Obsidian-black forge scale with repeated eclipse arcs and little copper hammer marks.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "exchange-hall",
+      "title": "Коммутаторная соседского круга",
+      "file": "exchange-hall.webp",
+      "sha256": "fa7424a0fc6474c01b00f357850844380778fc4ba70696827f7a671fbfc083ec",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/exchange-hall.png",
+      "originalSha256": "4cf359f661f05d145d704f1a4f7da7908bfc4b18c5d57af3cf16eee9f339fe0d",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Коммутаторная соседского круга». Бывшая контора оловянной мастерской, где теперь стоит ручной коммутатор с латунными гнёздами и шнурами. Дежурные в наушниках соединяют звонки и принимают поручения: передать, напомнить, позвать к телефону. До шести дверь открыта для всех. После шести зал запирают, и тогда поручения опускают в ночной лоток на крыльце: ящик на оси. Внутри звякает колокольчик, кто-то выходит в тёмный тамбур и поворачивает ящик к себе, так что руки с крыльца не видно. На доске над пультом написано: «Помочь связаться — не значит разрешить пересказ».\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Равель, Оловянный склон · Bakelite switchboard sockets arranged in tiny rows with copper cord loops.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "binding-shop",
+      "title": "Переплётная «Лист и корешок»",
+      "file": "binding-shop.webp",
+      "sha256": "6b5c50b8da6c1463dbbff01efb465bc40726ed6773be1f16cc8688c5f2d04d32",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/binding-shop.png",
+      "originalSha256": "7b05cbe7f950cf45bd68bb0182cc5aeb9f709b437624c5315d9fcac229d8418c",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Переплётная «Лист и корешок»». Тесная мастерская в полуподвале: небольшие тиски, старый ручной пресс, на верёвках сохнут листы, под ногами шуршат книжные обрезки. Пахнет клеем, кожей и бумажной пылью. На полке ждут нового корешка чужие книги — здесь чинят молитвенники, счётные книги и словари всего склона. Между рабочими местами проходит узкая дорожка к задней двери во двор.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A semi-basement: the windows are small and sit high under the ceiling, only the pavement is seen through them. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "washhouse",
+      "title": "Прачечная с тёплой галереей",
+      "file": "washhouse.webp",
+      "sha256": "d85d79b8ccadeb6e7bd9307b8073c1d3265d973b151d6ea89021888bfd6b0384",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/washhouse.png",
+      "originalSha256": "911349898c4abfd72a71989f53fd7d0844c87cfa9cc346f21de3dfa3329319dd",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Прачечная с тёплой галереей». Общественная прачечная склона с высокими котлами и паром, который стелется под потолком. Над сушильным двором тянется крытая галерея, куда поднимается тепло от котлов: здесь сушат бельё, а соседи сидят на широких подоконниках и разговаривают. Здесь можно встретиться, не приглашая собеседника домой и не называя своего адреса.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A covered gallery one storey ABOVE a drying yard: we stand in the gallery, linen dries on lines inside it, wide window sills to sit on. Below, across the yard, the boilers are indoors, behind steamed lit windows. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "tram-shelter",
+      "title": "Конечная под железным навесом",
+      "file": "tram-shelter.webp",
+      "sha256": "148c45b674726162419136bb49a21e091240a606e711eefb26bf5965ec812cf8",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/tram-shelter.png",
+      "originalSha256": "c0630b78baa5ca8a7cdde192cf9238c35304f1bf9dc731defc2d21d8a0d5f7e7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Конечная под железным навесом». Последняя остановка трамвая на вершине склона, под старым клёпаным навесом, по которому дождь стучит, как по жестяной крыше. Ряды скамеек, киоск сменных расписаний, будка диспетчера с журналом смен и телефон для служебных и разрешённых личных звонков. Вагоны разворачиваются здесь по кольцу и стоят по несколько минут, пока вожатые пьют чай.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The roof is an old opaque iron one: dark riveted sheets on iron columns, rainwater running off its edge; no glass in it. Benches, a ticket window, rails. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "parcel-counter",
+      "title": "Стол согласованных доставок",
+      "file": "parcel-counter.webp",
+      "sha256": "a83ef0336d7275188adcae433f6785ed56aa08ce769225bf881c7585ccd04288",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/parcel-counter.png",
+      "originalSha256": "86c462721eb62d84ccf81e0e7e2309c345bb0b930dc6a1834d91f0d4f544f49f",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Стол согласованных доставок». Длинный стол в бывшей лавке у трамвайной линии, за ним стеллаж с пронумерованными ячейками, перевязанными красной лентой. Разносчик стучит дважды: в первый раз спрашивает, возьмут ли пакет, во второй отдаёт. Кто не хочет, может отказаться, и тогда его пакет уходит обратно. Утренняя почта круга из ночного лотка тоже проходит через этот стол.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Равель, Оловянный склон · Bakelite switchboard sockets arranged in tiny rows with copper cord loops.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "ticket-office",
+      "title": "Касса взаимных расчётов",
+      "file": "ticket-office.webp",
+      "sha256": "7f31b28b601bb6ea6870667fec321cb051ebd8ebf592a96de564ef8d4aaee44c",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/ticket-office.png",
+      "originalSha256": "76629e926f3c8b391fb6be42c1e0cfd6cf28649123a9e0d76f5df9bac59081f6",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Касса взаимных расчётов». Небольшая касса соседской взаимопомощи: невысокая стойка, решётчатое окошко, счёты и стопки узких квитанций под пресс-папье. Соседи вносят и получают деньги по именным карточкам, службы склона — по служебным, с номером. Копию каждому дают только по его собственным операциям: чужие платежи не показывают никому. Очередь ждёт под сухим козырьком у входа.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Равель, Оловянный склон · Bakelite switchboard sockets arranged in tiny rows with copper cord loops.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "roof-garden",
+      "title": "Крытый сад над кафе",
+      "file": "roof-garden.webp",
+      "sha256": "926936019afaa4bd0602c33ae849d866915156cdebc6f49e4e8d88cdda08b9f8",
+      "originalFile": "places-2026-12-27/out/quiet-exchange/roof-garden.png",
+      "originalSha256": "a7f6b75fc5f8631c43050a9db695bb99561a15344eaf331e79a64deb3e10052a",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Крытый сад над кафе». Сад на плоской крыше над «Поздней чашкой», под стеклянным навесом в потёках дождя. Скамьи стоят между ящиками с мятой, луком и геранью, в небольшом павильоне висит обычный телефон с длинным шнуром. Сюда поднимаются поговорить без свидетелей; дверь во двор по обычаю не запирают, чтобы любой мог уйти, ни у кого не спрашивая.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: A glasshouse on the flat roof of a tall house: through its glass one sees wet roofs, chimneys and the lit city far below. The open door leads to a stair going down inside the house. A telephone booth among the plants. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

@@ -216,8 +216,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   хватает арта и генерированных картинок» (`reviews/OWNER_BOOK_CHOICE_2026-12-27.json`).
 - Done: whom each of the 55 books suits, on the shelf and on the title page (ADR 0128); three independent readers checked the words
   against the books, and nearly all of their 80 or so remarks were taken.
-- The art: `reports/LIBRARY_ART_2026-12-27.md`. 19 books are painted in full; in 36 the places (298) and portraits (610) are small
+- The art: `reports/LIBRARY_ART_2026-12-27.md`. 19 books are painted in full; in 36 the places (299) and portraits (610) are small
   cut-outs or battle maps, and no find is painted. Two fights got the map of the same ground at once. To paint the rest is the owner's word.
+- **Merged and deployed 2026-12-27** on his «Давай приступай. Разрешаю» (pull request 313, main 91ecc1db1, CI green): static release
+  `91ecc1db177e` = `200c3f2bb30a` with 68 files changed or new. Checked: all 18,660 files by SHA-256, the hosted Lighthouse as before,
+  55 title pages and the journeys of the shelf and of the editions on the site. Relay and studio untouched.
+- The same words allowed the 299 places: painted that day, see the report. The builder takes `assets/places/<place>.webp` before a battle
+  map or a cut-out, and a pack's version now follows its pictures, so a book kept for play without a network gets the new ones.
 
 ## Request — what the library's roll-out left, 2026-12-27
 

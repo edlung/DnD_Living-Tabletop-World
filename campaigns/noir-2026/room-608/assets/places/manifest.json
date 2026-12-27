@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "guest-gallery",
+      "title": "Гостевая галерея шестого этажа",
+      "file": "guest-gallery.webp",
+      "sha256": "3c8041875176f565ed5fa2bd558e3ac6b4ffbfaaad66b6dbe78670be08346f83",
+      "originalFile": "places-2026-12-27/out/room-608/guest-gallery.png",
+      "originalSha256": "ef62d11337aabcd1a574e3405f99718f84a88ae24e0469fe39ba715d1551f5b7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Гостевая галерея шестого этажа». Длинная прямая галерея под бордовым ковром: двери номеров по одну сторону, глухая стена с гравюрами по другую. У лифта на западном конце стоят венский стул и узкая банкетка. Светильники горят через один, чтобы не тревожить спящих.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The walls are covered with plain dark plum damask above dark wooden panels. We look down the straight gallery to the lift at its far end; the doors of the rooms are along the LEFT wall, with small blank plates; on the RIGHT wall only a few framed engravings. No keyholes, no brass ornaments on the walls.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "suite-608",
+      "title": "Номер 608",
+      "file": "suite-608.webp",
+      "sha256": "5e1e4869def9ffa145b668e3cf84dd65d42c3a9f0c7c7b8320a2f50a704cf9ec",
+      "originalFile": "places-2026-12-27/out/room-608/suite-608.png",
+      "originalSha256": "84a31405ea01fa8e2cb36e5677471e6988ef30f8963f083d0e39a2a080208cc6",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Номер 608». Номер из трёх комнат: прихожая с вешалкой и зеркалом, гостиная с креслом у низкого стола, спальня. На стенах тёмные обои, в восточной стене дверь с табличкой «Сервизная». Южные окна выходят на глухой двор, где по утрам сушат скатерти.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Plain dark plum damask on the walls. The tall windows are in the RIGHT wall and look into a blind inner courtyard; the closed dark door with a small blank plate is in the far wall facing us, slightly left of the middle; an open doorway to the bedroom is near the windows. No keyholes, no brass plates or ornaments on walls, curtains, tables or linen.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "service-pantry",
+      "title": "Сервизная 608-го",
+      "file": "service-pantry.webp",
+      "sha256": "32bcfb853b75696c4acd488f3ab072a54953097a67b3d0fd186adf9dfe3a2be9",
+      "originalFile": "places-2026-12-27/out/room-608/service-pantry.png",
+      "originalSha256": "05e4567f78516dca89d74d529bdb78a41b21cbf8bffb73281150acb79929f7c7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сервизная 608-го». Тесная моечная между гостиной и служебным коридором: раковина с латунными кранами, полка с полотенцами и посудой, две двери друг против друга. На полке у каждой вещи наклеена карточка с номером. Пахнет мылом и мокрым фарфором.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Нареченск: отель «Контур» · Oxidized brass hotel key escutcheons pressed into dark plum corridor damask.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "service-corridor",
+      "title": "Восточный служебный коридор",
+      "file": "service-corridor.webp",
+      "sha256": "0dbf47dd752173bb7ac85fa2f0c1d6d12ff2807738092bd87cc342ef5ba1f1d4",
+      "originalFile": "places-2026-12-27/out/room-608/service-corridor.png",
+      "originalSha256": "8785e2cfa7dc7ee5dac2ea67dc0a595057d1ca0d50023bd75bc503f6edca3cf7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Восточный служебный коридор». Узкий коридор без ковра, до половины выкрашенный зелёной краской. Двери с латунными номерами, крючки для подносов, лампы в проволочных сетках. В южном конце лестница: вниз, к бельевой и буфету, и наверх, под крышу. Здесь всё время кто-нибудь идёт.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Нареченск: отель «Контур» · Oxidized brass hotel key escutcheons pressed into dark plum corridor damask.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "linen-room",
+      "title": "Бельевая и площадка лестницы",
+      "file": "linen-room.webp",
+      "sha256": "617bc4c1dfad05b90e5159f7b1037ca833494c367dfba0a452145354b60ba806",
+      "originalFile": "places-2026-12-27/out/room-608/linen-room.png",
+      "originalSha256": "f407af2714cd3bb5599d362db9b0b78032b6e90c42f5ecda6e3f6f894597e3e6",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Бельевая и площадка лестницы». Тёплая комната на пятом этаже: сортировочный стол, пустые тележки, стопки полотенец, гул сушильных шкафов. Над столом висит деревянный ящик со стёклышками, под каждым номер комнаты. Вдоль стены узкие шкафы, каждый со своим замком. Дверь на лестницу открыта, на полу её держит бронзовый упор.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the wall above the sorting table hangs a servants' call board: a flat, shallow wooden frame with even rows of small glass windows, a white drop shutter in each and a blank plate under each; it is not a cabinet and nothing is stored in it. Sorting table with folded linen, empty trolleys, closed lockers, the foot of the service stairs. No keyholes, no brass plates or ornaments on walls, curtains, tables or linen.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "manager-office",
+      "title": "Кабинет управляющей",
+      "file": "manager-office.webp",
+      "sha256": "80dbbb99efb59f055434e5e81fdf42222147e321a662a16934c4c8c5c8808519",
+      "originalFile": "places-2026-12-27/out/room-608/manager-office.png",
+      "originalSha256": "2d6c868278d614b1256aee4876642374eca3ff2a44e2f6b38df83d6db2029dd7",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Кабинет управляющей». Кабинет на пятом этаже, через стену от бельевой: письменный стол с зелёным сукном и книгой ключей, лампа под матовым стеклом, цветы в вазе, пальто на отдельной вешалке. На столе дорожная сумка постояльца, перехваченная шнуром с печатью. На стене фотографии отеля разных лет, на каждой смена у крыльца.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the wall only the framed photographs. A desk with a key ledger, a closed work bag, two chairs for visitors. No keyholes, no brass plates or ornaments on walls, curtains, tables or linen.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "program-room",
+      "title": "Редакционная комната юбилейного вечера",
+      "file": "program-room.webp",
+      "sha256": "84762bb09479a64d85791b61cfbf7de38628d0037622c09c3ece5fd4fccedf57",
+      "originalFile": "places-2026-12-27/out/room-608/program-room.png",
+      "originalSha256": "1f0d189c41ab7a1924943562aa27f2bf3954038f32049439061319e6bc704f89",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Редакционная комната юбилейного вечера». Бывшая карточная гостиная, на неделю ставшая редакцией: длинный стол, папки старых походов, коробка с серыми юбилейными книгами, во всю стену карта гор с нитками маршрутов. Посреди стола на сложенном пледе старый бронзовый колокол. Окна на набережную, по утрам здесь светло.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Plain walls and plain curtains. No keyholes, no brass plates or ornaments on walls, curtains, tables or linen.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "assembly-room",
+      "title": "Малый зал отеля",
+      "file": "assembly-room.webp",
+      "sha256": "99a3e7f937897d47d23835394df253110a24decf234b21583052c580b9932fe3",
+      "originalFile": "places-2026-12-27/out/room-608/assembly-room.png",
+      "originalSha256": "819c3cc1d51555c7a5482c3586f73f9c043e7f4acd330bcb6584aa78687cc44e",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Малый зал отеля». Небольшой зал с высокими окнами на реку, венскими стульями и невысокой сценой. Над сценой полотнище общества пеших путешествий: горная тропа и компас. Две двери для гостей и третья, за занавеской, на кухню.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Plain damask walls with lamps only; a folding screen, rows of chairs. No keyholes, no brass plates or ornaments on walls, curtains, tables or linen.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

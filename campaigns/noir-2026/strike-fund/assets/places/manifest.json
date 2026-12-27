@@ -1,0 +1,82 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "third-whistle",
+      "title": "Столовая «Третий гудок»",
+      "file": "third-whistle.webp",
+      "sha256": "d0e6dfc7f5382299e213e21aac3b80a6b7a88e3ccd7e3cbb6eb070ad105485d8",
+      "originalFile": "places-2026-12-27/out/strike-fund/third-whistle.png",
+      "originalSha256": "afafb76919e07bc998c8314d3176b1201c178740163147f37167fd7d886ef3ad",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Столовая «Третий гудок»». Столовая получила имя от фабричного гудка, после которого смена шла обедать. Старый гудок с медным раструбом висит теперь над раздаточным окном, в двух шагах от кухонного котла, и молчит. Длинные столы вытерты до светлых пятен. Кому платить нечем, тот сам везёт грязные тарелки к мойке: так здесь отрабатывают добавку. Хозяйка первым делом придвигает гостю стул.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the shelf by the serving hatch stand only crockery and tins. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "bakery-rooms",
+      "title": "Комнаты над булочной",
+      "file": "bakery-rooms.webp",
+      "sha256": "c2e2ac92815f5524aeaafa610e45be1ebd011a625f81e4c28956ec97f33288c8",
+      "originalFile": "places-2026-12-27/out/strike-fund/bakery-rooms.png",
+      "originalSha256": "46160c0c8a7fe6c8c21b1fb9358c7040cea9ab3e20c82cbfb2a796815a530796",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Комнаты над булочной». Узкая лестница с отполированными перилами ведёт от тёплой булочной к съёмным комнатам на втором и третьем этажах. На общей двери записка: стучать, а жильцов с улицы по именам не звать. Внизу пекарь с рассвета гремит противнями. За печью есть дверца на чёрную лестницу, о ней помнит он один.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: In the bakery we see only the oven, the bread racks and stacked flour sacks; no second door is visible anywhere near the oven. The wall shelf holds only a lamp. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "cart-yard",
+      "title": "Тележный двор",
+      "file": "cart-yard.webp",
+      "sha256": "4d2d7d50696c520141822e998f5632a04777fe33dd0d7635d62abc306d23c8f6",
+      "originalFile": "places-2026-12-27/out/strike-fund/cart-yard.png",
+      "originalSha256": "d5a01d4c2b507a31cc6053595a604e1dddb258f0f2b39d120c86dc588a8b8b92",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Тележный двор». Мощёная площадка у реки, где ручные тележки стоят рядами под брезентом, колёсами к воротам. Сухая будка обращена окном к широкой площадке для разворота; на подоконнике лежат счётные камешки, на стене висит расписание, исписанное разными руками. Рядом щель ящика для заказов. Здесь любой возчик знает, кто и сколько должен двору, и долги вспоминают громко.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the sill of the booth lie only a few counting pebbles. The river is seen beyond the yard, which lies on its bank. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "type-printshop",
+      "title": "Печатня «Шрифт»",
+      "file": "type-printshop.webp",
+      "sha256": "b175ea105f572b4b03ab3b70573b7e995862e10f048e69c9d6630bb4b45c3fbc",
+      "originalFile": "places-2026-12-27/out/strike-fund/type-printshop.png",
+      "originalSha256": "cb2d57883eceac19c63e32d27e927de2d8edfbfbc05d502613ae3a193b147434",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Печатня «Шрифт»». Небольшая печатня в полуподвале, куда спускаются по трём стёртым ступеням. Вдоль стен стоят наборные кассы с латунными литерами, под потолком на верёвках сохнут свежие листы объявлений. В двери прорезана щель для ночных заказов. Печатник берёт работу у всех, кто платит, и с текстом не спорит. Раньше не спорил.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: On the table in the foreground stand only ink tins and a lamp. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "dry-store",
+      "title": "Сухой склад у мола",
+      "file": "dry-store.webp",
+      "sha256": "debd684eddd5cf4e2be2f04e0bad51926b3a7ad94be00f30767b867fee72e165",
+      "originalFile": "places-2026-12-27/out/strike-fund/dry-store.png",
+      "originalSha256": "52753a987ff712b8d3be8afeb0ef5e9ccdc02b2cb389e1306ac9181b6d3e29fd",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Сухой склад у мола». Длинный кирпичный склад у мола, где сдают секции за проволочной сеткой: в одних мешки с солью, в других чужие сундуки и лодочные вёсла. Секцию открывают в день и час, записанные в расписке, и ни минутой раньше. Проход ведёт прямо к широким воротам и открытому молу, откуда тянет речной сыростью.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The caged sections hold only salt sacks, trunks and oars; nothing lies on the trunks. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "lock-workshop",
+      "title": "Мастерская Ремеза",
+      "file": "lock-workshop.webp",
+      "sha256": "c286a11af1321c866f265d1ab627661c75ae6f5d284c5713ebd2b2be4ffbdfc7",
+      "originalFile": "places-2026-12-27/out/strike-fund/lock-workshop.png",
+      "originalSha256": "97ba1bc4588582ac5c5b64135e8550d490e4d96d6971ca0b734c60668a54b3ee",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мастерская Ремеза». Тесная мастерская с тяжёлой лампой над верстаком. Мастер чинит бытовые замки за низкой перегородкой; на стене висят старые, которые так никто и не забрал. Готовые заказы ждут на гвоздях у окна выдачи, в бумажных пакетах: получатель расписывается сам, а пустой пакет остаётся в мастерской.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Only locks, keys, files and tools, and paper bags hanging on nails. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "factory-gate",
+      "title": "Проходная канатной фабрики",
+      "file": "factory-gate.webp",
+      "sha256": "c2d1501d732f3c17cfad9336321678b26942c94e57d667d8105529ac7c296f86",
+      "originalFile": "places-2026-12-27/out/strike-fund/factory-gate.png",
+      "originalSha256": "a3d1f86925999514e2267f86de3cd5d0e337a0e8d7edca401eac140afdddc94b",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Проходная канатной фабрики». Кирпичная арка с двумя створками, которые открываются внутрь, и жестяной навес. Ворота заперты с первого дня забастовки, и перед ними день и ночь стоят десять канатчиков, ровно десять. Въезд узкий, две тележки в нём не разъедутся. Напротив, на дощатой стене, клеят объявления, новые поверх старых.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: The factory is dead: locked gates, no smoke from the chimney, dark windows. Before the gate ten plain stools stand round a small cold-weather brazier. The bench is empty. No envelopes, pouches, money, seals or parcels anywhere.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

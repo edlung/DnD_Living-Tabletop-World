@@ -1,0 +1,104 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "leaf-bridge",
+      "title": "Листовой Мост",
+      "file": "leaf-bridge.webp",
+      "sha256": "1e86535b9b7a5b772a3dc677d23ec720484370a0826d5b38ab26a43664c9b4a1",
+      "originalFile": "places-2026-12-27/out/root-city/leaf-bridge.png",
+      "originalSha256": "442f0a0828eb9d18b1554daaa3c4a9031b9d460f45cb91973dbdf3d2e8b2899d",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Листовой Мост». Город на высоких лёгких опорах. Под ним свободно проходят вода, звери и ветер, между домами висят сады в корзинах, на верёвках сушится бумага. Он начинается на холме и кончается в воздухе над лугом, и о втором береге здесь рассказывают сто шуток. На каждой лестнице доска для мнений: о цвете крыш, о чужой песне, о погоде.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "shade-rail",
+      "title": "Теневая ограда",
+      "file": "shade-rail.webp",
+      "sha256": "a5bb71576f6d5404c5e515ddcdf4ad9a62e1b67df9f538620432bc2caaab060c",
+      "originalFile": "places-2026-12-27/out/root-city/shade-rail.png",
+      "originalSha256": "d9e3756ccf33628d7ecfbcff80670760bb02033703c2b9a73b1356146c57f45b",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Теневая ограда». Низкая ограда между городом и лугом. В ней шестнадцать просветов, и в каждом лежит широкая доска, гладкая, как стул: по вечерам тут сидят лицом к лугу и пьют чай. На столбах вырезаны знаки, гребень, ключ, ковшик, рыба, ещё рыба, для красоты. Последний просвет на петлях, но ходить через него как-то не принято: на луг проще перелезть.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Sixteen open gaps between living posts; in each gap one wide worn plank is laid across like a seat, with nothing behind it and nothing in front of it, so a person sitting there looks straight out over the open meadow, which lies in full view beyond the planks. Only the last gap is a hinged gate. We stand on the city's side and look through the gaps at the meadow. No solid panels. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "join-grove",
+      "title": "Роща стыков",
+      "file": "join-grove.webp",
+      "sha256": "155b1997afbc0121e646ed777ba69faa8d56eb0301bedc61917b891c0bec0894",
+      "originalFile": "places-2026-12-27/out/root-city/join-grove.png",
+      "originalSha256": "f033996d247a110da96cd2bea633958afb1fd1e1358c7877a4f25f64bdf81e9e",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Роща стыков». Подножие Сада. Гибкие стебли сходятся и расходятся над гладкими серыми камнями, трава примята их медленными движениями, под ветвями прохладно и пахнет влажной корой. Тропинки здесь не лежат на месте: пройдёшь туда, а обратно она уже левее. На опушке качаются длинные петли молодой поросли.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "leaf-clock",
+      "title": "Балкон одного листа",
+      "file": "leaf-clock.webp",
+      "sha256": "a9d6d3cf4c468241578d02cef5501398c344166ed0f10c7865aca07af01541e4",
+      "originalFile": "places-2026-12-27/out/root-city/leaf-clock.png",
+      "originalSha256": "ecc0c4f9a6dc2ba7652aeeafcdc766578ea3265eda8d050a7dc34338ca4e04f4",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Балкон одного листа». Последний пролёт города. Балкон висит высоко над лугом и чуть покачивается; смотрители говорят, что он дышит. К перилам привинчены городские часы, рядом сушат полотенца. Название досталось ему, как уверяют на лестницах, от чертежа: весь Мост уместился на одном листе бумаги, и лежал тот лист здесь, под кружкой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "gift-house",
+      "title": "Дом пробных даров",
+      "file": "gift-house.webp",
+      "sha256": "ea3ee5e21ee7be2dd136aeb1a88963a053ca1721709aac6cb126d49943d4e95f",
+      "originalFile": "places-2026-12-27/out/root-city/gift-house.png",
+      "originalSha256": "d42435fdfe0daafb8999e1bb29bed025feab56239b3d2b67957e2ce9a7b66e97",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом пробных даров». Мастерская на нижней террасе с высокими окнами. Дверь не запирают никогда. На полках бумажные фигурки, цветные экраны, заготовки фонарей; у входа ящик с надписью «для опытов», куда складывают всё, что не вышло, но жалко выбросить. В углу под лестницей стоит печатный пресс. На верхней полке, отдельно, одна рыжая кружка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "split-crown",
+      "title": "Раздельная крона",
+      "file": "split-crown.webp",
+      "sha256": "9bf419d8924179deafc4fa2e95d59e8934cb06afc5971cca6f87c3bc3e8e15d2",
+      "originalFile": "places-2026-12-27/out/root-city/split-crown.png",
+      "originalSha256": "f18f7ff1756be30a0d15917863f1f69a19f1add5fee509f8a5cc55987dd99001",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Раздельная крона». Две большие ветви расходятся над лугом, как занавес, который кто-то придержал рукой. Ветра здесь почти нет, и любое движение листа видно издали. По эту сторону держится тонкая ветвь с белой каймой на листьях. За ней, в глубине, лежит тёмная и низкая, под единственным листом величиной с парус.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "white-gallery",
+      "title": "Белая галерея",
+      "file": "white-gallery.webp",
+      "sha256": "425961765b2417f60327e9525e7d52c6c56cd7c0fc168bba763eeacbbb7b6df3",
+      "originalFile": "places-2026-12-27/out/root-city/white-gallery.png",
+      "originalSha256": "036b588c31df38c4eec0148ec75bf77d68f727baf3d22aa1b59e121f818c4db5",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Белая галерея». Длинный городской навес с белыми полотняными ширмами. Свет проходит сквозь ткань ровно, и каждая тень на ней видна чётко, как рисунок тушью. По субботам здесь играют спектакли без слов. У входа висит правило: «Сначала смотри, потом угадывай», — и афиша, которую меняли так давно, что к ней привыкли.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "low-deck",
+      "title": "Низкая пристань",
+      "file": "low-deck.webp",
+      "sha256": "6f81f9b9c5ed0f8f0205ee6394d414799aa52a1831f5b21766934f473c2dc6ee",
+      "originalFile": "places-2026-12-27/out/root-city/low-deck.png",
+      "originalSha256": "2fcd995556074c1b9cb614c619d563e30910b34fba729abc3fb3aafb90603343",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Низкая пристань». Каменная набережная под городом, у самой воды. На ней лежит съёмный настил, двенадцать шагов в длину, с чугунными крюками по краю: мастерская спускает его на канатах, когда чинят опоры. Вокруг пахнет мокрым деревом и тиной. Дети украдкой проверяют, не качается ли он.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Долина длинного света · Interlocking leaf veins and root-shaped street lines in jade marquetry.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "meeting-glade",
+      "title": "Поляна ответа",
+      "file": "meeting-glade.webp",
+      "sha256": "06c9910861a5753df91415c95e0f7c8eeefa83b49872125259ee3dbcb7ae99e7",
+      "originalFile": "places-2026-12-27/out/root-city/meeting-glade.png",
+      "originalSha256": "3fe6b408be496905b777360514d6207125e41c132d3050c0be57b1055db54cb9",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Поляна ответа». Ровный кусок луга прямо под последним пролётом, между оградой и Садом. Трава здесь короткая: её вытаптывают мячом. Задрав голову, видно снизу балки Балкона, а повернувшись — весь Сад до самых задних рядов. В первый же день сюда принесли белую рамку на подставке и до сих пор не решили, зачем.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: High above the meadow, far overhead, is seen the underside of the city's balcony on tall slender living supports. At the meadow's edge a living fence of posts with a plank seat laid in each gap. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

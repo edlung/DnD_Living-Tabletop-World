@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "lower-tooth",
+      "title": "Нижний зубец",
+      "file": "lower-tooth.webp",
+      "sha256": "698c6700e7c2e8debab68a68502d663f170de70e5f550f4bb364e81e5f5b0a28",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/lower-tooth.png",
+      "originalSha256": "cc5802a963688c4f7e19cb7195b5fc333180a6d6c48702c62380c96eb1ff6ece",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Нижний зубец». Короткий каменный выступ над крутым склоном, густо заросшим можжевельником и шиповником. На краю висит старая скамья: по местному поверью, кто досмотрит с неё закат до последнего луча, тот весь год не заблудится. Камень площадки отполирован тысячами подошв, а внизу петляет нижняя тропа.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. An old plain hanging bench on ropes at the very edge, nothing of metal on it; no weighing scales, no pans. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "white-scree",
+      "title": "Белая осыпь",
+      "file": "white-scree.webp",
+      "sha256": "1f7394849a081ff59c57c794ec76be65079e655fb3e0e6fd49a8d5af87a33c27",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/white-scree.png",
+      "originalSha256": "317ddac9e0b4dabfcdb09bfdf5b87231c70f19a109296ad2fcb4b83a4d71c29a",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Белая осыпь». Полоса светлого, почти мелового щебня между округлыми валунами размером с амбар. Камешки под ногой звенят, как битая посуда, и съезжают от каждого тяжёлого шага. Узкие проходы режут склон напрямик, а широкая тропа терпеливо огибает его снизу. С земли здесь видно то, чего не разглядеть сверху: трещины, зацепы и щели между камнями.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. Plain weathered grey boulders the size of barns lie among chalk-white scree on a mountain slope. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "heather-descent",
+      "title": "Вересковый спуск",
+      "file": "heather-descent.webp",
+      "sha256": "10c48bfb6afb908a5679b2477b0c0c05970c4208cd1d12be8e1283021757d1b7",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/heather-descent.png",
+      "originalSha256": "62480db69ae7391760f2af0741dfc84d062207dc624582efd09c2247535beefe",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Вересковый спуск». Пологая дорога через низкий густой вереск, который в полдень гудит пчёлами. У поворота стоит огромный пень, такой широкий, что на нём можно расстелить скатерть на десятерых. На мягкой земле одинаково заметны следы сапог и великанских ступней длиной с тачку. В песнях Кряжей именно здесь дракон когда-то прогнал великана громким рыком.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nThe second attached image is a first painting of this very place. Keep its composition, light and manner, but change what is named below.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. On the soft ground of the road through low thick heather are seen traces of plain smooth-soled boots and a few huge bare footprints as long as a wheelbarrow; a gigantic stump at the bend. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "bare-needle",
+      "title": "Голая Игла",
+      "file": "bare-needle.webp",
+      "sha256": "c096829342d9f1f2ceeb153fc849f79df1c7aac0d0ba9a4b9cc71aaaa69e0c89",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/bare-needle.png",
+      "originalSha256": "21adc46b838dae98af9c5e0b16731cda2ab998273fa2257e7c6a022388405b17",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Голая Игла». Тонкий скальный гребень без единого куста, торчащий над долиной. Внизу просторная площадка, куда можно подъехать на телеге, наверху деревянный балкон, а между ними одна узкая лестница с верёвочными перилами. Старики говорят, что ветер на Игле злой: месяцами молчит, а потом хлопает, как дверь.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. A thin bare needle of a ridge of natural rock with a rope rail, wind, deep air on both sides. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "applause-house",
+      "title": "Дом аплодисментов",
+      "file": "applause-house.webp",
+      "sha256": "c0ef9ab69048f79ad3f99f98095ce9b621b1210f47c8dee02418ea853131bfad",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/applause-house.png",
+      "originalSha256": "8a9885dca32c8dada93f6071ac9b82c8c964f80cf16c2b82c6b902f9ed7064e4",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Дом аплодисментов». Дом под черепичной крышей за Вересковым спуском, у тележной дороги. На открытой веранде рядами стоят старые разномастные стулья, во дворе на верёвках сушатся полотняные афиши, пахнет клеем и краской. Здесь Денвар рассказывает о подвигах так, что слушатели хлопают в нужных местах. У двери висит медный колокольчик: в него звонят, когда группа вернулась.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Лоскутные кряжи · Warm copper dragon scales alternating with quietly etched checkerboard tiles.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "blind-ledge",
+      "title": "Слепой уступ",
+      "file": "blind-ledge.webp",
+      "sha256": "ffc2c58244d2e886f3a66d1be26073fec47aab6659d6e39bc34ee38723b75c3d",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/blind-ledge.png",
+      "originalSha256": "e66c5dde314ad8ce1017a61f98c8412c650ac29cc4c4b79b6d8fd843c55eaaed",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Слепой уступ». Перегиб горной тропы, за которым не видно следующего шага, пока не подойдёшь вплотную: кажется, будто камень обрывается прямо в небо. Рядом под сухим каменным навесом есть место для большого привала. На стене путники углём оставляют имена: один раз по дороге наверх, второй, рядом, когда вернулись.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. A mountain path climbs to a sharp bend and there seems to end in the empty sky; beside it a dry overhang of plain rock with a few short charcoal strokes on its wall. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "split-saddle",
+      "title": "Раздвоенная седловина",
+      "file": "split-saddle.webp",
+      "sha256": "7e1341cd9e582041998a1fe422f878435d66d9124e1fdf0b7d75409bfd4545e3",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/split-saddle.png",
+      "originalSha256": "e823025667f61425210313fa0e0c1fe5a72479a9481cd935bdbdb8f19789c510",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Раздвоенная седловина». Широкий каменный проход между двумя горбами хребта, похожий на седло для великанской лошади. Здесь дорога раздваивается: одна тропка ныряет под тёмную плиту, другая уходит в обход вершины по длинной открытой полке и выводит на Венец. Проводники шутят, что седловина всегда спорит сама с собой, куда идти.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. Two bare rocky humps of a ridge with heather; between them a trodden mountain path forks: one branch goes under a dark slab, the other along an open ledge. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "ragged-crown",
+      "title": "Рваный Венец",
+      "file": "ragged-crown.webp",
+      "sha256": "7ef73b86a43e5f6d5410a144ba834d25f05c2f3777a63f73f17b79b7b36480b3",
+      "originalFile": "places-2026-12-27/out/dragon-retirement/ragged-crown.png",
+      "originalSha256": "1152847c2e4fb3f35e9e87977c906c9658b4ee028e9c6722dd3bca0b165d2de5",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Рваный Венец». Расщеплённая вершина, похожая на корону с выломанными зубцами. Между зубцами лежит большая тёплая плита, на которой в хорошую погоду накрывают столы. Под плитой, если пролезть боком, есть сухой закуток со старой деревянной скамьёй. Камень шершавый, на солнце горячий, в тени холодный, как погреб.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nWhat this picture MUST show: Natural bare rock only: no dragon scales, no chessboard, no tiles, no pattern and nothing like a face or a beast in the stone. A summit like a crown with broken teeth: rough stone teeth around one large flat sunlit slab; under the slab only a narrow dark crack. \n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "source": "OpenAI image generation (Codex CLI)",
+  "places": [
+    {
+      "key": "beat-span",
+      "title": "Мост повторённых шагов",
+      "file": "beat-span.webp",
+      "sha256": "c040a049b1457b5d3b1c01cfce154e378cda5ee9e73319bc322b5bebf5e7860e",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/beat-span.png",
+      "originalSha256": "30ea7b6259059e31d37b7089b28e19928bbddeaff1176fad9bd9711843b52813",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мост повторённых шагов». Цветные ступени висят в воздухе над мягким белым настилом, ничем не скреплённые, и каждая звенит по-своему, когда на неё наступают. Вдоль них тянутся лёгкие перила, на которых лежат карточки с полосами, кругами и пустыми прямоугольниками. Упасть здесь можно разве что на мягкое: настил пружинит, как свежий снег.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "ringing-quarry",
+      "title": "Карьер звучащих граней",
+      "file": "ringing-quarry.webp",
+      "sha256": "70694d14c1b73e988e9056833a88a48b144d149aab0054fe451a6ae052d9290e",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/ringing-quarry.png",
+      "originalSha256": "e139246a886a6a47e40f6a622eff8ca8dae05cdb1ee94e688a521837d3846c1c",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Карьер звучащих граней». Чаша, в которой звук каждого шага возвращается к вам чуть ниже, чем был. На пластинах, если присмотреться, видны следы чужих ладоней на одной и той же высоте. Под навесом стоит открытый стол скульптора с образцами: их разрешено трогать.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "upright-sea",
+      "title": "Море, вставшее на ребро",
+      "file": "upright-sea.webp",
+      "sha256": "54e43e3d3bbfbe19e7e8ff545ef76cc6932fa7cae1af98dd21f3f8a4089f9d25",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/upright-sea.png",
+      "originalSha256": "aa8cf5be371a6908a7779b78037c1cc3887ac7f635dd0a4ab64fb29406f71501",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Море, вставшее на ребро». Вода стоит стеной, а в шаге от неё сухо, хоть ложись и читай. Лодки ждут у подножия на лентах, как собаки у магазина, и тянутся носами к каждому прохожему. Если долго смотреть на одну волну, начинает казаться, что это она смотрит на вас.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "silence-loft",
+      "title": "Чердак вырезанной тишины",
+      "file": "silence-loft.webp",
+      "sha256": "562b502f0829d9a8cea2ee93a9f214009c08777142d0bed6c5a207100f7632df",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/silence-loft.png",
+      "originalSha256": "9879fa9f769399e740b5e01512f6dc579a9d8744cf969d7223efaf94de0f9159",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Чердак вырезанной тишины». Под высокой крышей рядами натянуты полупрозрачные полотна, и свет проходит сквозь них, как сквозь папиросную бумагу. Здесь так тихо, что слышно, как ложится пыль. На столах лежат широкие ножницы с тупыми круглыми концами, мотки белой нити и совершенно пустые карточки; в одном полотне вырезано окно, обведённое ниткой.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "echo-yard",
+      "title": "Двор выпуклого эха",
+      "file": "echo-yard.webp",
+      "sha256": "9d2eee07cf0b788729e1d3b78119699b8f0abee7cd527cac3022b2c158877084",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/echo-yard.png",
+      "originalSha256": "8ebac2f09856574ea95d488de999fe6ab6cab6c698e6fdcb1896f2cca345f386",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Двор выпуклого эха». Со всех сторон двор обнесён мягкими бортиками, на которых удобно сидеть и болтать ногой. У ворот висят сеть на деревянной ручке и доска объявлений с одним-единственным: «Осторожно, слышно!» Обронённое слово здесь приходится догонять.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "angle-balcony",
+      "title": "Балкон косого взгляда",
+      "file": "angle-balcony.webp",
+      "sha256": "3fad1b3ee1d5f0b952623f1420ac53222b6b77fd9912009ee0940eb58a9a9c47",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/angle-balcony.png",
+      "originalSha256": "c525c0fcb41537f12c8a966de8f6de7cfedff7f907cc9b83ef42828b3cf59de9",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Балкон косого взгляда». Перила здесь тёплые и гладкие: на них годами облокачиваются. Подъёмные платформы ходят сами, без спешки, и на каждой помещается ровно двое, чтобы было с кем поспорить. Внизу, на помосте, всегда лежит что-нибудь, что вчера забыли убрать.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "seam-workshop",
+      "title": "Мастерская больших швов",
+      "file": "seam-workshop.webp",
+      "sha256": "6a7fab1628e4f9a29b2e329e553016aef573b49c3085134b7e45d3e6c9d007f2",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/seam-workshop.png",
+      "originalSha256": "c2aaa6a09191d68cee45390102debc5f4e8d1c215bdab1ed57751c3b81c6371b",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Мастерская больших швов». Просторная мастерская с мягким полом, на котором разложены ленты, большие зажимы и складные подпорки. Потолок раздвигается прямо в белое небо, чтобы поднимать вещи шире любого дома. На полу нарисованы мелом стрелки и круги, на стенах висят мотки цветной тесьмы, а в углу стоит деревянная ладонь-подставка.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    },
+    {
+      "key": "premiere-shore",
+      "title": "Берег премьеры",
+      "file": "premiere-shore.webp",
+      "sha256": "48ff18d31e5d3929154e347a98fb8c367cb7ee654666e328fac3d2e720b391c2",
+      "originalFile": "places-2026-12-27/out/dream-orchestra/premiere-shore.png",
+      "originalSha256": "7478e0661e49ad2e0a9db6d413d082284d2db7d34526b13a966268668d20e6fd",
+      "originalSize": [1536, 1024],
+      "generated": "2026-12-27",
+      "prompt": "A painted view of one place, landscape 3:2, for a story told at a table; it is shown full screen on a television.\n\nThe place: «Берег премьеры». Между креслами оставлены широкие проходы, и ветер, которого в Излучине нет нигде, шевелит на вешалке карточки. По обеим сторонам стоят свободные двери выхода. По вечерам отсюда видно, где в мастерских ещё горит свет, и пахнет свежей краской.\n\nThe first attached image is this book's own cover plate. Match its painting technique, brushwork, contours, palette and light, so that both look like the work of one painter; do not copy its scene, its people or its building.\nThe second attached image is a small thumbnail of this very place. Keep the place recognisable by it (its main objects, architecture, season and hour), but compose and paint it anew in full detail; where the thumbnail and the description differ, the description is right.\nA motif of this world, used sparingly in materials and ornaments: Излучина звучащих форм · Moire blue theatre ribbon, gold reverse folds and little stage-light rays.\n\nHuman eye level, a wide shot with a clear foreground, middle ground and depth, rich in real material and small honest details. The place itself is the subject: no people in it, no event, nothing that gives away a plot. Its main objects stand in the middle and the upper two thirds of the picture; the lowest fifth is calm and a little darker, because a title lies over it; nothing important in the two upper corners, an arched frame covers them. The picture is read from across a room: even at night the main objects are well lit and the shadows keep their detail.\n\nNo text, no letters, no numbers, no logos: every sign, page, label or clock face is blank or bears a plain ornament. No border, no frame, no watermark, no grid, no view from above, no gore."
+    }
+  ]
+}
