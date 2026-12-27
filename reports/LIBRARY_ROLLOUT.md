@@ -633,8 +633,10 @@ All but one are taken, three in another way than proposed; not taken: the motive
 kept pages, never in the game.
 
 **Checked:** 1,374 unit tests, types, linter, format, context budget, the audit of texts; every one of the 1,203 pages opened at 390 and 1440
-px without a missing file; today's texts looked for in the edition one by one. Of the plates 64 were compared with today's scenes (two books):
-places and things, no contradiction. The other books' plates were not looked at one by one.
+px without a missing file; today's texts looked for in the edition one by one. Of the plates 112 were compared with today's scenes
+(«Приговор под копирку», «Десятина пепельных колоколов», «Маяк»): places and things that fit, but for three of the Lighthouse, whose story
+changed most (evening 10 opens on a house in the snow, not a glass palace; its third scene shows an engine, not the cassette; the guard of
+evening 11 is a person, not a machine). The other fifty books' plates were not looked at one by one.
 
 ## Forks of meaning
 
