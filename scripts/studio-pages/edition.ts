@@ -174,6 +174,25 @@ export class Edition {
       .replace('</main>', () => `${story.join('')}</main>`);
   }
 
+  /**
+   * The two old adventures name every goblin alike and show one picture for all. The edition has one for
+   * each: the second card of `goblin-raider.webp` takes `goblin-raider-2.webp`, and its figure too.
+   */
+  #twins(page: string): string {
+    const seen = new Map<string, number>();
+    return page.replace(/<article class="entry creature">[\s\S]*?<\/article>/g, (card) => {
+      const [, folder = '', name = ''] =
+        /<img [^>]*src="\.\.\/\.\.\/([^"]*\/)([^"/]+)\.webp"/.exec(card) ?? [];
+      const n = (seen.get(folder + name) ?? 0) + 1;
+      seen.set(folder + name, n);
+      const own = `${name}-${String(n)}`;
+      if (n === 1 || !existsSync(join(this.#root, EDITION, folder, `${own}.webp`))) return card;
+      return card
+        .replaceAll(`/${name}.webp"`, `/${own}.webp"`)
+        .replaceAll(`/${name}--figure.webp"`, `/${own}--figure.webp"`);
+    });
+  }
+
   #reference(page: string, book: string): string {
     const dir = this.#dirs.get(book);
     const here = (file: string) => relative('campaigns/interface', file);
@@ -195,6 +214,7 @@ export class Edition {
           .replace(/<a href="[^"]*">(?=Открыть фигурку)/, () => `<a href="${src}">`);
       });
     }
+    if (!dir) out = this.#twins(out);
     const story = this.#story(book);
     const count = story.reduce((n, { plates }) => n + plates.length, 0);
     const body = story
