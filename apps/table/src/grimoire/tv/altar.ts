@@ -34,12 +34,16 @@ const thing = (k: string, picture: string, pos: Vec3, h: number, more: Partial<T
 /** The wood and the altarpiece at its far side: always there. */
 export function altarpiece(look: Look, view: TvView, memory: Memory): Piece[] {
   const cover = look.cover();
-  const middle = view.kind === 'cover' ? cover : (memory.painting ?? cover);
+  const painting = view.kind === 'cover' ? cover : (memory.painting ?? cover);
+  // A thing looked at fills the middle; when the story goes on, the right wing keeps it.
+  const near = view.kind === 'item' ? memory.near : null;
+  const middle = near ?? painting;
+  const found = near ? null : memory.found;
   const face = memory.face ? look.portrait(memory.face) : null;
   const openings = look.openings();
   const [left, center, right] = openings;
   const [from, to] = hinges(openings);
-  const wings = look.wings(middle);
+  const wings = look.wings(painting);
   const panel = (k: string, hole: Hole, picture: string, more: Partial<Panel>): Panel => {
     const place = folded((hole[0] + hole[2]) / 2, from, to);
     const [x, , z] = place.at;
@@ -92,7 +96,7 @@ export function altarpiece(look: Look, view: TvView, memory: Memory): Piece[] {
     ...(middle ? [panel('middle', center, middle, { glow: 0.78, alive: true })] : []),
     panel('wing', left, wings[0], { glow: 0.24, top: 0.12 }),
     ...(face ? [panel('left', left, face, { glow: 0.56, top: 0.12, z: 0.5 })] : []),
-    panel('right', right, memory.found ?? wings[1], { glow: memory.found ? 0.55 : 0.24 }),
+    panel('right', right, found ?? wings[1], { glow: found ? 0.55 : 0.24 }),
     carving('altar-l', 0, from),
     carving('altar', from, to),
     carving('altar-r', to, 1),

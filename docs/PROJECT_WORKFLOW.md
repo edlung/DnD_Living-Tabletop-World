@@ -227,7 +227,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `91ecc1db177e` with 599 files changed. Checked: all 18,660 files by SHA-256, 549 pictures of places decoded on the site, the journeys of
   the shelf and of the editions, the hosted Lighthouse as before. Relay and studio untouched.
 - The same «да» allowed the 610 portraits: painted that day (`assets/portraits/`, 82 of them twice), with 20 figures and 26 small cards of
-  people who had been painted as somebody else, see the report. **Their merge and their deployment wait for the owner's word.**
+  people who had been painted as somebody else, see the report. **Merged and deployed 2026-12-27** on his «Да, разрешаю и дальше по
+  списку и находкам» (pull request 315, main 94f5938f4, CI green): static release `94f5938f4d02` = `7980b6deee36` with 1,287 files
+  changed. Checked: all 18,660 files by SHA-256, 610 portraits decoded on the site and no head cut in 588 frames, ten journeys, the
+  hosted Lighthouse (616 files). Relay and studio untouched.
+- The same words allowed what is further on the list: 252 finds of the 36 books, four battle maps, the things of «Пропавший караван». Done
+  the same evening with a way to show them (ADR 0129). **Their merge and their deployment wait for the owner's word.**
 
 ## Request — what the library's roll-out left, 2026-12-27
 

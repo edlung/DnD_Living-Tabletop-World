@@ -6,13 +6,8 @@ import type { BookLike } from '../../apps/table/src/packs/shelf.ts';
 import { heroPayload } from '../../apps/table/src/player/hero-code.ts';
 import { fightCard, fightWords } from './fight-card.ts';
 import { sceneOfFight } from './fight-scene.ts';
-import {
-  bearsArms,
-  gearOf,
-  sheetWith,
-  type BuildChoice,
-} from '../../apps/table/src/builds/builds.ts';
-import { OWN_ARMOR, OWN_SHIELD, SPELL_ART, WEAPON_ART } from './kit-art.ts';
+import { bearsArms, sheetWith, type BuildChoice } from '../../apps/table/src/builds/builds.ts';
+import { SPELL_ART, WEAPON_ART } from './kit-art.ts';
 import { Pictures, type Picture } from './pictures.ts';
 import { balanced, type HeroLike } from '../../apps/table/src/fight/balance.ts';
 import { withLevels } from './level-plan.ts';
@@ -20,6 +15,7 @@ import { lighthouseChapter } from '../../apps/table/src/packs/lighthouse-choices
 import type { Chapter } from '../../apps/table/src/data.ts';
 import { readGrowth } from './growth.ts';
 import { scenePlace } from './places.ts';
+import { thingsOf } from './things.ts';
 
 /**
  * One book of the table, assembled from the repository (carried over from the demo's tool,
@@ -191,19 +187,9 @@ export async function buildBook(
   const pins = edition.maps?.[0]?.pins ?? [];
   const world = await add('world-map', join(base, 'assets/world-map/world-map.webp'), 'map');
 
-  const items: Record<string, J> = {};
+  const things = thingsOf(add, kit);
   const possessions: J[] = editions.flatMap(({ edition: e }) => e.possessions ?? []);
-  const catalogOf = new Map<string, string | undefined>(
-    possessions.map((p: J) => [p.item, p.catalog]),
-  );
-  for (const [key, e] of entities) {
-    if (e.kind !== 'item') continue;
-    let img: Picture | null = null;
-    const catalog = catalogOf.get(key);
-    if (runtime.has(key)) img = await add(key, runtime.get(key), 'item');
-    else if (catalog) img = await add(`kit-${catalog}`, join(kit, `items/${catalog}.webp`), 'item');
-    items[key] = { key, name: e.name, description: e.description, img };
-  }
+  const items = await things.items(entities, runtime, possessions);
 
   const mini = (prefix: string, key: string) =>
     add(`mini-${key}`, join(base, `assets/table/${prefix}-${key}.webp`), 'token');
@@ -215,7 +201,8 @@ export async function buildBook(
       ...person,
       description: entity.description ?? '',
       img: await portrait(person.key),
-      mini: await mini('npcs', person.key),
+      // Somebody the heroes may also fight has a figure among the foes.
+      mini: (await mini('npcs', person.key)) ?? (await mini('foes', person.key)),
     });
   }
 
@@ -223,44 +210,6 @@ export async function buildBook(
   const told: Record<string, ({ gender?: string } & Partial<BuildChoice>) | undefined> = (
     await loadOr(join(base, 'assets/table-editions/heroes.json'), { heroes: {} })
   ).heroes;
-  /**
-   * A hero's things with the build's armour and shield among them (offline Stage 1631): said on
-   * the hero's own jacket or shield where the book gives one, added as a thing where it does not.
-   */
-  const withGear = async (own: J[], key: string, choice: BuildChoice | undefined): Promise<J[]> => {
-    const things = [...own];
-    const added: J[] = [];
-    const worn = gearOf(choice, true);
-    for (const thing of gearOf(choice, plain)) {
-      const mine = things.findIndex(
-        (item) =>
-          (thing.key === 'gear-shield' ? OWN_SHIELD : OWN_ARMOR).test(String(item.name)) &&
-          !String(item.description ?? '').includes('КД'),
-      );
-      const says = worn.find((w) => w.key === thing.key)?.description ?? thing.description;
-      if (mine >= 0) {
-        const item = things[mine];
-        things[mine] = {
-          ...item,
-          // Many a thing is described by its own name only.
-          description: [item.description === item.name ? '' : item.description, says]
-            .filter(Boolean)
-            .join(' '),
-        };
-      } else
-        added.push({
-          key: `${key}-${thing.key}`,
-          name: thing.name,
-          description: thing.description,
-          img: await add(
-            `kit-${thing.art.replace('/', '-')}`,
-            join(kit, `${thing.art}.webp`),
-            'item',
-          ),
-        });
-    }
-    return [...added, ...things];
-  };
   const heroes: J[] = [];
   const partyKeys = [
     ...new Set<string>([edition.party, ...editions.map((e) => e.edition.party)].flat()),
@@ -318,10 +267,11 @@ export async function buildBook(
         (await add(`mini-${key}`, runtime.get(`${key}--figure`), 'token')),
       weapons,
       spells,
-      items: await withGear(
+      items: await things.withGear(
         held.filter((i) => i in items && !i.endsWith('travel-kit')).map((i) => items[i]),
         key,
         choice,
+        plain,
       ),
     });
   }
@@ -504,7 +454,7 @@ export async function buildBook(
       parties,
       defaultSize,
       chapters: leveled,
-      clues: book.clues,
+      clues: await things.finds(book.clues, base),
       handouts: book.handouts,
       routes: book.routes ?? null,
       pocket: book.pocket ?? null,

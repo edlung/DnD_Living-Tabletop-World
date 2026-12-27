@@ -1,3 +1,4 @@
+import type { Campaign, Item } from '../../data.ts';
 import { figureName } from '../../short-names.ts';
 import { hitPointsCell } from '../../dm/hero-health.ts';
 import { allFights, fightOf, isOwnFight } from '../../dm/own-fight.ts';
@@ -11,6 +12,7 @@ import { face, ink, pageHead, picture, pressing, seal, sign, word } from '../kit
 import { brawlCard } from './brawl.ts';
 import { checkCard } from './check.ts';
 import { chapterAt, leafAt, placeAt, type Desk, type Tool } from './desk.ts';
+import { plate } from './plate.ts';
 import { chapterOf, pageOf } from './script.ts';
 import { warCard } from './war-card.ts';
 
@@ -74,14 +76,32 @@ function rest(desk: Desk): Html {
     <p class="soft">${relayAvailable() ? 'На телефонах появится «Мастер объявил отдых», и каждый отдохнёт на своём листе.' : 'Скажите игрокам вслух: каждый отдыхает на своём листе.'}</p></div></div>`;
 }
 
+/** The painted things of the story that no hero carries: the table can look at them (ADR 0129). */
+function storyThings(campaign: Campaign): readonly Item[] {
+  const carried = new Set(
+    (campaign.roster ?? campaign.heroes).flatMap((hero) => hero.items.map((item) => item.key)),
+  );
+  return Object.values(campaign.items).filter((item) => item.img && !carried.has(item.key));
+}
+
 function give(desk: Desk): Html {
   const { campaign, ui } = desk;
+  const things = storyThings(campaign);
+  const thing = things.find((x) => x.key === ui.gift);
+  const wares = things.length
+    ? h`<p class="words">${things.map((x) => word({ act: 'g-gift', data: { key: x.key } }, x.name, x === thing))}</p>`
+    : raw('');
   const chapter = chapterOf(campaign, chapterAt(desk));
   const near = campaign.handouts.filter((x) => chapter?.handouts.includes(x.key));
   const others = campaign.handouts.filter((x) => !near.includes(x));
   const open = campaign.handouts.find((x) => x.key === ui.gift) ?? near[0] ?? campaign.handouts[0];
   const row = (list: typeof near) =>
     h`<p class="words">${list.map((x) => word({ act: 'g-gift', data: { key: x.key } }, x.title, x === open))}</p>`;
+  if (thing?.img)
+    return h`<div class="card" data-k="give-thing">${pageHead('Вручить', 'Вещи этой истории. Кому досталась, решает стол.')}${wares}
+      ${plate(desk, thing.img.src, thing.name, { kind: 'item', item: thing.key }, true)}
+      <div class="how"><p class="say">${thing.description}</p>
+      ${open ? h`<p class="words">${ink({ act: 'g-gift', data: { key: open.key } }, 'К запискам этого вечера', { mark: 'letter' })}</p>` : ''}</div></div>`;
   if (!open)
     return h`<div class="card" data-k="give-none">${pageHead('Вручить', 'В этой книге нет записок.')}</div>`;
   return h`<div class="card" data-k="give">${pageHead('Вручить', 'Записки и письма этого вечера.')}${row(near.length ? near : [open])}
@@ -100,7 +120,8 @@ function give(desk: Desk): Html {
         : raw('')
     }
     ${relayAvailable() ? h`<details data-k="give-own"><summary>Своё: вещь, монеты или тайная записка</summary><p class="words">${campaign.heroes.map((hero) => ink({ act: 'hero-hand', data: { hero: hero.key } }, figureName(hero.name), { mark: 'letter', key: `own-${hero.key}` }))}</p></details>` : ''}
-    ${others.length ? h`<details data-k="give-others"><summary>Записки других вечеров</summary>${row(others)}</details>` : ''}</div></div>`;
+    ${others.length ? h`<details data-k="give-others"><summary>Записки других вечеров</summary>${row(others)}</details>` : ''}
+    ${things.length ? h`<details data-k="give-things"><summary>Вещи этой истории</summary>${wares}</details>` : ''}</div></div>`;
 }
 
 export function toolCard(desk: Desk, tool: Tool): Html {

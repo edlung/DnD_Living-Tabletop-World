@@ -7,7 +7,7 @@ import { current } from '../../link.ts';
 import { evening } from '../../words.ts';
 import { hush, ink, pageHead, picture, pressing, seal, word } from '../kit.ts';
 import { cx } from '../view.ts';
-import { plate, same } from './card.ts';
+import { plate, same } from './plate.ts';
 import type { Desk } from './desk.ts';
 import type { Spread } from './leaves.ts';
 import { keyed } from './lists.ts';

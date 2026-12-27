@@ -6,6 +6,7 @@ import { sceneClues } from '../../dm/scene-clues.ts';
 import { h, raw, type Html } from '../../html.ts';
 import { evening } from '../../words.ts';
 import { hush, ink, pageHead, pressing, seal } from '../kit.ts';
+import { plate } from './plate.ts';
 import { cx } from '../view.ts';
 import type { Desk } from './desk.ts';
 import type { Spread } from './leaves.ts';
@@ -27,7 +28,7 @@ export function cluesHere(campaign: Campaign, leaf: Leaf): Html {
   if (!clues.length) return raw('');
   return h`<div class="finds-here"><p><b>Что здесь можно найти</b></p>${clues.map((clue) => {
     const has = found.includes(clue.key);
-    return h`<details data-k="c-${clue.key}" class="${cx(has && 'has')}"><summary>${clue.name}${has ? h` <small>найдено</small>` : ''}</summary>${clue.appearance ? h`<p class="say">${clue.appearance}</p>` : ''}${clue.statement ? hush(line('Что это значит.', clue.statement)) : ''}<p class="words">${ink({ act: 'g-found', data: { key: clue.key } }, has ? 'Находка записана. Снять' : 'Стол нашёл', { mark: 'quill' })}</p></details>`;
+    return h`<details data-k="c-${clue.key}" class="${cx(has && 'has')}"><summary>${clue.name}${has ? h` <small>найдено</small>` : ''}</summary>${clue.appearance ? h`<p class="say">${clue.appearance}</p>` : ''}${clue.statement ? hush(line('Что это значит.', clue.statement)) : ''}<p class="words">${ink({ act: 'g-found', data: { key: clue.key } }, has ? 'Находка записана. Снять' : 'Стол нашёл', { mark: 'quill' })}${clue.img ? ink({ act: 'cast', data: { view: JSON.stringify({ kind: 'item', item: clue.key }) } }, 'Показать столу', { mark: 'eye', key: `show-${clue.key}` }) : ''}</p></details>`;
   })}</div>`;
 }
 
@@ -53,6 +54,7 @@ export function finds(desk: Desk): Spread {
     )}</div></div>`,
     right: open
       ? h`<div class="card" data-k="find-${open.key}">${pageHead(open.name, got ? 'Стол это знает.' : 'Ещё не найдено.', place?.name ?? '')}
+        ${open.img ? plate(desk, open.img.src, open.name, { kind: 'item', item: open.key }, true) : ''}
         <div class="how">${open.appearance ? h`<p class="say">${open.appearance}</p>` : ''}
         ${line('Как найти.', discoveryOf(open.discovery))}
         ${open.statement ? hush(line('Что это значит.', open.statement)) : ''}

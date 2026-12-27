@@ -5,7 +5,7 @@ import { foeBlocks } from '../../dm/fight-sheet.ts';
 import { local } from '../../dm/fight-store.ts';
 import { h, type Html } from '../../html.ts';
 import { hush, seal } from '../kit.ts';
-import { plate } from './card.ts';
+import { plate } from './plate.ts';
 import type { Desk } from './desk.ts';
 
 /** A fight before it begins: its field, the seal that lays it out, how hard it is, who stands there. */

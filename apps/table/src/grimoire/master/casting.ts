@@ -1,7 +1,7 @@
 import { castView } from '../../dm/call.ts';
 import { handoutPages } from '../../handout-pages.ts';
 import { current, show, type TvView } from '../../link.ts';
-import { same } from './card.ts';
+import { same } from './plate.ts';
 import type { Desk } from './desk.ts';
 
 /**

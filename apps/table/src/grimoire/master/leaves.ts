@@ -55,7 +55,7 @@ import {
 import { bindingCard } from '../pen/binding.ts';
 import { ownContents, ownPeople, ownWorld } from '../pen/pages.ts';
 import { storyOf, writing } from '../pen/state.ts';
-import { same } from './card.ts';
+import { same } from './plate.ts';
 import { cx } from '../view.ts';
 import { about } from './about.ts';
 import { chapterAt, type Desk, type Tab } from './desk.ts';

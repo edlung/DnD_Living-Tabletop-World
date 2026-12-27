@@ -18,13 +18,6 @@ interface Fight {
   foes: Record<string, { token: Picture }>;
 }
 
-/** Fights on ground no painter has seen yet (`reports/LIBRARY_ART_2026-12-27.md`): the list only shrinks. */
-const UNPAINTED: Readonly<Record<string, readonly string[]>> = {
-  'clockwork-carnival': ['Ступня у Рубежа'],
-  'ember-crown': ['Вылазка к Жаровне', 'Пролом у Угольной башни'],
-  'last-orbit': ['Строка первая'],
-};
-
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const books = await libraryBooks(root);
 
@@ -52,6 +45,7 @@ describe('foe and hero art', () => {
     }
     expect([...new Set(problems)]).toEqual([]);
     const bare = b.parties.flatMap((party) => party.encounters.filter((fight) => !fight.map));
-    expect([...new Set(bare.map((fight) => fight.title))]).toEqual(UNPAINTED[spec.id] ?? []);
+    // Every fight of the library is fought on ground a painter has seen.
+    expect([...new Set(bare.map((fight) => fight.title))]).toEqual([]);
   });
 });

@@ -1,4 +1,4 @@
-import { anyone, placeName, type Campaign } from '../data.ts';
+import { anyone, placeName, thingOf, type Campaign } from '../data.ts';
 import type { Cell } from '../fight/rules.ts';
 import type { TvView } from '../link.ts';
 import { evening } from '../words.ts';
@@ -30,7 +30,7 @@ export function viewLabel(campaign: Campaign, view: TvView): string {
     case 'portrait':
       return anyone(campaign, view.person)?.name ?? 'Портрет';
     case 'item':
-      return campaign.items[view.item]?.name ?? 'Находка';
+      return thingOf(campaign, view.item)?.name ?? 'Находка';
     case 'map':
       return 'Карта мира';
     case 'handout':

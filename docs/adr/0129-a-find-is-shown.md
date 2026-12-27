@@ -1,0 +1,29 @@
+# ADR 0129 — A find is shown to the table
+
+Status: Accepted (the owner, 2026-12-27: «Да, разрешаю и дальше по списку и находкам»; the shape below is the session's and stays the
+owner's to overrule).
+
+## Context
+
+Every book tells of finds: things and traces the players look at to work out what happened, 12 to 18 a book, each with the words the
+master reads aloud. In 36 books none of them had a picture. The others had painted things (94 of them carried by no hero), and since the
+Master's Book was made anew nothing in it could lay one on the table: the TV knew the view, no page offered it.
+
+## Decision
+
+- **Seven finds of each of the 36 books are painted**, 252 in all: those worth seeing, spread over the evenings. A picture shows only
+  what the words read aloud give. What the find means is the master's secret, and the painter is told what not to give away.
+- **The picture lies where the find lies**: on its step in the scene, on its page among «Находки», and as «Показать столу» in the
+  scene's list of finds. A find without a picture stays words, and the page says nothing of it.
+- **On the TV the thing fills the middle of the altarpiece**, whole and large, and stays in the right wing when the story goes on.
+- **The TV does not say the name of a find.** Names such as «Скорлупа ложного очага» tell what it means; only the master reads them.
+- **The painted things of the story** that no hero carries are shown from «Вручить», under «Вещи этой истории», by their names.
+- Showing a find does not mark it as found: whether the table understood it is the master's to say, with «Стол нашёл».
+
+## Consequences
+
+- `campaigns/<series>/<book>/assets/finds/` holds a WebP a find and a manifest with what each was asked for;
+  `scripts/table-packs/find-art.test.ts` checks them. The pack gives a clue its `img`.
+- The view on the wire is the old `{ kind: 'item' }` with the key of a thing or of a find, so an older screen shows what it always did.
+  The two sets of keys never meet; the same check looks.
+- A new find that changes what is read aloud needs its picture looked at again: no check compares their meaning.
