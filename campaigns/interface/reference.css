@@ -111,6 +111,12 @@ section {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   gap: 1rem;
 }
+h3 + .cards {
+  margin-top: 0.75rem;
+}
+.cards + h3 {
+  margin-top: 2.25rem;
+}
 .cover {
   background: var(--paper);
   border: 1px solid var(--line);

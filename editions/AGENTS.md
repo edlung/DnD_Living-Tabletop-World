@@ -25,10 +25,12 @@ Never edit those texts by hand. Written by hand for this edition, and changed to
 
 ## Illustrated DM references
 
-`illustrated/` is the static export reachable from `campaigns/interface/index.html` in `510463b6`,
-with its relative paths intact. Treat it as generated content. Regenerate as a whole from the
-matching source version. Do not copy a whole checkout into a site. The release check follows the
-links and rejects missing and extra files. These documents include story spoilers for the DM.
+`illustrated/` is generated: `node scripts/studio-pages/cli.ts` rebuilds it from the studio's kept
+pages under `campaigns/` and the pictures only it has (`story-art/`, `encounter-art/`, bound by
+`illustrated-figures.json`; see `scripts/studio-pages/AGENTS.md`). Never edit its pages by hand: a
+unit test fails when they are behind. Since 2026-12-27 it offers no import packages. The release
+check follows the links and rejects missing and extra files. These documents include story spoilers
+for the DM.
 
 Run `python3 scripts/table-packs/editions.py --check` to compare the ZIPs with the source and
 traverse the library. The hosted checks are in `tests/table-library/editions.spec.ts`.

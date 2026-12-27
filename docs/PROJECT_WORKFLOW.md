@@ -210,6 +210,14 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
   outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
+## Request — what the library's roll-out left, 2026-12-27
+
+- Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the
+  players' pages with the numbers of the former builds, the soft variant of «Карнавал Заводных Масок». What was done and how it was
+  checked: `reports/LIBRARY_ROLLOUT.md`, «The debts»; the tool: `scripts/studio-pages/AGENTS.md`.
+- After a change of a text, a hero's build, a fight or a battlefield run `node scripts/studio-pages/cli.ts`; a unit test asks for it.
+- Status: a pull request; not merged, not deployed. On the site the edition is the folder `illustrated/` of the static release.
+
 ## Request — the Master's Book, a completely new web client, 2026-12-22
 
 - Owner: «Задача - сделать тот самый совершенный дизайн для проекта. … Работаем над абсолютно новой
@@ -331,8 +339,8 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   files replaced (the three `book.json`, `packs/index.json`, `sw.js`). Checked: 18,024 files by
   SHA-256; all 24 evenings and 72 scenes of the three books opened on the site in an iPad browser
   with no errors; `pnpm run lighthouse:check-vps` passes.
-- Open: stage D, the roll-out to the other books, waits for the owner's word;
-  `editions/illustrated` keeps the old texts until it is regenerated as a whole.
+- Stage D, the roll-out to the other books, followed on 2026-12-24 (above); `editions/illustrated` was regenerated as a whole on
+  2026-12-27.
 
 ## Request — a short campaign for one player, 2026-12-20
 

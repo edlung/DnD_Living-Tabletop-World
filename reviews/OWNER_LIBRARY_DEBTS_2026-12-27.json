@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-27",
+  "source": "The owner's own message, after the session told him that every book of the shelf is reworked and named what the roll-out had left undone.",
+  "words": ["Исправь первых три пункта"],
+  "meaning": "The three debts at the end of `reports/LIBRARY_ROLLOUT.md`: the illustrated edition with the old texts, the players' pages with the numbers of the former four builds, and the soft variant of «Карнавал Заводных Масок» without a version in which nobody guards the grandmother. A merge and a deployment were not named.",
+  "carriedOutBy": "scripts/studio-pages/, reports/LIBRARY_ROLLOUT.md «The debts, 2026-12-27»"
+}
