@@ -1,5 +1,6 @@
 import { plural } from '../words.ts';
 import { FAMILIES, familyOf } from './families.ts';
+import { noteAt, WANTS, type Fit } from './fit.ts';
 import type { ShelfEntry } from './shelf.ts';
 
 /**
@@ -50,6 +51,15 @@ export function tableWords(sizes: readonly number[] = []): string {
   return `${String(least)}–${String(most)} ${plural(most, 'игрок', 'игрока', 'игроков')}`;
 }
 
+/** What the shelf says of a book to a table of so many: whether it is at its best, and what changes. */
+export function toldAt(fit: Fit, sizes: readonly number[], players: number): string {
+  if (suitsTable(sizes, players) === 'own')
+    return `готовых героев в книге ${String(Math.max(...sizes))}: остальные сядут со своими`;
+  const note = noteAt(fit, players);
+  if (fit.best.includes(players)) return ['самый удобный стол', note].filter(Boolean).join('; ');
+  return note || 'книга написана и для такого стола';
+}
+
 /** Everything a search on the shelf looks through; for how many has a list of its own beside it. */
 export function shelfWords(book: ShelfEntry): string {
   const genre = book.genre ?? '';
@@ -57,5 +67,10 @@ export function shelfWords(book: ShelfEntry): string {
   return [
     ...[book.title, genre, family, lengthWords(book), book.intent],
     ...SAID.filter(([test]) => test.test(genre)).map(([, words]) => words),
+    // «новичкам», «впервые»: what the book is good for, and whom it suits.
+    ...(book.fit
+      ? [book.fit.for, ...WANTS.filter(([want]) => book.fit?.want.includes(want)).map((x) => x[1])]
+      : []),
+    ...(book.fit?.want.includes('first') ? ['новичкам впервые первый раз простая лёгкая'] : []),
   ].join(' ');
 }

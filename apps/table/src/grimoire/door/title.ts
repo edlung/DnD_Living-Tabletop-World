@@ -22,6 +22,7 @@ import { giveFile } from '../pen/binding.ts';
 import { letters, pictures, signs } from '../ready.ts';
 import { pageSound } from '../sounds.ts';
 import { cx, keepOpen, markMore, patch, watchScroll } from '../view.ts';
+import { suits } from './choose.ts';
 import { bindGroups, groupsPart } from './groups.ts';
 import { fit, tome } from './shelf.ts';
 
@@ -157,6 +158,7 @@ function mountTitle(host: HTMLElement, book: ShelfBook, campaign: Campaign): () 
       ${book.intent ? h`<p class="pitch">${book.intent}</p>` : ''}
       <p class="soft">${lengthOfStory(campaign) || told(campaign.chapters.length)}${forWhom(sizes, campaign.solo === true)}.${stopped ? (on ? ` Идёт вечер «${stopped}».` : ` Сыграно: ${told(held.length)}, ${over ? 'история рассказана' : `остановились на вечере «${stopped}»`}.`) : ''}</p>
       ${led ? h`<div class="ways">${seal({ act: 'lead' }, 'Повести сюда героев', 'candle', { big: true, key: 'lead' })}</div><p class="soft">Герои книги «${led.title}»${held.length ? '. Здесь уже играют, поэтому для них откроется новый стол этой книги' : ''}.</p>` : playerOnly() ? '' : h`<div class="ways">${seal({ act: 'dm' }, last ? 'Открыть на закладке' : book.source === 'own' ? 'Открыть книгу' : 'Вести вечер', 'candle', { big: true, key: 'dm' })}${seal({ act: 'tv' }, 'Стол на телевизор', 'eye', { big: true, key: 'tv' })}</div>${over ? h`<p class="words">${ink({ act: 'go-on' }, 'Повести героев в другую книгу', { mark: 'party' })}</p>` : ''}`}
+      ${playerOnly() || held.length ? '' : suits(book)}
       <section data-k="who"><h2>Сесть за героя</h2>
       <ul class="${cx('who-sits', heroes.length > 5 && 'is-many')}" style="--n:${heroes.length}">${heroes.map((hero) => h`<li data-k="${hero.key}"><a href="#player-${id}-${hero.key}">${face(look.face(hero.key) ?? hero.img?.thumb ?? null)}<b>${givenName(id, hero.key) ?? hero.name}</b></a></li>`)}</ul></section>
       ${boundaries(campaign).text ? h`<details class="title-about" data-k="limits"><summary>Чего в ней не будет</summary><div class="how">${boundaries(campaign)}</div></details>` : ''}

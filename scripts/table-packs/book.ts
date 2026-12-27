@@ -327,8 +327,16 @@ export async function buildBook(
   const tokens = manifest.filter((a) => a.kind === 'token').map((a) => a.id as string);
   const fightsOf = async (ed: J): Promise<J[]> => {
     const encounters: J[] = [];
+    // Its own painted ground, or that of a fight of the same place laid out square for square alike.
+    const alike = (a: J, b: J) =>
+      a.location === b.location && JSON.stringify(a.battlefield) === JSON.stringify(b.battlefield);
+    const groundOf = (enc: J) =>
+      battle.find((m) => m.encounter === enc.key) ??
+      battle.find((m) =>
+        ed.encounters.some((other: J) => other.key === m.encounter && alike(other, enc)),
+      );
     for (const enc of ed.encounters) {
-      const bmap = battle.find((m) => m.encounter === enc.key);
+      const bmap = groundOf(enc);
       const foes: Record<string, J> = {};
       for (const c of enc.combatants) {
         if (c.side === 'party') continue;
@@ -467,6 +475,8 @@ export async function buildBook(
       genre: (shelfCard.genre as string | undefined) ?? '',
       // The age the campaign is written for («8+»), for the shelf and the title page (Stage 1450).
       audience: (shelfCard.audience as string | undefined) ?? '',
+      // Whom the book suits, for a master who chooses (ADR 0128).
+      fit: (await load(join(root, 'campaigns/interface/table-fit.json')))[id],
       ...noDeathSaves,
       ...(book.rules?.solo === true ? { solo: true as const } : {}), // ADR 0115
       world: {

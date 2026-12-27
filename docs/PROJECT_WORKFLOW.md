@@ -210,6 +210,15 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
   outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
+## Request — a book for these players, and whether the art suffices, 2026-12-27
+
+- Owner: «Сделай описание для книг чтобы мастер видел что лучше выбрать для определенного состава игроков. Еще проверь, всем ли книгам
+  хватает арта и генерированных картинок» (`reviews/OWNER_BOOK_CHOICE_2026-12-27.json`).
+- Done: whom each of the 55 books suits, on the shelf and on the title page (ADR 0128); three independent readers checked the words
+  against the books, and nearly all of their 80 or so remarks were taken.
+- The art: `reports/LIBRARY_ART_2026-12-27.md`. 19 books are painted in full; in 36 the places (298) and portraits (610) are small
+  cut-outs or battle maps, and no find is painted. Two fights got the map of the same ground at once. To paint the rest is the owner's word.
+
 ## Request — what the library's roll-out left, 2026-12-27
 
 - Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the

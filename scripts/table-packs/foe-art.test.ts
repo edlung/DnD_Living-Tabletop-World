@@ -7,14 +7,23 @@ import { libraryBooks } from './sources.ts';
 
 /**
  * Every foe and every hero has a picture of their own: no two foes of one fight share a picture,
- * and no foe or hero is without one.
+ * and no foe or hero is without one. Every fight has its painted ground but the few named here.
  */
 
 type Picture = { src: string } | null;
 interface Fight {
   key: string;
+  title: string;
+  map: Picture;
   foes: Record<string, { token: Picture }>;
 }
+
+/** Fights on ground no painter has seen yet (`reports/LIBRARY_ART_2026-12-27.md`): the list only shrinks. */
+const UNPAINTED: Readonly<Record<string, readonly string[]>> = {
+  'clockwork-carnival': ['Ступня у Рубежа'],
+  'ember-crown': ['Вылазка к Жаровне', 'Пролом у Угольной башни'],
+  'last-orbit': ['Строка первая'],
+};
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const books = await libraryBooks(root);
@@ -42,5 +51,7 @@ describe('foe and hero art', () => {
       if (!hero.mini) problems.push(`hero ${hero.key} has no figurine`);
     }
     expect([...new Set(problems)]).toEqual([]);
+    const bare = b.parties.flatMap((party) => party.encounters.filter((fight) => !fight.map));
+    expect([...new Set(bare.map((fight) => fight.title))]).toEqual(UNPAINTED[spec.id] ?? []);
   });
 });

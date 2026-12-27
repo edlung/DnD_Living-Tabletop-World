@@ -329,6 +329,8 @@ export interface Campaign {
   readonly world: { readonly worldName?: string; readonly opening?: string };
   /** The age the campaign is written for, as «12+» (offline Stage 1450); older packs have none. */
   readonly audience?: string;
+  /** Whom the book suits (ADR 0128), read by `fitOf`; older packs and own stories have none. */
+  readonly fit?: unknown;
   /**
    * The book rolls no death saving throws (its file's `rules.deathSaves: false`, playtest
    * 2026-12-09): a hero at 0 hit points lies unconscious and rises with 1 after the fight; healing

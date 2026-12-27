@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-27",
+  "source": "The owner's own message, after he asked whether 3–4 players is the best number for every book.",
+  "words": [
+    "Сделай описание для книг чтобы мастер видел что лучше выбрать для определенного состава игроков. Еще проверь, всем ли книгам хватает арта и генерированных картинок."
+  ],
+  "meaning": "A description of every book that helps its master choose for the people who will sit down, shown where he chooses; and a check of the pictures of all 55 books. New pictures, a merge and a deployment were not named.",
+  "carriedOutBy": "docs/adr/0128-a-book-for-these-players.md, campaigns/interface/table-fit.json, reports/LIBRARY_ART_2026-12-27.md"
+}
