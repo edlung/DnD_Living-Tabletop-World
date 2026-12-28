@@ -3,8 +3,8 @@
 .toasts {
   position: absolute;
   left: 32px;
-  /* Over the foot of the left page: the small table and the heroes stay in view. */
-  bottom: calc(clamp(64px, 5.4vw, 130px) + 36px);
+  /* Over the foot of the left page: the way on, the small table and the heroes stay in view. */
+  bottom: calc(clamp(64px, 5.4vw, 130px) + 90px);
   z-index: 30;
   display: grid;
   gap: 8px;
@@ -250,7 +250,8 @@
   gap: 2px 6px;
   max-width: 19em;
 }
-@media (max-width: 700px) {
+/* Beside a portrait six words need room of their own: in a narrower column they ran into one. */
+@media (max-width: 860px) {
   .stats6 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

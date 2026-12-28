@@ -1,5 +1,6 @@
 import type { Ability } from '../data.ts';
 import type { Mode as RollMode, Outcome } from '../fight/rules.ts';
+import type { FightState } from '../link.ts';
 
 /**
  * What the fight's sheet is doing between two presses (ADR 0078 §2): which figure's slip is open
@@ -45,6 +46,8 @@ export type Mode =
         /** The d20's face, for a Champion's 19 (offline Stage 1410). */
         readonly face?: number | null;
       };
+      /** The number was typed by the master: its damage is asked for next, not awaited from a phone. */
+      readonly typed?: true;
       /** The target for a hero's damage that came without an attack (`hit` damage). */
       readonly damage?: number;
       readonly extra?: number;
@@ -71,8 +74,6 @@ export type Mode =
       readonly kind: 'conditions';
       readonly target: string;
       readonly rounds: number | null;
-      /** The DM named the number of rounds. */
-      readonly named?: boolean;
     }
   /** Damage to several figures at once (offline Stage 1580): who is caught, whole or by half. */
   | {
@@ -92,6 +93,8 @@ export type Mode =
       readonly heard?: Readonly<Record<string, number>>;
     }
   | { readonly kind: 'join' }
+  /** Every initiative on one sheet, typed over the book's (study of 2026-12-28). */
+  | { readonly kind: 'order' }
   | { readonly kind: 'log' }
   | { readonly kind: 'notes' }
   | { readonly kind: 'end' };
@@ -103,6 +106,8 @@ export interface Ui {
   mode: Mode;
   /** The last target each attacker hit or missed: a hero's damage roll goes there. */
   readonly lastTarget: Map<string, string>;
+  /** The blow applied last: a step back opens its outcome again, with the number to correct. */
+  struck: { readonly state: FightState; readonly attempt: Attempt } | null;
   /** A line the slip shows once: a concentration check to make, a damage told to a player. */
   notice: string | null;
   /** Whoever holds a spell and was hurt: the save that keeps it waits (`fight-vigil.ts`). */
@@ -116,6 +121,7 @@ export const ui: Ui = {
   picked: null,
   mode: { kind: 'idle' },
   lastTarget: new Map(),
+  struck: null,
   notice: null,
   hold: null,
   waits: null,
@@ -128,6 +134,7 @@ export function focus(encounter: string): void {
   ui.picked = null;
   ui.mode = { kind: 'idle' };
   ui.lastTarget.clear();
+  ui.struck = null;
   ui.notice = null;
   ui.hold = null;
   ui.waits = null;

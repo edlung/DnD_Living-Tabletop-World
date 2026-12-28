@@ -39,7 +39,7 @@ test('a blank book is written on its pages and reads as any other', async ({ pag
 
   // It is all there after the browser was closed: on the shelf under its own name too.
   await page.reload();
-  await expect(page.locator('.run').first()).toContainText('Вечер первый');
+  await expect(page.locator('.leaf.l .where')).toHaveAttribute('title', /Трактир у переправы/);
   await tab(page, 'contents');
   await expect(page.locator('.leaf.r .tocs')).toContainText('Трактир у переправы');
   await page.goto('/#start');

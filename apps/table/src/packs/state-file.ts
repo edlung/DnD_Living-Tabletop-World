@@ -36,7 +36,7 @@ export class StateFileError extends Error {}
 const parts = new Set(
   (
     'hero herolevel heroat heroname herohp heroclass herocopy heardclass fromdm gifts hurts hurt-receipts hurt-seen ' +
-    'page pagekey ribbon ribbonkey story storykey who level leveltold party journal notes played found steps-played outcomes postcards fight pace growth rumours given ownfights ownheroes lift ownsaid'
+    'page pagekey ribbon ribbonkey ribbonstep story storykey storystep who level leveltold party herobag herodice journal beforefight notes played found steps-played outcomes postcards fight pace growth rumours given ownfights ownheroes lift ownsaid'
   ).split(' '),
 );
 /** The words of a story the master wrote (ADR 0124): every group of it plays the same ones. */

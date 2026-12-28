@@ -12,12 +12,15 @@ import { show } from '../../link.ts';
 import { atTable, chooseLevel, chosenLevel, chosenParty, pressParty } from '../../party.ts';
 import { risesOwed } from '../../rises.ts';
 import { risesOf } from '../../dm/hero-rise.ts';
-import { carryFight } from '../../dm/fight-store.ts';
+import { activeFight, carryFight, rereadFights } from '../../dm/fight-store.ts';
+import { beginAt } from './gather.ts';
 import { printOnly } from '../../print/print.ts';
 import { saveStateToFile } from '../../keep-file.ts';
 import { setSound, soundOn } from '../../sound.ts';
 import type { Campaign } from '../../data.ts';
 import { chapterAt, openAnew, type Desk, type Tab, type Tool } from './desk.ts';
+import { waitsForThrow } from './check.ts';
+import { pressBag } from './bag.ts';
 import { pressGuest } from './guest.ts';
 import { forgetHints, learn } from './hints.ts';
 import { setLetters } from './letters.ts';
@@ -92,20 +95,42 @@ export function pressLeaf(
       ui.side = data['side'] === 'r' ? 'r' : 'l';
       return true;
     case 'g-item':
-      Object.assign(ui, { item: Number(data['i'] ?? 0), tool: null, side: 'r', draft: null });
+      Object.assign(ui, { item: Number(data['i'] ?? 0), tool: null, draft: null });
+      Object.assign(ui, { dice: false, side: 'r' });
       return true;
     case 'g-tool': {
       const tool = data['tool'] ?? '';
+      // The tray lies over any page: what is open under it stays open.
+      if (tool === 'dice') {
+        ui.dice = !ui.dice;
+        return true;
+      }
+      // The seal of a fight that goes on leads to its field, not to the words before it.
+      const war = tool === 'fight' ? activeFight(campaign, null) : null;
+      if (war) return right('story', { fight: war.encounter, tool: null, side: 'l' });
+      // A check of the table's own that is put away is not wanted any more.
+      if (ui.tool === 'check') desk.drafts.delete('');
       const at = desk.leaves.findIndex((x) => x.kind === 'chapter' && x.chapter === ui.evening);
       if (ui.tab === 'contents' && at >= 0 && ui.evening !== chapterAt(desk))
         Object.assign(ui, { index: at, sub: 0, item: null });
       ui.tool = tool === '' || ui.tool === tool ? null : (tool as Tool);
+      ui.dice = false;
       ui.tab = 'story';
       ui.side = 'r';
       ui.draft = null;
-      if (tool === 'check') ui.asked = null;
+      // A check somebody has still to throw for waits under its seal; one that is over gives way.
+      if (tool === 'check' && !waitsForThrow(ui.asked)) ui.asked = null;
       return true;
     }
+    case 'g-to-scene':
+      // The fight goes on under the page: «К бою» stands at its head.
+      Object.assign(ui, { fight: null, tab: 'story', tool: null, side: 'l' });
+      return true;
+    case 'g-to-war':
+      return right('story', { fight: data['key'] ?? null, tool: null, draft: null, side: 'l' });
+    case 'g-own-war':
+      ui.ownWar = data['own'] === '1';
+      return true;
     case 'g-found':
       toggleFound(campaign, data['key'] ?? '');
       return true;
@@ -115,6 +140,7 @@ export function pressLeaf(
       void giveHandout(campaign, data['hero'] ?? '', data['key'] ?? '').then(say);
       return false;
     case 'g-war-look':
+      ui.ownWar = false;
       ui.draft = {
         from: data['key'] ?? '',
         way: { kind: 'skill', skill: 'perception' },
@@ -138,7 +164,7 @@ export function pressLeaf(
       return false;
     case 'g-mend': {
       const hero = campaign.heroes.find((x) => x.key === data['hero']);
-      const field = document.querySelector<HTMLInputElement>('.grimoire .mend-row input');
+      const field = document.querySelector<HTMLInputElement>('.grimoire .mend-row [name="by"]');
       const n = Math.max(0, Math.min(999, Math.round(Number(field?.value ?? 0))));
       if (!hero || !field || !n) {
         field?.focus();
@@ -146,9 +172,21 @@ export function pressLeaf(
       }
       const { hp, max } = mendHero(campaign, hero, n * Number(data['by'] ?? 1));
       field.value = '';
+      const hurt = Number(data['by'] ?? 1) < 0;
+      write(
+        campaign,
+        'note',
+        `${hero.name}: ${hurt ? 'урон' : 'лечение'} ${String(n)}, хиты ${String(hp)} из ${String(max)}`,
+        { begins: false },
+      );
       say(`${hero.name}: хиты ${String(hp)} из ${String(max)}.`);
       return true;
     }
+    case 'g-coins':
+    case 'g-bag-off':
+    case 'g-bag-send':
+    case 'g-hitdie':
+      return pressBag(desk, act, data, say);
     case 'g-hero':
       return right('heroes', { hero: data['key'] ?? null });
     case 'g-own': {
@@ -166,8 +204,15 @@ export function pressLeaf(
       if (!on) {
         // The page as it lay before the rehearsal, and the cover back on the table.
         const was = placeOf(campaign, desk.leaves, 'story');
+        rereadFights(campaign);
+        desk.drafts.clear();
         Object.assign(ui, { index: was ?? ui.index, sub: 0, item: null, tab: 'gather' });
+        Object.assign(ui, { fight: null, tool: null, asked: null, draft: null, before: null });
         show(campaign.id, { kind: 'cover' });
+      } else {
+        // It begins where the evening will.
+        Object.assign(ui, { index: beginAt(desk), sub: 0, item: null, tab: 'story', tool: null });
+        ui.placed = false;
       }
       say(
         on
@@ -181,7 +226,9 @@ export function pressLeaf(
       return true;
     case 'g-save':
       saveStateToFile();
-      say('Игра сохранена в файл. Он лежит там, куда браузер складывает загрузки.');
+      say(
+        'Игра сохранена в файл «стол», он в загрузках браузера: летопись, заметки, герои и бои всех книг. Открыть его на другом устройстве можно в ящике под полкой.',
+      );
       return true;
     case 'g-letters':
       setLetters(Number(data['size'] ?? 1));

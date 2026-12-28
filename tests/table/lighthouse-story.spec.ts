@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { leafTo, openTurn, sceneName, tableOf, toPage } from './evening-steps.ts';
+import { leafTo, openTurn, playHere, sceneName, tableOf, toPage } from './evening-steps.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
 import { begin, heroCode, openBook, phoneAt, press, seen, tab } from './the-book.ts';
 
@@ -208,7 +208,7 @@ test('a find is confirmed apart from its step, and the epilogue asks for no chec
   const step = page.locator('.spread > .leaf.l .st.k-clue').filter({ hasText: 'Квитанция' });
   await leafTo(page, '.st.k-clue:has-text("Квитанция")');
   await step.locator('.open').click();
-  const found = page.locator('.leaf.r [data-act="g-found"][data-key="festival-loop"]');
+  const found = seen(page, '.leaf.r [data-act="g-found"][data-key="festival-loop"]');
   await expect(found).toHaveText('Стол нашёл');
   const number = await step.locator('.tick').getAttribute('data-n');
   await step.locator('.tick').click();
@@ -386,6 +386,7 @@ interface Evening {
 async function sceneOn(page: Page): Promise<void> {
   await leafTo(page, '.st.k-end');
   await page.locator('.st.k-end .open').click();
+  await playHere(page);
   await press(page, '.onward');
   await expect(sceneName(page)).toBeVisible();
 }
@@ -400,7 +401,7 @@ async function findAll(page: Page): Promise<string[]> {
     const steps = page.locator('.spread > .leaf.l .st.k-clue .open');
     for (let i = 0; i < (await steps.count()); i += 1) {
       await steps.nth(i).click();
-      const found = page.locator('.leaf.r [data-act="g-found"]');
+      const found = seen(page, '.leaf.r [data-act="g-found"]');
       // A letter to lay on the table is no find of the story.
       if (!(await found.count())) continue;
       if ((await found.innerText()) === 'Стол нашёл') await found.click();

@@ -65,10 +65,10 @@ export function seatCards(campaign: Campaign, look: Look, view: Seats): Html {
       : here
         ? `За столом ${String(here)} из ${String(heroes.length)}`
         : 'Кем вы будете сегодня?';
-  return h`<section class="t-seats" data-k="seats" style="--n:${heroes.length}"><header data-k="head"><h1>${words}</h1><p>${here === heroes.length ? 'Мастер вот-вот начнёт.' : 'Наведите камеру телефона на карту своего героя.'}</p></header>
+  return h`<section class="t-seats" data-k="seats" style="--n:${heroes.length}"><header data-k="head"><h1>${words}</h1><p>${here === heroes.length ? 'Мастер вот-вот начнёт.' : 'Есть телефон? Наведите камеру на карту своего героя. Можно играть и без него.'}</p></header>
     <ul>${heroes.map((hero, i) => {
       const ready = view.ready.includes(hero.key);
-      return h`<li data-k="${hero.key}" class="${cx(ready && 'is-here')}" style="--i:${i}"><div class="t-card"><div class="t-card-face"><b>${hero.name}</b><small>${classLine(hero.sheet).split(' · ')[0] ?? ''}</small>${code(seatAddress(campaign, hero), `Код героя ${hero.name}`)}</div>
+      return h`<li data-k="${hero.key}" class="${cx(ready && 'is-here')}" style="--i:${i}"><div class="t-card"><div class="t-card-face">${picture(look.face(hero.key), 'who')}<b>${hero.name}</b><small>${classLine(hero.sheet).split(' · ')[0] ?? ''}</small>${code(seatAddress(campaign, hero), `Код героя ${hero.name}`)}</div>
         <div class="t-card-back">${picture(look.portrait(hero.key))}<p><b>${hero.name}</b><small>${sign('candle')}за столом</small></p></div></div></li>`;
     })}</ul></section>`;
 }

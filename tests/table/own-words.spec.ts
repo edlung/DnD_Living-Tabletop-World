@@ -58,7 +58,10 @@ test('the table on this very screen, and a rehearsal that writes nothing', async
   const errors = await openBook(page);
   await tab(page, 'table');
   await press(page, '[data-act="g-practice"]');
-  await press(page, '.leaf.r [data-act="cast"] >> nth=2');
+  // It begins where the evening will.
+  await expect(page.locator('.leaf.l .story')).toBeVisible();
+  await tab(page, 'table');
+  await press(page, '.leaf.r [data-act="cast"] >> nth=3');
   await expect(page.getByText('Репетиция: ничего не пишется')).toBeVisible();
   await press(page, '[data-act="g-here"]');
   const here = page.getByRole('dialog', { name: 'Стол на этом экране' });
@@ -66,11 +69,14 @@ test('the table on this very screen, and a rehearsal that writes nothing', async
   await page.keyboard.press('Escape');
   await expect(here).toHaveCount(0);
   await expect(seen(page, '[data-act="g-here"]')).toBeFocused();
-  // Out of the rehearsal the first thing laid on the table begins the evening.
+  // Out of the rehearsal the first thing laid on the table offers to begin the evening.
   await press(page, '[data-act="g-practice"]');
   await expect(page.getByText('Вечер не начат')).toBeVisible();
   await tab(page, 'table');
-  await press(page, '.leaf.r [data-act="cast"] >> nth=3');
-  await expect(page.getByText(/Вечер идёт/)).toBeVisible();
+  await press(page, '.leaf.r [data-act="cast"] >> nth=4');
+  await expect(page.locator('.toast').last()).toContainText('Вечер ещё не начат');
+  await page.locator('.toast').last().getByRole('button', { name: 'Начать вечер' }).click();
+  await still(page);
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер идёт');
   expect(errors).toEqual([]);
 });

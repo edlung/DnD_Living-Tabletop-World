@@ -60,6 +60,28 @@ const TURN_MS = 3_600;
 const BLOW_MS = 4_200;
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
+/**
+ * Who came to the table, kept with the number of the picture: the small table in the book, or a screen
+ * opened anew, shows what the large one does (a tester saw a face on the TV the book said was not there).
+ */
+const seenKey = (group: string): string => `meta:table:${group}`;
+function seenBy(group: string, seq: number): Memory | null {
+  const kept = store.get<{ seq?: unknown; memory?: Memory } | null>(seenKey(group), null);
+  return kept?.seq === seq && kept.memory ? { ...NOTHING, ...kept.memory } : null;
+}
+/** What was taken off the table leaves it wholly, though it may have come there earlier too. */
+function without(memory: Memory, view: TvState['view'] | null): Memory {
+  if (view?.kind === 'portrait') {
+    const { person } = view;
+    return {
+      ...memory,
+      face: memory.face === person ? null : memory.face,
+      guests: memory.guests.filter((key) => key !== person),
+    };
+  }
+  return view?.kind === 'item' ? { ...memory, found: null, near: null } : memory;
+}
+
 export function mountTable(
   host: HTMLElement,
   campaignId: string,
@@ -90,6 +112,8 @@ export function mountTable(
   let look: Look | null = null;
   let state: TvState | null = null;
   let memory: Memory = NOTHING;
+  /** The table before the last picture: a slip that is taken back leaves nobody standing. */
+  let earlier: Memory = NOTHING;
   let mapShape = 1.5;
   let shot: readonly string[] = [];
   let named = false;
@@ -228,7 +252,19 @@ export function mountTable(
     if (!campaign || !look || !mounted) return;
     const { view } = next;
     const place = memory.place;
-    memory = remember(campaign, look, memory, view);
+    // Another window of this table, or this one before it was opened anew, saw who came here.
+    const kept = before ? null : seenBy(campaignId, next.seq);
+    // The same picture sent once more (a far screen hears it again and again, a call to roll) is no step.
+    const step = JSON.stringify(before?.view) !== JSON.stringify(view);
+    const known =
+      next.fresh && before?.seq !== next.seq
+        ? NOTHING
+        : next.undone && before
+          ? without(earlier, step ? before.view : null)
+          : memory;
+    if (step) earlier = known;
+    memory = kept ?? remember(campaign, look, known, view);
+    if (!options.embedded) store.set(seenKey(campaignId), { seq: next.seq, memory });
     if (view.kind === 'scene' && view.place !== place) {
       named = true;
       const leaveName = (ms: number) => {
@@ -302,7 +338,7 @@ export function mountTable(
     named = false;
     called = false;
     paint();
-    const fallenDice = glassDice(roll.result, !roll.who && atFight);
+    const fallenDice = roll.told ? [] : glassDice(roll.result, !roll.who && atFight);
     const spots = landing(fallenDice.length, atFight);
     const saidBy = roll.who ? (roll.who.split(' · ')[0] ?? roll.who) : 'Мастер';
     // Let the eye come down to the figure first.
@@ -322,7 +358,10 @@ export function mountTable(
           0.8,
         );
       void dice
-        .throw(fallenDice, spots, { from: roll.who ? [1.12, 1.25] : [0.4, -0.2] })
+        .throw(fallenDice, spots, {
+          from: roll.who ? [1.12, 1.25] : [0.4, -0.2],
+          ...(roll.told ? { ms: 1 } : {}),
+        })
         .then((still) => {
           if (!still || !mounted) return;
           thrown = { result: roll.result, who: saidBy, title: roll.title ?? roll.result.label };

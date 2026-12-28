@@ -49,14 +49,14 @@
 .is-told .tome b {
   font-size: max(7px, calc(var(--w) * 0.1 * var(--k) * var(--fit, 1)));
 }
-.told {
+.stand .told {
   align-self: center;
   color: var(--pale-2);
   font-size: clamp(16px, 1.12vw, 22px);
   line-height: 1.28;
   text-shadow: 0 1px 4px #000;
 }
-.told strong {
+.stand .told strong {
   display: block;
   color: var(--gold);
   font-size: 1.36em;
@@ -71,24 +71,24 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
-.told i {
+.stand .told i {
   display: block;
   margin: 3px 0 6px;
   color: #cdb68c;
 }
-.told i span {
+.stand .told i span {
   white-space: nowrap;
 }
-.told > span > span {
+.stand .told > span > span {
   display: block;
 }
-.told > span > span + span {
+.stand .told > span > span + span {
   margin-top: 6px;
 }
-.told > span > .told-not {
+.stand .told > span > .told-not {
   color: #cdb68c;
 }
-.told b {
+.stand .told b {
   color: var(--pale);
   font-weight: 700;
 }

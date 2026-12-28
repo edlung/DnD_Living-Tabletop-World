@@ -22,7 +22,7 @@ import { mountDrawer } from './drawer.ts';
 import { goingFrom, setGoing } from '../master/past.ts';
 import { editions } from './editions.ts';
 import { heroesHere, lookForHero, myHero, scanLine, type Mine } from './mine.ts';
-import { startedAt, titlePage } from './title.ts';
+import { readAt, startedAt, titlePage } from './title.ts';
 
 /**
  * The way in: a bookcase with the grimoire of every campaign on this device (`docs/GRIMOIRE_PLAN.md`,
@@ -65,6 +65,17 @@ function lyingBook(books: readonly ShelfBook[], o: Case): Html {
   const begun = others.slice(0, 4);
   // A player's own phone: no evening was ever led here, but a hero was.
   if (!last && myHeroes().length) return myHero(books, o.mine);
+  // Prepared at home and not played yet: the book lies where it was put down.
+  const read = last
+    ? undefined
+    : books
+        .map((book) => ({ book, at: readAt(book.id) }))
+        .filter((x) => x.at > 0)
+        .sort((a, b) => b.at - a.at)[0]?.book;
+  if (read) {
+    const id = activeId(read.id);
+    return h`<section class="lying" data-k="lying"><a class="lying-book" href="#dm-${id}" aria-label="Открыть: ${read.title}">${tome(read)}</a><div><p class="light">Вы её читали</p><h2 style="font-family:${raw(faceOf(read))}">${read.title}</h2><p class="words"><a class="ink" href="#dm-${id}"><span>Открыть там, где закрыли</span></a><a class="ink" href="#start-${read.id}"><span>Титульный лист</span></a></p>${late(o)}</div></section>`;
+  }
   // A shelf never played from offers the story of one evening before all others.
   const first = last || books.length <= FEW ? undefined : books.find((b) => b.id === FIRST);
   if (last) {
@@ -77,7 +88,7 @@ function lyingBook(books: readonly ShelfBook[], o: Case): Html {
       ${heroesHere(o.mine)}</div></section>`;
   }
   return first
-    ? h`<section class="lying" data-k="first"><a class="lying-book" href="#start-${first.id}" aria-label="Раскрыть: ${first.title}">${tome(first)}</a><div><p class="light">Впервые за этим столом?</p><h2 style="font-family:${raw(faceOf(first))}">${first.title}</h2><p>Целая история на один вечер, для 3–5 игроков. С неё легче всего начать.</p><p class="words"><a class="ink" href="#start-${first.id}"><span>Раскрыть книгу</span></a></p>${late(o)}</div></section>`
+    ? h`<section class="lying" data-k="first"><a class="lying-book" href="#start-${first.id}" aria-label="Раскрыть: ${first.title}">${tome(first)}</a><div><p class="light">Впервые за этим столом?</p><h2 style="font-family:${raw(faceOf(first))}">${first.title}</h2><p>Целая история на один вечер, для 3–5 игроков${first.audience ? `, ${first.audience}` : ''}. С неё легче всего начать.</p><p class="words"><a class="ink" href="#start-${first.id}"><span>Раскрыть книгу</span></a></p>${late(o)}</div></section>`
     : o.late
       ? h`<section class="case-alone" data-k="late">${late(o)}</section>`
       : raw('');

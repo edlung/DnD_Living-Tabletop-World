@@ -32,8 +32,8 @@ export function markGiven(campaign: Campaign, chapter: number, line: number): vo
   if (!given(campaign).includes(mark)) store.set(givenKey(campaign), [...given(campaign), mark]);
 }
 
-/** «Что стол получает»: each line with its press, where the book can reach the phones. */
-export function rewardList(campaign: Campaign, chapter: Chapter, far: boolean): Html {
+/** «Что стол получает»: each line with its press; without phones the book writes the coins down itself. */
+export function rewardList(campaign: Campaign, chapter: Chapter): Html {
   const reward = chapter.reward ?? [];
   if (!reward.length) return h``;
   const out = given(campaign);
@@ -41,8 +41,7 @@ export function rewardList(campaign: Campaign, chapter: Chapter, far: boolean): 
   return h`<section class="evening-reward"><h3>Что стол получает</h3>
     <ul class="ticks reward-lines">${reward.map(
       (line, i) =>
-        h`<li><span>${line}</span>${far ? h`<button type="button" class="cast is-quiet reward-give ${done(i) ? 'is-given' : ''}" data-act="reward-give" data-chapter="${chapter.number}" data-line="${i}" aria-label="Выдать столу: ${line.slice(0, 60)}">${icon('scroll')}<span>${done(i) ? 'Выдано · ещё раз' : 'Выдать столу'}</span></button>` : ''}</li>`,
+        h`<li><span>${line}</span><button type="button" class="cast is-quiet reward-give ${done(i) ? 'is-given' : ''}" data-act="reward-give" data-chapter="${chapter.number}" data-line="${i}" aria-label="Выдать столу: ${line.slice(0, 60)}">${icon('scroll')}<span>${done(i) ? 'Выдано · ещё раз' : 'Выдать столу'}</span></button></li>`,
     )}</ul>
-    ${far ? '' : h`<p class="muted">Без связи с телефонами игроки записывают награду сами: «Найдено» и кошелёк на листе.</p>`}
   </section>`;
 }

@@ -40,7 +40,7 @@ test('another device opens the screen’s address and follows the book', async (
 
   // What the master lays on the table: the screen goes dark, then shows the book's cover again.
   await expect(table).toHaveAttribute('data-view', 'cover', { timeout: 15_000 });
-  await page.locator('.plates li[data-k="black"] button').click();
+  await page.locator('.leaf.r .words [data-act="cast"]', { hasText: 'Погасить свечи' }).click();
   await expect(table).toHaveAttribute('data-view', 'black', { timeout: 15_000 });
   await page.locator('.plates [data-view*="cover"]').click();
   await expect(table).toHaveAttribute('data-view', 'cover', { timeout: 15_000 });

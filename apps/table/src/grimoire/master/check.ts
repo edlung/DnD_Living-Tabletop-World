@@ -4,13 +4,14 @@ import { waysNamed, type Tone } from '../../dm/check-line.ts';
 import { optionName } from '../../dm/evening-extras.ts';
 import { heardWay } from '../../dm/heard-roll.ts';
 import { seatOf } from '../../dm/phones.ts';
-import { h, raw, type Html } from '../../html.ts';
+import { h, raw, store, type Html } from '../../html.ts';
 import { current, rollOnTable, show, type CheckCall, type PublicRoll } from '../../link.ts';
+import { fateOf } from '../../dm/check-fate.ts';
 import { newId } from '../../remote/hand.ts';
 import { recordRequest, requests } from '../../dm/roll-requests.ts';
 import { relayAvailable, sendTell } from '../../remote/relay.ts';
 import { tableRoom } from '../../remote/room.ts';
-import { roll, type RollSpec } from '../../roll.ts';
+import { roll, type RollResult, type RollSpec } from '../../roll.ts';
 import { abilityMod, saveBonus, skillBonus } from '../../sheet.ts';
 import { ABILITIES, ABILITY, SKILLS, signed } from '../../words.ts';
 import { face, ink, pageHead, seal, word } from '../kit.ts';
@@ -75,7 +76,8 @@ function draftFor(desk: Desk, from: string, ways: readonly Way[]): CheckDraft {
   const { draft } = desk.ui;
   if (draft?.from === from) return draft;
   const [first] = ways;
-  const made: CheckDraft = {
+  // What was written on this page before the master looked elsewhere stands on it still.
+  const made: CheckDraft = desk.drafts.get(from) ?? {
     from,
     way: first?.check ?? { kind: 'skill', skill: 'perception' },
     dc: first?.dc ?? 12,
@@ -145,16 +147,34 @@ export function checkCard(
           ),
         )}</p>`
       : raw('');
-  const names = desk.campaign.heroes
-    .filter((hero) => draft.heroes.includes(hero.key))
-    .map((hero) => figureName(hero.name));
   return h`<div class="card" data-k="check-${o.from}">${pageHead(
     free ? 'Проверка' : shortWay(draft.way),
     free ? 'Кто и что пробует сделать?' : `Сложность ${String(draft.dc)}. Кто пробует?`,
   )}<div class="how">${facesRow(desk, draft.heroes, draft.way)}<p class="words">${word({ act: 'g-who', data: { key: ALL } }, 'весь отряд', draft.heroes.length === desk.campaign.heroes.length)}</p>${words}
     ${free ? h`<p class="words">${[...dcs].sort((a, b) => a[0] - b[0]).map(([n, w]) => word({ act: 'g-dc', data: { n } }, h`<b>${n}</b> ${w}`, n === draft.dc))}</p>` : ''}
-    <div class="do1">${seal({ act: 'g-ask' }, names.length ? `${names.length > 1 ? 'Бросают' : 'Бросает'} ${list(names)}` : 'Выберите героя', 'die', { off: !names.length, big: true })}</div>
     ${bookSays(desk, o.text, o.step)}</div></div>`;
+}
+
+/** The check's great press, at the foot of its page: who throws, or on to what comes of it. */
+export function checkSeal(desk: Desk, from: string): Html {
+  const { asked, draft } = desk.ui;
+  if (asked && (asked.from === from || !from)) {
+    const all = !waitsForThrow(asked);
+    return ink(
+      { act: 'g-ask-done' },
+      !all ? 'Не надо броска' : asked.from ? 'Рассказано, дальше' : 'Рассказано, к шагу сцены',
+      { mark: all ? 'quill' : 'turn', extra: all ? 'main' : '' },
+    );
+  }
+  const names = desk.campaign.heroes
+    .filter((hero) => draft?.heroes.includes(hero.key))
+    .map((hero) => figureName(hero.name));
+  return seal(
+    { act: 'g-ask' },
+    names.length ? `Позвать бросать: ${list(names)}` : 'Выберите героя',
+    'die',
+    { off: !names.length, big: true },
+  );
 }
 
 export const list = (names: readonly string[]): string =>
@@ -193,6 +213,17 @@ function answersOf(desk: Desk, asked: Asked): ReadonlyMap<string, Answer> {
   );
 }
 
+/** What came of it where the step's words tell the two apart in one breath («Успех: … Провал: …»). */
+function toldApart(text: string, came: readonly Tone[]): Html {
+  const fate = fateOf(text);
+  const both = came.length > 1;
+  const half = (tone: 'won' | 'lost', name: string): Html => {
+    const words = came.includes(tone) ? fate[tone] : undefined;
+    return words ? h`<p class="came">${both ? h`<b>${name}</b> ` : ''}${words}</p>` : raw('');
+  };
+  return h`${half('won', 'Кто справился.')}${half('lost', 'Кто нет.')}`;
+}
+
 /** What came of it in the step's own words: only the half that came. */
 function cameOf(good: boolean, step: Item['step']): Html | null {
   if (!step?.won && !step?.lost) return null;
@@ -202,8 +233,19 @@ function cameOf(good: boolean, step: Item['step']): Html | null {
     : h`<p>${good ? 'Получилось: дайте герою то, чего он хотел.' : 'Не вышло, но история идёт дальше: пусть это чего-то стоит.'}</p>`;
 }
 
+/**
+ * How a table with its own dice says a throw: the number on the die, and the book adds the bonus, or the
+ * sum it has counted itself. Kept on the device: a table does it one way.
+ */
+const TOLD = 'grimoire:told';
+const toldAsSum = (): boolean => store.get<unknown>(TOLD, 'die') === 'sum';
+export const tellThrows = (way: string | undefined): void => {
+  store.set(TOLD, way === 'sum' ? 'sum' : 'die');
+};
+
 function askedCard(desk: Desk, asked: Asked, text: string, step: Item['step']): Html {
   const heroes = desk.campaign.heroes.filter((hero) => asked.heroes.includes(hero.key));
+  const sum = toldAsSum();
   const answers = answersOf(desk, asked);
   const lost = (hero: Hero) => answers.get(hero.key) === 'failed';
   const all = heroes.every((hero) => asked.got[hero.key] ?? lost(hero));
@@ -219,7 +261,7 @@ function askedCard(desk: Desk, asked: Asked, text: string, step: Item['step']): 
       return h`<li data-k="${hero.key}">${face(desk.look.face(hero.key))}<p><b>${hero.name}</b><small>${
         got
           ? kept === undefined
-            ? 'сумма со стола'
+            ? 'сумма с бонусом'
             : `${String(kept)} на кости, ${signed(got.modifier)}`
           : `бонус ${signed(bonus)}${WAITS[answers.get(hero.key) ?? 'none']}`
       }</small></p>${
@@ -227,18 +269,22 @@ function askedCard(desk: Desk, asked: Asked, text: string, step: Item['step']): 
           ? h`<strong class="${got.total >= asked.dc ? 'good' : 'bad'}">${got.total}</strong>${ink({ act: 'g-throw-again', data: { key: hero.key } }, 'Исправить', { extra: 'small' })}`
           : lost(hero)
             ? h`<strong class="bad">провал</strong>`
-            : h`<span class="throw-ways">${ink({ act: 'g-roll-for', data: { key: hero.key } }, 'Бросить здесь')}<label>или сумма вслух: <input data-told="${hero.key}" type="number" inputmode="numeric" min="-10" max="60" aria-label="Сумма, которую назвал игрок: ${hero.name}" /></label></span>`
+            : h`<span class="throw-ways"><label>${sum ? 'сумма: ' : 'на кубике: '}<input data-told="${hero.key}" type="number" inputmode="numeric" min="${sum ? -10 : 1}" max="${sum ? 60 : 20}" aria-label="${sum ? 'Сумма, которую назвал игрок' : 'Что выпало на кубике'}: ${hero.name}" /></label><span class="words">${ink({ act: 'g-told-set', data: { key: hero.key } }, 'Записать', { extra: 'small', key: 'set' })}${ink({ act: 'g-roll-for', data: { key: hero.key } }, 'Бросить здесь', { extra: 'small' })}</span></span>`
       }</li>`;
     })}</ul>
     <div class="how">${
       all
         ? h`<p class="fate ${good.length ? 'good' : 'bad'}">${good.length === heroes.length ? 'Успех' : good.length ? `Успех: ${list(good.map((x) => figureName(x.name)))}` : 'Неудача'}</p>`
-        : h`<p class="soft">На столе все смотрят на фигурку героя. Сложность видите только вы.</p>`
-    }${(all && cameOf(good.length > 0, step)) || bookSays(desk, text, step, came)}${all && !asked.from ? own(desk, good.length > 0) : ''}
-    ${ink({ act: 'g-ask-done' }, !all ? 'Не надо броска' : asked.from ? 'Рассказано, дальше' : 'Рассказано, к шагу сцены', { mark: all ? 'quill' : 'turn', extra: all ? 'main' : '' })}</div></div>`;
+        : h`${heroes.some((hero) => !asked.got[hero.key] && !seatOf(desk.campaign.id, hero.key)) ? h`<p class="words told-way" data-k="told-way"><span class="soft">Вписываю:</span> ${word({ act: 'g-told', data: { way: 'die' } }, 'кубик', !sum)}${word({ act: 'g-told', data: { way: 'sum' } }, 'сумму с бонусом', sum)}</p>` : ''}<p class="soft">Стол ждёт броска. Сложность видите только вы.</p>`
+    }${(all && cameOf(good.length > 0, step)) || h`${toldApart(text, came)}${bookSays(desk, text, step, came)}`}${all && !asked.from ? own(desk, good.length > 0) : ''}
+    </div></div>`;
 }
 
 // ---- The call and what comes of it ----
+/** Whether a called hero has not thrown yet. */
+export const waitsForThrow = (asked: Asked | null): boolean =>
+  asked?.heroes.some((hero) => !asked.got[hero]) ?? false;
+
 /** The words the TV says while the table waits: the roll and who makes it, never how hard it is. */
 function callFor(desk: Desk, draft: CheckDraft): CheckCall {
   const names = desk.campaign.heroes
@@ -294,6 +340,7 @@ function ask(desk: Desk): Asked | null {
     requests: sent,
   };
   desk.ui.asked = made;
+  desk.drafts.delete(draft.from);
   return made;
 }
 
@@ -325,16 +372,28 @@ export function rollFor(desk: Desk, key: string): void {
   });
 }
 
-/** A player threw a real die and said the sum: it stands as a throw does; true when a field held one. */
+/** A player threw a real die and said the number: it stands as a throw does; true when a field held one. */
 export function toldSum(desk: Desk, field: EventTarget | null): boolean {
   const { asked } = desk.ui;
   if (!asked || !(field instanceof HTMLInputElement)) return false;
   const key = field.dataset['told'];
-  const total = Math.round(Number(field.value));
-  if (!key || field.value.trim() === '' || !Number.isFinite(total)) return false;
+  const n = Math.round(Number(field.value));
+  const hero = desk.campaign.heroes.find((x) => x.key === key);
+  if (!key || !hero || field.value.trim() === '' || !Number.isFinite(n)) return false;
   const label = shortWay(asked.way);
-  const told = { label, formula: '', dice: [], modifier: 0, total, natural: null, mode: null };
-  desk.ui.asked = { ...asked, got: { ...asked.got, [key]: { ...told, id: newId() } } };
+  // No die shows more than twenty: that number was counted already.
+  const die = !toldAsSum() && n >= 1 && n <= 20;
+  const modifier = die ? bonusOf(hero, asked.way) : 0;
+  const told: RollResult = {
+    ...{ label, id: newId(), modifier, total: n + modifier, mode: null },
+    formula: die ? `1к20${modifier < 0 ? '' : '+'}${String(modifier)}` : '',
+    dice: die ? [{ sides: 20, value: n, dropped: false }] : [],
+    natural: !die ? null : n === 20 ? 'twenty' : n === 1 ? 'one' : null,
+  };
+  desk.ui.asked = { ...asked, got: { ...asked.got, [key]: told } };
+  // The table hears it as it hears a throw from a phone.
+  const { id: campaign } = desk.campaign;
+  rollOnTable({ campaign, hero: key, who: hero.name, title: label, result: told, told: true });
   return true;
 }
 
@@ -387,6 +446,11 @@ export function unasked(desk: Desk, thrown: PublicRoll): boolean {
 export function draftPress(desk: Desk, act: string, data: DOMStringMap): boolean {
   const { draft } = desk.ui;
   if (!draft) return false;
+  const written = (now: Partial<CheckDraft>): true => {
+    desk.ui.draft = { ...draft, ...now };
+    desk.drafts.set(draft.from, desk.ui.draft);
+    return true;
+  };
   if (act === 'g-who') {
     const key = data['key'] ?? '';
     const party = desk.campaign.heroes.map((hero) => hero.key);
@@ -398,17 +462,11 @@ export function draftPress(desk: Desk, act: string, data: DOMStringMap): boolean
         : draft.heroes.includes(key)
           ? draft.heroes.filter((x) => x !== key)
           : [...draft.heroes, key];
-    desk.ui.draft = { ...draft, heroes };
-    return true;
+    return written({ heroes });
   }
   if (act === 'g-way') {
     const dc = Number(data['dc'] ?? 0);
-    desk.ui.draft = { ...draft, way: wayOf(data['key'] ?? ''), dc: dc || draft.dc };
-    return true;
+    return written({ way: wayOf(data['key'] ?? ''), dc: dc || draft.dc });
   }
-  if (act === 'g-dc') {
-    desk.ui.draft = { ...draft, dc: Number(data['n'] ?? draft.dc) };
-    return true;
-  }
-  return false;
+  return act === 'g-dc' && written({ dc: Number(data['n'] ?? draft.dc) });
 }

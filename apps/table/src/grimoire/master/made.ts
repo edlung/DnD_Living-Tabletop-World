@@ -237,7 +237,7 @@ export function madeWay(desk: Desk): Html {
   return ink(
     { act: 'g-tab', data: { tab: 'made' } },
     first ? `Ждёт за дверью: ${first.who?.name ?? 'герой'}` : 'Герой игрока: портрет и история',
-    { mark: 'eye', key: 'made', ...(first ? { extra: 'main' } : {}) },
+    { mark: 'crown', key: 'made', ...(first ? { extra: 'main' } : {}) },
   );
 }
 

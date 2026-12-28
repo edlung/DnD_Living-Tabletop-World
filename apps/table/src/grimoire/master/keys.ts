@@ -1,4 +1,5 @@
 import type { Desk } from './desk.ts';
+import { turning } from './flip.ts';
 
 /** What the keys do while the book lies open; the reminder («Памятка») names them. */
 export interface KeyDeeds {
@@ -10,6 +11,8 @@ export interface KeyDeeds {
   readonly help: () => void;
 }
 
+const NEXT = ['ArrowRight', 'PageDown'];
+const BACK = ['ArrowLeft', 'PageUp'];
 const PAD: Readonly<Record<string, string>> = { Backspace: 'back', Enter: 'ok' };
 
 export function bindKeys(root: HTMLElement, desk: Desk, deeds: KeyDeeds): () => void {
@@ -46,11 +49,14 @@ export function bindKeys(root: HTMLElement, desk: Desk, deeds: KeyDeeds): () => 
       return;
     }
     // An open sheet scrolls by the keys; the page under it does not turn unseen.
-    if (ui.tab !== 'story' || ui.fight || ui.sheet !== null || at.closest('summary')) return;
-    if (event.key === 'ArrowRight' || event.key === 'PageDown') deeds.turn(1);
-    else if (event.key === 'ArrowLeft' || event.key === 'PageUp') deeds.turn(-1);
-    // A control in focus keeps these two for itself.
-    else if (at.closest('button, a')) return;
+    if (ui.tab !== 'story' || ui.fight || ui.sheet !== null) return;
+    // A key that is held leafs on page by page, not through the whole book at once.
+    const step = NEXT.includes(event.key) ? 1 : BACK.includes(event.key) ? -1 : null;
+    if (step !== null) {
+      if (!event.repeat || !turning()) deeds.turn(step);
+    }
+    // A control in focus keeps these two for itself: a line that unfolds too, but the arrows turn the page.
+    else if (at.closest('button, a, summary')) return;
     else if (event.key === 'Enter') deeds.next();
     else if (event.code === 'Space') {
       event.preventDefault();

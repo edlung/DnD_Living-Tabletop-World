@@ -135,6 +135,10 @@ export interface TvState {
   readonly view: TvView;
   readonly call: CheckCall | null;
   readonly seq: number;
+  /** What was shown before was a slip: whoever or whatever came with it leaves the table too. */
+  readonly undone?: true;
+  /** An evening begins or goes on: whoever stood on the table last time has left it. */
+  readonly fresh?: true;
 }
 
 export interface PublicRoll {
@@ -146,6 +150,8 @@ export interface PublicRoll {
   /** A player's roll from the relay (ADR 0077): whose it is, and what is rolled, for the TV. */
   readonly who?: string;
   readonly title?: string;
+  /** A real die fell on the real table: the screen says the number and throws nothing. */
+  readonly told?: true;
 }
 
 type Message =
@@ -306,8 +312,16 @@ window.addEventListener('message', (event: MessageEvent) => {
 });
 
 /** The DM sends a picture to the TV (and to the small table in the book). */
-export function show(campaign: string, view: TvView, call: CheckCall | null = null): TvState {
-  const state: TvState = { campaign, view, call, seq: (current(campaign)?.seq ?? 0) + 1 };
+export function show(
+  campaign: string,
+  view: TvView,
+  call: CheckCall | null = null,
+  mark?: 'undone' | 'fresh',
+): TvState {
+  const state: TvState = {
+    ...{ campaign, view, call, seq: (current(campaign)?.seq ?? 0) + 1 },
+    ...(mark ? { [mark]: true } : {}),
+  };
   remember(state);
   send({ ltw: MARK, type: 'state', state });
   bus.dispatchEvent(new CustomEvent('state', { detail: state }));

@@ -78,6 +78,15 @@ function passagesOf(campaign: Campaign, step: Step): Item['passages'] {
       ];
     case 'end':
       return [...when, ...passage('say', step.bridge), ...passage('text', step.text)];
+    case 'clue': {
+      // What the heroes see is read aloud: a master who only leafs through must not miss it.
+      const look = campaign.clues.find((c) => c.key === step.clue)?.appearance;
+      return [
+        ...when,
+        ...(look && !step.text?.includes(look) ? passage('aloud', look) : []),
+        ...passage('text', step.text),
+      ];
+    }
     default:
       return [...when, ...passage('text', step.text)];
   }
@@ -126,7 +135,10 @@ export function itemsOf(campaign: Campaign, leaf: Leaf): Item[] {
     const chapter = chapterOf(campaign, leaf.chapter);
     if (!chapter) return [];
     const page = `${chapter.key}:opening`;
+    // The story begins with the first look at its world: the evening's own words go on from there.
+    const first = chapter === campaign.chapters[0] ? campaign.world.opening : undefined;
     return [
+      ...(first ? [words('aloud', page, null, first)] : []),
       ...(chapter.readAloud ? [words('aloud', page, null, chapter.readAloud)] : []),
       ...(chapter.steps ?? []).map((step, i) => stepItem(campaign, page, step, i)),
     ];
@@ -168,12 +180,19 @@ export function itemsOf(campaign: Campaign, leaf: Leaf): Item[] {
 }
 
 /**
- * The first step not played yet; the last one when all are. A step that waits for the table to come to
- * it («если с ним заговорят») is never the next one: the evening goes on past it.
+ * The step the evening goes on from: the first one not played after the last that was; the last one when
+ * nothing is left. A step the table went past stays unmarked behind it and does not call the book back. A
+ * step that waits for the table to come to it («если с ним заговорят») is never the next one, nor does it
+ * say how far the evening has come.
  */
 export function nextItem(items: readonly Item[], played: readonly number[]): number {
+  const done = (item: Item) => item.n !== null && played.includes(item.n);
+  let after = 0;
+  items.forEach((item, i) => {
+    if (done(item) && !item.optional) after = i + 1;
+  });
   const at = items.findIndex(
-    (item) => item.n !== null && !item.optional && !played.includes(item.n),
+    (item, i) => i >= after && item.n !== null && !item.optional && !done(item),
   );
   return at >= 0 ? at : Math.max(0, items.length - 1);
 }

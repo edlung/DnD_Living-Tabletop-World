@@ -30,6 +30,7 @@ import { afterEvening } from './evening-save.ts';
 import { bindDiaries, diariesMarkup } from './diaries-ui.ts';
 import { paceOf, type Pace } from './pace.ts';
 import { toldLast, toldTonight, type Told } from './told.ts';
+import type { Toast } from './toast.ts';
 
 /**
  * The evening's log in the DM's book (offline Stage 1380, ADR 0082): it listens to what the book
@@ -196,8 +197,15 @@ export function paceAt(campaign: Campaign, leaf: Leaf, now = Date.now()): Pace |
   return chapter && started !== null ? paceOf(chapter, leaf.page, started, now) : null;
 }
 
+/** So long the way back from an evening begun or closed stands in a notice. */
+export const WAY_BACK_MS = 20_000;
+
 export interface BookJournal {
-  /** A spread opened: a story's spread is written while an evening goes on. */
+  /**
+   * The table is at this spread of the story: written while an evening goes on, once until the table is
+   * somewhere else. Before the evening it is what lies open, and becomes its first line. Pages the
+   * master only leafs through are not told here: the leaf of the evening is shown to the players.
+   */
   readonly visit: (leaf: Leaf) => void;
   /**
    * The book's presses: «С этой минуты» (`pace-reset`: the count begins so that this scene is on
@@ -213,16 +221,12 @@ export function bindJournal(
   dm: HTMLElement,
   campaign: Campaign,
   leaves: readonly Leaf[],
-  toast: (text: string, action?: { label: string; run: () => void }) => void,
+  toast: Toast,
   /** The book draws its page again (an evening ended or taken out under it). */
   redraw: () => void,
   {
-    lastBegins = true,
     remind = true,
-  }: {
-    readonly lastBegins?: boolean;
-    /** A book that offers it on a page says nothing. */ readonly remind?: boolean;
-  } = {},
+  }: { /** A book that offers it on a page says nothing. */ readonly remind?: boolean } = {},
 ): BookJournal {
   const open = (opener: HTMLElement | null) => {
     openJournal(dm, campaign, leaves, opener, redraw, toast);
@@ -255,16 +259,9 @@ export function bindJournal(
     if (state.view.kind === 'cover' || state.view.kind === 'black') return;
     // The heroes' cards wait for the players before the first word.
     if (state.view.kind === 'seats') return;
-    // «Итог вечера» and «Конец истории» close an evening: shown after its end, they begin no new
-    // one (playtest 2026-12-09, finding 14). «В прошлый раз» does, unless the book begins an
-    // evening by a press of its own and reads it while the players sit down.
-    const told = state.view.kind === 'told' && (state.view.mark !== 'last' || !lastBegins);
-    write(
-      campaign,
-      'tv',
-      `На столе: ${viewLabel(campaign, state.view)}`,
-      told ? { begins: false } : {},
-    );
+    // Nothing that is shown begins an evening (2026-12-28: «Представить столу», pressed by a slip while
+    // the evening was prepared, began one): the master begins it by its own seal, or with a fight.
+    write(campaign, 'tv', `На столе: ${viewLabel(campaign, state.view)}`, { begins: false });
   });
   const offRoll = onRoll(campaign.id, (roll) => {
     const who = roll.who ? `${roll.who}: ` : '';
@@ -292,13 +289,17 @@ export function bindJournal(
     // The table as it was before the evening stays among the device's copies (offline Stage 1540).
     void takeCopy('evening');
     const start = evenings(journalOf(campaign)).at(-1)?.[0]?.at;
-    toast('Вечер начат: книга пишет летопись и считает время.', {
-      label: 'Это проба',
-      run: () => {
-        if (start !== undefined) dropEvening(campaign, start);
-        redraw();
+    toast(
+      'Вечер начат: книга пишет летопись и считает время.',
+      {
+        label: 'Это проба',
+        run: () => {
+          if (start !== undefined) dropEvening(campaign, start);
+          redraw();
+        },
       },
-    });
+      WAY_BACK_MS,
+    );
   });
   const story = (leaf: Leaf): number | null =>
     leaf.kind === 'chapter' || leaf.kind === 'scene' || leaf.kind === 'ending'
@@ -310,7 +311,11 @@ export function bindJournal(
     open,
     visit: (leaf) => {
       const chapter = story(leaf);
-      if (chapter !== null) scene(leaf, chapter, false);
+      if (chapter === null) return;
+      const lines = journalOf(campaign);
+      const tonight = eveningOn(lines) ? (evenings(lines).at(-1) ?? []) : [];
+      const last = [...tonight].reverse().find((line) => line.kind === 'scene');
+      if (last?.leaf !== leafKey(leaf)) scene(leaf, chapter, false);
     },
     press: (act, leaf, index) => {
       if (act === 'evening-end') {

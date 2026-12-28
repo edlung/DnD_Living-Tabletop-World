@@ -5,7 +5,6 @@ import { guidesOf } from '../../dm/master-sheet.ts';
 import { happened, selection } from '../../dm/outcome.ts';
 import { rewardList } from '../../dm/reward.ts';
 import { chosenLevel } from '../../party.ts';
-import { relayAvailable } from '../../remote/relay.ts';
 import { h, paragraphs, raw, type Html } from '../../html.ts';
 import { hush, ink } from '../kit.ts';
 import { ownOutcome } from './own-words.ts';
@@ -52,7 +51,7 @@ export function turnMark(campaign: Campaign, n: number, at: number): Html {
 /** At an evening's end: what is taken away, the rest, and the roads beside the main one. */
 export function besides(campaign: Campaign, chapter: Chapter): Html {
   const guides = guidesOf(chapter);
-  return h`${rewardList(campaign, chapter, relayAvailable())}
+  return h`${rewardList(campaign, chapter)}
     ${chapter.rest ? h`<p><b>Когда отдохнуть.</b> ${chapter.rest}</p>` : ''}
     ${ownOutcome(campaign, chapter)}
     ${discoveryFork(campaign, chapter.number)}${decisionFork(campaign, chapter.number)}

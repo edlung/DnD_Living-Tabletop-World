@@ -50,7 +50,7 @@ async function longLetter(page: Page, context: BrowserContext) {
   await page.locator('details[data-k="give-others"] summary').click();
   await seen(page, '[data-act="g-gift"]:has-text("Лист глубины и запаса")').first().click();
   await expect(page.locator('.leaf.r .note h3')).toHaveText('Лист глубины и запаса');
-  const lay = seen(page, '.leaf.r .do1 [data-act="cast"]');
+  const lay = seen(page, '.leaf.r .act [data-act="cast"]');
   await lay.click();
   await expect(page.locator('.toasts')).toContainText('страница 1 из');
   const paper = tv.locator('.t-letter');

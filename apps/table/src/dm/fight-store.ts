@@ -10,7 +10,7 @@ import type { Campaign, Encounter } from '../data.ts';
 import { store } from '../html.ts';
 import { screenFighter } from '../remote/screen.ts';
 import { struckOf } from '../remote/struck.ts';
-import { current, show, type Fighter, type FightState } from '../link.ts';
+import { current, show, type Fighter, type FightState, type TvView } from '../link.ts';
 import { armourOf, byMaster, healthOf, keepByMaster, type ByMaster } from './hero-health.ts';
 import {
   freshFight,
@@ -39,6 +39,18 @@ const fights = new Map<string, Local>();
 const keyOf = (campaign: Campaign, encounter: string) =>
   // Per party size: a table of five fights other foes than a table of three (offline Stage 1300).
   `${campaign.id}:${String(campaign.heroes.length)}:${encounter}`;
+
+/** What the table looked at when a fight was laid out: it comes back when the fight ends. */
+const beforeKey = (campaign: string): string => `beforefight:${campaign}`;
+export function keepBefore(campaign: string, view: TvView): void {
+  store.set(beforeKey(campaign), view);
+}
+/** Only a picture of a place or of a moment is worth coming back to. */
+export function viewBefore(campaign: string): TvView | null {
+  const was = store.get<TvView | null>(beforeKey(campaign), null);
+  store.drop(beforeKey(campaign));
+  return was?.kind === 'scene' || was?.kind === 'title' ? was : null;
+}
 
 /** The newest status each hero's phone sent while the book was open (ADR 0078 §4). */
 const heard = new Map<string, HeroStatus>();
@@ -102,6 +114,15 @@ export function local(campaign: Campaign, encounter: Encounter): Local {
     fights.set(key, found);
   }
   return found;
+}
+
+/** The fights are read from the device again: a rehearsal has put them back. */
+export function rereadFights(campaign: Pick<Campaign, 'id'>): void {
+  for (const key of [...fights.keys()])
+    if (key.startsWith(`${campaign.id}:`)) {
+      fights.delete(key);
+      steps.delete(key);
+    }
 }
 
 function savedFight(campaign: Campaign, encounter: Encounter): Local | null {

@@ -119,7 +119,9 @@ test('a roll before the evening is a trial; a rest is called from the scene that
   await leafTo(page, '.spread > .leaf.l .st:has-text("отдых")');
   await tool(page, 'rest');
   await press(page, '[data-act="g-rest"][data-long="0"]');
-  await expect(seen(page, '.toast').last()).toContainText(/телефон/i, { timeout: 10_000 });
+  await expect(seen(page, '.toast').last()).toContainText('Час у огня прошёл', {
+    timeout: 10_000,
+  });
   // The table sees the camp, and one press brings the scene back.
   await expect(tv.locator('.tv')).toHaveAttribute('data-view', 'scene');
   await press(page, '[data-act="g-goon"]');

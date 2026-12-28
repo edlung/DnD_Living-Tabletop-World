@@ -162,7 +162,7 @@ test('the sheets of paper wear the book’s letters', async ({ page }) => {
     .first()
     .evaluate((x) => getComputedStyle(x).fontFamily);
   expect(face).not.toContain('serif, serif');
-  await page.getByText('Раздатки').click();
+  await page.getByRole('checkbox', { name: /Раздатки/ }).check();
   await expect(page.locator('.handout-page').first()).toBeVisible();
   await page.getByRole('link', { name: 'К книге' }).click();
   await expect(page.locator('.bk')).toBeVisible();

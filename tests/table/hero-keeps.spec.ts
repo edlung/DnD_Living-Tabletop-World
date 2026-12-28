@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { toPage } from './evening-steps.ts';
+import { playHere, toPage } from './evening-steps.ts';
 import { linkedPhone, openHero } from './hero-phone.ts';
 import { closeThrow, landed, leaf, notesRead } from './phone-sheet.ts';
 import { heroCode, openBook, press, seen, tab } from './the-book.ts';
@@ -116,6 +116,7 @@ test('the diary keeps the player’s own notes and name; the book takes the name
   await tab(page, 'gather');
   await press(page, '[data-act="g-begin"]');
   await toPage(page, 1, 1);
+  await playHere(page);
   await tab(page, 'journal');
   await seen(page, '[data-act="evening-end"]').first().click();
   await expect(phone.locator('.hero-annals details')).toHaveCount(1, { timeout: 15_000 });

@@ -75,7 +75,7 @@ test('the master chooses for a hero without a phone, and the phone that comes la
 }) => {
   const errors = await openBook(page);
   await fourth(page);
-  const hp = page.locator('.hero-page .mend-row b');
+  const hp = page.locator('.hero-page .mend-row:not(.purse-row) b');
   const before = Number(/\d+/.exec(await hp.innerText())?.[0]);
   await press(page, '.hero-page [data-act="hero-rise"]');
   const slip = page.getByRole('dialog', { name: 'Герой вырос' });

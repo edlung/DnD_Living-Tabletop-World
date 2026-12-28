@@ -23,9 +23,10 @@
   .corner {
     display: none;
   }
-  /* Only the end of the ribbon looks out between the two words at the head. */
+  /* Only the end of the ribbon looks out at the page's edge, beside the words at its head. */
   .bk .leaf .ribbon {
-    right: calc(50% - 9px);
+    right: auto;
+    left: 2px;
     top: -8px;
     width: 18px;
     height: 46px;
@@ -117,7 +118,14 @@
   .maybe {
     padding-left: 44px;
   }
-  .maybe .tick {
+  .st .tick,
+  .st .num {
+    left: 0;
+    width: 28px;
+    height: 28px;
+  }
+  .st.maybe .tick,
+  .st.maybe .num {
     left: 8px;
   }
   .maybe.on::before {

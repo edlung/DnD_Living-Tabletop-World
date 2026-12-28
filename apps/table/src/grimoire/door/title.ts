@@ -3,7 +3,7 @@ import { eveningOn, evenings, journalOf } from '../../dm/journal.ts';
 import { booksHere, meetFaces } from '../../faces.ts';
 import { activeId, addGroup, bookOf, groupOf, groupsOf, inGroup } from '../../groups.ts';
 import { givenName } from '../../hero-names.ts';
-import { h, must, type Html } from '../../html.ts';
+import { h, must, type Html, store } from '../../html.ts';
 import { openTvWindow } from '../../link.ts';
 import { nativeApp } from '../../native.ts';
 import { openBook, removeBook, type ShelfBook } from '../../packs/library.ts';
@@ -31,6 +31,14 @@ import { fit, tome } from './shelf.ts';
  * group of players it lies open, and whether it opens without the internet.
  */
 const heldOf = (id: string) => evenings(journalOf({ id }));
+/** When the book was last opened by a master, an evening or not. */
+export const readAt = (book: string): number =>
+  Math.max(
+    0,
+    ...groupsOf(book).map((group) =>
+      store.get<number>(`meta:read:${group.n ? `${book}.${String(group.n)}` : book}`, 0),
+    ),
+  );
 /** When a table last sat over this book, of any of its groups; 0 before the first evening. */
 export const startedAt = (book: string): number =>
   Math.max(
@@ -157,7 +165,7 @@ function mountTitle(host: HTMLElement, book: ShelfBook, campaign: Campaign): () 
       ${ornament('line')}
       ${book.intent ? h`<p class="pitch">${book.intent}</p>` : ''}
       <p class="soft">${lengthOfStory(campaign) || told(campaign.chapters.length)}${forWhom(sizes, campaign.solo === true)}.${stopped ? (on ? ` Идёт вечер «${stopped}».` : ` Сыграно: ${told(held.length)}, ${over ? 'история рассказана' : `остановились на вечере «${stopped}»`}.`) : ''}</p>
-      ${led ? h`<div class="ways">${seal({ act: 'lead' }, 'Повести сюда героев', 'candle', { big: true, key: 'lead' })}</div><p class="soft">Герои книги «${led.title}»${held.length ? '. Здесь уже играют, поэтому для них откроется новый стол этой книги' : ''}.</p>` : playerOnly() ? '' : h`<div class="ways">${seal({ act: 'dm' }, last ? 'Открыть на закладке' : book.source === 'own' ? 'Открыть книгу' : 'Вести вечер', 'candle', { big: true, key: 'dm' })}${seal({ act: 'tv' }, 'Стол на телевизор', 'eye', { big: true, key: 'tv' })}</div>${over ? h`<p class="words">${ink({ act: 'go-on' }, 'Повести героев в другую книгу', { mark: 'party' })}</p>` : ''}`}
+      ${led ? h`<div class="ways">${seal({ act: 'lead' }, 'Повести сюда героев', 'candle', { big: true, key: 'lead' })}</div><p class="soft">Герои книги «${led.title}»${held.length ? '. Здесь уже играют, поэтому для них откроется новый стол этой книги' : ''}.</p>` : playerOnly() ? '' : h`<div class="ways">${seal({ act: 'dm' }, last ? 'Открыть на закладке' : book.source === 'own' ? 'Открыть книгу' : 'Вести вечер', 'candle', { big: true, key: 'dm' })}${seal({ act: 'tv' }, 'Стол на телевизор', 'eye', { big: true, key: 'tv' })}</div>${on ? '' : h`<p class="words">${ink({ act: 'read' }, 'Почитать самому', { mark: 'quill', key: 'read' })}</p>`}${over ? h`<p class="words">${ink({ act: 'go-on' }, 'Повести героев в другую книгу', { mark: 'party' })}</p>` : ''}`}
       ${playerOnly() || held.length ? '' : suits(book)}
       <section data-k="who"><h2>Сесть за героя</h2>
       <ul class="${cx('who-sits', heroes.length > 5 && 'is-many')}" style="--n:${heroes.length}">${heroes.map((hero) => h`<li data-k="${hero.key}"><a href="#player-${id}-${hero.key}">${face(look.face(hero.key) ?? hero.img?.thumb ?? null)}<b>${givenName(id, hero.key) ?? hero.name}</b></a></li>`)}</ul></section>
@@ -190,7 +198,8 @@ function mountTitle(host: HTMLElement, book: ShelfBook, campaign: Campaign): () 
       location.hash = 'start';
     }
     if (act === 'lead') location.hash = `dm-${tableFor(book.id)}`;
-    if (act === 'dm') location.hash = `dm-${activeId(book.id)}`;
+    if (act === 'read') keepTab(activeId(book.id), 'story');
+    if (act === 'dm' || act === 'read') location.hash = `dm-${activeId(book.id)}`;
     if (act === 'tv') void openTvWindow(activeId(book.id));
     if (act === 'keep') void keep();
     if (act === 'file') {

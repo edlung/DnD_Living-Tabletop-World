@@ -10,6 +10,13 @@ import { write } from './fight-state.ts';
  * rules are tested.
  */
 
+/** Nobody has acted yet: the order may still be anything. */
+export const orderIsFresh = (state: FightState): boolean =>
+  state.round === 1 &&
+  state.turn === 0 &&
+  !state.log?.some((line) => line.public) &&
+  !state.fighters.some((x) => x.walked);
+
 /**
  * An initiative typed by the DM: the order follows it, the turn stays with the figure that has it —
  * unless nobody has acted yet: then the first of the new order begins (a table with real dice types
@@ -24,12 +31,7 @@ export function setInitiative(state: FightState, id: string, init: number): Figh
     .map((x, at) => ({ x: x.id === id ? { ...x, init: value } : x, at }))
     .sort((a, b) => b.x.init - a.x.init || a.at - b.at)
     .map((entry) => entry.x);
-  const fresh =
-    state.round === 1 &&
-    state.turn === 0 &&
-    !state.log?.some((line) => line.public) &&
-    !state.fighters.some((x) => x.walked);
-  const turn = fresh
+  const turn = orderIsFresh(state)
     ? 0
     : Math.max(
         0,

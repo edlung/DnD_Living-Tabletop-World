@@ -47,8 +47,8 @@ const headFaults = (page: Page): Promise<string[]> =>
 test('every link at the head of the board can be read and pressed', async ({ page }) => {
   const errors = await startFight(page);
   const links = page.locator('.leaf.r .run .ink');
-  // Without a screen the last of them is the longest.
-  await expect(links).toHaveText(['Шаг назад', 'Как вести', 'Ход боя', 'Открыть на телевизоре']);
+  // Without a screen the last of them offers one.
+  await expect(links).toHaveText(['Шаг назад', 'Сцена', 'Как вести', 'Ход боя', 'На телевизор']);
   for (const [width, height] of [
     [701, 900],
     [768, 1024],

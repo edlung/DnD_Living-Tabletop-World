@@ -71,6 +71,22 @@
   width: 64px;
   height: 64px;
 }
+/* What the open card is for: between the page that scrolls and the seals, in view however long the page is. */
+.act {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  min-height: 48px;
+  padding: 2px 4px 0;
+  border-top: 1px dotted rgba(var(--red-rgb), 0.4);
+}
+/* The left page says it already; where the book is held one page at a time it is said here too. */
+@media (min-width: 701px) {
+  .again {
+    display: none;
+  }
+}
 .do1 {
   display: flex;
   flex-wrap: wrap;
@@ -163,8 +179,10 @@
 .who4 .on b {
   color: var(--red);
 }
-.who4 button:hover .face {
-  box-shadow: 0 0 0 4px var(--red);
+.who4 button:hover b {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
 }
 /* A narrow page: five stand in one row while their names fit, six in two even ones. */
 @media (max-width: 1100px) {

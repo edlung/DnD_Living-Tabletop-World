@@ -420,3 +420,19 @@
 .attack-rolls .ref {
   min-height: 28px;
 }
+/* The numbers of a fighter stand in one row where the page has room for it. */
+.slip-stats > .slip-hp {
+  max-width: 13em;
+}
+/* One line under a fighter's name, as tall whatever it says: how far, whose turn, what was done. */
+.standing {
+  display: flex;
+  align-items: center;
+  min-height: 2.7em;
+  color: var(--ink-2);
+  font: italic 400 1em/1.25 var(--txt);
+}
+.bk .standing.slip-notice {
+  padding: 2px 12px;
+  color: var(--pale-2);
+}

@@ -42,18 +42,21 @@
 
 /* The rows of the right page have their names, with a note in the margin or without one. */
 .leaf.r {
-  grid-template-rows: 30px minmax(0, 1fr) auto auto;
+  grid-template-rows: 30px minmax(0, 1fr) auto auto auto;
 }
-.leaf.r > .marg {
+.leaf.r > .act {
   grid-row: 3;
 }
-.leaf.r > .rfoot {
+.leaf.r > .marg {
   grid-row: 4;
+}
+.leaf.r > .rfoot {
+  grid-row: 5;
 }
 /* The sheet lies on the page, not on its foot: the seals under it stay at hand. */
 .loose {
   position: absolute !important;
-  grid-area: 1 / 1 / 4 / 2;
+  grid-area: 1 / 1 / 5 / 2;
   inset: -2px -6px 6px;
   z-index: 3;
   display: grid;
@@ -81,7 +84,7 @@
   }
 }
 /* What it covers is neither read out nor reached by a key, and keeps its line. */
-.with-sheet .leaf.r > :is(.run, .body, .marg) {
+.with-sheet .leaf.r > :is(.run, .body, .act, .marg) {
   visibility: hidden;
   transition: visibility 0s 0.2s;
 }

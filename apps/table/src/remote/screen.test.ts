@@ -88,6 +88,25 @@ describe('what the book shows to a TV on another device', () => {
     });
   });
 
+  it('carries a picture that was taken back, and a number said aloud, as they are', () => {
+    const back = { campaign: 'lighthouse', seq: 3, view: { kind: 'cover' }, call: null };
+    expect(readScreenState({ ...back, undone: true }, 'lighthouse')).toEqual({
+      ...back,
+      undone: true,
+    });
+    expect(readScreenState({ ...back, undone: 'yes' }, 'lighthouse')).toEqual(back);
+    const die = { sides: 20, value: 13 };
+    const said = { id: 'abc', label: 'Атлетика', formula: '1к20+2', dice: [die], modifier: 2 };
+    const result = { ...said, total: 15, natural: null, mode: null };
+    expect(readScreenRoll({ campaign: 'lighthouse', result, told: true }, 'lighthouse')?.told).toBe(
+      true,
+    );
+    // A sum with no die behind it cannot be counted again: the far screen leaves it out.
+    expect(
+      readScreenRoll({ campaign: 'lighthouse', result: { ...result, dice: [] } }, 'lighthouse'),
+    ).toBeNull();
+  });
+
   it('refuses another book, an unknown view, a foreign picture and numbers out of range', () => {
     const base = { campaign: 'lighthouse', seq: 1, call: null };
     expect(readScreenState({ ...base, view: { kind: 'cover' } }, 'other')).toBeNull();

@@ -33,7 +33,7 @@ test('«Шаг назад» takes back a damage, a turn and a figure taken out',
   await typed(page, 'damage', '4');
   await expect(hitPoints(page)).not.toHaveText(full);
   await undo.click();
-  await expect(slip(page).locator('.slip-notice')).toContainText('Отменено:');
+  await expect(page.locator('.leaf.l .slip-notice')).toContainText('Отменено:');
   await figure(page, 'hostile').click();
   await expect(hitPoints(page)).toHaveText(full);
   await expect(undo).toBeDisabled();
@@ -42,7 +42,7 @@ test('«Шаг назад» takes back a damage, a turn and a figure taken out',
   await expect(acting(page)).not.toHaveAttribute('data-id', first);
   await undo.click();
   await expect(acting(page)).toHaveAttribute('data-id', first);
-  await expect(slip(page).locator('.slip-notice')).toContainText('переход хода');
+  await expect(page.locator('.leaf.l .slip-notice')).toContainText('переход хода');
 
   const figures = await turns(page).count();
   await figure(page, 'hostile').click();

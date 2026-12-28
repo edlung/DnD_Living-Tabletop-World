@@ -16,6 +16,8 @@ import { tableRoom } from '../remote/room.ts';
 import { optionName } from './evening-extras.ts';
 import { restByDm } from './fight-store.ts';
 import { write as writeJournal } from './journal.ts';
+import { putInBag, wholeDice } from './hero-bag.ts';
+import { seatOf } from './phones.ts';
 import { coinsEach, markGiven } from './reward.ts';
 
 /**
@@ -173,13 +175,13 @@ function giftDraft() {
 function handSlip(campaign: Campaign, target: HTMLElement): void {
   const hero = campaign.heroes.find((x) => x.key === target.dataset['hero']);
   if (!hero) return;
-  const body = h`<div class="hand-form">
+  const body = (phone: boolean) => h`<div class="hand-form">
     <label class="note-field"><span>Находка</span><input type="text" name="found" maxlength="${NAME_MAX}" autocomplete="off" placeholder="Что герой получил" /></label>
     <label class="note-field"><span>Что это (необязательно)</span><input type="text" name="about" maxlength="${NOTE_MAX}" autocomplete="off" /></label>
     <div class="hand-coins"><label class="note-field"><span>Монеты</span><input type="number" name="coins" inputmode="numeric" min="0" max="${MAX_COINS}" step="1" autocomplete="off" /></label>
       <span class="hand-picks" role="group" aria-label="Какие монеты">${COINS.map(
         (coin) =>
-          h`<button type="button" data-pick="coin" data-value="${coin.id}" aria-pressed="${String(coin.id === 'gp')}" title="${coin.name}">${coin.short}</button>`,
+          h`<button type="button" data-pick="coin" data-value="${coin.id}" aria-pressed="${String(coin.id === 'gp')}">${coin.name}</button>`,
       )}</span></div>
     <label class="note-field"><span>Записка герою</span><textarea name="note" maxlength="${NOTE_TEXT_MAX}" rows="3"></textarea></label>
     ${
@@ -187,10 +189,14 @@ function handSlip(campaign: Campaign, target: HTMLElement): void {
         ? h`<label class="note-field"><span>Раздатка из книги</span><select name="handout"><option value="">— не передавать —</option>${campaign.handouts.map((x) => h`<option value="${x.key}">${x.title}</option>`)}</select></label>`
         : raw('')
     }
-    <p class="note-hint">Убедитесь, что лист героя открыт только у нужного игрока. Если открыто несколько копий, передача остановится. Находка и монеты добавятся сразу.</p>
+    <p class="note-hint">${phone ? 'Вещь и монеты лягут в лист героя сразу. Лист должен быть открыт на одном телефоне.' : 'Телефона у игрока нет. Монеты, вещи и письма запомнит книга: они лежат на странице героя, на закладке «Герои».'}</p>
   </div>`;
   const draft = giftDraft();
-  openSlip(target, 'hand-slip', 'Передать игроку', hero.name, body, 'Передать', (slip) => {
+  // Without a phone the book itself keeps what the hero was given.
+  const phone = relayAvailable() && seatOf(campaign.id, hero.key) > 0;
+  const send = phone ? 'Передать' : 'Записать за героем';
+  const title = phone ? 'Передать игроку' : 'Записать за героем';
+  openSlip(target, 'hand-slip', title, hero.name, body(phone), send, (slip) => {
     const field = (name: string) =>
       slip.layer.querySelector<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>(
         `[name="${name}"]`,
@@ -225,13 +231,26 @@ function handSlip(campaign: Campaign, target: HTMLElement): void {
       slip.say('Заполните хотя бы одно: находку, монеты, записку или лист из книги.');
       return;
     }
+    const writtenDown = (why: string) => {
+      putInBag(campaign, hero.key, gift);
+      draft.sent();
+      slip.close();
+      writeJournal(campaign, 'note', `Передано герою ${hero.name}: ${words}`, { begins: false });
+      window.dispatchEvent(
+        new CustomEvent('ltw-bag', {
+          detail: `${why}${hero.name}: ${words}. Записано на странице героя.`,
+        }),
+      );
+    };
+    if (!phone) {
+      writtenDown('');
+      return;
+    }
     slip.sending('Передаём…');
     void sendPersonalGift(tableRoom(campaign.id), campaign.id, hero.key, { ...gift }).then(
       (result) => {
         if (result === 'absent') {
-          slip.say(
-            'Лист героя не подключён. Попросите игрока открыть или обновить лист и повторите отправку.',
-          );
+          writtenDown('Лист героя закрыт. ');
           return;
         }
         if (result === 'ambiguous') {
@@ -247,7 +266,7 @@ function handSlip(campaign: Campaign, target: HTMLElement): void {
           return;
         }
         draft.sent();
-        slip.done('Отправлено на один лист. Прочтение не подтверждено.');
+        slip.done(`Ушло на телефон: ${hero.name}.`);
         writeJournal(campaign, 'note', `Передано герою ${hero.name}: ${words}`);
       },
     );
@@ -345,9 +364,9 @@ function rewardSlip(campaign: Campaign, target: HTMLElement): void {
     <div class="hand-coins"><label class="note-field"><span>Монеты каждому</span><input type="number" name="coins" inputmode="numeric" min="0" max="${MAX_COINS}" step="1" autocomplete="off" value="${each ? String(each.n) : ''}" /></label>
       <span class="hand-picks" role="group" aria-label="Какие монеты">${COINS.map(
         (coin) =>
-          h`<button type="button" data-pick="coin" data-value="${coin.id}" aria-pressed="${String(coin.id === (each?.coin ?? 'gp'))}" title="${coin.name}">${coin.short}</button>`,
+          h`<button type="button" data-pick="coin" data-value="${coin.id}" aria-pressed="${String(coin.id === (each?.coin ?? 'gp'))}">${coin.name}</button>`,
       )}</span></div>
-    <p class="note-hint">Получит каждый открытый лист героя: монеты лягут в кошелёк, записка — в письма. Героям без телефона скажите вслух.</p>
+    <p class="note-hint">Получит каждый открытый лист героя: монеты лягут в кошелёк, записка — в письма. Героям без телефона монеты запишет книга, а записку прочтите вслух.</p>
   </div>`;
   const draft = giftDraft();
   openSlip(target, 'reward-slip', 'Выдать столу', 'Награда', body, 'Выдать всем', (slip) => {
@@ -368,6 +387,27 @@ function rewardSlip(campaign: Campaign, target: HTMLElement): void {
       slip.say('Оставьте записку или впишите монеты.');
       return;
     }
+    /** Heroes without a phone: the coins lie on their pages. */
+    const others = campaign.heroes.filter(
+      (hero) => !relayAvailable() || !seatOf(campaign.id, hero.key),
+    );
+    const given = (said: string) => {
+      const { coins } = gift;
+      if (coins) for (const hero of others) putInBag(campaign, hero.key, { coins });
+      draft.sent();
+      slip.done(
+        `${said}${coins && others.length ? ` Монеты записаны в книге: ${others.map((hero) => hero.name).join(', ')}.` : ''}`,
+      );
+      writeJournal(campaign, 'note', `Выдано столу: ${words}`);
+      markGiven(campaign, chapter.number, Number(target.dataset['line']));
+      target.classList.add('is-given');
+      target.querySelector('span')?.replaceChildren('Выдано · ещё раз');
+      window.dispatchEvent(new Event('ltw-bag'));
+    };
+    if (others.length === campaign.heroes.length) {
+      given('Выдано.');
+      return;
+    }
     slip.sending('Передаём…');
     void sendTell(tableRoom(campaign.id), {
       v: 1,
@@ -380,12 +420,7 @@ function rewardSlip(campaign: Campaign, target: HTMLElement): void {
         slip.say(heardWords(count));
         return;
       }
-      draft.sent();
-      slip.done(`Выдано. Телефонов на связи: ${String(count)}. Героям без телефона скажите вслух.`);
-      writeJournal(campaign, 'note', `Выдано столу: ${words}`);
-      markGiven(campaign, chapter.number, Number(target.dataset['line']));
-      target.classList.add('is-given');
-      target.querySelector('span')?.replaceChildren('Выдано · ещё раз');
+      given(`Выдано. Телефонов на связи: ${String(count)}.`);
     });
   });
 }
@@ -416,13 +451,18 @@ function restSlip(campaign: Campaign, target: HTMLElement): void {
  */
 export async function declareRest(campaign: Campaign, rest: 'short' | 'long'): Promise<string> {
   const mine = rest === 'long' ? restByDm(campaign) : 0;
+  if (rest === 'long') wholeDice(campaign);
   const here = mine ? ` Героев, которых ведёте вы, восстановлено: ${String(mine)}.` : '';
   writeJournal(
     campaign,
     'note',
     rest === 'long' ? 'Объявлен долгий отдых' : 'Объявлен короткий отдых',
   );
-  if (!relayAvailable()) return `Отдых записан в летопись. Объявите вслух.${here}`;
+  // A table without a phone needs no word of its phones.
+  if (!relayAvailable() || !campaign.heroes.some((hero) => seatOf(campaign.id, hero.key)))
+    return rest === 'long'
+      ? `Ночь прошла.${here || ' Хиты у всех полные.'}`
+      : 'Час у огня прошёл. Кто ранен, тратит кости хитов: они стоят под именами.';
   const count = await sendTell(tableRoom(campaign.id), {
     v: 1,
     campaign: campaign.id,
@@ -458,15 +498,14 @@ export async function giveHandout(
 }
 
 /**
- * The presses; false always: the page behind a slip stays as it is. A rest is called with or
- * without the relay; handing and asking need it.
+ * The presses; false always: the page behind a slip stays as it is. A rest is called and a thing
+ * handed over with or without the relay; asking for a roll needs it.
  */
 export function handAction(campaign: Campaign, act: string, target: HTMLElement): boolean {
   if (act === 'rest-all') restSlip(campaign, target);
-  if (!relayAvailable()) return false;
   if (act === 'hero-hand') handSlip(campaign, target);
   else if (act === 'reward-give') rewardSlip(campaign, target);
-  else if (act === 'ask-roll') askSlip(campaign, target);
+  else if (act === 'ask-roll' && relayAvailable()) askSlip(campaign, target);
   return false;
 }
 

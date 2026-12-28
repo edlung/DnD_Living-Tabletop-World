@@ -49,7 +49,17 @@
 .throw-ways {
   display: grid;
   justify-items: end;
-  gap: 2px;
+  gap: 8px;
+}
+.throw-ways input {
+  margin-left: 8px;
+}
+.throw-ways .words {
+  justify-content: flex-end;
+}
+.throw-ways .words > * {
+  margin-right: 0;
+  margin-left: 18px;
 }
 .throw-ways label {
   color: var(--ink-2);
@@ -153,4 +163,85 @@
 }
 .goods dd {
   flex: none;
+}
+/* What the book keeps for a hero without a phone: the purse, the things, the letters. */
+.purse-row {
+  gap: 4px 8px;
+}
+.purse-row select {
+  min-height: 36px;
+  padding: 2px 4px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  font: inherit;
+}
+.purse-row option {
+  color: #1d130c;
+  background: #efe2c4;
+}
+.purse-row .step {
+  width: 36px;
+  height: 36px;
+}
+.bag-list {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+.bag-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 14px;
+}
+/* One sheet for every initiative: a face, a name, a line to write on. */
+.init-list {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+}
+.init-list label {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 4.4em;
+  align-items: center;
+  gap: 4px 12px;
+  min-height: 48px;
+}
+.init-list img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  object-position: 50% 0;
+  border-radius: 50%;
+}
+.init-list span {
+  font: 400 1.12em/1.15 var(--got);
+}
+.init-list input {
+  width: 100%;
+  min-height: 40px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  font: 400 1.3em/1 var(--got);
+  text-align: center;
+}
+.told-way {
+  align-items: center;
+}
+.who4 small {
+  text-align: center;
+}
+/* A number is typed, not wound up: the browser's little arrows would cover it. */
+.bk input[type='number'] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+.bk input[type='number']::-webkit-inner-spin-button,
+.bk input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }

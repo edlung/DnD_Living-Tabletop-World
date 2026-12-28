@@ -7,18 +7,19 @@ import { fightAction, useRoller } from '../../dm/fight.ts';
 import { openFind } from '../../dm/find-ui.ts';
 import { bindJournal } from '../../dm/journal-ui.ts';
 import { bindRoom } from '../../dm/room.ts';
-import { bindPhones } from '../../dm/phones.ts';
-import { keepPlace, placeOf } from '../../dm/place.ts';
+import { bindPhones, seatOf } from '../../dm/phones.ts';
+import { keepPlace } from '../../dm/place.ts';
 import { togglePlayedStep } from '../../dm/played.ts';
 import { toaster } from '../../dm/toast.ts';
 import { Tray } from '../../dm/tray.ts';
 import { DiceStage } from '../../dice-stage.ts';
-import { must } from '../../html.ts';
+import { must, store } from '../../html.ts';
 import { current, onRoll, onState, show, type TvView } from '../../link.ts';
 import { sealSound } from '../sounds.ts';
 import { keepOpen, markMore, patch, unfold, watchPictures, watchScroll } from '../view.ts';
+import { bindBackWay } from './back-way.ts';
 import { bindBoard } from './board-hand.ts';
-import { answer, askTable, draftPress, rollFor, unasked } from './check.ts';
+import { answer, askTable, draftPress, rollFor, tellThrows, toldSum, unasked } from './check.ts';
 import {
   deskOf,
   isStory,
@@ -31,30 +32,46 @@ import {
   type Found,
   type Tab,
 } from './desk.ts';
+import { bindEvening } from './evening-press.ts';
 import { pressDeed } from './deeds.ts';
-import { layOnTable, takeBack } from './casting.ts';
-import { closedToday, toClosing } from './closing.ts';
+import { takeBack } from './casting.ts';
+import { toClosing } from './closing.ts';
 import { burstWaits, slipAbout } from './fight-leaf.ts';
 import { flip } from './flip.ts';
 import { bindScreens } from './screens.ts';
-import { beginEvening, layTonight, seatsView, watchSeats } from './gather.ts';
-import { learnBy } from './hints.ts';
+import { AROUND } from './card.ts';
+import { seatsView, watchSeats } from './gather.ts';
+import { learnBy, placeHint } from './hints.ts';
 import { bindKeys } from './keys.ts';
 import { layBefore } from './laid.ts';
+import { bindLeafing } from './leafing.ts';
+import { bindLines } from './lines.ts';
 import { seenOf } from './glance.ts';
 import { watchMade } from './made.ts';
 import { bindMirror } from './mirror.ts';
 import { bindNotes, growNote } from './notes.ts';
-import { markPlayed, nextPage, pageWith, stepSaying, wayOn } from './onward.ts';
+import {
+  afterMark,
+  markPlayed,
+  pageToOpen,
+  pageWith,
+  stepSaying,
+  stepAfter,
+  wayOn,
+} from './onward.ts';
 import { pressLeaf, pressShared, pressTable } from './press.ts';
 import { pages, shell } from './frame.ts';
 import { bindPaths } from './paths.ts';
 import { bindReading } from './reading.ts';
+import { itemsOf } from './script.ts';
 import { openItem } from './story.ts';
 import { bindSheets } from './sheets.ts';
+import { ahead as after, elsewhere, keepWords, playing } from './table-at.ts';
 import { bindPen } from '../pen/press.ts';
-import { ahead, picturesOf } from '../ready.ts';
-import { TABS } from './leaves.ts';
+import { ahead, picturesOf, whenLettersCome } from '../ready.ts';
+
+/** Nobody reads ahead in one scene so long while the table waits. */
+const STAYS_MS = 3 * 60_000;
 
 /**
  * The master's grimoire: the evening step by step on the left page, the plate and the way to play it on
@@ -88,10 +105,20 @@ export function mountGrimoire(
   const layAnew = bindReading(desk);
   let touched = false;
   let shown = slipAbout(desk);
-  const draw = () => {
-    patch(book, pages(desk, draw));
+  const lines = bindLines(book, desk);
+  let backWay: ReturnType<typeof bindBackWay> | null = null;
+  /** `back`: the master comes back to what lies there, and finds it at the line he left. */
+  const draw = (back = false) => {
+    lines.keep();
+    patch(book, pages(desk, redraw));
     const story = book.querySelector<HTMLElement>('.leaf.l .story');
-    if (story && layAnew(story, touched)) patch(book, pages(desk, draw));
+    if (story && layAnew(story, touched)) patch(book, pages(desk, redraw));
+    if (story && !ui.placed) {
+      // Only now its pages are laid out: the book opened at another bookmark did not know its page.
+      Object.assign(ui, { placed: true, sub: pageToOpen(desk) });
+      patch(book, pages(desk, redraw));
+      layAnew(book.querySelector<HTMLElement>('.leaf.l .story') ?? story, touched);
+    }
     const about = slipAbout(desk);
     if (about !== shown) book.querySelector('.leaf.l > .body')?.scrollTo(0, 0);
     shown = about;
@@ -102,57 +129,69 @@ export function mountGrimoire(
     if (note) growNote(note);
     pen.drawn();
     sheets.drawn();
+    lines.settle(back);
+    if (placeHint(desk, book)) patch(book, pages(desk, redraw));
     markMore(book);
-    drawer.hidden = ui.tool !== 'dice';
+    drawer.hidden = !ui.dice;
     keepTab(campaign.id, ui.tab, ui.hero);
+    backWay?.drawn();
   };
-  const toNextStep = () => {
-    if (nextPage(desk) === ui.sub) return;
-    ui.sub = nextPage(desk);
+  const redraw = () => {
     draw();
   };
 
-  const open = (index: number, sub = 0, forward = true) => {
-    if (!isStory(leaves[index])) return;
-    flip(book, forward, () => {
-      Object.assign(ui, {
-        tab: 'story',
-        index,
-        sub: Math.max(0, sub),
-        item: null,
-        tool: null,
-        side: 'l',
-        draft: null,
-        // A fight that goes on waits on its field; the seal «Бой» leads back to it.
-        fight: null,
-      } satisfies Partial<typeof ui>);
-      keepPlace(campaign, leaves, 'page', index);
-      keepPlace(campaign, leaves, 'story', index);
-      draw();
-      if (sub < 0) {
-        ui.sub = spreadOf(desk, index).length - 1;
+  let staying = 0;
+  /**
+   * A page read before an evening is the one its chronicle begins with. On an evening it is only read,
+   * until it has lain open so long that it can only be played: a master who shows and marks nothing.
+   */
+  const read = (opening = false) => {
+    window.clearTimeout(staying);
+    const { index, sub } = ui;
+    const [first] = spreadOf(desk, index)[sub] ?? [];
+    // A book just opened lies at the words kept before; its letters may still come and shift its pages.
+    if (first && !opening) keepWords(desk, 'story', first);
+    if (!playing(desk)) journal.visit(leafAt(desk));
+    else
+      staying = window.setTimeout(() => {
+        const lies = ui.tab === 'story' && !ui.fight && ui.index === index && ui.sub === sub;
+        if (!lies || !after(desk)) return;
+        ribbonHere();
         draw();
-      }
-    });
+      }, STAYS_MS);
+  };
+  const onFold = ({ target }: Event) => {
+    if (target instanceof HTMLDetailsElement && target.dataset['k'] === AROUND)
+      ui.around = target.open;
+  };
+  book.addEventListener('toggle', onFold, true);
+  // A slip over the book wrote something down for a hero.
+  const onBag = (event: Event) => {
+    draw();
+    if (event instanceof CustomEvent && typeof event.detail === 'string') toast(event.detail);
+  };
+  window.addEventListener('ltw-bag', onBag);
+  cleanups.push(() => {
+    window.clearTimeout(staying);
+    book.removeEventListener('toggle', onFold, true);
+    window.removeEventListener('ltw-bag', onBag);
+  });
+  const { open, turn, toStep, toTable, toTab } = bindLeafing(book, desk, { draw, read });
+  backWay = bindBackWay(desk, toTab);
+  cleanups.push(backWay.stop);
+  const pen = bindPen(root, desk, { draw: redraw, open, say: toast });
+  const sheets = bindSheets(book, desk, redraw, before !== null);
+  cleanups.push(sheets.stop, pen.stop, watchMade(desk, { draw: redraw, say: toast }));
+  /**
+   * The game is at this step: something of it was shown, played or thrown. The ribbon lies here, and the
+   * chronicle goes by it too, never by the pages the master looked at.
+   */
+  const ribbonHere = (i = openItem(desk)) => {
+    if (ui.tab !== 'story') return;
+    const part = spreadOf(desk, ui.index)[ui.sub]?.find((x) => x.i === i);
+    keepPlace(campaign, leaves, 'ribbon', ui.index);
+    keepWords(desk, 'ribbon', { i, a: part?.a ?? 0 });
     journal.visit(leafAt(desk));
-  };
-  const turn = (step: number) => {
-    const count = spreadOf(desk, ui.index).length;
-    const next = ui.sub + step;
-    if (next >= 0 && next < count) {
-      flip(book, step > 0, () => {
-        Object.assign(ui, { sub: next, item: null, tool: null, side: 'l', draft: null });
-        draw();
-      });
-    } else if (step > 0) open(ui.index + 1);
-    else open(ui.index - 1, -1, false);
-  };
-  const pen = bindPen(root, desk, { draw, open, say: toast });
-  const sheets = bindSheets(book, desk, draw, before !== null);
-  cleanups.push(sheets.stop, pen.stop, watchMade(desk, { draw, say: toast }));
-  /** The ribbon lies where the table is: where something was shown, played or thrown. */
-  const ribbonHere = () => {
-    if (ui.tab === 'story') keepPlace(campaign, leaves, 'ribbon', ui.index);
   };
 
   // ---- What the table's own modules do for the book ----
@@ -169,12 +208,14 @@ export function mountGrimoire(
     (text, action) => {
       if (!quiet) toast(text, action);
     },
-    draw,
-    { lastBegins: false, remind: false },
+    redraw,
+    { remind: false },
   );
   const screens = bindScreens(root, desk, toast);
-  const growth = bindPaths(root, desk, toast, draw, (n) => {
+  const growth = bindPaths(root, desk, toast, redraw, (n) => {
     goTo(n);
+    // He came for the heroes' chances: they lie open.
+    unfold(book, 'пути героев');
   });
   /** A roll that answered the open check stands on its page: no notice says it again, but over a sheet. */
   let answered = false;
@@ -208,62 +249,54 @@ export function mountGrimoire(
     onRoll(campaign.id, (roll) => {
       answered = answer(desk, roll) || unasked(desk, roll);
       if (answered) draw();
+      // The master's own throw for everybody is seen in the book too, not on the table alone.
+      else if (!roll.who && !roll.hero && !roll.combat)
+        toast(
+          `На столе: ${roll.result.label || roll.result.formula}, ${String(roll.result.total)}.`,
+        );
     }),
     onState(campaign.id, () => {
       draw();
     }),
   );
 
-  const cast = (view: TvView) => {
-    ribbonHere();
-    layOnTable(desk, view, toast);
-  };
-  /** A step whose picture was put on the table is played: the pen marks it. */
-  const markShown = () => {
-    if (ui.tool || ui.tab !== 'story') return;
-    const at = openItem(desk);
-    markPlayed(desk);
-    // What was shown stays open: its words are said now.
-    ui.item = at;
-  };
-  const toTab = (to: Tab) => {
-    if (to === ui.tab) return;
-    const at = (tab: Tab) => TABS.findIndex(([x]) => x === tab);
-    flip(book, at(to) > at(ui.tab), () => {
-      Object.assign(ui, { tab: to, tool: null, side: 'l' });
-      draw();
-    });
-  };
-  /** «Дальше»: the open step is played, and the book goes on to the next one. */
-  const onward = () => {
-    const way = wayOn(desk);
-    if (!way) return;
-    if (way.to === 'page') {
-      turn(1);
-      return;
-    }
-    markPlayed(desk);
-    ribbonHere();
-    if (way.to === 'leaf') {
-      open(way.index);
-      ribbonHere();
-      draw();
-      return;
-    }
-    const page = pageWith(desk, way.item);
-    const go = () => {
-      Object.assign(ui, { sub: page, item: way.item, tool: null, side: 'l', draft: null });
-      draw();
-    };
-    if (page === ui.sub) go();
-    else flip(book, page > ui.sub, go);
-  };
-
-  const silently = (act: string) => {
+  const silently = (act: string, at = ui.index) => {
     quiet = true;
-    journal.press(act, leafAt(desk), ui.index);
+    journal.press(act, leafAt(desk, at), at);
     quiet = false;
   };
+  const night = bindEvening(desk, {
+    ...{ say: toast, draw: redraw, toTab, ribbon: ribbonHere, silently },
+    lay: () => {
+      pen.lay();
+    },
+    press: (act, leaf, at) => {
+      journal.press(act, leaf, at);
+    },
+  });
+  const { begins, cast } = night;
+  /** «Дальше»: the open step is played, and the book goes on to the next one. */
+  const onward = () => {
+    // From a page the master only looks at the keys lead back to the game.
+    if (elsewhere(desk)) {
+      toTable();
+      return;
+    }
+    const way = wayOn(desk);
+    if (!way) return;
+    // Before an evening the book is read: nothing is marked by going on.
+    const game = playing(desk);
+    if (way.to === 'page') turn(1);
+    else {
+      if (game) markPlayed(desk);
+      if (way.to === 'leaf') open(way.index);
+      else toStep(way.item);
+    }
+    if (!game) return;
+    ribbonHere();
+    draw();
+  };
+
   const press = (act: string, target: HTMLElement): boolean => {
     const data = target.dataset;
     if (draftPress(desk, act, data)) {
@@ -273,16 +306,13 @@ export function mountGrimoire(
     }
     const leafPress = pressLeaf(desk, act, data, toast);
     if (leafPress !== null) return leafPress;
-    // A fight laid out begins the evening: no notice over its first turn, but for a table just closed.
-    quiet = act === 'g-war' && !closedToday(campaign);
     const deed = pressDeed(
       desk,
       act,
       data,
-      { cast, say: toast, ribbon: ribbonHere },
+      { cast, say: toast, ribbon: ribbonHere, redraw },
       placeAt(desk),
     );
-    quiet = false;
     if (deed !== null) return deed;
     switch (act) {
       case 'g-tab':
@@ -308,49 +338,79 @@ export function mountGrimoire(
         cast(seatsView(desk));
         return true;
       case 'g-begin':
-        pen.lay();
-        beginEvening(
-          desk,
-          () => {
-            silently('evening-start');
-          },
-          data['at'] === undefined ? undefined : Number(data['at']),
-        );
-        toTab('story');
+        begins(data['at'] === undefined ? undefined : Number(data['at']));
         return false;
       case 'g-back-view':
         takeBack(desk);
         return true;
-      case 'g-ribbon': {
-        const at = placeOf(campaign, leaves, 'ribbon');
-        if (at !== null) open(at, 0, at >= ui.index);
+      case 'g-ribbon':
+        toTable();
         return false;
-      }
-      case 'g-tick': {
-        const on = togglePlayedStep(campaign, data['page'] ?? '', Number(data['n']));
-        if (on) {
-          ribbonHere();
-          Object.assign(ui, { item: null, tool: null });
-          draw();
-          toNextStep();
-        }
+      case 'g-reopen':
+        night.goOnAgain();
+        return false;
+      case 'g-drop':
+        return night.drop();
+      case 'g-play':
+        ribbonHere();
         return true;
+      case 'g-tick': {
+        const n = Number(data['n']);
+        const on = togglePlayedStep(campaign, data['page'] ?? '', n);
+        // A mark taken back opens its step again.
+        const step = itemsOf(campaign, leafAt(desk)).findIndex((item) => item.n === n);
+        Object.assign(ui, { item: on ? null : step, tool: null });
+        if (!on) return true;
+        ribbonHere(step);
+        const next = afterMark(desk);
+        if (next === null) return true;
+        toStep(next);
+        return false;
       }
       case 'g-ask':
         if (!askTable(desk)) return false;
-        ribbonHere();
+        // The table's own check, called over any page, plays none of its steps.
+        if (ui.asked?.from) ribbonHere();
+        draw();
+        if (matchMedia('(pointer: fine)').matches)
+          book.querySelector<HTMLElement>('.leaf.r [data-told]')?.focus({ preventScroll: true });
+        return false;
+      case 'g-told-set': {
+        // Leaving the field has written it already; an empty one is shown where to write.
+        const field = target.closest('li')?.querySelector<HTMLInputElement>('[data-told]');
+        if (!field || toldSum(desk, field)) return true;
+        field.focus();
+        return false;
+      }
+      case 'g-told':
+        tellThrows(data['way']);
         return true;
       case 'g-roll-for':
         rollFor(desk, data['key'] ?? '');
         return true;
       case 'g-ask-done': {
         // A check of the table's own leaves the script's step where it was.
-        const done = ui.asked?.from && Object.keys(ui.asked.got).length > 0;
+        const { asked } = ui;
+        const done = asked?.from && Object.keys(asked.got).length > 0;
+        const good = asked !== null && Object.values(asked.got).some((x) => x.total >= asked.dc);
         const view = current(campaign.id);
         if (view?.call) show(campaign.id, view.view, null);
         Object.assign(ui, { asked: null, draft: null, tool: null });
-        if (done) markShown();
-        ui.item = null;
+        const came = done ? stepAfter(desk, good) : null;
+        if (came !== null) {
+          markPlayed(desk);
+          toStep(came);
+          ribbonHere(came);
+          draw();
+          return false;
+        }
+        // «Рассказано, дальше»: the step is played; the next scene waits for its own press.
+        if (done && wayOn(desk)?.to === 'step') {
+          onward();
+          return false;
+        }
+        if (done) markPlayed(desk);
+        else ui.item = null;
         return true;
       }
       default:
@@ -359,17 +419,6 @@ export function mountGrimoire(
     }
   };
 
-  /** Begun or closed: the page the evening closes on says itself what was done. */
-  const endHere = (act: string) => {
-    const last = ui.tab === 'story' && leafAt(desk).kind === 'ending';
-    if (act === 'evening-end') silently(act);
-    else journal.press(act, leafAt(desk), ui.index);
-    if (act === 'evening-end' && !last) {
-      layTonight(desk);
-      toTab('gather');
-    }
-    draw();
-  };
   const onClick = (event: MouseEvent) => {
     const target = (event.target as Element).closest<HTMLElement>('[data-act]');
     if (!target || !root.contains(target) || target.hasAttribute('disabled')) return;
@@ -378,7 +427,9 @@ export function mountGrimoire(
     learnBy(desk, act);
     if (sheets.press(act, target) || pen.press(act, target)) return;
     if (act.startsWith('g-') || act === 'go') {
-      if (press(act, target)) draw();
+      const card = ui.tool;
+      // Put away, a seal's card leaves the step under it at the line it was read at.
+      if (press(act, target)) draw((card !== null && ui.tool === null) || act === 'g-side');
       return;
     }
     if (growth.press(act, target)) return;
@@ -399,7 +450,9 @@ export function mountGrimoire(
     switch (act) {
       case 'cast': {
         const view = JSON.parse(target.dataset['view'] ?? '{"kind":"cover"}') as TvView;
-        if (target.classList.contains('toTable')) markShown();
+        // What was shown stays open: its words are said now, and «Дальше» marks them played.
+        if (target.classList.contains('toTable') && ui.tab === 'story' && !ui.tool)
+          ui.item = openItem(desk);
         cast(view);
         return;
       }
@@ -415,7 +468,7 @@ export function mountGrimoire(
         return;
       case 'ambience':
       case 'night':
-        window.setTimeout(draw, 0);
+        window.setTimeout(redraw, 0);
         return;
       case 'search':
         openFind(root, campaign, leaves, goTo, target);
@@ -429,10 +482,10 @@ export function mountGrimoire(
         return;
       case 'evening-start':
       case 'evening-end':
-        endHere(act);
+        night.end(act);
         return;
       case 'ribbon':
-        keepPlace(campaign, leaves, 'ribbon', ui.index);
+        ribbonHere();
         draw();
         return;
       case 'person':
@@ -441,7 +494,10 @@ export function mountGrimoire(
         draw();
         return;
       case 'qr-big':
-        showBigCode(root, target);
+        showBigCode(root, target, () => {
+          const { hero } = target.dataset;
+          return hero !== undefined && seatOf(campaign.id, hero) > 0;
+        });
         return;
     }
   };
@@ -451,14 +507,11 @@ export function mountGrimoire(
     if (!leaf) return;
     sheets.away();
     if (isStory(leaf)) {
-      open(n, 0, n >= ui.index);
-      const item = found?.match ? stepSaying(desk, found.words ?? '', found.match) : null;
-      if (item === null) {
-        unfold(book, found?.match);
-        return;
-      }
-      Object.assign(ui, { item, sub: pageWith(desk, item) });
-      draw();
+      open(n, 0, n >= ui.index, () => {
+        const item = found?.match ? stepSaying(desk, found.words ?? '', found.match) : null;
+        return item === null ? null : { item, sub: pageWith(desk, item) };
+      });
+      if (ui.item === null) unfold(book, found?.match);
       return;
     }
     flip(book, true, () => {
@@ -481,12 +534,13 @@ export function mountGrimoire(
       },
       back: () => {
         if (sheets.away()) return;
-        if (ui.tool) ui.tool = null;
+        if (ui.dice) ui.dice = false;
+        else if (ui.tool) ui.tool = null;
         else if (ui.tab !== 'story') {
           toTab('story');
           return;
         }
-        draw();
+        draw(true);
       },
       find: () => {
         openFind(root, campaign, leaves, goTo, book);
@@ -496,26 +550,25 @@ export function mountGrimoire(
         toTab('help');
       },
     }),
-    watchSeats(desk, draw),
-    bindNotes(root, desk, draw),
+    watchSeats(desk, redraw),
+    bindNotes(root, desk, redraw, toast),
   );
   const sized = new ResizeObserver(() => {
     draw();
   });
   sized.observe(book);
   draw();
-  toNextStep();
   placeLeft(book);
-  document.fonts.addEventListener('loadingdone', draw);
+  cleanups.push(whenLettersCome(redraw));
   dice.warm();
   if (!current(campaign.id)) show(campaign.id, { kind: 'cover' });
-  journal.visit(leafAt(desk));
+  store.set(`meta:read:${campaign.id}`, Date.now());
+  read(true);
   return () => {
     for (const cleanup of cleanups) cleanup();
     sized.disconnect();
     mirror.stop();
     screens.stop();
-    document.fonts.removeEventListener('loadingdone', draw);
     host.innerHTML = '';
   };
 }

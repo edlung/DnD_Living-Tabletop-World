@@ -68,12 +68,15 @@ test('a scene says how the evening goes against the book’s plan', async ({ pag
   });
   await page.reload();
   await expect(page.locator('.pace')).toContainText('отстаёте на');
-  // «С этой минуты» counts anew from this scene.
+  // The chronicle counts the plan anew from the scene that lies open.
+  await tab(page, 'journal');
+  await expect(page.locator('.leaf.r')).toContainText('По плану книги вы отстаёте на');
   await press(page, '[data-act="pace-reset"]');
+  await tab(page, 'story');
   await expect(page.locator('.pace')).toContainText('в графике');
 });
 
-test('reading ahead is not logged; the table’s first act begins the evening, a press ends it', async ({
+test('reading ahead is not logged; the master begins the evening, a press ends it', async ({
   page,
 }) => {
   const errors = await openBook(page);
@@ -89,10 +92,13 @@ test('reading ahead is not logged; the table’s first act begins the evening, a
   await expect(slip.locator('.journal-evening')).toHaveCount(0);
   await page.keyboard.press('Escape');
 
-  // A picture on the TV is the table's act: the evening begins with the scene open then.
+  // A picture on the TV begins nothing by itself: the book offers it, with the scene open then.
   await tab(page, 'story');
   await seen(page, '.toTable').first().click();
-  await expect(page.locator('.toast').last()).toContainText('Вечер начат');
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await page.locator('.toast').last().getByRole('button', { name: 'Начать вечер' }).click();
+  await still(page);
+  await expect(page.locator('.leaf.r .run')).toContainText('Вечер идёт');
   await tab(page, 'journal');
   await expect(page.locator('.annals li.is-scene')).toHaveCount(1);
   await expect(page.locator('.annals li.is-scene')).toContainText('Ваш стол на празднике');
@@ -117,11 +123,12 @@ test('reading ahead is not logged; the table’s first act begins the evening, a
 
 test('an evening that was only a try of the book is taken out', async ({ page }) => {
   await openBook(page);
-  await tab(page, 'story');
-  await seen(page, '.toTable').first().click();
-  // The notice's own way back.
-  await page.locator('.toast').last().getByRole('button', { name: 'Это проба' }).click();
-  await expect(page.locator('.leaf.r .run')).toContainText('Вечер не начат');
+  await begin(page);
+  // Closed at once, it is offered on the same page to be taken out.
+  await tab(page, 'gather');
+  await press(page, '[data-act="evening-end"]');
+  await press(page, '[data-act="g-drop"]');
+  await expect(page.locator('.leaf.r')).toContainText('Вечер не начат');
   await tab(page, 'journal');
   await expect(page.locator('.annals li')).toHaveCount(0);
 

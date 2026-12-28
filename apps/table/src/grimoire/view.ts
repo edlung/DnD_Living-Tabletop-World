@@ -5,7 +5,11 @@ import type { Html } from '../html.ts';
  * changed, so canvases, fields and running motion live on between two states of the table.
  * `data-k` names a node that keeps its place in a list; `data-own` marks a node that looks after
  * its own inside (a canvas, a dice stage); attributes that begin with `data-live` are the page's.
+ * What carries `data-live-over` lies over the page for a moment (a turning leaf) and is no part of the
+ * markup: a page drawn again under it leaves it alone.
  */
+const over = (node: Node): boolean =>
+  node instanceof Element && node.hasAttribute('data-live-over');
 const keyOf = (node: Node): string | null =>
   node instanceof Element ? (node.getAttribute('data-k') ?? (node.id || null)) : null;
 
@@ -22,7 +26,7 @@ function attributes(have: Element, want: Element): void {
 }
 
 function children(parent: Node, wanted: readonly ChildNode[]): void {
-  const old = [...parent.childNodes];
+  const old = [...parent.childNodes].filter((node) => !over(node));
   const named = new Map<string, ChildNode>();
   for (const node of old) {
     const key = keyOf(node);
@@ -101,11 +105,14 @@ export function keepOpen(root: HTMLElement): void {
 export function unfold(root: HTMLElement, words: string | undefined): void {
   const looked = words?.trim().toLowerCase();
   if (!looked) return;
-  const fold = [...root.querySelectorAll('details:not([open])')].find((box) =>
-    box.textContent.toLowerCase().includes(looked),
-  );
-  if (!(fold instanceof HTMLDetailsElement)) return;
-  fold.open = true;
+  // A fold may lie in another one.
+  for (let within: Element | undefined = root; within;) {
+    const fold: Element | undefined = [...within.querySelectorAll('details:not([open])')].find(
+      (box) => box.textContent.toLowerCase().includes(looked),
+    );
+    if (fold instanceof HTMLDetailsElement) fold.open = true;
+    within = fold;
+  }
 }
 
 /** A picture that is drawn at last: what stands on it by its shares may be shown (`.keyed`). */

@@ -19,7 +19,8 @@ export function farMove(
   const speed = speedOf(campaign, encounter, figure);
   const went = (figure.walked ?? 0) + cost;
   if (went <= speed * (figure.dash ? 2 : 1)) return null;
-  return `${figure.name}: ${String(went)} фт при скорости ${String(speed)} фт. Если это не рывок — «Шаг назад» вернёт фигуру.`;
+  const rough = cost > distanceFt(figure, to) ? ' по трудной местности' : '';
+  return `${figure.name}: ${String(went)} фт${rough} при скорости ${String(speed)} фт. Если это не рывок — «Шаг назад» вернёт фигуру.`;
 }
 
 const speedOf = (campaign: Campaign, encounter: Encounter, figure: Fighter): number =>

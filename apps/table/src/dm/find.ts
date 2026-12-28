@@ -2,7 +2,7 @@ import { CONDITIONS, CONDITION_IDS } from '../fight/conditions.ts';
 import { goodsText } from '../goods.ts';
 import { ADVICE, lawOf, ROUND, wordsOf } from './rules-words.ts';
 import { fold, stemsOf, wordAt } from '../stem.ts';
-import type { Campaign } from '../data.ts';
+import type { Campaign, Step } from '../data.ts';
 import { gainsText, riddleText } from './evening-extras.ts';
 import { forkTexts } from './forks.ts';
 import type { Leaf } from './leaves.ts';
@@ -98,6 +98,16 @@ export function leafKey(leaf: Leaf): string {
   }
 }
 
+/** The words a step has besides those the scene's text repeats: who says what, and what they answer. */
+const stepWords = (steps: readonly Step[] | undefined): string =>
+  (steps ?? [])
+    .flatMap((step) => [
+      ...[step.name, step.when, step.look, step.line, step.text, step.bridge, step.keep],
+      ...(step.topics ?? []).flatMap(({ ask, say }) => [ask, say]),
+    ])
+    .filter(Boolean)
+    .join(' ');
+
 export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: Notes): FindEntry[] {
   const at = (test: (leaf: Leaf) => boolean): number => Math.max(0, leaves.findIndex(test));
   const entries: FindEntry[] = [];
@@ -141,7 +151,7 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       kind: 'evening',
       title: `${evening}. ${chapter.title}`,
       where: evening,
-      text: join(chapter.goal, chapter.readAloud, chapter.dmNote),
+      text: join(chapter.goal, chapter.readAloud, chapter.dmNote, stepWords(chapter.steps)),
       leaf: at((l) => l.kind === 'chapter' && l.chapter === chapter.number),
     });
     chapter.pages.forEach((page, i) => {
@@ -156,6 +166,7 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
           page.check?.line,
           page.failForward,
           ...(page.people ?? []).flatMap((p) => p.words),
+          stepWords(page.steps),
         ),
         leaf: at((l) => l.kind === 'scene' && l.chapter === chapter.number && l.page === i),
       });
@@ -292,8 +303,21 @@ export function buildIndex(campaign: Campaign, leaves: readonly Leaf[], notes: N
       key: String(n),
     });
   });
+  // A note on a person is kept by the person, two to a spread of the book's leaves.
+  campaign.people.forEach((person, n) => {
+    const note = notes[leafKey({ kind: 'people', index: n })];
+    if (note?.trim())
+      entries.push({
+        kind: 'note',
+        title: `Ваша заметка: ${person.name}`,
+        where: 'Люди',
+        text: note,
+        leaf: at((l) => l.kind === 'people' && l.index === n - (n % 2)),
+        key: person.key,
+      });
+  });
   leaves.forEach((leaf, i) => {
-    const note = notes[leafKey(leaf)];
+    const note = leaf.kind === 'people' ? undefined : notes[leafKey(leaf)];
     if (note?.trim())
       entries.push({
         kind: 'note',
@@ -373,7 +397,7 @@ export function search(index: readonly FindEntry[], query: string, limit = 40): 
       const word = stems.map((part) => wordAt(folded, part)).find((found) => found !== null);
       const shown = word
         ? snippet(text, word.at, word.length)
-        : { before: '', match: '', after: '' };
+        : { before: text.length > 90 ? `${text.slice(0, 90)}…` : text, match: '', after: '' };
       scored.push({ hit: { entry, ...shown }, rank: word ? 5 : 4, order });
       return;
     }
@@ -388,7 +412,9 @@ export function search(index: readonly FindEntry[], query: string, limit = 40): 
     // `fold` keeps the length of the text it lowers (only «ё» and spaces change, one for one after
     // the spaces are made single), so a place in the folded text is the same place in `text`.
     const shown =
-      inText >= 0 ? snippet(text, inText, q.length) : { before: '', match: '', after: '' };
+      inText >= 0
+        ? snippet(text, inText, q.length)
+        : { before: text.length > 90 ? `${text.slice(0, 90)}…` : text, match: '', after: '' };
     scored.push({ hit: { entry, ...shown }, rank, order });
   });
   return scored

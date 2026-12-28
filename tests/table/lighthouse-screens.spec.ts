@@ -44,7 +44,7 @@ test('two groups keep their own picture, dice and presence through a TV reload',
 
   const lay = async (book: Page, view: string) => {
     await tab(book, 'table');
-    await book.locator(`.plates [data-view*='"kind":"${view}"']`).click();
+    await book.locator(`.leaf.r [data-view*='"kind":"${view}"']`).click();
   };
   await lay(first, 'map');
   await lay(second, 'black');

@@ -23,6 +23,7 @@ test('an evening says its level, riddle, gains and rest; one press raises the ta
 
   const riddle = page.locator('.riddle');
   await expect(riddle).toContainText('Загадка вечера');
+  await page.locator('.leaf.r summary', { hasText: 'Загадка вечера' }).click();
   await expect(riddle.locator('details')).not.toHaveAttribute('open', '');
   await riddle.locator('summary').click();
   await expect(riddle.locator('.hints li')).toHaveCount(3);

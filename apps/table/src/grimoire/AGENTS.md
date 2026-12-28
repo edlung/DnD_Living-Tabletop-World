@@ -118,8 +118,51 @@ presses named in `tests/table/the-book.ts`.
 - **A picture goes to the card decoded, not merely loaded** (`world/textures.ts` `decoded`, 2026-12-26). While Safari's engine decodes a
   picture for the page it refuses it to WebGL and draws nothing of it on a canvas: the altarpiece over the small table stayed black.
   Await `image.decode()` before every upload or `drawImage`, for a picture used before too. `world/textures.test.ts`.
-- **The ribbon is where the table is; an open page is what the master reads.** `beginAt` (`gather.ts`), the contents and
-  the head of a page go by the ribbon: something shown, played or thrown, or «Дальше», moves it, leafing does not.
+- **Where the game is and what lies open are two things** (`master/table-at.ts`, `whereabouts.ts`, 2026-12-28). The game's step is
+  kept with the ribbon (`ribbonstep`): shown, thrown, «Дальше» or «Играть отсюда» move it (`ribbonHere`), leafing does not. Only it has
+  the ring (`.st.here`) and the ribbon; the open step (`.st.on`) is the one whose card lies on the right. On another page the head says
+  «Играем: шаг 4» with «Вернуться к игре», and under the step stands «Играть отсюда» in place of «Дальше». Before an evening the
+  book is only read: «Дальше» leads on and marks nothing, and the page last read is kept (`storystep`). Showing a picture marks nothing
+  either: «Дальше» does. The contents, `beginAt` (`gather.ts`) and the chronicle go by the game too: the evening's leaf is drawn from
+  the chronicle and shown to the players, and a scene written there by leafing gave away what comes next. A page ahead that lies open
+  for three minutes is played (`STAYS_MS` in `book.ts`): a master who presses nothing.
+- **The right page holds the open step and nothing else** (`card.ts`, 2026-12-28). What the book says of the whole scene stands open
+  under its first step (`opening`) and in one line, «О сцене», under the others (`around`); what the left page says already is not said
+  again (`.again` is for a book held one page at a time). Before that four steps in five ran under the page's edge, and up to 71 % of
+  the words had stood there on an earlier step. What an open card is for stands under it in a row of its own (`mainSeal`, `.act`), never at
+  the end of its scroll. A former master's note stands on the left, where the words leave room (`placeHint`), else in a row of its own on the right, one on a page.
+- **Leafing** (`master/leafing.ts`, `lines.ts`, 2026-12-28, `tests/table/leafing.spec.ts`). What is opened begins at its top; what
+  the master comes back to (a page leafed back to, a bookmark, the step under a seal's card) lies as he left it: its open step, its
+  line, a check half written (`desk.drafts`). A way that brings him back draws with `draw(true)`. Whatever opens a page goes through
+  `bindLeafing`, never `ui.index` and `flip` alone. No press throws the book back: a mark only leads on (`afterMark`), and the next step
+  is counted from the last one played (`nextItem`), or from the game's own (`tableAt`). The tray of dice (`ui.dice`) is no tool: it lies over any page and changes none.
+- **The way on has one place** (`onward.ts`, `fore.css`, 2026-12-28): the row `.fore` at the foot of the left page, whatever step is open, in the
+  shape of a ribbon's end. The hands beside it turn leaves and look otherwise. «Найти» stands at the head of every left page, and the
+  browser's own «Назад» leads from another bookmark to the page the master came from (`back-way.ts`), only then to the shelf.
+- **An evening begins and ends by the master's word** (`evening-press.ts`). Nothing that is shown and no fight begins one: `cast` offers it once, the
+  head of a fight has «Вечер не начат: начать», and every page of the story «Начать отсюда» beside the way on. A rehearsal writes no line at
+  all (`dm/journal.ts`) and gives back wounds, purses and fights when it ends (`dm/rehearsal.ts`): whatever a new module keeps for a table goes into its `TABLE`. Both ends can be
+  taken back («Вернуть вечер», «Это была проба: стереть»), and so can a night («До утра»). A notice with something to press stays its time, a
+  plain one gives way to the next (`dm/toast.ts`): they never pile up over the page.
+- **What was laid on the table is taken away where it was laid** (`casting.ts`: `castSeal`, `castInk`, `takeBack`). A view taken back is sent with
+  `undone`: the TV forgets whoever came with it, and the chronicle its line. After a fight and a rest the table shows what it showed before.
+  What the TV remembers (who came, what was found) is kept under `meta:table:<group>` with the number of the picture, so the small table in the
+  book and a screen opened anew show the same; an evening that begins or goes on is sent `fresh` and finds nobody standing.
+- **A table without phones lacks nothing** (`dm/hero-bag.ts`, `dm/fight-order.ts`): the master types the number on the die and the book adds the
+  bonus, coins, things and letters are kept on the hero's page, a hit die is thrown on the page of the rest, one sheet takes every
+  initiative. A hero is «without a phone» by `seatOf`, never by the relay alone. No text may take a phone for granted.
+- **In a fight nothing moves under the hand** (`fight-leaf.ts` `standing`): the line under the name is always there: how far a figure has gone,
+  whose turn it is, or what the last press did (`fightUi.notice`). A typed attack that strikes opens the keys of its damage, and the last of them takes the hit points. A step back opens the last blow again with its number (`ui.struck`). While a fight goes on every page of the story has «К бою».
+- **A find is read on the left page** like any other words said aloud (`script.ts`, kind `clue`): a step that looked empty hid its text on the
+  right one. The first evening opens with the first look at the world (`campaign.world.opening`), which its own read-aloud goes on from.
+- **Read at home, a page keeps nothing back** (`card.ts` `readAlong`): before an evening the answers, letters and meanings of its other steps stand under
+  the open one, and the master's note lies open. On an evening the right page holds the open step alone.
+- **What came of a check is told as what came** (`dm/check-fate.ts`): «Успех: … Провал: …» in one breath is cut in two, the half that did not come is folded away,
+  and a step «Если проверка удалась» is where «Рассказано, дальше» leads (`stepAfter`). A check of the table's own, called over any page, never moves the game.
+- **Letters may come after the page** (`ready.ts` `whenLettersCome`, `master/reading.ts`): the pages are laid out anew for them, and until the first press the
+  book stays at the words kept for it, which its own opening does not write over. WebKit does not say «loadingdone» for every batch: ask through this function, not the event.
+- **A turning leaf is not cut off.** What lies over a page for a moment carries `data-live-over`, and `patch` leaves it alone; a press
+  before the leaf is down lays it down and turns the next one, quicker (`flip.ts`).
 - **A part of the phone's sheet is brought into view with `bring`** (`../player/card-steady.ts`): `player/phone.ts` opens the
   page it is on. What shows or hides a line in the head goes through `steadyHead`, what opens a page by itself through
   `whenLifted`: nothing moves under a finger.

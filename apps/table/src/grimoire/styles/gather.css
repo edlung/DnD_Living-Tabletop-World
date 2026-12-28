@@ -143,36 +143,6 @@
   text-decoration: underline;
 }
 /* The way on, under the step that is open. */
-.onward {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 0.5em;
-  width: 100%;
-  min-height: 40px;
-  padding-right: 4px;
-  color: var(--red);
-  font: 400 1.14em/1.1 var(--got);
-  text-align: right;
-}
-.onward span {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 4px;
-}
-.onward .orn {
-  flex: none;
-  width: 46px;
-  height: 20px;
-  transition: transform 0.15s;
-}
-.onward:hover {
-  color: var(--blood);
-}
-.onward:hover .orn {
-  transform: translate(5px, 0);
-}
 /* The small table at the foot of a page. */
 .glance {
   display: flex;
@@ -243,6 +213,14 @@
   transform: rotate(-0.35deg);
   animation: pen-in 0.7s ease-out;
 }
+/* In a scene it stands at the foot of the left page, where the words leave room for it (`hints.ts`). */
+.story > .marg {
+  position: absolute;
+  inset: auto 8px 2px 44px;
+}
+.body > .marg {
+  margin: 0 0 10px;
+}
 .marg p {
   flex: 1;
   font: 400 1.12em/1.2 var(--hand);
@@ -263,7 +241,9 @@
   }
 }
 .own-note {
+  position: relative;
   display: flex;
+  width: 100%;
   gap: 8px;
   align-items: flex-start;
   margin-top: 0.9em;
@@ -289,6 +269,14 @@
   border-bottom: 1px dotted var(--ink-2);
   outline: none;
   resize: none;
+}
+.own-note[data-live-kept]::after {
+  content: 'записано';
+  position: absolute;
+  right: 0;
+  top: -1.1em;
+  color: var(--ink-2);
+  font: italic 400 var(--fs-small) / 1 var(--txt);
 }
 .own-note textarea::placeholder {
   color: var(--ink-2);

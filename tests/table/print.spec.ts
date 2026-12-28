@@ -30,7 +30,7 @@ test('the print page lays out the heroes’ sheets, the memo and the handouts', 
   await expect(page.locator('.path-sheet')).toHaveCount(4);
   await expect(page.locator('.path-sheet').first()).toContainText('Пробный пролёт');
   await expect(page.locator('.print-count')).toHaveText(
-    'К печати: 4 листа героев, 4 пути героев, памятка мастера.',
+    'К печати: 4 листа героев, 4 пути героев, памятка мастера на вечер первый.',
   );
   await page.getByRole('checkbox', { name: 'Пути героев' }).uncheck();
   await expect(page.locator('.path-sheet')).toHaveCount(0);
@@ -39,10 +39,15 @@ test('the print page lays out the heroes’ sheets, the memo and the handouts', 
   await page.getByRole('checkbox', { name: 'Тэс Быстрый Стежок' }).uncheck();
   await page.getByRole('checkbox', { name: /Раздатки/ }).check();
   await expect(sheets).toHaveCount(3);
-  await expect(page.locator('.handout-page')).toHaveCount(17);
+  // The paper is for the evening that comes, or for the whole book.
+  await expect(page.locator('.memo-evening')).toHaveCount(1);
+  await expect(page.locator('.handout-page')).toHaveCount(2);
   await page.reload();
   await expect(sheets).toHaveCount(3);
-  await expect(page.locator('.print-count')).toContainText('17 раздаток');
+  await expect(page.locator('.print-count')).toContainText('2 раздатки');
+  await page.locator('[data-evening]').selectOption('');
+  await expect(page.locator('.handout-page')).toHaveCount(17);
+  await expect(page.locator('.memo-evening')).toHaveCount(12);
 
   // «Печать» is the browser's print.
   await page.evaluate(() => {

@@ -45,11 +45,11 @@ test('the master hands a player a found thing, coins, a note and a handout', asy
   await slip.getByLabel('Находка', { exact: true }).fill('Ключ от маяка');
   await slip.getByLabel('Что это (необязательно)').fill('Тёплый на ощупь');
   await slip.getByLabel('Монеты', { exact: true }).fill('15');
-  await slip.getByRole('button', { name: 'см' }).click();
+  await slip.getByRole('button', { name: 'Серебряные' }).click();
   await slip.getByLabel('Записка герою').fill('Смотритель подмигнул только тебе.');
   await slip.getByLabel('Раздатка из книги').selectOption({ index: 1 });
   await slip.getByRole('button', { name: 'Передать' }).click();
-  await expect(said).toContainText('Отправлено на один лист. Прочтение не подтверждено.', {
+  await expect(said).toContainText('Ушло на телефон', {
     timeout: 10_000,
   });
 
@@ -186,7 +186,7 @@ test('two phones on one hero stop a personal letter and leave the draft for the 
   await copy.close();
   await expect(async () => {
     if (await send.isVisible()) await send.click();
-    await expect(said).toContainText('Отправлено на один лист', { timeout: 1000 });
+    await expect(said).toContainText('Ушло на телефон', { timeout: 1000 });
   }).toPass({ timeout: 10_000 });
   await expect(phone.locator('.from-dm li')).toHaveCount(1);
   await expect(note).toHaveValue('');
@@ -209,10 +209,8 @@ test('a handout goes to one phone from the seal at the foot, and the book says s
   });
   await sheetPage(phone, 'bag');
   await expect(phone.locator('.from-dm li h3')).toHaveText(title);
-  // A hero without a phone is told apart before and after the press.
-  await expect(page.locator('.leaf.r [data-act="g-hand"][data-hero="tess"]')).toContainText(
-    'не на связи',
-  );
+  // Only who has a phone here is offered; for the others the paper is laid on the table.
+  await expect(page.locator('.leaf.r [data-act="g-hand"]')).toHaveCount(1);
   await phone.context().close();
 });
 
@@ -246,7 +244,7 @@ test.describe(() => {
     await expect(coins).toHaveValue('5');
     await expect(gold).toHaveText('5');
     await send.click();
-    await expect(said).toContainText('Отправлено на один лист');
+    await expect(said).toContainText('Ушло на телефон');
     await expect(coins).toHaveValue('');
     expect(ids).toHaveLength(2);
     expect(ids[1]).toBe(ids[0]);

@@ -125,6 +125,9 @@ test('an evening ends on a leaf of the chronicle, and the next one begins after 
     await still(page);
   };
   await to(':nth-child(2)');
+  // The scene is played, not only looked at: the chronicle goes by what was done.
+  await seen(page, '[data-act="g-play"]').first().click();
+  await still(page);
   await to(':last-child');
   await page.getByRole('button', { name: 'Закончить вечер', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Вечер первый окончен' })).toBeVisible();
@@ -144,7 +147,7 @@ test('an evening ends on a leaf of the chronicle, and the next one begins after 
   await seen(page, '[data-act="g-begin"]').first().click();
   await still(page);
   await expect(page.locator('.leaf.l .run')).toContainText('Вечер второй');
-  await expect(page.getByText('Стол сейчас не здесь')).toHaveCount(0);
+  await expect(page.getByText('Вернуться к игре')).toHaveCount(0);
   await expect(tv.locator('.tv-words')).toContainText('Вечер второй');
 });
 

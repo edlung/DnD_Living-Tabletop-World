@@ -11,6 +11,7 @@ import { attackOf } from './fight-attacks.ts';
 import { movesList } from './fight-gauge.ts';
 import { isDown } from './fight-state.ts';
 import {
+  back,
   conditionsSlip,
   endSlip,
   figureSlip,
@@ -20,6 +21,7 @@ import {
   resultSlip,
   targetSlip,
 } from './fight-slip.ts';
+import { orderSlip } from './fight-order.ts';
 import type { Ui } from './fight-ui.ts';
 import { holdBlock } from './fight-vigil.ts';
 import { canHand } from './hand-ui.ts';
@@ -113,15 +115,20 @@ function stepOf(campaign: Campaign, encounter: Encounter, state: FightState, ui:
     case 'target':
       return targetSlip(campaign, encounter, state, mode, ui.notice);
     case 'result':
-      return resultSlip(campaign, encounter, state, mode.attempt, mode.asked);
+      return resultSlip(campaign, encounter, state, mode.attempt, mode.asked, ui.notice);
     case 'keypad':
-      return keypadSlip(state, mode.target, mode.purpose, mode.value);
+      return keypadSlip(state, mode.target, mode.purpose, mode.value, {
+        attempt: mode.attempt,
+        last: mode.purpose === 'hit' ? ui.lastTarget.get(mode.target) : undefined,
+      });
     case 'conditions':
       return conditionsSlip(state, mode.target, mode.rounds);
     case 'area':
       return areaSlip(state, mode, canHand());
     case 'join':
       return joinSlip(campaign, state);
+    case 'order':
+      return orderSlip(state, back);
     case 'log':
       return logSlip(state);
     case 'notes':
@@ -130,7 +137,8 @@ function stepOf(campaign: Campaign, encounter: Encounter, state: FightState, ui:
       return endSlip();
     case 'idle': {
       const f = pickedOf(state, ui);
-      return f ? figureSlip(campaign, encounter, state, f, ui.notice) : raw('');
+      // Its notice has a place of its own over the slip, where it moves no key (`fight-leaf.ts`).
+      return f ? figureSlip(campaign, encounter, state, f, null) : raw('');
     }
   }
 }

@@ -16,11 +16,13 @@ import {
   leave,
   removeCondition,
   setConcentration,
+  write as writeLine,
 } from './fight-state.ts';
 import { areaPress, saveForThem, toggled } from './fight-area.ts';
 import { attackOf, burstsOf, foeOf, heroOf, sneakOf } from './fight-attacks.ts';
 import { turnPress } from './fight-owed.ts';
-import { hurt, typed } from './fight-keys.ts';
+import { hurt, strike, typed } from './fight-keys.ts';
+import { orderTyped } from './fight-order.ts';
 import { chooseHealth } from './health-choice.ts';
 import { allowMove } from './fight-moved.ts';
 import { heroJoins } from './fight-mend.ts';
@@ -33,9 +35,10 @@ import {
   save,
   start,
   undo,
+  viewBefore,
   type Local,
 } from './fight-store.ts';
-import { focus, ui, type Keypad } from './fight-ui.ts';
+import { focus, ui, type Keypad, type Mode } from './fight-ui.ts';
 import { riseAfter } from './fight-gentle.ts';
 import { summary } from './fight-summary.ts';
 import { write as writeJournal } from './journal.ts';
@@ -150,7 +153,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
           ? { bright: `${stood.map((l) => l.name).join(', ')} — с 0 хитов снова на ногах` }
           : {},
       );
-      show(campaign.id, { kind: 'scene', place: encounter.location });
+      show(campaign.id, viewBefore(campaign.id) ?? { kind: 'scene', place: encounter.location });
       ui.mode = { kind: 'idle' };
       return 'page';
     }
@@ -159,9 +162,12 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       save(campaign, { ...found, ended: false }, true);
       return 'page';
     case 'fight-undo': {
+      const blow = ui.struck?.state === state ? ui.struck.attempt : null;
       const what = undo(campaign, encounter);
       if (what === null) return false;
-      ui.mode = { kind: 'idle' };
+      // The hit stands, its damage waits again: another number, or one more step back.
+      ui.struck = null;
+      ui.mode = blow ? { kind: 'result', attempt: blow } : { kind: 'idle' };
       ui.picked = null;
       ui.notice = `Отменено: ${what}`;
       return 'redraw';
@@ -174,6 +180,17 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.waits = null;
       ui.notice = null;
       return 'redraw';
+    case 'fight-order':
+      ui.mode = { kind: 'order' };
+      return 'redraw';
+    case 'fight-order-set': {
+      const typedIn = orderTyped(state, target.closest('.slip'));
+      if (typedIn !== state) commit(typedIn);
+      ui.mode = { kind: 'idle' };
+      ui.picked = null;
+      ui.notice = null;
+      return 'redraw';
+    }
     case 'fight-notes':
       ui.mode = { kind: 'notes' };
       return 'redraw';
@@ -227,6 +244,19 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       ui.picked = id;
       ui.mode = { kind: 'target', attacker: id, attack: Number(target.dataset['attack'] ?? 0) };
       return 'redraw';
+    case 'fight-hit-anyway': {
+      // The master rules that a miss has struck: a cover forgotten, a story that wants it.
+      if (mode.kind !== 'result' || mode.attempt.outcome !== 'miss') return false;
+      const [by, at] = [mode.attempt.attacker, mode.attempt.target].map((x) => fighter(state, x));
+      commit(
+        writeLine(state, {
+          text: `${by?.name ?? ''} всё-таки попадает по цели: ${at?.name ?? ''}`,
+          public: true,
+        }),
+      );
+      ui.mode = { kind: 'result', attempt: { ...mode.attempt, outcome: 'hit' } };
+      return 'redraw';
+    }
     case 'fight-damage-roll': {
       if (mode.kind !== 'result') return false;
       const a = fighter(state, mode.attempt.attacker);
@@ -278,8 +308,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
     }
     case 'fight-apply': {
       if (mode.kind !== 'result' || mode.attempt.damage === null) return false;
-      commit(hurt(state, mode.attempt.target, mode.attempt.damage, mode.attempt.attacker));
-      ui.mode = { kind: 'result', attempt: { ...mode.attempt, applied: true } };
+      commit(strike(state, mode.attempt, mode.attempt.damage));
       return 'redraw';
     }
     case 'fight-keypad': {
@@ -323,12 +352,12 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       return 'redraw';
     }
     case 'fight-conditions':
-      ui.mode = { kind: 'conditions', target: id, rounds: 1 };
+      ui.mode = { kind: 'conditions', target: id, rounds: null };
       return 'redraw';
     case 'fight-rounds': {
       if (mode.kind !== 'conditions') return false;
       const r = target.dataset['rounds'];
-      ui.mode = { ...mode, rounds: r === 'none' ? null : Number(r), named: true };
+      ui.mode = { ...mode, rounds: r === 'none' ? null : Number(r) };
       return 'redraw';
     }
     case 'fight-condition': {
@@ -338,13 +367,7 @@ export function fightAction(campaign: Campaign, target: HTMLElement): 'redraw' |
       commit(
         has
           ? removeCondition(state, mode.target, condition)
-          : // One lies until one stands up: only a number the DM named ends it by itself.
-            addCondition(
-              state,
-              mode.target,
-              condition,
-              condition === 'prone' && !mode.named ? null : mode.rounds,
-            ),
+          : addCondition(state, mode.target, condition, mode.rounds),
       );
       ui.picked = mode.target;
       ui.mode = { kind: 'idle' };
@@ -436,6 +459,10 @@ export function pick(campaign: Campaign, found: Local, id: string, override = fa
         return true;
       }
       state = attempt(campaign, found, mode.attacker, id, mode.attack, roller, mode.heard);
+      // The player has said the attack and will say the damage: its keys are open at once.
+      const { mode: now } = ui as { mode: Mode };
+      if (mode.typed && now.kind === 'result' && now.attempt.outcome !== 'miss')
+        ui.mode = { kind: 'keypad', target: id, purpose: 'hit', value: '', attempt: now.attempt };
     }
     remember(campaign, found);
     save(campaign, { ...found, state }, false);
