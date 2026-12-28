@@ -11,8 +11,15 @@ export interface Facts {
   readonly foot: readonly [number, number];
   /** Its flames: from the left, from the foot (shares), and how large (a share of its height). */
   readonly lamps: readonly Vec3[];
+  /** How much of it is bare, 0 to 1: a thing cut out of its ground has nothing painted round it. */
+  readonly bare: number;
 }
-export const PLAIN_FACTS: Facts = { light: [0.3, 0.28, 0.26], foot: [0.2, 0.8], lamps: [] };
+export const PLAIN_FACTS: Facts = {
+  light: [0.3, 0.28, 0.26],
+  foot: [0.2, 0.8],
+  lamps: [],
+  bare: 0,
+};
 /** The small copy's height. */
 const HIGH = 96;
 const MOST_LAMPS = 6;
@@ -22,10 +29,14 @@ export function factsOf(data: Uint8ClampedArray, w: number, h: number): Facts {
   const at = (i: number): number => data[i] ?? 0;
   const sum = [0, 0, 0];
   let all = 0;
+  let bare = 0;
   const bright = new Uint8Array(w * h);
   for (let i = 0; i < w * h; i += 1) {
     const [r, g, b, a] = [at(i * 4), at(i * 4 + 1), at(i * 4 + 2), at(i * 4 + 3)];
-    if (a < 128) continue;
+    if (a < 128) {
+      bare += 1;
+      continue;
+    }
     const lit = (r * 0.3 + g * 0.55 + b * 0.15) / 255;
     const k = 0.05 + lit * lit;
     sum[0] = (sum[0] ?? 0) + r * k;
@@ -38,7 +49,7 @@ export function factsOf(data: Uint8ClampedArray, w: number, h: number): Facts {
   const light: Vec3 = all
     ? [(sum[0] ?? 0) / all / 255, (sum[1] ?? 0) / all / 255, (sum[2] ?? 0) / all / 255]
     : PLAIN_FACTS.light;
-  return { light, foot: footOf(at, w, h), lamps: lampsOf(bright, w, h) };
+  return { light, foot: footOf(at, w, h), lamps: lampsOf(bright, w, h), bare: bare / (w * h) };
 }
 
 /** The widest row among the lowest ones that hold anything: the base's rim. */

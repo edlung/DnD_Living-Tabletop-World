@@ -107,8 +107,8 @@ export class World {
         this.#on.set(p.k, fresh(p, first));
         continue;
       }
-      if (p.kind === 'panel' && p.art !== it.to.art) {
-        it.was = it.to.art;
+      if (p.kind === 'panel' && it.to.kind === 'panel' && p.art !== it.to.art) {
+        it.was = it.to;
         it.m = calm.matches ? 1 : 0;
       }
       if (p.kind === 'tall' && p.hop && apart(p.pos, it.to.pos) > 0.05) {

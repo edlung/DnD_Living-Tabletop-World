@@ -38,9 +38,14 @@ describe('what the light knows of a picture', () => {
     expect(light[0]).toBeGreaterThan(light[2] * 2);
   });
 
+  it('tells a thing cut out of its ground from a painting', () => {
+    expect(drawn(() => [90, 80, 70, 255]).bare).toBe(0);
+    expect(drawn((x) => (x < 5 ? [0, 0, 0, 0] : [90, 80, 70, 255])).bare).toBe(0.25);
+  });
+
   it('says something of an empty picture too', () => {
-    const { foot, lamps, light } = drawn(() => [0, 0, 0, 0]);
-    expect([foot, lamps]).toEqual([[0.2, 0.8], []]);
+    const { foot, lamps, light, bare } = drawn(() => [0, 0, 0, 0]);
+    expect([foot, lamps, bare]).toEqual([[0.2, 0.8], [], 1]);
     expect(light.every((x) => x > 0)).toBe(true);
   });
 });

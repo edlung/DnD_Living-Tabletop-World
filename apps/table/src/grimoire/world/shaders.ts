@@ -33,6 +33,7 @@ uniform vec3 LP[6];            // where the piece's own flames are, and how larg
 uniform float SH;uniform int FL;
 uniform vec4 SL,FT[3];         // a board on the wood; the altarpiece's three feet: where, and which way they look
 uniform int k,T;
+uniform vec3 GO;               // beyond a whole picture's edge: 1 it goes on, 2 nothing; how soft and dim a ground is
 float lum(vec3 c){return dot(c,vec3(.3,.55,.15));}
 /* What is out of focus is gathered from a round of points, as a lens does it: one step of the mip
    chain alone falls into squares. A standing picture fades towards its own edge with it. */
@@ -41,7 +42,7 @@ vec4 seen(vec2 at,float z){
  float r=exp2(z)*.62;vec4 c=vec4(0.);
  for(int i=0;i<T;i++){float n=(float(i)+.5)/float(T),a=float(i)*2.399963;c+=textureLod(P,at+vec2(cos(a),sin(a))*sqrt(n)*r/S,max(0.,z-1.5));}
  c/=float(T);
- if(N.y<.5&&z>1.5){vec2 f=min(vec2(.22),r/S/abs(X.zw)*1.3),e=smoothstep(vec2(0.),f,g)*smoothstep(vec2(0.),f,1.-g);c*=(Q.w>.5?1.:e.x)*e.y;}
+ if(N.y<.5&&z>1.5&&GO.x+GO.y<=0.){vec2 f=min(vec2(.22),r/S/abs(X.zw)*1.3),e=smoothstep(vec2(0.),f,g)*smoothstep(vec2(0.),f,1.-g);c*=(Q.w>.5?1.:e.x)*e.y;}
  return c;}
 /* The slope of the paint: what is lighter stands higher, and a figure is round towards its edge. */
 vec2 slope(vec2 at,float z){vec2 e=exp2(z)/S;
@@ -57,13 +58,20 @@ void main(){
   float go=.72+.28*sin(a*3.-t*1.1)*sin(a*2.+t*.7);
   o=vec4(K*(line*go*1.5+soft+well)*smoothstep(1.,.86,r),line*.35)*O;return;}
  float d=distance(w,E),b=max(0.,log2(length(dFdx(u*S)))-.35),z=b+D*clamp(abs(d-F)/F-.05,0.,1.)*7.;
- vec2 at=u;
+ vec2 at=u,past=max(vec2(0.),max(-u,u-1.));
+ // What is cut out of its ground has nothing beyond its picture's edge.
+ float off=max(past.x,past.y);
+ if(GO.x>1.5&&off>0.){o=vec4(0.);return;}
+ z+=GO.y;
  float own=0.;
  for(int i=0;i<FL;i++)own=max(own,1.-smoothstep(LP[i].z*1.1,LP[i].z*2.4+.02,length((g-LP[i].xy)*vec2(SH,1.))));
  // A flame is never still: its paint is drawn a little aside by the draught.
  if(own>0.&&q0>0.){vec3 f=textureLod(P,u+vec2(0.,6.)/S,2.).rgb;float hot=smoothstep(.55,.85,lum(f))*smoothstep(.14,.42,f.r-f.b);
   at+=vec2(sin(t*8.3+u.y*70.+u.x*31.)+.6*sin(t*13.1+u.y*47.),.8*sin(t*10.7+u.x*53.))*hot*own*2.6/S;}
  vec4 c=seen(at,z+(k==4?1.6+g.y*4.:0.));
+ // A whole picture narrower than its opening melts into its own ground, which goes on to the carving.
+ if(GO.x>.5&&GO.x<1.5){vec2 q=min(u,1.-u);float e=1.-smoothstep(0.,.07,min(q.x,q.y));
+  if(e>0.)c=mix(c,seen(clamp(u,0.,1.)+sign(.5-u)*past*.22,z+6.),e);}
  if(c.a<.004&&k!=1){o=vec4(0.);return;}
  bool low=N.y>.5;
  // Far out of focus a fold is no line any more.
@@ -102,6 +110,7 @@ void main(){
  if(k==3){// The painting lies deep in its frame: the carving keeps the light from its edge.
   vec2 m=vec2(min(g.x,1.-g.x)*length(U),(1.-g.y)*length(V));
   x*=mix(.30,1.,smoothstep(0.,.62,m.y))*mix(.42,1.,smoothstep(0.,.40,m.x))*mix(.6,1.,smoothstep(0.,.3,g.y*length(V)));}
+ if(k==3)x*=(1.-GO.z)*(1.-.4*smoothstep(0.,.32,off));
  // Fire in a painting and the flames of the lamps are brighter than paint.
  if(k==3)x+=c.rgb*smoothstep(.66,.98,lum(c.rgb))*smoothstep(.16,.46,c.r-c.b)*.6*(1.+J*2.);
  if(own>0.)x+=c.rgb*own*smoothstep(.55,.92,lum(c.rgb))*1.25*(1.+J);

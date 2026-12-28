@@ -23,6 +23,11 @@ Master's Book was made anew nothing in it could lay one on the table: the TV kne
 - **The picture lies where the find lies**: on its step in the scene, on its page among «Находки», and as «Показать столу» in the
   scene's list of finds. A find without a picture stays words, and the page says nothing of it.
 - **On the TV the thing fills the middle of the altarpiece**, whole and large, and stays in the right wing when the story goes on.
+- **A thing's picture stands whole there** (2026-12-28). It is square, and filling the wide opening it lost its top and its foot: an umbrella
+  had no handle, a bell no mouth. A picture narrower than the opening now stands whole under the arch (`whole` of a panel, `world/framed.ts`),
+  as high as the arch of every altarpiece leaves clear (`tv/opening.ts`). The ground of a painted square melts into a soft continuation of
+  itself; a thing cut out of its ground is held up before the place it was found in, dim and out of focus. The 3:2 paintings of places
+  and finds fill the opening as before, and so do both wings.
 - **The TV does not say the name of a find.** Names such as «Скорлупа ложного очага» tell what it means; only the master reads them.
 - **The painted things of the story** that no hero carries are shown from «Вручить», under «Вещи этой истории», by their names.
 - Showing a find does not mark it as found: whether the table understood it is the master's to say, with «Стол нашёл».
@@ -33,4 +38,8 @@ Master's Book was made anew nothing in it could lay one on the table: the TV kne
   `scripts/table-packs/find-art.test.ts` checks them. The pack gives a clue its `img`.
 - The view on the wire is the old `{ kind: 'item' }` with the key of a thing or of a find, so an older screen shows what it always did.
   The two sets of keys never meet; the same check looks.
+- `scripts/table-packs/altar-room.test.ts` lays the square into all 55 altarpieces: one painted anew with a lower arch fails there.
+  `tests/table/whole-thing.spec.ts` looks for the four corners of a thing's picture on the glass.
+- A find fills the opening, so besides its upper corners a strip at each side is hidden. What the words name and the TV hides today in the
+  first 36 books: `reports/FINDS_BEHIND_THE_ARCH_2026-12-28.md`.
 - A new find that changes what is read aloud needs its picture looked at again: no check compares their meaning.

@@ -1,5 +1,5 @@
 import type { View } from './camera.ts';
-import type { Piece, Tall } from './pieces.ts';
+import type { Panel, Piece, Tall } from './pieces.ts';
 import type { Texture } from './textures.ts';
 import { add, apart, cross, mul, unit, type Vec3 } from './vec.ts';
 
@@ -21,8 +21,8 @@ export interface Standing {
   hop: number;
   hopFrom: Vec3;
   hopLen: number;
-  /** The painting that gives way to the new one, and how far the new one has come. */
-  was: string | null;
+  /** The painting that gives way to the new one, as it hung, and how far the new one has come. */
+  was: Panel | null;
   m: number;
   gone: boolean;
   /** What a blow does to a figure: it starts from its place, and flares up (1 to 0). */
