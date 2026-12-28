@@ -3,6 +3,7 @@ import { TRIPTYCH, type Hole, type Look } from '../look.ts';
 import type { Panel, Piece, Setting, Tall } from '../world/pieces.ts';
 import type { Vec3, Vec4 } from '../world/vec.ts';
 import { FAR, folded, WIDE } from './fold.ts';
+import { OVER, roomIn, UNDER } from './opening.ts';
 import type { Memory } from './setting.ts';
 
 /**
@@ -44,6 +45,13 @@ export function altarpiece(look: Look, view: TvView, memory: Memory): Piece[] {
   const [left, center, right] = openings;
   const [from, to] = hinges(openings);
   const wings = look.wings(painting);
+  // A thing's picture is square: it stands whole under the arch, not cut to the opening's shape.
+  const held: Partial<Panel> = near
+    ? {
+        whole: roomIn((center[3] - center[1]) * HIGH),
+        ...(painting ? { behind: painting } : {}),
+      }
+    : {};
   const panel = (k: string, hole: Hole, picture: string, more: Partial<Panel>): Panel => {
     const place = folded((hole[0] + hole[2]) / 2, from, to);
     const [x, , z] = place.at;
@@ -53,12 +61,12 @@ export function altarpiece(look: Look, view: TvView, memory: Memory): Piece[] {
       art: picture,
       pos: [
         x - place.out[0] * DEEP,
-        (1 - hole[3]) * HIGH - 0.12,
+        (1 - hole[3]) * HIGH - UNDER,
         // Behind the carving, whichever wing it is in.
         Math.min(z - place.out[2] * DEEP, z - 0.01),
       ],
       w: (hole[2] - hole[0]) * WIDE + 0.36,
-      h: (hole[3] - hole[1]) * HIGH + 0.3,
+      h: (hole[3] - hole[1]) * HIGH + OVER,
       along: place.along,
       ...more,
     };
@@ -93,7 +101,7 @@ export function altarpiece(look: Look, view: TvView, memory: Memory): Piece[] {
       uv: [0, 0, 2.5, 2.8],
       z: -9,
     },
-    ...(middle ? [panel('middle', center, middle, { glow: 0.78, alive: true })] : []),
+    ...(middle ? [panel('middle', center, middle, { glow: 0.78, alive: true, ...held })] : []),
     panel('wing', left, wings[0], { glow: 0.24, top: 0.12 }),
     ...(face ? [panel('left', left, face, { glow: 0.56, top: 0.12, z: 0.5 })] : []),
     panel('right', right, found ?? wings[1], { glow: found ? 0.55 : 0.24 }),

@@ -2,6 +2,7 @@ import { After, Veil } from './after.ts';
 import { Air } from './air.ts';
 import { Bursts, flashOf, type Burst } from './bursts.ts';
 import type { View } from './camera.ts';
+import { breathed, framed } from './framed.ts';
 import { program, type Program } from './gl.ts';
 import { Mist } from './mist.ts';
 import type { Flat, Panel, Setting } from './pieces.ts';
@@ -47,8 +48,17 @@ interface Quad {
   readonly mark?: readonly [number, number] | undefined;
   /** A part of a picture whose other part stands beside it: its sides are no edges. */
   readonly cut?: boolean | undefined;
+  /** What a whole picture is beyond its own edge, and how soft and dim a ground is (`GO` of the shader). */
+  readonly past?: Vec3 | undefined;
 }
 const DARK: Vec3 = [0, 0, 0];
+/** Beyond the edge of a whole picture: its ground goes on, or there is nothing. */
+const GOES_ON: Vec3 = [1, 0, 0];
+const ENDS: Vec3 = [2, 0, 0];
+/** The place a cut-out thing is held up before: out of focus, and darker than the thing. */
+const GROUND: Vec3 = [0, 5, 0.5];
+/** Any less bare than this is a painting with a worn edge, not a thing cut out. */
+const CUT_OUT = 0.005;
 /**
  * How bright a kind of piece should lie in the light, and how far it may be helped to it: the eye
  * gets used to a white table as it does to a black one, and no campaign's wood burns out.
@@ -348,31 +358,29 @@ export class Stage {
     const deep = p.alive && !f.calm ? 0.05 : 0;
     const near = deep * (0.5 - 0.5 * Math.cos(f.t * 0.09));
     const drift = deep * 0.4 * Math.sin(f.t * 0.061);
-    const U = mul(p.along ?? [1, 0, 0], p.w);
-    const draw = (art: string, a: number) => {
+    const hang = (panel: Panel, art: string, a: number, past?: Vec3) => {
       const texture = this.texture(art);
       if (!texture) return;
-      const [r, q] = [texture.size[0] / texture.size[1], p.w / p.h];
-      const uv: Vec4 =
-        r > q ? [(1 - q / r) / 2, 0, q / r, 1] : [0, (1 - r / q) * (p.top ?? 0.5), 1, r / q];
-      const seen: Vec4 = [
-        uv[0] + uv[2] * (near / 2 + drift * near * 8),
-        uv[1] + (uv[3] * near) / 2,
-        uv[2] * (1 - near),
-        uv[3] * (1 - near),
-      ];
-      const glow = p.glow ?? 0.6;
-      const n: Vec3 = [-U[2] / p.w, 0, U[0] / p.w];
-      if (gloss)
-        this.#quad('mirror', texture, [it.pos[0], -it.pos[1], it.pos[2]], U, [0, -p.h, 0], {
-          uv: seen,
-          a: a * gloss,
-          glow,
-        });
-      else this.#quad('painting', texture, it.pos, U, [0, p.h, 0], { uv: seen, a, glow, n });
+      const window = framed(texture.size, past ? { ...panel, whole: undefined } : panel);
+      const cut = window.whole && texture.facts.bare > CUT_OUT;
+      // A thing is held up before the place it was found in, not before the dark.
+      if (cut && panel.behind) hang(panel, panel.behind, a, GROUND);
+      const U = mul(panel.along ?? [1, 0, 0], panel.w);
+      const more = {
+        uv: breathed(window, near, drift),
+        glow: panel.glow ?? 0.6,
+        past: past ?? (window.whole ? (cut ? ENDS : GOES_ON) : undefined),
+      };
+      if (gloss) {
+        const at: Vec3 = [it.pos[0], -it.pos[1], it.pos[2]];
+        this.#quad('mirror', texture, at, U, [0, -panel.h, 0], { ...more, a: a * gloss });
+      } else {
+        const n: Vec3 = [-U[2] / panel.w, 0, U[0] / panel.w];
+        this.#quad('painting', texture, it.pos, U, [0, panel.h, 0], { ...more, a, n });
+      }
     };
-    if (it.was && it.m < 1) draw(it.was, it.a);
-    draw(p.art, it.a * (it.was ? it.m * it.m * (3 - 2 * it.m) : 1));
+    if (it.was && it.m < 1) hang(it.was, it.was.art, it.a);
+    hang(p, p.art, it.a * (it.was ? it.m * it.m * (3 - 2 * it.m) : 1));
   }
 
   #quad(kind: Kind, texture: Texture | null, C: Vec3, U: Vec3, V: Vec3, o: Quad): void {
@@ -397,6 +405,7 @@ export class Stage {
     gl.uniform1f(u('SH'), texture ? texture.size[0] / texture.size[1] : 1);
     gl.uniform1f(u('EX'), texture ? used(kind, texture.facts.light) : 1);
     gl.uniform3f(u('K'), ...(o.tint ?? DARK));
+    gl.uniform3f(u('GO'), ...(o.past ?? DARK));
     gl.uniform1f(u('Z'), o.grid ?? 0);
     gl.uniform2f(u('Y'), ...(o.cells ?? ([1, 1] as const)));
     const mark = o.mark;
