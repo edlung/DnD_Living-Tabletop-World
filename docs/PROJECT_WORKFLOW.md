@@ -241,9 +241,12 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   19,185 files by SHA-256, the new words and the 252 finds on the site, 8 journeys, the hosted Lighthouse (616 files). Client, relay and
   studio untouched. The record of it: pull request 318, main 7fe8b6f87.
 - «и нарисуй находки» (2026-12-28): the other 286 finds of the 36 books are painted, so all 538 have a picture and a unit test keeps it
-  (`reports/LIBRARY_ART_2026-12-27.md`, «Остальные 286»). On the branch `claude/every-find-painted`; **merge and deployment wait for the
-  owner's word**. The 32 places where the new readers saw a find and its scene disagree are listed, not mended
-  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»).
+  (`reports/LIBRARY_ART_2026-12-27.md`, «Остальные 286»). **Merged and deployed 2026-12-28** on his «да» (pull request
+  319, main 25a53062c, CI green): static release `25a53062cd85` = `ee74d6de9f4d` with 645 files changed or new. Checked: all 19,757 files by
+  SHA-256, every one of the 538 finds laid on the table on the site, the hosted Lighthouse (616 files). Relay and studio untouched.
+- The same «да» allowed the 32 places where a find and its scene disagree to be mended: 36 fields in 22 books and one picture
+  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»). On the branch `claude/finds-text-second`; **merge and
+  deployment wait for the owner's word**.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
