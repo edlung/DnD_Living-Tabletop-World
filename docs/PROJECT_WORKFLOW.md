@@ -255,6 +255,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   it for every book (`reports/LIBRARY_ART_2026-12-27.md`, «Находки остальных 19 книг»). 40 places where a find and its scene, handout or
   painted item disagree are written down, not mended (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`). **Not merged, not deployed**: the owner's word.
 
+- Those 40 places, begun on his word the same day, in a pull request of their own: 28 mended (39 fields and one place in 14 books, the
+  portable Lighthouse and its archive with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted
+  again (same report, «For the owner»). **Not merged, not deployed**: the owner's word.
+
 ## Request — what the library's roll-out left, 2026-12-27
 
 - Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the
