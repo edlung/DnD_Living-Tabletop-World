@@ -250,6 +250,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   58 files of the illustrated edition). Checked: all 19,757 files by SHA-256, the 83 as the site serves them, the 538 finds on the site, 8
   journeys, the hosted Lighthouse (616 files). Client, relay and studio untouched.
 
+- The check of all 55 books on 2026-12-28 found 283 finds without a picture in the 19 books painted in November. Done the same day: all
+  283 painted, so every one of the 821 finds has a picture and the unit test holds
+  it for every book (`reports/LIBRARY_ART_2026-12-27.md`, «Находки остальных 19 книг»). 40 places where a find and its scene, handout or
+  painted item disagree are written down, not mended (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`). **Not merged, not deployed**: the owner's word.
+
 ## Request — what the library's roll-out left, 2026-12-27
 
 - Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the

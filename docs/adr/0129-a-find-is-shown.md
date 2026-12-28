@@ -1,7 +1,7 @@
 # ADR 0129 — A find is shown to the table
 
 Status: Accepted (the owner, 2026-12-27: «Да, разрешаю и дальше по списку и находкам», and 2026-12-28: «и нарисуй находки»; the shape
-below is the session's and stays the owner's to overrule).
+below is the session's and stays the owner's to overrule). Extended 2026-12-28 to the other 19 books.
 
 ## Context
 
@@ -14,6 +14,12 @@ Master's Book was made anew nothing in it could lay one on the table: the TV kne
 - **Every find of the 36 books is painted**, 538 in all: on the first day the 252 that are easiest to look at, on the second the papers,
   traces, places and hands. A picture shows only what the words read aloud give. What the find means is the master's secret, and the
   painter is told what not to give away. A find that no honest picture can show may stay words; then its manifest says why.
+- **The other 19 books follow** (2026-12-28, 283 finds): so every find of the 55 books can be looked at. Their finds had been missed because
+  the books counted as painted: their places, people and things are. Three finds are things the book had painted already; a thing's picture
+  is square and the altarpiece's window is not (the umbrella lost its handle there), so they are painted wide after it.
+- **Nothing that matters stands in the upper corners**: the arch covers them. A new picture is looked at on the TV, not only in the book.
+- **Writing in a picture**: papers show unreadable handwriting or print. Only words the master reads aloud from the thing itself may stand
+  there in real letters («ОДНА МИНУТА», «ДЕЛО ЗАКРЫТО»): invented signs in their place were taken for a code or for tally marks.
 - **The picture lies where the find lies**: on its step in the scene, on its page among «Находки», and as «Показать столу» in the
   scene's list of finds. A find without a picture stays words, and the page says nothing of it.
 - **On the TV the thing fills the middle of the altarpiece**, whole and large, and stays in the right wing when the story goes on.

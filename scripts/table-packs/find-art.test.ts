@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 import sharp from 'sharp';
@@ -9,15 +9,13 @@ import { buildBook } from './book.ts';
 import { libraryBooks } from './sources.ts';
 
 /**
- * What the table finds can be looked at (ADR 0129): every find of the 36 books painted anew in
- * December 2026 has a picture in `assets/finds/`, with what each was asked for in the manifest
- * beside them. A find that no honest picture can show stays words: the manifest names it under
- * `unpainted` and says why, and the book says nothing of a picture there.
+ * What the table finds can be looked at (ADR 0129): every find of the 55 books painted in December
+ * 2026 has a picture in `assets/finds/`, with what each was asked for in the manifest beside them. A
+ * find that no honest picture can show stays words: the manifest names it under `unpainted` and says
+ * why, and the book says nothing of a picture there.
  */
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const books = (await libraryBooks(root)).filter((book) =>
-  existsSync(`${root}${book.dir}/assets/finds/manifest.json`),
-);
+const books = await libraryBooks(root);
 interface Find {
   readonly key: string;
   readonly file: string;
@@ -26,10 +24,6 @@ interface Find {
 }
 
 describe('the painted finds', () => {
-  it('are there for the 36 books', () => {
-    expect(books).toHaveLength(36);
-  });
-
   it.each(books.map((book) => [book.id, book] as const))('%s', async (_id, spec) => {
     const folder = `${root}${spec.dir}/assets/finds`;
     const { finds, unpainted } = JSON.parse(readFileSync(`${folder}/manifest.json`, 'utf8')) as {
