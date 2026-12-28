@@ -9,9 +9,10 @@ import { buildBook } from './book.ts';
 import { libraryBooks } from './sources.ts';
 
 /**
- * What the table finds can be looked at (ADR 0129): seven finds of each of the 36 books painted anew
- * in December 2026 have a picture in `assets/finds/`, with what each was asked for in the manifest
- * beside them. The others are still words, and the book says nothing of a picture there.
+ * What the table finds can be looked at (ADR 0129): every find of the 36 books painted anew in
+ * December 2026 has a picture in `assets/finds/`, with what each was asked for in the manifest
+ * beside them. A find that no honest picture can show stays words: the manifest names it under
+ * `unpainted` and says why, and the book says nothing of a picture there.
  */
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const books = (await libraryBooks(root)).filter((book) =>
@@ -31,10 +32,10 @@ describe('the painted finds', () => {
 
   it.each(books.map((book) => [book.id, book] as const))('%s', async (_id, spec) => {
     const folder = `${root}${spec.dir}/assets/finds`;
-    const { finds } = JSON.parse(readFileSync(`${folder}/manifest.json`, 'utf8')) as {
+    const { finds, unpainted } = JSON.parse(readFileSync(`${folder}/manifest.json`, 'utf8')) as {
       finds: Find[];
+      unpainted: { key: string; why: string }[];
     };
-    expect(finds).toHaveLength(7);
     const { book } = await buildBook(root, spec, { encode: false });
     const { clues, items } = book as unknown as {
       clues: { key: string; img?: { src: string } }[];
@@ -44,7 +45,12 @@ describe('the painted finds', () => {
     expect(clues.filter((clue) => clue.img).map((clue) => clue.key)).toEqual(
       clues.map((clue) => clue.key).filter((key) => finds.some((find) => find.key === key)),
     );
-    expect(finds.every((find) => clues.some((clue) => clue.key === find.key))).toBe(true);
+    // Painted, or left as words for a reason that is written down; never both, never forgotten.
+    expect([...finds, ...unpainted].map((find) => find.key).sort()).toEqual(
+      clues.map((clue) => clue.key).sort(),
+    );
+    expect(unpainted.filter(({ why }) => why.length < 20)).toEqual([]);
+    expect(unpainted.length).toBeLessThanOrEqual(3);
     expect(clues.filter((clue) => clue.key in items)).toEqual([]);
     for (const find of finds) {
       expect(find.prompt.length).toBeGreaterThan(200);
