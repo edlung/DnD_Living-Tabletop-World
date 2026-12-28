@@ -24,6 +24,22 @@ export function sheetOf(campaign: Campaign): Guide | undefined {
   return undefined;
 }
 
+/** The sheet's own names for what really happened, the plainest first; how to shorten the book is not it. */
+const TRUTH: readonly RegExp[] = [
+  /^(?:правда|тайна|что скрыто|чего книга не говорит)/i,
+  /^коротко\.\s(?!(?:семь|шесть|пять|четыре) вечеров)/i,
+  /^(?:(?:два|три|четыре)\s)?(?:закон|правил)/i,
+];
+/** What stands behind the whole story, in the words of the book's own sheet; empty when it has none. */
+export function truthOf(campaign: Campaign): readonly string[] {
+  const lines = (sheetOf(campaign)?.text ?? '').split('\n').map((line) => line.trim());
+  for (const name of TRUTH) {
+    const said = lines.filter((line) => name.test(line) && line.length > 60);
+    if (said.length) return said;
+  }
+  return [];
+}
+
 /** The evening's other guides, on its ending: what to do when the table went another way. */
 export const guidesOf = (chapter: Chapter): readonly Guide[] =>
   (chapter.guide ?? []).filter((guide) => !isSheet(guide));

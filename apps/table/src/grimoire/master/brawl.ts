@@ -65,18 +65,28 @@ export function brawlCard(desk: Desk): Html {
   const fight = many ? ownEncounter(campaign, { ...brawl, key: 'own-0~draft' }) : null;
   return h`<div class="brawl">
     <p class="soft">Герои полезли в драку, которой в книге нет. Выберите поле и противников, а числа книга посчитает под ваш отряд.</p>
+    <h3>С кем</h3>${crowdList(foeKinds(campaign), brawl)}
+    ${personKinds(campaign).length ? h`<details data-k="brawl-people"><summary>Кто-то из лиц истории</summary>${crowdList(personKinds(campaign), brawl)}</details>` : ''}
     <h3>Где</h3><ul class="plates fields">${campaign.encounters.map(
       (e) =>
         h`<li data-k="b-${e.key}"><button type="button" class="${e.key === brawl.field ? 'on' : ''}" aria-pressed="${String(e.key === brawl.field)}" ${pressing({ act: 'g-brawl', data: { field: e.key } })}>${picture(e.map?.thumb ?? e.map?.src ?? look.place(e.location))}<span>${fieldName(campaign, e)}</span></button></li>`,
     )}</ul>
-    <h3>С кем</h3>${crowdList(foeKinds(campaign), brawl)}
-    ${personKinds(campaign).length ? h`<details data-k="brawl-people"><summary>Кто-то из лиц истории</summary>${crowdList(personKinds(campaign), brawl)}</details>` : ''}
     <h3>Насколько трудно</h3><p class="words">${HARD.map(([strength, name]) =>
       word({ act: 'g-brawl', data: { strength } }, name, strength === brawl.strength),
     )}</p>
     ${fight ? hush(gaugeLine(campaign, fight)) : ''}
-    <div class="do1">${seal({ act: 'g-brawl-begin' }, many ? 'Разложить поле' : 'Выберите противников', 'swords', { big: true, off: many === 0, key: 'brawl' })}</div>
   </div>`;
+}
+
+/** Lays the table's own fight out, at the foot of its page: from the first foe that was chosen on. */
+export function brawlSeal(desk: Desk): Html {
+  const many = crowd(draftOf(desk));
+  return many
+    ? seal({ act: 'g-brawl-begin' }, `Разложить свой бой: ${String(many)} против вас`, 'swords', {
+        big: true,
+        key: 'brawl',
+      })
+    : raw('');
 }
 
 /** Null when the press is not the brawl's; the key of the fight when it begins. */

@@ -53,6 +53,34 @@ export async function letters(face: string): Promise<void> {
   );
 }
 
+/** How many of the book's letters are here: a page is measured anew when more have come. */
+export const lettersHere = (): number =>
+  [...document.fonts].filter((face) => face.status === 'loaded').length;
+const LOOKS_MS = 500;
+const LOOKS = 40;
+/**
+ * Told when letters come. WebKit says nothing of those that come after its first «loadingdone» (a slow
+ * tablet, 2026-12-28), and the pages stayed laid out for a stranger's: so for the first seconds the book looks itself.
+ */
+export function whenLettersCome(told: () => void): () => void {
+  let here = lettersHere();
+  let looks = 0;
+  const look = () => {
+    looks += 1;
+    if (looks >= LOOKS) window.clearInterval(watch);
+    const now = lettersHere();
+    if (now === here) return;
+    here = now;
+    told();
+  };
+  const watch = window.setInterval(look, LOOKS_MS);
+  document.fonts.addEventListener('loadingdone', told);
+  return () => {
+    window.clearInterval(watch);
+    document.fonts.removeEventListener('loadingdone', told);
+  };
+}
+
 /** The engraved signs and the seals: small, and on every page. */
 export const signs = (): string[] =>
   [

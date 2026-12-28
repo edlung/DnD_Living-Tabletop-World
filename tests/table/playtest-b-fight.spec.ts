@@ -62,7 +62,7 @@ test('a typed damage goes to opponents first and to the hero who dealt it', asyn
 test('the acting figure dropped past its speed is said on the slip', async ({ page }) => {
   await startFight(page);
   await farAway(page);
-  const notice = slip(page).locator('.slip-notice');
+  const notice = page.locator('.leaf.l .slip-notice');
   await expect(notice).toContainText('при скорости');
   await expect(notice).toContainText('«Шаг назад» вернёт фигуру');
   await press(page, '[data-act="fight-undo"]');
@@ -76,7 +76,7 @@ test('a far move while a target is being chosen leaves the list in hand', async 
   await expect(slip(page).locator('.target-list .target-btn').first()).toBeVisible();
   await farAway(page);
   // The word is said, and the targets are still there to press.
-  await expect(slip(page).locator('.slip-notice')).toContainText('при скорости');
+  await expect(page.locator('.leaf.l .slip-notice')).toContainText('при скорости');
   await expect(slip(page).locator('.target-list .target-btn').first()).toBeVisible();
 });
 

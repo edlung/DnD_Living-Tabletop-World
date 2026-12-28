@@ -88,6 +88,16 @@
   --red: var(--day-red);
   color: var(--ink);
 }
+/* Played words stay words to be read. */
+.dm[data-night='on'] .told .open {
+  color: #c2b08c;
+}
+/* The small table is the same table: its papers keep the inks of the day. */
+.dm[data-night='on'] .mirror {
+  --ink: #1b110d;
+  --ink-2: #4c3626;
+  --red: var(--day-red);
+}
 .dm[data-night='on'] .note {
   background: #fbf0d3bf;
 }

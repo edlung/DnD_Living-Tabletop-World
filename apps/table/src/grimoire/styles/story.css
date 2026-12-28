@@ -28,7 +28,7 @@
 }
 .tick {
   position: absolute;
-  left: -4px;
+  left: 1px;
   top: 0.3em;
   display: grid;
   place-items: center;
@@ -72,8 +72,27 @@
   background: rgba(var(--red-rgb), 0.07);
   box-shadow: 0 0 0 5px rgba(var(--red-rgb), 0.07);
 }
-/* The step the table is at: the pen has ringed its number. */
-.st.on .tick {
+/* The number of a step that goes on overleaf, and of the words an evening opens with: nothing to press. */
+.st .num {
+  position: absolute;
+  left: 1px;
+  top: 0.3em;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  font: 400 max(16px, calc(var(--fs) * 0.77))/1 var(--got);
+  color: var(--ink-2);
+}
+.st.maybe .num {
+  left: 20px;
+}
+/* The open step: its card lies on the right. */
+.st.on :is(.tick, .num) {
+  color: var(--red);
+}
+/* The step the game is at: the pen has ringed its number. */
+.st.here :is(.tick, .num) {
   color: var(--red);
   border: 2px solid var(--red);
   border-width: 2px 2.5px 1.5px 2px;
@@ -143,6 +162,18 @@
   padding-top: 0.05em;
   font: 400 1.95em/1 var(--got) !important;
   color: #f3e4c0 !important;
+}
+/* The quote the first words open with stands small before the letter, within the painted square. */
+.drop.quoted b {
+  padding-left: 0.3em;
+}
+.drop b i {
+  position: absolute;
+  left: 0.72em;
+  top: 50%;
+  font: 400 0.52em/1 var(--txt) !important;
+  color: inherit;
+  transform: translateY(-50%);
 }
 .st .face {
   float: right;

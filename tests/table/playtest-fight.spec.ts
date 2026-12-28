@@ -43,7 +43,8 @@ test('«Следующий ход» does not pass over damage that waits', async
   await typed(page, 'attack', '30');
   await slip(page).locator('.target-btn.side-hostile').first().click();
   await expect(slip(page).locator('.verdict')).toContainText(/Попадание|Критическое/);
-  await typed(page, 'hit', '3');
+  // The keys are open for the damage; the number is typed and nobody has confirmed it.
+  await slip(page).locator('[data-key="3"]').click();
   await press(page, '[data-act="fight-next"]');
   await expect(ask).toContainText('Урон 3 не снят');
   await expect(acting(page)).toHaveAttribute('data-id', turn);

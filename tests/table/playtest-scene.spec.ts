@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test';
 
-import { leafTo, sceneName, tableOf, toPage } from './evening-steps.ts';
+import { leafTo, playHere, sceneName, tableOf, toPage } from './evening-steps.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
-import { heroCode, openBook, phoneAt, press, seen, still, tab, tool } from './the-book.ts';
+import { begin, heroCode, openBook, phoneAt, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
  * The playtest of 2026-12-09, findings 5, 6, 9 and 11: a «Проверка» step calls the table by either
@@ -19,6 +19,7 @@ test('the master keeps the place: the way on, the way back, the played scenes', 
   await page.setViewportSize({ width: 1280, height: 800 });
   const errors = await openBook(page);
   const tv = await tableOf(page);
+  await begin(page);
   await toPage(page, 1, 2);
   await expect(sceneName(page)).toHaveText('Три одинаковых звона');
 
@@ -40,6 +41,7 @@ test('the master keeps the place: the way on, the way back, the played scenes', 
   // The scene's last step ticked: its way on stays.
   await leafTo(page, '.st.k-end');
   await page.locator('.st.k-end .open').click();
+  await playHere(page);
   await expect(seen(page, '.onward')).toContainText('К сцене «Пристань и маленький выбор»');
 
   // Another bookmark, then the scene's own again: the book lies open where the table was.

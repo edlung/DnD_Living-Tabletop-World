@@ -90,7 +90,9 @@
 .leaf > * {
   position: relative;
 }
+/* The heads are signs, not words to be read aloud: large letters leave them their size and their room. */
 .run {
+  --fs-small: max(15px, calc(var(--fs) * 0.73 / var(--letters, 1)));
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -112,6 +114,10 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+/* The search stands beside the way out, at the head of every left page. */
+.run .run-find {
+  margin-right: auto;
+}
 .run span {
   display: block;
   min-height: 0;
@@ -124,6 +130,37 @@
   min-height: 0;
   padding: 2px 4px 12px 4px;
   margin-left: -4px;
+}
+/* The scene that lies open and how much of it there is: its name gives way first. */
+.run .where {
+  display: flex;
+  gap: 0.35em;
+  white-space: nowrap;
+}
+.where i {
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* The number of the page is what is looked for: it is never cut. */
+.where i:last-child {
+  flex: none;
+}
+.where .name {
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 1400px) {
+  .where .far {
+    display: none;
+  }
+}
+/* Where three words of a name would be left of it, the number of the page says more. */
+@media (max-width: 900px) {
+  .where i:not(:last-child) {
+    display: none;
+  }
 }
 /* How the evening goes is a part of its line. */
 .run .pace {

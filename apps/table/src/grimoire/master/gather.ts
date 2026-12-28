@@ -90,7 +90,7 @@ export function beginEvening(desk: Desk, begin: () => void, at = beginAt(desk)):
   if (at !== ui.index) Object.assign(ui, { index: at, sub: 0, item: null });
   begin();
   ui.before = null;
-  show(campaign.id, firstView(desk));
+  show(campaign.id, firstView(desk), null, 'fresh');
   for (const mark of ['ribbon', 'page', 'story'] as const)
     keepPlace(campaign, leaves, mark, ui.index);
 }
@@ -116,7 +116,7 @@ function phones(desk: Desk, seen: boolean): Html {
   function codes(): Html {
     return h`<ul class="gather-phones">${campaign.heroes.map((hero) => {
       const here = seatOf(campaign.id, hero.key) > 0;
-      return h`<li data-k="p-${hero.key}" class="${cx(here && 'is-here')}"><button type="button" data-act="qr-big" data-name="${hero.name}" aria-label="${hero.name}: ${here ? 'телефон на связи' : 'телефона ещё нет'}. Показать код крупно">${face(look.face(hero.key))}<span class="lit">${sign('candle')}</span><b>${figureName(hero.name)}</b>${qr(heroLink(campaign, hero), `Код героя ${hero.name}`)}</button></li>`;
+      return h`<li data-k="p-${hero.key}" class="${cx(here && 'is-here')}"><button type="button" data-act="qr-big" data-hero="${hero.key}" data-name="${hero.name}" aria-label="${hero.name}: ${here ? 'телефон на связи' : 'телефона ещё нет'}. Показать код крупно">${face(look.face(hero.key))}<span class="lit">${sign('candle')}</span><b>${figureName(hero.name)}</b>${qr(heroLink(campaign, hero), `Код героя ${hero.name}`)}</button></li>`;
     })}</ul>`;
   }
 }
@@ -150,11 +150,15 @@ export function beginSeal(desk: Desk): Html {
   const lines = journalOf(campaign);
   if (eveningOn(lines))
     return seal({ act: 'g-tab', data: { tab: 'story' } }, 'К сцене', 'candle', { big: true });
+  if (rehearsing(campaign.id))
+    return seal({ act: 'g-tab', data: { tab: 'story' } }, 'К репетиции', 'candle', { big: true });
   const first = leaves[beginAt(desk)];
   // An evening closed at its very beginning goes on: it is not the first time it begins.
   const again = first?.kind === 'chapter' && lines.some((line) => line.chapter === first.chapter);
   const words = !lastEvening(lines)
-    ? 'Начать вечер'
+    ? campaign.chapters.length > 1 && first?.kind === 'chapter'
+      ? `Начать ${evening(first.chapter).toLowerCase()}`
+      : 'Начать вечер'
     : first?.kind === 'chapter'
       ? `${again ? 'Продолжить' : 'Начать'} ${evening(first.chapter).toLowerCase()}`
       : `Продолжить: ${sceneName(campaign, first)}`;
@@ -179,6 +183,12 @@ export function gather(desk: Desk): Spread {
   const reminded = again !== null && same(lies(desk), again);
   const over = !on && justClosed(campaign);
   const began = all.at(-1)?.[0]?.at ?? Date.now();
+  const other = elsewhere(desk);
+  const practice = ink(
+    { act: 'g-practice' },
+    rehearsing(campaign.id) ? 'Закончить репетицию' : 'Прорепетировать без записи',
+    { mark: 'table', key: 'practice' },
+  );
   return {
     left: h`<div class="card" data-k="gather">${pageHead('Сбор', 'Три дела перед игрой. Обязательных среди них нет.')}<ol class="gather">
       ${part(1, 'Кто за столом', true, seatCount(desk), seatFaces(desk))}
@@ -194,8 +204,8 @@ export function gather(desk: Desk): Spread {
     right: h`<div class="card" data-k="gather-r">${over ? pageHead('Вечер закончен', 'Всё сохранено. Книга помнит страницу и ждёт следующей встречи.') : pageHead(chapter?.title ?? campaign.title, '', evening(n))}<div class="mirror" data-own data-k="mirror-in"></div>
       <div class="how">${
         on
-          ? h`<p>Вечер идёт ${spoken(Math.max(1, Math.round((Date.now() - began) / 60_000)))}.</p><div class="begin">${beginSeal(desk)}</div><p class="words">${ink({ act: 'evening-end' }, 'Закончить вечер', { mark: 'candle', key: 'end' })}</p>`
-          : h`<div class="${cx('begin', Boolean(again?.lines.length) && 'is-two')}">${again?.lines.length ? seal({ act: 'cast', data: { view: JSON.stringify(again) } }, reminded ? 'Убрать со стола' : 'Напомнить, что было', 'letter', { big: true, key: 'again' }) : ''}${beginSeal(desk)}</div>
+          ? h`<p>Вечер идёт ${spoken(Math.max(1, Math.round((Date.now() - began) / 60_000)))}.</p><div class="begin">${beginSeal(desk)}</div><p class="words">${ink({ act: 'evening-end' }, 'Закончить вечер', { mark: 'candle', key: 'end' })}</p><p class="words">${ink({ act: 'g-tab', data: { tab: 'truth' } }, 'Вся правда', { mark: 'key', key: 'truth' })}${ink({ act: 'g-tab', data: { tab: 'about' } }, 'О чём эта книга', { mark: 'quill', key: 'about' })}${ink({ act: 'g-tab', data: { tab: 'help' } }, 'Как устроена книга', { mark: 'quill', key: 'help' })}</p>`
+          : h`<div class="${cx('begin', Boolean(again?.lines.length) && 'is-two')}">${again?.lines.length ? seal({ act: 'cast', data: { view: JSON.stringify(again) } }, reminded ? 'Убрать со стола' : 'Напомнить, что было', 'letter', { big: true, key: 'again' }) : ''}${beginSeal(desk)}</div>${other.text || over ? h`<p class="words">${other}${over ? h`${ink({ act: 'g-reopen' }, 'Вернуть вечер: закончили по ошибке', { mark: 'turn', key: 'reopen' })}${ink({ act: 'g-drop' }, 'Это была проба: стереть', { key: 'drop' })}` : ''}</p>` : ''}
           <p class="soft">${
             over
               ? 'Лист об этом вечере лежит на столе. В следующий раз начните с той же печати.'
@@ -203,7 +213,7 @@ export function gather(desk: Desk): Spread {
                 ? 'Лист о прошлом вечере прочтите вслух, пока все садятся. Нужную страницу книга откроет сама.'
                 : 'На стол ляжет название вечера, а книга откроет первую сцену. Летопись и часы пойдут сами.'
           }</p>
-          ${over ? '' : tonight(desk, chapter)}<p class="words">${over && unsaved() ? ink({ act: 'g-save' }, 'Сохранить игру в файл', { mark: 'key', key: 'save' }) : ''}${marksOf(campaign).played.includes(campaign.chapters.at(-1)?.number ?? 0) ? ink({ act: 'g-go-on' }, 'Повести героев в другую книгу', { mark: 'party', key: 'go-on' }) : ''}${elsewhere(desk)}${campaign.mine ? ink({ act: 'pen-up', data: { to: 'story' } }, 'Писать дальше', { mark: 'quill', key: 'write' }) : ''}${ink({ act: 'g-tab', data: { tab: 'story' } }, 'Сначала почитать самому', { key: 'read' })}${ink({ act: 'g-tab', data: { tab: 'about' } }, campaign.mine ? 'Название и переплёт' : 'О чём эта книга', { mark: 'eye', key: 'about' })}${ink({ act: 'g-tab', data: { tab: 'truth' } }, 'Вся правда', { mark: 'key', key: 'truth' })}${ink({ act: 'g-tab', data: { tab: 'help' } }, 'Как устроена книга', { mark: 'quill', key: 'help' })}${ink({ act: 'g-practice' }, rehearsing(campaign.id) ? 'Закончить репетицию' : 'Прорепетировать без записи', { mark: 'table', key: 'practice' })}${all.length ? '' : ink({ act: 'g-tab', data: { tab: 'school' } }, 'Ведёте впервые?', { mark: 'candle', key: 'school' })}</p>`
+          ${over || all.length ? '' : h`<p class="words first-time">${ink({ act: 'g-tab', data: { tab: 'school' } }, 'Ведёте впервые?', { mark: 'candle', key: 'school' })}${practice}</p>`}${over ? '' : tonight(desk, chapter)}<p class="words">${marksOf(campaign).played.includes(campaign.chapters.at(-1)?.number ?? 0) ? ink({ act: 'g-go-on' }, 'Повести героев в другую книгу', { mark: 'party', key: 'go-on' }) : ''}${campaign.mine ? ink({ act: 'pen-up', data: { to: 'story' } }, 'Писать дальше', { mark: 'quill', key: 'write' }) : ''}${ink({ act: 'g-tab', data: { tab: 'story' } }, 'Сначала почитать самому', { key: 'read' })}${ink({ act: 'g-tab', data: { tab: 'about' } }, campaign.mine ? 'Название и переплёт' : 'О чём эта книга', { mark: 'quill', key: 'about' })}${ink({ act: 'g-tab', data: { tab: 'truth' } }, 'Вся правда', { mark: 'key', key: 'truth' })}${ink({ act: 'g-tab', data: { tab: 'help' } }, 'Как устроена книга', { mark: 'quill', key: 'help' })}${over || all.length ? practice : ''}${over && unsaved() ? ink({ act: 'g-save' }, 'Сохранить игру в файл', { mark: 'key', key: 'save' }) : ''}</p>`
       }</div></div>`,
   };
 }
@@ -215,7 +225,8 @@ export function openTv(desk: Desk, say: (text: string) => void): void {
       say(
         'Браузер не открыл второе окно. Разрешите ему всплывающие окна, или положите стол на этот экран: закладка «Стол».',
       );
-    else if (desk.ui.tab === 'gather' && lies(desk).kind === 'cover' && relayAvailable())
+    else say('Стол открыт во втором окне: перенесите его на телевизор.');
+    if (done && desk.ui.tab === 'gather' && lies(desk).kind === 'cover' && relayAvailable())
       show(desk.campaign.id, seatsView(desk));
   });
 }

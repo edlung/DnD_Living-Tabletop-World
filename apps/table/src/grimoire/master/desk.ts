@@ -9,6 +9,7 @@ import type { TvView } from '../../link.ts';
 import type { RollResult } from '../../roll.ts';
 import { lookOf, type Look } from '../look.ts';
 import { penReady, type Pen } from '../pen/state.ts';
+import { leafAt, spreadOf } from './open-page.ts';
 import type { Part } from './script.ts';
 
 /** What the open grimoire knows of itself: where it is open, and what lies on its right page. */
@@ -39,7 +40,7 @@ export const BEHIND: Partial<Record<Tab, Tab>> = {
   finds: 'journal',
   school: 'rules',
 };
-export type Tool = 'check' | 'fight' | 'rest' | 'give' | 'dice';
+export type Tool = 'check' | 'fight' | 'rest' | 'give';
 export type Way = NonNullable<Check['options']>[number];
 
 export interface CheckDraft {
@@ -67,9 +68,13 @@ export interface Ui {
   /** The story's spread and the page of it. */
   index: number;
   sub: number;
+  /** Whether that page was chosen; until then it is the one the evening goes on from. */
+  placed: boolean;
   /** The step whose card lies on the right; null: the first one not played. */
   item: number | null;
   tool: Tool | null;
+  /** The tray of dice lies over the book's foot, whatever is open under it. */
+  dice: boolean;
   /** Which page a phone shows. */
   side: 'l' | 'r';
   /** The book's sheet that lies over the page: its number (`dm/master-sheet.ts`). */
@@ -89,10 +94,14 @@ export interface Ui {
   gift: string | null;
   /** The table's own fight while it is put together. */
   brawl: Omit<OwnFight, 'key'> | null;
+  /** «Бой» shows the table's own fight, not the book's. */
+  ownWar: boolean;
   /** The fight whose board is open over the story. */
   fight: string | null;
   /** The evening whose scenes the contents show. */
   evening: number | null;
+  /** Whether what the book says round a scene stands open under its steps. */
+  around: boolean;
   /** What lay on the table before the last picture. */
   before: TvView | null;
   /** The pen over a story of the master's own (ADR 0124); null while the book is read. */
@@ -106,10 +115,11 @@ export interface Desk {
   readonly ui: Ui;
   /** The story's pages by spread, once they were measured. */
   readonly pages: Map<number, readonly (readonly Part[])[]>;
+  /** Checks half written, by the step they belong to: who was chosen, for what. */
+  readonly drafts: Map<string, CheckDraft>;
 }
 
-export const leafAt = (desk: Desk, index = desk.ui.index): Leaf =>
-  desk.leaves[index] ?? { kind: 'title' };
+export { leafAt, spreadOf };
 export const isStory = (leaf: Leaf | undefined): boolean =>
   leaf?.kind === 'chapter' || leaf?.kind === 'scene' || leaf?.kind === 'ending';
 
@@ -127,9 +137,6 @@ export function placeAt(desk: Desk): string | null {
   const page: Page | undefined = leaf.kind === 'scene' ? chapter?.pages[leaf.page] : undefined;
   return page ? desk.look.placeOfPage(page) : (chapter?.place ?? null);
 }
-
-export const spreadOf = (desk: Desk, index: number): readonly (readonly Part[])[] =>
-  desk.pages.get(index) ?? [[]];
 
 /** What the search found, by its kind and its key among it (`dm/find.ts`). */
 export interface Found {
@@ -261,12 +268,15 @@ export function deskOf(campaign: Campaign): Desk {
     look: lookOf(campaign),
     leaves,
     pages: new Map(),
+    drafts: new Map(),
     ui: {
       tab: openTab(campaign),
       index: isStory(leaves[opened]) ? opened : first,
       sub: 0,
+      placed: false,
       item: null,
       tool: null,
+      dice: false,
       side: 'l',
       sheet: null,
       draft: null,
@@ -281,8 +291,10 @@ export function deskOf(campaign: Campaign): Desk {
       hero: openHero(campaign),
       gift: null,
       brawl: null,
+      ownWar: false,
       fight: activeFight(campaign, null)?.encounter ?? null,
       evening: null,
+      around: false,
       before: null,
       pen: penReady(campaign),
     },

@@ -13,6 +13,7 @@ import {
   strike,
   turns,
   tvWindow,
+  type,
   typed,
 } from './fight-hand.ts';
 import { press, seen, tool } from './the-book.ts';
@@ -54,14 +55,13 @@ test('a fight over both pages and on the TV: blows against armour class, a condi
   await expect(slip(page).locator('h3')).toHaveText('Атака 20: по кому?');
   await slip(page).locator('.target-btn.side-hostile').first().click();
   await expect(slip(page).locator('.verdict')).toContainText(/Попадание|Критическое/);
-  await typed(page, 'hit', '3');
-  await slip(page).locator('[data-act="fight-apply"]').click();
-  await expect(slip(page).locator('.slip-done')).toHaveText('Снято: 3 хита.');
+  // It has struck: the keys for the damage are open, and the last of them takes the hit points.
+  await type(page, '3');
+  await expect(page.locator('.leaf.l .slip-notice')).toContainText('Снято: 3 хита.');
   await expect(words.locator('.slip')).toContainText('попадает по цели');
   await expect(tv.locator('.tv')).not.toContainText(HIT_POINTS);
 
   // A foe's attack: the book rolls it and says the outcome.
-  await slip(page).locator('[data-act="fight-idle"]').last().click();
   await figure(page, 'hostile').click();
   await slip(page).locator('[data-act="fight-attack"]').first().click();
   await strike(page, slip(page).locator('.target-btn.side-party').first());
@@ -74,7 +74,7 @@ test('a fight over both pages and on the TV: blows against armour class, a condi
   await slip(page).locator('[data-condition="prone"]').click();
   await expect(slip(page).locator('.cond-chip')).toContainText('Сбит с ног');
   await expect(page.locator('.board .ails')).toContainText('Сбит с ног');
-  await expect(words.locator('.slip')).toContainText('сбит с ног (2 р.)');
+  await expect(words.locator('.slip')).toContainText('сбит с ног (2 раунда)');
   expect(errors).toEqual([]);
 });
 

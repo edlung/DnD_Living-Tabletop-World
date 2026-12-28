@@ -11,6 +11,7 @@ import './styles/page.css';
 import './styles/world.css';
 import './styles/plates.css';
 import './styles/gather.css';
+import './styles/fore.css';
 import './styles/board.css';
 import './styles/war.css';
 import './styles/war-page.css';

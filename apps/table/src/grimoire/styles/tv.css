@@ -210,6 +210,26 @@
 .slip h2 {
   font-size: min(5cqh, 4.4cqw);
 }
+/* A call to throw while a letter lies there: beside the paper, not over its words. */
+.t-letter ~ .slip,
+.t-leaf ~ .slip {
+  left: auto;
+  right: 1.6cqw;
+  min-width: 0;
+  max-width: 22cqw;
+  padding: 1.6cqh 1.6cqh 1.9cqh;
+  transform: rotate(-0.6deg);
+  animation: none;
+}
+.t-letter ~ .slip h2,
+.t-leaf ~ .slip h2 {
+  font-size: min(3.7cqh, 2.2cqw);
+}
+.t-letter:not(:last-child) {
+  min-width: min(72cqw, 84cqh);
+  max-width: 74cqw;
+  margin-inline: 1.6cqw auto;
+}
 .slip p {
   margin-top: 0.4cqh;
   font: 400 min(2.8cqh, 2.6cqw) / 1.2 var(--txt);

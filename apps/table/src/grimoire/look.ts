@@ -258,7 +258,7 @@ export class Look {
 
   face(key: string): string | null {
     const who = this.#someone(key);
-    return this.#painted(key, 'f') ?? who?.img?.thumb ?? who?.img?.src ?? null;
+    return this.#painted(key, 'f') ?? who?.img?.thumb ?? who?.img?.src ?? who?.mini?.src ?? null;
   }
 
   tall(key: string): number {

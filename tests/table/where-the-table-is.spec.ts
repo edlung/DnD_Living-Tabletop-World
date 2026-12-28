@@ -17,12 +17,14 @@ test('reading ahead in the middle of an evening leaves the table where it was', 
     await press(page, '.onward');
   }
   await expect(page.locator('.scenehead')).toHaveText('Ваш стол на празднике');
-  await expect(page.getByText('Стол сейчас не здесь')).toHaveCount(0);
+  await expect(page.getByText('Вернуться к игре')).toHaveCount(0);
 
   await tab(page, 'contents');
   await press(page, '[data-act="g-evening"][data-n="5"]');
   await press(page, '.tocs li:nth-child(2) button');
-  await expect(page.getByText('Стол сейчас не здесь')).toBeVisible();
+  await expect(page.locator('.leaf.r .run')).toContainText('Играем: «Ваш стол на празднике»');
+  await expect(page.locator('.leaf.l .ribbon, .st.here')).toHaveCount(0);
+  await expect(seen(page, '.onward').first()).toHaveText('Играть отсюда');
   await tab(page, 'contents');
   await expect(page.locator('.toc li').first()).toContainText('стол здесь');
   await expect(page.locator('.toc li').nth(4)).not.toContainText('стол здесь');

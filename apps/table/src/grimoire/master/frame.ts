@@ -3,7 +3,6 @@ import { groupWords, type Campaign } from '../../data.ts';
 import { paceAt } from '../../dm/journal-ui.ts';
 import { paceWords } from '../../dm/pace.ts';
 import { seatOf } from '../../dm/phones.ts';
-import { placeOf } from '../../dm/place.ts';
 import { relayAvailable } from '../../remote/relay.ts';
 import { healthOf } from '../../dm/hero-health.ts';
 import { h, raw, type Html } from '../../html.ts';
@@ -13,14 +12,14 @@ import { beside, penSeals } from '../pen/beside.ts';
 import { manuscript } from '../pen/manuscript.ts';
 import { writing } from '../pen/state.ts';
 import { cx } from '../view.ts';
-import { stepCard } from './card.ts';
+import { readAlong, stepCard } from './card.ts';
 import { beginSeal, gather, justClosed } from './gather.ts';
 import { glance } from './glance.ts';
 import { help } from './help.ts';
 import { hintLine } from './hints.ts';
 import { letters } from './letters.ts';
 import { ownNote } from './notes.ts';
-import { onwardLine } from './onward.ts';
+import { beginLine, onwardLine } from './onward.ts';
 import {
   BEHIND,
   chapterAt,
@@ -40,7 +39,9 @@ import { diceTray } from './dice-tray.ts';
 import { endingCard, SPREADS, TABS } from './leaves.ts';
 import { looseSheet, sheetClasses, sheetMark } from './sheets.ts';
 import { sceneHead, storyLeaf } from './story.ts';
-import { backToStep, sealsRow, toolCard } from './tools.ts';
+import { here, playing, tableAt } from './table-at.ts';
+import { awayLine, folio, whereabouts } from './whereabouts.ts';
+import { backToStep, backToStory, mainSeal, sealsRow, toolCard } from './tools.ts';
 
 /** The open book as it lies on the screen: covers, bookmarks, two pages, their feet. */
 const side = (to: 'l' | 'r', words: string): Html =>
@@ -52,7 +53,7 @@ const OVER: Partial<Record<Tab, string>> = {
   about: 'Что сказать столу',
   truth: 'К вечерам',
   help: 'Что нажимается',
-  story: 'К картине',
+  story: 'К картине и ответам',
   contents: 'К сценам',
   world: 'К месту',
   people: 'Кто это',
@@ -82,7 +83,7 @@ function pace(desk: Desk): Html {
     plan
       ? h`<span class="pace" title="По плану эта сцена с ${String(plan.from)}-й по ${String(plan.to)}-ю минуту вечера">, ${paceWords(plan)}</span>`
       : ''
-  }</span>${plan?.off ? ink({ act: 'pace-reset' }, 'С этой минуты', { key: 'pace' }) : ''}`;
+  }</span>${desk.ui.tab === 'story' || desk.ui.tab === 'gather' ? '' : backToStory(desk)}`;
 }
 
 /** The party at the foot: a face each, with the hit points the phone or the master told last. */
@@ -117,6 +118,9 @@ const penWord = ({ campaign, ui }: Desk): Html =>
     ? h`<button type="button" class="${cx('run-pen', ui.pen && 'on')}" data-k="pen" data-act="${ui.pen ? 'pen-down' : 'pen-up'}" aria-pressed="${String(ui.pen !== null)}">${sign(ui.pen ? 'eye' : 'quill')}<span>${ui.pen ? 'Читать' : 'Писать'}</span></button>`
     : raw('');
 
+/** The story's first page. */
+const isFirst = ({ leaves, ui }: Desk): boolean => !isStory(leaves[ui.index - 1]) && ui.sub === 0;
+
 export function pages(desk: Desk, draw: () => void = () => undefined): Html {
   const { campaign, leaves, ui } = desk;
   const leaf = leafAt(desk);
@@ -126,14 +130,15 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
   /** The scene's page under the pen. */
   const pen = own && ui.tab === 'story' ? own : null;
   const story = ui.tab === 'story' && !fight && !pen;
-  const ribbonAt = placeOf(campaign, leaves, 'ribbon');
-  const here = ribbonAt === null || ribbonAt === ui.index;
+  const table = tableAt(desk);
+  // In a book nobody has played the ribbon lies where the game will begin.
+  const ribbon = story && (table ? here(desk, table) : isFirst(desk));
   const spread = fight
     ? fightSpread(desk, fight)
     : pen
       ? { left: manuscript(desk, pen), right: beside(desk, pen, draw) }
       : ui.tab === 'story'
-        ? { left: storyLeaf(desk, onwardLine(desk)), right: rightOf(desk) }
+        ? { left: storyLeaf(desk), right: rightOf(desk) }
         : ui.tab === 'gather'
           ? gather(desk)
           : ui.tab === 'help'
@@ -142,11 +147,12 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
   // The table is seen at the foot of every page but those that show it large.
   const small = fight || ui.tab === 'gather' || ui.tab === 'table' ? raw('') : glance(desk);
   const place = fight ? (encounterOf(campaign, fight)?.location ?? null) : placeAt(desk);
-  const isFirst = !isStory(leaves[ui.index - 1]) && ui.sub === 0;
+  const first = isFirst(desk);
   const isLast = !isStory(leaves[ui.index + 1]) && ui.sub >= spreadOf(desk, ui.index).length - 1;
   const next = hand(1, isLast);
   const group = groupWords(campaign);
   const closed = story && leaf.kind === 'ending' && playedOut(campaign, leaf.chapter);
+  const act = story ? mainSeal(desk) : raw('');
   const figure = fight ? fightFigure(desk, fight) : raw('');
   return h`<div class="${cx('bk', `at-${ui.tab}`, fight && 'at-war', ui.side === 'r' && 'side-r', sheetClasses(desk))}" data-k="bk" style="--letters:${letters()}">
     ${['tl', 'tr', 'bl', 'br'].map((c) => h`<img decoding="sync" class="corner ${c}" data-k="${c}" src="${desk.look.piece('corner')}" alt="" />`)}
@@ -154,20 +160,26 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
     ${sheetMark(desk)}
     <div class="${cx('spread', fight && 'fsheet')}" data-k="spread" ${fight ? h`data-encounter="${fight}"` : ''}>
       <section class="${cx('leaf l', figure.text && 'figured')}" data-k="l" aria-label="Левая страница">
-        <p class="run"><a href="#start">Закрыть книгу</a><span>${
+        <p class="run"><a href="#start">Закрыть книгу</a><button type="button" class="run-find" data-k="find" data-act="search" title="Найти в книге: имя, место, правило">Найти</button><span>${
           ui.tab === 'story'
-            ? [evening(chapterAt(desk)), place ? campaign.places[place]?.name : '']
-                .filter(Boolean)
-                .join('. ')
+            ? story
+              ? whereabouts(desk)
+              : fight && rehearsing(campaign.id)
+                ? h`<i class="rehearsal">Репетиция: ничего не пишется</i>`
+                : fight && !playing(desk)
+                  ? h`<button type="button" class="runlink" data-k="begin" data-act="evening-start">${sign('candle')}<span>Вечер не начат: начать</span></button>`
+                  : [evening(chapterAt(desk)), place ? campaign.places[place]?.name : '']
+                      .filter(Boolean)
+                      .join('. ')
             : group
         }</span>${penWord(desk)}${side('r', fight ? 'К полю' : pen ? 'О строке' : campaign.mine && ui.tab === 'about' ? 'Переплёт' : (OVER[ui.tab] ?? 'Правая страница'))}</p>
         ${
           story
-            ? h`<div class="story" data-k="lb-${ui.index}-${ui.sub}">${sceneHead(desk)}${spread.left}</div>`
-            : h`<div class="body scroll" data-k="lb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}` : '')}" tabindex="0" role="region" aria-label="Левая страница">${fight ? hintLine(desk) : ''}${spread.left}</div>`
+            ? h`<div class="story" data-k="lb-${ui.index}-${ui.sub}">${sceneHead(desk)}${spread.left}${hintLine(desk)}</div>`
+            : h`<div class="body scroll" data-k="lb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}` : '')}" tabindex="0" role="region" aria-label="Левая страница">${own && !pen ? '' : hintLine(desk)}${spread.left}</div>`
         }
-        <footer class="lfoot">${pen ? h`${hand(-1, isFirst)}${ornament('tail', 'foot1')}${next}` : story ? h`${hand(-1, isFirst)}${small}${party(desk)}${next}` : figure.text ? figure : h`${small}${ornament('tail', 'foot1')}`}${fight ? fightSeals(desk, fight, 'only1') : ui.tab === 'gather' ? h`<div class="only1 begin">${beginSeal(desk)}</div>` : own ? penSeals(desk, own, 'only1') : sealsRow(desk, 'only1')}</footer>
-        ${story && here ? h`<img decoding="sync" class="ribbon" src="${desk.look.ribbon()}" style="--band:${desk.look.ribbonWidth()}px" alt="" title="Лента: стол сейчас здесь" />` : ''}
+        ${story ? h`<div class="fore" data-k="fore">${beginLine(desk)}<span class="folio">${folio(desk)}</span>${onwardLine(desk)}</div>` : ''}<footer class="lfoot">${pen ? h`${hand(-1, first)}${ornament('tail', 'foot1')}${next}` : story ? h`${hand(-1, first)}${small}${party(desk)}${next}` : figure.text ? figure : h`${small}${ornament('tail', 'foot1')}`}${fight ? fightSeals(desk, fight, 'only1') : ui.tab === 'gather' ? h`<div class="only1 begin">${beginSeal(desk)}</div>` : own ? penSeals(desk, own, 'only1') : sealsRow(desk, 'only1')}</footer>
+        ${ribbon ? h`<img decoding="sync" class="ribbon" src="${desk.look.ribbon()}" style="--band:${desk.look.ribbonWidth()}px" alt="" title="Лента: игра сейчас здесь" />` : ''}
       </section>
       <section class="leaf r" data-k="r" aria-label="Правая страница">
         <p class="run">${side('l', fight ? 'К ходу' : ui.tab === 'story' ? 'К тексту' : 'Назад')}${
@@ -175,22 +187,20 @@ export function pages(desk: Desk, draw: () => void = () => undefined): Html {
             ? fightHead(desk, fight)
             : pen
               ? h`<span class="soft">Всё сохраняется само</span>`
-              : story && ui.tool && ui.tool !== 'dice'
-                ? h`<span></span>${backToStep()}`
-                : story && !here
-                  ? h`<span>Стол сейчас не здесь</span><button type="button" data-act="g-ribbon">К ленте</button>`
-                  : pace(desk)
+              : story && ui.tool
+                ? h`${rehearsing(campaign.id) ? h`<span class="rehearsal">Репетиция: ничего не пишется</span>` : h`<span></span>`}${backToStep()}`
+                : ((story ? awayLine(desk) : null) ?? pace(desk))
         }</p>
-        <div class="body scroll" tabindex="0" role="region" aria-label="Правая страница" data-k="rb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}-${ui.pen?.pick?.what ?? ui.pen?.line ?? ''}` : (ui.tool ?? (closed ? 'closed' : 'card')))}">${spread.right}${story && !(ui.tool && ui.tool !== 'dice') ? ownNote(desk) : ''}</div>
-        ${fight || (own && !pen) ? '' : hintLine(desk)}<footer class="rfoot">${fight ? fightSeals(desk, fight) : own ? penSeals(desk, own) : sealsRow(desk)}${story || pen ? next : ''}</footer>
+        <div class="body scroll" tabindex="0" role="region" aria-label="Правая страница" data-k="rb-${ui.tab}-${fight ?? (pen ? `pen-${String(ui.index)}-${ui.pen?.pick?.what ?? ui.pen?.line ?? ''}` : (ui.tool ?? (closed ? 'closed' : 'card')))}">${spread.right}${story && !ui.tool ? ownNote(desk) : ''}</div>
+        ${act.text ? h`<div class="act" data-k="act">${act}</div>` : ''}${story ? hintLine(desk, 'r') : ''}<footer class="rfoot">${fight ? fightSeals(desk, fight) : own ? penSeals(desk, own) : sealsRow(desk)}${story || pen ? next : ''}</footer>
         ${looseSheet(desk)}
       </section>
     </div></div>`;
   function rightOf(d: Desk): Html {
-    if (d.ui.tool && d.ui.tool !== 'dice') return toolCard(d, d.ui.tool);
+    if (d.ui.tool) return toolCard(d, d.ui.tool);
     return leaf.kind === 'ending'
       ? (closingCard(d, leaf.chapter) ??
           h`<div class="ending" data-k="ending">${stepCard(d)}${endingCard(d, leaf.chapter)}</div>`)
-      : stepCard(d);
+      : h`${stepCard(d)}${readAlong(d)}`;
   }
 }

@@ -18,6 +18,6 @@ export function school(desk: Desk): Spread {
       desk.campaign.noDeathSaves === true,
     ).map(
       ([name, text]) => h`<div><dt>${name}</dt><dd>${text}</dd></div>`,
-    )}</dl><p class="words">${ink({ act: 'g-tab', data: { tab: 'rules' } }, 'Правила и состояния', { mark: 'shield' })}${ink({ act: 'g-tab', data: { tab: 'help' } }, 'Как устроена книга', { mark: 'quill' })}</p></div>`,
+    )}</dl><p>Перед первым вечером прочтите сами, что стоит за историей: пять минут, и на любой вопрос стола найдётся ответ.</p><p class="words">${ink({ act: 'g-tab', data: { tab: 'truth' } }, 'Вся правда для мастера', { mark: 'key', extra: 'main' })}</p><p class="words">${ink({ act: 'g-tab', data: { tab: 'rules' } }, 'Правила и состояния', { mark: 'shield' })}${ink({ act: 'g-tab', data: { tab: 'help' } }, 'Как устроена книга', { mark: 'quill' })}</p></div>`,
   };
 }

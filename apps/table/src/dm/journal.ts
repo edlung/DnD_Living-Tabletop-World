@@ -1,3 +1,4 @@
+import { rehearsing } from './rehearsal.ts';
 import type { Campaign } from '../data.ts';
 import { store } from '../html.ts';
 
@@ -7,12 +8,13 @@ import { store } from '../html.ts';
  * and ended, the notes written. Kept on the device with the book's state, at most `MAX` lines, the
  * oldest dropped first. The DM's secret rolls and the book's text are never written here.
  *
- * An evening is at the table; reading is not (offline Stage 1530, ADR 0093). An evening begins
- * with «Начать вечер» or with something only a table does — a picture on the TV, a fight — and
- * goes on until «Закончить вечер» or a pause of six hours. A scene opened or a note written while
- * no evening goes on is not logged: the DM is reading ahead. A roll does not begin an evening
- * (playtest 2026-12-09, finding 23): the first thing a player does with a new card is try its
- * dice, and that started the journal and the clock before «Вечер первый».
+ * An evening is at the table; reading is not (offline Stage 1530, ADR 0093). An evening begins by
+ * the master's word alone, never by a picture on the TV or a fight (2026-12-28), and goes on until
+ * «Закончить вечер» or a pause of six hours. A scene opened or a note written while
+ * no evening goes on is not logged: the DM is reading ahead. While one goes on the book tells of a
+ * scene once the table is at it, not when it was leafed through (`grimoire/master/book.ts`). A roll
+ * does not begin an evening (playtest 2026-12-09, finding 23): the first thing a player does with a
+ * new card is try its dice, and that started the journal and the clock before «Вечер первый».
  */
 export type JournalKind = 'scene' | 'tv' | 'roll' | 'fight' | 'note' | 'end';
 
@@ -37,16 +39,6 @@ export interface JournalLine {
 export const MAX = 800;
 export const EVENING_GAP_MS = 6 * 60 * 60 * 1000;
 const SAME_WITHIN_MS = 2 * 60 * 1000;
-/** What only a table does begins an evening by itself; a scene or a note does not. */
-const BEGINS: Readonly<Record<JournalKind, boolean>> = {
-  tv: true,
-  roll: false,
-  fight: true,
-  scene: false,
-  note: false,
-  end: false,
-};
-
 type Named = Pick<Campaign, 'id'>;
 const keyOf = (campaign: Named): string => `journal:${campaign.id}`;
 
@@ -80,11 +72,9 @@ interface Where {
   readonly bright?: string;
 }
 
-/** The story's spread open while no evening goes on: the evening's first line once it begins. */
-const reading = new Map<string, { readonly text: string } & Where>();
 const beginnings = new Set<(campaign: Campaign) => void>();
 
-/** Told when an evening begins, by the DM's press or by the table's first act. */
+/** Told when the DM begins an evening. */
 export function onEveningBegin(listener: (campaign: Campaign) => void): () => void {
   beginnings.add(listener);
   return () => {
@@ -93,8 +83,8 @@ export function onEveningBegin(listener: (campaign: Campaign) => void): () => vo
 }
 
 /**
- * Writes a line; true when it was written. While no evening goes on, only a line that begins one
- * is written (`begins`, by default what a table does); the scene open then is written before it.
+ * Writes a line; true when it was written. While no evening goes on, only the line that begins one
+ * is written (`begins`: «Начать вечер», with the scene it is begun at).
  */
 export function write(
   campaign: Campaign,
@@ -107,17 +97,12 @@ export function write(
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, extra.bright?.match(/^-?end:/) ? 4200 : 200);
-  if (!clean) return false;
-  const { begins = BEGINS[kind], ...where } = extra;
-  let lines = journalOf(campaign);
+  // A rehearsal leaves no line, whatever is laid out in it.
+  if (!clean || rehearsing(campaign.id)) return false;
+  const { begins = false, ...where } = extra;
+  const lines = journalOf(campaign);
   const on = eveningOn(lines, now);
-  if (!on && !begins) {
-    if (kind === 'scene') reading.set(campaign.id, { text: clean, ...where });
-    return false;
-  }
-  const open = reading.get(campaign.id);
-  if (!on && open && kind !== 'scene') lines = addLine(lines, { at: now, kind: 'scene', ...open });
-  reading.delete(campaign.id);
+  if (!on && !begins) return false;
   // A table asked for by its name alone (a test, the shelf) has no heroes to name.
   const sat = (campaign as Partial<Campaign>).heroes;
   const party = on || !sat ? {} : { party: sat.map((hero) => hero.key) };
@@ -132,6 +117,34 @@ export function endEvening(campaign: Campaign, now: number = Date.now()): boolea
   if (!eveningOn(lines, now)) return false;
   store.set(keyOf(campaign), addLine(lines, { at: now, kind: 'end', text: 'Вечер закончен' }));
   return true;
+}
+
+/** The evening was closed by a slip: its end, and the lines `with_` says the same press wrote, go out. */
+export function takeBackEnd(campaign: Campaign, with_: (line: JournalLine) => boolean): boolean {
+  const lines = journalOf(campaign);
+  const end = lines.at(-1);
+  if (end?.kind !== 'end') return false;
+  store.set(
+    keyOf(campaign),
+    lines.slice(0, -1).filter((line) => end.at - line.at > 2_000 || !with_(line)),
+  );
+  return true;
+}
+
+/** What was laid on the table by a slip and taken back at once was never shown: its line goes too. */
+export function forgetShown(campaign: Campaign, now: number = Date.now()): void {
+  const lines = journalOf(campaign);
+  const last = lines.at(-1);
+  if (last?.kind === 'tv' && now - last.at < 120_000)
+    store.set(keyOf(campaign), lines.slice(0, -1));
+}
+
+/** Puts back an evening that was taken out of the log. */
+export function putBack(campaign: Campaign, evening: readonly JournalLine[]): void {
+  store.set(
+    keyOf(campaign),
+    [...journalOf(campaign), ...evening].sort((a, b) => a.at - b.at),
+  );
 }
 
 /** Takes an evening out of the log (a try of the book that was not a game), by its first line's time. */

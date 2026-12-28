@@ -32,6 +32,7 @@ const page = {
 };
 const campaign = {
   id: 'book',
+  world: {},
   people: [{ key: 'rada', name: 'Рада Лис' }],
   heroes: [],
   places: {},
@@ -72,6 +73,16 @@ describe("the story's spread", () => {
     expect(nextItem(items, [])).toBe(0);
     expect(nextItem(items, [0, 1])).toBe(2);
     expect(nextItem(items, [0, 1, 2, 3])).toBe(3);
+  });
+
+  it('is not called back by a step the table went past', () => {
+    const items = itemsOf(campaign, { kind: 'scene', chapter: 1, page: 0 });
+    expect(nextItem(items, [2])).toBe(3);
+    // Words that wait for their moment say nothing of how far the evening has come.
+    const waits = items.map((item, i) => (i === 2 ? { ...item, optional: true } : item));
+    expect(nextItem(waits, [2])).toBe(0);
+    expect(nextItem(waits, [0, 2])).toBe(1);
+    expect(nextItem(waits, [0, 1])).toBe(3);
   });
 
   it('puts what they will ask in one line with one stop, statements too', () => {

@@ -127,8 +127,11 @@ test('a scene is read in the middle of a fight, and leads back to the same fight
   await tab(book, 'contents');
   await press(book, '.tocs button:has-text("Пристань и маленький выбор")');
   await expect(book.locator('.leaf.l .scenehead')).toHaveText('Пристань и маленький выбор');
+  // One press from the page's head, and the seal leads there as well.
+  await press(book, '.leaf.r [data-act="g-to-war"]');
+  await expect(acting(book)).toHaveAttribute('data-id', active ?? '');
+  await tab(book, 'contents');
+  await press(book, '.tocs button:has-text("Пристань и маленький выбор")');
   await tool(book, 'fight');
-  await expect(seen(book, '[data-act="g-war"]')).toHaveText('Вернуться к полю');
-  await press(book, '[data-act="g-war"]');
   await expect(acting(book)).toHaveAttribute('data-id', active ?? '');
 });

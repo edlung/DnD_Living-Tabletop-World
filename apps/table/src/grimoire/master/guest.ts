@@ -136,7 +136,7 @@ function faces(desk: Desk, guest: Guest): Html {
   )}</p><ul class="faces-to-wear">${all.slice(0, guest.shown).map((one) => {
     const name = faceName(one.ref);
     return h`<li data-k="${name}"><button type="button" class="${cx(name === has && 'on')}" ${pressing({ act: 'g-guest-face', data: { face: name } })} aria-pressed="${String(name === has)}" aria-label="Лицо: ${one.name}${one.title ? `, «${one.title}»` : ''}" title="${one.title ? `«${one.title}»` : one.name}">${picture(one.src)}</button></li>`;
-  })}</ul>${all.length > guest.shown ? h`<p class="words">${ink({ act: 'g-guest-more' }, 'Ещё лица', { mark: 'eye' })}</p>` : ''}`;
+  })}</ul>${all.length > guest.shown ? h`<p class="words">${ink({ act: 'g-guest-more' }, 'Ещё лица', { mark: 'party' })}</p>` : ''}`;
 }
 
 /** The hero of an open sheet while their face is the one they came with. */

@@ -53,6 +53,12 @@ export const failure = (desk: Desk): Html => {
   return text ? hush(h`<p><b>Если не вышло.</b> ${text}</p>`) : raw('');
 };
 
+/** The half that did not come: at hand, not in the eye of a master who tells what did. */
+const otherwise = (inside: Html): Html =>
+  inside.text.replace(/<[^>]*>|\s/g, '')
+    ? h`<details data-k="otherwise"><summary>Если бы вышло иначе</summary>${inside}</details>`
+    : raw('');
+
 /** All the book says round a throw; once it is made (`came`), the half that came stands first. */
 export function bookSays(
   desk: Desk,
@@ -61,6 +67,8 @@ export function bookSays(
   came: readonly Tone[] = [],
 ): Html {
   if (!text) return raw('');
+  // The step's own words stand on the left page: here only where one page is seen at a time.
+  const own = h`<div class="again">${dmText(text)}</div>`;
   const card = wordsAt(desk, step);
   const lost = failure(desk);
   const words = cardOf(card, came);
@@ -68,9 +76,7 @@ export function bookSays(
     // The card first: the step's own words stand on the left page too. A line that tells no failure
     // leaves it to what the scene does next.
     const told = card.open.some(({ tone }) => tone === 'lost');
-    return told || !sendsToCard(step)
-      ? h`${words}${dmText(text)}${lost}`
-      : h`${lost}${dmText(text)}${words}`;
+    return told || !sendsToCard(step) ? h`${words}${own}${lost}` : h`${lost}${own}${words}`;
   }
   const half = card.open.filter(({ tone }) => came.includes(tone));
   const failed = came.includes('lost');
@@ -78,5 +84,5 @@ export function bookSays(
     half.length
       ? h`<section class="check-words came">${(came.length > 1 ? half : half.map(underFate)).map(said)}</section>`
       : ''
-  }${failed ? lost : ''}${dmText(text)}${words}${failed ? '' : lost}`;
+  }${failed ? lost : ''}${own}${came.length > 1 ? words : otherwise(h`${words}${failed ? '' : lost}`)}`;
 }

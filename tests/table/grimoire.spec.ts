@@ -32,18 +32,18 @@ test('an evening in the grimoire: a step, the table, a check from a phone', asyn
   await expect(page.locator('.story .st').first()).toBeVisible();
   await expect(tv.locator('.tv-words')).toContainText('Вечер первый');
   // «Дальше» leads through what is read aloud, over the page's edge, to the first who comes in.
-  for (let i = 0; i < 3; i += 1) {
+  for (let i = 0; i < 9; i += 1) {
     if ((await page.locator('.spread > .leaf.r .plate figcaption').textContent()) === 'Шпуль')
       break;
     await seen(page, '.onward').first().click();
     await expect(page.locator('.turning')).toHaveCount(0);
   }
-  // Someone comes in: the table sees who, the step is marked, and the page with the words for them
-  // stays open under the master's eyes.
+  // Someone comes in: the table sees who, and the page with the words for them stays open under the
+  // master's eyes. «Дальше» marks the step, not the picture: its words are still to be said.
   await expect(page.locator('.plate figcaption')).toHaveText('Шпуль');
   await seen(page, '.toTable').first().click();
   await expect(tv.locator('.tv-words')).toContainText('Шпуль');
-  await expect(page.locator('.st.on .tick')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.st.on.here .tick')).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('.plate.now figcaption')).toHaveText('Шпуль');
 
   // A hero goes to a player's phone by the code on the hero's page.

@@ -13,14 +13,14 @@
 .night img {
   display: block;
   width: 100%;
-  height: clamp(200px, 46vh, 720px);
+  height: clamp(130px, 26vh, 720px);
   object-fit: cover;
   object-position: 50% 60%;
 }
 /* A narrow page keeps room for the ways to rest and for everyone's hit points. */
 @media (max-width: 900px) {
   .night img {
-    height: clamp(170px, 31vh, 340px);
+    height: clamp(140px, 27vh, 340px);
   }
 }
 .night figcaption {
@@ -39,6 +39,7 @@
   width: 100%;
 }
 .resting {
+  align-items: start;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -57,12 +58,35 @@
 .resting b {
   font: 400 1em/1.1 var(--got);
 }
-.resting small b {
+.resting .hero-hp {
+  justify-items: center;
+  font: inherit;
+}
+.resting .hits b small {
+  color: var(--ink-2);
+  font: 400 0.72em/1 var(--txt);
+}
+.resting .own-die {
+  color: var(--ink-2);
+  font: italic 400 0.86em/1.1 var(--txt);
+}
+.resting .own-die input {
+  width: 2.6em;
+  min-height: 34px;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink-2);
+  font: 400 1.2em/1 var(--got);
+  text-align: center;
+}
+.resting .hits b {
   display: block;
   color: var(--ink);
   font: 400 1.3em/1.1 var(--got);
 }
-.resting small {
+.resting .hits,
+.resting li > small {
   text-align: center;
   color: var(--ink-2);
   font: italic 400 0.86em/1.1 var(--txt);

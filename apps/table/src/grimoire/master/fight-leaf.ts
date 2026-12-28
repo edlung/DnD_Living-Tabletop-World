@@ -1,13 +1,15 @@
 import type { Campaign, Encounter } from '../../data.ts';
 import { castButton, dmText } from '../../dm/cards.ts';
+import { foeOf, heroOf } from '../../dm/fight-attacks.ts';
 import { marksOf, pickedOf, slipOf } from '../../dm/fight-sheet.ts';
 import { downNote } from '../../dm/fight-gentle.ts';
+import { orderIsFresh } from '../../dm/fight-mend.ts';
 import { gridOf, isDown, isOut, nextTurn } from '../../dm/fight-state.ts';
 import { canUndo, encounterOf, forTv, local } from '../../dm/fight-store.ts';
 import { fate, summary } from '../../dm/fight-summary.ts';
 import { focus, ui as fightUi } from '../../dm/fight-ui.ts';
 import { CONDITIONS } from '../../fight/conditions.ts';
-import type { Cell } from '../../fight/rules.ts';
+import { speedNow, type Cell } from '../../fight/rules.ts';
 import { standsLow } from '../../fight/stations.ts';
 import { h, raw, type Html } from '../../html.ts';
 import { tvAnswers, type FightState, type Fighter } from '../../link.ts';
@@ -72,12 +74,23 @@ const rowOf = (count: number): number => (count <= 8 ? Math.max(6, count) : Math
 
 function order(desk: Desk, state: FightState): Html {
   const picked = pickedOf(state, fightUi);
-  return h`<ol class="tents" data-k="tents" style="--n:${rowOf(state.fighters.length)}" aria-label="Кто за кем ходит">${state.fighters.map(
+  return h`<ol class="${cx('tents', state.fighters.length <= 6 && 'is-few')}" data-k="tents" style="--n:${rowOf(state.fighters.length)}" aria-label="Кто за кем ходит">${state.fighters.map(
     (f, i) => {
       const src = faceOf(desk.campaign, desk.look, f);
       return h`<li data-k="${f.id}" class="${cx(`side-${f.side}`, i === state.turn && 'now', (isOut(f) || isDown(f)) && 'down', picked?.id === f.id && 'picked')}"><button type="button" data-act="fight-pick" data-id="${f.id}" aria-label="${f.name}, инициатива ${f.init}${i === state.turn ? ', ходит' : ''}" title="Инициатива ${f.init}">${src ? picture(src) : h`<span class="veil">${f.name.slice(0, 1)}</span>`}<b>${figureName(f.name)}</b><small>${f.hp === null ? 'у игрока' : `${String(f.hp)} из ${String(f.maxHp ?? f.hp)}`}</small><i class="blood" style="--k:${share(f).toFixed(3)}"></i></button></li>`;
     },
   )}</ol>`;
+}
+
+/** One line under the name, always there: how far whoever acts has gone, or whose turn it is instead. */
+function standing(campaign: Campaign, encounter: Encounter, f: Fighter, now?: Fighter): string {
+  if (now && f !== now) return `Ход сейчас у другого: ${figureName(now.name)}.`;
+  const base =
+    (f.kind === 'hero' ? null : foeOf(campaign, encounter, f))?.statBlock.speedFt ??
+    heroOf(campaign, f)?.sheet.speedFt ??
+    30;
+  const speed = f.hp === 0 ? 0 : speedNow(base, f.conditions ?? []);
+  return `Пройдено ${String(f.walked ?? 0)} из ${String(speed * (f.dash ? 2 : 1))} футов${f.dash ? ', рывок' : ''}.`;
 }
 
 export function fightSpread(desk: Desk, key: string): { left: Html; right: Html } {
@@ -90,16 +103,19 @@ export function fightSpread(desk: Desk, key: string): { left: Html; right: Html 
   const now = state.fighters[state.turn];
   // Whose numbers stand on the page: another figure can be opened in anyone's turn.
   const shown = pickedOf(state, fightUi) ?? now;
+  /** What the last press did is said in the line that is always there: no key moves for it. */
+  const said = fightUi.mode.kind === 'idle' ? fightUi.notice : null;
   // The slips show the figures as this book has them painted.
   const dressed: FightState = {
     ...state,
     fighters: state.fighters.map((f) => ({ ...f, img: faceOf(desk.campaign, desk.look, f) })),
   };
   return {
-    left: h`<div class="card war" data-k="war-l">${pageHead(shown && shown !== now ? figureName(shown.name) : now ? `Ходит ${figureName(now.name)}` : encounter.title, shown && shown !== now && now ? `Ход сейчас у другого: ${figureName(now.name)}.` : '', `Раунд ${String(state.round)}. ${encounter.title}`)}
+    left: h`<div class="card war" data-k="war-l">${pageHead(shown && shown !== now ? figureName(shown.name) : now ? `Ходит ${figureName(now.name)}` : encounter.title, '', `Раунд ${String(state.round)}. ${encounter.title}`)}
+      <p class="${cx('standing', said !== null && 'slip-notice')}" role="status" data-k="standing">${said ?? (shown ? standing(desk.campaign, encounter, shown, now) : '')}</p>
       <div class="slip" data-k="slip">${slipOf(desk.campaign, encounter, dressed, fightUi)}</div></div>`,
     right: h`<div class="card war" data-k="war-r">${board(desk, encounter, state)}${order(desk, state)}
-      <p class="event" aria-live="polite">${state.event ?? 'Фигурки можно вести рукой, на столе они пойдут следом.'}</p></div>`,
+      ${orderIsFresh(state) ? h`<p class="event words">${ink({ act: 'fight-order' }, 'Инициатива: вписать всем сразу', { mark: 'die', key: 'order' })}</p>` : h`<p class="event" aria-live="polite">${state.event ?? 'Фигурки можно вести рукой, на столе они пойдут следом.'}</p>`}</div>`,
   };
 }
 
@@ -142,7 +158,7 @@ export function fightSeals(desk: Desk, key: string, extra = ''): Html {
   if (!found || found.ended) return raw('');
   const after = nextTurn(found.state);
   const next = after.fighters[after.turn];
-  return h`<div class="seals ${extra}"><button type="button" class="seal big turn-on" data-k="turn-on" data-act="fight-next">${picture(art('seal-candle'))}<span>Следующий ход${next ? h`<small>дальше ${figureName(next.name)}</small>` : ''}</span></button>${seal({ act: 'fight-area' }, 'Удар по области', 'skull')}${seal({ act: 'fight-join-open' }, 'Добавить бойца', 'eye')}${seal({ act: 'g-tool', data: { tool: 'dice' } }, 'Кости', 'wheel', { on: desk.ui.tool === 'dice' })}${seal({ act: 'fight-end-ask' }, 'Закончить бой', 'swords')}</div>`;
+  return h`<div class="seals ${extra}"><button type="button" class="seal big turn-on" data-k="turn-on" data-act="fight-next">${picture(art('seal-candle'))}<span>Следующий ход${next ? h`<small>дальше ${figureName(next.name)}</small>` : ''}</span></button>${seal({ act: 'fight-area' }, 'Удар по области', 'skull')}${seal({ act: 'fight-join-open' }, 'Добавить бойца', 'eye')}${seal({ act: 'g-tool', data: { tool: 'dice' } }, 'Кости', 'wheel', { on: desk.ui.dice })}${seal({ act: 'fight-end-ask' }, 'Закончить бой', 'swords')}</div>`;
 }
 /** The smaller things, at its head. */
 export function fightHead(desk: Desk, key: string): Html {
@@ -158,8 +174,8 @@ export function fightHead(desk: Desk, key: string): Html {
       ? castButton({ kind: 'fight', fight: forTv(found.state) }, 'Поле на стол', 'ink')
       : tvAnswers(desk.campaign.id)
         ? raw('')
-        : ink({ act: 'g-tv' }, 'Открыть на телевизоре', { mark: 'eye', key: 'tv' });
-  return h`${ink({ act: 'fight-undo' }, 'Шаг назад', { mark: 'turn', off: !canUndo(desk.campaign, key) })}${ink({ act: 'fight-notes' }, 'Как вести')}${ink({ act: 'fight-log' }, 'Ход боя')}${onTable}`;
+        : ink({ act: 'g-tv' }, 'На телевизор', { mark: 'eye', key: 'tv' });
+  return h`${ink({ act: 'fight-undo' }, 'Шаг назад', { mark: 'turn', off: !canUndo(desk.campaign, key) })}${ink({ act: 'g-to-scene' }, 'Сцена')}${ink({ act: 'fight-notes' }, 'Как вести')}${ink({ act: 'fight-log' }, 'Ход боя')}${onTable}`;
 }
 
 function ended(desk: Desk, encounter: Encounter, state: FightState): { left: Html; right: Html } {
@@ -168,7 +184,7 @@ function ended(desk: Desk, encounter: Encounter, state: FightState): { left: Htm
   const heroes = new Set(state.fighters.filter((f) => f.kind === 'hero').map((f) => f.id));
   const fell = s.lines.filter((l) => l.fell || l.down).map((l) => figureName(l.name));
   const waits = state.log?.some((l) => l.hurtId && l.accepted === undefined) === true;
-  const log = [...(state.log ?? [])].reverse();
+  const log = state.log ?? [];
   // What a hero walks away with; of a foe nobody asks any more.
   const left = (id: string): Html => {
     const f = heroes.has(id) ? state.fighters.find((x) => x.id === id) : undefined;

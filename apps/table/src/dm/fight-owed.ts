@@ -30,6 +30,12 @@ function pass(state: FightState, ui: Ui): FightState {
 export function turnPress(act: string, state: FightState, ui: Ui): FightState | 'ui' | null {
   const mode = ui.mode;
   if (act === 'fight-next') {
+    // A number typed for a blow and not confirmed is as good as damage that waits.
+    if (mode.kind === 'keypad' && mode.attempt && mode.value) {
+      const attempt = { ...mode.attempt, damage: Number(mode.value) };
+      ui.mode = { kind: 'result', attempt, asked: true };
+      return 'ui';
+    }
     if ((mode.kind === 'result' || mode.kind === 'target') && owed(mode) !== null) {
       ui.mode = { ...mode, asked: true };
       return 'ui';

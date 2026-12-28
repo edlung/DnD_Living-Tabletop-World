@@ -104,8 +104,15 @@ export function bindHand(host: HandHost): {
       : '';
   };
   let ending = false;
+  /** Word of a gift or of a rest that gave way to a call to roll. */
+  let told: { of: string; words: string; called: Rest['rest'] | null } | null = null;
   const say = (text: string, buttons: readonly (readonly [string, string])[]) => {
     ending = false;
+    delete notice.dataset['of'];
+    notice.classList.toggle(
+      'is-call',
+      buttons.some(([act]) => act === 'roll'),
+    );
     notice.hidden = false;
     notice.innerHTML =
       h`<p>${text}</p><div class="hand-notice-row">${buttons.map(([act, label], i) => h`<button type="button" class="${i === 0 ? 'is-main' : ''}" data-notice="${act}">${label}</button>`)}</div>`.text;
@@ -199,6 +206,13 @@ export function bindHand(host: HandHost): {
     asked = null;
     called = null;
     showNext();
+    if (told !== null && !queue.length) {
+      notice.innerHTML = told.words;
+      notice.hidden = false;
+      notice.dataset['of'] = told.of;
+      ({ called } = told);
+      told = null;
+    }
   };
   root.addEventListener('click', onClick);
   paintLetters();
@@ -233,6 +247,7 @@ export function bindHand(host: HandHost): {
             ]
           : [['ok', 'Понятно']],
       );
+      notice.dataset['of'] = 'gift';
     },
     ask: (ask) => {
       const ids = store.get<string[]>(historyKey, []);
@@ -247,6 +262,12 @@ export function bindHand(host: HandHost): {
         ending = false;
       }
       if (asked && notice.querySelector('[data-notice="roll"]')) notice.hidden = true;
+      // The table waits for the throw: a gift that is told of now is told of once more after it.
+      const { of } = notice.dataset;
+      if (!notice.hidden && (of === 'gift' || of === 'rest')) {
+        told = { of, words: notice.innerHTML, called };
+        notice.hidden = true;
+      }
       showNext();
     },
     rest: (rest) => {
@@ -256,6 +277,7 @@ export function bindHand(host: HandHost): {
         ['rest', 'Отдохнуть'],
         ['later', 'Позже'],
       ]);
+      notice.dataset['of'] = 'rest';
     },
     diary: (ask) => {
       // The DM asks for this phone's diary (offline Stage 1750): only the player's press sends it.

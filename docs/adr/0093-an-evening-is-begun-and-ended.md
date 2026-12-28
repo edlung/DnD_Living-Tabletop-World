@@ -15,6 +15,8 @@
    line's place on an evening's opening and on a scene while no evening goes on. A picture put on
    the TV, a roll thrown on the table (the DM's or a player's heard) and a fight begun are what
    only a table does: each begins the evening by itself, and the scene open then is written first.
+   _Superseded (2026-12-28, `work-orders/BOOK_COMFORT_2026-12-28.md`, proposal 5): only the DM's press begins
+   an evening. A picture shown before it offers «Начать вечер» once; it, a fight and a roll leave no line._
 2. **Reading is not logged.** With no evening on, a story spread opened and a note written leave
    no line; the table's sound tried is logged in an evening and begins none. The notes themselves,
    the marks «сыгран» and «Стол нашёл» are kept as before — only their log lines are an evening's.

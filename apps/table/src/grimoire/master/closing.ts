@@ -15,6 +15,7 @@ import { ink, pageHead, seal } from '../kit.ts';
 import { same } from './plate.ts';
 import { lies } from './casting.ts';
 import type { Desk } from './desk.ts';
+import { justClosed } from './gather.ts';
 
 /**
  * The page an evening closes on: the leaf that lies on the table, in the master's book too, one line
@@ -60,7 +61,7 @@ export function closingCard(desk: Desk, n: number): Html | null {
   )}
     <div class="mirror" data-own data-k="mirror-in"></div>
     <div class="how close-page">${levelUp(campaign, chapter)}${risersLine(campaign)}${ways}${over && !road.next ? goOn : ''}
-      <p class="words">${unsaved() ? ink({ act: 'g-save' }, 'Сохранить игру в файл', { mark: 'candle' }) : ''}${over ? lay('Конец истории на стол', toldStory(campaign, lines), 'story') : ''}${lay('Итог вечера на стол', toldTonight(campaign, last), 'told')}${lay('Обложка на стол', { kind: 'cover' }, 'cover')}</p>
+      <p class="words">${over ? lay('Конец истории на стол', toldStory(campaign, lines), 'story') : ''}${lay('Итог вечера на стол', toldTonight(campaign, last), 'told')}${lay('Обложка на стол', { kind: 'cover' }, 'cover')}${justClosed(campaign) ? ink({ act: 'g-reopen' }, 'Вернуть вечер: закончили по ошибке', { mark: 'turn', key: 'reopen' }) : ''}${unsaved() ? ink({ act: 'g-save' }, 'Сохранить игру в файл', { mark: 'candle' }) : ''}</p>
       ${canKeepByCode() && !myCode() ? h`<p class="soft">Игра может лежать и на сервере сайта, под вашим кодом: он в <a class="in-line" href="#start-drawer">ящике под полкой</a>.</p>` : ''}
       ${decisionPreview(campaign, last)}
       <details data-k="apart"><summary>Поправить закладку или отметку</summary><p class="words">${ink({ act: 'ribbon' }, 'Положить ленту сюда')}${ink({ act: 'played', data: { chapter: n } }, marksOf(campaign).played.includes(n) ? 'Снять отметку «сыгран»' : 'Отметить вечер сыгранным')}</p></details></div></div>`;

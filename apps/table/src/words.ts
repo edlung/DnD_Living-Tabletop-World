@@ -131,5 +131,8 @@ export function plural(n: number, one: string, few: string, many: string): strin
   return many;
 }
 
+/** «2 раунда». */
+export const roundsOf = (n: number): string =>
+  `${String(n)} ${plural(n, 'раунд', 'раунда', 'раундов')}`;
 /** Hit points with their number: 1 хит, 2 хита, 5 хитов (the playtest of 2026-12-09 read «−1 хитов»). */
 export const hits = (n: number): string => `${String(n)} ${plural(n, 'хит', 'хита', 'хитов')}`;

@@ -68,20 +68,26 @@ test('one way forward: «Дальше» and Enter, a picture taken back, notes i
   await seen(page, '.toTable').first().click();
   await expect(glance).toContainText('Обложка');
 
-  // A note of the former master goes once the thing was done; the next one takes its place.
+  // A note of the former master goes once it was read; the next one waits for another page.
   await expect(page.locator('.marg')).toHaveCount(1);
   const before = await page.locator('.marg p').textContent();
   await page.locator('.marg').getByRole('button', { name: 'Понятно' }).click();
+  await expect(page.locator('.marg')).toHaveCount(0);
+  await seen(page, '.turn.next').first().click();
+  await still(page);
   await expect(page.locator('.marg p')).not.toHaveText(before ?? '');
+  await seen(page, '.turn.back').first().click();
+  await still(page);
 
   // The whole evening is led by one control: from the first step to the evening's end.
   const leaf = page.locator('.spread > .leaf.l');
   let presses = 0;
   while (presses < 90 && (await seen(page, '.onward').count())) {
-    const was = await leaf.innerText();
+    // The way on keeps its place: a step on the same page changes only which one is open.
+    const was = await leaf.innerHTML();
     if (presses % 2) await page.keyboard.press('Enter');
     else await seen(page, '.onward').first().click();
-    await expect.poll(() => leaf.innerText()).not.toBe(was);
+    await expect.poll(() => leaf.innerHTML()).not.toBe(was);
     await still(page);
     presses += 1;
     if (await page.getByRole('heading', { name: 'Конец вечера' }).isVisible()) break;

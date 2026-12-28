@@ -25,9 +25,14 @@ export const sceneName = (page: Page) => page.locator('.spread > .leaf.l .sceneh
 
 /** The step of the open spread that lies on this page or on one of the next. */
 export async function leafTo(page: Page, step: string): Promise<void> {
-  for (let i = 0; i < 6 && !(await seen(page, step).count()); i += 1)
+  for (let i = 0; i < 14 && !(await seen(page, step).count()); i += 1)
     await press(page, '.turn.next');
   await expect(seen(page, step).first()).toBeVisible();
+}
+
+/** The game is brought to the open page, when the master only looks at it. */
+export async function playHere(page: Page): Promise<void> {
+  if (await seen(page, '[data-act="g-play"]').count()) await press(page, '[data-act="g-play"]');
 }
 
 /** A turn of the evening's end by its words, opened: how it goes on lies on the right page. */

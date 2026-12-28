@@ -210,7 +210,12 @@ export function readScreenState(value: unknown, campaign: string): TvState | nul
       ? { title: c['title'].slice(0, 120), detail: c['detail'].slice(0, 200) }
       : null;
   const company = readCompany(s['company']);
-  return { campaign, view, call, seq: s['seq'], ...(company ? { company } : {}) };
+  return {
+    ...{ campaign, view, call, seq: s['seq'] },
+    ...(company ? { company } : {}),
+    ...(s['undone'] === true ? { undone: true } : {}),
+    ...(s['fresh'] === true ? { fresh: true } : {}),
+  };
 }
 
 /** Who sits at the table: keys, short names, heroes in the few words of `own-code.ts`. */
@@ -235,5 +240,10 @@ export function readScreenRoll(value: unknown, campaign: string): PublicRoll | n
   if (!result) return null;
   const who = typeof r['who'] === 'string' ? r['who'].slice(0, 120) : '';
   const title = typeof r['title'] === 'string' ? r['title'].slice(0, 120) : '';
-  return { campaign, result, ...(who ? { who } : {}), ...(title ? { title } : {}) };
+  return {
+    ...{ campaign, result },
+    ...(who ? { who } : {}),
+    ...(title ? { title } : {}),
+    ...(r['told'] === true ? { told: true } : {}),
+  };
 }

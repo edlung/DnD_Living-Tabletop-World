@@ -7,9 +7,12 @@ import { expect, type Browser, type BrowserContextOptions, type Page } from '@pl
 export const seen = (page: Page, selector: string) =>
   page.locator(selector).filter({ visible: true });
 
-/** The page has stopped turning. */
+/**
+ * The page has stopped turning. Asked often: a leaf is down after 0.85 s, just past the third look of an
+ * ordinary `expect`, and its next look a second later made the longest journeys run out of their time.
+ */
 export const still = (page: Page): Promise<void> =>
-  expect(page.locator('.turning, #app[aria-busy]')).toHaveCount(0);
+  expect.poll(() => page.locator('.turning, #app[aria-busy]').count(), { intervals: [50] }).toBe(0);
 
 /** Presses the first such thing in view and waits for the page to lie still. */
 export async function press(page: Page, selector: string): Promise<void> {

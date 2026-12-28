@@ -5,6 +5,15 @@
   gap: 12px;
   min-height: 100%;
 }
+/* Under a step the master's own note has its place on the page: the card leaves it room, not the edge. */
+.at-story .leaf.r > .body {
+  display: flex;
+  flex-direction: column;
+}
+.at-story .leaf.r > .body > :is(.card, .ending) {
+  flex: 1 0 auto;
+  min-height: 0;
+}
 /* An evening's last page: the plate, then what followed and one press to close it. */
 .ending .card {
   min-height: 0;
@@ -179,9 +188,11 @@
   display: grid;
   gap: 6px;
 }
+/* A line is as tall before the throw as after it: the ones under it do not creep up. */
 .rolls li {
   display: flex;
   align-items: center;
+  min-height: 78px;
   gap: 12px;
 }
 .rolls .face {

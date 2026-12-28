@@ -210,6 +210,16 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
   outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
+## Request — the comfort of the Master's Book, 2026-12-28
+
+- Owner: «Проверь удобство использования книги мастера. Когда листаешь страницы вперед и назад, взаимодействуешь с элементами
+  интерфейса и снова листаешь страницы. Мне кажется там что-то не так», then «Сделай еще полное исследование», and to the proposals
+  «Да» and «продолжай пока не устранишь все недочеты и проблемы». Work order, decisions, testers and checks:
+  `work-orders/BOOK_COMFORT_2026-12-28.md`.
+- Done: the study's twelve proposals and nearly all of the 77 findings of three fresh testers (AI, screen only). Left as matters of
+  texts or new features: named at the end of the work order. Not seen by living players, on a real tablet or a television.
+- To commit it, open the pull request, merge it on green checks and put it on the site is the owner's «да» of the same day.
+
 ## Request — a book for these players, and whether the art suffices, 2026-12-27
 
 - Owner: «Сделай описание для книг чтобы мастер видел что лучше выбрать для определенного состава игроков. Еще проверь, всем ли книгам

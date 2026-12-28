@@ -9,14 +9,23 @@ import { copyOf } from '../world/still.ts';
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const STRIPS = 7;
 const MS = 820;
+/** A hand that leafs on before the leaf has come down is followed by quicker ones. */
+const HURRIED_MS = 420;
 /** The longest a turn may take on a slow device. */
 const MOST_MS = 1_500;
 /** So long a leaf waits for the pictures on its back. */
 const PICTURES_MS = 240;
-let turning = false;
+/** Puts the leaf that is on its way down at once; null while none is. */
+let land: (() => void) | null = null;
+export const turning = (): boolean => land !== null;
+
+/** The line a page was read at, kept on its copy: a copy has no scroll of its own until it is laid down. */
+const LINE = 'data-live-line';
 
 function copy(leaf: HTMLElement): HTMLElement {
+  const line = leaf.querySelector(':scope > .body')?.scrollTop ?? 0;
   const made = copyOf(leaf);
+  if (line) made.querySelector(':scope > .body')?.setAttribute(LINE, String(line));
   made.removeAttribute('data-k');
   made.setAttribute('aria-hidden', 'true');
   for (const node of made.querySelectorAll('[id]')) node.removeAttribute('id');
@@ -29,6 +38,7 @@ function ribbonOf(spread: HTMLElement): HTMLElement | null {
   const [on, of] = [hangs.getBoundingClientRect(), spread.getBoundingClientRect()];
   const made = hangs.cloneNode(true) as HTMLElement;
   made.classList.add('is-over');
+  made.setAttribute('data-live-over', '');
   made.setAttribute('aria-hidden', 'true');
   made.style.left = `${String(on.left - of.left)}px`;
   made.style.top = `${String(on.top - of.top)}px`;
@@ -44,10 +54,13 @@ const div = (name: string, style = ''): HTMLElement => {
 };
 
 export function flip(book: HTMLElement, forward: boolean, change: () => void): void {
+  // Each press turns its leaf, however quickly they come: the one before lies down first.
+  const hurried = turning();
+  land?.();
   const spread = book.querySelector<HTMLElement>('.spread');
   const page = (side: 'l' | 'r') => spread?.querySelector<HTMLElement>(`:scope > .leaf.${side}`);
   const [l, r] = [page('l'), page('r')];
-  if (!spread || !l || !r || calm.matches || turning || !l.offsetWidth || !r.offsetWidth) {
+  if (!spread || !l || !r || calm.matches || !l.offsetWidth || !r.offsetWidth) {
     change();
     return;
   }
@@ -55,12 +68,12 @@ export function flip(book: HTMLElement, forward: boolean, change: () => void): v
   const hung = ribbonOf(spread);
   change();
   const [nowL, nowR] = [copy(page('l') ?? l), copy(page('r') ?? r)];
-  turning = true;
   pageSound();
   const w = r.offsetWidth;
   const h = r.offsetHeight;
   const air = div('turning');
   air.setAttribute('aria-hidden', 'true');
+  air.setAttribute('data-live-over', '');
   air.inert = true;
   // Under the leaf that is on its way lies what stays to be seen until it has passed.
   const under = div(
@@ -94,21 +107,31 @@ export function flip(book: HTMLElement, forward: boolean, change: () => void): v
     host = strip;
   }
   spread.append(air);
+  for (const read of air.querySelectorAll<HTMLElement>(`[${LINE}]`))
+    read.scrollTop = Number(read.getAttribute(LINE));
   // The ribbon hangs over the fold while a leaf passes under it.
   const ribbon = hung ?? ribbonOf(spread);
   if (ribbon) spread.append(ribbon);
+  const down = () => {
+    air.remove();
+    ribbon?.remove();
+    land = null;
+  };
+  land = down;
+  const ms = hurried ? HURRIED_MS : MS;
   // The clock runs only while the leaf is seen: a page that takes long to write (the first scene of
   // an evening, an old tablet) is turned all the same.
   let gone = 0;
   let last: number | null = null;
   let first: number | null = null;
   const step = (t: number) => {
+    if (land !== down) return;
     gone += last === null ? 0 : Math.min(48, Math.max(0, t - last));
     // A device too slow to show it is not made to wait for it.
     if (last !== null) first ??= t;
-    if (first !== null && t - first > MOST_MS) gone = MS;
+    if (first !== null && t - first > MOST_MS) gone = ms;
     last = t;
-    const q = Math.min(1, gone / MS);
+    const q = Math.min(1, gone / ms);
     const e = q < 0.5 ? 2 * q * q : 1 - (-2 * q + 2) ** 2 / 2;
     const p = forward ? e : 1 - e;
     const bend = Math.sin(p * Math.PI) * (forward ? 1 : -1);
@@ -122,9 +145,7 @@ export function flip(book: HTMLElement, forward: boolean, change: () => void): v
       requestAnimationFrame(step);
       return;
     }
-    air.remove();
-    ribbon?.remove();
-    turning = false;
+    down();
   };
   step(performance.now());
   last = null;
@@ -132,7 +153,11 @@ export function flip(book: HTMLElement, forward: boolean, change: () => void): v
   const coming = [nowL, nowR].flatMap((leaf) =>
     [...leaf.querySelectorAll('img')].filter((image) => !image.complete).map((image) => image.src),
   );
-  void pictures(coming, PICTURES_MS).then(() => {
+  void pictures(coming, hurried ? 0 : PICTURES_MS).then(() => {
     requestAnimationFrame(step);
   });
+  // A window that draws nothing for a while (hidden, or the device is choking) is not left under the leaf.
+  window.setTimeout(() => {
+    if (land === down) down();
+  }, MOST_MS * 2);
 }

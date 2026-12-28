@@ -1,4 +1,4 @@
-import { hits } from '../words.ts';
+import { hits, roundsOf } from '../words.ts';
 import type { HurtReceipt } from '../remote/status.ts';
 import type { Foe, Person } from '../data.ts';
 import { CONDITIONS, type Condition, type ConditionId } from '../fight/conditions.ts';
@@ -215,7 +215,7 @@ export function addCondition(
     conditions: [...others, { id: condition, rounds }],
     concentrating: broken ? false : (x.concentrating ?? false),
   }));
-  const span = rounds === null ? '' : ` (${String(rounds)} р.)`;
+  const span = rounds === null ? '' : ` (${roundsOf(rounds)})`;
   next = write(next, { text: `${f.name}: ${rule.name.toLowerCase()}${span}`, public: true });
   return broken ? write(next, { text: `${f.name} теряет концентрацию`, public: true }) : next;
 }

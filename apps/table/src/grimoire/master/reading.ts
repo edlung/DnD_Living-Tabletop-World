@@ -1,5 +1,5 @@
 import { spreadOf, type Desk } from './desk.ts';
-import { nextPage } from './onward.ts';
+import { pageToOpen } from './onward.ts';
 import { pageHolding, type Words } from './script.ts';
 import { measure, openItem } from './story.ts';
 
@@ -36,7 +36,8 @@ export function bindReading(desk: Desk): LayAnew {
     held = { index: ui.index, sub: ui.sub, item: ui.item, words };
   };
   return (story, touched) => {
-    const words = there();
+    // Until the first press the book stays at its place while the letters come and shift the pages.
+    const words = touched ? there() : null;
     const anew = measure(desk, story);
     if (!anew) {
       hold(read());
@@ -50,8 +51,7 @@ export function bindReading(desk: Desk): LayAnew {
       if (openItem(desk) !== words.i) ui.item = words.i;
       hold(words);
     } else {
-      // Until the first press the book stays at its place while the letters come and shift the pages.
-      ui.sub = touched ? Math.min(ui.sub, pages.length - 1) : nextPage(desk);
+      ui.sub = touched ? Math.min(ui.sub, pages.length - 1) : pageToOpen(desk);
       hold(read());
     }
     return true;

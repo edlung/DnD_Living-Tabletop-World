@@ -6,7 +6,7 @@ import { relayAvailable, sendTell } from '../remote/relay.ts';
 import { tableRoom } from '../remote/room.ts';
 import { evening } from '../words.ts';
 import { castButton } from './cards.ts';
-import { endEvening, eveningOn, evenings, journalOf } from './journal.ts';
+import { endEvening, takeBackEnd, eveningOn, evenings, journalOf } from './journal.ts';
 import type { Leaf } from './leaves.ts';
 import { routeChoices, marksOf, togglePlayed } from './path.ts';
 import { playedButton } from './path-ui.ts';
@@ -54,6 +54,28 @@ export function closeEvening(
       kind: 'evening',
       to: null,
       body: { id: newId(), over: true, story },
+    });
+  return true;
+}
+
+/** «Вернуть вечер»: closed by a slip, it goes on as if the seal had not been pressed. */
+export function reopenEvening(campaign: Campaign): boolean {
+  const last = evenings(journalOf(campaign)).at(-1) ?? [];
+  const at = [...last].reverse().find((line) => line.kind === 'scene');
+  const n = at?.leaf?.startsWith('ending:') ? at.chapter : undefined;
+  const done = takeBackEnd(
+    campaign,
+    (line) => line.kind === 'tv' || (line.kind === 'note' && /сыгран$/.test(line.text)),
+  );
+  if (!done) return false;
+  if (n !== undefined && marksOf(campaign).played.includes(n)) togglePlayed(campaign, n);
+  if (relayAvailable())
+    void sendTell(tableRoom(campaign.id), {
+      v: 1,
+      campaign: campaign.id,
+      kind: 'evening',
+      to: null,
+      body: { id: newId(), over: false },
     });
   return true;
 }

@@ -19,12 +19,15 @@ test('a brawl the book does not know is laid, seen by all, ended and put away', 
   const phone = await phoneAt(browser, await heroCode(page), { reducedMotion: 'reduce' });
   await waitForLinkedPhone(phone);
   const tv = await tvWindow(context);
-  await tab(page, 'story');
+  // A fight alone begins no evening: the chronicle has it because the master has begun one.
+  await tab(page, 'gather');
+  await press(page, '[data-act="g-begin"]');
   await tool(page, 'fight');
-  await page.getByText('Бой не по книге').click();
+  await press(page, '[data-act="g-own-war"][data-own="1"]');
   const brawl = page.locator('.brawl');
-  const begin = brawl.locator('[data-act="g-brawl-begin"]');
-  await expect(begin).toBeDisabled();
+  // The seal that lays the field out stands under the card once there is somebody to fight.
+  const begin = page.locator('.leaf.r .act [data-act="g-brawl-begin"]');
+  await expect(begin).toHaveCount(0);
   await brawl.locator('[data-field]').nth(1).click();
   const kind = brawl.locator('.brawlers li').first();
   const name = await kind.locator('span').innerText();

@@ -248,7 +248,16 @@ function fight(
   ];
   const standing = state.fighters.filter((f) => !fallen(f));
   const aside = ranks(standing);
-  const spot = (f: Fighter): number => f.x + (aside.get(f.id) ?? 0);
+  const lies = (f: Fighter): boolean =>
+    fallen(f) || (f.conditions ?? []).some((c) => c.id === 'prone');
+  /** Whoever stands right before a lying one would cover them on the glass: they lie a little aside. */
+  const covered = (f: Fighter): number => {
+    const over = standing.find(
+      (x) => x.id !== f.id && !lies(x) && Math.abs(x.x - f.x) < 1 && x.y >= f.y && x.y - f.y <= 1,
+    );
+    return over ? (f.x + 1 < board.cols ? 0.55 : -0.55) : 0;
+  };
+  const spot = (f: Fighter): number => f.x + (lies(f) ? covered(f) : (aside.get(f.id) ?? 0));
   if (now) {
     // Whoever stands a little aside in a crowd has the light under their own feet.
     const at = board.at(spot(now), now.y);
@@ -295,7 +304,7 @@ function fight(
       ),
       ground: LIFT,
       // Knocked down is lying down, whoever still has the strength to stand up.
-      lie: fallen(f) || (f.conditions ?? []).some((c) => c.id === 'prone'),
+      lie: lies(f),
       flip: turnedOver(picture, to.get(f.id) ?? 0),
       ...(hides(f) ? { faint: 0.2 } : {}),
     });

@@ -210,9 +210,34 @@
   .bk .tents {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  .bk .tents.is-few {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  /* A low card: the whole face at its side, the name and the hits beside it. */
+  .bk .tents button {
+    display: grid;
+    grid-template-columns: 38px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 5px;
+    padding: 3px 3px 5px;
+    text-align: left;
+  }
   .bk .tents img,
   .bk .tents .veil {
-    height: 40px;
+    grid-row: 1 / span 2;
+    width: 38px;
+    height: 38px;
+    aspect-ratio: 1;
+  }
+  .bk .tents b {
+    align-self: end;
+  }
+  .bk .tents small {
+    grid-column: 2;
+    align-self: start;
+  }
+  .bk .tents .blood {
+    grid-column: 1 / -1;
   }
 }
 @media (max-width: 700px) {

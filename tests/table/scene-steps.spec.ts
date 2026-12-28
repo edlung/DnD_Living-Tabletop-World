@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
-import { leafTo, sceneName, toPage } from './evening-steps.ts';
-import { openBook, press, seen, still } from './the-book.ts';
+import { leafTo, playHere, sceneName, toPage } from './evening-steps.ts';
+import { begin, openBook, press, seen, still } from './the-book.ts';
 
 /**
  * A scene is played step by step (ADR 0110): numbered steps in the order of play over the pages of
@@ -28,6 +28,8 @@ const tick = (page: Page, n: number) => page.locator(`.spread > .leaf.l .st .tic
 test('a scene is played step by step, and the book remembers the step the table is on', async ({
   page,
 }) => {
+  // Some forty leaves are turned, each in its own time.
+  test.setTimeout(120_000);
   const errors = await openBook(page);
   await toPage(page, 1, 'opening');
   // The opening's own script: Shpul's talk with its answers, and the step that leads on.
@@ -86,7 +88,9 @@ test('a scene is played step by step, and the book remembers the step the table 
 
 test('a scene led by «Дальше» opens again at its own step', async ({ page }) => {
   await openBook(page);
+  await begin(page);
   await toPage(page, 1, 2);
+  await playHere(page);
   // Past the steps that wait for the table to come to them, up to the check.
   for (let i = 0; i < 12; i += 1) {
     if ((await page.locator('.st.on').getAttribute('class'))?.includes('k-roll')) break;
@@ -97,5 +101,7 @@ test('a scene led by «Дальше» opens again at its own step', async ({ pag
   await page.reload();
   await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', step ?? '');
   await page.locator('.st.on .tick').click();
+  // The next step may lie overleaf: the mark turns the page to it.
+  await still(page);
   await expect(page.locator('.st.on .tick')).toHaveAttribute('data-n', String(Number(step) + 1));
 });

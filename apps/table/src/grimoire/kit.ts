@@ -48,7 +48,7 @@ export const pressing = (p: Press): Html =>
 const keyed = (p: Press, key?: string): string =>
   key ?? [p.act, ...Object.values(p.data ?? {})].join(':').slice(0, 90);
 
-interface Look {
+export interface Look {
   readonly on?: boolean;
   readonly off?: boolean;
   readonly big?: boolean;

@@ -26,8 +26,10 @@ test('a check takes the sum a player says, and lets it be put right', async ({ p
   await tool(page, 'check');
   await press(page, '[data-act="g-who"] >> nth=0');
   await press(page, '[data-act="g-who"] >> nth=1');
-  await expect(seen(page, '[data-act="g-ask"]')).toContainText(/^Бросают .+ и .+/);
+  await expect(seen(page, '[data-act="g-ask"]')).toContainText(/^Позвать бросать: .+ и .+/);
   await press(page, '[data-act="g-ask"]');
+  // This table counts for itself: the sum is written, not the die.
+  await press(page, '[data-act="g-told"][data-way="sum"]');
   const sums = page.locator('[data-told]');
   await expect(sums).toHaveCount(2);
   await sums.first().fill('17');
@@ -58,7 +60,7 @@ test('wounds stay with a hero without a phone, and are mended on the hero’s pa
   await press(page, '[data-act="fight-close"]');
   await tab(page, 'heroes');
   await press(page, `.leaf.l [data-act="g-hero"]:has-text("${name}")`);
-  const mend = page.locator('.mend-row');
+  const mend = page.locator('.mend-row', { has: page.locator('[name="by"]') });
   await expect(mend).toContainText(`Хиты ${String(whole - 7)} из ${String(whole)}`);
   await mend.locator('input').fill('3');
   await press(page, '[data-act="g-mend"][data-by="1"]');
