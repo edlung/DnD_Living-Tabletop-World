@@ -303,7 +303,7 @@ export interface Clue {
   readonly statement?: string;
   readonly discovery?: string;
   readonly fallback?: string;
-  /** What the table sees of it, painted (ADR 0129); about half of a book's finds have one. */
+  /** What the table sees of it, painted (ADR 0129); a book of the older ones may have none. */
   readonly img?: Picture | null;
 }
 

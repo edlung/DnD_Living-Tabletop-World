@@ -239,7 +239,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   42 fields in 20 books. **Merged and deployed 2026-12-28** on his next «да» (pull request 317, main ee74d6de9, CI green): static release
   `ee74d6de9f4d` = `4fc41d0435b4` with 61 files changed (20 books, 40 pages of the illustrated edition, the list of books). Checked: all
   19,185 files by SHA-256, the new words and the 252 finds on the site, 8 journeys, the hosted Lighthouse (616 files). Client, relay and
-  studio untouched.
+  studio untouched. The record of it: pull request 318, main 7fe8b6f87.
+- «и нарисуй находки» (2026-12-28): the other 286 finds of the 36 books are painted, so all 538 have a picture and a unit test keeps it
+  (`reports/LIBRARY_ART_2026-12-27.md`, «Остальные 286»). On the branch `claude/every-find-painted`; **merge and deployment wait for the
+  owner's word**. The 32 places where the new readers saw a find and its scene disagree are listed, not mended
+  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»).
 
 ## Request — what the library's roll-out left, 2026-12-27
 
