@@ -245,8 +245,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   319, main 25a53062c, CI green): static release `25a53062cd85` = `ee74d6de9f4d` with 645 files changed or new. Checked: all 19,757 files by
   SHA-256, every one of the 538 finds laid on the table on the site, the hosted Lighthouse (616 files). Relay and studio untouched.
 - The same «да» allowed the 32 places where a find and its scene disagree to be mended: 36 fields in 22 books and one picture
-  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»). On the branch `claude/finds-text-second`; **merge and
-  deployment wait for the owner's word**.
+  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»). **Merged and deployed 2026-12-28** on
+  his next «Да» (pull request 320, main 00819108a, CI green): static release `00819108ab6e` = `25a53062cd85` with 83 files changed (22 books,
+  58 files of the illustrated edition). Checked: all 19,757 files by SHA-256, the 83 as the site serves them, the 538 finds on the site, 8
+  journeys, the hosted Lighthouse (616 files). Client, relay and studio untouched.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
