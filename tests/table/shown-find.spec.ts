@@ -15,14 +15,11 @@ const NAME = 'Квитанция';
 const GLANCE = '.glance-words';
 
 test.beforeEach(async ({ page }) => {
-  // The books of the journeys have no painted find yet: one is given a painting of the same book.
+  // Every find of the library is painted: one is left as words here, as a new find would be.
   await page.route('**/packs/lighthouse/book.json', async (route) => {
     const answer = await route.fetch();
-    const book = (await answer.json()) as {
-      cover: { src: string };
-      clues: { key: string; img?: unknown }[];
-    };
-    for (const clue of book.clues) if (clue.key === 'festival-loop') clue.img = book.cover;
+    const book = (await answer.json()) as { clues: { key: string; img?: unknown }[] };
+    for (const clue of book.clues) if (clue.key === 'harbor-log') delete clue.img;
     await route.fulfill({ response: answer, json: book });
   });
 });
@@ -66,8 +63,8 @@ test('the list of finds shows the picture of the open one', async ({ page }) => 
   await press(page, '.finds [data-act="g-find"][data-key="festival-loop"]');
   await press(page, '.leaf.r .plate.of-thing [data-act="cast"]');
   await expect(page.locator(GLANCE).first()).toContainText(NAME);
-  // A find the painter was not asked for stays words.
-  await press(page, '.finds [data-act="g-find"]:not([data-key="festival-loop"])');
+  // A find without a picture stays words.
+  await press(page, '.finds [data-act="g-find"][data-key="harbor-log"]');
   await expect(page.locator('.leaf.r .plate')).toHaveCount(0);
   expect(errors).toEqual([]);
 });
