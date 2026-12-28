@@ -65,6 +65,13 @@ export interface Panel extends Common {
   readonly w: number;
   /** Which part of a tall picture is kept: 0 its top, 1 its foot. */
   readonly top?: number;
+  /**
+   * Between which heights (shares of the panel's own, from its foot) a picture narrower than the
+   * opening stands whole; without it such a picture fills the opening and loses its top and its foot.
+   */
+  readonly whole?: readonly [number, number];
+  /** What is seen, soft and dim, behind a whole thing that is cut out of its ground. */
+  readonly behind?: string;
   /** The eye goes slowly into the painting and back. */
   readonly alive?: boolean;
   /** Which way its width goes: a wing of the altarpiece is folded. */

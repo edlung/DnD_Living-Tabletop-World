@@ -210,6 +210,16 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
   outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
+## Request — the comfort of the Master's Book, 2026-12-28
+
+- Owner: «Проверь удобство использования книги мастера. Когда листаешь страницы вперед и назад, взаимодействуешь с элементами
+  интерфейса и снова листаешь страницы. Мне кажется там что-то не так», then «Сделай еще полное исследование», and to the proposals
+  «Да» and «продолжай пока не устранишь все недочеты и проблемы». Work order, decisions, testers and checks:
+  `work-orders/BOOK_COMFORT_2026-12-28.md`.
+- Done: the study's twelve proposals and nearly all of the 77 findings of three fresh testers (AI, screen only). Left as matters of
+  texts or new features: named at the end of the work order. Not seen by living players, on a real tablet or a television.
+- To commit it, open the pull request, merge it on green checks and put it on the site is the owner's «да» of the same day.
+
 ## Request — a book for these players, and whether the art suffices, 2026-12-27
 
 - Owner: «Сделай описание для книг чтобы мастер видел что лучше выбрать для определенного состава игроков. Еще проверь, всем ли книгам
@@ -241,9 +251,22 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   19,185 files by SHA-256, the new words and the 252 finds on the site, 8 journeys, the hosted Lighthouse (616 files). Client, relay and
   studio untouched. The record of it: pull request 318, main 7fe8b6f87.
 - «и нарисуй находки» (2026-12-28): the other 286 finds of the 36 books are painted, so all 538 have a picture and a unit test keeps it
-  (`reports/LIBRARY_ART_2026-12-27.md`, «Остальные 286»). On the branch `claude/every-find-painted`; **merge and deployment wait for the
-  owner's word**. The 32 places where the new readers saw a find and its scene disagree are listed, not mended
-  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»).
+  (`reports/LIBRARY_ART_2026-12-27.md`, «Остальные 286»). **Merged and deployed 2026-12-28** on his «да» (pull request
+  319, main 25a53062c, CI green): static release `25a53062cd85` = `ee74d6de9f4d` with 645 files changed or new. Checked: all 19,757 files by
+  SHA-256, every one of the 538 finds laid on the table on the site, the hosted Lighthouse (616 files). Relay and studio untouched.
+- The same «да» allowed the 32 places where a find and its scene disagree to be mended: 36 fields in 22 books and one picture
+  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`, «Found on the second day»). **Merged and deployed 2026-12-28** on
+  his next «Да» (pull request 320, main 00819108a, CI green): static release `00819108ab6e` = `25a53062cd85` with 83 files changed (22 books,
+  58 files of the illustrated edition). Checked: all 19,757 files by SHA-256, the 83 as the site serves them, the 538 finds on the site, 8
+  journeys, the hosted Lighthouse (616 files). Client, relay and studio untouched.
+
+- The check of all 55 books on 2026-12-28 found 283 finds without a picture in the 19 books painted in November. Done the same day: all 283
+  painted, so every one of the 821 finds has a picture and the unit test holds it for every book (`reports/LIBRARY_ART_2026-12-27.md`,
+  «Находки остальных 19 книг»). 40 places where a find and its scene, handout or painted item disagree are written down, not mended
+  (`reports/LIBRARY_FINDS_TEXT_2026-12-27.md`). **Merged and deployed 2026-12-28** on his «Слить и выложить» (pull request 322, main
+  53563ab2c, CI green): static release `53563ab2c596` = `00819108ab6e` with 606 files changed or new. Checked: all 20,323 files by SHA-256,
+  the 606 as the site serves them, every one of the 283 finds on the site and one of each book on the TV, 8 journeys, the hosted Lighthouse
+  (616 files). Client, relay and studio untouched.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
