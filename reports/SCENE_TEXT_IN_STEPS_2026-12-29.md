@@ -72,12 +72,18 @@ All 76 steps of the four books stand after a roll. 51 went before the roll, or b
 Words changed with a move in two places: `cedar-tournament` 3.1 says who Веся is; in `paper-sea` 3.3 Рута's «Это моя дверь» went to the view in which the door is seen. In `paper-sea` 6.1 the uncut pages, which
 give the roll its advantage, went before it too. None of the four books has pictures tied to step numbers (`apps/table/src/grimoire/looks/` binds them for `thorn-abbey` alone).
 
+## Text against steps: four places, mended at the owner's word
+
+- `white-ash` 8.1: steps 17 and 18 changed places. The envelopes come before the seamstresses, as the evening's note says; they already ask «Вы нам чем заплатите?».
+- `black-sun-forge` 7.3: the read-aloud says «Нам за неё обещано», not «заплачено»: step 11 asks «Кто мне за неё заплатит, вы?», and the talk is about pay not yet seen. In 7.1 Вейра's «им за это
+  заплачено» is about walking with her and stays.
+- `last-ferryman` 6.3: the text and the find «Поручение на дверной доске» now say what Ильма's card, 5.2 and the evening's note say: she pulls the ropes herself, she neither told nor asked her people.
+- `root-city` 4.2: the chase decides how many questions Ерофей takes, the proof how long the answer is. What two proofs bring from him is in the step now.
+
+Each time the side was taken that more of the book already holds; the variant not taken is the other half of each line.
+
 ## Found beside, not touched
 
-- `white-ash` 8.1: steps 17 and 18 look swapped. The evening's note and the text put Золина's third move before the seamstresses, the steps after them.
-- `black-sun-forge` 7.3: the text says the porters are still to be paid, the read-aloud and Вейра say they have been.
-- `last-ferryman` 6.3: the text and a find say Ильма's people refused her, 5.2 and the evening's note say she never asked.
-- `root-city` 4.2: the text measures Ерофей's answers by the proof, the steps by how the chase ended. The steps play well alone.
 - `seventh-negative` 1.1, 2.3, 4.2, `velvet-ledger` 2.3: «Остальным…» stands late, but not because of the roll.
 
 ## Checks
@@ -91,3 +97,5 @@ the rest of the suite and the iPad's WebKit are left to CI. Nobody has played th
 
 `main` took pull requests 324 and 328 meanwhile and is merged in: eleven books changed on both sides, main's were taken whole and the steps laid over them again. A script compared every mended book with `main`: only the
 steps of the 234 mended scenes differ. After the merge: the text audit, format, lint, types, context budget, 1,650 units, the packs of twelve books, five more scenes in the book, 16 journeys again.
+
+After the four places above: the same checks and 1,650 units again, the packs of the four books, and the four scenes opened in the book.
