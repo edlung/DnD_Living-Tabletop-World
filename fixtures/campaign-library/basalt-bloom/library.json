@@ -54,7 +54,7 @@
  ],
  "book": {
   "file": "book.json",
-  "sha256": "ee15102bc9db647092d5832000efae1357bf29255467214e86daa8a4dd7834dc"
+  "sha256": "4493e6a429f73f80b62d5dbfa41a59aaf68e44f4e0c5dd6abe371b78ef97c234"
  },
  "generator": "codex-cli imagegen",
  "pictures": [
