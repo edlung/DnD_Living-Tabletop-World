@@ -17,12 +17,15 @@ were laid under their own altarpiece with the hidden part marked, corners and si
 
 ## How they were painted
 
-- For each the least step back was worked out from which everything named stands inside the arch: 4 to 20 % smaller.
-- The OpenAI image model (Codex CLI, the owner's subscription) painted the new border and finished in it what the old edge had cut off.
-- The former painting, counted and approved before, was then laid back into the middle, pixel for pixel at its smaller size, with a soft edge.
-  So nothing that had been checked could change: only the border is new.
-  One is the painter's whole new picture: `root-city` / `own-sign`, where the fence had to end at its sixteenth post (first it ran on to some
-  forty), and the join lay among the smallest posts.
+- For each the least step back was worked out from which everything named stands inside the arch: 4 to 22 % smaller.
+- The OpenAI image model (Codex CLI, the owner's subscription) got the former painting, smaller, on its own blurred continuation, and painted
+  the whole anew: the same picture in the middle, a new border round it, in which what the old edge had cut off is finished.
+- At first the former painting was laid back into the middle of each, with a soft edge. An independent reader of the finished 76 found the join
+  in nine of them and small faults in twelve more; the session had looked at the same pictures and passed them. A measure of how far border and
+  former painting disagree at the join then named 24 more. So in 46 finds the picture is the painter's whole, each laid beside the former one
+  and compared thing by thing: the same things, numbers and places. In the other 30 the former painting lies in the new border as it was.
+- `root-city` / `own-sign`: the fence had to end at its sixteenth post (at first it ran on to some forty).
+- Two were painted from still farther away after that reader: the open book of `key-envelope` and the pebbles of `crown-ground-sketch`.
 
 ## The 76 finds, in 37 books
 
@@ -41,7 +44,7 @@ were laid under their own altarpiece with the hidden part marked, corners and si
 | `cedar-tournament`     | `fresh-final`          | two of the 22 signs of the watch                                               | 9 %        |
 | `clockwork-carnival`   | `mask-wash`            | the confetti the last mask sneezes                                             | 16 %       |
 | `clockwork-carnival`   | `red-and-white`        | the closed beak of the goose                                                   | 18 %       |
-| `dragon-retirement`    | `crown-ground-sketch`  | two of the seven crosses                                                       | 8 %        |
+| `dragon-retirement`    | `crown-ground-sketch`  | two of the seven crosses and two of the pebbles                                | 21 %       |
 | `dungeon-sanctuary`    | `basin-tracks`         | the two bowls                                                                  | 12 %       |
 | `dungeon-sanctuary`    | `night-slate`          | a cushion of the third plan                                                    | 13 %       |
 | `dungeon-sanctuary`    | `queue-cords`          | the board with the guest with a basket                                         | 8 %        |
@@ -75,7 +78,7 @@ were laid under their own altarpiece with the hidden part marked, corners and si
 | `red-dune-post`        | `open-plates`          | two of the four pins                                                           | 14 %       |
 | `red-dune-post`        | `whole-and-path`       | three of the second four dents (and a third row the words do not know is gone) | 10 %       |
 | `room-608`             | `bag-custody`          | the glass that stands apart                                                    | 12 %       |
-| `room-608`             | `key-envelope`         | the open ruled book                                                            | 12 %       |
+| `room-608`             | `key-envelope`         | the open ruled book                                                            | 22 %       |
 | `room-608`             | `paid-invoice`         | the hook behind the door and the chair                                         | 19 %       |
 | `root-city`            | `empty-gap`            | an end of the first twig                                                       | 12 %       |
 | `root-city`            | `held-question`        | the edge of the leaf that folds                                                | 17 %       |
