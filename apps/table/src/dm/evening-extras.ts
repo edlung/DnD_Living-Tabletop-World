@@ -61,6 +61,20 @@ export function levelUp(campaign: Campaign, chapter: Chapter): Html {
   </section>`;
 }
 
+/** «Приготовьте: монету, крышку, блюдце.», and the line «ПОД РУКОЙ. …» on the sheet of a short book. */
+const THINGS =
+  /(?:^|[.!?…»]\s+)(Приготовьте(?=[\s:])[^\n]*?[.!?…]|ПОД РУКОЙ\.\s[^\n]*?[.!?…])(?=\s|$)/gm;
+/**
+ * The real things an evening is played with, in the words of its own note or sheets: a master read
+ * of the candle or the seven matches only in the scene that wanted them on the table (2026-12-29).
+ */
+export const thingsFor = ({ dmNote, guide }: Chapter): readonly string[] =>
+  [dmNote, ...(guide ?? []).map(({ text }) => text)]
+    .flatMap((text) => [...text.matchAll(THINGS)])
+    .map(([, said = '']) =>
+      said.replace(/^ПОД РУКОЙ\.\s+(.)/, (_, first: string) => `Под рукой: ${first.toLowerCase()}`),
+    );
+
 /** The same texts for the book's search. */
 export const riddleText = ({ puzzle }: Chapter): string =>
   [puzzle?.prompt, ...(puzzle?.hints ?? []), puzzle?.solution].filter(Boolean).join(' ');

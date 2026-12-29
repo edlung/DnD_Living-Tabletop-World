@@ -1,4 +1,10 @@
-import { expect, type Browser, type BrowserContextOptions, type Page } from '@playwright/test';
+import {
+  expect,
+  test,
+  type Browser,
+  type BrowserContextOptions,
+  type Page,
+} from '@playwright/test';
 
 /**
  * How the journeys turn the Master's Book: what a master presses, by the acts the page itself
@@ -13,6 +19,15 @@ export const seen = (page: Page, selector: string) =>
  */
 export const still = (page: Page): Promise<void> =>
   expect.poll(() => page.locator('.turning, #app[aria-busy]').count(), { intervals: [50] }).toBe(0);
+
+/**
+ * A long journey asks for at least so much time. A plain `test.setTimeout` also takes time away: the
+ * iPad's WebKit on a hosted runner has six minutes for a journey, and one that set itself two ran out
+ * of them (2026-12-29).
+ */
+export const atLeast = (ms: number): void => {
+  test.setTimeout(Math.max(test.info().timeout, ms));
+};
 
 /** Presses the first such thing in view and waits for the page to lie still. */
 export async function press(page: Page, selector: string): Promise<void> {

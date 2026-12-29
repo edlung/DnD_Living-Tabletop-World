@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { expect, test, type Page } from '@playwright/test';
 
 import { waitForOfflineWorker } from './offline-book.ts';
+import { atLeast } from './the-book.ts';
 
 /**
  * One door (docs/GRIMOIRE_PLAN.md, work order GRIMOIRE_4): the bookcase keeps the game, its groups
@@ -153,7 +154,7 @@ test('an evening ends on a leaf of the chronicle, and the next one begins after 
 
 test.describe('without a network', () => {
   test('the case, a kept book, its table and a hero open', async ({ page, context }) => {
-    test.setTimeout(120_000);
+    atLeast(120_000);
     await page.goto('/');
     await waitForOfflineWorker(page);
     await page.reload();
