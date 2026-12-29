@@ -1,6 +1,6 @@
 # What only the hidden text knew, and «Остальным…» before the roll (2026-12-29)
 
-Follows `reports/SEVEN_BOOKS_TRUTH_2026-12-29.md` (branch `claude/pensive-bhabha-07bb77`, not merged when this was written). It found that a scene's `text` (the
+Follows `reports/SEVEN_BOOKS_TRUTH_2026-12-29.md` (branch `claude/pensive-bhabha-07bb77`, not in `main` when this was written; the two merge without a conflict). It found that a scene's `text` (the
 source's `play`) is never on the master's page once the scene has steps: only the search reads it. The seven books of that report are not touched here; these are the other 48.
 
 The owner chose on 2026-12-29: start from `main` without waiting for that branch, and put the missing words into the steps, not show `text` on the page.
@@ -88,3 +88,6 @@ the whole library. The portable Lighthouse takes the new words (`lighthouse-edit
 Ten changed scenes were leafed through in the built book at 1440 × 900 (`velvet-ledger` 8.1, `seventh-negative` 7.3, `cedar-tournament` 5.2 and 7.3, `paper-sea` 3.3 and 6.1, `unwritten-god` 5.2, `black-sun-forge` 6.1,
 `sky-archipelago` 7.2, `storm-kitchen` 8.3) and at 390 × 844 (`velvet-ledger` 8.1, `seventh-negative` 7.3): every step stands on its page, no error on the page. Journeys that read the steps: 57 in Chromium, all passed;
 the rest of the suite and the iPad's WebKit are left to CI. Nobody has played the scenes with their new words.
+
+`main` took pull requests 324 and 328 meanwhile and is merged in: eleven books changed on both sides, main's were taken whole and the steps laid over them again. A script compared every mended book with `main`: only the
+steps of the 234 mended scenes differ. After the merge: the text audit, format, lint, types, context budget, 1,650 units, the packs of twelve books, five more scenes in the book, 16 journeys again.
