@@ -21,6 +21,8 @@ were laid under their own altarpiece with the hidden part marked, corners and si
 - The OpenAI image model (Codex CLI, the owner's subscription) painted the new border and finished in it what the old edge had cut off.
 - The former painting, counted and approved before, was then laid back into the middle, pixel for pixel at its smaller size, with a soft edge.
   So nothing that had been checked could change: only the border is new.
+  One is the painter's whole new picture: `root-city` / `own-sign`, where the fence had to end at its sixteenth post (first it ran on to some
+  forty), and the join lay among the smallest posts.
 
 ## The 76 finds, in 37 books
 
@@ -78,7 +80,7 @@ were laid under their own altarpiece with the hidden part marked, corners and si
 | `root-city`            | `empty-gap`            | an end of the first twig                                                       | 12 %       |
 | `root-city`            | `held-question`        | the edge of the leaf that folds                                                | 17 %       |
 | `root-city`            | `light-cost`           | two of the twelve hooks                                                        | 11 %       |
-| `root-city`            | `own-sign`             | the far posts of the sixteen                                                   | 15 %       |
+| `root-city`            | `own-sign`             | the far posts of the sixteen, and there were a few too many                    | 15 %       |
 | `salt-widows`          | `double-track`         | the runners of the broken sledges                                              | 17 %       |
 | `salt-widows`          | `retired-tooth`        | most of the board with the count of three seasons                              | 17 %       |
 | `seventh-negative`     | `call-sheet`           | the rusty mark of the clip                                                     | 9 %        |
