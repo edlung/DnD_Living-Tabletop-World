@@ -279,6 +279,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   portable Lighthouse and its archive with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted
   again (same report, «For the owner»). **Not merged, not deployed**: the owner's word.
 
+- «перересуй чтобы все выглядело идеально» (2026-12-29), on the nine finds with something behind the arch: all 821 were laid under their
+  altarpieces, corners and sides, by the session and by four independent readers, and 76 in 37 books painted on from a little farther away
+  (`reports/FINDS_IN_VIEW_2026-12-29.md`). `inView` in the manifests and `altar-room.test.ts` hold it. **Not merged, not deployed**: the
+  owner's word.
+
 ## Request — what the library's roll-out left, 2026-12-27
 
 - Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the

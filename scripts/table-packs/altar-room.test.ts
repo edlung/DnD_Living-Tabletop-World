@@ -4,7 +4,8 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
 
-import { SQUARE } from '../../apps/table/src/grimoire/tv/opening.ts';
+import { OVER, SQUARE, UNDER } from '../../apps/table/src/grimoire/tv/opening.ts';
+import { libraryBooks } from './sources.ts';
 
 /**
  * A thing of the story stands whole under the arch of its book's altarpiece (ADR 0129). Every
@@ -25,6 +26,7 @@ const altars = readdirSync(`${pictures}/books`).flatMap((id) => {
   return existsSync(file) && hole ? [{ id, file, hole }] : [];
 });
 const all = [{ id: 'thorn-abbey', file: `${pictures}/art/trip.webp`, hole: GOTHIC }, ...altars];
+const books = await libraryBooks(root);
 /** Paint thinner than this is the soft edge of the carving. */
 const SOLID = 60;
 const STEPS = 80;
@@ -55,5 +57,61 @@ describe('the room under the arch', () => {
         carved(x0 + side, y1 - d),
     );
     expect(hidden).toEqual([]);
+  });
+});
+
+/**
+ * A find's painting is wider than the opening and fills it, so the arch hides its upper corners and
+ * the carving a strip at each side. Where the words read aloud name something that stood there, the
+ * find was painted anew from farther away (2026-12-29) and its manifest says what must stay in view:
+ * `inView`, as shares of the picture (left, top, right, foot).
+ */
+interface Painted {
+  readonly key: string;
+  readonly inView?: readonly Hole[];
+}
+const named = books.flatMap((book) => {
+  const file = `${root}${book.dir}/assets/finds/manifest.json`;
+  const { finds } = JSON.parse(readFileSync(file, 'utf8')) as { finds: Painted[] };
+  const altar = all.find(({ id }) => id === book.id);
+  const kept = finds.flatMap(({ key, inView }) => (inView ? [{ key, inView }] : []));
+  return altar && kept.length ? [{ id: book.id, altar, kept }] : [];
+});
+
+describe('what the words name of a find', () => {
+  it('is written down for the finds painted anew', () => {
+    expect(named.flatMap(({ kept }) => kept).length).toBeGreaterThanOrEqual(76);
+  });
+
+  it.each(named)('$id', async ({ altar: { file, hole }, kept }) => {
+    const { data, info } = await sharp(file)
+      .ensureAlpha()
+      .extractChannel(3)
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    const [left, top, right, foot] = hole;
+    // The panel of `tv/altar.ts`, in the units of the altarpiece: 15 wide and 10 high.
+    const wide = (right - left) * 15 + 0.36;
+    const high = (foot - top) * 10 + OVER;
+    const seen = wide / high / 1.5;
+    const hidden = (u: number, v: number): boolean => {
+      const s = (u - (1 - seen) / 2) / seen;
+      if (s < 0 || s > 1) return true;
+      const x = ((left + right) / 2 + ((s - 0.5) * wide) / 15) * info.width;
+      const y = (foot + (UNDER - (1 - v) * high) / 10) * info.height;
+      return (data[Math.round(y) * info.width + Math.round(x)] ?? 255) > SOLID;
+    };
+    const lost = kept.filter(({ inView }) =>
+      inView.some(([l, t, r, b]) =>
+        Array.from({ length: 13 }, (_, i) => i / 12).some(
+          (d) =>
+            hidden(l + d * (r - l), t) ||
+            hidden(l + d * (r - l), b) ||
+            hidden(l, t + d * (b - t)) ||
+            hidden(r, t + d * (b - t)),
+        ),
+      ),
+    );
+    expect(lost.map(({ key }) => key)).toEqual([]);
   });
 });

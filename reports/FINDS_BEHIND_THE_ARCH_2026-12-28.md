@@ -1,5 +1,7 @@
 # Finds with something behind the arch, 2026-12-28
 
+> Mended on 2026-12-29, with 60 others found at the sides and in the other 19 books: `FINDS_IN_VIEW_2026-12-29.md`.
+
 Every one of the 538 finds of the 36 books painted on 27 and 28 December was laid on the TV of a local build (Chromium, 1280 × 720, the
 scene open, still picture) and photographed. All 538 were then looked through with the part hidden by their own altarpiece marked, and
 those in doubt were compared with the words the master reads aloud (`appearance`). Only the upper corners were asked about. Nothing was

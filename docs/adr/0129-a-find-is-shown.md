@@ -17,7 +17,9 @@ Master's Book was made anew nothing in it could lay one on the table: the TV kne
 - **The other 19 books follow** (2026-12-28, 283 finds): so every find of the 55 books can be looked at. Their finds had been missed because
   the books counted as painted: their places, people and things are. Three finds are things the book had painted already; a thing's picture
   is square and the altarpiece's window is not (the umbrella lost its handle there), so they are painted wide after it.
-- **Nothing that matters stands in the upper corners**: the arch covers them. A new picture is looked at on the TV, not only in the book.
+- **What the words name stands clear of the carving**: the arch covers both upper corners and the opening cuts 4–7 % off each side. A new
+  picture is looked at on the TV, not only in the book. On 2026-12-29 all 821 were laid under their altarpieces, and 76 were painted on
+  from a little farther away; their manifests say what must stay in view (`inView`).
 - **Writing in a picture**: papers show unreadable handwriting or print. Only words the master reads aloud from the thing itself may stand
   there in real letters («ОДНА МИНУТА», «ДЕЛО ЗАКРЫТО»): invented signs in their place were taken for a code or for tally marks.
 - **The picture lies where the find lies**: on its step in the scene, on its page among «Находки», and as «Показать столу» in the
@@ -40,6 +42,6 @@ Master's Book was made anew nothing in it could lay one on the table: the TV kne
   The two sets of keys never meet; the same check looks.
 - `scripts/table-packs/altar-room.test.ts` lays the square into all 55 altarpieces: one painted anew with a lower arch fails there.
   `tests/table/whole-thing.spec.ts` looks for the four corners of a thing's picture on the glass.
-- A find fills the opening, so besides its upper corners a strip at each side is hidden. What the words name and the TV hides today in the
-  first 36 books: `reports/FINDS_BEHIND_THE_ARCH_2026-12-28.md`.
+- A find fills the opening, so besides its upper corners a strip at each side is hidden. The 76 finds that lost something there and how
+  they were painted anew: `reports/FINDS_IN_VIEW_2026-12-29.md`. `altar-room.test.ts` lays their `inView` under the arch of the book too.
 - A new find that changes what is read aloud needs its picture looked at again: no check compares their meaning.
