@@ -40,7 +40,7 @@ In the same list «5 сцен, Около двух часов … избежат
 
 ## Doubtful, left as they are
 
-By scene and step, numbers as before this change. A word on each: the whole list with quotes is in the notes of the session.
+By scene and step, numbers as before this change and as the script counts them (the page prints one more: its 1 is the boxed text). A word on each: the whole list with quotes is in the notes of the session.
 
 - **ash-tithe**: 1.1/13 the only roll after the whole fight branch; 1.3/3–5; 2.1/5–6; 2.2/8–9 the guard; 3.1/14–15; 3.2/1; 4.1/7 gives the answer away; 4.1/8–9; 5.1/8; 5.2/3; 5.3/3 and 11;
   6.1/8; 6.3/2 names the hidden man four steps before the roll that finds him; 6.3/4, 11, 12–14 the price after the answer; 7.2/1; 7.3/11 before the roll of 12; 7.3/19–20;
@@ -66,8 +66,9 @@ By scene and step, numbers as before this change. A word on each: the whole list
 ## Checks
 
 Prettier, ESLint, types, context budget, the text audit and its tests, 1,704 units in the two halves of the suite, `studio-pages` and `editions` checks, the floor, the packs of nine books and the client's
-build. The page «Вся правда» and the list «Что понадобится сегодня» of the seven books were looked at at 1440 × 900 and 390 × 844. Journeys: see the last lines of this file.
-Nobody has played the scenes in their new order.
+build. The page «Вся правда» and the list «Что понадобится сегодня» of the seven books were looked at at 1440 × 900 and 390 × 844. Eight of the
+moved scenes were opened in the book: the steps stand as meant and the abbey's paintings with their steps. Journeys that touch these pages, the sheets, the steps,
+the paper, `broken-wheel` and `ravenford`: 124 in Chromium and on the iPad's WebKit, all passed; the rest of the suite is left to CI. Nobody has played the scenes in their new order.
 
 Open pull request 324 changes `fixtures/campaign-library/ravenford/book.json`, one line of JSON, as this does. Whichever comes second takes the other's file and puts its own words in again
 (there one find's text; here seven scripts, two notes and the sheet).
