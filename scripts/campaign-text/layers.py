@@ -12,6 +12,8 @@ findings with its own.
 - `check-dc-script`: a scene's check card names a difficulty its script steps do not.
 - `outcome-before-roll`: a script step waits for the check's result («при успехе проверки») but
   stands before the step that asks for the roll.
+- `step-points-at-prose`: a script step sends the master to the scene's prose («правила из прозы сцены»),
+  which the page does not show once the scene has steps.
 - `clue-unused`, `handout-unused`: a clue or a handout no other source file refers to.
 - `title-relative-day`: a handout's title or a clue's name says «вчерашний» or «завтрашний» while
   the thing is in play on more than one evening.
@@ -43,6 +45,8 @@ RELATIVE_DAY = re.compile(r'\b(?:позавчера|вчера|послезав�
 # What a step's `when` says when it hangs on the scene's check (pilot of stage C, 2026-12-22).
 OUTCOME = re.compile(r'(?:при|после) (?:успех|неудач|провал)\w* проверки'
                      r'|проверк\w+ (?:не )?(?:удал|прошл|провал|сорвал)', re.I)
+# A scene's `play` is never on the master's page beside its steps (reports/SCENE_TEXT_IN_STEPS_2026-12-29.md).
+PROSE = re.compile(r'\bпроз[аеуы]\w* сцены|\bтекст\w* сцены', re.I)
 UNLOCK_EVENING = re.compile(r'^Вечер (\d+)\b|\bв вечере (\d+) или поз')
 BASELINE = Path(__file__).parent / 'free-checks.json'
 
@@ -176,6 +180,11 @@ def scene_findings(told: list[tuple[Path, int, dict]]) -> Iterator[Finding]:
                 if m:
                     yield ('outcome-before-roll', p, f'[{i}].scenes[{j}].steps[{k}].when',
                            f'«{m.group(0)}», а бросок просит только шаг {rolls[0] + 1}')
+            for k, step in enumerate(steps):
+                m = PROSE.search(' '.join(every(step)))
+                if m:
+                    yield ('step-points-at-prose', p, f'[{i}].scenes[{j}].steps[{k}]',
+                           f'«{m.group(0)}»: на странице мастера этой прозы нет, скажите её словами шага')
             check = scene.get('check')
             if not steps or not isinstance(check, str):
                 continue

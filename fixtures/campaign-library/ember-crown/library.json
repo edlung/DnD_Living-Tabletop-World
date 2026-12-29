@@ -33,7 +33,7 @@
  ],
  "book": {
   "file": "book.json",
-  "sha256": "81f058dbeeef0f1b90977eb4cc663365cfbc4913af37241e65a2aab9951baa58"
+  "sha256": "88c6e5bf3e1e2dd2cd554514b3fcccd212dbc976670c0abdebb877ab9bdf6062"
  },
  "generator": "codex-cli imagegen",
  "pictures": [

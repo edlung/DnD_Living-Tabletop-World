@@ -268,6 +268,9 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   `scripts/campaign-text/free-checks.json` and may only fall (`free-check-added`): a new check
   costs something, and a rewritten one gains a price. When a book's number falls, write it into
   the file (`free-check-baseline`).
+- Beside its steps a scene's prose (`play`, the DM book's `text`) is never on the master's page: only the search reads it. Whoever
+  enters, whatever a later step uses, an answer, a rule, a price, why there is a roll at all — stands in the steps, and no step sends
+  the master to «проза сцены» (`step-points-at-prose`; `reports/SCENE_TEXT_IN_STEPS_2026-12-29.md`).
 
 A campaign with a clock, counters or an ending that is counted has one **master sheet**: an entry of
 `table-guide.json` whose title begins with «Лист мастера». The table shows it under «Начало» and on

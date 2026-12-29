@@ -119,6 +119,13 @@ class RollOrder(unittest.TestCase):
                                     {'kind': 'roll', 'text': 'Сл 12.'}), [])
         self.assertEqual(self.found({'kind': 'do', 'when': 'Если проверка не удалась.'}), [])
 
+    def test_a_step_that_sends_to_the_prose_nobody_shows(self):
+        self.assertEqual(self.found({'kind': 'talk', 'text': 'Назовите столу правила из прозы сцены.'},
+                                    {'kind': 'do', 'text': 'Ответьте словами, что в тексте сцены.'}),
+                         [('step-points-at-prose', '[0].scenes[0].steps[0]'),
+                          ('step-points-at-prose', '[0].scenes[0].steps[1]')])
+        self.assertEqual(self.found({'kind': 'do', 'text': 'Провал — на карточке проверки.'}), [])
+
 
 class Props(unittest.TestCase):
     def found(self, handouts, clues, told):
