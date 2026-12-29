@@ -1,4 +1,5 @@
 import type { Campaign, Chapter } from '../../data.ts';
+import { thingsFor } from '../../dm/evening-extras.ts';
 import { h, raw, type Html } from '../../html.ts';
 import { chosenLevel } from '../../party.ts';
 import { plural } from '../../words.ts';
@@ -9,8 +10,8 @@ import { arrivals } from './made-lines.ts';
 
 /**
  * «Что понадобится сегодня»: the evening looked through before anybody sits down — how long it is,
- * what to print, who comes in, whether there is a fight and how hard it is, whether the heroes
- * should have grown. Each line leads to where the thing is done.
+ * what to print and to lay on the table, who comes in, whether there is a fight and how hard it is,
+ * whether the heroes should have grown. Each line leads to where the thing is done.
  */
 function fights(campaign: Campaign, chapter: Chapter): Html {
   const list = campaign.encounters.filter((e) => chapter.encounters.includes(e.key));
@@ -21,6 +22,10 @@ function fights(campaign: Campaign, chapter: Chapter): Html {
     .join('; ')}.`;
 }
 
+/** A book's own words on the evening's length («Около двух часов: …, избежать.») inside a sentence. */
+const within = (words: string): string =>
+  words.charAt(0).toLowerCase() + words.slice(1).replace(/\.$/, '');
+
 export function tonight(desk: Desk, chapter: Chapter | undefined): Html {
   if (!chapter) return raw('');
   const { campaign } = desk;
@@ -30,11 +35,12 @@ export function tonight(desk: Desk, chapter: Chapter | undefined): Html {
   const now = chosenLevel(campaign);
   const lines: (Html | null)[] = [
     minutes || chapter.duration
-      ? h`${chapter.pages.length} ${plural(chapter.pages.length, 'сцена', 'сцены', 'сцен')}, ${chapter.duration ?? aboutTime(minutes)}.`
+      ? h`${chapter.pages.length} ${plural(chapter.pages.length, 'сцена', 'сцены', 'сцен')}, ${within(chapter.duration ?? aboutTime(minutes))}.`
       : null,
     notes.length
       ? h`Записки игрокам: ${notes.map((x) => `«${x.title}»`).join(', ')}. ${ink({ act: 'g-print', data: { part: 'handouts' } }, 'Напечатать', { key: 'print' })}`
       : null,
+    ...thingsFor(chapter).map((said) => h`${said}`),
     people.length ? h`Придут: ${people.map((x) => x.name).join(', ')}.` : null,
     h`${fights(campaign, chapter)}`,
     chapter.level && chapter.level > now
