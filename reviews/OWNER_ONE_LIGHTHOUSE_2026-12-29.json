@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-29",
+  "source": "The owner's words typed in one local Claude Code session on 2026-12-29; this record is written by that session.",
+  "context": "The hosted copy of the separate Lighthouse for three had to be brought up to date by hand for the second time that day. Asked what it is for, the session answered: the same story as the shelf's book, a program of its own for three heroes with saves of its own; it also plays phones and a TV over the home network without the internet and keeps more of a fight's books; the server shows no account and 110 of 114 saves alike and empty in size. The session advised taking it off the site and asked «Убрать отдельный «Маяк» с сайта и оставить только книгу мастера?».",
+  "words": [
+    "для чего у нас вообще существует в проекте lighthouse? у нас есть же книга мастера",
+    "Убрать с сайта — Подготовлю запрос: на сайте останется книга мастера, код сохранится в истории"
+  ],
+  "decision": "The separate Lighthouse goes from the site and from the project's tree; its code stays in git history. The Lighthouse is played from the shelf in the Master's Book. Readings of the session: its two ZIPs, its checks and its card on the shelf go with it; the illustrated references of all books stay; the saves on the server are not deleted. Merging and deploying stay the owner's."
+}

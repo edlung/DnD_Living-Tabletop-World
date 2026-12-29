@@ -76,7 +76,6 @@ export default defineConfig(
     name: 'ltw/ignores',
     ignores: [
       '**/node_modules/**',
-      'editions/lighthouse/runtime/*.js',
       '**/dist/**',
       '**/build/**',
       '**/coverage/**',
@@ -131,7 +130,7 @@ export default defineConfig(
     // Standalone browser pages run classic scripts directly, outside the TypeScript program.
     ...tseslint.configs.disableTypeChecked,
     name: 'ltw/standalone-browser-pages',
-    files: ['docs/design/dm-book/*.js', 'editions/lighthouse/**/*.js'],
+    files: ['docs/design/dm-book/*.js'],
     languageOptions: {
       ...tseslint.configs.disableTypeChecked.languageOptions,
       sourceType: 'script',
@@ -139,17 +138,8 @@ export default defineConfig(
     },
   },
   {
-    ...tseslint.configs.disableTypeChecked,
-    name: 'ltw/portable-book-tests',
-    files: ['scripts/offline-table/*.mjs', 'editions/lighthouse/*.mjs'],
-  },
-  {
     name: 'ltw/cli-entry-points',
-    files: [
-      'scripts/**/cli.ts',
-      'scripts/offline-table/verify.mjs',
-      'editions/lighthouse/lighthouse.mjs',
-    ],
+    files: ['scripts/**/cli.ts'],
     rules: { 'no-console': 'off' },
   },
   ...boundaryConfigs,

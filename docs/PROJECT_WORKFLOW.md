@@ -6,26 +6,29 @@ Updated 2026-10-15. The owner's current AGENTS instructions take precedence over
 
 The owner requires every new playable version on the existing VPS. This supersedes earlier
 local-only delivery and ZIP requirements for this game. Build archives only on explicit request.
-The local build, CI and tests must never deploy. (Recorded by the session that built the portable
-Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
+The local build, CI and tests must never deploy.
 
-1. Build the site with `pnpm run table:site` and test the edition with `pnpm run test:editions`.
-2. Publish at [the existing game](https://ltw.vardahei.tech/lighthouse/). The static site on
-   `vardahei-vps` uses `/opt/ltw-table/current` and a versioned release under `releases/`. Preserve
-   the shelf, other campaigns, existing downloads and relay. The hosted Lighthouse has its own
-   release. Preserve its whole `lighthouse/` directory when updating the shelf. The portable folder
-   in `apps/table/dist/` lacks rooms, account pages and online saves. Keep the previous release for rollback.
-   A matching live version needs no redeployment.
-3. Run `pnpm run lighthouse:check-vps` against the public URL. Report the live release, link and
-   result. If publication or verification fails, report the actual running version and the blocker.
+1. Build the site with `pnpm run table:site` and run `pnpm run test:editions`.
+2. Publish at [the existing site](https://ltw.vardahei.tech/). The static site on `vardahei-vps` uses
+   `/opt/ltw-table/current` and a versioned release under `releases/`. Preserve every book, the relay
+   and the hero studio. Keep the previous release for rollback. A matching live version needs no
+   redeployment.
+3. Compare the published files with the tested build and play the changed part on the public site.
+   Report the live release, link and result. If publication or verification fails, report the actual
+   running version and the blocker.
 
-The hosted check verifies every public file before opening the DM, TV and player views. Its
-reference for Lighthouse release `12801823eaff` is the public subset of that release's original
-`SHA256SUMS`. For a new Lighthouse release, verify the tested artifact's checksum list against its
-release ID. Extract only public rows with `grep '  site/' SHA256SUMS > hosted.sha256`, preserving
-their order and LF endings. Review that file in `scripts/offline-table/` together with the new
-`release` and SHA-256 of the extracted file in `vps-files.ts`. Never derive the expected hashes
-from HTTP responses or the mutable current directory. Shelf-only releases keep this reference.
+## Request — one Lighthouse, 2026-12-29
+
+- Owner: «для чего у нас вообще существует в проекте lighthouse? у нас есть же книга мастера», then «Убрать с сайта»
+  (`reviews/OWNER_ONE_LIGHTHOUSE_2026-12-29.json`). The separate edition for three grew from the first demo of the table
+  (2026-11-29) and stood beside the shelf's own book of the same name; every change of that book had to be carried into it by hand.
+- Removed: `editions/lighthouse/`, its guide and two ZIPs (`docs/design/offline-table/`), its checks (`scripts/offline-table/`), the carrying of
+  the text (`lighthouse-edition.ts`), `lighthouse:check-vps`, `lighthouse:lan` and its card on the shelf. The illustrated references stay.
+  Sources: git history up to `1cf733de6`. The older sections below speak of it as it was then; their links to its guide lead there.
+- The table loses with it, for now: phones and a TV over the home network without the internet, and the edition's own bookkeeping
+  (opportunity attacks, grapples, craft, trade, calendar, wear). None of it is planned; each would be the owner's separate word.
+- **Not merged, not deployed**: the owner's word. The deployment also takes `lighthouse/` and `downloads/` out of the release, turns the old addresses
+  to the shelf in the server's `nginx.conf` and stops the service of the edition's rooms; its data stays on the server until the owner says otherwise.
 
 ## Request — a hero painted and written for one player, 2026-12-25
 
@@ -282,9 +285,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `sw.js`, 29 files of the illustrated edition, one archive). Checked: all 20,334 files by SHA-256, the 47 as the site serves them, 1,650
   unit tests and 35 of 36 journeys on the merged tree (the 36th, `solo-ravenford`, counts on CI's shelf of four books and met all 55), 12 on
   the site. Client, relay and studio untouched.
-- The hosted Lighthouse (`/lighthouse/`) still holds the book as it was before that request. One of its 616 files is to change,
-  `data/dm-book.js`; its release is then `12801823eaff`: the `SHA256SUMS` of `79c509e8ee38` with that row replaced. It goes to the site right after
-  the merge of the pull request that names it here, on the owner's word.
+- The hosted Lighthouse (`/lighthouse/`) took those words after it: **merged and deployed 2026-12-29** on the owner's «Слить оба и выложить»
+  (pull request 329, main 1cf733de6) as Lighthouse release `12801823eaff` in static release `1cf733de6524` = `6c3425f08194` with one of
+  20,336 files changed. Pull request 330 had meanwhile changed six more places of the book; request 333, which was to carry them over, was
+  closed when the owner decided to take the edition off the site (above).
 
 - «перересуй чтобы все выглядело идеально» (2026-12-29), on the nine finds with something behind the arch: all 821 were laid under their
   altarpieces, corners and sides, by the session and by four independent readers, and 76 in 37 books painted on from a little farther away

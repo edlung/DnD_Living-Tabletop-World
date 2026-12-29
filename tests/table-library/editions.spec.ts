@@ -6,46 +6,18 @@ async function openEdition(page: Page, name: string) {
   return opened;
 }
 
-test('the three-hero book, TV and player work separately from the shelf', async ({ page }) => {
-  const errors: string[] = [];
-  const playerScripts: string[] = [];
-  page.context().on('weberror', (error) => errors.push(error.error().message));
-  await page.goto('/');
-  await expect(page.locator('.stand[href="#start-lighthouse"]')).toBeVisible();
-  const dm = await openEdition(page, 'Стол мастера');
-  await expect(dm.getByRole('heading', { name: 'Ваш стол на празднике' })).toBeVisible();
-  await dm.getByRole('button', { name: /^Экран стола/ }).click();
-  await dm.locator('[data-kind="place"]').click();
-  const projecting = dm.waitForEvent('popup');
-  await dm.getByRole('button', { name: 'Показать на ТВ', exact: true }).click();
-  const tv = await projecting;
-  await expect(tv.locator('#frame')).toContainText('Фонарная Гавань');
-  await tv.close();
-  await dm.close();
-
-  page.context().on('request', (r) => {
-    if (r.resourceType() === 'script') playerScripts.push(new URL(r.url()).pathname);
-  });
-  const player = await openEdition(page, 'Лист игрока');
-  await expect(player.getByRole('button', { name: 'Кубики', exact: true })).toBeVisible();
-  expect(playerScripts).toContain('/lighthouse/data/player-heroes.generated.js');
-  expect(playerScripts.join(' ')).not.toMatch(/dm-book|cast\.generated|materials\.generated/);
-  await player.close();
-  expect(errors).toEqual([]);
-
-  await page.setViewportSize({ width: 360, height: 780 });
-  await page.locator('.is-editions summary').click();
-  await expect(page.locator('.is-editions [download]')).toHaveCount(2);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-});
-
-test('illustrated books are linked and optional files stay out of the first download', async ({
+test('the illustrated books are linked and stay out of the first download', async ({
   page,
   request,
 }) => {
   const worker = await request.get('/sw.js');
-  expect(await worker.text()).not.toMatch(/"\.\/(?:illustrated|downloads|lighthouse)\//);
+  expect(await worker.text()).not.toMatch(/"\.\/illustrated\//);
   await page.goto('/');
+  // One Lighthouse: the book of the shelf. The separate edition for three went on 2026-12-29.
+  await expect(page.locator('.stand[href="#start-lighthouse"]')).toBeVisible();
+  await expect(page.locator('a[href*="/lighthouse/"], a[download]')).toHaveCount(0);
+  await page.setViewportSize({ width: 360, height: 780 });
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   const books = await openEdition(page, 'Открыть');
   await expect(books.locator('a.cover')).toHaveCount(55);
   await books.locator('a[href="lighthouse.html"]').click();
