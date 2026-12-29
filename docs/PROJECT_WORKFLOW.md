@@ -27,8 +27,12 @@ The local build, CI and tests must never deploy.
   Sources: git history up to `1cf733de6`. The older sections below speak of it as it was then; their links to its guide lead there.
 - The table loses with it, for now: phones and a TV over the home network without the internet, and the edition's own bookkeeping
   (opportunity attacks, grapples, craft, trade, calendar, wear). None of it is planned; each would be the owner's separate word.
-- **Not merged, not deployed**: the owner's word. The deployment also takes `lighthouse/` and `downloads/` out of the release, turns the old addresses
-  to the shelf in the server's `nginx.conf` and stops the service of the edition's rooms; its data stays on the server until the owner says otherwise.
+- **Merged and deployed 2026-12-29** on the owner's «Слить и выложить» (pull request 335, main a9f1163b6, CI green on the request): static release
+  `a9f1163b6cbb` = `1cf733de6524` without `lighthouse/` (616 files) and `downloads/` (2), with two files changed and three new. In the server's
+  `nginx.conf` the block of the edition's rooms is gone and its old addresses lead to the shelf (former file: `nginx.conf.bak-20261229-lighthouse`).
+  The service `ltw-lighthouse` is stopped, not removed; `saves/`, `profiles/` and `private/` lie on the server as they were. Checked: all 19,647
+  built files by SHA-256, the five as the site serves them, the old addresses in Chromium and WebKit, the board under the shelf, 6 journeys of fights
+  with a linked phone. Relay and studio untouched. To bring it back: the former release, the former `nginx.conf`, and the service started again.
 
 ## Request — a hero painted and written for one player, 2026-12-25
 
