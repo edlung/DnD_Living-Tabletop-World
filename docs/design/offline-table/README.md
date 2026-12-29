@@ -1762,6 +1762,13 @@ cf23084e63c1ba50b54a268b3e591100cf7b05a24996d69caec4adca9d8e7219  lighthouse-pla
 - В [комплекте мастера](lighthouse-offline.zip) 396 файлов. Для [игры по Wi-Fi](#игра-по-wi-fi) запустите `Start.command` на Mac или `Start.cmd` в Windows. С диска откройте `index.html`.
 - В [комплекте игрока](lighthouse-player.zip) 214 файлов. Для отдельной игры откройте `player.html`. При входе по коду этот архив не нужен.
 
+SHA-256 сборки от 28 декабря 2026 года: слова четырёх находок «Маяка» и их сцен говорят одно и то же
+
+```text
+43ae28cb307cb10a096bb60dc29a065d30b9a37a09ce24440d992142ab68698e  lighthouse-offline.zip
+7ab0e89fdedb6f5ab933f62cafec68375f842ccc510d4cada1f2bf8bc84d3baf  lighthouse-player.zip
+```
+
 SHA-256 сборки с новой историей «Маяка» от 26 декабря 2026 года: текст книги взят с полки, за ширмой появились сценарий «По шагам» и «Листы мастера»
 
 ```text
