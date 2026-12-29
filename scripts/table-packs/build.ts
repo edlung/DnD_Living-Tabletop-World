@@ -1,4 +1,3 @@
-import { createHash } from 'node:crypto';
 import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +9,7 @@ import { shelfOf, type ShelfEntry } from '../../apps/table/src/packs/shelf.ts';
 import { buildBook } from './book.ts';
 import { writePickings } from './pickings.ts';
 import { libraryBooks } from './sources.ts';
+import { packVersion } from './version.ts';
 
 /**
  * Makes the table's book packs (offline Stage 1210; docs/OFFLINE_TABLE_PLAN.md §8.2):
@@ -51,12 +51,8 @@ const first: string[] = [];
 for (const spec of books) {
   const { book, pictures } = await buildBook(root, spec);
   const text = new TextEncoder().encode(JSON.stringify(book));
-  // The pictures count too: one painted anew under its old name reaches the copies kept for play
-  // without a network, and a story of the master's own that borrowed it goes on showing it.
   const drawn = [...pictures.files.values()].sort((a, b) => a.path.localeCompare(b.path));
-  const mark = createHash('sha256').update(text);
-  for (const file of drawn) mark.update(file.path).update(file.bytes);
-  const version = mark.digest('hex').slice(0, 12);
+  const version = packVersion(text, drawn);
   const missing = [...pathsIn(book)].filter((path) => !pictures.files.has(path));
   if (missing.length)
     throw new Error(`${spec.id}: the book names pictures its pack lacks: ${missing.join(', ')}`);

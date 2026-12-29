@@ -1,10 +1,9 @@
-import { hash } from 'node:crypto';
-
 import { expect, test, type Page } from '@playwright/test';
 
 import expected from '../../fixtures/campaign-library/index.json' with { type: 'json' };
 import { isPackPath } from '../../apps/table/src/packs/format.ts';
 import type { ShelfEntry } from '../../apps/table/src/packs/shelf.ts';
+import { packVersion } from '../../scripts/table-packs/version.ts';
 import { missingDress, waitForOfflineWorker } from '../table/offline-book.ts';
 import { keepOnReturn } from '../table/return-to-shelf.ts';
 import { press } from '../table/the-book.ts';
@@ -99,7 +98,7 @@ for (const id of expected.campaigns) {
       expect(await connectivity(page)).toEqual({ online: true, status: 200 });
     });
 
-    await test.step('Reopen from the offline shelf and reload the book', async () => {
+    const text = await test.step('Reopen from the offline shelf and reload the book', async () => {
       await context.setOffline(true);
       await page.reload({ waitUntil: 'domcontentloaded' });
       await expect(page.locator(`.stand[href="#start-${id}"]`)).not.toHaveClass(/is-away/);
@@ -108,26 +107,24 @@ for (const id of expected.campaigns) {
       await expect(page.locator('.bk')).toBeVisible();
       await expect(page).toHaveTitle(book.title);
       expect(await connectivity(page)).toEqual({ online: false, status: null });
-      const text = await page.evaluate(async (url) => {
+      const kept = await page.evaluate(async (url) => {
         const response = await fetch(url, { cache: 'no-store' });
         if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
         return response.text();
       }, base + 'book.json');
-      expect(hash('sha256', text).slice(0, 12)).toBe(book.version);
-      const offlineBook: unknown = JSON.parse(text);
+      const offlineBook: unknown = JSON.parse(kept);
       expect(offlineBook).toMatchObject({ id, title: book.title });
       const references = pictureReferences([book, offlineBook]);
       expect([...references].filter((path) => !pictures.includes(path))).toEqual([]);
       await checkOpenSpreads(page);
+      return kept;
     });
 
     await test.step(`Decode and verify all ${pictures.length} published image files offline`, async () => {
-      const images = await checkIllustrations(
-        page,
-        request,
-        pictures.map((path) => base + path),
-      );
+      const { images, published } = await checkIllustrations(page, request, base, pictures);
       expect(images).toHaveLength(pictures.length);
+      // The kept text and the pictures just compared are together the version the shelf names.
+      expect(packVersion(new TextEncoder().encode(text), published)).toBe(book.version);
       await info.attach('offline-illustrations', {
         contentType: 'application/json',
         body: JSON.stringify({ id, title: book.title, version: book.version, images }),
