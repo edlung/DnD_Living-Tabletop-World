@@ -46,9 +46,6 @@ Signing.local.xcconfig
 deploy/local/moves/
 deploy/local/*.crt
 
-# The offline table demo (docs/design/offline-table): data and pictures cut from the repository by its tool
-docs/design/offline-table/generated/
-
 # The local client (apps/table): book packs made by scripts/table-packs/build.ts from the repository
 apps/table/public/packs/
 apps/table/packs-out/

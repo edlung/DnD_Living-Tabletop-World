@@ -291,6 +291,10 @@
   .case {
     --post: 30px;
   }
+  /* The plate has room for one line only. */
+  .case-drawer small {
+    display: none;
+  }
 }
 @media (max-width: 700px) {
   .case {
@@ -314,9 +318,6 @@
   }
   .lying h2 {
     font-size: 24px;
-  }
-  .case-drawer small {
-    display: none;
   }
   .lying div > p:not(.light, .words) {
     font-size: 16px;

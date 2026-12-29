@@ -35,6 +35,6 @@
 - `source/`: мир, герои, НИП, четыре акта, улики, предметы, раздатки, карман мастера, листы мастера, слова боёв.
 - `assets/`: картинки и их происхождение (`assets/AGENTS.md`), составы и пути героев (`assets/table-editions/`).
 - Стол читает копию книги `fixtures/campaign-library/lighthouse/`; тексты меняют инструментами из `scripts/campaign-text/`, а не руками.
-- Последняя переработка: `reports/LIBRARY_ROLLOUT.md`, раздел «Маяк Между Ветрами». Переносное издание `editions/lighthouse/` берёт этот текст с полки (`editions/AGENTS.md`).
+- Последняя переработка: `reports/LIBRARY_ROLLOUT.md`, раздел «Маяк Между Ветрами».
 
 [Карточки и оформление стола для мастера](../interface/lighthouse.html).

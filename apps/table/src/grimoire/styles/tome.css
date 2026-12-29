@@ -134,6 +134,7 @@
 }
 .case-sheets article {
   display: grid;
+  max-width: 36em;
   gap: 6px;
   padding: 16px 20px 14px;
   color: var(--ink);

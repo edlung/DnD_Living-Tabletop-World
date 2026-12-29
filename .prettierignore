@@ -1,9 +1,7 @@
-# Generated read-only HTML library and the prebuilt dice runtime. Keep the portable book data verbatim.
+# Generated read-only HTML library.
 editions/illustrated/
 # Which figure is whose in it: one line a book.
 editions/illustrated-figures.json
-editions/lighthouse/runtime/
-editions/lighthouse/data/*.js
 
 # Generated / dependency / build output
 node_modules/
