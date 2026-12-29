@@ -275,6 +275,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   the 606 as the site serves them, every one of the 283 finds on the site and one of each book on the TV, 8 journeys, the hosted Lighthouse
   (616 files). Client, relay and studio untouched.
 
+- Those 40 places, begun on his word the same day, in a pull request of their own: 28 mended (39 fields and one place in 14 books, the
+  portable Lighthouse and its archive with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted
+  again (same report, «For the owner»). **Not merged, not deployed**: the owner's word.
+
 ## Request — what the library's roll-out left, 2026-12-27
 
 - Owner: «Исправь первых три пункта» (`reviews/OWNER_LIBRARY_DEBTS_2026-12-27.json`): the illustrated edition with the old texts, the

@@ -70,5 +70,5 @@ build. The page «Вся правда» and the list «Что понадобит
 moved scenes were opened in the book: the steps stand as meant and the abbey's paintings with their steps. Journeys that touch these pages, the sheets, the steps,
 the paper, `broken-wheel` and `ravenford`: 124 in Chromium and on the iPad's WebKit, all passed; the rest of the suite is left to CI. Nobody has played the scenes in their new order.
 
-Open pull request 324 changes `fixtures/campaign-library/ravenford/book.json`, one line of JSON, as this does. Whichever comes second takes the other's file and puts its own words in again
-(there one find's text; here seven scripts, two notes and the sheet).
+Pull request 324 changed one field of `fixtures/campaign-library/ravenford/book.json`, a file of one line, and came first. The two were joined field by field: its words of the
+fire's book stand beside the seven scripts, the two notes and the sheet of this change.
