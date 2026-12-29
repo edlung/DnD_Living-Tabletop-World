@@ -2,6 +2,7 @@ import { hash } from 'node:crypto';
 
 import { expect, type APIRequestContext, type Page } from '@playwright/test';
 
+import type { Drawn } from '../../scripts/table-packs/version.ts';
 import { tab } from '../table/the-book.ts';
 
 interface Illustration {
@@ -42,30 +43,43 @@ async function decodeBatch(paths: string[]): Promise<Illustration[]> {
 }
 
 // Playwright's separate API client can read the published bytes without populating the browser's caches.
-async function publishedDigest(request: APIRequestContext, path: string) {
+async function publishedBytes(request: APIRequestContext, path: string) {
   const response = await request.get(path);
   try {
     if (!response.ok()) throw new Error(`${path}: HTTP ${response.status()}`);
-    return hash('sha256', await response.body());
+    return await response.body();
   } finally {
     await response.dispose();
   }
 }
 
-export async function checkIllustrations(page: Page, request: APIRequestContext, paths: string[]) {
-  const checked: Illustration[] = [];
-  for (let offset = 0; offset < paths.length; offset += 6) {
-    const batch = paths.slice(offset, offset + 6);
-    const [images, digests] = await Promise.all([
-      page.evaluate(decodeBatch, batch),
-      Promise.all(batch.map((path) => publishedDigest(request, path))),
+/** Every picture kept on the device is the published one; what the site published comes back in the pack's order. */
+export async function checkIllustrations(
+  page: Page,
+  request: APIRequestContext,
+  base: string,
+  pictures: readonly string[],
+) {
+  const images: Illustration[] = [];
+  const published: Drawn[] = [];
+  for (let offset = 0; offset < pictures.length; offset += 6) {
+    const batch = pictures.slice(offset, offset + 6);
+    const [kept, files] = await Promise.all([
+      page.evaluate(
+        decodeBatch,
+        batch.map((path) => base + path),
+      ),
+      Promise.all(
+        batch.map(async (path) => ({ path, bytes: await publishedBytes(request, base + path) })),
+      ),
     ]);
-    for (const [i, image] of images.entries()) {
-      expect(image.sha256, image.path).toBe(digests[i]);
-      checked.push(image);
+    for (const [i, file] of files.entries()) {
+      expect(kept[i]?.sha256, base + file.path).toBe(hash('sha256', file.bytes));
     }
+    images.push(...kept);
+    published.push(...files);
   }
-  return checked;
+  return { images, published };
 }
 
 export async function checkOpenSpreads(page: Page) {
