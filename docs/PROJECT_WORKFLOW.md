@@ -210,6 +210,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `lighthouse:check-vps` passes, all 36 scenes opened on the site on three sizes, and a party begun on the former text keeps its
   outcomes, notes and the council's plan. Rooms, accounts, relay and studio untouched.
 
+## Request — a player's words that did not arrive, 2026-12-29
+
+- Owner: «Исправь и выложи» — the fix, its pull request, the merge on green checks and the site. Main's CI on the merge of
+  pull request 326 failed once on `tests/table/own-hero.spec.ts` (iPad): the player's words did not reach the master in 25 seconds.
+- Found: a word from the phone that got no answer waited for the link's next beat, up to 30 seconds. Now it goes again after 3, 6
+  and 12 seconds, the hero's path too (`apps/table/src/remote/missed.ts`, ADR 0088).
+
 ## Request — the comfort of the Master's Book, 2026-12-28
 
 - Owner: «Проверь удобство использования книги мастера. Когда листаешь страницы вперед и назад, взаимодействуешь с элементами
@@ -267,6 +274,10 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   53563ab2c, CI green): static release `53563ab2c596` = `00819108ab6e` with 606 files changed or new. Checked: all 20,323 files by SHA-256,
   the 606 as the site serves them, every one of the 283 finds on the site and one of each book on the TV, 8 journeys, the hosted Lighthouse
   (616 files). Client, relay and studio untouched.
+
+- Those 40 places, begun on his word the same day, in a pull request of their own: 28 mended (39 fields and one place in 14 books, the
+  portable Lighthouse and its archive with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted
+  again (same report, «For the owner»). **Not merged, not deployed**: the owner's word.
 
 ## Request — what the library's roll-out left, 2026-12-27
 

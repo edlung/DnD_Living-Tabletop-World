@@ -1,6 +1,7 @@
 import { h, icon, store } from '../html.ts';
 import { keeping } from '../keep.ts';
 import { copyFor, type RemoteKept } from '../remote/kept.ts';
+import { missedWords } from '../remote/missed.ts';
 import { sendKept } from '../remote/relay.ts';
 import { drawAnew } from '../redraw.ts';
 import { joinedRoom } from '../remote/room.ts';
@@ -76,6 +77,7 @@ export function bindKeep(o: Hooks): Keep {
   let sentAt = 0;
   let stopped = false;
   let timer = 0;
+  const missed = missedWords();
   const line = o.root.querySelector<HTMLElement>('.keep-line');
   const note = o.root.querySelector<HTMLElement>('.keep-note');
 
@@ -113,13 +115,18 @@ export function bindKeep(o: Hooks): Keep {
       state: at === 0 ? null : copyFor(o.kept()),
     }).then((count) => {
       if (stopped) return;
+      // The hero may have changed since: then the newer word is on its way already.
+      const newest = sent === `${String(at)}:${last}`;
       if (count !== null && count > 0) {
+        missed.over();
         if (told === sent) sure = sent;
         else {
           told = sent;
-          // Unless the hero has changed since: then the newer word is on its way already.
-          if (sent === `${String(at)}:${last}`) soon(AGAIN_MS);
+          if (newest) soon(AGAIN_MS);
         }
+      } else if (newest && sure !== sent) {
+        const wait = missed.next();
+        if (wait !== null) soon(wait);
       }
       paint();
     });
@@ -156,6 +163,7 @@ export function bindKeep(o: Hooks): Keep {
       at = Math.max(Date.now(), at + 1);
       store.set(atKey, at);
       paint();
+      missed.over();
       soon(2000);
     },
     touch: () => {
