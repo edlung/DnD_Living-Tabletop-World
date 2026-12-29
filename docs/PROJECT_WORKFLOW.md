@@ -20,7 +20,7 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
    result. If publication or verification fails, report the actual running version and the blocker.
 
 The hosted check verifies every public file before opening the DM, TV and player views. Its
-reference for Lighthouse release `79c509e8ee38` is the public subset of that release's original
+reference for Lighthouse release `12801823eaff` is the public subset of that release's original
 `SHA256SUMS`. For a new Lighthouse release, verify the tested artifact's checksum list against its
 release ID. Extract only public rows with `grep '  site/' SHA256SUMS > hosted.sha256`, preserving
 their order and LF endings. Review that file in `scripts/offline-table/` together with the new
@@ -275,9 +275,16 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   the 606 as the site serves them, every one of the 283 finds on the site and one of each book on the TV, 8 journeys, the hosted Lighthouse
   (616 files). Client, relay and studio untouched.
 
-- Those 40 places, begun on his word the same day, in a pull request of their own: 28 mended (39 fields and one place in 14 books, the
-  portable Lighthouse and its archive with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted
-  again (same report, «For the owner»). **Not merged, not deployed**: the owner's word.
+- Those 40 places, begun on his word the same day: 28 mended (39 fields and one place in 14 books, the portable Lighthouse and its archive
+  with them), 12 looked at and left. Nine painted things that say otherwise are listed for him, not painted again (same report, «For the
+  owner»). **Merged and deployed 2026-12-29** on his «Да, сливай и выкладывай» (pull request 324, main 7fd52673c, CI green on the
+  request): static release `7fd52673c49f` = `83b41e936daf` with 47 files changed (14 books, `packs/index.json`, `packs/pickings.json`,
+  `sw.js`, 29 files of the illustrated edition, one archive). Checked: all 20,334 files by SHA-256, the 47 as the site serves them, 1,650
+  unit tests and 35 of 36 journeys on the merged tree (the 36th, `solo-ravenford`, counts on CI's shelf of four books and met all 55), 12 on
+  the site. Client, relay and studio untouched.
+- The hosted Lighthouse (`/lighthouse/`) still holds the book as it was before that request. One of its 616 files is to change,
+  `data/dm-book.js`; its release is then `12801823eaff`: the `SHA256SUMS` of `79c509e8ee38` with that row replaced. It goes to the site right after
+  the merge of the pull request that names it here, on the owner's word.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
