@@ -6,8 +6,8 @@ export const site = 'https://ltw.vardahei.tech/lighthouse/';
 
 // The web edition has its own release cycle. Pin the public site/ rows of that release's
 // SHA256SUMS independently of both the portable files and the responses being checked.
-export const release = '12801823eaff';
-const siteDigest = '5b63f23ae5ad587b96cdc2698d41c4ab0a8e95597efdbd523e62698baa8078eb';
+export const release = 'e39e9d0231a3';
+const siteDigest = '066745076127b3b459e214df0cfbc56fc0ea2c923bd07f23c0dcc78c6b04566a';
 
 export function parseSite(text: string): Map<string, string> {
   const files = new Map<string, string>();

@@ -20,7 +20,7 @@ Lighthouse; carried onto main on 2026-12-21 with the paths of `editions/`.)
    result. If publication or verification fails, report the actual running version and the blocker.
 
 The hosted check verifies every public file before opening the DM, TV and player views. Its
-reference for Lighthouse release `12801823eaff` is the public subset of that release's original
+reference for Lighthouse release `e39e9d0231a3` is the public subset of that release's original
 `SHA256SUMS`. For a new Lighthouse release, verify the tested artifact's checksum list against its
 release ID. Extract only public rows with `grep '  site/' SHA256SUMS > hosted.sha256`, preserving
 their order and LF endings. Review that file in `scripts/offline-table/` together with the new
@@ -282,9 +282,13 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
   `sw.js`, 29 files of the illustrated edition, one archive). Checked: all 20,334 files by SHA-256, the 47 as the site serves them, 1,650
   unit tests and 35 of 36 journeys on the merged tree (the 36th, `solo-ravenford`, counts on CI's shelf of four books and met all 55), 12 on
   the site. Client, relay and studio untouched.
-- The hosted Lighthouse (`/lighthouse/`) still holds the book as it was before that request. One of its 616 files is to change,
-  `data/dm-book.js`; its release is then `12801823eaff`: the `SHA256SUMS` of `79c509e8ee38` with that row replaced. It goes to the site right after
-  the merge of the pull request that names it here, on the owner's word.
+- The hosted Lighthouse (`/lighthouse/`) took those words after it: **merged and deployed 2026-12-29** on the owner's «Слить оба и выложить»
+  (pull request 329, main 1cf733de6) as Lighthouse release `12801823eaff` in static release `1cf733de6524` = `6c3425f08194` with one of
+  20,336 files changed, `lighthouse/data/dm-book.js`. Checked: the 616 files as the site serves them, the DM, the TV and the player in Chromium and WebKit.
+- Pull request 330 had meanwhile put six more places into the Lighthouse's steps, so the hosted copy was behind the shelf again. On the owner's
+  «да» the same day the same file is replaced once more; the release is then `e39e9d0231a3`: the `SHA256SUMS` of `12801823eaff` with that row
+  replaced. It goes to the site right after the merge of the pull request that names it here; `lighthouse:check-vps` says whether it is there.
+  Whoever changes `editions/lighthouse/data/dm-book.js` leaves the hosted copy behind until this is done again.
 
 - «перересуй чтобы все выглядело идеально» (2026-12-29), on the nine finds with something behind the arch: all 821 were laid under their
   altarpieces, corners and sides, by the session and by four independent readers, and 76 in 37 books painted on from a little farther away
