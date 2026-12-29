@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 import { calm } from './fight-hand.ts';
-import { openBook, press, still, tab } from './the-book.ts';
+import { atLeast, openBook, press, still, tab } from './the-book.ts';
 
 /**
  * A slow tablet: the book is drawn before its letters have come, and its pages are laid out anew when
@@ -17,7 +17,7 @@ const openAt = (page: Page) =>
   ]);
 
 test('letters that come late leave the page at its words', async ({ page }) => {
-  test.setTimeout(120_000);
+  atLeast(120_000);
   let late = false;
   await page.route(/\.woff2?(\?|$)/, async (route) => {
     if (late) await new Promise((done) => setTimeout(done, 1_200));

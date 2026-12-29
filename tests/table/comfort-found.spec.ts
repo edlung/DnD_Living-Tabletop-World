@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { tableOf, toPage } from './evening-steps.ts';
 import { heroWithPhone } from './hero-phone.ts';
-import { begin, fight, openBook, press, seen, still, tab, tool } from './the-book.ts';
+import { atLeast, begin, fight, openBook, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
  * What three fresh masters stumbled over on 2026-12-28, after the first mends: a rehearsal that wrote a
@@ -78,7 +78,7 @@ test('a call to roll stands before the word of a rest, which is said again after
   page,
   browser,
 }) => {
-  test.setTimeout(90_000);
+  atLeast(90_000);
   const errors = await openBook(page);
   await begin(page);
   const phone = await heroWithPhone(page, browser);

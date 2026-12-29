@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 import { leafTo, openTurn, playHere, sceneName, tableOf, toPage } from './evening-steps.ts';
 import { waitForLinkedPhone } from './linked-phone.ts';
-import { begin, heroCode, openBook, phoneAt, press, seen, tab } from './the-book.ts';
+import { atLeast, begin, heroCode, openBook, phoneAt, press, seen, tab } from './the-book.ts';
 
 /**
  * The story of «Маяк Между Ветрами» as a table lives it: one fate for one person, the choices of
@@ -281,7 +281,7 @@ test('the master, a linked player and the TV complete all twelve evenings and th
       !process.env['LTW_TABLE_BASE_URL'],
     'too slow for WebKit on a hosted runner',
   );
-  test.setTimeout(300_000);
+  atLeast(300_000);
   const errors = await openBook(page);
   const link = await heroCode(page);
   expect(link).toContain('#hero-');
