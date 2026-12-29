@@ -109,7 +109,7 @@ nothing (`dm/fight-state.ts` `keepHeroHp`, `keptHere`, `phoneSilent`; from fight
 each hero's state from the phone: `remote/kept.ts` (the shape, the check of every field, the
 newer-wins rule), `dm/hero-copies.ts` (`herocopy:<book>:<hero>`, the hero's page line, «Забыть
 копию»), `player/card-keep.ts` (the card's sending and taking back, the foot's line, the note on
-Safari on an iPhone or iPad; `heroat:<book>:<hero>` is when the player last changed the hero). Journeys
+Safari on an iPhone or iPad; `heroat:<book>:<hero>` is when the player last changed the hero), `remote/missed.ts` (when a word that did not arrive goes again; the hero's path asks it too). Journeys
 `tests/table/holds.spec.ts`, `tests/table/hero-copy.spec.ts`.
 
 Offline Stage 1450: the age a campaign is written for (`audience`, «12+») is in the pack and the

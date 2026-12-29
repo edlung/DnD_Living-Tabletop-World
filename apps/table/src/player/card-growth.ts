@@ -16,6 +16,7 @@ import { MEMO_MAX, pairKey, partnerIn, type GrowthRows } from '../growth/types.t
 import { PACT_LEAD, faceOf, pactMarkup, pathMarkup, stepsMarkup } from '../growth/view.ts';
 import { askingFor, heroState, lastWritten, REFUSED, shortName } from '../growth/words.ts';
 import { sendGrowth } from '../remote/growth.ts';
+import { missedWords } from '../remote/missed.ts';
 import { joinedRoom } from '../remote/room.ts';
 import type { HeardTable } from '../remote/table.ts';
 
@@ -182,6 +183,8 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
   let told: string | null = null;
   let sentAt = 0;
   let timer = 0;
+  let stopped = false;
+  const missed = missedWords();
   const own = () => JSON.stringify(part(rowsOf(campaign), hero));
   const send = () => {
     const room = joinedRoom(campaign.id);
@@ -189,7 +192,15 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
     const mine = own();
     sentAt = Date.now();
     void sendGrowth(room, campaign.id, hero, level, rowsOf(campaign)).then((heard) => {
-      if (heard) told = mine;
+      if (stopped) return;
+      if (heard) {
+        told = mine;
+        missed.over();
+        return;
+      }
+      // A step taken since is on its way already.
+      const wait = mine === own() ? missed.next() : null;
+      if (wait !== null) soon(wait);
     });
   };
   const soon = (ms: number) => {
@@ -213,6 +224,7 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
     keepDrafts(before, rowsOf(campaign));
     must(root, '.growth-news').textContent = '';
     paint();
+    missed.over();
     soon(400);
     return true;
   };
@@ -311,6 +323,7 @@ export function bindGrowth({ root, campaign, hero, level }: Host): CardGrowth {
         : 'Мастер сделал запись в вашем пути.';
     },
     stop: () => {
+      stopped = true;
       window.clearTimeout(timer);
       root.removeEventListener('click', onClick);
       document.removeEventListener('keydown', onKey);

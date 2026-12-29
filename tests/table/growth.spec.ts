@@ -128,6 +128,29 @@ test('the book and the sheets hear each other, and the TV shows none of it', asy
   expect(errors).toEqual([]);
 });
 
+test('a deed the line dropped goes to the book again by itself', async ({ page, browser }) => {
+  const errors = await openBook(page);
+  const finn = await heroWithPhone(page, browser, 'finn');
+  await sheetPage(finn, 'diary');
+  await finn.evaluate(() => {
+    const real = window.fetch.bind(window);
+    window.fetch = (input, init) => {
+      const body = typeof init?.body === 'string' ? init.body : '';
+      if (document.body.dataset['lost'] || !body.includes('Разобрал свой ящик'))
+        return real(input, init);
+      document.body.dataset['lost'] = 'once';
+      return Promise.reject(new DOMException('The line stalled', 'TimeoutError'));
+    };
+  });
+  await pathOn(finn).getByRole('button', { name: 'Записать поступок' }).first().click();
+  await write(finn.locator('.growth-sheet'), 'Разобрал свой ящик, чтобы дети перешли канаву.');
+  await press(page, '.hero-page [data-act="growth"]');
+  await expect(page.locator('.leaf.l')).toContainText('Разобрал свой ящик', { timeout: 20_000 });
+  await expect(finn.locator('body')).toHaveAttribute('data-lost', 'once');
+  expect(errors).toEqual([]);
+  await finn.context().close();
+});
+
 test('the book offers a path where it can be played, and the last evening closes it', async ({
   page,
 }) => {

@@ -21,6 +21,9 @@
    Four seconds after the book heard a state the card says it once more (2026-12-25): the relay
    counts the book's line, and a word that comes while the book, drawn anew, closes one line and
    opens another is counted and lost. The book takes the same word twice as one.
+   A word that did not arrive — no answer in time, or nobody listening — goes again after 3, 6 and
+   12 seconds, the hero's path (ADR 0114) too; after that the link's own beat of 30 seconds takes
+   over (2026-12-29: until then a missed word waited for that beat, up to half a minute).
 2. **The book keeps a copy on the DM's device**, per book and hero, in the table's state (so the
    state file carries it), and **the newer state wins**: the book keeps a card's newer state, gives
    its copy back over the cards' side of the room to a card that has nothing or an older one, and

@@ -218,24 +218,25 @@ test('the words of a player that fell between two drawings of the book come all 
   await phone.locator('.p-tabs [data-page="diary"]').click();
   await expect(phone.locator('[data-about]')).toHaveValue('Сбежала с ярмарки.');
 
-  // The relay counted the line the book was just closing: one heard, and nobody did. Taken in the
-  // page itself: on the hosted iPad run a route did not find these words in the request.
+  // The relay counted the line the book was just closing: one heard, and nobody did. Then the line
+  // stalled under the second word (the hosted run of 2026-12-28): the phone does not wait for the
+  // link's next beat. Taken in the page itself: on the hosted iPad run a route did not find these
+  // words in the request.
   await phone.evaluate(() => {
     const real = window.fetch.bind(window);
     window.fetch = (input, init) => {
       const body = typeof init?.body === 'string' ? init.body : '';
-      if (
-        document.body.dataset['lost'] ||
-        !body.includes('Боится тишины') ||
-        !body.includes('"at"')
-      )
+      const { lost } = document.body.dataset;
+      if (lost === 'twice' || !body.includes('Боится тишины') || !body.includes('"at"'))
         return real(input, init);
-      document.body.dataset['lost'] = 'once';
-      return Promise.resolve(Response.json({ heard: 1 }));
+      document.body.dataset['lost'] = lost ? 'twice' : 'once';
+      return lost
+        ? Promise.reject(new DOMException('The line stalled', 'TimeoutError'))
+        : Promise.resolve(Response.json({ heard: 1 }));
     };
   });
   await phone.locator('[data-about]').fill('Сбежала с ярмарки. Боится тишины.');
   await expect(page.locator('.hero-page')).toContainText('Боится тишины', { timeout: 25_000 });
-  await expect(phone.locator('body')).toHaveAttribute('data-lost', 'once');
+  await expect(phone.locator('body')).toHaveAttribute('data-lost', 'twice');
   await phone.context().close();
 });
