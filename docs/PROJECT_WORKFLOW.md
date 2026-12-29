@@ -281,8 +281,11 @@ from HTTP responses or the mutable current directory. Shelf-only releases keep t
 
 - «перересуй чтобы все выглядело идеально» (2026-12-29), on the nine finds with something behind the arch: all 821 were laid under their
   altarpieces, corners and sides, by the session and by four independent readers, and 76 in 37 books painted on from a little farther away
-  (`reports/FINDS_IN_VIEW_2026-12-29.md`). `inView` in the manifests and `altar-room.test.ts` hold it. **Not merged, not deployed**: the
-  owner's word.
+  (`reports/FINDS_IN_VIEW_2026-12-29.md`). `inView` in the manifests and `altar-room.test.ts` hold it. **Merged and deployed
+  2026-12-29** on his «Слить и выложить» (pull request 331, main cdcc1368c, CI green on the request): static release `cdcc1368ca25` =
+  `573018fb029c` with 154 files changed (152 pictures, `packs/index.json`, `sw.js`). Checked: all 20,336 files by SHA-256, the 154 as the
+  site serves them, all 76 finds photographed on the site's TV (Chromium), 8 journeys, the hosted Lighthouse (616 files). Client, relay and
+  studio untouched. Not checked: a real TV over AirPlay.
 
 ## Request — what the library's roll-out left, 2026-12-27
 
