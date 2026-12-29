@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 import { tableOf } from './evening-steps.ts';
-import { openBook, seen, tab, tool } from './the-book.ts';
+import { atLeast, openBook, seen, tab, tool } from './the-book.ts';
 
 /**
  * Two groups lead one book on one device at the same moment: each keeps its own picture, its own
@@ -25,7 +25,7 @@ test('two groups keep their own picture, dice and presence through a TV reload',
   context,
 }) => {
   // Four screens drawn at once by one machine.
-  test.setTimeout(150_000);
+  atLeast(150_000);
   const first = page;
   const second = await context.newPage();
   await newGroup(first, 'Первая группа');

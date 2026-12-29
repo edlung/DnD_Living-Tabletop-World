@@ -146,7 +146,8 @@ def main():
             minimum = None  # bounds of its own, checked below
         if minimum and words(new) < minimum:
             warnings.append(f'{addr}: {words(new)} words, standard minimum {minimum}')
-        if len(new) > 3800:
+        # A sheet of the master's goes into no package; it is kept to one that is read over a page.
+        if len(new) > (4000 if fname == 'table-guide.json' else 3800):
             errors.append(f'{addr}: {len(new)} characters, package limit 4000')
         if field in LIMITED and len(new) > max(1800, len(old)):
             errors.append(f'{addr}: {len(new)} characters, series limit 1800')

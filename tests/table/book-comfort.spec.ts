@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { tableOf } from './evening-steps.ts';
-import { begin, openBook, press, seen, still, tab, tool } from './the-book.ts';
+import { atLeast, begin, openBook, press, seen, still, tab, tool } from './the-book.ts';
 
 /**
  * What a master's hand asks of the book besides leafing (the study of 2026-12-28, proposals 5–11): an
@@ -158,7 +158,7 @@ test('a table without phones: the die, the purse, a hit die, a night taken back'
 test('«Дальше» stands at one place, the search on every page, and the browser’s back leads to the scene', async ({
   page,
 }) => {
-  test.setTimeout(90_000);
+  atLeast(90_000);
   const errors = await openBook(page);
   await begin(page);
   const at = async () => {

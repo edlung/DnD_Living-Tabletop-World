@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 
 import { leafTo, playHere, sceneName, toPage } from './evening-steps.ts';
-import { begin, openBook, press, seen, still } from './the-book.ts';
+import { atLeast, begin, openBook, press, seen, still } from './the-book.ts';
 
 /**
  * A scene is played step by step (ADR 0110): numbered steps in the order of play over the pages of
@@ -29,7 +29,7 @@ test('a scene is played step by step, and the book remembers the step the table 
   page,
 }) => {
   // Some forty leaves are turned, each in its own time.
-  test.setTimeout(120_000);
+  atLeast(120_000);
   const errors = await openBook(page);
   await toPage(page, 1, 'opening');
   // The opening's own script: Shpul's talk with its answers, and the step that leads on.

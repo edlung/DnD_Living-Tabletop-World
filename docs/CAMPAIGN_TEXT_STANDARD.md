@@ -258,6 +258,8 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
 - The script asks for the roll before the first step that hangs on its result
   (`outcome-before-roll`), and the scene's decision comes after it. A check that decides something
   usually has to move up: `steps.py` replaces a scene's script whole.
+- The master reads the steps as they stand, one press after another: what the others do meanwhile («Остальным, пока один читает
+  следы: …») stands before the roll it goes with, a warning before the thing it warns of, a handout before the talk about it.
 - Every clue and every handout is referred to somewhere in the book (`clue-unused`,
   `handout-unused`).
 - A handout is not given earlier than its `unlock` says (`handout-before-unlock`), and a thing
@@ -273,6 +275,14 @@ every evening's opening. Its text is short sections, one a line, each beginning 
 («Часы. …», «Ходы противника. …», «Что отмечать по вечерам. …», «Пример финала. …», «Короткий
 прогон. …» — which evenings a table with less time may skip and what to tell instead). A threshold
 stands there and in the scene that uses it, nowhere else.
+
+Every sheet says what stands behind the story, in one short paragraph the page «Вся правда» begins with: «Правда. …» (or «Тайна. …»,
+«Коротко. …», the law of the place; `truthOf` in `apps/table/src/dm/master-sheet.ts`), who did it, why, and how it hangs together, in the book's
+voice and with no fact the book does not have. `scripts/table-packs/truth.test.ts` holds it for every book of the shelf.
+
+What the real table needs tonight — matches, strips of paper, cards of doors, a sheet for a list — stands in the evening's `dmNote` as one
+sentence «Приготовьте: ….», things with their number; the page «Что понадобится сегодня» shows it (`thingsFor` in
+`apps/table/src/dm/evening-extras.ts`; a book of one evening may say «ПОД РУКОЙ. …» on its sheet). Dice, handouts and people are not repeated there.
 
 The master opens any entry of `table-guide.json` over any page of an evening: the evening's own first, then the master sheet,
 then those of other evenings. What stands before the first `:`, `;` or `,` of a title is the sheet's name in that list («Пир: пять
