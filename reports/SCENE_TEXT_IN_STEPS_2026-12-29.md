@@ -96,6 +96,6 @@ Ten changed scenes were leafed through in the built book at 1440 × 900 (`velvet
 the rest of the suite and the iPad's WebKit are left to CI. Nobody has played the scenes with their new words.
 
 `main` took pull requests 324 and 328 meanwhile and is merged in: eleven books changed on both sides, main's were taken whole and the steps laid over them again. A script compared every mended book with `main`: only the
-steps of the 234 mended scenes differ. After the merge: the text audit, format, lint, types, context budget, 1,650 units, the packs of twelve books, five more scenes in the book, 16 journeys again.
+steps of the 234 mended scenes differ. After the merge: the text audit, format, lint, types, context budget, 1,650 units, the packs of eleven books, five more scenes in the book, 16 journeys again.
 
 After the four places above: the same checks and 1,650 units again, the packs of the four books, and the four scenes opened in the book.
