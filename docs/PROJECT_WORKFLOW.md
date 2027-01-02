@@ -17,6 +17,15 @@ The local build, CI and tests must never deploy.
    Report the live release, link and result. If publication or verification fails, report the actual
    running version and the blocker.
 
+## Request — small things in eight books, 2027-01-02
+
+- Owner: «проверь все книги» (2026-12-29), then «поправь» (2027-01-02) on the small things the check had left open.
+- A sheet the master is told to give has its text and its buttons on the step's page: 14 places in `ash-testament` (6), `ember-crown` (5),
+  `room-608` (1) and `mountain-wedding` (2). Four of them (two in `ember-crown`, two in `mountain-wedding`) were found while the others were corrected.
+- What no step gave is given now: «Карточка Наима» (`sky-archipelago`, evening 4), «Когда хочется передохнуть» (`moon-pearl`, before the first
+  words) and the find «Чистые строки после точки» (`paper-sea`, evening 8). Double full stops left the heroes' descriptions of `last-ferryman`.
+- `handout-no-button` and `prop-no-step` in `scripts/campaign-text/layers.py` hold it for every book with sources.
+
 ## Request — one Lighthouse, 2026-12-29
 
 - Owner: «для чего у нас вообще существует в проекте lighthouse? у нас есть же книга мастера», then «Убрать с сайта»

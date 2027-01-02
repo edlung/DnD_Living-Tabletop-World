@@ -155,6 +155,35 @@ class Props(unittest.TestCase):
                          [('handout-before-unlock', '[0].unlock'), ('handout-before-unlock', '[1].unlock')])
 
 
+class Buttons(unittest.TestCase):
+    def found(self, *steps):
+        data = {
+            SRC / 'handouts.json': [{'key': 'note', 'title': 'Записка'}],
+            SRC / 'clues.json': [{'key': 'ash', 'name': 'Пепел'}],
+            SRC / 'sessions-1.json': [evening(1, scenes=[{'steps': list(steps)}])],
+        }
+        return list(layers.button_findings(SRC, data, layers.evenings(data)))
+
+    def test_a_handout_told_of_and_not_carried(self):
+        found = self.found({'kind': 'clue', 'clue': 'ash', 'text': 'Пепел тёплый. Выдайте раздатку «Записка».'})
+        self.assertEqual([(f[0], f[2]) for f in found],
+                         [('handout-no-button', '[0].scenes[0].steps[0]'), ('prop-no-step', '[0]')])
+
+    def test_carried_or_only_named(self):
+        gives = {'kind': 'clue', 'clue': 'ash', 'handout': 'note', 'text': 'Выдайте раздатку «Записка».'}
+        names = {'kind': 'do', 'text': 'Дайте столу подумать. «Записка» лежит на виду.'}
+        reads = {'kind': 'do', 'text': 'Раздайте игрокам двери с листа «Записка».'}
+        self.assertEqual(self.found(gives, names, reads), [])
+
+    def test_a_roll_does_not_show_its_handout(self):
+        found = self.found({'kind': 'roll', 'clue': 'ash', 'handout': 'note', 'text': 'Сл 13.'})
+        self.assertEqual(rules(found), ['handout-no-button'])
+
+    def test_a_find_no_step_gives(self):
+        found = self.found({'kind': 'do', 'handout': 'note', 'text': 'Дайте раздатку.'})
+        self.assertEqual([(f[0], f[1].name) for f in found], [('prop-no-step', 'clues.json')])
+
+
 class FreeChecks(unittest.TestCase):
     def test_count_and_ratchet(self):
         data = {SRC / 'sessions-1.json': [evening(1, scenes=[
