@@ -25,6 +25,11 @@ The local build, CI and tests must never deploy.
 - What no step gave is given now: «Карточка Наима» (`sky-archipelago`, evening 4), «Когда хочется передохнуть» (`moon-pearl`, before the first
   words) and the find «Чистые строки после точки» (`paper-sea`, evening 8). Double full stops left the heroes' descriptions of `last-ferryman`.
 - `handout-no-button` and `prop-no-step` in `scripts/campaign-text/layers.py` hold it for every book with sources.
+- **Merged and deployed 2027-01-02** on the owner's «Слить и выложить» (pull request 337, main ae20ea84e, CI green on the request): static release
+  `ae20ea84e2e1` = `a9f1163b6cbb` with 13 files changed (eight books, their list, four pages of the illustrated edition). Checked: all 19,647 built
+  files by SHA-256 on the server, the 13 as the site serves them, and every corrected step on the live site in Chromium and WebKit, its sheet
+  laid on the table and read on the TV page. Relay and studio untouched. Four scenes have a step more near their end: a group that stopped inside
+  one of them may see its marks one step off.
 
 ## Request — one Lighthouse, 2026-12-29
 
