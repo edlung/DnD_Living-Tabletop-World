@@ -262,6 +262,8 @@ holds each pair (`scripts/campaign-text/layers.py`), and hosted CI runs the audi
   следы: …») stands before the roll it goes with, a warning before the thing it warns of, a handout before the talk about it.
 - Every clue and every handout is referred to somewhere in the book (`clue-unused`,
   `handout-unused`).
+- A step that tells the master to give a handout carries it (`handout`), or its page has no text and no buttons of the sheet
+  (`handout-no-button`); a roll's page is the check's, so what a success gives is the next step. Every clue and every handout is given by some step (`prop-no-step`).
 - A handout is not given earlier than its `unlock` says (`handout-before-unlock`), and a thing
   played on more than one evening is not named «вчерашний» or «завтрашний» (`title-relative-day`).
 - The number of scene checks that offer a way «без броска» is recorded per book in

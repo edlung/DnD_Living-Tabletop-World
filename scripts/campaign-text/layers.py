@@ -18,6 +18,9 @@ findings with its own.
 - `title-relative-day`: a handout's title or a clue's name says «вчерашний» or «завтрашний» while
   the thing is in play on more than one evening.
 - `handout-before-unlock`: a handout is given on an evening earlier than its `unlock` names.
+- `handout-no-button`: a script step tells the master to give a handout by its title but does not carry it
+  (`handout`), so the step's page has neither its text nor its buttons; or a roll carries it, whose page is the check's.
+- `prop-no-step`: a clue or a handout that no script step gives: who plays by the steps never meets it.
 - For a book of the shelf that has no sources the audit reads its DM book: the language rules and,
   through `book_scene_findings`, the scene read-aloud rule.
 - `sheet-table`: rows cut by ` | ` on a master's sheet that the table will not draw, or will draw
@@ -48,6 +51,7 @@ OUTCOME = re.compile(r'(?:при|после) (?:успех|неудач|пров
 # A scene's `play` is never on the master's page beside its steps (reports/SCENE_TEXT_IN_STEPS_2026-12-29.md).
 PROSE = re.compile(r'\bпроз[аеуы]\w* сцены|\bтекст\w* сцены', re.I)
 UNLOCK_EVENING = re.compile(r'^Вечер (\d+)\b|\bв вечере (\d+) или поз')
+GIVE = re.compile(r'\b(?:выдайте|дайте|отдайте|раздайте)\b', re.I)
 BASELINE = Path(__file__).parent / 'free-checks.json'
 
 # A class as a hero's card would name it; the key is the first part of a table sheet's `build`.
@@ -219,6 +223,31 @@ def prop_findings(src: Path, data: dict[Path, object], seen: dict[str, set[int]]
                            f'выдаётся уже на вечере {first}, а условие выдачи называет вечер {named}')
 
 
+def button_findings(src: Path, data: dict[Path, object], told: list[tuple[Path, int, dict]]) -> Iterator[Finding]:
+    """What a step tells to give has its button, and every clue and handout is given by some step."""
+    titles = {h['title']: h['key'] for h in data.get(src / 'handouts.json') or [] if h.get('title')}
+    given: set[str] = set()
+    for p, i, evening in told:
+        places = [(f'[{i}].steps', evening.get('steps') or [])]
+        places += [(f'[{i}].scenes[{j}].steps', s.get('steps') or []) for j, s in enumerate(evening.get('scenes') or [])]
+        for where, steps in places:
+            for n, step in enumerate(steps):
+                given |= {step[f] for f in ('handout', 'clue') if isinstance(step.get(f), str)}
+                if step.get('kind') == 'roll' and step.get('handout'):
+                    yield ('handout-no-button', p, f'{where}[{n}]',
+                           'у броска раздатка не показывается: выдайте её следующим шагом')
+                for sentence in re.split(r'(?<=[.!?])\s|\n', step.get('text') or ''):
+                    for title, key in titles.items():
+                        if (f'«{title}»' in sentence.replace(f'с листа «{title}»', '') and GIVE.search(sentence)
+                                and step.get('handout') != key):
+                            yield ('handout-no-button', p, f'{where}[{n}]',
+                                   f'шаг велит выдать «{title}», а кнопки нет: допишите ему handout «{key}»')
+    for name, label in (('clues.json', 'name'), ('handouts.json', 'title')):
+        for i, prop in enumerate((data.get(src / name) or []) if given else []):
+            if prop.get('key') not in given:
+                yield 'prop-no-step', src / name, f'[{i}]', f'«{prop.get(label)}» не даёт ни один шаг книги'
+
+
 def table_problems(text: str) -> Iterator[str]:
     """What the table would do wrong with the rows of one sheet (`rowsFrom`, `tableOf` of the client):
     it takes three or more equal rows of three cells or more, and the first of them for the heading."""
@@ -251,6 +280,7 @@ def findings(camp: str, src: Path, data: dict[Path, object], strings: Strings) -
     yield from class_findings(src, data, strings)
     yield from scene_findings(told)
     yield from prop_findings(src, data, in_play(told))
+    yield from button_findings(src, data, told)
     guide = src / 'table-guide.json'
     for i, sheet in enumerate(data.get(guide) or []):
         for problem in table_problems(sheet.get('text') or ''):
